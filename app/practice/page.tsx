@@ -1,6 +1,6 @@
 "use client";
 
-import { SlidersHorizontal } from "lucide-react";
+import { Layers, SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -18,8 +18,12 @@ export default function PracticePage() {
   const [settingsOpen, setSettingsOpen] = useState(false);
   const t = useT();
   const [query, setQuery] = useState("");
+  const [now] = useState(() => Date.now());
   const due = useMemo(() => (ready ? practiceQueue(cards, seenItems, new Date(), queueOptions(practice)) : []), [ready, cards, seenItems, practice]);
   if (!ready) return <LoadingRows />;
+  const resume = resumeHref(trackById(track)?.levels[0]?.units ?? [], passed);
+  const upcoming = cards.map((card) => new Date(card.due).getTime()).filter((time) => time > now).sort((a, b) => a - b)[0];
+  const nextDue = upcoming ? new Date(upcoming).toLocaleString(locale === "es" ? "es" : "en", { weekday: "long", hour: "numeric", minute: "2-digit" }) : "";
   const words = [...seen].map((id) => getLearnable(id)).filter((item) => !!item);
   const filtered = words.filter((item) => {
     const q = query.trim().toLowerCase();
@@ -40,19 +44,30 @@ export default function PracticePage() {
           <p className="mt-6 text-lg font-semibold">{t("practice.due", { count: due.length })}</p>
           <Link href="/practice/session" onClick={(event) => openOffline(event, "/practice/session")} className="btn-primary mt-3 inline-flex items-center justify-center">{t("practice.review")}</Link>
         </>
+      ) : words.length === 0 ? (
+        <section className="mt-6 rounded-3xl bg-white p-6 text-center" aria-labelledby="practice-empty">
+          <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-secondary-soft text-secondary" aria-hidden>
+            <Layers size={30} />
+          </span>
+          <h2 id="practice-empty" className="mt-4 text-xl font-bold">{t("practice.emptyTitle")}</h2>
+          <p className="mt-2 text-base text-muted">{t("practice.emptyHow")}</p>
+          <Link href={resume ?? "/learn"} onClick={(event) => openOffline(event, resume ?? "/learn")} className="btn-primary pressable mt-5 inline-flex items-center justify-center">
+            {t(Object.keys(passed).length ? "practice.continue" : "practice.firstLesson")}
+          </Link>
+        </section>
       ) : (
         <div className="mt-6">
           <p className="text-lg font-semibold">{t("practice.none")}</p>
-          <p className="mt-1 text-muted">{words.length ? t("practice.noneBody") : t("practice.noWords")}</p>
-          {resumeHref(trackById(track)?.levels[0]?.units ?? [], passed) ? (
-            <Link href={resumeHref(trackById(track)?.levels[0]?.units ?? [], passed) ?? "/learn"} onClick={(event) => openOffline(event, resumeHref(trackById(track)?.levels[0]?.units ?? [], passed) ?? "/learn")} className="btn-primary mt-3 inline-flex items-center justify-center">
+          <p className="mt-1 text-muted">{nextDue ? t("practice.emptyWait", { when: nextDue }) : t("practice.noneBody")}</p>
+          {resume ? (
+            <Link href={resume} onClick={(event) => openOffline(event, resume)} className="btn-primary pressable mt-3 inline-flex items-center justify-center">
               {t("practice.continue")}
             </Link>
           ) : null}
         </div>
       )}
-      <h2 className="mt-8 font-semibold">{t("practice.words")} · {words.length}</h2>
-      <input className="mt-3 w-full rounded-xl border border-line bg-white px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => setQuery(e.target.value)} />
+      {words.length ? <h2 className="mt-8 font-semibold">{t("practice.words")} · {words.length}</h2> : null}
+      {words.length ? <input className="mt-3 w-full rounded-xl border border-line bg-white px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => setQuery(e.target.value)} /> : null}
       {query.trim() && filtered.length === 0 ? <p className="mt-3 text-base text-muted">{t("practice.noMatch")}</p> : null}
       <ul className="mt-3 flex flex-col gap-2">
         {filtered.map((item) => (

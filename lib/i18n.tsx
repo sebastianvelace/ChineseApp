@@ -31,6 +31,13 @@ const STR: Record<Locale, Record<string, string>> = {
     "nav.practice": "Practice",
     "nav.me": "Me",
     "onboarding.start": "Start",
+    "notFound.title": "This page isn't on the path",
+    "notFound.body": "The link may be old or mistyped. Your progress is safe.",
+    "notFound.home": "Back to Learn",
+    "practice.emptyTitle": "Your review deck is empty for now",
+    "practice.emptyHow": "Each lesson you pass adds its words here. Hanlu then brings each word back right before you would forget it, a few minutes a day.",
+    "practice.emptyWait": "You're up to date. The next review is {when}.",
+    "practice.firstLesson": "Start your first lesson",
     "onboarding.pinyin": "Pinyin",
     "onboarding.shown": "Shown",
     "onboarding.hidden": "Hidden",
@@ -203,6 +210,13 @@ const STR: Record<Locale, Record<string, string>> = {
     "nav.practice": "Practicar",
     "nav.me": "Yo",
     "onboarding.start": "Empezar",
+    "notFound.title": "Esta página no está en el camino",
+    "notFound.body": "Puede que el enlace sea viejo o tenga un error. Tu progreso está a salvo.",
+    "notFound.home": "Volver a Aprender",
+    "practice.emptyTitle": "Tu mazo de repaso está vacío por ahora",
+    "practice.emptyHow": "Cada lección que apruebas agrega sus palabras aquí. Luego Hanlu te trae cada palabra justo antes de que la olvides, unos minutos al día.",
+    "practice.emptyWait": "Estás al día. El próximo repaso es {when}.",
+    "practice.firstLesson": "Empieza tu primera lección",
     "onboarding.pinyin": "Pinyin",
     "onboarding.shown": "Visible",
     "onboarding.hidden": "Oculto",
@@ -370,13 +384,16 @@ export function levelFor(xp: number, locale: Locale): { level: number; title: st
   return { level, title };
 }
 
+/** Translate for an explicit locale, for screens that show a language before it is saved. */
+export function translate(locale: Locale, key: string, vars?: Record<string, string | number>): string {
+  let text = STR[locale][key] ?? STR.en[key] ?? key;
+  if (vars) {
+    for (const [name, value] of Object.entries(vars)) text = text.replaceAll(`{${name}}`, String(value));
+  }
+  return text;
+}
+
 export function useT() {
   const { locale } = useProgress();
-  return (key: string, vars?: Record<string, string | number>) => {
-    let text = STR[locale][key] ?? STR.en[key] ?? key;
-    if (vars) {
-      for (const [name, value] of Object.entries(vars)) text = text.replaceAll(`{${name}}`, String(value));
-    }
-    return text;
-  };
+  return (key: string, vars?: Record<string, string | number>) => translate(locale, key, vars);
 }

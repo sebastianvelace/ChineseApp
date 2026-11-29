@@ -2,15 +2,16 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-import { useT } from "@/lib/i18n";
+import { translate } from "@/lib/i18n";
 import { useProgress, type Locale } from "@/lib/progress";
 
 export default function Onboarding() {
-  const t = useT();
   const { completeOnboarding, locale, onboarded, ready } = useProgress();
   const router = useRouter();
   const [language, setLanguage] = useState<Locale>(locale);
   const [pinyin, setPinyin] = useState(true);
+  // Labels follow the language picked on this screen, before it is saved.
+  const t = (key: string) => translate(language, key);
   useEffect(() => {
     if (ready && onboarded) router.replace("/learn");
   }, [ready, onboarded, router]);
@@ -18,7 +19,7 @@ export default function Onboarding() {
   return (
     <main className="flex min-h-full flex-col px-6 py-16">
       <p className="font-[family-name:var(--font-hanzi)] text-5xl">汉路</p>
-      <p className="mt-3 text-lg">{language === "es" ? "Aprende chino, paso a paso." : "Learn Chinese, one step at a time."}</p>
+      <p className="mt-3 text-lg">{t("app.tagline")}</p>
       <p className="mt-10 text-sm font-semibold text-muted">{t("onboarding.language")}</p>
       <div className="mt-2 grid grid-cols-2 gap-2">
         <Pick on={language === "en"} onClick={() => setLanguage("en")} label="English" />
@@ -34,7 +35,7 @@ export default function Onboarding() {
         className="btn-primary mt-auto"
         onClick={() => completeOnboarding(language, pinyin)}
       >
-        {language === "es" ? "Empezar" : "Start"}
+        {t("onboarding.start")}
       </button>
     </main>
   );
