@@ -7,3 +7,7 @@
 | `hsk20/` | [drkameleon/complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary/tree/7ac65bf1a6387d35f1ade478906172a19311c7f9/wordlists/exclusive/old) | Downloaded 2026-11-29. The upstream project is MIT. It credits [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) for dictionary definitions. |
 
 These directories hold reference snapshots. The lesson content lives in `content/`. Syllabus numbering and word qualifiers are preserved in the source snapshots.
+
+## Original Hanlu course provenance
+
+The original 150 headwords and dictionary examples came from the project owner's `hsk1-vocabulary.pdf`. Hanlu's English glosses and lesson sentences were written for the app. The Spanish glosses were adapted from that source into Latin American Spanish (`es-419`). These materials remain in the lexicon and level files after the schema migration.
