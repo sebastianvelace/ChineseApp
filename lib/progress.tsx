@@ -71,7 +71,7 @@ type ProgressApi = {
   dismissFreezeNotice: () => void;
   passNode: (nodeId: string, kind: PassKind, info?: { ratio: number; correct: number; itemIds: string[]; ratings?: LessonRating[] }) => void;
   /** Mark units as known after a unit test or the placement test. */
-  passUnits: (units: Unit[], testId: string, ratings: LessonRating[]) => void;
+  passUnits: (units: Unit[], testId: string, ratings: LessonRating[], ratio?: number) => void;
   readings: Record<string, string>;
   markRead: (readingId: string) => void;
   reader: ReaderPrefs;
@@ -182,7 +182,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       setTrack: (track) => setData((prev) => ({ ...normalizeProgress(prev), track })),
       dismissFreezeNotice: () => setData((prev) => dismissFreezeNotice(normalizeProgress(prev))),
       passNode: (nodeId, kind, info) => setData((prev) => recordPass(normalizeProgress(prev), nodeId, kind, info, new Date())),
-      passUnits: (units, testId, ratings) => setData((prev) => recordUnits(normalizeProgress(prev), units, testId, ratings, new Date())),
+      passUnits: (units, testId, ratings, ratio) => setData((prev) => recordUnits(normalizeProgress(prev), units, testId, ratings, new Date(), ratio)),
       readings: current.readings,
       markRead: (readingId) => setData((prev) => markReadingDone(normalizeProgress(prev), readingId, new Date())),
       reader: current.reader,

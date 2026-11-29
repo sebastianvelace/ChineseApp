@@ -28,7 +28,8 @@ test("passing lesson 1 creates 12 cards, 12 lesson reviews, and marks the words 
   assert.equal(state.reviews.length, 12);
   assert.equal(state.reviews.every((row) => row.source === "lesson"), true);
   assert.equal(state.xpEvents[0]?.id, "lesson:hsk1-u01-l1");
-  assert.equal(state.xpEvents[0]?.amount, 28);
+  // 10 base + 1 per first-try right answer (4 here).
+  assert.equal(state.xpEvents[0]?.amount, 14);
   assert.equal(state.streakBurst, 1);
 });
 
@@ -58,13 +59,14 @@ test("a later try on the same word is stored as its own reviews", () => {
   assert.equal(state.cards.find((card) => card.cardType === "meaning")?.reps, 2);
 });
 
-test("a second pass the same day grants replay XP once and does not rate again", () => {
+test("a replay the same day earns half XP, a replay another day full XP, and neither rates again", () => {
   let state = lesson(emptyProgress(), "hsk1-u01-l1", on(1));
   state = lesson(state, "hsk1-u01-l1", on(1));
-  assert.equal(state.xpEvents.reduce((sum, event) => sum + event.amount, 0), 33);
-  assert.equal(state.xpEvents[1]?.id, `lesson-replay:hsk1-u01-l1:${localDay(on(1))}`);
+  assert.equal(state.xpEvents.reduce((sum, event) => sum + event.amount, 0), 14 + 7);
+  assert.ok(state.xpEvents[1]?.id.startsWith("lesson-replay:hsk1-u01-l1:"));
   state = lesson(state, "hsk1-u01-l1", on(1));
-  assert.equal(state.xpEvents.length, 2);
+  assert.equal(state.xpEvents.length, 3);
+  assert.equal(state.xpEvents[2]?.amount, 7);
   assert.equal(state.reviews.length, 12);
   assert.equal(state.cards.length, 12);
   assert.equal(state.streak.current, 1);
@@ -190,12 +192,13 @@ test("passing a unit test marks every lesson, note and review, adds cards, and g
   assert.equal(state.streak.current, 1);
 });
 
-test("finishing a reading is remembered once and counts the day", () => {
+test("finishing a reading is remembered once, counts the day, and a same-day reread earns less", () => {
   const now = new Date(2026, 9, 9, 12);
   const once = markReadingDone(emptyProgress(), "read-hello", now);
   const twice = markReadingDone(once, "read-hello", now);
   assert.ok(once.readings["read-hello"]);
-  assert.equal(twice.xpEvents.length, 1);
+  assert.equal(twice.readings["read-hello"], once.readings["read-hello"]);
+  assert.deepEqual(twice.xpEvents.map((event) => event.amount), [5, 2]);
   assert.equal(once.streak.current, 1);
 });
 

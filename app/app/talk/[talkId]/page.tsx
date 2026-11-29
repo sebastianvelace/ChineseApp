@@ -9,6 +9,7 @@ import { Sheet } from "@/components/Sheet";
 import { findTalk, getLearnable } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
+import { completionXp } from "@/lib/xp";
 import { useSavedHere } from "@/lib/saved-here";
 import { talkAnswerMatches, talkChoices } from "@/lib/talk-choices";
 import { extraStatus } from "@/lib/unlock";
@@ -18,13 +19,14 @@ export default function TalkPage() {
   const params = useParams<{ talkId: string }>();
   const router = useRouter();
   const t = useT();
-  const { ready, locale, passed, passNode } = useProgress();
+  const { ready, locale, passed, passNode, state, today } = useProgress();
   const saved = useSavedHere(params.talkId);
   const [phase, setPhase] = useState<"read" | "check" | "end">("read");
   const [step, setStep] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [leaving, setLeaving] = useState(false);
-  const [replayState, setReplayState] = useState<{ id: string; value: boolean } | null>(null);
+  // XP this talk earned, fixed when it ends so the screen shows what was saved.
+  const [earned, setEarned] = useState(0);
   const hit = findTalk(params.talkId);
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -50,11 +52,10 @@ export default function TalkPage() {
   ) : null;
 
   if (phase === "end") {
-    const replay = replayState?.id === hit.talk.id ? replayState.value : !!passed[hit.talk.id];
     return (
       <main className="px-6 py-16">
         <h1 className="text-3xl font-bold">{t("talk.done")}</h1>
-        <p className="mt-2 text-gold">{t("lesson.xp", { count: replay ? 0 : 10 })}</p>
+        <p className="mt-2 text-gold">{t("lesson.xp", { count: earned })}</p>
         <button className="btn-primary mt-8" onClick={() => { if (!assignIfOffline(`/app/unit/${hit.unit.id}`)) router.push(`/app/unit/${hit.unit.id}`); }}>{t("lesson.back")}</button>
       </main>
     );
@@ -111,7 +112,7 @@ export default function TalkPage() {
           onClick={() => {
             setPicked(null);
             if (last) {
-              setReplayState({ id: hit.talk.id, value: !!passed[hit.talk.id] });
+              setEarned(completionXp(state.xpEvents, "talk", hit.talk.id, today));
               passNode(hit.talk.id, "talk");
               setPhase("end");
             } else setStep(step + 1);

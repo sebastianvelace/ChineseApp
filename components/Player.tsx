@@ -50,7 +50,8 @@ export function Player({
   minutes?: number;
   /** "test" reframes the intro and pass screen for testing out of a unit. */
   variant?: "lesson" | "test";
-  xpFor: (correct: number) => number;
+  /** XP this attempt earns, read once when it ends (before it is saved), so the screen shows what was awarded. */
+  xpFor: (result: { correct: number; ratio: number }) => number;
   accent?: string;
 }) {
   const t = useT();
@@ -70,7 +71,7 @@ export function Player({
   const [phase, setPhase] = useState<"intro" | "play" | "end">(learned && learned.length ? "intro" : "play");
   const [leaving, setLeaving] = useState(false);
   const [ratio, setRatio] = useState(0);
-  const [finalCorrect, setFinalCorrect] = useState(0);
+  const [finalXp, setFinalXp] = useState(0);
   const reported = useRef(false);
   const answeredLock = useRef(false);
   const outcomes = useRef<{ itemId: string; ok: boolean }[]>([]);
@@ -156,7 +157,7 @@ export function Player({
         <h1 className="mt-4 text-3xl font-bold">{t(variant === "test" ? "test.passTitle" : "lesson.passTitle")}</h1>
         <div className="mt-4 flex flex-wrap gap-2">
           <Chip tone="accent">{t("pass.score", { score: Math.round(ratio * 100) })}</Chip>
-          <Chip tone="warm">{t("lesson.xp", { count: xpFor(finalCorrect) })}</Chip>
+          <Chip tone="warm">{t("lesson.xp", { count: finalXp })}</Chip>
           {streakBurst ? (
             <Chip tone="warm">
               <Flame size={14} className="mr-1 text-primary" aria-hidden /> {t("lesson.streak", { count: streakBurst })}
@@ -269,7 +270,7 @@ export function Player({
       const answeredCorrect = correctRef.current;
       const graded = nextQueue.filter((row) => !row.recycle && isGraded(row.item)).length || planned;
       const nextRatio = graded === 0 ? 1 : answeredCorrect / graded;
-      setFinalCorrect(answeredCorrect);
+      setFinalXp(xpFor({ correct: answeredCorrect, ratio: nextRatio }));
       setRatio(nextRatio);
       const firstMisses = new Set(nextQueue.filter((row) => row.recycle).map((row) => itemKey(row.item)));
       setMissedItems(nextQueue.filter((row) => !row.recycle && firstMisses.has(itemKey(row.item))).map((row) => row.item));

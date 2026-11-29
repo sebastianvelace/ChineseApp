@@ -1,4 +1,5 @@
 import { keepsCards } from "./content";
+import { completionEvent, completionXp, XP } from "./xp";
 import { deferExtraNewCards } from "./practice-queue";
 import { defaultPracticeSettings, type PracticeSettings } from "./practice-settings";
 import type { PinyinMode } from "./pinyin-fade";
@@ -180,13 +181,8 @@ export function passNode(
 ): ProgressState {
   const dayNow = localDay(now);
   const already = state.passed[nodeId];
-  const eventId = already ? `${kind}-replay:${nodeId}:${dayNow}` : `${kind}:${nodeId}`;
-  let amount = 0;
-  if (!state.xpEvents.some((event) => event.id === eventId)) {
-    if (!already) amount = kind === "lesson" ? 20 + 2 * (info?.correct ?? 0) : kind === "review" ? 15 : 10;
-    else if (kind === "lesson") amount = 5;
-  }
-  const xpEvents = amount ? [...state.xpEvents, { id: eventId, amount, at: now.toISOString() }] : state.xpEvents;
+  const amount = completionXp(state.xpEvents, kind, nodeId, dayNow, { correct: info?.correct, ratio: info?.ratio });
+  const xpEvents = [...state.xpEvents, completionEvent(state.xpEvents, kind, nodeId, now, amount)];
   const passed = { ...state.passed, [nodeId]: { ratio: info?.ratio ?? 1, at: already?.at ?? now.toISOString() } };
   const seen = [...state.seen];
   const seenIds = new Set(seen.map((row) => row.id));
@@ -233,6 +229,7 @@ export function passUnits(
   testId: string,
   ratings: LessonRating[],
   now: Date,
+  ratio = 0,
 ): ProgressState {
   if (units.length === 0) return state;
   const dayNow = localDay(now);
@@ -265,18 +262,18 @@ export function passUnits(
     reviews = [...reviews, ...lessonReviewRows(testId, usable, at, reviews, "review")];
   }
   cards = deferExtraNewCards(cards, seen, dayNow, state.practice.newPerDay);
-  const eventId = `test:${testId}`;
-  const xpEvents = state.xpEvents.some((event) => event.id === eventId) ? state.xpEvents : [...state.xpEvents, { id: eventId, amount: 15, at }];
+  const amount = completionXp(state.xpEvents, "test", testId, dayNow, { ratio });
+  const xpEvents = [...state.xpEvents, completionEvent(state.xpEvents, "test", testId, now, amount)];
   const streak = bumpStreak(state.streak, dayNow);
   return { ...state, passed, seen, cards, reviews, xpEvents, streak };
 }
 
 /** Reading finished: remember it and count the day as active. */
 export function markReadingDone(state: ProgressState, readingId: string, now: Date): ProgressState {
-  if (state.readings[readingId]) return state;
-  const eventId = `reading:${readingId}`;
-  const xpEvents = state.xpEvents.some((event) => event.id === eventId) ? state.xpEvents : [...state.xpEvents, { id: eventId, amount: 5, at: now.toISOString() }];
-  return { ...state, readings: { ...state.readings, [readingId]: now.toISOString() }, xpEvents, streak: bumpStreak(state.streak, localDay(now)) };
+  const amount = completionXp(state.xpEvents, "reading", readingId, localDay(now), {});
+  const xpEvents = [...state.xpEvents, completionEvent(state.xpEvents, "reading", readingId, now, amount)];
+  const readings = state.readings[readingId] ? state.readings : { ...state.readings, [readingId]: now.toISOString() };
+  return { ...state, readings, xpEvents, streak: bumpStreak(state.streak, localDay(now)) };
 }
 
 /** "Add to my review" from the reader: the word joins Practice like a lesson word. */
@@ -304,7 +301,7 @@ export function answerCard(
     : [...state.cards, nextCard];
   const sessionCount = state.xpEvents.filter((event) => event.id.startsWith(`practice:${review.sessionId}:`)).length;
   const xpEvents =
-    sessionCount >= 20 ? state.xpEvents : [...state.xpEvents, { id: `practice:${review.sessionId}:${review.id}`, amount: 1, at: now.toISOString() }];
+    sessionCount >= 20 ? state.xpEvents : [...state.xpEvents, { id: `practice:${review.sessionId}:${review.id}`, amount: XP.practiceCard, at: now.toISOString() }];
   const streak = xpOnDay(xpEvents, dayNow) >= state.dailyGoal ? bumpStreak(state.streak, dayNow) : state.streak;
   return {
     ...state,

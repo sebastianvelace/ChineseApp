@@ -6,6 +6,7 @@ import { useState } from "react";
 import { Player } from "@/components/Player";
 import { OfflineLesson } from "@/components/OfflineLesson";
 import { assembleLesson, assembleReview, lessonTargets, unitTargets } from "@/lib/assemble";
+import { completionXp } from "@/lib/xp";
 import { allUnits, findLesson, findReview, getLearnable } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
@@ -17,10 +18,9 @@ export default function LessonPage() {
   const params = useParams<{ lessonId: string }>();
   const router = useRouter();
   const t = useT();
-  const { ready, seen, passed, passNode } = useProgress();
+  const { ready, seen, passed, passNode, state, today } = useProgress();
   const saved = useSavedHere(params.lessonId);
   const [blocked, setBlocked] = useState(false);
-  const [replayState, setReplayState] = useState<{ id: string; value: boolean } | null>(null);
   function go(href: string) {
     const guarded = href.startsWith("/app/lesson/") || href.startsWith("/app/talk/");
     const id = href.split("/").filter(Boolean).pop() ?? "";
@@ -43,16 +43,14 @@ export default function LessonPage() {
     const status = lessonStatus(lessonHit.unit, lessonHit.lesson, passed);
     if (status === "locked") return <Locked back={`/app/unit/${lessonHit.unit.id}`} />;
     const items = assembleLesson(lessonHit.lesson.id, [...seen]);
-    const replay = replayState?.id === lessonHit.lesson.id ? replayState.value : !!passed[lessonHit.lesson.id];
     return (
       <Player
         key={lessonHit.lesson.id}
         title={t("unit.lesson", { order: lessonHit.lesson.order })}
         items={items}
         grammar={lessonHit.lesson.grammar}
-        xpFor={(correct) => (replay ? 5 : 20 + 2 * correct)}
+        xpFor={(result) => completionXp(state.xpEvents, "lesson", lessonHit.lesson.id, today, result)}
         onPass={(result) => {
-          setReplayState({ id: lessonHit.lesson.id, value: replay });
           passNode(lessonHit.lesson.id, "lesson", { ...result, itemIds: lessonTargets(lessonHit.lesson) });
         }}
         onExit={() => go(`/app/unit/${lessonHit.unit.id}`)}
@@ -70,15 +68,13 @@ export default function LessonPage() {
 
   const status = extraStatus(reviewHit!.unit, reviewHit!.review.id, passed);
   if (status === "locked") return <Locked back={`/app/unit/${reviewHit!.unit.id}`} />;
-  const replay = replayState?.id === reviewHit!.review.id ? replayState.value : !!passed[reviewHit!.review.id];
   return (
     <Player
       key={reviewHit!.review.id}
       title={t("unit.review")}
       items={assembleReview(reviewHit!.unit, reviewHit!.review)}
-      xpFor={() => (replay ? 0 : 15)}
+      xpFor={(result) => completionXp(state.xpEvents, "review", reviewHit!.review.id, today, result)}
       onPass={(result) => {
-        setReplayState({ id: reviewHit!.review.id, value: replay });
         passNode(reviewHit!.review.id, "review", { ...result, itemIds: unitTargets(reviewHit!.unit) });
       }}
       onExit={() => go(`/app/unit/${reviewHit!.unit.id}`)}
