@@ -1,7 +1,8 @@
 "use client";
 
-import { Check, Flame, GraduationCap, X } from "lucide-react";
+import { Check, ChevronRight, Flame, GraduationCap, Lock, X } from "lucide-react";
 import Link from "next/link";
+import { ProgressBar } from "@/components/ui";
 import { useState, useSyncExternalStore } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
 import { OfflineLesson } from "@/components/OfflineLesson";
@@ -116,35 +117,45 @@ export default function LearnPage() {
         <p className="mt-1 text-lg font-bold">{cultureFact.title[locale]}</p>
         <p className="mt-2 leading-6 text-muted">{cultureFact.body[locale]}</p>
       </section>
-      <ol className="mx-auto mt-8 flex w-full max-w-xs flex-col items-center">
+      {/* The path: one card per unit with what it teaches and how far you are. */}
+      <ol className="mt-8 flex flex-col" aria-label={t("path.label")}>
         {units.map((unit, index) => {
           const state = unitState(unit, passed);
           const locked = state === "locked";
           const done = unit.lessons.filter((lesson) => passed[lesson.id]).length;
-          const size = state === "current" ? 96 : 80;
-          const node = (
-            <span
-              className="flex items-center justify-center rounded-full text-3xl shadow-card"
-              style={{
-                width: size,
-                height: size,
-                background: locked ? "var(--color-line)" : "var(--color-secondary)",
-                color: locked ? "var(--color-muted)" : "var(--color-on-accent)",
-                outline: state === "current" ? "4px solid var(--color-paper)" : undefined,
-                boxShadow: state === "current" ? "0 0 0 6px var(--color-secondary)" : undefined,
-              }}
-            >
-              {state === "done" ? <Check size={32} aria-hidden /> : unit.icon}
-            </span>
-          );
+          const total = unit.lessons.length;
+          const topics = unit.lessons.map((lesson) => lesson.title[locale]).join(" · ");
+          const status = state === "done" ? t("unit.done") : locked ? t("unit.locked") : t("unit.progress", { done, total });
           return (
-            <li key={unit.id} className="flex w-full flex-col items-center">
-              {index > 0 ? <span className="my-1 h-8 w-px bg-line-strong" /> : null}
-              <Link href={`/unit/${unit.id}`} aria-label={locked ? `${unit.title[locale]} · ${t("unit.locked")}` : undefined} onClick={(event) => openOffline(event, `/unit/${unit.id}`)}>{node}</Link>
-              <p className="mt-2 text-center text-sm font-semibold">{unit.title[locale]}</p>
-              <p className="text-center text-xs text-muted">
-                {state === "done" ? t("unit.done") : state === "locked" ? t("unit.locked") : t("unit.progress", { done, total: unit.lessons.length })}
-              </p>
+            <li key={unit.id} className="flex flex-col">
+              {index > 0 ? <span className={`ml-[2.4rem] h-4 w-0.5 ${state === "locked" ? "bg-line" : "bg-secondary"}`} aria-hidden /> : null}
+              <Link
+                href={`/unit/${unit.id}`}
+                aria-label={`${t("path.unit", { order: index + 1 })}: ${unit.title[locale]}. ${status}`}
+                onClick={(event) => openOffline(event, `/unit/${unit.id}`)}
+                className={`pressable flex items-center gap-4 rounded-[var(--radius-card)] border-2 bg-surface p-4 shadow-card ${state === "current" ? "border-secondary" : "border-transparent"} ${locked ? "opacity-80" : ""}`}
+              >
+                <span
+                  className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-2xl ${state === "done" ? "bg-success text-on-accent" : state === "current" ? "bg-secondary text-on-accent" : "bg-paper-sunken text-muted"}`}
+                  aria-hidden
+                >
+                  {state === "done" ? <Check size={26} strokeWidth={3} /> : unit.icon}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-xs font-semibold uppercase tracking-wide text-muted">{t("path.unit", { order: index + 1 })}</span>
+                  <span className="block text-lg leading-tight font-bold">{unit.title[locale]}</span>
+                  <span className="mt-1 line-clamp-2 block text-sm text-muted">{topics}</span>
+                  <span className="mt-3 flex items-center gap-3">
+                    <ProgressBar value={done} max={total} size="sm" label={status} />
+                    <span className="shrink-0 text-xs font-semibold tabular-nums text-muted">
+                      {done}/{total}
+                    </span>
+                  </span>
+                </span>
+                <span className="shrink-0 text-muted" aria-hidden>
+                  {locked ? <Lock size={18} /> : <ChevronRight size={20} />}
+                </span>
+              </Link>
             </li>
           );
         })}
