@@ -2770,7 +2770,7 @@
                 },
                 "body": {
                   "en": "你好, 谢谢, 不客气, and 再见 are chunks. Say them as wholes. 是 is the first real grammar: it glues two nouns, and it does not change for I, you, he, or she. Chinese does not mark 'a' or 'the', and it does not mark singular or plural on the noun.",
-                  "es": "你好, 谢谢, 不客气 y 再见 son bloques. Dílos enteros. 是 es la primera gramática de verdad: pega dos sustantivos y no cambia para yo, tú, él o ella. El chino no marca 'un' ni 'el', y no marca singular o plural en el sustantivo."
+                  "es": "你好, 谢谢, 不客气 y 再见 son bloques. Dilos enteros. 是 es la primera gramática de verdad: pega dos sustantivos y no cambia para yo, tú, él o ella. El chino no marca 'un' ni 'el', y no marca singular o plural en el sustantivo."
                 },
                 "checks": [
                   {
