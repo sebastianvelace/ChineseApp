@@ -1,4 +1,4 @@
-import { allRadicals, allUnits, contentTokens, findLesson, firstTone, getDialogue, getLearnable, getSentence, radicalFor } from "./content";
+import { allRadicals, allUnits, contentTokens, findLesson, firstTone, getDialogue, getLearnable, getSentence, radicalFor, radicalIsMeaningful } from "./content";
 import { firstNumberedTone, markPinyin, withFirstTone } from "./pinyin";
 import { pickStroke } from "./stroke-pack";
 import { shuffle } from "./shuffle";
@@ -236,7 +236,7 @@ function radicalItems(lessonId: string, targets: string[]): ExerciseItem[] {
     const hanzi = [...(getLearnable(id)?.hanzi ?? "")];
     const look = hanzi.length === 1 ? hanzi : hanzi.slice(0, 1);
     for (const char of look) {
-      const radical = radicalFor(char);
+      const radical = radicalIsMeaningful(char) ? radicalFor(char) : undefined;
       if (radical && !found.some((row) => row.char === char)) found.push({ char, radicalId: radical.id, itemId: id });
     }
   }

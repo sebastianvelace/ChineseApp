@@ -1,0 +1,782 @@
+{
+  "contentVersion": "1.0.0",
+  "licenseNote": "Composition notes written for Hanlu. Simplified forms; traditional forms are mentioned only when they explain the character. Ask a teacher to review before relying on them.",
+  "characters": {
+    "好": {
+      "parts": "女 + 子",
+      "note": {
+        "en": "A woman (女) with a child (子): the classic picture of something good.",
+        "es": "Mujer (女) con un niño (子): la imagen clásica de algo bueno."
+      },
+      "radicalMeaningful": true
+    },
+    "你": {
+      "parts": "亻 + 尔",
+      "note": {
+        "en": "亻 means person; 尔 was an old way to say 'you'.",
+        "es": "亻 es «persona»; 尔 era una forma antigua de decir «tú»."
+      },
+      "radicalMeaningful": true
+    },
+    "他": {
+      "parts": "亻 + 也",
+      "note": {
+        "en": "亻 (person) marks a word about people.",
+        "es": "亻 «persona» marca que la palabra habla de gente."
+      },
+      "radicalMeaningful": true
+    },
+    "她": {
+      "parts": "女 + 也",
+      "note": {
+        "en": "It is 他 with 女 (woman). It was coined around 1920 to write 'she'; before, 他 covered everyone.",
+        "es": "Es 他 con 女 «mujer». Se inventó hacia 1920 para escribir «ella»; antes se usaba 他 para todos."
+      },
+      "radicalMeaningful": true
+    },
+    "们": {
+      "parts": "亻 + 门",
+      "note": {
+        "en": "亻 (person) gives the meaning and 门 (mén) the sound: plural for people.",
+        "es": "亻 «persona» da el sentido y 门 (mén) da el sonido: plural de personas."
+      },
+      "radicalMeaningful": true
+    },
+    "妈": {
+      "parts": "女 + 马",
+      "note": {
+        "en": "女 (woman) gives the meaning and 马 (mǎ) the sound: mā.",
+        "es": "女 «mujer» da el sentido y 马 (mǎ) da el sonido: mā."
+      },
+      "radicalMeaningful": true
+    },
+    "爸": {
+      "parts": "父 + 巴",
+      "note": {
+        "en": "父 (father) on top gives the meaning and 巴 (bā) the sound.",
+        "es": "父 «padre» arriba da el sentido y 巴 (bā) da el sonido."
+      },
+      "radicalMeaningful": false
+    },
+    "姐": {
+      "parts": "女 + 且",
+      "note": {
+        "en": "女 (woman) gives the meaning and 且 (qiě) a similar sound: jiě.",
+        "es": "女 «mujer» da el sentido y 且 (qiě) da un sonido parecido: jiě."
+      },
+      "radicalMeaningful": true
+    },
+    "女": {
+      "parts": "",
+      "note": {
+        "en": "An old drawing of a kneeling woman with crossed arms.",
+        "es": "Dibujo antiguo de una mujer arrodillada con los brazos cruzados."
+      },
+      "radicalMeaningful": true
+    },
+    "吗": {
+      "parts": "口 + 马",
+      "note": {
+        "en": "口 (mouth): a particle you say aloud. 马 (mǎ) gives the sound: ma.",
+        "es": "口 «boca»: partícula que se dice al hablar. 马 (mǎ) da el sonido: ma."
+      },
+      "radicalMeaningful": true
+    },
+    "呢": {
+      "parts": "口 + 尼",
+      "note": {
+        "en": "口 (mouth) marks a spoken particle and 尼 (ní) gives the sound.",
+        "es": "口 «boca» marca una partícula hablada y 尼 (ní) da el sonido."
+      },
+      "radicalMeaningful": true
+    },
+    "吃": {
+      "parts": "口 + 乞",
+      "note": {
+        "en": "口 (mouth): eating goes through the mouth.",
+        "es": "口 «boca»: comer pasa por la boca."
+      },
+      "radicalMeaningful": true
+    },
+    "喝": {
+      "parts": "口 + 曷",
+      "note": {
+        "en": "口 (mouth) gives the meaning and 曷 (hé) the sound: hē.",
+        "es": "口 «boca» da el sentido y 曷 (hé) da el sonido: hē."
+      },
+      "radicalMeaningful": true
+    },
+    "叫": {
+      "parts": "口 + 丩",
+      "note": {
+        "en": "口 (mouth): calling out is done with the mouth.",
+        "es": "口 «boca»: llamar o gritar se hace con la boca."
+      },
+      "radicalMeaningful": true
+    },
+    "听": {
+      "parts": "口 + 斤",
+      "note": {
+        "en": "Today it has 口 (mouth); the traditional form 聽 has 耳 (ear).",
+        "es": "Hoy lleva 口 «boca»; la forma tradicional 聽 lleva 耳 «oreja»."
+      },
+      "radicalMeaningful": false
+    },
+    "喂": {
+      "parts": "口 + 畏",
+      "note": {
+        "en": "口 (mouth): the word you say when you answer the phone.",
+        "es": "口 «boca»: es la palabra que dices al contestar el teléfono."
+      },
+      "radicalMeaningful": true
+    },
+    "名": {
+      "parts": "夕 + 口",
+      "note": {
+        "en": "夕 (dusk) + 口 (mouth): in the dark no one sees you, so you say your name.",
+        "es": "夕 «anochecer» + 口 «boca»: de noche no te ven, así que dices tu nombre."
+      },
+      "radicalMeaningful": true
+    },
+    "和": {
+      "parts": "禾 + 口",
+      "note": {
+        "en": "禾 (hé) gives the sound and 口 (mouth): speaking in harmony.",
+        "es": "禾 (hé) da el sonido y 口 «boca»: hablar en armonía."
+      },
+      "radicalMeaningful": false
+    },
+    "号": {
+      "parts": "口 + 丂",
+      "note": {
+        "en": "口 (mouth): originally 'to shout'; today 'number' and 'day of the month'.",
+        "es": "口 «boca»: originalmente «gritar»; hoy «número» y «día del mes»."
+      },
+      "radicalMeaningful": false
+    },
+    "明": {
+      "parts": "日 + 月",
+      "note": {
+        "en": "Sun (日) and moon (月) together: 'bright, clear'. Also in 明天, 'tomorrow'.",
+        "es": "Sol (日) y luna (月) juntos: «brillante, claro». También en 明天, «mañana»."
+      },
+      "radicalMeaningful": true
+    },
+    "时": {
+      "parts": "日 + 寸",
+      "note": {
+        "en": "日 (sun) marks time words: hours were measured by the sun.",
+        "es": "日 «sol» marca palabras de tiempo: la hora se medía con el sol."
+      },
+      "radicalMeaningful": true
+    },
+    "昨": {
+      "parts": "日 + 乍",
+      "note": {
+        "en": "日 (day) gives the meaning: the day before.",
+        "es": "日 «día» da el sentido: el día de ayer."
+      },
+      "radicalMeaningful": true
+    },
+    "星": {
+      "parts": "日 + 生",
+      "note": {
+        "en": "日 on top (a bright star) and 生 (shēng) gives the sound: xīng.",
+        "es": "日 arriba (una estrella brillante) y 生 (shēng) da el sonido: xīng."
+      },
+      "radicalMeaningful": true
+    },
+    "是": {
+      "parts": "日 + 疋",
+      "note": {
+        "en": "Its parts don't explain the meaning: learn it as a whole.",
+        "es": "Su forma no explica el significado: apréndelo como un bloque."
+      },
+      "radicalMeaningful": false
+    },
+    "月": {
+      "parts": "",
+      "note": {
+        "en": "A drawing of a crescent moon. It also means 'month'.",
+        "es": "Dibujo de una luna creciente. También significa «mes»."
+      },
+      "radicalMeaningful": true
+    },
+    "朋": {
+      "parts": "月 + 月",
+      "note": {
+        "en": "Two identical shapes side by side, like two friends together.",
+        "es": "Dos formas iguales lado a lado, como dos amigos juntos."
+      },
+      "radicalMeaningful": false
+    },
+    "本": {
+      "parts": "木 + 一",
+      "note": {
+        "en": "A tree (木) with a mark at the root: 'origin, base'. Also the measure word for books.",
+        "es": "Árbol (木) con una marca en la raíz: «origen, base». También clasificador de libros."
+      },
+      "radicalMeaningful": true
+    },
+    "果": {
+      "parts": "田 + 木",
+      "note": {
+        "en": "Fruit (on top) on a tree (木).",
+        "es": "Fruto (arriba) sobre un árbol (木)."
+      },
+      "radicalMeaningful": true
+    },
+    "杯": {
+      "parts": "木 + 不",
+      "note": {
+        "en": "木 (wood: cups were wooden) and 不 (bù) gives a similar sound: bēi.",
+        "es": "木 «madera» (las tazas eran de madera) y 不 (bù) da un sonido parecido: bēi."
+      },
+      "radicalMeaningful": true
+    },
+    "机": {
+      "parts": "木 + 几",
+      "note": {
+        "en": "木 (wood): early machines were wooden. 几 (jǐ) gives the sound: jī.",
+        "es": "木 «madera»: las primeras máquinas eran de madera. 几 (jǐ) da el sonido: jī."
+      },
+      "radicalMeaningful": true
+    },
+    "校": {
+      "parts": "木 + 交",
+      "note": {
+        "en": "木 (wood) gives the meaning and 交 (jiāo) a similar sound.",
+        "es": "木 «madera» da el sentido y 交 (jiāo) da un sonido parecido."
+      },
+      "radicalMeaningful": true
+    },
+    "椅": {
+      "parts": "木 + 奇",
+      "note": {
+        "en": "木 (wood): furniture. 奇 (qí) gives a similar sound: yǐ.",
+        "es": "木 «madera»: un mueble. 奇 (qí) da un sonido parecido: yǐ."
+      },
+      "radicalMeaningful": true
+    },
+    "桌": {
+      "parts": "",
+      "note": {
+        "en": "木 (wood) at the bottom: a wooden piece of furniture, the table.",
+        "es": "木 «madera» abajo: un mueble de madera, la mesa."
+      },
+      "radicalMeaningful": true
+    },
+    "茶": {
+      "parts": "艹 + 人 + 木",
+      "note": {
+        "en": "Grass (艹) on top, a person (人) and a tree (木): leaves people pick from a bush.",
+        "es": "Hierba (艹) arriba, una persona (人) y un árbol (木): hojas que la gente cosecha de un arbusto."
+      },
+      "radicalMeaningful": true
+    },
+    "菜": {
+      "parts": "艹 + 采",
+      "note": {
+        "en": "艹 (plant) and 采 (cǎi, 'to pick'): plants picked to eat.",
+        "es": "艹 «planta» y 采 (cǎi, «recoger»): plantas que se recogen para comer."
+      },
+      "radicalMeaningful": true
+    },
+    "苹": {
+      "parts": "艹 + 平",
+      "note": {
+        "en": "艹 (plant) gives the meaning and 平 (píng) the sound.",
+        "es": "艹 «planta» da el sentido y 平 (píng) da el sonido."
+      },
+      "radicalMeaningful": true
+    },
+    "水": {
+      "parts": "",
+      "note": {
+        "en": "A drawing of flowing water. On the left of other characters it becomes 氵.",
+        "es": "Dibujo de agua que corre. Al lado izquierdo de otros caracteres se escribe 氵."
+      },
+      "radicalMeaningful": true
+    },
+    "汉": {
+      "parts": "氵 + 又",
+      "note": {
+        "en": "氵 (water): it named the Han River, which gave its name to a dynasty and to the Chinese people.",
+        "es": "氵 «agua»: era el nombre del río Han, que dio nombre a la dinastía y al pueblo chino."
+      },
+      "radicalMeaningful": true
+    },
+    "没": {
+      "parts": "氵 + 殳",
+      "note": {
+        "en": "氵 (water): originally 'to sink'; from there 'there isn't'.",
+        "es": "氵 «agua»: originalmente «hundirse»; de ahí «no hay»."
+      },
+      "radicalMeaningful": true
+    },
+    "漂": {
+      "parts": "氵 + 票",
+      "note": {
+        "en": "氵 (water) and 票 (piào) gives the sound.",
+        "es": "氵 «agua» y 票 (piào) da el sonido."
+      },
+      "radicalMeaningful": true
+    },
+    "话": {
+      "parts": "讠 + 舌",
+      "note": {
+        "en": "讠 (words) and 舌 (tongue): what the tongue says.",
+        "es": "讠 «palabras» y 舌 «lengua»: lo que dice la lengua."
+      },
+      "radicalMeaningful": true
+    },
+    "语": {
+      "parts": "讠 + 吾",
+      "note": {
+        "en": "讠 (words) gives the meaning and 吾 (wú) the sound.",
+        "es": "讠 «palabras» da el sentido y 吾 (wú) da el sonido."
+      },
+      "radicalMeaningful": true
+    },
+    "说": {
+      "parts": "讠 + 兑",
+      "note": {
+        "en": "讠 (words): to speak.",
+        "es": "讠 «palabras»: hablar."
+      },
+      "radicalMeaningful": true
+    },
+    "读": {
+      "parts": "讠 + 卖",
+      "note": {
+        "en": "讠 (words): reading aloud.",
+        "es": "讠 «palabras»: leer en voz alta."
+      },
+      "radicalMeaningful": true
+    },
+    "请": {
+      "parts": "讠 + 青",
+      "note": {
+        "en": "讠 (words) and 青 (qīng) gives the sound: qǐng. Asking with words.",
+        "es": "讠 «palabras» y 青 (qīng) da el sonido: qǐng. Pedir con palabras."
+      },
+      "radicalMeaningful": true
+    },
+    "谢": {
+      "parts": "讠 + 射",
+      "note": {
+        "en": "讠 (words) and 射 (shè) gives a similar sound: xiè. Thanking with words.",
+        "es": "讠 «palabras» y 射 (shè) da un sonido parecido: xiè. Agradecer con palabras."
+      },
+      "radicalMeaningful": true
+    },
+    "认": {
+      "parts": "讠 + 人",
+      "note": {
+        "en": "讠 (words) and 人 (rén) gives the sound: rèn.",
+        "es": "讠 «palabras» y 人 (rén) da el sonido: rèn."
+      },
+      "radicalMeaningful": true
+    },
+    "识": {
+      "parts": "讠 + 只",
+      "note": {
+        "en": "讠 (words): to know, to recognise.",
+        "es": "讠 «palabras»: conocer, reconocer."
+      },
+      "radicalMeaningful": true
+    },
+    "谁": {
+      "parts": "讠 + 隹",
+      "note": {
+        "en": "讠 (words): the question 'who?'.",
+        "es": "讠 «palabras»: la pregunta «¿quién?»."
+      },
+      "radicalMeaningful": true
+    },
+    "子": {
+      "parts": "",
+      "note": {
+        "en": "A drawing of a baby with open arms. At the end of words like 桌子 it is unstressed.",
+        "es": "Dibujo de un bebé con los brazos abiertos. Al final de palabras como 桌子 no suena fuerte."
+      },
+      "radicalMeaningful": true
+    },
+    "字": {
+      "parts": "宀 + 子",
+      "note": {
+        "en": "A child (子) under a roof (宀), learning: 'character, letter'.",
+        "es": "Un niño (子) bajo un techo (宀), aprendiendo: «carácter, letra»."
+      },
+      "radicalMeaningful": true
+    },
+    "学": {
+      "parts": "⺍ + 冖 + 子",
+      "note": {
+        "en": "A child (子) under a roof where things are taught: 'to study'.",
+        "es": "Un niño (子) bajo un techo donde se enseña: «estudiar»."
+      },
+      "radicalMeaningful": true
+    },
+    "回": {
+      "parts": "囗 + 口",
+      "note": {
+        "en": "A square inside a square, like a spiral turning back: 'to return'.",
+        "es": "Un recuadro dentro de otro, como una vuelta en espiral: «volver»."
+      },
+      "radicalMeaningful": false
+    },
+    "国": {
+      "parts": "囗 + 玉",
+      "note": {
+        "en": "A walled territory (囗) with jade (玉) inside: a country and its treasure.",
+        "es": "Un territorio cerrado (囗) con jade (玉) dentro: un país y su tesoro."
+      },
+      "radicalMeaningful": true
+    },
+    "四": {
+      "parts": "囗 + 儿",
+      "note": {
+        "en": "The number four. Its parts don't explain it: learn it as a whole.",
+        "es": "Número cuatro. Su forma no explica el sentido: apréndelo como un todo."
+      },
+      "radicalMeaningful": false
+    },
+    "人": {
+      "parts": "",
+      "note": {
+        "en": "A drawing of a person walking, seen from the side. On the left of other characters it becomes 亻.",
+        "es": "Dibujo de una persona caminando, vista de lado. A la izquierda de otros caracteres se escribe 亻."
+      },
+      "radicalMeaningful": true
+    },
+    "作": {
+      "parts": "亻 + 乍",
+      "note": {
+        "en": "亻 (person) doing something; 乍 (zhà) gives a similar sound: zuò.",
+        "es": "亻 «persona» haciendo algo; 乍 (zhà) da un sonido parecido: zuò."
+      },
+      "radicalMeaningful": true
+    },
+    "住": {
+      "parts": "亻 + 主",
+      "note": {
+        "en": "A person (亻) as master (主, zhǔ) of a place: 'to live'. 主 also gives the sound.",
+        "es": "Una persona (亻) y su casa como dueño (主, zhǔ): «vivir». 主 también da el sonido."
+      },
+      "radicalMeaningful": true
+    },
+    "做": {
+      "parts": "亻 + 故",
+      "note": {
+        "en": "亻 (person) doing something: 'to do'.",
+        "es": "亻 «persona» que hace algo: «hacer»."
+      },
+      "radicalMeaningful": true
+    },
+    "候": {
+      "parts": "亻 + 侯",
+      "note": {
+        "en": "亻 (person) waiting: in 时候, 'time, moment'.",
+        "es": "亻 «persona» esperando: en 时候, «momento»."
+      },
+      "radicalMeaningful": true
+    },
+    "点": {
+      "parts": "占 + 灬",
+      "note": {
+        "en": "灬 are four flames or dots: 'dot', and 'o'clock' for time.",
+        "es": "灬 son cuatro llamas o puntos: «punto», y también «en punto» para la hora."
+      },
+      "radicalMeaningful": true
+    },
+    "热": {
+      "parts": "执 + 灬",
+      "note": {
+        "en": "灬 (fire) at the bottom: heat.",
+        "es": "灬 «fuego» abajo: calor."
+      },
+      "radicalMeaningful": true
+    },
+    "钱": {
+      "parts": "钅 + 戋",
+      "note": {
+        "en": "钅 (metal): money used to be metal coins.",
+        "es": "钅 «metal»: el dinero eran monedas de metal."
+      },
+      "radicalMeaningful": true
+    },
+    "钟": {
+      "parts": "钅 + 中",
+      "note": {
+        "en": "钅 (metal: a bell) and 中 (zhōng) gives the sound.",
+        "es": "钅 «metal» (una campana) y 中 (zhōng) da el sonido."
+      },
+      "radicalMeaningful": true
+    },
+    "块": {
+      "parts": "土 + 夬",
+      "note": {
+        "en": "土 (earth): a lump; today also 'yuan' when talking about money.",
+        "es": "土 «tierra»: un trozo o terrón; hoy también «yuan» al hablar de dinero."
+      },
+      "radicalMeaningful": true
+    },
+    "在": {
+      "parts": "",
+      "note": {
+        "en": "土 (earth): to be somewhere.",
+        "es": "土 «tierra»: estar en un lugar."
+      },
+      "radicalMeaningful": false
+    },
+    "想": {
+      "parts": "相 + 心",
+      "note": {
+        "en": "心 (heart) at the bottom: to think and to want. 相 (xiāng) gives the sound.",
+        "es": "心 «corazón» abajo: pensar y querer. 相 (xiāng) da el sonido."
+      },
+      "radicalMeaningful": true
+    },
+    "怎": {
+      "parts": "乍 + 心",
+      "note": {
+        "en": "心 (heart, mind): in 怎么, 'how?'.",
+        "es": "心 «corazón, mente»: en 怎么, «¿cómo?»."
+      },
+      "radicalMeaningful": true
+    },
+    "雨": {
+      "parts": "",
+      "note": {
+        "en": "A drawing of drops falling from a cloud.",
+        "es": "Dibujo de gotas cayendo de una nube."
+      },
+      "radicalMeaningful": true
+    },
+    "大": {
+      "parts": "",
+      "note": {
+        "en": "A person with arms and legs spread wide: 'big'.",
+        "es": "Una persona con los brazos y piernas abiertos: «grande»."
+      },
+      "radicalMeaningful": true
+    },
+    "太": {
+      "parts": "大 + 丶",
+      "note": {
+        "en": "Big (大) with an extra dot: 'too much'.",
+        "es": "Grande (大) con un punto extra: «demasiado»."
+      },
+      "radicalMeaningful": true
+    },
+    "天": {
+      "parts": "一 + 大",
+      "note": {
+        "en": "A line (the sky) above a person (大): 'sky, day'.",
+        "es": "Una línea (el cielo) sobre una persona (大): «cielo, día»."
+      },
+      "radicalMeaningful": true
+    },
+    "家": {
+      "parts": "宀 + 豕",
+      "note": {
+        "en": "A pig (豕) under a roof (宀): in ancient China a home kept animals.",
+        "es": "Un cerdo (豕) bajo un techo (宀): en la antigua China, un hogar tenía animales."
+      },
+      "radicalMeaningful": true
+    },
+    "饭": {
+      "parts": "饣 + 反",
+      "note": {
+        "en": "饣 (food) gives the meaning and 反 (fǎn) the sound: fàn.",
+        "es": "饣 «comida» da el sentido y 反 (fǎn) da el sonido: fàn."
+      },
+      "radicalMeaningful": true
+    },
+    "一": {
+      "parts": "",
+      "note": {
+        "en": "One line: one.",
+        "es": "Una línea: uno."
+      },
+      "radicalMeaningful": true
+    },
+    "二": {
+      "parts": "",
+      "note": {
+        "en": "Two lines: two.",
+        "es": "Dos líneas: dos."
+      },
+      "radicalMeaningful": true
+    },
+    "三": {
+      "parts": "",
+      "note": {
+        "en": "Three lines: three.",
+        "es": "Tres líneas: tres."
+      },
+      "radicalMeaningful": true
+    },
+    "十": {
+      "parts": "",
+      "note": {
+        "en": "A cross: ten.",
+        "es": "Una cruz: diez."
+      },
+      "radicalMeaningful": true
+    },
+    "八": {
+      "parts": "",
+      "note": {
+        "en": "Two strokes moving apart: eight.",
+        "es": "Dos trazos que se separan: ocho."
+      },
+      "radicalMeaningful": true
+    },
+    "中": {
+      "parts": "",
+      "note": {
+        "en": "A line through the middle of a box: 'middle, centre'.",
+        "es": "Una línea que atraviesa el centro de un recuadro: «medio, centro»."
+      },
+      "radicalMeaningful": true
+    },
+    "上": {
+      "parts": "",
+      "note": {
+        "en": "A mark above a base line: 'up, above'.",
+        "es": "Una marca encima de la línea de base: «arriba»."
+      },
+      "radicalMeaningful": true
+    },
+    "下": {
+      "parts": "",
+      "note": {
+        "en": "A mark below the line: 'down, below'.",
+        "es": "Una marca debajo de la línea: «abajo»."
+      },
+      "radicalMeaningful": true
+    },
+    "小": {
+      "parts": "",
+      "note": {
+        "en": "A stroke in the centre with two small dots: 'small'.",
+        "es": "Un trazo en el centro y dos puntos pequeños a los lados: «pequeño»."
+      },
+      "radicalMeaningful": true
+    },
+    "木": {
+      "parts": "",
+      "note": {
+        "en": "A drawing of a tree with branches and roots. It marks wooden things.",
+        "es": "Dibujo de un árbol con ramas y raíces. Marca cosas de madera."
+      },
+      "radicalMeaningful": true
+    },
+    "车": {
+      "parts": "",
+      "note": {
+        "en": "A cart seen from above (simplified from 車).",
+        "es": "Un carro visto desde arriba (forma simplificada de 車)."
+      },
+      "radicalMeaningful": true
+    },
+    "门": {
+      "parts": "",
+      "note": {
+        "en": "A door (simplified from 門, a double door).",
+        "es": "Una puerta (forma simplificada de 門, una puerta de dos hojas)."
+      },
+      "radicalMeaningful": true
+    },
+    "马": {
+      "parts": "",
+      "note": {
+        "en": "A horse (simplified from 馬). It gives the sound in 吗, 妈, 骂.",
+        "es": "Un caballo (forma simplificada de 馬). Aparece como pista de sonido en 吗, 妈, 骂."
+      },
+      "radicalMeaningful": true
+    },
+    "见": {
+      "parts": "目 + 儿",
+      "note": {
+        "en": "Simplified from 見: an eye (目) on legs, a person looking: 'to see'.",
+        "es": "Simplificado de 見: un ojo (目) sobre unas piernas, una persona que mira: «ver»."
+      },
+      "radicalMeaningful": true
+    },
+    "看": {
+      "parts": "手 + 目",
+      "note": {
+        "en": "A hand (手) over an eye (目), like someone looking far away: 'to look'.",
+        "es": "Una mano (手) sobre el ojo (目), como quien mira a lo lejos: «mirar»."
+      },
+      "radicalMeaningful": true
+    },
+    "休": {
+      "parts": "亻 + 木",
+      "note": {
+        "en": "A person (亻) leaning on a tree (木): 'to rest'.",
+        "es": "Una persona (亻) apoyada en un árbol (木): «descansar»."
+      },
+      "radicalMeaningful": true
+    },
+    "坐": {
+      "parts": "人 + 人 + 土",
+      "note": {
+        "en": "Two people sitting on the ground (土): 'to sit'.",
+        "es": "Dos personas sentadas en el suelo (土): «sentarse»."
+      },
+      "radicalMeaningful": true
+    },
+    "冷": {
+      "parts": "冫 + 令",
+      "note": {
+        "en": "冫 (ice, two drops): cold.",
+        "es": "冫 «hielo» (dos gotas): frío."
+      },
+      "radicalMeaningful": true
+    },
+    "米": {
+      "parts": "",
+      "note": {
+        "en": "Grains of rice scattered around a cross.",
+        "es": "Granos de arroz esparcidos alrededor de una cruz."
+      },
+      "radicalMeaningful": true
+    },
+    "电": {
+      "parts": "",
+      "note": {
+        "en": "Lightning from a cloud (simplified from 電, which has 雨, rain).",
+        "es": "Un rayo saliendo de una nube (simplificado de 電, con 雨 «lluvia»)."
+      },
+      "radicalMeaningful": true
+    },
+    "出": {
+      "parts": "",
+      "note": {
+        "en": "A foot stepping out of an enclosure: 'to go out'.",
+        "es": "Un pie saliendo de una zona cerrada: «salir»."
+      },
+      "radicalMeaningful": true
+    },
+    "来": {
+      "parts": "",
+      "note": {
+        "en": "Originally a wheat plant; borrowed for the sound lái: 'to come'.",
+        "es": "Originalmente una planta de trigo; se usa con el sonido lái: «venir»."
+      },
+      "radicalMeaningful": false
+    },
+    "去": {
+      "parts": "土 + 厶",
+      "note": {
+        "en": "Its parts don't explain the meaning: learn it as a whole.",
+        "es": "Su forma no explica el sentido: apréndelo como un todo."
+      },
+      "radicalMeaningful": false
+    }
+  }
+}

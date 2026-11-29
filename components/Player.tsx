@@ -1,6 +1,7 @@
 "use client";
 
 import { BookOpen, Check, Clock, Flame, X } from "lucide-react";
+import { CharacterNotes } from "@/components/CharacterNotes";
 import { Chip } from "@/components/ui";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { withHanzi } from "@/components/Hanzi";
@@ -10,7 +11,7 @@ import { StrokePad } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
 import { buildMatches, lessonPassed, sentenceWordIds } from "@/lib/lesson-score";
 import { gradedItemIds, lessonRatings } from "@/lib/srs";
-import { allRadicals, contentTokens, getLearnable, getSentence, keepsCards, radicalFor } from "@/lib/content";
+import { allRadicals, contentTokens, getLearnable, getSentence, keepsCards } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { toneless } from "@/lib/pinyin";
@@ -457,7 +458,7 @@ function Card({
                   <button type="button" className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-secondary" onClick={onReveal}>{t("lesson.showPinyin")}</button>
                 )}
                 <p className="mt-3 text-lg">{row.gloss[locale]}</p>
-                <RadicalHint hanzi={row.hanzi} locale={locale} />
+                <CharacterNotes hanzi={row.hanzi} locale={locale} className="mt-4" />
                 {example ? (
                   <div className="mt-4 text-left">
                     <TokenLine tokens={example.tokens} />
@@ -607,16 +608,6 @@ function Card({
         ))}
       </div>
     </div>
-  );
-}
-
-function RadicalHint({ hanzi, locale }: { hanzi: string; locale: Locale }) {
-  const radical = [...hanzi].map((char) => radicalFor(char)).find(Boolean);
-  if (!radical) return null;
-  return (
-    <p className="mt-3 text-left text-base leading-6 text-muted">
-      <span className="font-[family-name:var(--font-hanzi)] text-[22px] text-ink">{radical.variant}</span> · {radical.gloss[locale]}. {radical.hint[locale]}
-    </p>
   );
 }
 

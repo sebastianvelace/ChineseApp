@@ -1,3 +1,4 @@
+import characterNotesJson from "@/content/character-notes.json";
 import charactersJson from "@/content/characters.json";
 import curriculumJson from "@/content/curriculum.json";
 import radicalsJson from "@/content/radicals.json";
@@ -117,6 +118,19 @@ export function findTalk(id: string): { unit: Unit; talk: Talk } | undefined {
 
 export function contentTokens(sentence: Sentence) {
   return sentence.tokens.filter((t) => t.kind !== "punct");
+}
+
+export type CharacterNote = { parts: string; note: Localized; radicalMeaningful: boolean };
+const characterNotes = (characterNotesJson as { characters: Record<string, CharacterNote> }).characters;
+
+/** How a character is built and why, when we have a reliable note for it. */
+export function characterNote(char: string): CharacterNote | undefined {
+  return characterNotes[char];
+}
+
+/** False when the dictionary radical does not hint at the meaning (是 under 日), so quizzes skip it. */
+export function radicalIsMeaningful(char: string): boolean {
+  return characterNotes[char]?.radicalMeaningful !== false;
 }
 
 export function radicalFor(char: string): Radical | undefined {

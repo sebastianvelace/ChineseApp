@@ -8,7 +8,8 @@ import { LoadingRows } from "@/components/LoadingRows";
 import { SpeechButton } from "@/components/SpeechButton";
 import { StrokeReplay } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
-import { exampleSentence, getLearnable, radicalFor } from "@/lib/content";
+import { characterNote, exampleSentence, getLearnable, radicalFor, radicalIsMeaningful } from "@/lib/content";
+import { CharacterNotes } from "@/components/CharacterNotes";
 import { useT } from "@/lib/i18n";
 import { sentenceWordIds } from "@/lib/lesson-score";
 import { useProgress } from "@/lib/progress";
@@ -27,8 +28,9 @@ export default function WordPage() {
   if (!ready || missing) return <LoadingRows />;
   const example = exampleSentence(item);
   const dictionary = item.senses[0]?.dictionaryExample;
+  // Characters without a written note fall back to their radical, only when it really hints at the meaning.
   const radicals = [...item.hanzi].flatMap((char) => {
-    const radical = radicalFor(char);
+    const radical = !characterNote(char) && radicalIsMeaningful(char) ? radicalFor(char) : undefined;
     return radical ? [radical] : [];
   }).filter((radical, index, list) => list.findIndex((row) => row.id === radical.id) === index);
   return (
@@ -42,6 +44,7 @@ export default function WordPage() {
       </div>
       {pinyinFor(item.id) ? <p className="mt-2 text-center text-lg text-muted">{item.pinyin}</p> : null}
       <p className="mt-3 text-center text-lg">{item.gloss[locale]}</p>
+      <CharacterNotes hanzi={item.hanzi} locale={locale} className="mx-auto mt-4 max-w-sm" />
       {radicals.length ? (
         <ul className="mx-auto mt-4 flex max-w-sm flex-col gap-2">
           {radicals.map((radical) => (
