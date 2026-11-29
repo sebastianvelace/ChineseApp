@@ -79,7 +79,7 @@ test("a support word uses a sentence from its own lesson", () => {
   assert.ok(card && card.type === "teach");
   assert.equal(card.exampleId?.startsWith("ev-u06-l3"), true);
   const sentence = getSentence(card.exampleId ?? "");
-  assert.equal(sentence?.tokens.some((token) => token.supportId === "w-吧-ba5"), true);
+  assert.equal(sentence?.tokens.some((token) => token.wordId === "w-吧-ba5"), true);
   assert.equal(items.find((item) => item.type === "teach")?.showGrammar, true);
 });
 
@@ -165,7 +165,8 @@ test("a support word's example is from its own lesson", () => {
 test("gloss-only support does not get practice cards", () => {
   assert.equal(keepsCards("w-你-ni3"), true);
   assert.equal(keepsCards("w-吧-ba5"), true);
-  assert.equal(keepsCards("w-们-men5"), false);
+  assert.equal(keepsCards("w-们-men5"), true);
+  assert.equal(keepsCards("sup-li3"), false);
 });
 
 test("sentence building uses 4 to 6 tiles when the lesson has such a sentence, plus distractors", () => {

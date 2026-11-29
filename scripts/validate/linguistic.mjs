@@ -85,7 +85,9 @@ export function sentencePinyin(tokens, forms) {
 
 export function linguisticProblems(model) {
   const problems = [];
-  const lexicon = { ...vocabulary(model.words), names: new Set(model.names) };
+  const names = new Set(model.names);
+  const lexicon = { ...vocabulary(model.words), names };
+  const legacySpellings = { ...vocabulary(model.words.filter((word) => word.legacyIds.length)), names };
   for (const word of model.words) {
     const numbered = word.syllables.map((syllable) => syllable.numbered).join("");
     const marked = word.syllables.map(({ numbered }) => renderSyllable(numbered)).join("");
@@ -98,13 +100,16 @@ export function linguisticProblems(model) {
     if (word.syllables.map(({ hanzi }) => hanzi).join("") !== word.hanzi) problems.push(`lexicon/words.json ${word.id} syllables do not reproduce ${word.hanzi}`);
   }
   for (const [file, contents] of Object.entries(model.files)) {
+    const spellingsInCourse = file.startsWith("levels/") && file.includes("-2025/")
+      ? lexicon
+      : legacySpellings;
     walk(contents, file, (row, path) => {
       if (!Array.isArray(row.tokens)) return;
       const hanzi = row.hanzi ?? row.zh;
       const where = `${path} ${row.id ?? hanzi}`;
       const spellings = row.tokens.map(({ text }) => text);
       if (spellings.join("") !== hanzi?.replace(/\s/g, "")) problems.push(`${where} tokens do not reproduce hanzi`);
-      const candidates = [segment(hanzi ?? "", lexicon), segment(hanzi ?? "", lexicon, true)];
+      const candidates = [segment(hanzi ?? "", spellingsInCourse), segment(hanzi ?? "", spellingsInCourse, true)];
       if (!candidates.some((candidate) => JSON.stringify(candidate) === JSON.stringify(spellings))) {
         problems.push(`${where} segmentation ${spellings.join("|")} differs from ${candidates.map((parts) => parts.join("|")).join(" or ")}`);
       }

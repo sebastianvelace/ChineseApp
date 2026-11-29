@@ -206,10 +206,10 @@
                     "wordId": "w-儿子-er2zi5"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "今年",
                     "pinyin": "jīnnián",
-                    "supportId": "w-今年-jin1nian2"
+                    "wordId": "w-今年-jin1nian2"
                   },
                   {
                     "kind": "word",
@@ -922,10 +922,10 @@
                     "wordId": "w-去-qu4"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "超市",
                     "pinyin": "chāoshì",
-                    "supportId": "w-超市-chao1shi4"
+                    "wordId": "w-超市-chao1shi4"
                   },
                   {
                     "kind": "word",
@@ -1118,10 +1118,10 @@
                     "wordId": "w-茶-cha2"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "吧",
                     "pinyin": "ba",
-                    "supportId": "w-吧-ba5"
+                    "wordId": "w-吧-ba5"
                   },
                   {
                     "kind": "punct",
@@ -2452,10 +2452,10 @@
                     "wordId": "w-个-ge4"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "汉字",
                     "pinyin": "Hànzì",
-                    "supportId": "w-汉字-han4zi4"
+                    "wordId": "w-汉字-han4zi4"
                   },
                   {
                     "kind": "word",
@@ -2638,10 +2638,10 @@
                 },
                 "tokens": [
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "这里",
                     "pinyin": "zhèlǐ",
-                    "supportId": "w-这里-zhe4li3"
+                    "wordId": "w-这里-zhe4li3"
                   },
                   {
                     "kind": "word",
@@ -2808,10 +2808,10 @@
                 },
                 "tokens": [
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "你们",
                     "pinyin": "nǐmen",
-                    "supportId": "w-你们-ni3men5"
+                    "wordId": "w-你们-ni3men5"
                   },
                   {
                     "kind": "word",
@@ -3149,10 +3149,10 @@
                     "wordId": "w-吃-chi1"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "吧",
                     "pinyin": "ba",
-                    "supportId": "w-吧-ba5"
+                    "wordId": "w-吧-ba5"
                   },
                   {
                     "kind": "punct",
@@ -3353,10 +3353,10 @@
                     "wordId": "w-想-xiang3"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "休息",
                     "pinyin": "xiūxi",
-                    "supportId": "w-休息-xiu1xi5"
+                    "wordId": "w-休息-xiu1xi5"
                   },
                   {
                     "kind": "word",
@@ -4770,10 +4770,10 @@
                     "wordId": "w-会-hui4"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "开车",
                     "pinyin": "kāichē",
-                    "supportId": "w-开车-kai1che1"
+                    "wordId": "w-开车-kai1che1"
                   },
                   {
                     "kind": "punct",
@@ -5266,10 +5266,10 @@
                     "wordId": "w-九-jiu3"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "日",
                     "pinyin": "rì",
-                    "supportId": "w-日-ri4"
+                    "wordId": "w-日-ri4"
                   },
                   {
                     "kind": "punct",
@@ -5656,10 +5656,10 @@
                     "wordId": "w-我-wo3"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "没",
                     "pinyin": "méi",
-                    "supportId": "w-没-mei2"
+                    "wordId": "w-没-mei2"
                   },
                   {
                     "kind": "word",
@@ -6360,10 +6360,10 @@
                 },
                 "tokens": [
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "今年",
                     "pinyin": "jīnnián",
-                    "supportId": "w-今年-jin1nian2"
+                    "wordId": "w-今年-jin1nian2"
                   },
                   {
                     "kind": "word",
@@ -7273,10 +7273,10 @@
                     "wordId": "w-星期-xing1qi1"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "日",
                     "pinyin": "rì",
-                    "supportId": "w-日-ri4"
+                    "wordId": "w-日-ri4"
                   },
                   {
                     "kind": "punct",
@@ -7763,10 +7763,10 @@
                     "wordId": "w-的-de5"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "车",
                     "pinyin": "chē",
-                    "supportId": "w-车-che1"
+                    "wordId": "w-车-che1"
                   },
                   {
                     "kind": "word",
@@ -7854,10 +7854,10 @@
                 },
                 "tokens": [
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "你们",
                     "pinyin": "nǐmen",
-                    "supportId": "w-你们-ni3men5"
+                    "wordId": "w-你们-ni3men5"
                   },
                   {
                     "kind": "word",
@@ -8366,10 +8366,10 @@
                     "wordId": "w-有-you3"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "两",
                     "pinyin": "liǎng",
-                    "supportId": "w-两-liang3"
+                    "wordId": "w-两-liang3"
                   },
                   {
                     "kind": "word",
@@ -8593,10 +8593,10 @@
                     "wordId": "w-衣服-yi1fu5"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "真",
                     "pinyin": "zhēn",
-                    "supportId": "w-真-zhen1"
+                    "wordId": "w-真-zhen1"
                   },
                   {
                     "kind": "word",
@@ -8825,10 +8825,10 @@
                     "wordId": "w-七-qi1"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "天",
                     "pinyin": "tiān",
-                    "supportId": "w-天-tian1"
+                    "wordId": "w-天-tian1"
                   },
                   {
                     "kind": "punct",
@@ -10872,10 +10872,10 @@
                     "wordId": "w-里-li3"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "还",
                     "pinyin": "hái",
-                    "supportId": "w-还-hai2"
+                    "wordId": "w-还-hai2"
                   },
                   {
                     "kind": "word",
@@ -11278,10 +11278,10 @@
                 },
                 "tokens": [
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "他们",
                     "pinyin": "tāmen",
-                    "supportId": "w-他们-ta1men5"
+                    "wordId": "w-他们-ta1men5"
                   },
                   {
                     "kind": "word",
@@ -11488,10 +11488,10 @@
                     "wordId": "w-医生-yi1sheng1"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "今年",
                     "pinyin": "jīnnián",
-                    "supportId": "w-今年-jin1nian2"
+                    "wordId": "w-今年-jin1nian2"
                   },
                   {
                     "kind": "digits",
@@ -11902,10 +11902,10 @@
                     "wordId": "w-天气-tian1qi4"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "非常",
                     "pinyin": "fēicháng",
-                    "supportId": "w-非常-fei1chang2"
+                    "wordId": "w-非常-fei1chang2"
                   },
                   {
                     "kind": "word",
@@ -12099,20 +12099,20 @@
                     "wordId": "w-同学-tong2xue2"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "们",
                     "pinyin": "men",
-                    "supportId": "w-们-men5"
+                    "wordId": "w-们-men5"
                   },
                   {
                     "kind": "punct",
                     "text": "，"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "你们",
                     "pinyin": "nǐmen",
-                    "supportId": "w-你们-ni3men5"
+                    "wordId": "w-你们-ni3men5"
                   },
                   {
                     "kind": "word",
@@ -12601,10 +12601,10 @@
                     "wordId": "w-喜欢-xi3huan5"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "学",
                     "pinyin": "xué",
-                    "supportId": "w-学-xue2"
+                    "wordId": "w-学-xue2"
                   },
                   {
                     "kind": "word",
@@ -13125,10 +13125,10 @@
                     "wordId": "w-你-ni3"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "也",
                     "pinyin": "yě",
-                    "supportId": "w-也-ye3"
+                    "wordId": "w-也-ye3"
                   },
                   {
                     "kind": "word",
@@ -14055,10 +14055,10 @@
                     "wordId": "w-七-qi1"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "天",
                     "pinyin": "tiān",
-                    "supportId": "w-天-tian1"
+                    "wordId": "w-天-tian1"
                   },
                   {
                     "kind": "punct",
@@ -16118,10 +16118,10 @@
                     "wordId": "w-中国-zhong1guo2"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "学",
                     "pinyin": "xué",
-                    "supportId": "w-学-xue2"
+                    "wordId": "w-学-xue2"
                   },
                   {
                     "kind": "word",
@@ -16653,10 +16653,10 @@
                     "wordId": "w-昨天-zuo2tian1"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "没",
                     "pinyin": "méi",
-                    "supportId": "w-没-mei2"
+                    "wordId": "w-没-mei2"
                   },
                   {
                     "kind": "word",
@@ -16788,10 +16788,10 @@
                     "wordId": "w-电视-dian4shi4"
                   },
                   {
-                    "kind": "support",
+                    "kind": "word",
                     "text": "前",
                     "pinyin": "qián",
-                    "supportId": "w-前-qian2"
+                    "wordId": "w-前-qian2"
                   },
                   {
                     "kind": "punct",
@@ -17071,7 +17071,7 @@
     },
     {
       "id": "w-们-men5",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "们",
       "pinyin": "men",
       "pinyinNumbered": "men5",
@@ -17087,11 +17087,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "(plural suffix for people)",
-        "es": "(sufijo plural para personas)"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-men5"
@@ -17102,11 +17098,22 @@
       },
       "trad": "們",
       "measureWords": [],
-      "pinyinSpoken": "men"
+      "pinyinSpoken": "men",
+      "senses": [
+        {
+          "id": "w-们-men5-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "(plural suffix for people)",
+            "es": "(sufijo plural para personas)"
+          }
+        }
+      ]
     },
     {
       "id": "w-他们-ta1men5",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "他们",
       "pinyin": "tāmen",
       "pinyinNumbered": "ta1men5",
@@ -17129,11 +17136,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "they; them",
-        "es": "ellos"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-ta1men5"
@@ -17145,11 +17148,22 @@
       },
       "trad": "他們",
       "measureWords": [],
-      "pinyinSpoken": "tāmen"
+      "pinyinSpoken": "tāmen",
+      "senses": [
+        {
+          "id": "w-他们-ta1men5-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "they; them",
+            "es": "ellos"
+          }
+        }
+      ]
     },
     {
       "id": "w-你们-ni3men5",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "你们",
       "pinyin": "nǐmen",
       "pinyinNumbered": "ni3men5",
@@ -17172,11 +17186,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "you (plural)",
-        "es": "ustedes"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-ni3men5"
@@ -17188,7 +17198,18 @@
       },
       "trad": "你們",
       "measureWords": [],
-      "pinyinSpoken": "nǐmen"
+      "pinyinSpoken": "nǐmen",
+      "senses": [
+        {
+          "id": "w-你们-ni3men5-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "you (plural)",
+            "es": "ustedes"
+          }
+        }
+      ]
     },
     {
       "id": "w-李-li3",
@@ -17295,7 +17316,7 @@
     },
     {
       "id": "w-车-che1",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "车",
       "pinyin": "chē",
       "pinyinNumbered": "che1",
@@ -17311,11 +17332,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "car; vehicle",
-        "es": "coche; vehículo"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-che1"
@@ -17329,11 +17346,22 @@
       "measureWords": [
         "辆"
       ],
-      "pinyinSpoken": "chē"
+      "pinyinSpoken": "chē",
+      "senses": [
+        {
+          "id": "w-车-che1-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "car; vehicle",
+            "es": "coche; vehículo"
+          }
+        }
+      ]
     },
     {
       "id": "w-开车-kai1che1",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "开车",
       "pinyin": "kāichē",
       "pinyinNumbered": "kai1che1",
@@ -17356,11 +17384,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "to drive (a car)",
-        "es": "conducir"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-kai1che1"
@@ -17372,11 +17396,22 @@
       },
       "trad": "開車",
       "measureWords": [],
-      "pinyinSpoken": "kāichē"
+      "pinyinSpoken": "kāichē",
+      "senses": [
+        {
+          "id": "w-开车-kai1che1-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "to drive (a car)",
+            "es": "conducir"
+          }
+        }
+      ]
     },
     {
       "id": "w-今年-jin1nian2",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "今年",
       "pinyin": "jīnnián",
       "pinyinNumbered": "jin1nian2",
@@ -17399,11 +17434,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "this year",
-        "es": "este año"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-jin1nian2"
@@ -17415,11 +17446,22 @@
       },
       "trad": "今年",
       "measureWords": [],
-      "pinyinSpoken": "jīnnián"
+      "pinyinSpoken": "jīnnián",
+      "senses": [
+        {
+          "id": "w-今年-jin1nian2-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "this year",
+            "es": "este año"
+          }
+        }
+      ]
     },
     {
       "id": "w-吧-ba5",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "吧",
       "pinyin": "ba",
       "pinyinNumbered": "ba5",
@@ -17435,10 +17477,6 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "(suggestion particle) let's …",
-        "es": "(partícula de sugerencia)"
-      },
       "srs": true,
       "audio": null,
       "legacyIds": [
@@ -17452,7 +17490,18 @@
       },
       "trad": "吧",
       "measureWords": [],
-      "pinyinSpoken": "ba"
+      "pinyinSpoken": "ba",
+      "senses": [
+        {
+          "id": "w-吧-ba5-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "(suggestion particle) let's …",
+            "es": "(partícula de sugerencia)"
+          }
+        }
+      ]
     },
     {
       "id": "w-火车站-huo3che1zhan4",
@@ -17504,7 +17553,7 @@
     },
     {
       "id": "w-日-ri4",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "日",
       "pinyin": "rì",
       "pinyinNumbered": "ri4",
@@ -17520,11 +17569,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "day (of the month); Sunday (in 星期日)",
-        "es": "día; domingo (en 星期日)"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-ri4"
@@ -17537,11 +17582,22 @@
       },
       "trad": "日",
       "measureWords": [],
-      "pinyinSpoken": "rì"
+      "pinyinSpoken": "rì",
+      "senses": [
+        {
+          "id": "w-日-ri4-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "day (of the month); Sunday (in 星期日)",
+            "es": "día; domingo (en 星期日)"
+          }
+        }
+      ]
     },
     {
       "id": "w-没-mei2",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "没",
       "pinyin": "méi",
       "pinyinNumbered": "mei2",
@@ -17557,10 +17613,6 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "not (for past actions)",
-        "es": "no (para acciones pasadas)"
-      },
       "srs": true,
       "audio": null,
       "legacyIds": [
@@ -17574,11 +17626,22 @@
       },
       "trad": "没",
       "measureWords": [],
-      "pinyinSpoken": "méi"
+      "pinyinSpoken": "méi",
+      "senses": [
+        {
+          "id": "w-没-mei2-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "not (for past actions)",
+            "es": "no (para acciones pasadas)"
+          }
+        }
+      ]
     },
     {
       "id": "w-天-tian1",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "天",
       "pinyin": "tiān",
       "pinyinNumbered": "tian1",
@@ -17594,11 +17657,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "day",
-        "es": "día"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-tian1"
@@ -17610,11 +17669,22 @@
       },
       "trad": "天",
       "measureWords": [],
-      "pinyinSpoken": "tiān"
+      "pinyinSpoken": "tiān",
+      "senses": [
+        {
+          "id": "w-天-tian1-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "day",
+            "es": "día"
+          }
+        }
+      ]
     },
     {
       "id": "w-学-xue2",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "学",
       "pinyin": "xué",
       "pinyinNumbered": "xue2",
@@ -17630,11 +17700,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "to learn",
-        "es": "aprender"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-xue2"
@@ -17646,7 +17712,18 @@
       },
       "trad": "學",
       "measureWords": [],
-      "pinyinSpoken": "xué"
+      "pinyinSpoken": "xué",
+      "senses": [
+        {
+          "id": "w-学-xue2-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "to learn",
+            "es": "aprender"
+          }
+        }
+      ]
     },
     {
       "id": "w-下面-xia4mian4",
@@ -17693,7 +17770,7 @@
     },
     {
       "id": "w-超市-chao1shi4",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "超市",
       "pinyin": "chāoshì",
       "pinyinNumbered": "chao1shi4",
@@ -17716,11 +17793,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "supermarket",
-        "es": "supermercado"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-chao1shi4"
@@ -17735,7 +17808,18 @@
       "measureWords": [
         "家"
       ],
-      "pinyinSpoken": "chāoshì"
+      "pinyinSpoken": "chāoshì",
+      "senses": [
+        {
+          "id": "w-超市-chao1shi4-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "supermarket",
+            "es": "supermercado"
+          }
+        }
+      ]
     },
     {
       "id": "w-杯-bei1",
@@ -17773,7 +17857,7 @@
     },
     {
       "id": "w-汉字-han4zi4",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "汉字",
       "pinyin": "Hànzì",
       "pinyinNumbered": "han4zi4",
@@ -17796,11 +17880,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "Chinese character",
-        "es": "carácter chino"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-han4zi4"
@@ -17814,11 +17894,22 @@
       "measureWords": [
         "个"
       ],
-      "pinyinSpoken": "Hànzì"
+      "pinyinSpoken": "Hànzì",
+      "senses": [
+        {
+          "id": "w-汉字-han4zi4-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "Chinese character",
+            "es": "carácter chino"
+          }
+        }
+      ]
     },
     {
       "id": "w-休息-xiu1xi5",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "休息",
       "pinyin": "xiūxi",
       "pinyinNumbered": "xiu1xi5",
@@ -17841,11 +17932,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "to rest",
-        "es": "descansar"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-xiu1xi5"
@@ -17858,7 +17945,18 @@
       },
       "trad": "休息",
       "measureWords": [],
-      "pinyinSpoken": "xiūxi"
+      "pinyinSpoken": "xiūxi",
+      "senses": [
+        {
+          "id": "w-休息-xiu1xi5-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "to rest",
+            "es": "descansar"
+          }
+        }
+      ]
     },
     {
       "id": "w-就-jiu4",
@@ -17936,7 +18034,7 @@
     },
     {
       "id": "w-两-liang3",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "两",
       "pinyin": "liǎng",
       "pinyinNumbered": "liang3",
@@ -17952,10 +18050,6 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "two (before measure words)",
-        "es": "dos (antes de clasificadores)"
-      },
       "srs": true,
       "audio": null,
       "legacyIds": [
@@ -17969,11 +18063,22 @@
       },
       "trad": "兩",
       "measureWords": [],
-      "pinyinSpoken": "liǎng"
+      "pinyinSpoken": "liǎng",
+      "senses": [
+        {
+          "id": "w-两-liang3-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "two (before measure words)",
+            "es": "dos (antes de clasificadores)"
+          }
+        }
+      ]
     },
     {
       "id": "w-真-zhen1",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "真",
       "pinyin": "zhēn",
       "pinyinNumbered": "zhen1",
@@ -17989,11 +18094,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "really; truly",
-        "es": "realmente; muy"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-zhen1"
@@ -18006,11 +18107,22 @@
       },
       "trad": "真",
       "measureWords": [],
-      "pinyinSpoken": "zhēn"
+      "pinyinSpoken": "zhēn",
+      "senses": [
+        {
+          "id": "w-真-zhen1-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "really; truly",
+            "es": "realmente; muy"
+          }
+        }
+      ]
     },
     {
       "id": "w-还-hai2",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "还",
       "pinyin": "hái",
       "pinyinNumbered": "hai2",
@@ -18026,11 +18138,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "still; also",
-        "es": "todavía; aún"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-hai2"
@@ -18043,11 +18151,22 @@
       },
       "trad": "還",
       "measureWords": [],
-      "pinyinSpoken": "hái"
+      "pinyinSpoken": "hái",
+      "senses": [
+        {
+          "id": "w-还-hai2-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "still; also",
+            "es": "todavía; aún"
+          }
+        }
+      ]
     },
     {
       "id": "w-非常-fei1chang2",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "非常",
       "pinyin": "fēicháng",
       "pinyinNumbered": "fei1chang2",
@@ -18070,11 +18189,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "extremely; very",
-        "es": "muchísimo; muy"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-fei1chang2"
@@ -18087,7 +18202,18 @@
       },
       "trad": "非常",
       "measureWords": [],
-      "pinyinSpoken": "fēicháng"
+      "pinyinSpoken": "fēicháng",
+      "senses": [
+        {
+          "id": "w-非常-fei1chang2-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "extremely; very",
+            "es": "muchísimo; muy"
+          }
+        }
+      ]
     },
     {
       "id": "w-小猫-xiao3mao1",
@@ -18169,7 +18295,7 @@
     },
     {
       "id": "w-也-ye3",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "也",
       "pinyin": "yě",
       "pinyinNumbered": "ye3",
@@ -18185,10 +18311,6 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "also; too",
-        "es": "también"
-      },
       "srs": true,
       "audio": null,
       "legacyIds": [
@@ -18202,7 +18324,18 @@
       },
       "trad": "也",
       "measureWords": [],
-      "pinyinSpoken": "yě"
+      "pinyinSpoken": "yě",
+      "senses": [
+        {
+          "id": "w-也-ye3-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "also; too",
+            "es": "también"
+          }
+        }
+      ]
     },
     {
       "id": "w-只-zhi3",
@@ -18232,8 +18365,6 @@
         "sup-zhi3"
       ],
       "tags": {
-        "hsk2025Level": 1,
-        "hsk2025Index": 287,
         "hsk20Level": 3,
         "gf2021Level": 2
       },
@@ -18284,7 +18415,7 @@
     },
     {
       "id": "w-前-qian2",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "前",
       "pinyin": "qián",
       "pinyinNumbered": "qian2",
@@ -18300,11 +18431,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "front; before",
-        "es": "delante; antes"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-qian2"
@@ -18316,7 +18443,18 @@
       },
       "trad": "前",
       "measureWords": [],
-      "pinyinSpoken": "qián"
+      "pinyinSpoken": "qián",
+      "senses": [
+        {
+          "id": "w-前-qian2-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "front; before",
+            "es": "delante; antes"
+          }
+        }
+      ]
     },
     {
       "id": "w-点儿-dian3r",
@@ -18352,7 +18490,7 @@
     },
     {
       "id": "w-这里-zhe4li3",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "这里",
       "pinyin": "zhèlǐ",
       "pinyinNumbered": "zhe4li3",
@@ -18375,11 +18513,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "here",
-        "es": "aquí"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-zhe4li3"
@@ -18391,11 +18525,22 @@
       },
       "trad": "這裏",
       "measureWords": [],
-      "pinyinSpoken": "zhèlǐ"
+      "pinyinSpoken": "zhèlǐ",
+      "senses": [
+        {
+          "id": "w-这里-zhe4li3-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "here",
+            "es": "aquí"
+          }
+        }
+      ]
     },
     {
       "id": "w-雨-yu3",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "雨",
       "pinyin": "yǔ",
       "pinyinNumbered": "yu3",
@@ -18411,11 +18556,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "rain",
-        "es": "lluvia"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-yu3"
@@ -18430,7 +18571,18 @@
         "阵",
         "场"
       ],
-      "pinyinSpoken": "yǔ"
+      "pinyinSpoken": "yǔ",
+      "senses": [
+        {
+          "id": "w-雨-yu3-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "rain",
+            "es": "lluvia"
+          }
+        }
+      ]
     },
     {
       "id": "w-王兰-wang2lan2",
@@ -18473,7 +18625,7 @@
     },
     {
       "id": "w-好吃-hao3chi1",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "好吃",
       "pinyin": "hǎochī",
       "pinyinNumbered": "hao3chi1",
@@ -18496,10 +18648,6 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "delicious; tasty",
-        "es": "rico; sabroso"
-      },
       "srs": true,
       "audio": null,
       "legacyIds": [
@@ -18513,11 +18661,22 @@
       },
       "trad": "好吃",
       "measureWords": [],
-      "pinyinSpoken": "hǎochī"
+      "pinyinSpoken": "hǎochī",
+      "senses": [
+        {
+          "id": "w-好吃-hao3chi1-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "delicious; tasty",
+            "es": "rico; sabroso"
+          }
+        }
+      ]
     },
     {
       "id": "w-见-jian4",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "见",
       "pinyin": "jiàn",
       "pinyinNumbered": "jian4",
@@ -18533,11 +18692,7 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "to see; to meet (明天见 = see you tomorrow)",
-        "es": "ver; encontrarse (明天见 = hasta mañana)"
-      },
-      "srs": false,
+      "srs": true,
       "audio": null,
       "legacyIds": [
         "sup-jian4"
@@ -18549,11 +18704,22 @@
       },
       "trad": "見",
       "measureWords": [],
-      "pinyinSpoken": "jiàn"
+      "pinyinSpoken": "jiàn",
+      "senses": [
+        {
+          "id": "w-见-jian4-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "to see; to meet (明天见 = see you tomorrow)",
+            "es": "ver; encontrarse (明天见 = hasta mañana)"
+          }
+        }
+      ]
     },
     {
       "id": "w-国-guo2",
-      "kind": "support",
+      "kind": "hsk",
       "hanzi": "国",
       "pinyin": "guó",
       "pinyinNumbered": "guo2",
@@ -18569,10 +18735,6 @@
       "pos": [
         "support"
       ],
-      "gloss": {
-        "en": "country",
-        "es": "país"
-      },
       "srs": true,
       "audio": null,
       "legacyIds": [
@@ -18587,7 +18749,6181 @@
       "measureWords": [
         "个"
       ],
-      "pinyinSpoken": "guó"
+      "pinyinSpoken": "guó",
+      "senses": [
+        {
+          "id": "w-国-guo2-s1",
+          "pos": "support",
+          "level": 1,
+          "gloss": {
+            "en": "country",
+            "es": "país"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w-百-bai3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "百",
+      "trad": "百",
+      "pinyin": "bǎi",
+      "pinyinNumbered": "bai3",
+      "pinyinSpoken": "bǎi",
+      "syllables": [
+        {
+          "hanzi": "百",
+          "pinyin": "bǎi",
+          "numbered": "bai3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "num"
+      ],
+      "senses": [
+        {
+          "id": "w-百-bai3-s1",
+          "pos": "num",
+          "level": 1,
+          "gloss": {
+            "es": "cien",
+            "en": "hundred"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 5,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-白天-bai2tian1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "白天",
+      "trad": "白天",
+      "pinyin": "báitiān",
+      "pinyinNumbered": "bai2tian1",
+      "pinyinSpoken": "báitiān",
+      "syllables": [
+        {
+          "hanzi": "白",
+          "pinyin": "bái",
+          "numbered": "bai2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "numbered": "tian1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-白天-bai2tian1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "día (horas de luz)",
+            "en": "daytime"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 6,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-半-ban4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "半",
+      "trad": "半",
+      "pinyin": "bàn",
+      "pinyinNumbered": "ban4",
+      "pinyinSpoken": "bàn",
+      "syllables": [
+        {
+          "hanzi": "半",
+          "pinyin": "bàn",
+          "numbered": "ban4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "num"
+      ],
+      "senses": [
+        {
+          "id": "w-半-ban4-s1",
+          "pos": "num",
+          "level": 1,
+          "gloss": {
+            "es": "medio; mitad",
+            "en": "half"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 7,
+        "hsk20Level": 3,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-包子-bao1zi5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "包子",
+      "trad": "包子",
+      "pinyin": "bāozi",
+      "pinyinNumbered": "bao1zi5",
+      "pinyinSpoken": "bāozi",
+      "syllables": [
+        {
+          "hanzi": "包",
+          "pinyin": "bāo",
+          "numbered": "bao1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "子",
+          "pinyin": "zi",
+          "numbered": "zi5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-包子-bao1zi5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "panecillo chino relleno al vapor",
+            "en": "steamed stuffed bun"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 8,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-边-bian1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "边",
+      "trad": "邊",
+      "pinyin": "biān",
+      "pinyinNumbered": "bian1",
+      "pinyinSpoken": "biān",
+      "syllables": [
+        {
+          "hanzi": "边",
+          "pinyin": "biān",
+          "numbered": "bian1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-边-bian1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "lado; borde",
+            "en": "side; edge"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 11,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-病-bing4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "病",
+      "trad": "病",
+      "pinyin": "bìng",
+      "pinyinNumbered": "bing4",
+      "pinyinSpoken": "bìng",
+      "syllables": [
+        {
+          "hanzi": "病",
+          "pinyin": "bìng",
+          "numbered": "bing4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-病-bing4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "enfermedad",
+            "en": "illness"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 12,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-不要-bu4yao4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "不要",
+      "trad": "不要",
+      "pinyin": "bùyào",
+      "pinyinNumbered": "bu4yao4",
+      "pinyinSpoken": "búyào",
+      "syllables": [
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "numbered": "bu4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào",
+          "numbered": "yao4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adv"
+      ],
+      "senses": [
+        {
+          "id": "w-不要-bu4yao4-s1",
+          "pos": "adv",
+          "level": 1,
+          "gloss": {
+            "es": "no hagas…; no querer",
+            "en": "do not; not want"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 15,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-唱-chang4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "唱",
+      "trad": "唱",
+      "pinyin": "chàng",
+      "pinyinNumbered": "chang4",
+      "pinyinSpoken": "chàng",
+      "syllables": [
+        {
+          "hanzi": "唱",
+          "pinyin": "chàng",
+          "numbered": "chang4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-唱-chang4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "cantar",
+            "en": "to sing"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 18,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-穿-chuan1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "穿",
+      "trad": "穿",
+      "pinyin": "chuān",
+      "pinyinNumbered": "chuan1",
+      "pinyinSpoken": "chuān",
+      "syllables": [
+        {
+          "hanzi": "穿",
+          "pinyin": "chuān",
+          "numbered": "chuan1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-穿-chuan1-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "ponerse; llevar puesto",
+            "en": "to put on; to wear"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 22,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-大家-da4jia1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "大家",
+      "trad": "大家",
+      "pinyin": "dàjiā",
+      "pinyinNumbered": "da4jia1",
+      "pinyinSpoken": "dàjiā",
+      "syllables": [
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "numbered": "da4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "numbered": "jia1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-大家-da4jia1-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "todos",
+            "en": "everyone"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 26,
+        "hsk20Level": 2,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-到-dao4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "到",
+      "trad": "到",
+      "pinyin": "dào",
+      "pinyinNumbered": "dao4",
+      "pinyinSpoken": "dào",
+      "syllables": [
+        {
+          "hanzi": "到",
+          "pinyin": "dào",
+          "numbered": "dao4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-到-dao4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "llegar a",
+            "en": "to arrive at"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 27,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-大学-da4xue2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "大学",
+      "trad": "大學",
+      "pinyin": "dàxué",
+      "pinyinNumbered": "da4xue2",
+      "pinyinSpoken": "dàxué",
+      "syllables": [
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "numbered": "da4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "numbered": "xue2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-大学-da4xue2-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "universidad",
+            "en": "university"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 28,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-大学生-da4xue2sheng1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "大学生",
+      "trad": "大學生",
+      "pinyin": "dàxuéshēng",
+      "pinyinNumbered": "da4xue2sheng1",
+      "pinyinSpoken": "dàxuéshēng",
+      "syllables": [
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "numbered": "da4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "numbered": "xue2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "生",
+          "pinyin": "shēng",
+          "numbered": "sheng1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-大学生-da4xue2sheng1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "estudiante universitario",
+            "en": "university student"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 29,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-第-di4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "第",
+      "trad": "第",
+      "pinyin": "dì",
+      "pinyinNumbered": "di4",
+      "pinyinSpoken": "dì",
+      "syllables": [
+        {
+          "hanzi": "第",
+          "pinyin": "dì",
+          "numbered": "di4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "prefix"
+      ],
+      "senses": [
+        {
+          "id": "w-第-di4-s1",
+          "pos": "prefix",
+          "level": 1,
+          "gloss": {
+            "es": "prefijo de los ordinales",
+            "en": "ordinal prefix"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 31
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-店-dian4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "店",
+      "trad": "店",
+      "pinyin": "diàn",
+      "pinyinNumbered": "dian4",
+      "pinyinSpoken": "diàn",
+      "syllables": [
+        {
+          "hanzi": "店",
+          "pinyin": "diàn",
+          "numbered": "dian4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-店-dian4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "tienda; local",
+            "en": "shop"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 32,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-电话-dian4hua4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "电话",
+      "trad": "電話",
+      "pinyin": "diànhuà",
+      "pinyinNumbered": "dian4hua4",
+      "pinyinSpoken": "diànhuà",
+      "syllables": [
+        {
+          "hanzi": "电",
+          "pinyin": "diàn",
+          "numbered": "dian4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "话",
+          "pinyin": "huà",
+          "numbered": "hua4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-电话-dian4hua4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "teléfono; llamada",
+            "en": "telephone; phone call"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 34,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-电影院-dian4ying3yuan4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "电影院",
+      "trad": "電影院",
+      "pinyin": "diànyǐngyuàn",
+      "pinyinNumbered": "dian4ying3yuan4",
+      "pinyinSpoken": "diànyǐngyuàn",
+      "syllables": [
+        {
+          "hanzi": "电",
+          "pinyin": "diàn",
+          "numbered": "dian4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "影",
+          "pinyin": "yǐng",
+          "numbered": "ying3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "院",
+          "pinyin": "yuàn",
+          "numbered": "yuan4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-电影院-dian4ying3yuan4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "cine",
+            "en": "movie theater"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 38,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-弟弟-di4di5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "弟弟",
+      "trad": "弟弟",
+      "pinyin": "dìdi",
+      "pinyinNumbered": "di4di5",
+      "pinyinSpoken": "dìdi",
+      "syllables": [
+        {
+          "hanzi": "弟",
+          "pinyin": "dì",
+          "numbered": "di4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "弟",
+          "pinyin": "di",
+          "numbered": "di5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-弟弟-di4di5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "hermano menor",
+            "en": "younger brother"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 39,
+        "hsk20Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-对-dui4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "对",
+      "trad": "對",
+      "pinyin": "duì",
+      "pinyinNumbered": "dui4",
+      "pinyinSpoken": "duì",
+      "syllables": [
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "numbered": "dui4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "prep"
+      ],
+      "senses": [
+        {
+          "id": "w-对-dui4-s1",
+          "pos": "prep",
+          "level": 1,
+          "gloss": {
+            "es": "hacia; con respecto a",
+            "en": "toward; regarding"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 43,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-读书-du2shu1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "读书",
+      "trad": "讀書",
+      "pinyin": "dúshū",
+      "pinyinNumbered": "du2shu1",
+      "pinyinSpoken": "dúshū",
+      "syllables": [
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "numbered": "du2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "numbered": "shu1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-读书-du2shu1-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "leer; estudiar",
+            "en": "to read; to study"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 47,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-饭-fan4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "饭",
+      "trad": "飯",
+      "pinyin": "fàn",
+      "pinyinNumbered": "fan4",
+      "pinyinSpoken": "fàn",
+      "syllables": [
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "numbered": "fan4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-饭-fan4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "comida; arroz cocido",
+            "en": "meal; cooked rice"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 50,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-房间-fang2jian1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "房间",
+      "trad": "房間",
+      "pinyin": "fángjiān",
+      "pinyinNumbered": "fang2jian1",
+      "pinyinSpoken": "fángjiān",
+      "syllables": [
+        {
+          "hanzi": "房",
+          "pinyin": "fáng",
+          "numbered": "fang2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "间",
+          "pinyin": "jiān",
+          "numbered": "jian1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-房间-fang2jian1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "habitación",
+            "en": "room"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 52,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-分-fen1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "分",
+      "trad": "分",
+      "pinyin": "fēn",
+      "pinyinNumbered": "fen1",
+      "pinyinSpoken": "fēn",
+      "syllables": [
+        {
+          "hanzi": "分",
+          "pinyin": "fēn",
+          "numbered": "fen1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "m"
+      ],
+      "senses": [
+        {
+          "id": "w-分-fen1-s1",
+          "pos": "m",
+          "level": 1,
+          "gloss": {
+            "es": "minuto; centésima de yuan",
+            "en": "minute; cent of a yuan"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 55,
+        "hsk20Level": 3,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-歌-ge1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "歌",
+      "trad": "歌",
+      "pinyin": "gē",
+      "pinyinNumbered": "ge1",
+      "pinyinSpoken": "gē",
+      "syllables": [
+        {
+          "hanzi": "歌",
+          "pinyin": "gē",
+          "numbered": "ge1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-歌-ge1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "canción",
+            "en": "song"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 59,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-哥哥-ge1ge5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "哥哥",
+      "trad": "哥哥",
+      "pinyin": "gēge",
+      "pinyinNumbered": "ge1ge5",
+      "pinyinSpoken": "gēge",
+      "syllables": [
+        {
+          "hanzi": "哥",
+          "pinyin": "gē",
+          "numbered": "ge1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "哥",
+          "pinyin": "ge",
+          "numbered": "ge5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-哥哥-ge1ge5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "hermano mayor",
+            "en": "older brother"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 60,
+        "hsk20Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-给-gei3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "给",
+      "trad": "給",
+      "pinyin": "gěi",
+      "pinyinNumbered": "gei3",
+      "pinyinSpoken": "gěi",
+      "syllables": [
+        {
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "numbered": "gei3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-给-gei3-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "dar",
+            "en": "to give"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 61,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-公司-gong1si1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "公司",
+      "trad": "公司",
+      "pinyin": "gōngsī",
+      "pinyinNumbered": "gong1si1",
+      "pinyinSpoken": "gōngsī",
+      "syllables": [
+        {
+          "hanzi": "公",
+          "pinyin": "gōng",
+          "numbered": "gong1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "司",
+          "pinyin": "sī",
+          "numbered": "si1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-公司-gong1si1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "empresa",
+            "en": "company"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 62,
+        "hsk20Level": 2,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-狗-gou3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "狗",
+      "trad": "狗",
+      "pinyin": "gǒu",
+      "pinyinNumbered": "gou3",
+      "pinyinSpoken": "gǒu",
+      "syllables": [
+        {
+          "hanzi": "狗",
+          "pinyin": "gǒu",
+          "numbered": "gou3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-狗-gou3-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "perro",
+            "en": "dog"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 64,
+        "hsk20Level": 1,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-贵-gui4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "贵",
+      "trad": "貴",
+      "pinyin": "guì",
+      "pinyinNumbered": "gui4",
+      "pinyinSpoken": "guì",
+      "syllables": [
+        {
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "numbered": "gui4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adj"
+      ],
+      "senses": [
+        {
+          "id": "w-贵-gui4-s1",
+          "pos": "adj",
+          "level": 1,
+          "gloss": {
+            "es": "caro",
+            "en": "expensive"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 65,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-孩子-hai2zi5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "孩子",
+      "trad": "孩子",
+      "pinyin": "háizi",
+      "pinyinNumbered": "hai2zi5",
+      "pinyinSpoken": "háizi",
+      "syllables": [
+        {
+          "hanzi": "孩",
+          "pinyin": "hái",
+          "numbered": "hai2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "子",
+          "pinyin": "zi",
+          "numbered": "zi5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-孩子-hai2zi5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "niño; hijo",
+            "en": "child"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 68,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-好看-hao3kan4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "好看",
+      "trad": "好看",
+      "pinyin": "hǎokàn",
+      "pinyinNumbered": "hao3kan4",
+      "pinyinSpoken": "hǎokàn",
+      "syllables": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "numbered": "hao3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "numbered": "kan4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adj"
+      ],
+      "senses": [
+        {
+          "id": "w-好看-hao3kan4-s1",
+          "pos": "adj",
+          "level": 1,
+          "gloss": {
+            "es": "bonito; agradable a la vista",
+            "en": "good-looking; nice to watch"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 74,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-好听-hao3ting1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "好听",
+      "trad": "好聽",
+      "pinyin": "hǎotīng",
+      "pinyinNumbered": "hao3ting1",
+      "pinyinSpoken": "hǎotīng",
+      "syllables": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "numbered": "hao3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "numbered": "ting1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adj"
+      ],
+      "senses": [
+        {
+          "id": "w-好听-hao3ting1-s1",
+          "pos": "adj",
+          "level": 1,
+          "gloss": {
+            "es": "agradable de oír",
+            "en": "pleasant to listen to"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 75,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-好玩儿-hao3wan2r",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "好玩儿",
+      "trad": "好玩兒",
+      "pinyin": "hǎowánr",
+      "pinyinNumbered": "hao3wan2r",
+      "pinyinSpoken": "hǎowánr",
+      "syllables": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "numbered": "hao3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "玩儿",
+          "pinyin": "wánr",
+          "numbered": "wan2r",
+          "tone": 2,
+          "erhua": true
+        }
+      ],
+      "pos": [
+        "adj"
+      ],
+      "senses": [
+        {
+          "id": "w-好玩儿-hao3wan2r-s1",
+          "pos": "adj",
+          "level": 1,
+          "gloss": {
+            "es": "divertido",
+            "en": "fun"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 76,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-后-hou4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "后",
+      "trad": "後",
+      "pinyin": "hòu",
+      "pinyinNumbered": "hou4",
+      "pinyinSpoken": "hòu",
+      "syllables": [
+        {
+          "hanzi": "后",
+          "pinyin": "hòu",
+          "numbered": "hou4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-后-hou4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "detrás; después",
+            "en": "behind; after"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 80,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-火车-huo3che1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "火车",
+      "trad": "火車",
+      "pinyin": "huǒchē",
+      "pinyinNumbered": "huo3che1",
+      "pinyinSpoken": "huǒchē",
+      "syllables": [
+        {
+          "hanzi": "火",
+          "pinyin": "huǒ",
+          "numbered": "huo3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "车",
+          "pinyin": "chē",
+          "numbered": "che1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-火车-huo3che1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "tren",
+            "en": "train"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 83,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-件-jian4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "件",
+      "trad": "件",
+      "pinyin": "jiàn",
+      "pinyinNumbered": "jian4",
+      "pinyinSpoken": "jiàn",
+      "syllables": [
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn",
+          "numbered": "jian4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "m"
+      ],
+      "senses": [
+        {
+          "id": "w-件-jian4-s1",
+          "pos": "m",
+          "level": 1,
+          "gloss": {
+            "es": "clasificador de prendas y asuntos",
+            "en": "classifier for garments and matters"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 87,
+        "hsk20Level": 2,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-饺子-jiao3zi5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "饺子",
+      "trad": "餃子",
+      "pinyin": "jiǎozi",
+      "pinyinNumbered": "jiao3zi5",
+      "pinyinSpoken": "jiǎozi",
+      "syllables": [
+        {
+          "hanzi": "饺",
+          "pinyin": "jiǎo",
+          "numbered": "jiao3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "子",
+          "pinyin": "zi",
+          "numbered": "zi5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-饺子-jiao3zi5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "empanadillas chinas",
+            "en": "Chinese dumplings"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 89,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-家人-jia1ren2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "家人",
+      "trad": "家人",
+      "pinyin": "jiārén",
+      "pinyinNumbered": "jia1ren2",
+      "pinyinSpoken": "jiārén",
+      "syllables": [
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "numbered": "jia1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "numbered": "ren2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-家人-jia1ren2-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "familiares",
+            "en": "family members"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 90,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-鸡蛋-ji1dan4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "鸡蛋",
+      "trad": "雞蛋",
+      "pinyin": "jīdàn",
+      "pinyinNumbered": "ji1dan4",
+      "pinyinSpoken": "jīdàn",
+      "syllables": [
+        {
+          "hanzi": "鸡",
+          "pinyin": "jī",
+          "numbered": "ji1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "蛋",
+          "pinyin": "dàn",
+          "numbered": "dan4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-鸡蛋-ji1dan4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "huevo de gallina",
+            "en": "chicken egg"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 91,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-姐姐-jie3jie5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "姐姐",
+      "trad": "姐姐",
+      "pinyin": "jiějie",
+      "pinyinNumbered": "jie3jie5",
+      "pinyinSpoken": "jiějie",
+      "syllables": [
+        {
+          "hanzi": "姐",
+          "pinyin": "jiě",
+          "numbered": "jie3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "姐",
+          "pinyin": "jie",
+          "numbered": "jie5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-姐姐-jie3jie5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "hermana mayor",
+            "en": "older sister"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 92,
+        "hsk20Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-觉得-jue2de5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "觉得",
+      "trad": "覺得",
+      "pinyin": "juéde",
+      "pinyinNumbered": "jue2de5",
+      "pinyinSpoken": "juéde",
+      "syllables": [
+        {
+          "hanzi": "觉",
+          "pinyin": "jué",
+          "numbered": "jue2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "得",
+          "pinyin": "de",
+          "numbered": "de5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-觉得-jue2de5-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "parecer; pensar que",
+            "en": "to feel; to think"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 96,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-看病-kan4bing4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "看病",
+      "trad": "看病",
+      "pinyin": "kànbìng",
+      "pinyinNumbered": "kan4bing4",
+      "pinyinSpoken": "kànbìng",
+      "syllables": [
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "numbered": "kan4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "病",
+          "pinyin": "bìng",
+          "numbered": "bing4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-看病-kan4bing4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "ir al médico; atender a un paciente",
+            "en": "to see a doctor; to see a patient"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 100,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-课-ke4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "课",
+      "trad": "課",
+      "pinyin": "kè",
+      "pinyinNumbered": "ke4",
+      "pinyinSpoken": "kè",
+      "syllables": [
+        {
+          "hanzi": "课",
+          "pinyin": "kè",
+          "numbered": "ke4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-课-ke4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "clase; lección",
+            "en": "class; lesson"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 102,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-可以-ke3yi3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "可以",
+      "trad": "可以",
+      "pinyin": "kěyǐ",
+      "pinyinNumbered": "ke3yi3",
+      "pinyinSpoken": "kěyǐ",
+      "syllables": [
+        {
+          "hanzi": "可",
+          "pinyin": "kě",
+          "numbered": "ke3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "以",
+          "pinyin": "yǐ",
+          "numbered": "yi3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-可以-ke3yi3-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "poder; tener permiso",
+            "en": "may; to be allowed to"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 103,
+        "hsk20Level": 2,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-口-kou3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "口",
+      "trad": "口",
+      "pinyin": "kǒu",
+      "pinyinNumbered": "kou3",
+      "pinyinSpoken": "kǒu",
+      "syllables": [
+        {
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "numbered": "kou3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "m"
+      ],
+      "senses": [
+        {
+          "id": "w-口-kou3-s1",
+          "pos": "m",
+          "level": 1,
+          "gloss": {
+            "es": "clasificador de miembros del hogar",
+            "en": "classifier for household members"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 104,
+        "hsk20Level": 3,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-卖-mai4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "卖",
+      "trad": "賣",
+      "pinyin": "mài",
+      "pinyinNumbered": "mai4",
+      "pinyinSpoken": "mài",
+      "syllables": [
+        {
+          "hanzi": "卖",
+          "pinyin": "mài",
+          "numbered": "mai4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-卖-mai4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "vender",
+            "en": "to sell"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 115,
+        "hsk20Level": 2,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-忙-mang2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "忙",
+      "trad": "忙",
+      "pinyin": "máng",
+      "pinyinNumbered": "mang2",
+      "pinyinSpoken": "máng",
+      "syllables": [
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "numbered": "mang2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adj"
+      ],
+      "senses": [
+        {
+          "id": "w-忙-mang2-s1",
+          "pos": "adj",
+          "level": 1,
+          "gloss": {
+            "es": "ocupado",
+            "en": "busy"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 118,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-猫-mao1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "猫",
+      "trad": "貓",
+      "pinyin": "māo",
+      "pinyinNumbered": "mao1",
+      "pinyinSpoken": "māo",
+      "syllables": [
+        {
+          "hanzi": "猫",
+          "pinyin": "māo",
+          "numbered": "mao1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-猫-mao1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "gato",
+            "en": "cat"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 119,
+        "hsk20Level": 1,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-妹妹-mei4mei5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "妹妹",
+      "trad": "妹妹",
+      "pinyin": "mèimei",
+      "pinyinNumbered": "mei4mei5",
+      "pinyinSpoken": "mèimei",
+      "syllables": [
+        {
+          "hanzi": "妹",
+          "pinyin": "mèi",
+          "numbered": "mei4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "妹",
+          "pinyin": "mei",
+          "numbered": "mei5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-妹妹-mei4mei5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "hermana menor",
+            "en": "younger sister"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 121,
+        "hsk20Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-没事-mei2shi4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "没事",
+      "trad": "沒事",
+      "pinyin": "méishì",
+      "pinyinNumbered": "mei2shi4",
+      "pinyinSpoken": "méishì",
+      "syllables": [
+        {
+          "hanzi": "没",
+          "pinyin": "méi",
+          "numbered": "mei2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "事",
+          "pinyin": "shì",
+          "numbered": "shi4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "senses": [
+        {
+          "id": "w-没事-mei2shi4-s1",
+          "pos": "phrase",
+          "level": 1,
+          "gloss": {
+            "es": "no pasa nada; estoy bien",
+            "en": "it's fine; I'm okay"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 122
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-面包-mian4bao1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "面包",
+      "trad": "麵包",
+      "pinyin": "miànbāo",
+      "pinyinNumbered": "mian4bao1",
+      "pinyinSpoken": "miànbāo",
+      "syllables": [
+        {
+          "hanzi": "面",
+          "pinyin": "miàn",
+          "numbered": "mian4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "包",
+          "pinyin": "bāo",
+          "numbered": "bao1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-面包-mian4bao1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "pan",
+            "en": "bread"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 125,
+        "hsk20Level": 3,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-面条儿-mian4tiao2r",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "面条儿",
+      "trad": "麵條兒",
+      "pinyin": "miàntiáor",
+      "pinyinNumbered": "mian4tiao2r",
+      "pinyinSpoken": "miàntiáor",
+      "syllables": [
+        {
+          "hanzi": "面",
+          "pinyin": "miàn",
+          "numbered": "mian4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "条儿",
+          "pinyin": "tiáor",
+          "numbered": "tiao2r",
+          "tone": 2,
+          "erhua": true
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-面条儿-mian4tiao2r-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "fideos",
+            "en": "noodles"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 126,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-明年-ming2nian2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "明年",
+      "trad": "明年",
+      "pinyin": "míngnián",
+      "pinyinNumbered": "ming2nian2",
+      "pinyinSpoken": "míngnián",
+      "syllables": [
+        {
+          "hanzi": "明",
+          "pinyin": "míng",
+          "numbered": "ming2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "年",
+          "pinyin": "nián",
+          "numbered": "nian2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-明年-ming2nian2-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "el próximo año",
+            "en": "next year"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 128,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-那边-na4bian5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "那边",
+      "trad": "那邊",
+      "pinyin": "nàbian",
+      "pinyinNumbered": "na4bian5",
+      "pinyinSpoken": "nàbian",
+      "syllables": [
+        {
+          "hanzi": "那",
+          "pinyin": "nà",
+          "numbered": "na4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "边",
+          "pinyin": "bian",
+          "numbered": "bian5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-那边-na4bian5-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "por allá; ese lado",
+            "en": "over there; that side"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 133,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-那个-na4ge5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "那个",
+      "trad": "那個",
+      "pinyin": "nàge",
+      "pinyinNumbered": "na4ge5",
+      "pinyinSpoken": "nàge",
+      "syllables": [
+        {
+          "hanzi": "那",
+          "pinyin": "nà",
+          "numbered": "na4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "ge",
+          "numbered": "ge5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-那个-na4ge5-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "ese; aquel",
+            "en": "that one"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 134
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-哪个-na3ge5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "哪个",
+      "trad": "哪個",
+      "pinyin": "nǎge",
+      "pinyinNumbered": "na3ge5",
+      "pinyinSpoken": "nǎge",
+      "syllables": [
+        {
+          "hanzi": "哪",
+          "pinyin": "nǎ",
+          "numbered": "na3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "ge",
+          "numbered": "ge5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-哪个-na3ge5-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "cuál; qué (de un conjunto)",
+            "en": "which one"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 135
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-那里-na4li3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "那里",
+      "trad": "那裡",
+      "pinyin": "nàlǐ",
+      "pinyinNumbered": "na4li3",
+      "pinyinSpoken": "nàlǐ",
+      "syllables": [
+        {
+          "hanzi": "那",
+          "pinyin": "nà",
+          "numbered": "na4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "里",
+          "pinyin": "lǐ",
+          "numbered": "li3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-那里-na4li3-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "allí",
+            "en": "there"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 136,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-哪里-na3li3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "哪里",
+      "trad": "哪裡",
+      "pinyin": "nǎlǐ",
+      "pinyinNumbered": "na3li3",
+      "pinyinSpoken": "nǎlǐ",
+      "syllables": [
+        {
+          "hanzi": "哪",
+          "pinyin": "nǎ",
+          "numbered": "na3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "里",
+          "pinyin": "lǐ",
+          "numbered": "li3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-哪里-na3li3-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "dónde",
+            "en": "where"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 137,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-男-nan2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "男",
+      "trad": "男",
+      "pinyin": "nán",
+      "pinyinNumbered": "nan2",
+      "pinyinSpoken": "nán",
+      "syllables": [
+        {
+          "hanzi": "男",
+          "pinyin": "nán",
+          "numbered": "nan2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adj"
+      ],
+      "senses": [
+        {
+          "id": "w-男-nan2-s1",
+          "pos": "adj",
+          "level": 1,
+          "gloss": {
+            "es": "masculino; hombre",
+            "en": "male"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 138,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-男朋友-nan2peng2you5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "男朋友",
+      "trad": "男朋友",
+      "pinyin": "nánpéngyou",
+      "pinyinNumbered": "nan2peng2you5",
+      "pinyinSpoken": "nánpéngyou",
+      "syllables": [
+        {
+          "hanzi": "男",
+          "pinyin": "nán",
+          "numbered": "nan2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "朋",
+          "pinyin": "péng",
+          "numbered": "peng2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "友",
+          "pinyin": "you",
+          "numbered": "you5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-男朋友-nan2peng2you5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "novio",
+            "en": "boyfriend"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 139,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-那儿-na4r",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "那儿",
+      "trad": "那兒",
+      "pinyin": "nàr",
+      "pinyinNumbered": "na4r",
+      "pinyinSpoken": "nàr",
+      "syllables": [
+        {
+          "hanzi": "那儿",
+          "pinyin": "nàr",
+          "numbered": "na4r",
+          "tone": 4,
+          "erhua": true
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-那儿-na4r-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "allí",
+            "en": "there"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 140,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-那些-na4xie1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "那些",
+      "trad": "那些",
+      "pinyin": "nàxiē",
+      "pinyinNumbered": "na4xie1",
+      "pinyinSpoken": "nàxiē",
+      "syllables": [
+        {
+          "hanzi": "那",
+          "pinyin": "nà",
+          "numbered": "na4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "numbered": "xie1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-那些-na4xie1-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "esos; aquellos",
+            "en": "those"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 142,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-哪些-na3xie1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "哪些",
+      "trad": "哪些",
+      "pinyin": "nǎxiē",
+      "pinyinNumbered": "na3xie1",
+      "pinyinSpoken": "nǎxiē",
+      "syllables": [
+        {
+          "hanzi": "哪",
+          "pinyin": "nǎ",
+          "numbered": "na3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "numbered": "xie1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-哪些-na3xie1-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "cuáles",
+            "en": "which ones"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 143,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-你好-ni3hao3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "你好",
+      "trad": "你好",
+      "pinyin": "nǐhǎo",
+      "pinyinNumbered": "ni3hao3",
+      "pinyinSpoken": "nǐhǎo",
+      "syllables": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "numbered": "ni3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "numbered": "hao3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "senses": [
+        {
+          "id": "w-你好-ni3hao3-s1",
+          "pos": "phrase",
+          "level": 1,
+          "gloss": {
+            "es": "hola",
+            "en": "hello"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 147
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-您-nin2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "您",
+      "trad": "您",
+      "pinyin": "nín",
+      "pinyinNumbered": "nin2",
+      "pinyinSpoken": "nín",
+      "syllables": [
+        {
+          "hanzi": "您",
+          "pinyin": "nín",
+          "numbered": "nin2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-您-nin2-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "usted (trato respetuoso)",
+            "en": "you (polite)"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 150,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-牛奶-niu2nai3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "牛奶",
+      "trad": "牛奶",
+      "pinyin": "niúnǎi",
+      "pinyinNumbered": "niu2nai3",
+      "pinyinSpoken": "niúnǎi",
+      "syllables": [
+        {
+          "hanzi": "牛",
+          "pinyin": "niú",
+          "numbered": "niu2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "奶",
+          "pinyin": "nǎi",
+          "numbered": "nai3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-牛奶-niu2nai3-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "leche de vaca",
+            "en": "milk"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 151,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-女-nv3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "女",
+      "trad": "女",
+      "pinyin": "nǚ",
+      "pinyinNumbered": "nv3",
+      "pinyinSpoken": "nǚ",
+      "syllables": [
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "numbered": "nv3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adj"
+      ],
+      "senses": [
+        {
+          "id": "w-女-nv3-s1",
+          "pos": "adj",
+          "level": 1,
+          "gloss": {
+            "es": "femenino; mujer",
+            "en": "female"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 152,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-女朋友-nv3peng2you5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "女朋友",
+      "trad": "女朋友",
+      "pinyin": "nǚpéngyou",
+      "pinyinNumbered": "nv3peng2you5",
+      "pinyinSpoken": "nǚpéngyou",
+      "syllables": [
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "numbered": "nv3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "朋",
+          "pinyin": "péng",
+          "numbered": "peng2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "友",
+          "pinyin": "you",
+          "numbered": "you5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-女朋友-nv3peng2you5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "novia",
+            "en": "girlfriend"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 154,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-女士-nv3shi4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "女士",
+      "trad": "女士",
+      "pinyin": "nǚshì",
+      "pinyinNumbered": "nv3shi4",
+      "pinyinSpoken": "nǚshì",
+      "syllables": [
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "numbered": "nv3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "士",
+          "pinyin": "shì",
+          "numbered": "shi4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-女士-nv3shi4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "señora",
+            "en": "madam; Ms."
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 155
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-便宜-pian2yi5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "便宜",
+      "trad": "便宜",
+      "pinyin": "piányi",
+      "pinyinNumbered": "pian2yi5",
+      "pinyinSpoken": "piányi",
+      "syllables": [
+        {
+          "hanzi": "便",
+          "pinyin": "pián",
+          "numbered": "pian2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "宜",
+          "pinyin": "yi",
+          "numbered": "yi5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adj"
+      ],
+      "senses": [
+        {
+          "id": "w-便宜-pian2yi5-s1",
+          "pos": "adj",
+          "level": 1,
+          "gloss": {
+            "es": "barato",
+            "en": "inexpensive"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 157,
+        "hsk20Level": 2,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-千-qian1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "千",
+      "trad": "千",
+      "pinyin": "qiān",
+      "pinyinNumbered": "qian1",
+      "pinyinSpoken": "qiān",
+      "syllables": [
+        {
+          "hanzi": "千",
+          "pinyin": "qiān",
+          "numbered": "qian1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "num"
+      ],
+      "senses": [
+        {
+          "id": "w-千-qian1-s1",
+          "pos": "num",
+          "level": 1,
+          "gloss": {
+            "es": "mil",
+            "en": "thousand"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 163,
+        "hsk20Level": 2,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-起床-qi3chuang2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "起床",
+      "trad": "起床",
+      "pinyin": "qǐchuáng",
+      "pinyinNumbered": "qi3chuang2",
+      "pinyinSpoken": "qǐchuáng",
+      "syllables": [
+        {
+          "hanzi": "起",
+          "pinyin": "qǐ",
+          "numbered": "qi3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "床",
+          "pinyin": "chuáng",
+          "numbered": "chuang2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-起床-qi3chuang2-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "levantarse de la cama",
+            "en": "to get out of bed"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 164,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-请问-qing3wen4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "请问",
+      "trad": "請問",
+      "pinyin": "qǐngwèn",
+      "pinyinNumbered": "qing3wen4",
+      "pinyinSpoken": "qǐngwèn",
+      "syllables": [
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "numbered": "qing3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "numbered": "wen4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "senses": [
+        {
+          "id": "w-请问-qing3wen4-s1",
+          "pos": "phrase",
+          "level": 1,
+          "gloss": {
+            "es": "disculpe; quisiera preguntar",
+            "en": "excuse me; may I ask"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 166,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-去年-qu4nian2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "去年",
+      "trad": "去年",
+      "pinyin": "qùnián",
+      "pinyinNumbered": "qu4nian2",
+      "pinyinSpoken": "qùnián",
+      "syllables": [
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "numbered": "qu4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "年",
+          "pinyin": "nián",
+          "numbered": "nian2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-去年-qu4nian2-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "el año pasado",
+            "en": "last year"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 168,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-上班-shang4ban1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "上班",
+      "trad": "上班",
+      "pinyin": "shàngbān",
+      "pinyinNumbered": "shang4ban1",
+      "pinyinSpoken": "shàngbān",
+      "syllables": [
+        {
+          "hanzi": "上",
+          "pinyin": "shàng",
+          "numbered": "shang4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "班",
+          "pinyin": "bān",
+          "numbered": "ban1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-上班-shang4ban1-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "ir a trabajar; estar trabajando",
+            "en": "to go to work; to be at work"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 175,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-上课-shang4ke4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "上课",
+      "trad": "上課",
+      "pinyin": "shàngkè",
+      "pinyinNumbered": "shang4ke4",
+      "pinyinSpoken": "shàngkè",
+      "syllables": [
+        {
+          "hanzi": "上",
+          "pinyin": "shàng",
+          "numbered": "shang4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "课",
+          "pinyin": "kè",
+          "numbered": "ke4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-上课-shang4ke4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "ir a clase; dar clase",
+            "en": "to attend class; to teach a class"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 177,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-上学-shang4xue2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "上学",
+      "trad": "上學",
+      "pinyin": "shàngxué",
+      "pinyinNumbered": "shang4xue2",
+      "pinyinSpoken": "shàngxué",
+      "syllables": [
+        {
+          "hanzi": "上",
+          "pinyin": "shàng",
+          "numbered": "shang4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "numbered": "xue2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-上学-shang4xue2-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "ir a la escuela; estar escolarizado",
+            "en": "to go to school"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 179,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-生病-sheng1bing4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "生病",
+      "trad": "生病",
+      "pinyin": "shēngbìng",
+      "pinyinNumbered": "sheng1bing4",
+      "pinyinSpoken": "shēngbìng",
+      "syllables": [
+        {
+          "hanzi": "生",
+          "pinyin": "shēng",
+          "numbered": "sheng1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "病",
+          "pinyin": "bìng",
+          "numbered": "bing4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-生病-sheng1bing4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "enfermarse",
+            "en": "to get sick"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 182,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-事-shi4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "事",
+      "trad": "事",
+      "pinyin": "shì",
+      "pinyinNumbered": "shi4",
+      "pinyinSpoken": "shì",
+      "syllables": [
+        {
+          "hanzi": "事",
+          "pinyin": "shì",
+          "numbered": "shi4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-事-shi4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "asunto; cosa que ocurre",
+            "en": "matter; event"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 185,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-时间-shi2jian1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "时间",
+      "trad": "時間",
+      "pinyin": "shíjiān",
+      "pinyinNumbered": "shi2jian1",
+      "pinyinSpoken": "shíjiān",
+      "syllables": [
+        {
+          "hanzi": "时",
+          "pinyin": "shí",
+          "numbered": "shi2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "间",
+          "pinyin": "jiān",
+          "numbered": "jian1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-时间-shi2jian1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "tiempo",
+            "en": "time"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 188,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-手机-shou3ji1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "手机",
+      "trad": "手機",
+      "pinyin": "shǒujī",
+      "pinyinNumbered": "shou3ji1",
+      "pinyinSpoken": "shǒujī",
+      "syllables": [
+        {
+          "hanzi": "手",
+          "pinyin": "shǒu",
+          "numbered": "shou3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "机",
+          "pinyin": "jī",
+          "numbered": "ji1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-手机-shou3ji1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "teléfono celular",
+            "en": "mobile phone"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 189,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-书店-shu1dian4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "书店",
+      "trad": "書店",
+      "pinyin": "shūdiàn",
+      "pinyinNumbered": "shu1dian4",
+      "pinyinSpoken": "shūdiàn",
+      "syllables": [
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "numbered": "shu1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "店",
+          "pinyin": "diàn",
+          "numbered": "dian4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-书店-shu1dian4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "librería",
+            "en": "bookstore"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 191,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-睡-shui4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "睡",
+      "trad": "睡",
+      "pinyin": "shuì",
+      "pinyinNumbered": "shui4",
+      "pinyinSpoken": "shuì",
+      "syllables": [
+        {
+          "hanzi": "睡",
+          "pinyin": "shuì",
+          "numbered": "shui4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-睡-shui4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "dormir",
+            "en": "to sleep"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 192,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-它-ta1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "它",
+      "trad": "它",
+      "pinyin": "tā",
+      "pinyinNumbered": "ta1",
+      "pinyinSpoken": "tā",
+      "syllables": [
+        {
+          "hanzi": "它",
+          "pinyin": "tā",
+          "numbered": "ta1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-它-ta1-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "él o ella (animal o cosa)",
+            "en": "it"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 201,
+        "hsk20Level": 2,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-它们-ta1men5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "它们",
+      "trad": "它們",
+      "pinyin": "tāmen",
+      "pinyinNumbered": "ta1men5",
+      "pinyinSpoken": "tāmen",
+      "syllables": [
+        {
+          "hanzi": "它",
+          "pinyin": "tā",
+          "numbered": "ta1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "们",
+          "pinyin": "men",
+          "numbered": "men5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-它们-ta1men5-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "ellos o ellas (animales o cosas)",
+            "en": "they (animals or things)"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 205,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-她们-ta1men5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "她们",
+      "trad": "她們",
+      "pinyin": "tāmen",
+      "pinyinNumbered": "ta1men5",
+      "pinyinSpoken": "tāmen",
+      "syllables": [
+        {
+          "hanzi": "她",
+          "pinyin": "tā",
+          "numbered": "ta1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "们",
+          "pinyin": "men",
+          "numbered": "men5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-她们-ta1men5-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "ellas",
+            "en": "they (female)"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 206,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-听见-ting1jian4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "听见",
+      "trad": "聽見",
+      "pinyin": "tīngjiàn",
+      "pinyinNumbered": "ting1jian4",
+      "pinyinSpoken": "tīngjiàn",
+      "syllables": [
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "numbered": "ting1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "见",
+          "pinyin": "jiàn",
+          "numbered": "jian4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-听见-ting1jian4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "oír; alcanzar a oír",
+            "en": "to hear"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 210,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-外-wai4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "外",
+      "trad": "外",
+      "pinyin": "wài",
+      "pinyinNumbered": "wai4",
+      "pinyinSpoken": "wài",
+      "syllables": [
+        {
+          "hanzi": "外",
+          "pinyin": "wài",
+          "numbered": "wai4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-外-wai4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "fuera; exterior",
+            "en": "outside"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 212,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-外边-wai4bian5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "外边",
+      "trad": "外邊",
+      "pinyin": "wàibian",
+      "pinyinNumbered": "wai4bian5",
+      "pinyinSpoken": "wàibian",
+      "syllables": [
+        {
+          "hanzi": "外",
+          "pinyin": "wài",
+          "numbered": "wai4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "边",
+          "pinyin": "bian",
+          "numbered": "bian5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-外边-wai4bian5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "afuera; la parte exterior",
+            "en": "outside; the exterior"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 213,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-玩-wan2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "玩",
+      "trad": "玩",
+      "pinyin": "wán",
+      "pinyinNumbered": "wan2",
+      "pinyinSpoken": "wán",
+      "syllables": [
+        {
+          "hanzi": "玩",
+          "pinyin": "wán",
+          "numbered": "wan2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-玩-wan2-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "jugar; divertirse",
+            "en": "to play; to have fun"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 214,
+        "hsk20Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-晚-wan3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "晚",
+      "trad": "晚",
+      "pinyin": "wǎn",
+      "pinyinNumbered": "wan3",
+      "pinyinSpoken": "wǎn",
+      "syllables": [
+        {
+          "hanzi": "晚",
+          "pinyin": "wǎn",
+          "numbered": "wan3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adj"
+      ],
+      "senses": [
+        {
+          "id": "w-晚-wan3-s1",
+          "pos": "adj",
+          "level": 1,
+          "gloss": {
+            "es": "tarde; tardío",
+            "en": "late"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 215,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-晚饭-wan3fan4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "晚饭",
+      "trad": "晚飯",
+      "pinyin": "wǎnfàn",
+      "pinyinNumbered": "wan3fan4",
+      "pinyinSpoken": "wǎnfàn",
+      "syllables": [
+        {
+          "hanzi": "晚",
+          "pinyin": "wǎn",
+          "numbered": "wan3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "numbered": "fan4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-晚饭-wan3fan4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "cena",
+            "en": "dinner"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 216,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-晚上-wan3shang5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "晚上",
+      "trad": "晚上",
+      "pinyin": "wǎnshang",
+      "pinyinNumbered": "wan3shang5",
+      "pinyinSpoken": "wǎnshang",
+      "syllables": [
+        {
+          "hanzi": "晚",
+          "pinyin": "wǎn",
+          "numbered": "wan3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "上",
+          "pinyin": "shang",
+          "numbered": "shang5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-晚上-wan3shang5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "noche; por la noche",
+            "en": "evening; at night"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 217,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-问-wen4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "问",
+      "trad": "問",
+      "pinyin": "wèn",
+      "pinyinNumbered": "wen4",
+      "pinyinSpoken": "wèn",
+      "syllables": [
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "numbered": "wen4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-问-wen4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "preguntar",
+            "en": "to ask"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 219,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-问题-wen4ti2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "问题",
+      "trad": "問題",
+      "pinyin": "wèntí",
+      "pinyinNumbered": "wen4ti2",
+      "pinyinSpoken": "wèntí",
+      "syllables": [
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "numbered": "wen4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "题",
+          "pinyin": "tí",
+          "numbered": "ti2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-问题-wen4ti2-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "pregunta; problema",
+            "en": "question; problem"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 220,
+        "hsk20Level": 2,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-午饭-wu3fan4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "午饭",
+      "trad": "午飯",
+      "pinyin": "wǔfàn",
+      "pinyinNumbered": "wu3fan4",
+      "pinyinSpoken": "wǔfàn",
+      "syllables": [
+        {
+          "hanzi": "午",
+          "pinyin": "wǔ",
+          "numbered": "wu3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "numbered": "fan4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-午饭-wu3fan4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "almuerzo",
+            "en": "lunch"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 224,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-下班-xia4ban1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "下班",
+      "trad": "下班",
+      "pinyin": "xiàbān",
+      "pinyinNumbered": "xia4ban1",
+      "pinyinSpoken": "xiàbān",
+      "syllables": [
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "numbered": "xia4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "班",
+          "pinyin": "bān",
+          "numbered": "ban1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-下班-xia4ban1-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "salir del trabajo",
+            "en": "to finish work for the day"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 227,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-下课-xia4ke4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "下课",
+      "trad": "下課",
+      "pinyin": "xiàkè",
+      "pinyinNumbered": "xia4ke4",
+      "pinyinSpoken": "xiàkè",
+      "syllables": [
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "numbered": "xia4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "课",
+          "pinyin": "kè",
+          "numbered": "ke4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-下课-xia4ke4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "terminar la clase",
+            "en": "to finish class"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 228,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-小朋友-xiao3peng2you5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "小朋友",
+      "trad": "小朋友",
+      "pinyin": "xiǎopéngyou",
+      "pinyinNumbered": "xiao3peng2you5",
+      "pinyinSpoken": "xiǎopéngyou",
+      "syllables": [
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "numbered": "xiao3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "朋",
+          "pinyin": "péng",
+          "numbered": "peng2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "友",
+          "pinyin": "you",
+          "numbered": "you5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-小朋友-xiao3peng2you5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "niño; pequeño (al dirigirse a él)",
+            "en": "child; kid"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 233,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-小时-xiao3shi2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "小时",
+      "trad": "小時",
+      "pinyin": "xiǎoshí",
+      "pinyinNumbered": "xiao3shi2",
+      "pinyinSpoken": "xiǎoshí",
+      "syllables": [
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "numbered": "xiao3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "时",
+          "pinyin": "shí",
+          "numbered": "shi2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-小时-xiao3shi2-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "hora (duración)",
+            "en": "hour (duration)"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 234,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-小学-xiao3xue2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "小学",
+      "trad": "小學",
+      "pinyin": "xiǎoxué",
+      "pinyinNumbered": "xiao3xue2",
+      "pinyinSpoken": "xiǎoxué",
+      "syllables": [
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "numbered": "xiao3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "numbered": "xue2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-小学-xiao3xue2-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "escuela primaria",
+            "en": "primary school"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 235,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-小学生-xiao3xue2sheng1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "小学生",
+      "trad": "小學生",
+      "pinyin": "xiǎoxuéshēng",
+      "pinyinNumbered": "xiao3xue2sheng1",
+      "pinyinSpoken": "xiǎoxuéshēng",
+      "syllables": [
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "numbered": "xiao3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "numbered": "xue2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "生",
+          "pinyin": "shēng",
+          "numbered": "sheng1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-小学生-xiao3xue2sheng1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "estudiante de primaria",
+            "en": "primary school student"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 236,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-新-xin1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "新",
+      "trad": "新",
+      "pinyin": "xīn",
+      "pinyinNumbered": "xin1",
+      "pinyinSpoken": "xīn",
+      "syllables": [
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "numbered": "xin1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adj"
+      ],
+      "senses": [
+        {
+          "id": "w-新-xin1-s1",
+          "pos": "adj",
+          "level": 1,
+          "gloss": {
+            "es": "nuevo",
+            "en": "new"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 242,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-星期日-xing1qi1ri4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "星期日",
+      "trad": "星期日",
+      "pinyin": "xīngqīrì",
+      "pinyinNumbered": "xing1qi1ri4",
+      "pinyinSpoken": "xīngqīrì",
+      "syllables": [
+        {
+          "hanzi": "星",
+          "pinyin": "xīng",
+          "numbered": "xing1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "期",
+          "pinyin": "qī",
+          "numbered": "qi1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "numbered": "ri4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-星期日-xing1qi1ri4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "domingo",
+            "en": "Sunday"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 244,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-星期天-xing1qi1tian1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "星期天",
+      "trad": "星期天",
+      "pinyin": "xīngqītiān",
+      "pinyinNumbered": "xing1qi1tian1",
+      "pinyinSpoken": "xīngqītiān",
+      "syllables": [
+        {
+          "hanzi": "星",
+          "pinyin": "xīng",
+          "numbered": "xing1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "期",
+          "pinyin": "qī",
+          "numbered": "qi1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "numbered": "tian1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-星期天-xing1qi1tian1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "domingo",
+            "en": "Sunday"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 245,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-雪-xue3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "雪",
+      "trad": "雪",
+      "pinyin": "xuě",
+      "pinyinNumbered": "xue3",
+      "pinyinSpoken": "xuě",
+      "syllables": [
+        {
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "numbered": "xue3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-雪-xue3-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "nieve",
+            "en": "snow"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 248,
+        "hsk20Level": 2,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-要-yao4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "要",
+      "trad": "要",
+      "pinyin": "yào",
+      "pinyinNumbered": "yao4",
+      "pinyinSpoken": "yào",
+      "syllables": [
+        {
+          "hanzi": "要",
+          "pinyin": "yào",
+          "numbered": "yao4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-要-yao4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "querer; ir a",
+            "en": "to want; to be going to"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 252,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-一半-yi1ban4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "一半",
+      "trad": "一半",
+      "pinyin": "yībàn",
+      "pinyinNumbered": "yi1ban4",
+      "pinyinSpoken": "yíbàn",
+      "syllables": [
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "numbered": "yi1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "半",
+          "pinyin": "bàn",
+          "numbered": "ban4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "num"
+      ],
+      "senses": [
+        {
+          "id": "w-一半-yi1ban4-s1",
+          "pos": "num",
+          "level": 1,
+          "gloss": {
+            "es": "la mitad",
+            "en": "one half"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 255,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-一下-yi1xia4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "一下",
+      "trad": "一下",
+      "pinyin": "yīxià",
+      "pinyinNumbered": "yi1xia4",
+      "pinyinSpoken": "yíxià",
+      "syllables": [
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "numbered": "yi1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "numbered": "xia4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "m"
+      ],
+      "senses": [
+        {
+          "id": "w-一下-yi1xia4-s1",
+          "pos": "m",
+          "level": 1,
+          "gloss": {
+            "es": "un momento; una vez (acción breve)",
+            "en": "briefly; once"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 259
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-一些-yi1xie1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "一些",
+      "trad": "一些",
+      "pinyin": "yīxiē",
+      "pinyinNumbered": "yi1xie1",
+      "pinyinSpoken": "yìxiē",
+      "syllables": [
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "numbered": "yi1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "numbered": "xie1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "num"
+      ],
+      "senses": [
+        {
+          "id": "w-一些-yi1xie1-s1",
+          "pos": "num",
+          "level": 1,
+          "gloss": {
+            "es": "unos; algunos",
+            "en": "some; a few"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 260,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-有的-you3de5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "有的",
+      "trad": "有的",
+      "pinyin": "yǒude",
+      "pinyinNumbered": "you3de5",
+      "pinyinSpoken": "yǒude",
+      "syllables": [
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "numbered": "you3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "numbered": "de5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-有的-you3de5-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "algunos; unos",
+            "en": "some (of them)"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 264,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-有些-you3xie1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "有些",
+      "trad": "有些",
+      "pinyin": "yǒuxiē",
+      "pinyinNumbered": "you3xie1",
+      "pinyinSpoken": "yǒuxiē",
+      "syllables": [
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "numbered": "you3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "numbered": "xie1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-有些-you3xie1-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "algunos; un poco",
+            "en": "some; somewhat"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 265
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-有点儿-you3dian3r",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "有点儿",
+      "trad": "有點兒",
+      "pinyin": "yǒudiǎnr",
+      "pinyinNumbered": "you3dian3r",
+      "pinyinSpoken": "yǒudiǎnr",
+      "syllables": [
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "numbered": "you3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "点儿",
+          "pinyin": "diǎnr",
+          "numbered": "dian3r",
+          "tone": 3,
+          "erhua": true
+        }
+      ],
+      "pos": [
+        "adv"
+      ],
+      "senses": [
+        {
+          "id": "w-有点儿-you3dian3r-s1",
+          "pos": "adv",
+          "level": 1,
+          "gloss": {
+            "es": "un poco (ante un adjetivo)",
+            "en": "a bit (before an adjective)"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 266
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-元-yuan2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "元",
+      "trad": "元",
+      "pinyin": "yuán",
+      "pinyinNumbered": "yuan2",
+      "pinyinSpoken": "yuán",
+      "syllables": [
+        {
+          "hanzi": "元",
+          "pinyin": "yuán",
+          "numbered": "yuan2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "m"
+      ],
+      "senses": [
+        {
+          "id": "w-元-yuan2-s1",
+          "pos": "m",
+          "level": 1,
+          "gloss": {
+            "es": "yuan (unidad monetaria)",
+            "en": "yuan (unit of currency)"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 268,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-再-zai4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "再",
+      "trad": "再",
+      "pinyin": "zài",
+      "pinyinNumbered": "zai4",
+      "pinyinSpoken": "zài",
+      "syllables": [
+        {
+          "hanzi": "再",
+          "pinyin": "zài",
+          "numbered": "zai4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adv"
+      ],
+      "senses": [
+        {
+          "id": "w-再-zai4-s1",
+          "pos": "adv",
+          "level": 1,
+          "gloss": {
+            "es": "otra vez; después",
+            "en": "again; later"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 270,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-早-zao3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "早",
+      "trad": "早",
+      "pinyin": "zǎo",
+      "pinyinNumbered": "zao3",
+      "pinyinSpoken": "zǎo",
+      "syllables": [
+        {
+          "hanzi": "早",
+          "pinyin": "zǎo",
+          "numbered": "zao3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adj"
+      ],
+      "senses": [
+        {
+          "id": "w-早-zao3-s1",
+          "pos": "adj",
+          "level": 1,
+          "gloss": {
+            "es": "temprano",
+            "en": "early"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 273,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-早饭-zao3fan4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "早饭",
+      "trad": "早飯",
+      "pinyin": "zǎofàn",
+      "pinyinNumbered": "zao3fan4",
+      "pinyinSpoken": "zǎofàn",
+      "syllables": [
+        {
+          "hanzi": "早",
+          "pinyin": "zǎo",
+          "numbered": "zao3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "numbered": "fan4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-早饭-zao3fan4-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "desayuno",
+            "en": "breakfast"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 274,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-早上-zao3shang5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "早上",
+      "trad": "早上",
+      "pinyin": "zǎoshang",
+      "pinyinNumbered": "zao3shang5",
+      "pinyinSpoken": "zǎoshang",
+      "syllables": [
+        {
+          "hanzi": "早",
+          "pinyin": "zǎo",
+          "numbered": "zao3",
+          "tone": 3,
+          "erhua": false
+        },
+        {
+          "hanzi": "上",
+          "pinyin": "shang",
+          "numbered": "shang5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-早上-zao3shang5-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "por la mañana temprano",
+            "en": "early morning"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 275,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-找-zhao3",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "找",
+      "trad": "找",
+      "pinyin": "zhǎo",
+      "pinyinNumbered": "zhao3",
+      "pinyinSpoken": "zhǎo",
+      "syllables": [
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "numbered": "zhao3",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-找-zhao3-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "buscar",
+            "en": "to look for"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 278,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-这边-zhe4bian1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "这边",
+      "trad": "這邊",
+      "pinyin": "zhèbiān",
+      "pinyinNumbered": "zhe4bian1",
+      "pinyinSpoken": "zhèbiān",
+      "syllables": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "numbered": "zhe4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "边",
+          "pinyin": "biān",
+          "numbered": "bian1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-这边-zhe4bian1-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "por aquí; este lado",
+            "en": "over here; this side"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 280,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-这个-zhe4ge5",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "这个",
+      "trad": "這個",
+      "pinyin": "zhège",
+      "pinyinNumbered": "zhe4ge5",
+      "pinyinSpoken": "zhège",
+      "syllables": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "numbered": "zhe4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "ge",
+          "numbered": "ge5",
+          "tone": 5,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-这个-zhe4ge5-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "este",
+            "en": "this one"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 281
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-正在-zheng4zai4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "正在",
+      "trad": "正在",
+      "pinyin": "zhèngzài",
+      "pinyinNumbered": "zheng4zai4",
+      "pinyinSpoken": "zhèngzài",
+      "syllables": [
+        {
+          "hanzi": "正",
+          "pinyin": "zhèng",
+          "numbered": "zheng4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "numbered": "zai4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "adv"
+      ],
+      "senses": [
+        {
+          "id": "w-正在-zheng4zai4-s1",
+          "pos": "adv",
+          "level": 1,
+          "gloss": {
+            "es": "estar haciendo algo ahora",
+            "en": "in the middle of doing something"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 284,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-这儿-zhe4r",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "这儿",
+      "trad": "這兒",
+      "pinyin": "zhèr",
+      "pinyinNumbered": "zhe4r",
+      "pinyinSpoken": "zhèr",
+      "syllables": [
+        {
+          "hanzi": "这儿",
+          "pinyin": "zhèr",
+          "numbered": "zhe4r",
+          "tone": 4,
+          "erhua": true
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-这儿-zhe4r-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "aquí",
+            "en": "here"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 285,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-这些-zhe4xie1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "这些",
+      "trad": "這些",
+      "pinyin": "zhèxiē",
+      "pinyinNumbered": "zhe4xie1",
+      "pinyinSpoken": "zhèxiē",
+      "syllables": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "numbered": "zhe4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "numbered": "xie1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "pron"
+      ],
+      "senses": [
+        {
+          "id": "w-这些-zhe4xie1-s1",
+          "pos": "pron",
+          "level": 1,
+          "gloss": {
+            "es": "estos",
+            "en": "these"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 286,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-知道-zhi1dao4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "知道",
+      "trad": "知道",
+      "pinyin": "zhīdào",
+      "pinyinNumbered": "zhi1dao4",
+      "pinyinSpoken": "zhīdào",
+      "syllables": [
+        {
+          "hanzi": "知",
+          "pinyin": "zhī",
+          "numbered": "zhi1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "道",
+          "pinyin": "dào",
+          "numbered": "dao4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-知道-zhi1dao4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "saber",
+            "en": "to know"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 288,
+        "hsk20Level": 2,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-中文-zhong1wen2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "中文",
+      "trad": "中文",
+      "pinyin": "zhōngwén",
+      "pinyinNumbered": "zhong1wen2",
+      "pinyinSpoken": "zhōngwén",
+      "syllables": [
+        {
+          "hanzi": "中",
+          "pinyin": "zhōng",
+          "numbered": "zhong1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "文",
+          "pinyin": "wén",
+          "numbered": "wen2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-中文-zhong1wen2-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "chino (lengua)",
+            "en": "Chinese (language)"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 290,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-中学-zhong1xue2",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "中学",
+      "trad": "中學",
+      "pinyin": "zhōngxué",
+      "pinyinNumbered": "zhong1xue2",
+      "pinyinSpoken": "zhōngxué",
+      "syllables": [
+        {
+          "hanzi": "中",
+          "pinyin": "zhōng",
+          "numbered": "zhong1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "numbered": "xue2",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-中学-zhong1xue2-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "escuela secundaria",
+            "en": "secondary school"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 292,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-中学生-zhong1xue2sheng1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "中学生",
+      "trad": "中學生",
+      "pinyin": "zhōngxuéshēng",
+      "pinyinNumbered": "zhong1xue2sheng1",
+      "pinyinSpoken": "zhōngxuéshēng",
+      "syllables": [
+        {
+          "hanzi": "中",
+          "pinyin": "zhōng",
+          "numbered": "zhong1",
+          "tone": 1,
+          "erhua": false
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "numbered": "xue2",
+          "tone": 2,
+          "erhua": false
+        },
+        {
+          "hanzi": "生",
+          "pinyin": "shēng",
+          "numbered": "sheng1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "n"
+      ],
+      "senses": [
+        {
+          "id": "w-中学生-zhong1xue2sheng1-s1",
+          "pos": "n",
+          "level": 1,
+          "gloss": {
+            "es": "estudiante de secundaria",
+            "en": "secondary school student"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 293,
+        "gf2021Level": 1
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-做饭-zuo4fan4",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "做饭",
+      "trad": "做飯",
+      "pinyin": "zuòfàn",
+      "pinyinNumbered": "zuo4fan4",
+      "pinyinSpoken": "zuòfàn",
+      "syllables": [
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "numbered": "zuo4",
+          "tone": 4,
+          "erhua": false
+        },
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "numbered": "fan4",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "v"
+      ],
+      "senses": [
+        {
+          "id": "w-做饭-zuo4fan4-s1",
+          "pos": "v",
+          "level": 1,
+          "gloss": {
+            "es": "cocinar; preparar la comida",
+            "en": "to cook a meal"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 299,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-只-zhi1",
+      "legacyIds": [],
+      "kind": "hsk",
+      "hanzi": "只",
+      "trad": "隻",
+      "pinyin": "zhī",
+      "pinyinNumbered": "zhi1",
+      "pinyinSpoken": "zhī",
+      "syllables": [
+        {
+          "hanzi": "只",
+          "pinyin": "zhī",
+          "numbered": "zhi1",
+          "tone": 1,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "m"
+      ],
+      "senses": [
+        {
+          "id": "w-只-zhi1-s1",
+          "pos": "m",
+          "level": 1,
+          "gloss": {
+            "es": "clasificador de animales y ciertos objetos",
+            "en": "classifier for animals and certain objects"
+          }
+        }
+      ],
+      "tags": {
+        "hsk2025Level": 1,
+        "hsk2025Index": 287,
+        "hsk20Level": 3,
+        "gf2021Level": 2
+      },
+      "measureWords": [],
+      "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
     }
   ]
 }

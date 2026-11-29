@@ -852,10 +852,10 @@
           "wordId": "w-我-wo3"
         },
         {
-          "kind": "support",
+          "kind": "word",
           "text": "学",
           "pinyin": "xué",
-          "supportId": "w-学-xue2"
+          "wordId": "w-学-xue2"
         },
         {
           "kind": "word",
@@ -2116,10 +2116,10 @@
       },
       "tokens": [
         {
-          "kind": "support",
+          "kind": "word",
           "text": "你们",
           "pinyin": "nǐmen",
-          "supportId": "w-你们-ni3men5"
+          "wordId": "w-你们-ni3men5"
         },
         {
           "kind": "word",
@@ -2242,10 +2242,10 @@
       },
       "tokens": [
         {
-          "kind": "support",
+          "kind": "word",
           "text": "两",
           "pinyin": "liǎng",
-          "supportId": "w-两-liang3"
+          "wordId": "w-两-liang3"
         },
         {
           "kind": "word",
@@ -3259,10 +3259,10 @@
           "wordId": "w-很-hen3"
         },
         {
-          "kind": "support",
+          "kind": "word",
           "text": "好吃",
           "pinyin": "hǎochī",
-          "supportId": "w-好吃-hao3chi1"
+          "wordId": "w-好吃-hao3chi1"
         },
         {
           "kind": "punct",
@@ -3593,10 +3593,10 @@
           "wordId": "w-明天-ming2tian1"
         },
         {
-          "kind": "support",
+          "kind": "word",
           "text": "见",
           "pinyin": "jiàn",
-          "supportId": "w-见-jian4"
+          "wordId": "w-见-jian4"
         },
         {
           "kind": "punct",
@@ -4863,10 +4863,10 @@
           "wordId": "w-苹果-ping2guo3"
         },
         {
-          "kind": "support",
+          "kind": "word",
           "text": "两",
           "pinyin": "liǎng",
-          "supportId": "w-两-liang3"
+          "wordId": "w-两-liang3"
         },
         {
           "kind": "word",
@@ -5787,10 +5787,10 @@
           "wordId": "w-哪-na3"
         },
         {
-          "kind": "support",
+          "kind": "word",
           "text": "国",
           "pinyin": "guó",
-          "supportId": "w-国-guo2"
+          "wordId": "w-国-guo2"
         },
         {
           "kind": "word",
@@ -6913,10 +6913,10 @@
           "wordId": "w-汉语-han4yu3"
         },
         {
-          "kind": "support",
+          "kind": "word",
           "text": "吧",
           "pinyin": "ba",
-          "supportId": "w-吧-ba5"
+          "wordId": "w-吧-ba5"
         },
         {
           "kind": "punct",
@@ -7328,10 +7328,10 @@
           "wordId": "w-会-hui4"
         },
         {
-          "kind": "support",
+          "kind": "word",
           "text": "开车",
           "pinyin": "kāichē",
-          "supportId": "w-开车-kai1che1"
+          "wordId": "w-开车-kai1che1"
         },
         {
           "kind": "punct",

@@ -126,15 +126,15 @@ test("gloss-only support is seen and does not get cards", () => {
     {
       ratio: 1,
       correct: 1,
-      itemIds: ["sup-ba", "sup-men5"],
+      itemIds: ["sup-ba", "sup-li3"],
       ratings: [
         { itemId: "sup-ba", rating: 3 },
-        { itemId: "sup-men5", rating: 1 },
+        { itemId: "sup-li3", rating: 1 },
       ],
     },
     on(1),
   );
-  assert.deepEqual(state.seen.map((row) => row.id), ["sup-ba", "sup-men5"]);
+  assert.deepEqual(state.seen.map((row) => row.id), ["sup-ba", "sup-li3"]);
   assert.deepEqual([...new Set(state.cards.map((card) => card.itemId))], ["sup-ba"]);
   assert.equal(state.reviews.every((row) => row.itemId === "sup-ba"), true);
 });
@@ -208,5 +208,5 @@ test("adding a word from the reader puts it in Practice once", () => {
   assert.deepEqual(added.seen.map((row) => row.id), ["hsk1-w072"]);
   assert.equal(added.cards.filter((card) => card.itemId === "hsk1-w072").length, 3);
   assert.equal(addWordToReview(added, "hsk1-w072", "read-hello", now), added);
-  assert.equal(addWordToReview(emptyProgress(), "sup-men5", "read-hello", now).seen.length, 0);
+  assert.equal(addWordToReview(emptyProgress(), "sup-li3", "read-hello", now).seen.length, 0);
 });

@@ -423,10 +423,10 @@
                   "pinyin": "wǒ"
                 },
                 {
-                  "kind": "support",
+                  "kind": "word",
                   "text": "也",
-                  "supportId": "w-也-ye3",
-                  "pinyin": "yě"
+                  "pinyin": "yě",
+                  "wordId": "w-也-ye3"
                 },
                 {
                   "kind": "word",
@@ -535,10 +535,10 @@
                 "text": "！"
               },
               {
-                "kind": "support",
+                "kind": "word",
                 "text": "你们",
-                "supportId": "w-你们-ni3men5",
-                "pinyin": "nǐmen"
+                "pinyin": "nǐmen",
+                "wordId": "w-你们-ni3men5"
               },
               {
                 "kind": "word",
@@ -576,10 +576,10 @@
               },
               "tokens": [
                 {
-                  "kind": "support",
+                  "kind": "word",
                   "text": "两",
-                  "supportId": "w-两-liang3",
-                  "pinyin": "liǎng"
+                  "pinyin": "liǎng",
+                  "wordId": "w-两-liang3"
                 },
                 {
                   "kind": "word",
@@ -678,10 +678,10 @@
             "en": "What would you like to drink?",
             "tokens": [
               {
-                "kind": "support",
+                "kind": "word",
                 "text": "你们",
-                "supportId": "w-你们-ni3men5",
-                "pinyin": "nǐmen"
+                "pinyin": "nǐmen",
+                "wordId": "w-你们-ni3men5"
               },
               {
                 "kind": "word",
@@ -1676,10 +1676,10 @@
                 "pinyin": "nǎ"
               },
               {
-                "kind": "support",
+                "kind": "word",
                 "text": "国",
-                "supportId": "w-国-guo2",
-                "pinyin": "guó"
+                "pinyin": "guó",
+                "wordId": "w-国-guo2"
               },
               {
                 "kind": "word",

@@ -95,3 +95,13 @@ test("a situation option reports its later teaching location when moved too earl
   const problems = knownWordViolations(model);
   assert.ok(problems.some((row) => row.where.includes("taxi") && row.where.includes("option") && row.text === "北京" && row.taughtIn === "hsk1-u11-l3"));
 });
+
+test("the HSK 1 lexicon covers all 300 checked syllabus rows and distinguishes 只 readings", async () => {
+  const { computeCoverage } = await import("./coverage.mjs");
+  const model = load();
+  const profile = computeCoverage(model, { practiced: () => false, hasStroke: () => true }).levels[0];
+  assert.equal(profile.present.size, 300);
+  const variants = model.words.filter(({ hanzi }) => hanzi === "只");
+  assert.equal(variants.find((word) => word.tags.hsk2025Level === 1)?.pinyin, "zhī");
+  assert.equal(variants.find((word) => word.legacyIds.includes("sup-zhi"))?.pinyin ?? variants.find((word) => word.pinyin === "zhǐ")?.pinyin, "zhǐ");
+});

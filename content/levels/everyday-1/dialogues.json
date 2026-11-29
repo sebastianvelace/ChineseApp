@@ -745,10 +745,10 @@
               "wordId": "w-有-you3"
             },
             {
-              "kind": "support",
+              "kind": "word",
               "text": "两",
               "pinyin": "liǎng",
-              "supportId": "w-两-liang3"
+              "wordId": "w-两-liang3"
             },
             {
               "kind": "word",
@@ -994,10 +994,10 @@
               "wordId": "w-很-hen3"
             },
             {
-              "kind": "support",
+              "kind": "word",
               "text": "好吃",
               "pinyin": "hǎochī",
-              "supportId": "w-好吃-hao3chi1"
+              "wordId": "w-好吃-hao3chi1"
             },
             {
               "kind": "punct",
@@ -1299,10 +1299,10 @@
               "wordId": "w-我-wo3"
             },
             {
-              "kind": "support",
+              "kind": "word",
               "text": "没",
               "pinyin": "méi",
-              "supportId": "w-没-mei2"
+              "wordId": "w-没-mei2"
             },
             {
               "kind": "word",
@@ -1454,10 +1454,10 @@
               "wordId": "w-买-mai3"
             },
             {
-              "kind": "support",
+              "kind": "word",
               "text": "两",
               "pinyin": "liǎng",
-              "supportId": "w-两-liang3"
+              "wordId": "w-两-liang3"
             },
             {
               "kind": "word",
@@ -1525,10 +1525,10 @@
               "wordId": "w-去-qu4"
             },
             {
-              "kind": "support",
+              "kind": "word",
               "text": "吧",
               "pinyin": "ba",
-              "supportId": "w-吧-ba5"
+              "wordId": "w-吧-ba5"
             },
             {
               "kind": "punct",
@@ -1566,10 +1566,10 @@
               "wordId": "w-我们-wo3men5"
             },
             {
-              "kind": "support",
+              "kind": "word",
               "text": "也",
               "pinyin": "yě",
-              "supportId": "w-也-ye3"
+              "wordId": "w-也-ye3"
             },
             {
               "kind": "word",
@@ -1641,10 +1641,10 @@
               "wordId": "w-去-qu4"
             },
             {
-              "kind": "support",
+              "kind": "word",
               "text": "吧",
               "pinyin": "ba",
-              "supportId": "w-吧-ba5"
+              "wordId": "w-吧-ba5"
             },
             {
               "kind": "punct",

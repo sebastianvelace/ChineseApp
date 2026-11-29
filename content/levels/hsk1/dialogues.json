@@ -563,10 +563,10 @@
               "wordId": "w-我-wo3"
             },
             {
-              "kind": "support",
+              "kind": "word",
               "text": "也",
               "pinyin": "yě",
-              "supportId": "w-也-ye3"
+              "wordId": "w-也-ye3"
             },
             {
               "kind": "word",
@@ -936,10 +936,10 @@
           },
           "tokens": [
             {
-              "kind": "support",
+              "kind": "word",
               "text": "你们",
               "pinyin": "nǐmen",
-              "supportId": "w-你们-ni3men5"
+              "wordId": "w-你们-ni3men5"
             },
             {
               "kind": "word",
@@ -2341,10 +2341,10 @@
               "wordId": "w-个-ge4"
             },
             {
-              "kind": "support",
+              "kind": "word",
               "text": "两",
               "pinyin": "liǎng",
-              "supportId": "w-两-liang3"
+              "wordId": "w-两-liang3"
             },
             {
               "kind": "word",
@@ -2962,10 +2962,10 @@
           },
           "tokens": [
             {
-              "kind": "support",
+              "kind": "word",
               "text": "你们",
               "pinyin": "nǐmen",
-              "supportId": "w-你们-ni3men5"
+              "wordId": "w-你们-ni3men5"
             },
             {
               "kind": "word",

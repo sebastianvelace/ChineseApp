@@ -41,6 +41,7 @@ export function knownWordViolations({
   const dialogueById = new Map(dialogues.map((row) => [row.id, row]));
   const exempt = new Set(names);
   const dict = { ...vocabulary(words), names: exempt };
+  const legacy = { ...vocabulary(words.filter((word) => word.legacyIds.length)), names: exempt };
   const out = [];
   const report = (where, id, text, track) => {
     const taughtIn = teaching.get(track)?.get(id);
@@ -56,7 +57,8 @@ export function knownWordViolations({
       if (!known.has(tokenId(token))) report(where, tokenId(token), token.text, track);
     }
     for (const answer of row.acceptedAnswers ?? []) {
-      const alternatives = [segment(answer, dict), segment(answer, dict, true)]
+      const entries = row.level?.endsWith("-2025") ? dict : legacy;
+      const alternatives = [segment(answer, entries), segment(answer, entries, true)]
         .map((parts) => parts.filter((part) => !/^[\p{P}\d]+$/u.test(part) && !exempt.has(part)));
       const missing = alternatives.map((parts) => parts.filter((part) => !dict.bySpelling.get(part)?.some(({ id }) => known.has(id))));
       const shortest = missing[0].length <= missing[1].length ? missing[0] : missing[1];

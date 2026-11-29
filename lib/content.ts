@@ -183,7 +183,7 @@ export function exampleSentence(item: Learnable): Sentence | undefined {
     if (taught) return taught;
   }
   const matches = sentences.filter((sentence) => sentence.tokens.some((token) => token.wordId === item.id || token.supportId === item.id));
-  const lessonId = wordById.get(item.id)?.kind === "support" ? teachingLocations(item.id).everyday : undefined;
+  const lessonId = wordById.get(item.id)?.legacyIds.some((id) => id.startsWith("sup-")) ? teachingLocations(item.id).everyday : undefined;
   if (lessonId) {
     const own = matches.find((sentence) => sentence.id.startsWith(`${lessonId}-`) || sentence.id === lessonId);
     if (own) return own;
