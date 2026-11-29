@@ -8,9 +8,16 @@ export function sentenceWordIds(tokens: readonly { wordId?: string; supportId?: 
   return ids;
 }
 
-/** Same characters in order. Two identical tiles can swap without failing. */
-export function buildMatches(placed: readonly string[], tokens: readonly { text: string }[]): boolean {
-  const placedText = placed.map((key) => tokens[Number(key)]?.text ?? "").join("");
+/**
+ * Same characters in order. Two identical tiles can swap without failing.
+ * Keys at or past tokens.length are distractor tiles from `extras`.
+ */
+export function buildMatches(placed: readonly string[], tokens: readonly { text: string }[], extras: readonly string[] = []): boolean {
+  const textOf = (key: string) => {
+    const index = Number(key);
+    return index < tokens.length ? tokens[index]?.text ?? "" : extras[index - tokens.length] ?? "";
+  };
+  const placedText = placed.map(textOf).join("");
   return placedText === tokens.map((token) => token.text).join("");
 }
 

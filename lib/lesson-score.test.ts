@@ -28,3 +28,9 @@ test("identical sentence tiles can swap and still match", () => {
   assert.equal(buildMatches(["2", "1", "0"], tokens), true);
   assert.equal(buildMatches(["1", "0", "2"], tokens), false);
 });
+
+test("a distractor tile in the answer fails the sentence", () => {
+  const tokens = [{ text: "我" }, { text: "是" }, { text: "学生" }];
+  assert.equal(buildMatches(["0", "1", "2"], tokens, ["老师"]), true);
+  assert.equal(buildMatches(["0", "1", "3"], tokens, ["老师"]), false);
+});

@@ -159,7 +159,7 @@ export function Player({
     if (item.type === "build") {
       const sentence = getSentence(item.sentenceId);
       const tokens = sentence ? contentTokens(sentence) : [];
-      const ok = buildMatches(placed, tokens);
+      const ok = buildMatches(placed, tokens, item.extras);
       finish(ok, sentence?.hanzi ?? "", sentence?.translation[locale] ?? "", sentenceWordIds(tokens).filter(keepsCards));
       return;
     }
@@ -495,12 +495,14 @@ function Card({
 
   const sentence = getSentence(item.sentenceId);
   const tokens = sentence ? contentTokens(sentence) : [];
-  const tiles = tokens.map((token, i) => ({ key: String(i), text: token.text }));
+  const tiles = [...tokens.map((token) => token.text), ...item.extras].map((text, i) => ({ key: String(i), text }));
   const byKey = new Map(tiles.map((tile) => [tile.key, tile]));
   const bank = item.order.map((i) => tiles[i]).filter((tile): tile is { key: string; text: string } => !!tile && !placed.includes(tile.key));
   return (
     <div>
-      <p className="text-lg">{sentence?.translation[locale]}</p>
+      <p className="text-base font-semibold">{t("prompt.build")}</p>
+      <p className="mt-1 text-lg">{sentence?.translation[locale]}</p>
+      {item.extras.length ? <p className="mt-1 text-sm text-muted">{t("prompt.buildExtras", { count: item.extras.length })}</p> : null}
       <div className="mt-4 flex min-h-16 flex-wrap gap-2 rounded-2xl bg-white p-3">
         {placed.map((key) => (
           <button type="button" key={key} className="tile" disabled={!!checked} onClick={() => onPlace(placed.filter((k) => k !== key))}>

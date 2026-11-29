@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { assembleLesson, pinyinChoices } from "./assemble";
-import { exampleSentence, findLesson, getLearnable, getSentence, keepsCards } from "./content";
+import { allUnits, exampleSentence, findLesson, getLearnable, getSentence, keepsCards } from "./content";
 
 function hanzi(id: string): string {
   return getLearnable(id)?.hanzi ?? id;
@@ -166,4 +166,24 @@ test("gloss-only support does not get practice cards", () => {
   assert.equal(keepsCards("hsk1-w072"), true);
   assert.equal(keepsCards("sup-ba"), true);
   assert.equal(keepsCards("sup-men5"), false);
+});
+
+test("sentence building uses 4 to 6 tiles when the lesson has such a sentence, plus distractors", () => {
+  for (const unit of allUnits()) {
+    for (const lesson of unit.lessons) {
+      const build = assembleLesson(lesson.id, [], "1.0.0").find((item) => item.type === "build");
+      if (!build || build.type !== "build") continue;
+      const sentence = getSentence(build.sentenceId);
+      assert.ok(sentence);
+      const texts = sentence.tokens.filter((token) => token.kind !== "punct").map((token) => token.text);
+      const hasFit = lesson.sentenceIds.some((id) => {
+        const n = (getSentence(id)?.tokens ?? []).filter((token) => token.kind !== "punct").length;
+        return n >= 4 && n <= 6;
+      });
+      if (hasFit && lesson.presentation !== "set") assert.ok(texts.length >= 4 && texts.length <= 6, `${lesson.id}: ${sentence.hanzi}`);
+      assert.ok(build.extras.length >= 2, lesson.id);
+      for (const extra of build.extras) assert.ok(!texts.includes(extra), `${lesson.id}: ${extra}`);
+      assert.equal(build.order.length, texts.length + build.extras.length);
+    }
+  }
 });

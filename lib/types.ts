@@ -113,7 +113,8 @@ export type TeachItem = { type: "teach"; itemId: string; showGrammar: boolean; e
 export type TeachSetItem = { type: "teach-set"; itemIds: string[]; showGrammar: boolean; exampleIds: Record<string, string> };
 export type MeaningItem = { type: "meaning"; itemId: string; options: string[] };
 export type PinyinItem = { type: "pinyin"; itemId: string; options: string[] };
-export type BuildItem = { type: "build"; sentenceId: string; order: number[] };
+/** order shuffles tile indexes; indexes past the sentence length are the `extras` distractors. */
+export type BuildItem = { type: "build"; sentenceId: string; order: number[]; extras: string[] };
 export type BlankItem = { type: "blank"; sentenceId: string; blankAt: number; options: string[] };
 export type LineItem = { type: "line"; sentenceId: string };
 export type ToneItem = { type: "tone"; itemId: string; tone: number };

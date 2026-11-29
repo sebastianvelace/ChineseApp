@@ -78,12 +78,48 @@ function setBuildSentence(sentenceIds: string[]) {
   return getSentence(sentenceIds[0] ?? "");
 }
 
-function buildItem(sentenceId: string, seed: string): ExerciseItem | null {
+/** Every lesson target in course order. */
+function courseWordIds(): string[] {
+  return allUnits().flatMap((unit) => unit.lessons.flatMap((lesson) => lesson.targetWordIds));
+}
+
+export const BUILD_MIN_TILES = 4;
+export const BUILD_MAX_TILES = 6;
+
+/** Two or three distractor tiles from known words that are not in the sentence, so the order is not obvious. */
+export function buildDistractors(sentenceTexts: string[], pool: string[], seed: string): string[] {
+  const count = sentenceTexts.length < BUILD_MIN_TILES ? 3 : 2;
+  const taken = new Set(sentenceTexts);
+  const usable = (ids: string[]) => [...new Set(ids.map((id) => getLearnable(id)?.hanzi ?? "").filter((text) => text && !taken.has(text)))];
+  const known = shuffle(usable(pool), `${seed}:extra`);
+  if (known.length >= count) return known.slice(0, count);
+  // Early lessons know too few words: top up with the next words of the course.
+  const upcoming = usable(courseWordIds()).filter((text) => !known.includes(text));
+  return [...known, ...shuffle(upcoming.slice(0, 12), `${seed}:upcoming`)].slice(0, count);
+}
+
+function buildItem(sentenceId: string, seed: string, pool: string[] = []): ExerciseItem | null {
   const sentence = getSentence(sentenceId);
   if (!sentence) return null;
-  const indexes = contentTokens(sentence).map((_, i) => i);
-  if (indexes.length === 0) return null;
-  return { type: "build", sentenceId, order: shuffle(indexes, seed) };
+  const texts = contentTokens(sentence).map((token) => token.text);
+  if (texts.length === 0) return null;
+  const extras = buildDistractors(texts, pool, seed);
+  const indexes = [...texts, ...extras].map((_, i) => i);
+  return { type: "build", sentenceId, order: shuffle(indexes, seed), extras };
+}
+
+/** Prefer a 4–6 tile sentence with a new word, then any 4–6 tile sentence, then the longest one. */
+export function pickBuildSentence(sentenceIds: string[], targets: string[], seen: ReadonlySet<string>) {
+  const rows = sentenceIds.flatMap((id) => {
+    const sentence = getSentence(id);
+    return sentence ? [{ sentence, tiles: contentTokens(sentence).length }] : [];
+  });
+  const fits = rows.filter((row) => row.tiles >= BUILD_MIN_TILES && row.tiles <= BUILD_MAX_TILES);
+  const unseen = targets.filter((id) => !seen.has(id));
+  const withNew = fits.find((row) => contentTokens(row.sentence).some((token) => unseen.includes(token.wordId ?? token.supportId ?? "")));
+  if (withNew) return withNew.sentence;
+  if (fits[0]) return fits[0].sentence;
+  return [...rows].sort((a, b) => b.tiles - a.tiles)[0]?.sentence;
 }
 
 function blankItem(sentenceId: string, sentenceIds: string[], targetWordIds: string[], seed: string): ExerciseItem | null {
@@ -108,17 +144,6 @@ function blankItem(sentenceId: string, sentenceIds: string[], targetWordIds: str
     if (options.length === 4) break;
   }
   return { type: "blank", sentenceId, blankAt, options: shuffle(options.slice(0, 4), seed) };
-}
-
-function firstUnseenSentence(sentenceIds: string[], targets: string[], seen: ReadonlySet<string>) {
-  const unseen = targets.find((id) => !seen.has(id));
-  if (unseen) {
-    for (const id of sentenceIds) {
-      const sentence = getSentence(id);
-      if (sentence && contentTokens(sentence).some((token) => (token.wordId ?? token.supportId) === unseen)) return sentence;
-    }
-  }
-  return getSentence(sentenceIds[0] ?? "");
 }
 
 function nextSentence(sentenceIds: string[], currentId: string) {
@@ -149,7 +174,7 @@ export function assembleLesson(lessonId: string, seenWordIds: readonly string[] 
     });
     const buildSentence = setBuildSentence(lesson.sentenceIds);
     if (buildSentence) {
-      const built = buildItem(buildSentence.id, `${lesson.id}:build:${buildSentence.id}`);
+      const built = buildItem(buildSentence.id, `${lesson.id}:build:${buildSentence.id}`, pool);
       if (built) items.push(built);
     }
     items.push(...toneItems(targets, true));
@@ -169,10 +194,10 @@ export function assembleLesson(lessonId: string, seenWordIds: readonly string[] 
   }
 
   items.push(...toneItems(targets, false));
-  const buildSentence = firstUnseenSentence(lesson.sentenceIds, targets, seen);
+  const buildSentence = pickBuildSentence(lesson.sentenceIds, targets, seen);
   const blankSentence = buildSentence ? nextSentence(lesson.sentenceIds, buildSentence.id) : undefined;
   if (buildSentence) {
-    const built = buildItem(buildSentence.id, `${lesson.id}:build:${buildSentence.id}`);
+    const built = buildItem(buildSentence.id, `${lesson.id}:build:${buildSentence.id}`, pool);
     if (built) items.push(built);
   }
   if (blankSentence) {
@@ -241,10 +266,11 @@ export function assembleReview(unit: Unit, review: Review): ExerciseItem[] {
   for (const id of targetIds.slice(0, 8)) {
     items.push(meaningItem(id, targetIds, `${review.id}:meaning:${id}`));
   }
-  const first = review.sentenceIds[0];
-  const second = review.sentenceIds[1] ?? first;
+  const longest = pickBuildSentence(review.sentenceIds, targetIds, new Set());
+  const first = longest?.id ?? review.sentenceIds[0];
+  const second = review.sentenceIds.find((id) => id !== first) ?? first;
   if (first) {
-    const built = buildItem(first, `${review.id}:build:${first}`);
+    const built = buildItem(first, `${review.id}:build:${first}`, targetIds);
     if (built) items.push(built);
   }
   if (second) {
