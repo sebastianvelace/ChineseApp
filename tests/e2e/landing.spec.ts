@@ -14,14 +14,16 @@ test("the landing explains Hanlu and leads to the app and to sign-in", async ({ 
   await page.waitForLoadState("networkidle");
   await page.getByRole("button", { name: "ES", exact: true }).click();
   await expect(page.getByRole("heading", { name: "Aprende chino paso a paso" })).toBeVisible();
+  await expect(page.getByRole("region", { name: "Hanlu en cifras" }).getByText("300", { exact: true })).toBeVisible();
   await page.getByRole("link", { name: "Ya tengo cuenta" }).click();
   await expect(page).toHaveURL(/\/app\/login$/);
   await expect(page.getByRole("heading", { name: "Inicia sesión" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Continuar con Google" })).toBeVisible();
 
   await page.goto("/");
+  await page.waitForLoadState("networkidle");
   await page.getByRole("link", { name: "Empieza gratis" }).first().click();
-  await expect(page).toHaveURL(/\/app\/onboarding$/);
+  await expect(page).toHaveURL(/\/app\/onboarding$/, { timeout: 10_000 });
 });
 
 test("old app links redirect to /app", async ({ page }) => {

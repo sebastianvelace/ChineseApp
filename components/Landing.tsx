@@ -18,12 +18,8 @@ const FEATURES = [
 ] as const;
 
 const SHOTS = ["learn", "lesson", "reader", "practice"] as const;
-const STATS = [
-  { value: "150", key: "words" },
-  { value: "60", key: "lessons" },
-  { value: "10", key: "readings" },
-  { value: "9", key: "grammar" },
-] as const;
+const STAT_KEYS = ["words", "lessons", "readings", "grammar"] as const;
+export type LandingStats = Record<typeof STAT_KEYS[number], number>;
 const FAQ = ["free", "account", "level", "offline", "data"] as const;
 
 /** Sections rise into view once; with reduced motion they're simply shown. */
@@ -52,7 +48,7 @@ function useReveal() {
 }
 
 /** Public landing: what Hanlu is, a live preview, real screens, and clear ways to start or sign in. */
-export function Landing() {
+export function Landing({ stats }: { stats: LandingStats }) {
   const site = useSiteLocale();
   const { t, locale, returning } = site;
   const { email } = useAccount();
@@ -90,11 +86,11 @@ export function Landing() {
 
         <section className="border-y border-line bg-surface" aria-label={t("landing.statsLabel")}>
           <dl className="mx-auto grid w-full max-w-5xl grid-cols-2 gap-6 px-5 py-8 sm:grid-cols-4">
-            {STATS.map((stat) => (
-              <div key={stat.key} className="reveal text-center">
-                <dt className="sr-only">{t(`landing.stat.${stat.key}`)}</dt>
-                <dd className="text-4xl font-bold text-secondary tabular-nums">{stat.value}</dd>
-                <dd className="mt-1 text-sm font-semibold text-muted">{t(`landing.stat.${stat.key}`)}</dd>
+            {STAT_KEYS.map((key) => (
+              <div key={key} className="reveal text-center">
+                <dt className="sr-only">{t(`landing.stat.${key}`)}</dt>
+                <dd className="text-4xl font-bold text-secondary tabular-nums">{stats[key]}</dd>
+                <dd className="mt-1 text-sm font-semibold text-muted">{t(`landing.stat.${key}`)}</dd>
               </div>
             ))}
           </dl>
