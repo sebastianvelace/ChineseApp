@@ -1,6 +1,7 @@
 "use client";
 
-import { Flame, X } from "lucide-react";
+import { BookOpen, Check, Clock, Flame, X } from "lucide-react";
+import { Chip } from "@/components/ui";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { withHanzi } from "@/components/Hanzi";
 import { Sheet } from "@/components/Sheet";
@@ -32,6 +33,7 @@ export function Player({
   onNext,
   nextLabel,
   learned,
+  minutes,
   xpFor,
   accent,
 }: {
@@ -42,7 +44,9 @@ export function Player({
   onExit: () => void;
   onNext?: () => void;
   nextLabel?: string;
+  /** Item ids this lesson teaches: shown before starting and on the pass screen. */
   learned?: string[];
+  minutes?: number;
   xpFor: (correct: number) => number;
   accent?: string;
 }) {
@@ -56,7 +60,7 @@ export function Player({
   const [revealPinyin, setRevealPinyin] = useState(false);
   const [checked, setChecked] = useState<{ ok: boolean; answer: string; gloss: string } | null>(null);
   const correctRef = useRef(0);
-  const [phase, setPhase] = useState<"play" | "end">("play");
+  const [phase, setPhase] = useState<"intro" | "play" | "end">(learned && learned.length ? "intro" : "play");
   const [leaving, setLeaving] = useState(false);
   const [ratio, setRatio] = useState(0);
   const [finalCorrect, setFinalCorrect] = useState(0);
@@ -113,41 +117,71 @@ export function Player({
     );
   }
 
-  if (phase === "end" || !current) {
-    const passed = ratio >= 0.8;
+  if (phase === "intro") {
     return (
-      <main className="animate-enter flex min-h-full flex-col px-5 py-8" style={passed && accent ? { background: `color-mix(in srgb, ${accent} 12%, transparent)` } : undefined}>
-        <h1 className="font-[family-name:var(--font-hanzi)] text-4xl">{passed ? t("lesson.passTitle") : t("lesson.failTitle")}</h1>
-        <p className="mt-3 text-lg text-muted">{Math.round(ratio * 100)}%</p>
-        {passed ? <p className="mt-2 text-gold">{t("lesson.xp", { count: xpFor(finalCorrect) })}</p> : null}
-        {passed && streakBurst ? <p className="mt-2 inline-flex items-center gap-1 font-semibold"><Flame size={18} className="text-primary" aria-hidden /> {t("lesson.streak", { count: streakBurst })}</p> : null}
-        {passed && learned && learned.length > 0 ? (
-          <p className="mt-4 font-[family-name:var(--font-hanzi)] text-2xl leading-9">{learned.join("  ")}</p>
+      <LessonIntro
+        title={title}
+        itemIds={learned ?? []}
+        grammar={grammar}
+        minutes={minutes}
+        locale={locale}
+        showPinyin={pinyin}
+        onStart={() => setPhase("play")}
+        onExit={onExit}
+      />
+    );
+  }
+
+  if (phase === "end" || !current) {
+    const words = (learned ?? []).map((id) => getLearnable(id)).filter((row) => !!row);
+    return (
+      <main className="animate-enter relative flex min-h-full flex-col overflow-hidden px-5 py-8" style={accent ? { background: `color-mix(in srgb, ${accent} 10%, transparent)` } : undefined}>
+        <Confetti />
+        <span className="pop-in flex h-16 w-16 items-center justify-center rounded-full bg-success text-on-accent" aria-hidden>
+          <Check size={34} strokeWidth={3} />
+        </span>
+        <h1 className="mt-4 text-3xl font-bold">{t("lesson.passTitle")}</h1>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Chip tone="accent">{t("pass.score", { score: Math.round(ratio * 100) })}</Chip>
+          <Chip tone="warm">{t("lesson.xp", { count: xpFor(finalCorrect) })}</Chip>
+          {streakBurst ? (
+            <Chip tone="warm">
+              <Flame size={14} className="mr-1 text-primary" aria-hidden /> {t("lesson.streak", { count: streakBurst })}
+            </Chip>
+          ) : null}
+        </div>
+        {words.length ? (
+          <section className="mt-6" aria-labelledby="learned-title">
+            <h2 id="learned-title" className="text-sm font-semibold uppercase tracking-wide text-muted">{t("pass.learned")}</h2>
+            <ul className="mt-2 grid gap-2 sm:grid-cols-2">
+              {words.map((row) => (
+                <li key={row.id} className="flex items-center justify-between gap-3 rounded-2xl bg-surface px-4 py-3 shadow-card">
+                  <span className="flex items-baseline gap-3">
+                    <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium">{row.hanzi}</span>
+                    <span className="text-muted">{row.pinyin}</span>
+                    <span>{row.gloss[locale]}</span>
+                  </span>
+                  <SpeechButton text={row.hanzi} />
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 text-sm text-muted">{t("pass.inPractice")}</p>
+          </section>
         ) : null}
         <div className="mt-8 flex flex-col gap-3">
-          {passed ? (
-            <button className="btn-primary" onClick={onExit}>
-              {t("lesson.unit")}
-            </button>
-          ) : (
-            <button className="btn-primary" onClick={restart}>
-              {t("lesson.retry")}
-            </button>
-          )}
-          {passed && onNext ? (
-            <button className="btn-ghost" onClick={onNext}>
+          {onNext ? (
+            <button type="button" className="btn-primary" onClick={onNext}>
               {nextLabel}
             </button>
           ) : null}
-          {passed ? null : (
-            <button className="btn-ghost" onClick={onExit}>
-              {t("lesson.back")}
-            </button>
-          )}
+          <button type="button" className={onNext ? "btn-ghost" : "btn-primary"} onClick={onExit}>
+            {t("lesson.unit")}
+          </button>
         </div>
       </main>
     );
   }
+
 
   const gradedSoFar = queue.slice(0, index).filter((row) => !row.recycle && isGraded(row.item)).length;
   // Missed questions come back at the end as a separate "Review" phase with its own count.
@@ -561,7 +595,7 @@ function Card({
           <TokenLine tokens={sentence.tokens} size="sentence" />
         </div>
       ) : null}
-      <div className="mt-4 flex flex-wrap gap-2">
+      <div className="mt-4 flex flex-wrap gap-2" data-tile-bank aria-label={t("prompt.tileBank")} role="group">
         {bank.map((tile) => (
           <button type="button" key={tile.key} className="tile" disabled={!!checked} onClick={() => onPlace([...placed, tile.key])}>
             {tile.text}
@@ -750,5 +784,84 @@ function FailScreen({
         </button>
       </div>
     </main>
+  );
+}
+
+/** "What you'll learn" before the first question. */
+function LessonIntro({
+  title,
+  itemIds,
+  grammar,
+  minutes,
+  locale,
+  showPinyin,
+  onStart,
+  onExit,
+}: {
+  title: string;
+  itemIds: string[];
+  grammar?: Lesson["grammar"];
+  minutes?: number;
+  locale: Locale;
+  showPinyin: boolean;
+  onStart: () => void;
+  onExit: () => void;
+}) {
+  const t = useT();
+  const words = itemIds.map((id) => getLearnable(id)).filter((row) => !!row);
+  return (
+    <main className="animate-enter flex min-h-full flex-col px-5 py-6">
+      <button type="button" className="flex h-11 w-11 items-center justify-center rounded-full text-muted" aria-label={t("lesson.back")} onClick={onExit}>
+        <X size={22} aria-hidden />
+      </button>
+      <p className="mt-2 text-sm font-semibold uppercase tracking-wide text-muted">{title}</p>
+      <h1 className="mt-1 text-3xl font-bold">{t("intro.title")}</h1>
+      {minutes ? (
+        <p className="mt-2 inline-flex items-center gap-1.5 text-muted">
+          <Clock size={16} aria-hidden /> {t("intro.minutes", { count: minutes })}
+        </p>
+      ) : null}
+      <ul className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3">
+        {words.map((row) => (
+          <li key={row.id} className="rounded-2xl bg-surface px-3 py-4 text-center shadow-card">
+            <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-none font-medium">{row.hanzi}</p>
+            {showPinyin ? <p className="mt-2 text-muted">{row.pinyin}</p> : null}
+            <p className="mt-1 text-sm">{row.gloss[locale]}</p>
+          </li>
+        ))}
+      </ul>
+      {grammar ? (
+        <div className="mt-4 flex items-start gap-3 rounded-2xl bg-secondary-soft p-4">
+          <BookOpen size={20} className="mt-0.5 shrink-0 text-secondary" aria-hidden />
+          <div>
+            <p className="font-semibold text-secondary-strong">{grammar.title[locale]}</p>
+            <p className="mt-1 font-[family-name:var(--font-hanzi)] text-lg">{grammar.pattern}</p>
+          </div>
+        </div>
+      ) : null}
+      <button type="button" className="btn-primary mt-auto" onClick={onStart}>
+        {t("intro.start")}
+      </button>
+    </main>
+  );
+}
+
+/** A short, light burst on passing. Skipped entirely with reduced motion. */
+function Confetti() {
+  const colors = ["var(--color-secondary)", "var(--color-primary)", "var(--color-gold)", "var(--color-success)"];
+  return (
+    <div className="confetti pointer-events-none absolute inset-x-0 top-0 h-64" aria-hidden>
+      {Array.from({ length: 22 }, (_, i) => (
+        <span
+          key={i}
+          style={{
+            left: `${(i * 37) % 100}%`,
+            background: colors[i % colors.length],
+            animationDelay: `${(i % 7) * 60}ms`,
+            transform: `rotate(${(i * 47) % 360}deg)`,
+          }}
+        />
+      ))}
+    </div>
   );
 }

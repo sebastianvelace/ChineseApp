@@ -65,5 +65,5 @@ test("production shell reopens the learning page offline", async ({ page, contex
   await context.setOffline(true);
   await page.goto("/learn");
   await expect(page).toHaveURL(/\/learn$/);
-  await expect(page.getByText("汉路", { exact: true })).toBeVisible();
+  await expect(page.getByText("汉路", { exact: true }).first()).toBeVisible();
 });

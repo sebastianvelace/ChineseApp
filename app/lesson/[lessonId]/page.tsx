@@ -61,7 +61,8 @@ export default function LessonPage() {
           if (step) go(step.href);
         }}
         nextLabel={nextLessonStep(lessonHit.unit, lessonHit.lesson.id, passed)?.kind === "talk" ? t("unit.talk") : t("lesson.next")}
-        learned={lessonTargets(lessonHit.lesson).map((id) => getLearnable(id)?.hanzi).filter((hanzi): hanzi is string => !!hanzi)}
+        learned={lessonTargets(lessonHit.lesson).filter((id) => !!getLearnable(id))}
+        minutes={lessonHit.lesson.estimatedMinutes}
         accent="var(--color-secondary)"
       />
     );
