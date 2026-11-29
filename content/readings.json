@@ -1,0 +1,2701 @@
+{
+  "contentVersion": "1.0.0",
+  "licenseNote": "Graded readings written for Hanlu with HSK 1 words. Traditional forms cover the characters used here.",
+  "readings": [
+    {
+      "id": "read-hello",
+      "level": "hsk1",
+      "topic": "daily",
+      "unitIds": [
+        "hsk1-u01",
+        "ev-u01"
+      ],
+      "emoji": "👋",
+      "title": {
+        "zh": "你好！",
+        "es": "¡Hola!",
+        "en": "Hello!"
+      },
+      "summary": {
+        "es": "Dos personas se conocen y se despiden.",
+        "en": "Two people meet and say goodbye."
+      },
+      "sentences": [
+        {
+          "id": "read-hello-s01",
+          "hanzi": "你好！",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "pinyin": "nǐ",
+              "wordId": "hsk1-w072"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "pinyin": "hǎo",
+              "wordId": "hsk1-w035"
+            },
+            {
+              "kind": "punct",
+              "text": "！"
+            }
+          ],
+          "translation": {
+            "en": "Hello!",
+            "es": "¡Hola!"
+          }
+        },
+        {
+          "id": "read-hello-s02",
+          "hanzi": "我是李明。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "support",
+              "text": "李明",
+              "pinyin": "Lǐ Míng",
+              "supportId": "sup-li3ming2"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I'm Li Ming.",
+            "es": "Soy Li Ming."
+          }
+        },
+        {
+          "id": "read-hello-s03",
+          "hanzi": "你是王兰吗？",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "pinyin": "nǐ",
+              "wordId": "hsk1-w072"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "support",
+              "text": "王兰",
+              "pinyin": "Wáng Lán",
+              "supportId": "sup-wang2lan2"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "pinyin": "ma",
+              "wordId": "hsk1-w060"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Are you Wang Lan?",
+            "es": "¿Eres Wang Lan?"
+          }
+        },
+        {
+          "id": "read-hello-s04",
+          "hanzi": "是，我是王兰。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "support",
+              "text": "王兰",
+              "pinyin": "Wáng Lán",
+              "supportId": "sup-wang2lan2"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Yes, I'm Wang Lan.",
+            "es": "Sí, soy Wang Lan."
+          }
+        },
+        {
+          "id": "read-hello-s05",
+          "hanzi": "谢谢你！",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "谢谢",
+              "pinyin": "xièxie",
+              "wordId": "hsk1-w125"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "pinyin": "nǐ",
+              "wordId": "hsk1-w072"
+            },
+            {
+              "kind": "punct",
+              "text": "！"
+            }
+          ],
+          "translation": {
+            "en": "Thank you!",
+            "es": "¡Gracias!"
+          }
+        },
+        {
+          "id": "read-hello-s06",
+          "hanzi": "不客气。再见！",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "不客气",
+              "pinyin": "búkèqi",
+              "wordId": "hsk1-w007"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            },
+            {
+              "kind": "word",
+              "text": "再见",
+              "pinyin": "zàijiàn",
+              "wordId": "hsk1-w138"
+            },
+            {
+              "kind": "punct",
+              "text": "！"
+            }
+          ],
+          "translation": {
+            "en": "You're welcome. Goodbye!",
+            "es": "De nada. ¡Adiós!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "read-name",
+      "level": "hsk1",
+      "topic": "daily",
+      "unitIds": [
+        "hsk1-u02",
+        "ev-u02"
+      ],
+      "emoji": "🤝",
+      "title": {
+        "zh": "你叫什么名字？",
+        "es": "¿Cómo te llamas?",
+        "en": "What's your name?"
+      },
+      "summary": {
+        "es": "Una conversación para presentarse.",
+        "en": "A conversation to introduce yourself."
+      },
+      "sentences": [
+        {
+          "id": "read-name-s01",
+          "hanzi": "你叫什么名字？",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "pinyin": "nǐ",
+              "wordId": "hsk1-w072"
+            },
+            {
+              "kind": "word",
+              "text": "叫",
+              "pinyin": "jiào",
+              "wordId": "hsk1-w045"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "pinyin": "shénme",
+              "wordId": "hsk1-w092"
+            },
+            {
+              "kind": "word",
+              "text": "名字",
+              "pinyin": "míngzi",
+              "wordId": "hsk1-w066"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "What's your name?",
+            "es": "¿Cómo te llamas?"
+          }
+        },
+        {
+          "id": "read-name-s02",
+          "hanzi": "我叫王兰。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "叫",
+              "pinyin": "jiào",
+              "wordId": "hsk1-w045"
+            },
+            {
+              "kind": "support",
+              "text": "王兰",
+              "pinyin": "Wáng Lán",
+              "supportId": "sup-wang2lan2"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "My name is Wang Lan.",
+            "es": "Me llamo Wang Lan."
+          }
+        },
+        {
+          "id": "read-name-s03",
+          "hanzi": "你是中国人吗？",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "pinyin": "nǐ",
+              "wordId": "hsk1-w072"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "中国",
+              "pinyin": "Zhōngguó",
+              "wordId": "hsk1-w143"
+            },
+            {
+              "kind": "word",
+              "text": "人",
+              "pinyin": "rén",
+              "wordId": "hsk1-w084"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "pinyin": "ma",
+              "wordId": "hsk1-w060"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Are you Chinese?",
+            "es": "¿Eres china?"
+          }
+        },
+        {
+          "id": "read-name-s04",
+          "hanzi": "是，我是中国人。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "中国",
+              "pinyin": "Zhōngguó",
+              "wordId": "hsk1-w143"
+            },
+            {
+              "kind": "word",
+              "text": "人",
+              "pinyin": "rén",
+              "wordId": "hsk1-w084"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Yes, I'm Chinese.",
+            "es": "Sí, soy china."
+          }
+        },
+        {
+          "id": "read-name-s05",
+          "hanzi": "我很高兴认识你。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "pinyin": "hěn",
+              "wordId": "hsk1-w039"
+            },
+            {
+              "kind": "word",
+              "text": "高兴",
+              "pinyin": "gāoxìng",
+              "wordId": "hsk1-w031"
+            },
+            {
+              "kind": "word",
+              "text": "认识",
+              "pinyin": "rènshi",
+              "wordId": "hsk1-w085"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "pinyin": "nǐ",
+              "wordId": "hsk1-w072"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Nice to meet you.",
+            "es": "Encantada de conocerte."
+          }
+        },
+        {
+          "id": "read-name-s06",
+          "hanzi": "认识你，我也很高兴。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "认识",
+              "pinyin": "rènshi",
+              "wordId": "hsk1-w085"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "pinyin": "nǐ",
+              "wordId": "hsk1-w072"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "support",
+              "text": "也",
+              "pinyin": "yě",
+              "supportId": "sup-ye"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "pinyin": "hěn",
+              "wordId": "hsk1-w039"
+            },
+            {
+              "kind": "word",
+              "text": "高兴",
+              "pinyin": "gāoxìng",
+              "wordId": "hsk1-w031"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Nice to meet you too.",
+            "es": "Yo también estoy encantado de conocerte."
+          }
+        }
+      ]
+    },
+    {
+      "id": "read-school",
+      "level": "hsk1",
+      "topic": "daily",
+      "unitIds": [
+        "hsk1-u03"
+      ],
+      "emoji": "🏫",
+      "title": {
+        "zh": "我的老师",
+        "es": "Mi profesora",
+        "en": "My teacher"
+      },
+      "summary": {
+        "es": "Quién es quién en la escuela.",
+        "en": "Who's who at school."
+      },
+      "sentences": [
+        {
+          "id": "read-school-s01",
+          "hanzi": "这是我的老师。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "这",
+              "pinyin": "zhè",
+              "wordId": "hsk1-w142"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "pinyin": "de",
+              "wordId": "hsk1-w015"
+            },
+            {
+              "kind": "word",
+              "text": "老师",
+              "pinyin": "lǎoshī",
+              "wordId": "hsk1-w053"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "This is my teacher.",
+            "es": "Esta es mi profesora."
+          }
+        },
+        {
+          "id": "read-school-s02",
+          "hanzi": "她是中国人。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "她",
+              "pinyin": "tā",
+              "wordId": "hsk1-w105"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "中国",
+              "pinyin": "Zhōngguó",
+              "wordId": "hsk1-w143"
+            },
+            {
+              "kind": "word",
+              "text": "人",
+              "pinyin": "rén",
+              "wordId": "hsk1-w084"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "She's Chinese.",
+            "es": "Es china."
+          }
+        },
+        {
+          "id": "read-school-s03",
+          "hanzi": "那是谁？",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "那",
+              "pinyin": "nà",
+              "wordId": "hsk1-w069"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "谁",
+              "pinyin": "shéi",
+              "wordId": "hsk1-w091"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Who's that?",
+            "es": "¿Quién es ese?"
+          }
+        },
+        {
+          "id": "read-school-s04",
+          "hanzi": "那是我的同学。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "那",
+              "pinyin": "nà",
+              "wordId": "hsk1-w069"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "pinyin": "de",
+              "wordId": "hsk1-w015"
+            },
+            {
+              "kind": "word",
+              "text": "同学",
+              "pinyin": "tóngxué",
+              "wordId": "hsk1-w109"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "That's my classmate.",
+            "es": "Es mi compañero de clase."
+          }
+        },
+        {
+          "id": "read-school-s05",
+          "hanzi": "他叫李明，是学生。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "他",
+              "pinyin": "tā",
+              "wordId": "hsk1-w104"
+            },
+            {
+              "kind": "word",
+              "text": "叫",
+              "pinyin": "jiào",
+              "wordId": "hsk1-w045"
+            },
+            {
+              "kind": "support",
+              "text": "李明",
+              "pinyin": "Lǐ Míng",
+              "supportId": "sup-li3ming2"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "学生",
+              "pinyin": "xuésheng",
+              "wordId": "hsk1-w127"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "His name is Li Ming; he's a student.",
+            "es": "Se llama Li Ming y es estudiante."
+          }
+        },
+        {
+          "id": "read-school-s06",
+          "hanzi": "我们是朋友。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "pinyin": "wǒmen",
+              "wordId": "hsk1-w112"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "pinyin": "péngyou",
+              "wordId": "hsk1-w075"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "We're friends.",
+            "es": "Somos amigos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "read-family",
+      "level": "hsk1",
+      "topic": "daily",
+      "unitIds": [
+        "hsk1-u05"
+      ],
+      "emoji": "👨‍👩‍👧",
+      "title": {
+        "zh": "我的家",
+        "es": "Mi familia",
+        "en": "My family"
+      },
+      "summary": {
+        "es": "Un niño presenta a su familia.",
+        "en": "A child introduces their family."
+      },
+      "sentences": [
+        {
+          "id": "read-family-s01",
+          "hanzi": "我家有三个人：爸爸、妈妈和我。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "pinyin": "jiā",
+              "wordId": "hsk1-w044"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "pinyin": "yǒu",
+              "wordId": "hsk1-w136"
+            },
+            {
+              "kind": "word",
+              "text": "三",
+              "pinyin": "sān",
+              "wordId": "hsk1-w086"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "pinyin": "gè",
+              "wordId": "hsk1-w032"
+            },
+            {
+              "kind": "word",
+              "text": "人",
+              "pinyin": "rén",
+              "wordId": "hsk1-w084"
+            },
+            {
+              "kind": "punct",
+              "text": "："
+            },
+            {
+              "kind": "word",
+              "text": "爸爸",
+              "pinyin": "bàba",
+              "wordId": "hsk1-w003"
+            },
+            {
+              "kind": "punct",
+              "text": "、"
+            },
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "pinyin": "māma",
+              "wordId": "hsk1-w059"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "pinyin": "hé",
+              "wordId": "hsk1-w038"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "There are three of us at home: Dad, Mom and me.",
+            "es": "En mi familia somos tres: papá, mamá y yo."
+          }
+        },
+        {
+          "id": "read-family-s02",
+          "hanzi": "我爸爸是医生。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "爸爸",
+              "pinyin": "bàba",
+              "wordId": "hsk1-w003"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "医生",
+              "pinyin": "yīshēng",
+              "wordId": "hsk1-w133"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "My dad is a doctor.",
+            "es": "Mi papá es médico."
+          }
+        },
+        {
+          "id": "read-family-s03",
+          "hanzi": "我妈妈是老师。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "pinyin": "māma",
+              "wordId": "hsk1-w059"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "老师",
+              "pinyin": "lǎoshī",
+              "wordId": "hsk1-w053"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "My mom is a teacher.",
+            "es": "Mi mamá es profesora."
+          }
+        },
+        {
+          "id": "read-family-s04",
+          "hanzi": "我十岁。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "十",
+              "pinyin": "shí",
+              "wordId": "hsk1-w093"
+            },
+            {
+              "kind": "word",
+              "text": "岁",
+              "pinyin": "suì",
+              "wordId": "hsk1-w103"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I'm ten years old.",
+            "es": "Tengo diez años."
+          }
+        },
+        {
+          "id": "read-family-s05",
+          "hanzi": "我们的家不大，很小。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "pinyin": "wǒmen",
+              "wordId": "hsk1-w112"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "pinyin": "de",
+              "wordId": "hsk1-w015"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "pinyin": "jiā",
+              "wordId": "hsk1-w044"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "pinyin": "bù",
+              "wordId": "hsk1-w008"
+            },
+            {
+              "kind": "word",
+              "text": "大",
+              "pinyin": "dà",
+              "wordId": "hsk1-w014"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "pinyin": "hěn",
+              "wordId": "hsk1-w039"
+            },
+            {
+              "kind": "word",
+              "text": "小",
+              "pinyin": "xiǎo",
+              "wordId": "hsk1-w121"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Our home isn't big; it's small.",
+            "es": "Nuestra casa no es grande, es pequeña."
+          }
+        },
+        {
+          "id": "read-family-s06",
+          "hanzi": "我很喜欢我的家。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "pinyin": "hěn",
+              "wordId": "hsk1-w039"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "pinyin": "xǐhuan",
+              "wordId": "hsk1-w114"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "pinyin": "de",
+              "wordId": "hsk1-w015"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "pinyin": "jiā",
+              "wordId": "hsk1-w044"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I really like my home.",
+            "es": "Me gusta mucho mi casa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "read-food",
+      "level": "hsk1",
+      "topic": "food",
+      "unitIds": [
+        "hsk1-u06",
+        "ev-u04"
+      ],
+      "emoji": "🍚",
+      "title": {
+        "zh": "你想吃什么？",
+        "es": "¿Qué quieres comer?",
+        "en": "What do you want to eat?"
+      },
+      "summary": {
+        "es": "Pedir comida y bebida en casa de un amigo.",
+        "en": "Asking for food and drinks at a friend's place."
+      },
+      "sentences": [
+        {
+          "id": "read-food-s01",
+          "hanzi": "你想吃什么？",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "pinyin": "nǐ",
+              "wordId": "hsk1-w072"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "pinyin": "xiǎng",
+              "wordId": "hsk1-w120"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "pinyin": "chī",
+              "wordId": "hsk1-w011"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "pinyin": "shénme",
+              "wordId": "hsk1-w092"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "What do you want to eat?",
+            "es": "¿Qué quieres comer?"
+          }
+        },
+        {
+          "id": "read-food-s02",
+          "hanzi": "我想吃米饭。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "pinyin": "xiǎng",
+              "wordId": "hsk1-w120"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "pinyin": "chī",
+              "wordId": "hsk1-w011"
+            },
+            {
+              "kind": "word",
+              "text": "米饭",
+              "pinyin": "mǐfàn",
+              "wordId": "hsk1-w064"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I want to eat rice.",
+            "es": "Quiero comer arroz."
+          }
+        },
+        {
+          "id": "read-food-s03",
+          "hanzi": "你喝茶吗？",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "pinyin": "nǐ",
+              "wordId": "hsk1-w072"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "pinyin": "hē",
+              "wordId": "hsk1-w037"
+            },
+            {
+              "kind": "word",
+              "text": "茶",
+              "pinyin": "chá",
+              "wordId": "hsk1-w010"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "pinyin": "ma",
+              "wordId": "hsk1-w060"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Do you drink tea?",
+            "es": "¿Tomas té?"
+          }
+        },
+        {
+          "id": "read-food-s04",
+          "hanzi": "不喝，我喝水。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "不",
+              "pinyin": "bù",
+              "wordId": "hsk1-w008"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "pinyin": "hē",
+              "wordId": "hsk1-w037"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "pinyin": "hē",
+              "wordId": "hsk1-w037"
+            },
+            {
+              "kind": "word",
+              "text": "水",
+              "pinyin": "shuǐ",
+              "wordId": "hsk1-w097"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "No, I'll have water.",
+            "es": "No, tomo agua."
+          }
+        },
+        {
+          "id": "read-food-s05",
+          "hanzi": "我喜欢吃苹果。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "pinyin": "xǐhuan",
+              "wordId": "hsk1-w114"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "pinyin": "chī",
+              "wordId": "hsk1-w011"
+            },
+            {
+              "kind": "word",
+              "text": "苹果",
+              "pinyin": "píngguǒ",
+              "wordId": "hsk1-w077"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I like eating apples.",
+            "es": "Me gusta comer manzanas."
+          }
+        },
+        {
+          "id": "read-food-s06",
+          "hanzi": "苹果很好吃！",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "苹果",
+              "pinyin": "píngguǒ",
+              "wordId": "hsk1-w077"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "pinyin": "hěn",
+              "wordId": "hsk1-w039"
+            },
+            {
+              "kind": "support",
+              "text": "好吃",
+              "pinyin": "hǎochī",
+              "supportId": "sup-haochi"
+            },
+            {
+              "kind": "punct",
+              "text": "！"
+            }
+          ],
+          "translation": {
+            "en": "Apples are delicious!",
+            "es": "¡Las manzanas están muy ricas!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "read-dates",
+      "level": "hsk1",
+      "topic": "daily",
+      "unitIds": [
+        "hsk1-u07",
+        "ev-u05"
+      ],
+      "emoji": "📅",
+      "title": {
+        "zh": "今天几号？",
+        "es": "¿Qué día es hoy?",
+        "en": "What's the date today?"
+      },
+      "summary": {
+        "es": "Fechas, días de la semana y un plan para mañana.",
+        "en": "Dates, weekdays and a plan for tomorrow."
+      },
+      "sentences": [
+        {
+          "id": "read-dates-s01",
+          "hanzi": "今天是几月几号？",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "pinyin": "jīntiān",
+              "wordId": "hsk1-w046"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "几",
+              "pinyin": "jǐ",
+              "wordId": "hsk1-w043"
+            },
+            {
+              "kind": "word",
+              "text": "月",
+              "pinyin": "yuè",
+              "wordId": "hsk1-w137"
+            },
+            {
+              "kind": "word",
+              "text": "几",
+              "pinyin": "jǐ",
+              "wordId": "hsk1-w043"
+            },
+            {
+              "kind": "word",
+              "text": "号",
+              "pinyin": "hào",
+              "wordId": "hsk1-w036"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "What's the date today?",
+            "es": "¿Qué fecha es hoy?"
+          }
+        },
+        {
+          "id": "read-dates-s02",
+          "hanzi": "今天是十月九号，星期一。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "pinyin": "jīntiān",
+              "wordId": "hsk1-w046"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "十",
+              "pinyin": "shí",
+              "wordId": "hsk1-w093"
+            },
+            {
+              "kind": "word",
+              "text": "月",
+              "pinyin": "yuè",
+              "wordId": "hsk1-w137"
+            },
+            {
+              "kind": "word",
+              "text": "九",
+              "pinyin": "jiǔ",
+              "wordId": "hsk1-w047"
+            },
+            {
+              "kind": "word",
+              "text": "号",
+              "pinyin": "hào",
+              "wordId": "hsk1-w036"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "星期",
+              "pinyin": "xīngqī",
+              "wordId": "hsk1-w126"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "pinyin": "yī",
+              "wordId": "hsk1-w130"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Today is October 9, Monday.",
+            "es": "Hoy es 9 de octubre, lunes."
+          }
+        },
+        {
+          "id": "read-dates-s03",
+          "hanzi": "昨天是星期天。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "昨天",
+              "pinyin": "zuótiān",
+              "wordId": "hsk1-w148"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "pinyin": "shì",
+              "wordId": "hsk1-w095"
+            },
+            {
+              "kind": "word",
+              "text": "星期",
+              "pinyin": "xīngqī",
+              "wordId": "hsk1-w126"
+            },
+            {
+              "kind": "support",
+              "text": "天",
+              "pinyin": "tiān",
+              "supportId": "sup-tian1"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Yesterday was Sunday.",
+            "es": "Ayer fue domingo."
+          }
+        },
+        {
+          "id": "read-dates-s04",
+          "hanzi": "明天我去朋友家。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "明天",
+              "pinyin": "míngtiān",
+              "wordId": "hsk1-w065"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "pinyin": "qù",
+              "wordId": "hsk1-w082"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "pinyin": "péngyou",
+              "wordId": "hsk1-w075"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "pinyin": "jiā",
+              "wordId": "hsk1-w044"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Tomorrow I'm going to a friend's house.",
+            "es": "Mañana voy a casa de un amigo."
+          }
+        },
+        {
+          "id": "read-dates-s05",
+          "hanzi": "我很高兴！",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "pinyin": "hěn",
+              "wordId": "hsk1-w039"
+            },
+            {
+              "kind": "word",
+              "text": "高兴",
+              "pinyin": "gāoxìng",
+              "wordId": "hsk1-w031"
+            },
+            {
+              "kind": "punct",
+              "text": "！"
+            }
+          ],
+          "translation": {
+            "en": "I'm very happy!",
+            "es": "¡Estoy muy contento!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "read-shop",
+      "level": "hsk1",
+      "topic": "travel",
+      "unitIds": [
+        "hsk1-u09",
+        "ev-u06"
+      ],
+      "emoji": "🛍️",
+      "title": {
+        "zh": "多少钱？",
+        "es": "¿Cuánto cuesta?",
+        "en": "How much is it?"
+      },
+      "summary": {
+        "es": "Comprar tazas en una tienda.",
+        "en": "Buying cups in a shop."
+      },
+      "sentences": [
+        {
+          "id": "read-shop-s01",
+          "hanzi": "我想买一些东西。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "pinyin": "xiǎng",
+              "wordId": "hsk1-w120"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "pinyin": "mǎi",
+              "wordId": "hsk1-w061"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "pinyin": "yī",
+              "wordId": "hsk1-w130"
+            },
+            {
+              "kind": "word",
+              "text": "些",
+              "pinyin": "xiē",
+              "wordId": "hsk1-w123"
+            },
+            {
+              "kind": "word",
+              "text": "东西",
+              "pinyin": "dōngxi",
+              "wordId": "hsk1-w020"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I want to buy a few things.",
+            "es": "Quiero comprar algunas cosas."
+          }
+        },
+        {
+          "id": "read-shop-s02",
+          "hanzi": "这个杯子多少钱？",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "这",
+              "pinyin": "zhè",
+              "wordId": "hsk1-w142"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "pinyin": "gè",
+              "wordId": "hsk1-w032"
+            },
+            {
+              "kind": "word",
+              "text": "杯子",
+              "pinyin": "bēizi",
+              "wordId": "hsk1-w004"
+            },
+            {
+              "kind": "word",
+              "text": "多少",
+              "pinyin": "duōshao",
+              "wordId": "hsk1-w025"
+            },
+            {
+              "kind": "word",
+              "text": "钱",
+              "pinyin": "qián",
+              "wordId": "hsk1-w079"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "How much is this cup?",
+            "es": "¿Cuánto cuesta esta taza?"
+          }
+        },
+        {
+          "id": "read-shop-s03",
+          "hanzi": "三十块。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "三",
+              "pinyin": "sān",
+              "wordId": "hsk1-w086"
+            },
+            {
+              "kind": "word",
+              "text": "十",
+              "pinyin": "shí",
+              "wordId": "hsk1-w093"
+            },
+            {
+              "kind": "word",
+              "text": "块",
+              "pinyin": "kuài",
+              "wordId": "hsk1-w051"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Thirty yuan.",
+            "es": "Treinta yuanes."
+          }
+        },
+        {
+          "id": "read-shop-s04",
+          "hanzi": "我买两个。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "pinyin": "mǎi",
+              "wordId": "hsk1-w061"
+            },
+            {
+              "kind": "support",
+              "text": "两",
+              "pinyin": "liǎng",
+              "supportId": "sup-liang"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "pinyin": "gè",
+              "wordId": "hsk1-w032"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I'll take two.",
+            "es": "Compro dos."
+          }
+        },
+        {
+          "id": "read-shop-s05",
+          "hanzi": "这个商店很大，东西很多。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "这",
+              "pinyin": "zhè",
+              "wordId": "hsk1-w142"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "pinyin": "gè",
+              "wordId": "hsk1-w032"
+            },
+            {
+              "kind": "word",
+              "text": "商店",
+              "pinyin": "shāngdiàn",
+              "wordId": "hsk1-w087"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "pinyin": "hěn",
+              "wordId": "hsk1-w039"
+            },
+            {
+              "kind": "word",
+              "text": "大",
+              "pinyin": "dà",
+              "wordId": "hsk1-w014"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "东西",
+              "pinyin": "dōngxi",
+              "wordId": "hsk1-w020"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "pinyin": "hěn",
+              "wordId": "hsk1-w039"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "pinyin": "duō",
+              "wordId": "hsk1-w024"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "This shop is big and has lots of things.",
+            "es": "Esta tienda es grande y tiene muchas cosas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "read-beijing",
+      "level": "hsk1",
+      "topic": "travel",
+      "unitIds": [
+        "hsk1-u11",
+        "ev-u06"
+      ],
+      "emoji": "✈️",
+      "title": {
+        "zh": "去北京",
+        "es": "Viaje a Pekín",
+        "en": "Going to Beijing"
+      },
+      "summary": {
+        "es": "Cómo moverse y dónde comer en Pekín.",
+        "en": "Getting around and eating out in Beijing."
+      },
+      "sentences": [
+        {
+          "id": "read-beijing-s01",
+          "hanzi": "我想去北京。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "pinyin": "xiǎng",
+              "wordId": "hsk1-w120"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "pinyin": "qù",
+              "wordId": "hsk1-w082"
+            },
+            {
+              "kind": "word",
+              "text": "北京",
+              "pinyin": "Běijīng",
+              "wordId": "hsk1-w005"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I want to go to Beijing.",
+            "es": "Quiero ir a Pekín."
+          }
+        },
+        {
+          "id": "read-beijing-s02",
+          "hanzi": "我们怎么去？",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "pinyin": "wǒmen",
+              "wordId": "hsk1-w112"
+            },
+            {
+              "kind": "word",
+              "text": "怎么",
+              "pinyin": "zěnme",
+              "wordId": "hsk1-w140"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "pinyin": "qù",
+              "wordId": "hsk1-w082"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "How do we get there?",
+            "es": "¿Cómo vamos?"
+          }
+        },
+        {
+          "id": "read-beijing-s03",
+          "hanzi": "坐飞机去。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "坐",
+              "pinyin": "zuò",
+              "wordId": "hsk1-w149"
+            },
+            {
+              "kind": "word",
+              "text": "飞机",
+              "pinyin": "fēijī",
+              "wordId": "hsk1-w029"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "pinyin": "qù",
+              "wordId": "hsk1-w082"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "By plane.",
+            "es": "Vamos en avión."
+          }
+        },
+        {
+          "id": "read-beijing-s04",
+          "hanzi": "在北京，我们坐出租车。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "在",
+              "pinyin": "zài",
+              "wordId": "hsk1-w139"
+            },
+            {
+              "kind": "word",
+              "text": "北京",
+              "pinyin": "Běijīng",
+              "wordId": "hsk1-w005"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "pinyin": "wǒmen",
+              "wordId": "hsk1-w112"
+            },
+            {
+              "kind": "word",
+              "text": "坐",
+              "pinyin": "zuò",
+              "wordId": "hsk1-w149"
+            },
+            {
+              "kind": "word",
+              "text": "出租车",
+              "pinyin": "chūzūchē",
+              "wordId": "hsk1-w012"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "In Beijing we take taxis.",
+            "es": "En Pekín vamos en taxi."
+          }
+        },
+        {
+          "id": "read-beijing-s05",
+          "hanzi": "我们去饭店吃饭。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "pinyin": "wǒmen",
+              "wordId": "hsk1-w112"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "pinyin": "qù",
+              "wordId": "hsk1-w082"
+            },
+            {
+              "kind": "word",
+              "text": "饭店",
+              "pinyin": "fàndiàn",
+              "wordId": "hsk1-w028"
+            },
+            {
+              "kind": "support",
+              "text": "吃饭",
+              "pinyin": "chīfàn",
+              "supportId": "sup-chi1fan4"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "We go to a restaurant to eat.",
+            "es": "Vamos a comer a un restaurante."
+          }
+        },
+        {
+          "id": "read-beijing-s06",
+          "hanzi": "北京很大，很漂亮！",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "北京",
+              "pinyin": "Běijīng",
+              "wordId": "hsk1-w005"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "pinyin": "hěn",
+              "wordId": "hsk1-w039"
+            },
+            {
+              "kind": "word",
+              "text": "大",
+              "pinyin": "dà",
+              "wordId": "hsk1-w014"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "pinyin": "hěn",
+              "wordId": "hsk1-w039"
+            },
+            {
+              "kind": "word",
+              "text": "漂亮",
+              "pinyin": "piàoliang",
+              "wordId": "hsk1-w076"
+            },
+            {
+              "kind": "punct",
+              "text": "！"
+            }
+          ],
+          "translation": {
+            "en": "Beijing is big and beautiful!",
+            "es": "¡Pekín es muy grande y muy bonita!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "read-weekend",
+      "level": "hsk1",
+      "topic": "daily",
+      "unitIds": [
+        "hsk1-u13"
+      ],
+      "emoji": "🎬",
+      "title": {
+        "zh": "星期六",
+        "es": "El sábado",
+        "en": "Saturday"
+      },
+      "summary": {
+        "es": "Un día libre: libros, cine y televisión.",
+        "en": "A day off: books, a film and TV."
+      },
+      "sentences": [
+        {
+          "id": "read-weekend-s01",
+          "hanzi": "星期六，我不工作。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "星期",
+              "pinyin": "xīngqī",
+              "wordId": "hsk1-w126"
+            },
+            {
+              "kind": "word",
+              "text": "六",
+              "pinyin": "liù",
+              "wordId": "hsk1-w058"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "pinyin": "bù",
+              "wordId": "hsk1-w008"
+            },
+            {
+              "kind": "word",
+              "text": "工作",
+              "pinyin": "gōngzuò",
+              "wordId": "hsk1-w033"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "On Saturday I don't work.",
+            "es": "El sábado no trabajo."
+          }
+        },
+        {
+          "id": "read-weekend-s02",
+          "hanzi": "上午我在家看书。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "上午",
+              "pinyin": "shàngwǔ",
+              "wordId": "hsk1-w089"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "pinyin": "zài",
+              "wordId": "hsk1-w139"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "pinyin": "jiā",
+              "wordId": "hsk1-w044"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "pinyin": "kàn",
+              "wordId": "hsk1-w049"
+            },
+            {
+              "kind": "word",
+              "text": "书",
+              "pinyin": "shū",
+              "wordId": "hsk1-w096"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "In the morning I read at home.",
+            "es": "Por la mañana leo en casa."
+          }
+        },
+        {
+          "id": "read-weekend-s03",
+          "hanzi": "下午我和朋友去看电影。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "下午",
+              "pinyin": "xiàwǔ",
+              "wordId": "hsk1-w116"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "pinyin": "hé",
+              "wordId": "hsk1-w038"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "pinyin": "péngyou",
+              "wordId": "hsk1-w075"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "pinyin": "qù",
+              "wordId": "hsk1-w082"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "pinyin": "kàn",
+              "wordId": "hsk1-w049"
+            },
+            {
+              "kind": "word",
+              "text": "电影",
+              "pinyin": "diànyǐng",
+              "wordId": "hsk1-w019"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "In the afternoon I go to a film with a friend.",
+            "es": "Por la tarde voy al cine con un amigo."
+          }
+        },
+        {
+          "id": "read-weekend-s04",
+          "hanzi": "我喜欢中国电影。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "pinyin": "xǐhuan",
+              "wordId": "hsk1-w114"
+            },
+            {
+              "kind": "word",
+              "text": "中国",
+              "pinyin": "Zhōngguó",
+              "wordId": "hsk1-w143"
+            },
+            {
+              "kind": "word",
+              "text": "电影",
+              "pinyin": "diànyǐng",
+              "wordId": "hsk1-w019"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I like Chinese films.",
+            "es": "Me gustan las películas chinas."
+          }
+        },
+        {
+          "id": "read-weekend-s05",
+          "hanzi": "你喜欢看电视吗？",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "pinyin": "nǐ",
+              "wordId": "hsk1-w072"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "pinyin": "xǐhuan",
+              "wordId": "hsk1-w114"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "pinyin": "kàn",
+              "wordId": "hsk1-w049"
+            },
+            {
+              "kind": "word",
+              "text": "电视",
+              "pinyin": "diànshì",
+              "wordId": "hsk1-w018"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "pinyin": "ma",
+              "wordId": "hsk1-w060"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Do you like watching TV?",
+            "es": "¿Te gusta ver la tele?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "read-tea",
+      "level": "hsk1",
+      "topic": "culture",
+      "unitIds": [
+        "hsk1-u14"
+      ],
+      "emoji": "🍵",
+      "title": {
+        "zh": "喝茶",
+        "es": "Tomar té",
+        "en": "Drinking tea"
+      },
+      "summary": {
+        "es": "El té en la vida diaria en China, con frío o con calor.",
+        "en": "Tea in everyday Chinese life, in cold weather and hot."
+      },
+      "sentences": [
+        {
+          "id": "read-tea-s01",
+          "hanzi": "中国人很喜欢喝茶。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "中国",
+              "pinyin": "Zhōngguó",
+              "wordId": "hsk1-w143"
+            },
+            {
+              "kind": "word",
+              "text": "人",
+              "pinyin": "rén",
+              "wordId": "hsk1-w084"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "pinyin": "hěn",
+              "wordId": "hsk1-w039"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "pinyin": "xǐhuan",
+              "wordId": "hsk1-w114"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "pinyin": "hē",
+              "wordId": "hsk1-w037"
+            },
+            {
+              "kind": "word",
+              "text": "茶",
+              "pinyin": "chá",
+              "wordId": "hsk1-w010"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Chinese people really like drinking tea.",
+            "es": "A los chinos les gusta mucho tomar té."
+          }
+        },
+        {
+          "id": "read-tea-s02",
+          "hanzi": "朋友来我家，我请他们喝茶。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "朋友",
+              "pinyin": "péngyou",
+              "wordId": "hsk1-w075"
+            },
+            {
+              "kind": "word",
+              "text": "来",
+              "pinyin": "lái",
+              "wordId": "hsk1-w052"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "pinyin": "jiā",
+              "wordId": "hsk1-w044"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "pinyin": "wǒ",
+              "wordId": "hsk1-w111"
+            },
+            {
+              "kind": "word",
+              "text": "请",
+              "pinyin": "qǐng",
+              "wordId": "hsk1-w081"
+            },
+            {
+              "kind": "support",
+              "text": "他们",
+              "pinyin": "tāmen",
+              "supportId": "sup-ta1men5"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "pinyin": "hē",
+              "wordId": "hsk1-w037"
+            },
+            {
+              "kind": "word",
+              "text": "茶",
+              "pinyin": "chá",
+              "wordId": "hsk1-w010"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "When friends come over, I offer them tea.",
+            "es": "Cuando vienen amigos a casa, los invito a té."
+          }
+        },
+        {
+          "id": "read-tea-s03",
+          "hanzi": "天气冷的时候，我们喝热茶。",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "天气",
+              "pinyin": "tiānqì",
+              "wordId": "hsk1-w107"
+            },
+            {
+              "kind": "word",
+              "text": "冷",
+              "pinyin": "lěng",
+              "wordId": "hsk1-w055"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "pinyin": "de",
+              "wordId": "hsk1-w015"
+            },
+            {
+              "kind": "word",
+              "text": "时候",
+              "pinyin": "shíhou",
+              "wordId": "hsk1-w094"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "pinyin": "wǒmen",
+              "wordId": "hsk1-w112"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "pinyin": "hē",
+              "wordId": "hsk1-w037"
+            },
+            {
+              "kind": "word",
+              "text": "热",
+              "pinyin": "rè",
+              "wordId": "hsk1-w083"
+            },
+            {
+              "kind": "word",
+              "text": "茶",
+              "pinyin": "chá",
+              "wordId": "hsk1-w010"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "When it's cold, we drink hot tea.",
+            "es": "Cuando hace frío, tomamos té caliente."
+          }
+        },
+        {
+          "id": "read-tea-s04",
+          "hanzi": "天气热的时候，也喝茶！",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "天气",
+              "pinyin": "tiānqì",
+              "wordId": "hsk1-w107"
+            },
+            {
+              "kind": "word",
+              "text": "热",
+              "pinyin": "rè",
+              "wordId": "hsk1-w083"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "pinyin": "de",
+              "wordId": "hsk1-w015"
+            },
+            {
+              "kind": "word",
+              "text": "时候",
+              "pinyin": "shíhou",
+              "wordId": "hsk1-w094"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "support",
+              "text": "也",
+              "pinyin": "yě",
+              "supportId": "sup-ye"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "pinyin": "hē",
+              "wordId": "hsk1-w037"
+            },
+            {
+              "kind": "word",
+              "text": "茶",
+              "pinyin": "chá",
+              "wordId": "hsk1-w010"
+            },
+            {
+              "kind": "punct",
+              "text": "！"
+            }
+          ],
+          "translation": {
+            "en": "When it's hot, we drink it too!",
+            "es": "¡Y cuando hace calor, también!"
+          }
+        },
+        {
+          "id": "read-tea-s05",
+          "hanzi": "你喜欢喝茶吗？",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "pinyin": "nǐ",
+              "wordId": "hsk1-w072"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "pinyin": "xǐhuan",
+              "wordId": "hsk1-w114"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "pinyin": "hē",
+              "wordId": "hsk1-w037"
+            },
+            {
+              "kind": "word",
+              "text": "茶",
+              "pinyin": "chá",
+              "wordId": "hsk1-w010"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "pinyin": "ma",
+              "wordId": "hsk1-w060"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Do you like tea?",
+            "es": "¿Te gusta el té?"
+          }
+        }
+      ]
+    }
+  ],
+  "traditional": {
+    "东": "東",
+    "两": "兩",
+    "个": "個",
+    "么": "麼",
+    "书": "書",
+    "买": "買",
+    "们": "們",
+    "兰": "蘭",
+    "兴": "興",
+    "几": "幾",
+    "医": "醫",
+    "号": "號",
+    "吗": "嗎",
+    "国": "國",
+    "块": "塊",
+    "妈": "媽",
+    "学": "學",
+    "岁": "歲",
+    "师": "師",
+    "时": "時",
+    "机": "機",
+    "来": "來",
+    "欢": "歡",
+    "气": "氣",
+    "热": "熱",
+    "电": "電",
+    "苹": "蘋",
+    "见": "見",
+    "视": "視",
+    "认": "認",
+    "识": "識",
+    "请": "請",
+    "谁": "誰",
+    "谢": "謝",
+    "车": "車",
+    "这": "這",
+    "钱": "錢",
+    "飞": "飛",
+    "饭": "飯"
+  }
+}
