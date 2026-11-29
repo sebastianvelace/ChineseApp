@@ -1,0 +1,38 @@
+import { expect, test } from "@playwright/test";
+import { finishOnboarding } from "./helpers";
+
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() => {
+    if (sessionStorage.getItem("hanlu-e2e-reset") === "1") return;
+    indexedDB.deleteDatabase("hanlu");
+    localStorage.clear();
+    sessionStorage.setItem("hanlu-e2e-reset", "1");
+  });
+});
+
+test("read a text: toggle pinyin, add a word to review, mark it read", async ({ page }) => {
+  await page.goto("/");
+  await page.waitForLoadState("networkidle");
+  await finishOnboarding(page);
+  await page.getByRole("link", { name: "Read", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Readings" })).toBeVisible();
+  await page.getByRole("button", { name: "Culture" }).click();
+  await page.getByRole("link", { name: /Drinking tea/ }).click();
+
+  await expect(page.locator("ruby").first()).toBeVisible();
+  await page.getByRole("button", { name: "Pinyin", exact: true }).click();
+  await expect(page.locator("ruby")).toHaveCount(0);
+
+  await page.getByRole("button", { name: "Show translation" }).first().click();
+  await expect(page.getByText("Chinese people really like drinking tea.")).toBeVisible();
+
+  await page.locator(".reader-word", { hasText: "茶" }).first().click();
+  await page.getByRole("button", { name: "Add to my review" }).click();
+  await expect(page.getByText("In your review deck")).toBeVisible();
+  await page.getByRole("button", { name: "Close" }).click();
+
+  await page.getByRole("button", { name: "Mark as read" }).click();
+  await expect(page.getByText("You've read this one.", { exact: false })).toBeVisible();
+  await page.getByRole("link", { name: /^Practice/ }).click();
+  await expect(page.getByText("茶", { exact: true }).first()).toBeVisible();
+});
