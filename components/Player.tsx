@@ -10,8 +10,8 @@ import { SpeechButton, VoiceNotice } from "@/components/SpeechButton";
 import { useChineseVoice } from "@/lib/speech";
 import { StrokePad } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
-import { buildMatches, lessonPassed, sentenceWordIds } from "@/lib/lesson-score";
-import { afterAnswer, initialPlays, itemKey, lessonProgress, type Play } from "@/lib/lesson-queue";
+import { buildMatches, lessonPassed, lessonScore, sentenceWordIds, type FirstTry } from "@/lib/lesson-score";
+import { afterAnswer, initialPlays, itemKey, lessonProgress, type Play, type TurnResult } from "@/lib/lesson-queue";
 import { gradedItemIds, lessonRatings } from "@/lib/srs";
 import { allRadicals, contentTokens, getLearnable, getSentence, keepsCards } from "@/lib/content";
 import { useT } from "@/lib/i18n";
@@ -61,15 +61,17 @@ export function Player({
   const silent = voice === "missing" || voice === "unsupported";
   const [queue, setQueue] = useState<Play[]>(() => initialPlays(items));
   // Right or wrong per turn (play key): drives the "mastered" bar and the review counter.
-  const [answers, setAnswers] = useState<ReadonlyMap<string, boolean>>(() => new Map());
+  const [answers, setAnswers] = useState<ReadonlyMap<string, TurnResult>>(() => new Map());
   // The turn on screen now. A result reported for any other turn (a late timer, a second tap) is dropped.
   const liveKey = useRef("");
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
   const [placed, setPlaced] = useState<string[]>([]);
   const [revealPinyin, setRevealPinyin] = useState(false);
-  const [checked, setChecked] = useState<{ ok: boolean; answer: string; gloss: string } | null>(null);
-  const correctRef = useRef(0);
+  const [checked, setChecked] = useState<{ ok: boolean; answer: string; gloss: string; how?: "assisted" | "skipped" } | null>(null);
+  // First attempt at each graded exercise. The pass score and the strokes-and-tones tally both read it.
+  const firstTries = useRef<FirstTry[]>([]);
+  const [practice, setPractice] = useState({ done: 0, total: 0 });
   const [phase, setPhase] = useState<"intro" | "play" | "end">(learned && learned.length ? "intro" : "play");
   const [leaving, setLeaving] = useState(false);
   const [ratio, setRatio] = useState(0);
@@ -93,7 +95,7 @@ export function Player({
     reported.current = false;
     answeredLock.current = false;
     outcomes.current = [];
-    correctRef.current = 0;
+    firstTries.current = [];
     setDrill("off");
     setQueue(initialPlays(items));
     setAnswers(new Map());
@@ -160,6 +162,7 @@ export function Player({
         <div className="mt-4 flex flex-wrap gap-2">
           <Chip tone="accent">{t("pass.score", { score: Math.round(ratio * 100) })}</Chip>
           <Chip tone="warm">{t("lesson.xp", { count: finalXp })}</Chip>
+          {practice.total > 0 ? <Chip tone="neutral">{t("pass.practice", { done: practice.done, total: practice.total })}</Chip> : null}
           {streakBurst ? (
             <Chip tone="warm">
               <Flame size={14} className="mr-1 text-primary" aria-hidden /> {t("lesson.streak", { count: streakBurst })}
@@ -208,15 +211,17 @@ export function Player({
   const reviewDone = drill === "on" ? progress.mastered : progress.fixed;
   const bar = reviewing ? (reviewTotal ? reviewDone / reviewTotal : 1) : progress.planned === 0 ? 1 : progress.mastered / progress.planned;
 
-  function finish(ok: boolean, answer: string, glossText = "", itemIds?: string[], forKey = current.key) {
+  function finish(ok: boolean, answer: string, glossText = "", itemIds?: string[], forKey = current.key, how?: "assisted" | "skipped") {
     if (answeredLock.current || forKey !== liveKey.current) return;
     answeredLock.current = true;
-    setAnswers((prev) => new Map(prev).set(current.key, ok));
-    if (!current.recycle && ok) correctRef.current += 1;
+    const result = how ?? ok;
+    setAnswers((prev) => new Map(prev).set(current.key, result));
     if (!current.recycle) {
-      for (const itemId of itemIds ?? gradedItemIds(current.item)) outcomes.current.push({ itemId, ok });
+      firstTries.current.push({ item: current.item, result });
+      // Watching the answer or skipping gives the schedule nothing to rate.
+      if (!how) for (const itemId of itemIds ?? gradedItemIds(current.item)) outcomes.current.push({ itemId, ok });
     }
-    setChecked({ ok, answer, gloss: glossText });
+    setChecked({ ok, answer, gloss: glossText, how });
   }
 
   function onCheck() {
@@ -258,8 +263,8 @@ export function Player({
   }
 
   function onContinue() {
-    const ok = checked?.ok ?? false;
-    advance(isGraded(current.item) ? afterAnswer(queue, index, ok) : queue, index + 1);
+    const result = checked?.how ?? checked?.ok ?? false;
+    advance(isGraded(current.item) ? afterAnswer(queue, index, result) : queue, index + 1);
   }
 
   /** Without a Chinese voice a "which tone do you hear?" question can't be answered: drop it, ungraded. */
@@ -276,9 +281,10 @@ export function Player({
         return;
       }
       // The score counts first tries only; retries just make sure every miss gets fixed.
-      const answeredCorrect = correctRef.current;
-      const graded = nextQueue.filter((row) => !row.recycle && isGraded(row.item)).length;
-      const nextRatio = graded === 0 ? 1 : answeredCorrect / graded;
+      // Strokes and tone listening are reported apart and never count toward passing.
+      const score = lessonScore(firstTries.current);
+      const { correct: answeredCorrect, graded, ratio: nextRatio } = score;
+      setPractice(score.practice);
       setFinalXp(xpFor({ correct: answeredCorrect, ratio: nextRatio }));
       setRatio(nextRatio);
       const firstMisses = new Set(nextQueue.filter((row) => row.recycle).map((row) => itemKey(row.item)));
@@ -351,7 +357,7 @@ export function Player({
           onSelect={setSelected}
           onPlace={setPlaced}
           onReveal={() => setRevealPinyin(true)}
-          onResolved={(ok, answer) => finish(ok, answer, "", undefined, current.key)}
+          onResolved={(ok, answer, how) => finish(ok, answer, "", undefined, current.key, how)}
         />
         )}
       </div>
@@ -420,11 +426,11 @@ function Card({
   showPinyin: boolean;
   selected: string | null;
   placed: string[];
-  checked: { ok: boolean; answer: string; gloss: string } | null;
+  checked: { ok: boolean } | null;
   onSelect: (id: string) => void;
   onPlace: (keys: string[]) => void;
   onReveal: () => void;
-  onResolved: (ok: boolean, answer: string) => void;
+  onResolved: (ok: boolean, answer: string, how?: "assisted" | "skipped") => void;
 }) {
   const t = useT();
   if (item.type === "teach-set") {
@@ -591,7 +597,7 @@ function Card({
   }
 
   if (item.type === "stroke") {
-    return <StrokePad char={item.char} disabled={!!checked} onResult={(ok) => onResolved(ok, item.char)} />;
+    return <StrokePad char={item.char} disabled={!!checked} onResult={(ok, _mistakes, how) => onResolved(ok, item.char, how === "clean" ? undefined : how)} />;
   }
 
   if (item.type === "match") {

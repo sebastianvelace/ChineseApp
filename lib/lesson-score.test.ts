@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { buildMatches, lessonPassed, sentenceWordIds } from "./lesson-score";
+import { buildMatches, lessonPassed, lessonScore, sentenceWordIds, type FirstTry } from "./lesson-score";
+import type { ExerciseItem } from "./types";
 
 test("a lesson passes at 80 percent of first tries", () => {
   assert.equal(lessonPassed(12, 15), true);
@@ -40,4 +41,26 @@ test("building accepts another correct word order listed for the sentence", () =
   assert.equal(buildMatches(["1", "0", "2", "3"], tokens, [], ["我今天很高兴。"]), true);
   assert.equal(buildMatches(["1", "0", "2", "3"], tokens), false);
   assert.equal(buildMatches(["2", "0", "1", "3"], tokens, [], ["我今天很高兴。"]), false);
+});
+
+test("strokes and tones stay out of the pass score and are tallied apart", () => {
+  const meaning = (itemId: string): ExerciseItem => ({ type: "meaning", itemId, options: [itemId] });
+  const tries: FirstTry[] = [
+    { item: meaning("a"), result: true },
+    { item: meaning("b"), result: true },
+    { item: meaning("c"), result: true },
+    { item: meaning("d"), result: true },
+    { item: meaning("e"), result: false },
+    { item: { type: "stroke", char: "你", itemId: "a" }, result: "skipped" },
+    { item: { type: "tone", itemId: "a", tone: 3 }, result: false },
+  ];
+  const score = lessonScore(tries);
+  assert.equal(score.graded, 5);
+  assert.equal(score.correct, 4);
+  assert.equal(score.ratio, 0.8);
+  assert.deepEqual(score.practice, { done: 0, total: 2 });
+  assert.equal(lessonPassed(score.correct, score.graded), true);
+  // The same lesson with the strokes and tone wrong would have failed under the old count (4 of 7).
+  assert.equal(lessonPassed(4, 7), false);
+  assert.equal(lessonScore([{ item: { type: "stroke", char: "好", itemId: "a" }, result: "assisted" }]).ratio, 1);
 });

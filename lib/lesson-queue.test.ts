@@ -62,3 +62,17 @@ test("progress counts mastered items, and fixed ones among the missed", () => {
   progress = lessonProgress(queue, answers);
   assert.deepEqual(progress, { planned: 5, mastered: 2, missed: 1, fixed: 1 });
 });
+
+test("an assisted or skipped stroke never comes back and counts as done", () => {
+  const withStroke: ExerciseItem[] = [...items, { type: "stroke", char: "你", itemId: "a" }];
+  for (const result of ["assisted", "skipped"] as const) {
+    const queue = initialPlays(withStroke);
+    const at = queue.length - 1;
+    assert.equal(afterAnswer(queue, at, result).length, queue.length, result);
+    const progress = lessonProgress(queue, new Map([[queue[at]!.key, result]]));
+    assert.equal(progress.mastered, 1, result);
+    assert.equal(progress.missed, 0, result);
+  }
+  const queue = initialPlays(withStroke);
+  assert.equal(afterAnswer(queue, queue.length - 1, false).length, queue.length + 1);
+});

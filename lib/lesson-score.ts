@@ -1,3 +1,5 @@
+import { isGraded, type ExerciseItem } from "./types";
+
 /** Word ids in a sentence, once each, in token order. */
 export function sentenceWordIds(tokens: readonly { wordId?: string; supportId?: string }[]): string[] {
   const ids: string[] = [];
@@ -25,6 +27,29 @@ export function buildMatches(placed: readonly string[], tokens: readonly { text:
 
 function withoutPunctuation(text: string): string {
   return text.replace(/[\p{P}\s]/gu, "");
+}
+
+/**
+ * Strokes and tone listening are practice, not a test: they depend on a device and on a first
+ * attempt at a new skill, so they are reported apart and never count toward passing.
+ */
+export function isScored(item: { type: string }): boolean {
+  return item.type !== "stroke" && item.type !== "tone" && isGraded(item as ExerciseItem);
+}
+
+export type FirstTry = { item: ExerciseItem; result: boolean | "assisted" | "skipped" };
+
+/** Pass score over the scored first tries, plus the strokes and tones reported separately. */
+export function lessonScore(firstTries: readonly FirstTry[]) {
+  const scored = firstTries.filter((row) => isScored(row.item));
+  const practice = firstTries.filter((row) => (row.item.type === "stroke" || row.item.type === "tone") && isGraded(row.item));
+  const correct = scored.filter((row) => row.result === true).length;
+  return {
+    correct,
+    graded: scored.length,
+    ratio: scored.length === 0 ? 1 : correct / scored.length,
+    practice: { done: practice.filter((row) => row.result === true).length, total: practice.length },
+  };
 }
 
 /** First-try correct answers over planned graded items. Recycles are not included. */

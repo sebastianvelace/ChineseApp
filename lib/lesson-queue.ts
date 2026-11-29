@@ -3,6 +3,9 @@ import { isGraded, type ExerciseItem } from "./types";
 /** One turn in a lesson. `key` is unique per turn, so each turn mounts fresh UI state. */
 export type Play = { item: ExerciseItem; recycle: boolean; key: string };
 
+/** How a turn ended. Assisted and skipped turns are neither right nor wrong: they never come back. */
+export type TurnResult = boolean | "assisted" | "skipped";
+
 /** A missed item comes back this many turns later (spaced, not immediately). */
 export const RETRY_GAP = 3;
 /** After this many retries a still-missed item stops coming back, so a lesson always ends. */
@@ -38,9 +41,9 @@ export function initialPlays(items: readonly ExerciseItem[], recycle = false): P
  * RETRY_GAP turns later (or at the end), until it is answered right once or
  * has been retried MAX_RETRIES times.
  */
-export function afterAnswer(queue: readonly Play[], index: number, ok: boolean): Play[] {
+export function afterAnswer(queue: readonly Play[], index: number, result: TurnResult): Play[] {
   const play = queue[index];
-  if (!play || ok || !isGraded(play.item)) return [...queue];
+  if (!play || result !== false || !isGraded(play.item)) return [...queue];
   const key = itemKey(play.item);
   const retries = queue.filter((row) => row.recycle && itemKey(row.item) === key).length;
   if (retries >= MAX_RETRIES) return [...queue];
@@ -55,7 +58,7 @@ export function afterAnswer(queue: readonly Play[], index: number, ok: boolean):
  * at least once; `missed` counts those missed at least once and `fixed` those
  * of them since answered right. `answers` maps play keys to right/wrong.
  */
-export function lessonProgress(queue: readonly Play[], answers: ReadonlyMap<string, boolean>) {
+export function lessonProgress(queue: readonly Play[], answers: ReadonlyMap<string, TurnResult>) {
   const planned = new Set<string>();
   const mastered = new Set<string>();
   const missed = new Set<string>();
@@ -64,7 +67,8 @@ export function lessonProgress(queue: readonly Play[], answers: ReadonlyMap<stri
     const key = itemKey(play.item);
     planned.add(key);
     const answer = answers.get(play.key);
-    if (answer === true) mastered.add(key);
+    // An assisted or skipped turn is done: the bar moves on, and it is not a miss to fix.
+    if (answer !== undefined && answer !== false) mastered.add(key);
     if (answer === false) missed.add(key);
   }
   const fixed = [...missed].filter((key) => mastered.has(key)).length;
