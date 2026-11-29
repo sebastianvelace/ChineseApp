@@ -2,6 +2,13 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Phase 2.5, section 4 (unit exam)
+
+- **Listening options.** In a unit exam they are the sentence's meaning in the learner's language. The hanzi and pinyin appear only in the review. Mock exams keep their own formats (pictures, or text with pinyin as in the real HSK 1).
+- **Continue.** It is available as soon as an option is picked, in every exam, and moving on stops the audio. Timed mocks still play the prompt twice when started; they just no longer wait for it before letting the learner go on.
+- **Result.** The screen shows passed or not, the score, the 80% mark (`UNIT_EXAM_PASS`), what unit the pass opens or how many more correct answers are needed, and every question with the learner's answer, the correct one, the audio and the hanzi and pinyin. "Review mistakes" filters that list to the wrong ones, and "Try again" restarts. Reading-only practice says it does not pass the unit.
+- **Locked.** A closed unit names the unit to finish and, if that unit is open, links its exam too. A closed lesson names the lesson to finish first, and so do the talk and review of a unit.
+
 ## Phase 2.5, section 3 (translations and accepted answers)
 
 - **Review.** All 441 distinct active sentences (lessons, reviews, grammar examples, dialogues) were read in both directions. 29 translations changed: "querer" without 想/要, "usted" under 你, Spain-only forms (sois, vale, vais, vuestra) and clashing duplicates of the same hanzi. Edited sentences are `review: "pending"` and listed in `docs/review-queue.md`.
