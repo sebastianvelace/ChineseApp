@@ -112,7 +112,7 @@
         {
           "id": "hsk1-u01-d01-l04",
           "hanzi": "不是，我不是李明。他是李明。",
-          "pinyin": "bù shì, wǒ bù shì Lǐ Míng. tā shì Lǐ Míng.",
+          "pinyin": "bú shì, wǒ bú shì Lǐ Míng. tā shì Lǐ Míng.",
           "translation": {
             "en": "No, I'm not Li Ming. He is Li Ming.",
             "es": "No, no soy Li Ming. Él es Li Ming."
@@ -121,7 +121,7 @@
             {
               "kind": "word",
               "text": "不",
-              "pinyin": "bù",
+              "pinyin": "bú",
               "wordId": "w-不-bu4"
             },
             {
@@ -143,7 +143,7 @@
             {
               "kind": "word",
               "text": "不",
-              "pinyin": "bù",
+              "pinyin": "bú",
               "wordId": "w-不-bu4"
             },
             {
@@ -750,7 +750,7 @@
         {
           "id": "hsk1-u03-d01-l04",
           "hanzi": "不是，他是医生。",
-          "pinyin": "bù shì, tā shì yīshēng.",
+          "pinyin": "bú shì, tā shì yīshēng.",
           "translation": {
             "en": "No, he's a doctor.",
             "es": "No, es médico."
@@ -759,7 +759,7 @@
             {
               "kind": "word",
               "text": "不",
-              "pinyin": "bù",
+              "pinyin": "bú",
               "wordId": "w-不-bu4"
             },
             {
@@ -1096,7 +1096,7 @@
         {
           "id": "hsk1-u04-d01-l04",
           "hanzi": "不是，他不是我们的朋友。",
-          "pinyin": "bù shì, tā bù shì wǒmen de péngyou.",
+          "pinyin": "bú shì, tā bú shì wǒmen de péngyou.",
           "translation": {
             "en": "No, he's not our friend.",
             "es": "No, él no es amigo nuestro."
@@ -1105,7 +1105,7 @@
             {
               "kind": "word",
               "text": "不",
-              "pinyin": "bù",
+              "pinyin": "bú",
               "wordId": "w-不-bu4"
             },
             {
@@ -1127,7 +1127,7 @@
             {
               "kind": "word",
               "text": "不",
-              "pinyin": "bù",
+              "pinyin": "bú",
               "wordId": "w-不-bu4"
             },
             {
@@ -2322,7 +2322,7 @@
         {
           "id": "hsk1-u09-d01-l02",
           "hanzi": "一个两块钱。",
-          "pinyin": "yī gè liǎng kuài qián.",
+          "pinyin": "yí gè liǎng kuài qián.",
           "translation": {
             "en": "Two yuan each.",
             "es": "Dos yuanes cada una."
@@ -2331,7 +2331,7 @@
             {
               "kind": "word",
               "text": "一",
-              "pinyin": "yī",
+              "pinyin": "yí",
               "wordId": "w-一-yi1"
             },
             {
@@ -3190,7 +3190,7 @@
         {
           "id": "hsk1-u12-d01-l04",
           "hanzi": "不是，我是她的朋友。",
-          "pinyin": "bù shì, wǒ shì tā de péngyou.",
+          "pinyin": "bú shì, wǒ shì tā de péngyou.",
           "translation": {
             "en": "No, I'm her friend.",
             "es": "No, soy su amiga."
@@ -3199,7 +3199,7 @@
             {
               "kind": "word",
               "text": "不",
-              "pinyin": "bù",
+              "pinyin": "bú",
               "wordId": "w-不-bu4"
             },
             {

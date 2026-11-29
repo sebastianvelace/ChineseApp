@@ -152,7 +152,8 @@
         "gf2021Level": 1
       },
       "trad": "愛",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "ài"
     },
     {
       "id": "w-八-ba1",
@@ -256,7 +257,8 @@
         "gf2021Level": 1
       },
       "trad": "八",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "bā"
     },
     {
       "id": "w-爸爸-ba4ba5",
@@ -357,7 +359,8 @@
       "measureWords": [
         "个",
         "位"
-      ]
+      ],
+      "pinyinSpoken": "bàba"
     },
     {
       "id": "w-杯子-bei1zi5",
@@ -459,7 +462,8 @@
       "measureWords": [
         "个",
         "只"
-      ]
+      ],
+      "pinyinSpoken": "bēizi"
     },
     {
       "id": "w-北京-bei3jing1",
@@ -556,7 +560,8 @@
         "gf2021Level": 1
       },
       "trad": "北京",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "Běijīng"
     },
     {
       "id": "w-本-ben3",
@@ -590,7 +595,7 @@
               {
                 "speaker": null,
                 "hanzi": "桌子上有一本书。",
-                "pinyin": "zhuōzi shàng yǒu yī běn shū.",
+                "pinyin": "zhuōzi shàng yǒu yì běn shū.",
                 "translation": {
                   "en": "There is a book on the table.",
                   "es": "Hay un libro sobre la mesa."
@@ -617,7 +622,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yì",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -660,7 +665,8 @@
         "gf2021Level": 1
       },
       "trad": "本",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "běn"
     },
     {
       "id": "w-不客气-bu4ke4qi5",
@@ -769,7 +775,8 @@
         "gf2021Level": 1
       },
       "trad": "不客氣",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "búkèqi"
     },
     {
       "id": "w-不-bu4",
@@ -803,7 +810,7 @@
               {
                 "speaker": null,
                 "hanzi": "我不是学生。",
-                "pinyin": "wǒ bù shì xuésheng.",
+                "pinyin": "wǒ bú shì xuésheng.",
                 "translation": {
                   "en": "I am not a student.",
                   "es": "No soy estudiante."
@@ -818,7 +825,7 @@
                   {
                     "kind": "word",
                     "text": "不",
-                    "pinyin": "bù",
+                    "pinyin": "bú",
                     "wordId": "w-不-bu4"
                   },
                   {
@@ -861,7 +868,8 @@
         "gf2021Level": 1
       },
       "trad": "不",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "bù"
     },
     {
       "id": "w-菜-cai4",
@@ -1044,7 +1052,8 @@
       "measureWords": [
         "盘",
         "道"
-      ]
+      ],
+      "pinyinSpoken": "cài"
     },
     {
       "id": "w-茶-cha2",
@@ -1145,7 +1154,8 @@
       "measureWords": [
         "杯",
         "壶"
-      ]
+      ],
+      "pinyinSpoken": "chá"
     },
     {
       "id": "w-吃-chi1",
@@ -1237,7 +1247,8 @@
         "gf2021Level": 1
       },
       "trad": "吃",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "chī"
     },
     {
       "id": "w-出租车-chu1zu1che1",
@@ -1349,7 +1360,8 @@
         "gf2021Level": 2
       },
       "trad": "出租車",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "chūzūchē"
     },
     {
       "id": "w-打电话-da3dian4hua4",
@@ -1455,7 +1467,8 @@
         "gf2021Level": 1
       },
       "trad": "打電話",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "dǎ diànhuà"
     },
     {
       "id": "w-大-da4",
@@ -1553,7 +1566,8 @@
         "gf2021Level": 1
       },
       "trad": "大",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "dà"
     },
     {
       "id": "w-的-de5",
@@ -1727,7 +1741,8 @@
         "gf2021Level": 1
       },
       "trad": "的",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "de"
     },
     {
       "id": "w-点-dian3",
@@ -1829,7 +1844,8 @@
         "gf2021Level": 1
       },
       "trad": "點",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "diǎn"
     },
     {
       "id": "w-电脑-dian4nao3",
@@ -1936,7 +1952,8 @@
       "trad": "電腦",
       "measureWords": [
         "台"
-      ]
+      ],
+      "pinyinSpoken": "diànnǎo"
     },
     {
       "id": "w-电视-dian4shi4",
@@ -2038,7 +2055,8 @@
       "measureWords": [
         "台",
         "个"
-      ]
+      ],
+      "pinyinSpoken": "diànshì"
     },
     {
       "id": "w-电影-dian4ying3",
@@ -2142,7 +2160,8 @@
         "片",
         "幕",
         "场"
-      ]
+      ],
+      "pinyinSpoken": "diànyǐng"
     },
     {
       "id": "w-东西-dong1xi5",
@@ -2268,7 +2287,8 @@
       "measureWords": [
         "个",
         "件"
-      ]
+      ],
+      "pinyinSpoken": "dōngxi"
     },
     {
       "id": "w-都-dou1",
@@ -2360,7 +2380,8 @@
         "gf2021Level": 1
       },
       "trad": "都",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "dōu"
     },
     {
       "id": "w-读-du2",
@@ -2470,7 +2491,8 @@
         "gf2021Level": 1
       },
       "trad": "讀",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "dú"
     },
     {
       "id": "w-对不起-dui4bu5qi3",
@@ -2573,7 +2595,8 @@
         "gf2021Level": 1
       },
       "trad": "對不起",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "duìbuqǐ"
     },
     {
       "id": "w-多-duo1",
@@ -2736,7 +2759,8 @@
         "gf2021Level": 1
       },
       "trad": "多",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "duō"
     },
     {
       "id": "w-多少-duo1shao5",
@@ -2841,7 +2865,8 @@
         "gf2021Level": 1
       },
       "trad": "多少",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "duōshao"
     },
     {
       "id": "w-儿子-er2zi5",
@@ -2946,7 +2971,8 @@
         "gf2021Level": 1
       },
       "trad": "兒子",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "érzi"
     },
     {
       "id": "w-二-er4",
@@ -3044,7 +3070,8 @@
         "gf2021Level": 1
       },
       "trad": "二",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "èr"
     },
     {
       "id": "w-饭店-fan4dian4",
@@ -3157,7 +3184,8 @@
       "measureWords": [
         "家",
         "个"
-      ]
+      ],
+      "pinyinSpoken": "fàndiàn"
     },
     {
       "id": "w-飞机-fei1ji1",
@@ -3264,7 +3292,8 @@
       "trad": "飛機",
       "measureWords": [
         "架"
-      ]
+      ],
+      "pinyinSpoken": "fēijī"
     },
     {
       "id": "w-分钟-fen1zhong1",
@@ -3369,7 +3398,8 @@
         "gf2021Level": 2
       },
       "trad": "分鐘",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "fēnzhōng"
     },
     {
       "id": "w-高兴-gao1xing4",
@@ -3468,7 +3498,8 @@
         "gf2021Level": 1
       },
       "trad": "高興",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "gāoxìng"
     },
     {
       "id": "w-个-ge4",
@@ -3502,7 +3533,7 @@
               {
                 "speaker": null,
                 "hanzi": "我是一个学生。",
-                "pinyin": "wǒ shì yī gè xuésheng.",
+                "pinyin": "wǒ shì yí gè xuésheng.",
                 "translation": {
                   "en": "I am a student.",
                   "es": "Soy un estudiante."
@@ -3523,7 +3554,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yí",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -3566,7 +3597,8 @@
         "gf2021Level": 1
       },
       "trad": "個",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "gè"
     },
     {
       "id": "w-工作-gong1zuo4",
@@ -3740,7 +3772,8 @@
         "个",
         "份",
         "项"
-      ]
+      ],
+      "pinyinSpoken": "gōngzuò"
     },
     {
       "id": "w-汉语-han4yu3",
@@ -3841,7 +3874,8 @@
       "trad": "漢語",
       "measureWords": [
         "门"
-      ]
+      ],
+      "pinyinSpoken": "Hànyǔ"
     },
     {
       "id": "w-好-hao3",
@@ -4007,7 +4041,8 @@
         "gf2021Level": 1
       },
       "trad": "好",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "hǎo"
     },
     {
       "id": "w-号-hao4",
@@ -4120,7 +4155,8 @@
         "gf2021Level": 1
       },
       "trad": "號",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "hào"
     },
     {
       "id": "w-喝-he1",
@@ -4212,7 +4248,8 @@
         "gf2021Level": 1
       },
       "trad": "喝",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "hē"
     },
     {
       "id": "w-和-he2",
@@ -4387,7 +4424,8 @@
         "gf2021Level": 1
       },
       "trad": "咊",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "hé"
     },
     {
       "id": "w-很-hen3",
@@ -4479,7 +4517,8 @@
         "gf2021Level": 1
       },
       "trad": "很",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "hěn"
     },
     {
       "id": "w-后面-hou4mian4",
@@ -4578,7 +4617,8 @@
         "gf2021Level": 3
       },
       "trad": "後面",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "hòumiàn"
     },
     {
       "id": "w-回-hui2",
@@ -4676,7 +4716,8 @@
         "gf2021Level": 1
       },
       "trad": "回",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "huí"
     },
     {
       "id": "w-会-hui4",
@@ -4762,7 +4803,8 @@
         "gf2021Level": 1
       },
       "trad": "會",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "huì"
     },
     {
       "id": "w-几-ji3",
@@ -4860,7 +4902,8 @@
         "gf2021Level": 1
       },
       "trad": "幾",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "jǐ"
     },
     {
       "id": "w-家-jia1",
@@ -4952,7 +4995,8 @@
         "gf2021Level": 1
       },
       "trad": "傢",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "jiā"
     },
     {
       "id": "w-叫-jiao4",
@@ -5050,7 +5094,8 @@
         "gf2021Level": 1
       },
       "trad": "叫",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "jiào"
     },
     {
       "id": "w-今天-jin1tian1",
@@ -5149,7 +5194,8 @@
         "gf2021Level": 1
       },
       "trad": "今天",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "jīntiān"
     },
     {
       "id": "w-九-jiu3",
@@ -5253,7 +5299,8 @@
         "gf2021Level": 1
       },
       "trad": "九",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "jiǔ"
     },
     {
       "id": "w-开-kai1",
@@ -5363,7 +5410,8 @@
         "gf2021Level": 1
       },
       "trad": "開",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "kāi"
     },
     {
       "id": "w-看-kan4",
@@ -5553,7 +5601,8 @@
         "gf2021Level": 1
       },
       "trad": "看",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "kàn"
     },
     {
       "id": "w-看见-kan4jian4",
@@ -5652,7 +5701,8 @@
         "gf2021Level": 1
       },
       "trad": "看見",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "kànjiàn"
     },
     {
       "id": "w-块-kuai4",
@@ -5762,7 +5812,8 @@
         "gf2021Level": 1
       },
       "trad": "塊",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "kuài"
     },
     {
       "id": "w-来-lai2",
@@ -5867,7 +5918,8 @@
         "gf2021Level": 1
       },
       "trad": "來",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "lái"
     },
     {
       "id": "w-老师-lao3shi1",
@@ -5987,7 +6039,8 @@
       "measureWords": [
         "个",
         "位"
-      ]
+      ],
+      "pinyinSpoken": "lǎoshī"
     },
     {
       "id": "w-了-le5",
@@ -6073,7 +6126,8 @@
         "gf2021Level": 1
       },
       "trad": "了",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "le"
     },
     {
       "id": "w-冷-leng3",
@@ -6165,7 +6219,8 @@
         "gf2021Level": 1
       },
       "trad": "冷",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "lěng"
     },
     {
       "id": "w-里-li3",
@@ -6263,7 +6318,8 @@
         "gf2021Level": 1
       },
       "trad": "裏",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "lǐ"
     },
     {
       "id": "w-零-ling2",
@@ -6372,7 +6428,8 @@
         "hsk20Level": 1
       },
       "trad": "零",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "líng"
     },
     {
       "id": "w-六-liu4",
@@ -6476,7 +6533,8 @@
         "gf2021Level": 1
       },
       "trad": "六",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "liù"
     },
     {
       "id": "w-妈妈-ma1ma5",
@@ -6517,7 +6575,7 @@
               {
                 "speaker": null,
                 "hanzi": "我妈妈不在家。",
-                "pinyin": "wǒ māma bù zài jiā.",
+                "pinyin": "wǒ māma bú zài jiā.",
                 "translation": {
                   "en": "My mom is not at home.",
                   "es": "Mi mamá no está en casa."
@@ -6538,7 +6596,7 @@
                   {
                     "kind": "word",
                     "text": "不",
-                    "pinyin": "bù",
+                    "pinyin": "bú",
                     "wordId": "w-不-bu4"
                   },
                   {
@@ -6583,7 +6641,8 @@
       "measureWords": [
         "个",
         "位"
-      ]
+      ],
+      "pinyinSpoken": "māma"
     },
     {
       "id": "w-吗-ma5",
@@ -6681,7 +6740,8 @@
         "gf2021Level": 1
       },
       "trad": "嗎",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "ma"
     },
     {
       "id": "w-买-mai3",
@@ -6715,7 +6775,7 @@
               {
                 "speaker": null,
                 "hanzi": "我买了一些苹果。",
-                "pinyin": "wǒ mǎi le yī xiē píngguǒ.",
+                "pinyin": "wǒ mǎi le yì xiē píngguǒ.",
                 "translation": {
                   "en": "I bought some apples.",
                   "es": "Compré unas manzanas."
@@ -6742,7 +6802,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yì",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -6785,7 +6845,8 @@
         "gf2021Level": 1
       },
       "trad": "買",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "mǎi"
     },
     {
       "id": "w-没关系-mei2guan1xi5",
@@ -6888,7 +6949,8 @@
         "gf2021Level": 1
       },
       "trad": "沒關係",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "méi guānxi"
     },
     {
       "id": "w-没有-mei2you3",
@@ -7048,7 +7110,8 @@
         "gf2021Level": 1
       },
       "trad": "沒有",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "méiyǒu"
     },
     {
       "id": "w-米饭-mi3fan4",
@@ -7147,7 +7210,8 @@
         "gf2021Level": 1
       },
       "trad": "米飯",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "mǐfàn"
     },
     {
       "id": "w-明天-ming2tian1",
@@ -7268,7 +7332,8 @@
         "gf2021Level": 1
       },
       "trad": "明天",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "míngtiān"
     },
     {
       "id": "w-名字-ming2zi5",
@@ -7375,7 +7440,8 @@
       "trad": "名字",
       "measureWords": [
         "个"
-      ]
+      ],
+      "pinyinSpoken": "míngzi"
     },
     {
       "id": "w-哪-na3",
@@ -7479,7 +7545,8 @@
         "gf2021Level": 1
       },
       "trad": "哪",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "nǎ"
     },
     {
       "id": "w-哪儿-na3r",
@@ -7570,7 +7637,8 @@
         "gf2021Level": 1
       },
       "trad": "哪兒",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "nǎr"
     },
     {
       "id": "w-那-na4",
@@ -7604,7 +7672,7 @@
               {
                 "speaker": null,
                 "hanzi": "我不认识那个人。",
-                "pinyin": "wǒ bù rènshi nà gè rén.",
+                "pinyin": "wǒ bú rènshi nà gè rén.",
                 "translation": {
                   "en": "I don't know that person.",
                   "es": "No conozco a esa persona."
@@ -7619,7 +7687,7 @@
                   {
                     "kind": "word",
                     "text": "不",
-                    "pinyin": "bù",
+                    "pinyin": "bú",
                     "wordId": "w-不-bu4"
                   },
                   {
@@ -7739,7 +7807,11 @@
         "gf2021Level": 1
       },
       "trad": "那",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "nà",
+      "variants": {
+        "那儿": "na4r"
+      }
     },
     {
       "id": "w-呢-ne5",
@@ -7907,7 +7979,8 @@
         "gf2021Level": 1
       },
       "trad": "呢",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "ne"
     },
     {
       "id": "w-能-neng2",
@@ -8012,7 +8085,8 @@
         "gf2021Level": 1
       },
       "trad": "能",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "néng"
     },
     {
       "id": "w-你-ni3",
@@ -8116,7 +8190,8 @@
         "gf2021Level": 1
       },
       "trad": "你",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "nǐ"
     },
     {
       "id": "w-年-nian2",
@@ -8228,7 +8303,8 @@
       "trad": "年",
       "measureWords": [
         "个"
-      ]
+      ],
+      "pinyinSpoken": "nián"
     },
     {
       "id": "w-女儿-nv3er2",
@@ -8333,7 +8409,8 @@
         "gf2021Level": 1
       },
       "trad": "女兒",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "nǚ'ér"
     },
     {
       "id": "w-朋友-peng2you5",
@@ -8447,7 +8524,8 @@
       "measureWords": [
         "个",
         "位"
-      ]
+      ],
+      "pinyinSpoken": "péngyou"
     },
     {
       "id": "w-漂亮-piao4liang5",
@@ -8552,7 +8630,8 @@
         "gf2021Level": 2
       },
       "trad": "漂亮",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "piàoliang"
     },
     {
       "id": "w-苹果-ping2guo3",
@@ -8672,7 +8751,8 @@
       "measureWords": [
         "个",
         "颗"
-      ]
+      ],
+      "pinyinSpoken": "píngguǒ"
     },
     {
       "id": "w-七-qi1",
@@ -8706,7 +8786,7 @@
               {
                 "speaker": null,
                 "hanzi": "一个星期有七天。",
-                "pinyin": "yī gè xīngqī yǒu qī tiān.",
+                "pinyin": "yí gè xīngqī yǒu qī tiān.",
                 "translation": {
                   "en": "A week has seven days.",
                   "es": "Una semana tiene siete días."
@@ -8715,7 +8795,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yí",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -8776,7 +8856,8 @@
         "gf2021Level": 1
       },
       "trad": "七",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "qī"
     },
     {
       "id": "w-钱-qian2",
@@ -8810,7 +8891,7 @@
               {
                 "speaker": null,
                 "hanzi": "一个苹果三块钱。",
-                "pinyin": "yī gè píngguǒ sān kuài qián.",
+                "pinyin": "yí gè píngguǒ sān kuài qián.",
                 "translation": {
                   "en": "One apple costs three yuan.",
                   "es": "Una manzana cuesta tres yuanes."
@@ -8819,7 +8900,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yí",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -8882,7 +8963,8 @@
       "trad": "錢",
       "measureWords": [
         "笔"
-      ]
+      ],
+      "pinyinSpoken": "qián"
     },
     {
       "id": "w-前面-qian2mian4",
@@ -9005,7 +9087,8 @@
         "gf2021Level": 3
       },
       "trad": "前面",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "qiánmiàn"
     },
     {
       "id": "w-请-qing3",
@@ -9103,7 +9186,8 @@
         "gf2021Level": 1
       },
       "trad": "請",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "qǐng"
     },
     {
       "id": "w-去-qu4",
@@ -9201,7 +9285,8 @@
         "gf2021Level": 1
       },
       "trad": "去",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "qù"
     },
     {
       "id": "w-热-re4",
@@ -9287,7 +9372,8 @@
         "gf2021Level": 1
       },
       "trad": "熱",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "rè"
     },
     {
       "id": "w-人-ren2",
@@ -9394,7 +9480,8 @@
       "measureWords": [
         "个",
         "位"
-      ]
+      ],
+      "pinyinSpoken": "rén"
     },
     {
       "id": "w-认识-ren4shi5",
@@ -9493,7 +9580,8 @@
         "gf2021Level": 1
       },
       "trad": "認識",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "rènshi"
     },
     {
       "id": "w-三-san1",
@@ -9591,7 +9679,8 @@
         "gf2021Level": 1
       },
       "trad": "三",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "sān"
     },
     {
       "id": "w-商店-shang1dian4",
@@ -9705,7 +9794,8 @@
       "measureWords": [
         "家",
         "个"
-      ]
+      ],
+      "pinyinSpoken": "shāngdiàn"
     },
     {
       "id": "w-上-shang4",
@@ -9797,7 +9887,8 @@
         "gf2021Level": 1
       },
       "trad": "上",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "shàng"
     },
     {
       "id": "w-上午-shang4wu3",
@@ -9903,7 +9994,8 @@
       "trad": "上午",
       "measureWords": [
         "个"
-      ]
+      ],
+      "pinyinSpoken": "shàngwǔ"
     },
     {
       "id": "w-少-shao3",
@@ -10007,7 +10099,8 @@
         "gf2021Level": 1
       },
       "trad": "少",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "shǎo"
     },
     {
       "id": "w-谁-shei2",
@@ -10105,7 +10198,8 @@
         "gf2021Level": 1
       },
       "trad": "誰",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "shéi"
     },
     {
       "id": "w-什么-shen2me5",
@@ -10204,7 +10298,8 @@
         "gf2021Level": 1
       },
       "trad": "什麼",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "shénme"
     },
     {
       "id": "w-十-shi2",
@@ -10296,7 +10391,8 @@
         "gf2021Level": 1
       },
       "trad": "十",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "shí"
     },
     {
       "id": "w-时候-shi2hou5",
@@ -10423,7 +10519,8 @@
         "gf2021Level": 1
       },
       "trad": "時候",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "shíhou"
     },
     {
       "id": "w-是-shi4",
@@ -10457,7 +10554,7 @@
               {
                 "speaker": null,
                 "hanzi": "他不是学生。",
-                "pinyin": "tā bù shì xuésheng.",
+                "pinyin": "tā bú shì xuésheng.",
                 "translation": {
                   "en": "He is not a student.",
                   "es": "Él no es estudiante."
@@ -10472,7 +10569,7 @@
                   {
                     "kind": "word",
                     "text": "不",
-                    "pinyin": "bù",
+                    "pinyin": "bú",
                     "wordId": "w-不-bu4"
                   },
                   {
@@ -10622,7 +10719,8 @@
         "gf2021Level": 1
       },
       "trad": "是",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "shì"
     },
     {
       "id": "w-书-shu1",
@@ -10718,7 +10816,8 @@
         "本",
         "册",
         "部"
-      ]
+      ],
+      "pinyinSpoken": "shū"
     },
     {
       "id": "w-水-shui3",
@@ -10822,7 +10921,8 @@
         "gf2021Level": 1
       },
       "trad": "水",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "shuǐ"
     },
     {
       "id": "w-水果-shui3guo3",
@@ -10935,7 +11035,8 @@
       "trad": "水果",
       "measureWords": [
         "个"
-      ]
+      ],
+      "pinyinSpoken": "shuǐguǒ"
     },
     {
       "id": "w-睡觉-shui4jiao4",
@@ -11034,7 +11135,8 @@
         "gf2021Level": 1
       },
       "trad": "睡覺",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "shuìjiào"
     },
     {
       "id": "w-说-shuo1",
@@ -11125,7 +11227,8 @@
         "gf2021Level": 1
       },
       "trad": "說",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "shuō"
     },
     {
       "id": "w-说话-shuo1hua4",
@@ -11218,7 +11321,8 @@
         "gf2021Level": 1
       },
       "trad": "說話",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "shuōhuà"
     },
     {
       "id": "w-四-si4",
@@ -11328,7 +11432,8 @@
         "gf2021Level": 1
       },
       "trad": "四",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "sì"
     },
     {
       "id": "w-岁-sui4",
@@ -11425,7 +11530,8 @@
         "gf2021Level": 1
       },
       "trad": "嵗",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "suì"
     },
     {
       "id": "w-他-ta1",
@@ -11523,7 +11629,8 @@
         "gf2021Level": 1
       },
       "trad": "他",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "tā"
     },
     {
       "id": "w-她-ta1",
@@ -11621,7 +11728,8 @@
         "gf2021Level": 1
       },
       "trad": "她",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "tā"
     },
     {
       "id": "w-太-tai4",
@@ -11725,7 +11833,8 @@
         "gf2021Level": 1
       },
       "trad": "太",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "tài"
     },
     {
       "id": "w-天气-tian1qi4",
@@ -11830,7 +11939,8 @@
         "gf2021Level": 1
       },
       "trad": "天氣",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "tiānqì"
     },
     {
       "id": "w-听-ting1",
@@ -11932,7 +12042,8 @@
         "gf2021Level": 1
       },
       "trad": "聽",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "tīng"
     },
     {
       "id": "w-同学-tong2xue2",
@@ -12038,7 +12149,8 @@
       "measureWords": [
         "位",
         "个"
-      ]
+      ],
+      "pinyinSpoken": "tóngxué"
     },
     {
       "id": "w-喂-wei4",
@@ -12140,7 +12252,8 @@
         "gf2021Level": 2
       },
       "trad": "喂",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "wèi"
     },
     {
       "id": "w-我-wo3",
@@ -12174,7 +12287,7 @@
               {
                 "speaker": null,
                 "hanzi": "我是一个学生。",
-                "pinyin": "wǒ shì yī gè xuésheng.",
+                "pinyin": "wǒ shì yí gè xuésheng.",
                 "translation": {
                   "en": "I am a student.",
                   "es": "Soy estudiante."
@@ -12195,7 +12308,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yí",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -12238,7 +12351,8 @@
         "gf2021Level": 1
       },
       "trad": "我",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "wǒ"
     },
     {
       "id": "w-我们-wo3men5",
@@ -12337,7 +12451,8 @@
         "gf2021Level": 1
       },
       "trad": "我們",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "wǒmen"
     },
     {
       "id": "w-五-wu3",
@@ -12423,7 +12538,8 @@
         "gf2021Level": 1
       },
       "trad": "五",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "wǔ"
     },
     {
       "id": "w-喜欢-xi3huan5",
@@ -12522,7 +12638,8 @@
         "gf2021Level": 1
       },
       "trad": "喜歡",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xǐhuan"
     },
     {
       "id": "w-下-xia4",
@@ -12737,7 +12854,8 @@
         "gf2021Level": 1
       },
       "trad": "下",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xià"
     },
     {
       "id": "w-下午-xia4wu3",
@@ -12778,7 +12896,7 @@
               {
                 "speaker": null,
                 "hanzi": "我今天下午不去学校了。",
-                "pinyin": "wǒ jīntiān xiàwǔ bù qù xuéxiào le.",
+                "pinyin": "wǒ jīntiān xiàwǔ bú qù xuéxiào le.",
                 "translation": {
                   "en": "I'm not going to school this afternoon.",
                   "es": "Esta tarde ya no voy a la escuela."
@@ -12805,7 +12923,7 @@
                   {
                     "kind": "word",
                     "text": "不",
-                    "pinyin": "bù",
+                    "pinyin": "bú",
                     "wordId": "w-不-bu4"
                   },
                   {
@@ -12856,7 +12974,8 @@
       "trad": "下午",
       "measureWords": [
         "个"
-      ]
+      ],
+      "pinyinSpoken": "xiàwǔ"
     },
     {
       "id": "w-下雨-xia4yu3",
@@ -12949,7 +13068,8 @@
         "gf2021Level": 1
       },
       "trad": "下雨",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xiàyǔ"
     },
     {
       "id": "w-先生-xian1sheng5",
@@ -13056,7 +13176,8 @@
       "trad": "先生",
       "measureWords": [
         "位"
-      ]
+      ],
+      "pinyinSpoken": "xiānsheng"
     },
     {
       "id": "w-现在-xian4zai4",
@@ -13154,7 +13275,8 @@
         "gf2021Level": 1
       },
       "trad": "現在",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xiànzài"
     },
     {
       "id": "w-想-xiang3",
@@ -13333,7 +13455,8 @@
         "gf2021Level": 1
       },
       "trad": "想",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xiǎng"
     },
     {
       "id": "w-小-xiao3",
@@ -13437,7 +13560,8 @@
         "gf2021Level": 1
       },
       "trad": "小",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xiǎo"
     },
     {
       "id": "w-小姐-xiao3jie3",
@@ -13544,7 +13668,8 @@
         "gf2021Level": 1
       },
       "trad": "小姐",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xiǎojiě"
     },
     {
       "id": "w-些-xie1",
@@ -13641,7 +13766,8 @@
         "hsk20Level": 1
       },
       "trad": "些",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xiē"
     },
     {
       "id": "w-写-xie3",
@@ -13745,7 +13871,8 @@
         "gf2021Level": 1
       },
       "trad": "寫",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xiě"
     },
     {
       "id": "w-谢谢-xie4xie5",
@@ -13847,7 +13974,8 @@
         "gf2021Level": 1
       },
       "trad": "謝謝",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xièxie"
     },
     {
       "id": "w-星期-xing1qi1",
@@ -13888,7 +14016,7 @@
               {
                 "speaker": null,
                 "hanzi": "一个星期有七天。",
-                "pinyin": "yī gè xīngqī yǒu qī tiān.",
+                "pinyin": "yí gè xīngqī yǒu qī tiān.",
                 "translation": {
                   "en": "A week has seven days.",
                   "es": "Una semana tiene siete días."
@@ -13897,7 +14025,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yí",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -13960,7 +14088,8 @@
       "trad": "星期",
       "measureWords": [
         "个"
-      ]
+      ],
+      "pinyinSpoken": "xīngqī"
     },
     {
       "id": "w-学生-xue2sheng5",
@@ -14077,7 +14206,8 @@
         "gf2021Level": 1
       },
       "trad": "學生",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xuésheng"
     },
     {
       "id": "w-学习-xue2xi2",
@@ -14182,7 +14312,8 @@
         "gf2021Level": 1
       },
       "trad": "學習",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xuéxí"
     },
     {
       "id": "w-学校-xue2xiao4",
@@ -14283,7 +14414,8 @@
       "trad": "學校",
       "measureWords": [
         "所"
-      ]
+      ],
+      "pinyinSpoken": "xuéxiào"
     },
     {
       "id": "w-一-yi1",
@@ -14317,7 +14449,7 @@
               {
                 "speaker": null,
                 "hanzi": "这儿一个人都没有。",
-                "pinyin": "zhèr yī gè rén dōu méiyǒu.",
+                "pinyin": "zhèr yí gè rén dōu méiyǒu.",
                 "translation": {
                   "en": "There's not a single person here.",
                   "es": "Aquí no hay ni una persona."
@@ -14333,7 +14465,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yí",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -14388,7 +14520,8 @@
         "gf2021Level": 1
       },
       "trad": "一",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "yī"
     },
     {
       "id": "w-一点儿-yi1dian3r",
@@ -14492,7 +14625,8 @@
         "gf2021Level": 1
       },
       "trad": "一點兒",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "yìdiǎnr"
     },
     {
       "id": "w-衣服-yi1fu5",
@@ -14618,7 +14752,8 @@
       "measureWords": [
         "件",
         "套"
-      ]
+      ],
+      "pinyinSpoken": "yīfu"
     },
     {
       "id": "w-医生-yi1sheng1",
@@ -14745,7 +14880,8 @@
         "个",
         "位",
         "名"
-      ]
+      ],
+      "pinyinSpoken": "yīshēng"
     },
     {
       "id": "w-医院-yi1yuan4",
@@ -14786,7 +14922,7 @@
               {
                 "speaker": null,
                 "hanzi": "这是一个大医院。",
-                "pinyin": "zhè shì yī gè dà yīyuàn.",
+                "pinyin": "zhè shì yí gè dà yīyuàn.",
                 "translation": {
                   "en": "This is a big hospital.",
                   "es": "Este es un hospital grande."
@@ -14807,7 +14943,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yí",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -14860,7 +14996,8 @@
         "所",
         "家",
         "座"
-      ]
+      ],
+      "pinyinSpoken": "yīyuàn"
     },
     {
       "id": "w-椅子-yi3zi5",
@@ -14968,7 +15105,8 @@
       "measureWords": [
         "把",
         "套"
-      ]
+      ],
+      "pinyinSpoken": "yǐzi"
     },
     {
       "id": "w-有-you3",
@@ -15002,7 +15140,7 @@
               {
                 "speaker": null,
                 "hanzi": "我有一个女儿。",
-                "pinyin": "wǒ yǒu yī gè nǚ'ér.",
+                "pinyin": "wǒ yǒu yí gè nǚ'ér.",
                 "translation": {
                   "en": "I have a daughter.",
                   "es": "Tengo una hija."
@@ -15023,7 +15161,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yí",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -15130,7 +15268,8 @@
         "gf2021Level": 1
       },
       "trad": "有",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "yǒu"
     },
     {
       "id": "w-月-yue4",
@@ -15164,7 +15303,7 @@
               {
                 "speaker": null,
                 "hanzi": "一年有12个月。",
-                "pinyin": "yī nián yǒu 12 gè yuè.",
+                "pinyin": "yì nián yǒu 12 gè yuè.",
                 "translation": {
                   "en": "A year has 12 months.",
                   "es": "Un año tiene 12 meses."
@@ -15173,7 +15312,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yì",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -15236,7 +15375,8 @@
       "measureWords": [
         "个",
         "轮"
-      ]
+      ],
+      "pinyinSpoken": "yuè"
     },
     {
       "id": "w-再见-zai4jian4",
@@ -15355,7 +15495,8 @@
         "gf2021Level": 1
       },
       "trad": "再見",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zàijiàn"
     },
     {
       "id": "w-在-zai4",
@@ -15506,7 +15647,8 @@
         "gf2021Level": 1
       },
       "trad": "在",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zài"
     },
     {
       "id": "w-怎么-zen3me5",
@@ -15605,7 +15747,8 @@
         "gf2021Level": 1
       },
       "trad": "怎麼",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zěnme"
     },
     {
       "id": "w-怎么样-zen3me5yang4",
@@ -15721,7 +15864,8 @@
         "gf2021Level": 2
       },
       "trad": "怎麼樣",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zěnmeyàng"
     },
     {
       "id": "w-这-zhe4",
@@ -15902,7 +16046,11 @@
         "gf2021Level": 1
       },
       "trad": "這",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zhè",
+      "variants": {
+        "这儿": "zhe4r"
+      }
     },
     {
       "id": "w-中国-zhong1guo2",
@@ -16007,7 +16155,8 @@
         "gf2021Level": 1
       },
       "trad": "中國",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "Zhōngguó"
     },
     {
       "id": "w-中午-zhong1wu3",
@@ -16114,7 +16263,8 @@
       "trad": "中午",
       "measureWords": [
         "个"
-      ]
+      ],
+      "pinyinSpoken": "zhōngwǔ"
     },
     {
       "id": "w-住-zhu4",
@@ -16230,7 +16380,8 @@
         "gf2021Level": 1
       },
       "trad": "住",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zhù"
     },
     {
       "id": "w-桌子-zhuo1zi5",
@@ -16332,7 +16483,8 @@
       "measureWords": [
         "张",
         "套"
-      ]
+      ],
+      "pinyinSpoken": "zhuōzi"
     },
     {
       "id": "w-字-zi4",
@@ -16438,7 +16590,8 @@
       "trad": "字",
       "measureWords": [
         "个"
-      ]
+      ],
+      "pinyinSpoken": "zì"
     },
     {
       "id": "w-昨天-zuo2tian1",
@@ -16543,7 +16696,8 @@
         "gf2021Level": 1
       },
       "trad": "昨天",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zuótiān"
     },
     {
       "id": "w-坐-zuo4",
@@ -16577,7 +16731,7 @@
               {
                 "speaker": null,
                 "hanzi": "他一个下午都坐在电视前。",
-                "pinyin": "tā yī gè xiàwǔ dōu zuò zài diànshì qián.",
+                "pinyin": "tā yí gè xiàwǔ dōu zuò zài diànshì qián.",
                 "translation": {
                   "en": "He sat in front of the TV all afternoon.",
                   "es": "Se pasó toda la tarde sentado delante de la televisión."
@@ -16592,7 +16746,7 @@
                   {
                     "kind": "word",
                     "text": "一",
-                    "pinyin": "yī",
+                    "pinyin": "yí",
                     "wordId": "w-一-yi1"
                   },
                   {
@@ -16729,7 +16883,8 @@
         "gf2021Level": 1
       },
       "trad": "坐",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zuò"
     },
     {
       "id": "w-做-zuo4",
@@ -16909,7 +17064,8 @@
         "gf2021Level": 1
       },
       "trad": "做",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zuò"
     },
     {
       "id": "w-们-men5",
@@ -16943,7 +17099,8 @@
         "hsk2025Index": 124
       },
       "trad": "們",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "men"
     },
     {
       "id": "w-他们-ta1men5",
@@ -16985,7 +17142,8 @@
         "gf2021Level": 1
       },
       "trad": "他們",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "tāmen"
     },
     {
       "id": "w-你们-ni3men5",
@@ -17027,7 +17185,8 @@
         "gf2021Level": 1
       },
       "trad": "你們",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "nǐmen"
     },
     {
       "id": "w-李-li3",
@@ -17058,7 +17217,8 @@
       ],
       "tags": {},
       "trad": "李",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "Lǐ"
     },
     {
       "id": "w-李明-li3ming2",
@@ -17096,7 +17256,8 @@
       ],
       "tags": {},
       "trad": "李明",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "Lǐ Míng"
     },
     {
       "id": "w-王-wang2",
@@ -17127,7 +17288,8 @@
       ],
       "tags": {},
       "trad": "王",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "Wáng"
     },
     {
       "id": "w-车-che1",
@@ -17164,7 +17326,8 @@
       "trad": "車",
       "measureWords": [
         "辆"
-      ]
+      ],
+      "pinyinSpoken": "chē"
     },
     {
       "id": "w-开车-kai1che1",
@@ -17206,7 +17369,8 @@
         "gf2021Level": 1
       },
       "trad": "開車",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "kāichē"
     },
     {
       "id": "w-今年-jin1nian2",
@@ -17248,7 +17412,8 @@
         "gf2021Level": 1
       },
       "trad": "今年",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "jīnnián"
     },
     {
       "id": "w-吧-ba5",
@@ -17284,7 +17449,8 @@
         "gf2021Level": 1
       },
       "trad": "吧",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "ba"
     },
     {
       "id": "w-火车站-huo3che1zhan4",
@@ -17331,7 +17497,8 @@
         "hsk20Level": 1
       },
       "trad": "火車站",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "huǒchēzhàn"
     },
     {
       "id": "w-日-ri4",
@@ -17367,7 +17534,8 @@
         "gf2021Level": 1
       },
       "trad": "日",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "rì"
     },
     {
       "id": "w-没-mei2",
@@ -17403,7 +17571,8 @@
         "gf2021Level": 1
       },
       "trad": "没",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "méi"
     },
     {
       "id": "w-天-tian1",
@@ -17438,7 +17607,8 @@
         "gf2021Level": 1
       },
       "trad": "天",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "tiān"
     },
     {
       "id": "w-学-xue2",
@@ -17473,7 +17643,8 @@
         "gf2021Level": 1
       },
       "trad": "學",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xué"
     },
     {
       "id": "w-下面-xia4mian4",
@@ -17515,7 +17686,8 @@
         "gf2021Level": 3
       },
       "trad": "下面",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xiàmiàn"
     },
     {
       "id": "w-超市-chao1shi4",
@@ -17560,7 +17732,8 @@
       "trad": "超市",
       "measureWords": [
         "家"
-      ]
+      ],
+      "pinyinSpoken": "chāoshì"
     },
     {
       "id": "w-杯-bei1",
@@ -17593,7 +17766,8 @@
         "gf2021Level": 1
       },
       "trad": "杯",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "bēi"
     },
     {
       "id": "w-汉字-han4zi4",
@@ -17637,7 +17811,8 @@
       "trad": "漢字",
       "measureWords": [
         "个"
-      ]
+      ],
+      "pinyinSpoken": "Hànzì"
     },
     {
       "id": "w-休息-xiu1xi5",
@@ -17680,7 +17855,8 @@
         "gf2021Level": 1
       },
       "trad": "休息",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xiūxi"
     },
     {
       "id": "w-就-jiu4",
@@ -17716,7 +17892,8 @@
         "gf2021Level": 1
       },
       "trad": "就",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "jiù"
     },
     {
       "id": "w-高-gao1",
@@ -17752,7 +17929,8 @@
         "gf2021Level": 1
       },
       "trad": "高",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "gāo"
     },
     {
       "id": "w-两-liang3",
@@ -17788,7 +17966,8 @@
         "gf2021Level": 1
       },
       "trad": "兩",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "liǎng"
     },
     {
       "id": "w-真-zhen1",
@@ -17824,7 +18003,8 @@
         "gf2021Level": 1
       },
       "trad": "真",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zhēn"
     },
     {
       "id": "w-还-hai2",
@@ -17860,7 +18040,8 @@
         "gf2021Level": 1
       },
       "trad": "還",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "hái"
     },
     {
       "id": "w-非常-fei1chang2",
@@ -17903,7 +18084,8 @@
         "gf2021Level": 1
       },
       "trad": "非常",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "fēicháng"
     },
     {
       "id": "w-小猫-xiao3mao1",
@@ -17941,7 +18123,8 @@
       ],
       "tags": {},
       "trad": "小猫",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xiǎo māo"
     },
     {
       "id": "w-小狗-xiao3gou3",
@@ -17979,7 +18162,8 @@
       ],
       "tags": {},
       "trad": "小狗",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "xiǎo gǒu"
     },
     {
       "id": "w-也-ye3",
@@ -18015,7 +18199,8 @@
         "gf2021Level": 1
       },
       "trad": "也",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "yě"
     },
     {
       "id": "w-只-zhi3",
@@ -18051,7 +18236,8 @@
         "gf2021Level": 2
       },
       "trad": "只",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zhǐ"
     },
     {
       "id": "w-吃饭-chi1fan4",
@@ -18091,7 +18277,8 @@
         "gf2021Level": 1
       },
       "trad": "吃飯",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "chīfàn"
     },
     {
       "id": "w-前-qian2",
@@ -18126,7 +18313,8 @@
         "gf2021Level": 1
       },
       "trad": "前",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "qián"
     },
     {
       "id": "w-点儿-dian3r",
@@ -18157,7 +18345,8 @@
       ],
       "tags": {},
       "trad": "点儿",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "diǎnr"
     },
     {
       "id": "w-这里-zhe4li3",
@@ -18199,7 +18388,8 @@
         "gf2021Level": 1
       },
       "trad": "這裏",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "zhèlǐ"
     },
     {
       "id": "w-雨-yu3",
@@ -18237,7 +18427,8 @@
       "measureWords": [
         "阵",
         "场"
-      ]
+      ],
+      "pinyinSpoken": "yǔ"
     },
     {
       "id": "w-王兰-wang2lan2",
@@ -18275,7 +18466,8 @@
       ],
       "tags": {},
       "trad": "王蘭",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "Wáng Lán"
     },
     {
       "id": "w-好吃-hao3chi1",
@@ -18318,7 +18510,8 @@
         "gf2021Level": 1
       },
       "trad": "好吃",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "hǎochī"
     },
     {
       "id": "w-见-jian4",
@@ -18353,7 +18546,8 @@
         "gf2021Level": 1
       },
       "trad": "見",
-      "measureWords": []
+      "measureWords": [],
+      "pinyinSpoken": "jiàn"
     },
     {
       "id": "w-国-guo2",
@@ -18390,7 +18584,8 @@
       "trad": "國",
       "measureWords": [
         "个"
-      ]
+      ],
+      "pinyinSpoken": "guó"
     }
   ]
 }

@@ -18,9 +18,55 @@
         {
           "line": {
             "zh": "你好！你叫什么名字？",
-            "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+            "pinyin": "nǐ hǎo! nǐ jiào shénme míngzi?",
             "es": "¡Hola! ¿Cómo te llamas?",
-            "en": "Hi! What's your name?"
+            "en": "Hi! What's your name?",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "你",
+                "wordId": "w-你-ni3",
+                "pinyin": "nǐ"
+              },
+              {
+                "kind": "word",
+                "text": "好",
+                "wordId": "w-好-hao3",
+                "pinyin": "hǎo"
+              },
+              {
+                "kind": "punct",
+                "text": "！"
+              },
+              {
+                "kind": "word",
+                "text": "你",
+                "wordId": "w-你-ni3",
+                "pinyin": "nǐ"
+              },
+              {
+                "kind": "word",
+                "text": "叫",
+                "wordId": "w-叫-jiao4",
+                "pinyin": "jiào"
+              },
+              {
+                "kind": "word",
+                "text": "什么",
+                "wordId": "w-什么-shen2me5",
+                "pinyin": "shénme"
+              },
+              {
+                "kind": "word",
+                "text": "名字",
+                "wordId": "w-名字-ming2zi5",
+                "pinyin": "míngzi"
+              },
+              {
+                "kind": "punct",
+                "text": "？"
+              }
+            ]
           },
           "answer": "你好！我叫李明。",
           "options": [
@@ -31,7 +77,48 @@
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "你",
+                  "wordId": "w-你-ni3",
+                  "pinyin": "nǐ"
+                },
+                {
+                  "kind": "word",
+                  "text": "好",
+                  "wordId": "w-好-hao3",
+                  "pinyin": "hǎo"
+                },
+                {
+                  "kind": "punct",
+                  "text": "！"
+                },
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "叫",
+                  "wordId": "w-叫-jiao4",
+                  "pinyin": "jiào"
+                },
+                {
+                  "kind": "support",
+                  "text": "李明",
+                  "supportId": "w-李明-li3ming2",
+                  "pinyin": "Lǐ Míng"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "nǐ hǎo! wǒ jiào Lǐ Míng."
             },
             {
               "zh": "谢谢！",
@@ -40,7 +127,20 @@
               "why": {
                 "es": "Te preguntan el nombre; 谢谢 no responde.",
                 "en": "They asked your name; 谢谢 doesn't answer."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "谢谢",
+                  "wordId": "w-谢谢-xie4xie5",
+                  "pinyin": "xièxie"
+                },
+                {
+                  "kind": "punct",
+                  "text": "！"
+                }
+              ],
+              "pinyin": "xièxie!"
             },
             {
               "zh": "我很好。",
@@ -49,16 +149,77 @@
               "why": {
                 "es": "Eso responde a «¿cómo estás?», no a «¿cómo te llamas?».",
                 "en": "That answers 'how are you?', not 'what's your name?'."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "很",
+                  "wordId": "w-很-hen3",
+                  "pinyin": "hěn"
+                },
+                {
+                  "kind": "word",
+                  "text": "好",
+                  "wordId": "w-好-hao3",
+                  "pinyin": "hǎo"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒ hěn hǎo."
             }
           ]
         },
         {
           "line": {
             "zh": "你是中国人吗？",
-            "pinyin": "Nǐ shì Zhōngguó rén ma?",
+            "pinyin": "nǐ shì Zhōngguó rén ma?",
             "es": "¿Eres chino?",
-            "en": "Are you Chinese?"
+            "en": "Are you Chinese?",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "你",
+                "wordId": "w-你-ni3",
+                "pinyin": "nǐ"
+              },
+              {
+                "kind": "word",
+                "text": "是",
+                "wordId": "w-是-shi4",
+                "pinyin": "shì"
+              },
+              {
+                "kind": "word",
+                "text": "中国",
+                "wordId": "w-中国-zhong1guo2",
+                "pinyin": "Zhōngguó"
+              },
+              {
+                "kind": "word",
+                "text": "人",
+                "wordId": "w-人-ren2",
+                "pinyin": "rén"
+              },
+              {
+                "kind": "word",
+                "text": "吗",
+                "wordId": "w-吗-ma5",
+                "pinyin": "ma"
+              },
+              {
+                "kind": "punct",
+                "text": "？"
+              }
+            ]
           },
           "answer": "不是，我不是中国人。",
           "options": [
@@ -69,16 +230,107 @@
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "不",
+                  "wordId": "w-不-bu4",
+                  "pinyin": "bú"
+                },
+                {
+                  "kind": "word",
+                  "text": "是",
+                  "wordId": "w-是-shi4",
+                  "pinyin": "shì"
+                },
+                {
+                  "kind": "punct",
+                  "text": "，"
+                },
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "不",
+                  "wordId": "w-不-bu4",
+                  "pinyin": "bú"
+                },
+                {
+                  "kind": "word",
+                  "text": "是",
+                  "wordId": "w-是-shi4",
+                  "pinyin": "shì"
+                },
+                {
+                  "kind": "word",
+                  "text": "中国",
+                  "wordId": "w-中国-zhong1guo2",
+                  "pinyin": "Zhōngguó"
+                },
+                {
+                  "kind": "word",
+                  "text": "人",
+                  "wordId": "w-人-ren2",
+                  "pinyin": "rén"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "bú shì, wǒ bú shì Zhōngguó rén."
             },
             {
-              "zh": "我没是中国人。",
+              "zh": "我是不中国人。",
               "es": "(incorrecto)",
               "en": "(incorrect)",
               "why": {
-                "es": "是 se niega con 不, nunca con 没.",
-                "en": "是 is negated with 不, never 没."
-              }
+                "en": "Put 不 before 是.",
+                "es": "Coloca 不 antes de 是."
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "是",
+                  "wordId": "w-是-shi4",
+                  "pinyin": "shì"
+                },
+                {
+                  "kind": "word",
+                  "text": "不",
+                  "wordId": "w-不-bu4",
+                  "pinyin": "bù"
+                },
+                {
+                  "kind": "word",
+                  "text": "中国",
+                  "wordId": "w-中国-zhong1guo2",
+                  "pinyin": "Zhōngguó"
+                },
+                {
+                  "kind": "word",
+                  "text": "人",
+                  "wordId": "w-人-ren2",
+                  "pinyin": "rén"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒ shì bù Zhōngguó rén.",
+              "review": "pending"
             },
             {
               "zh": "中国人吗？",
@@ -87,16 +339,71 @@
               "why": {
                 "es": "Repite la pregunta en vez de responderla.",
                 "en": "It repeats the question instead of answering it."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "中国",
+                  "wordId": "w-中国-zhong1guo2",
+                  "pinyin": "Zhōngguó"
+                },
+                {
+                  "kind": "word",
+                  "text": "人",
+                  "wordId": "w-人-ren2",
+                  "pinyin": "rén"
+                },
+                {
+                  "kind": "word",
+                  "text": "吗",
+                  "wordId": "w-吗-ma5",
+                  "pinyin": "ma"
+                },
+                {
+                  "kind": "punct",
+                  "text": "？"
+                }
+              ],
+              "pinyin": "Zhōngguó rén ma?"
             }
           ]
         },
         {
           "line": {
             "zh": "认识你很高兴！",
-            "pinyin": "Rènshi nǐ hěn gāoxìng!",
+            "pinyin": "rènshi nǐ hěn gāoxìng!",
             "es": "¡Encantado de conocerte!",
-            "en": "Nice to meet you!"
+            "en": "Nice to meet you!",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "认识",
+                "wordId": "w-认识-ren4shi5",
+                "pinyin": "rènshi"
+              },
+              {
+                "kind": "word",
+                "text": "你",
+                "wordId": "w-你-ni3",
+                "pinyin": "nǐ"
+              },
+              {
+                "kind": "word",
+                "text": "很",
+                "wordId": "w-很-hen3",
+                "pinyin": "hěn"
+              },
+              {
+                "kind": "word",
+                "text": "高兴",
+                "wordId": "w-高兴-gao1xing4",
+                "pinyin": "gāoxìng"
+              },
+              {
+                "kind": "punct",
+                "text": "！"
+              }
+            ]
           },
           "answer": "我也很高兴！",
           "options": [
@@ -107,7 +414,38 @@
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "support",
+                  "text": "也",
+                  "supportId": "w-也-ye3",
+                  "pinyin": "yě"
+                },
+                {
+                  "kind": "word",
+                  "text": "很",
+                  "wordId": "w-很-hen3",
+                  "pinyin": "hěn"
+                },
+                {
+                  "kind": "word",
+                  "text": "高兴",
+                  "wordId": "w-高兴-gao1xing4",
+                  "pinyin": "gāoxìng"
+                },
+                {
+                  "kind": "punct",
+                  "text": "！"
+                }
+              ],
+              "pinyin": "wǒ yě hěn gāoxìng!"
             },
             {
               "zh": "不客气。",
@@ -116,7 +454,20 @@
               "why": {
                 "es": "不客气 responde a 谢谢, no a «encantado».",
                 "en": "不客气 answers 谢谢, not 'nice to meet you'."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "不客气",
+                  "wordId": "w-不客气-bu4ke4qi5",
+                  "pinyin": "búkèqi"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "búkèqi."
             },
             {
               "zh": "再见！",
@@ -125,10 +476,26 @@
               "why": {
                 "es": "Despedirse aquí sería cortante: devuelve el saludo.",
                 "en": "Saying bye here is abrupt: return the greeting."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "再见",
+                  "wordId": "w-再见-zai4jian4",
+                  "pinyin": "zàijiàn"
+                },
+                {
+                  "kind": "punct",
+                  "text": "！"
+                }
+              ],
+              "pinyin": "zàijiàn!"
             }
           ]
         }
+      ],
+      "unitIds": [
+        "hsk1-u02"
       ]
     },
     {
@@ -147,9 +514,55 @@
         {
           "line": {
             "zh": "你好！你们几个人？",
-            "pinyin": "Nǐ hǎo! Nǐmen jǐ ge rén?",
+            "pinyin": "nǐ hǎo! nǐmen jǐ gè rén?",
             "es": "¡Hola! ¿Cuántos son?",
-            "en": "Hello! How many of you?"
+            "en": "Hello! How many of you?",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "你",
+                "wordId": "w-你-ni3",
+                "pinyin": "nǐ"
+              },
+              {
+                "kind": "word",
+                "text": "好",
+                "wordId": "w-好-hao3",
+                "pinyin": "hǎo"
+              },
+              {
+                "kind": "punct",
+                "text": "！"
+              },
+              {
+                "kind": "support",
+                "text": "你们",
+                "supportId": "w-你们-ni3men5",
+                "pinyin": "nǐmen"
+              },
+              {
+                "kind": "word",
+                "text": "几",
+                "wordId": "w-几-ji3",
+                "pinyin": "jǐ"
+              },
+              {
+                "kind": "word",
+                "text": "个",
+                "wordId": "w-个-ge4",
+                "pinyin": "gè"
+              },
+              {
+                "kind": "word",
+                "text": "人",
+                "wordId": "w-人-ren2",
+                "pinyin": "rén"
+              },
+              {
+                "kind": "punct",
+                "text": "？"
+              }
+            ]
           },
           "answer": "两个人。",
           "options": [
@@ -160,7 +573,32 @@
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "support",
+                  "text": "两",
+                  "supportId": "w-两-liang3",
+                  "pinyin": "liǎng"
+                },
+                {
+                  "kind": "word",
+                  "text": "个",
+                  "wordId": "w-个-ge4",
+                  "pinyin": "gè"
+                },
+                {
+                  "kind": "word",
+                  "text": "人",
+                  "wordId": "w-人-ren2",
+                  "pinyin": "rén"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "liǎng gè rén."
             },
             {
               "zh": "二个人。",
@@ -169,7 +607,32 @@
               "why": {
                 "es": "Antes de un clasificador se dice 两, no 二.",
                 "en": "Before a measure word, say 两, not 二."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "二",
+                  "wordId": "w-二-er4",
+                  "pinyin": "èr"
+                },
+                {
+                  "kind": "word",
+                  "text": "个",
+                  "wordId": "w-个-ge4",
+                  "pinyin": "gè"
+                },
+                {
+                  "kind": "word",
+                  "text": "人",
+                  "wordId": "w-人-ren2",
+                  "pinyin": "rén"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "èr gè rén."
             },
             {
               "zh": "我们是人。",
@@ -178,16 +641,71 @@
               "why": {
                 "es": "Preguntan cuántos, no qué son.",
                 "en": "They asked how many, not what you are."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我们",
+                  "wordId": "w-我们-wo3men5",
+                  "pinyin": "wǒmen"
+                },
+                {
+                  "kind": "word",
+                  "text": "是",
+                  "wordId": "w-是-shi4",
+                  "pinyin": "shì"
+                },
+                {
+                  "kind": "word",
+                  "text": "人",
+                  "wordId": "w-人-ren2",
+                  "pinyin": "rén"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒmen shì rén."
             }
           ]
         },
         {
           "line": {
             "zh": "你们想喝什么？",
-            "pinyin": "Nǐmen xiǎng hē shénme?",
+            "pinyin": "nǐmen xiǎng hē shénme?",
             "es": "¿Qué quieren tomar?",
-            "en": "What would you like to drink?"
+            "en": "What would you like to drink?",
+            "tokens": [
+              {
+                "kind": "support",
+                "text": "你们",
+                "supportId": "w-你们-ni3men5",
+                "pinyin": "nǐmen"
+              },
+              {
+                "kind": "word",
+                "text": "想",
+                "wordId": "w-想-xiang3",
+                "pinyin": "xiǎng"
+              },
+              {
+                "kind": "word",
+                "text": "喝",
+                "wordId": "w-喝-he1",
+                "pinyin": "hē"
+              },
+              {
+                "kind": "word",
+                "text": "什么",
+                "wordId": "w-什么-shen2me5",
+                "pinyin": "shénme"
+              },
+              {
+                "kind": "punct",
+                "text": "？"
+              }
+            ]
           },
           "answer": "我们想喝茶。",
           "options": [
@@ -198,7 +716,38 @@
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我们",
+                  "wordId": "w-我们-wo3men5",
+                  "pinyin": "wǒmen"
+                },
+                {
+                  "kind": "word",
+                  "text": "想",
+                  "wordId": "w-想-xiang3",
+                  "pinyin": "xiǎng"
+                },
+                {
+                  "kind": "word",
+                  "text": "喝",
+                  "wordId": "w-喝-he1",
+                  "pinyin": "hē"
+                },
+                {
+                  "kind": "word",
+                  "text": "茶",
+                  "wordId": "w-茶-cha2",
+                  "pinyin": "chá"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒmen xiǎng hē chá."
             },
             {
               "zh": "我们想吃米饭。",
@@ -207,7 +756,38 @@
               "why": {
                 "es": "Preguntan qué quieren beber (喝), no comer.",
                 "en": "They asked what to drink (喝), not eat."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我们",
+                  "wordId": "w-我们-wo3men5",
+                  "pinyin": "wǒmen"
+                },
+                {
+                  "kind": "word",
+                  "text": "想",
+                  "wordId": "w-想-xiang3",
+                  "pinyin": "xiǎng"
+                },
+                {
+                  "kind": "word",
+                  "text": "吃",
+                  "wordId": "w-吃-chi1",
+                  "pinyin": "chī"
+                },
+                {
+                  "kind": "word",
+                  "text": "米饭",
+                  "wordId": "w-米饭-mi3fan4",
+                  "pinyin": "mǐfàn"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒmen xiǎng chī mǐfàn."
             },
             {
               "zh": "我们喝。",
@@ -216,16 +796,76 @@
               "why": {
                 "es": "Falta qué: 喝 necesita un objeto aquí.",
                 "en": "Missing what: 喝 needs an object here."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我们",
+                  "wordId": "w-我们-wo3men5",
+                  "pinyin": "wǒmen"
+                },
+                {
+                  "kind": "word",
+                  "text": "喝",
+                  "wordId": "w-喝-he1",
+                  "pinyin": "hē"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒmen hē."
             }
           ]
         },
         {
           "line": {
-            "zh": "好的。一共二十块。",
-            "pinyin": "Hǎo de. Yígòng èrshí kuài.",
-            "es": "Muy bien. Son veinte yuanes en total.",
-            "en": "OK. Twenty yuan altogether."
+            "zh": "好的。二十块。",
+            "pinyin": "hǎo de. èr shí kuài.",
+            "es": "Muy bien. Son veinte yuanes.",
+            "en": "OK. Twenty yuan.",
+            "review": "pending",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "好",
+                "wordId": "w-好-hao3",
+                "pinyin": "hǎo"
+              },
+              {
+                "kind": "word",
+                "text": "的",
+                "wordId": "w-的-de5",
+                "pinyin": "de"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              },
+              {
+                "kind": "word",
+                "text": "二",
+                "wordId": "w-二-er4",
+                "pinyin": "èr"
+              },
+              {
+                "kind": "word",
+                "text": "十",
+                "wordId": "w-十-shi2",
+                "pinyin": "shí"
+              },
+              {
+                "kind": "word",
+                "text": "块",
+                "wordId": "w-块-kuai4",
+                "pinyin": "kuài"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
           },
           "answer": "好，谢谢！",
           "options": [
@@ -236,7 +876,30 @@
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "好",
+                  "wordId": "w-好-hao3",
+                  "pinyin": "hǎo"
+                },
+                {
+                  "kind": "punct",
+                  "text": "，"
+                },
+                {
+                  "kind": "word",
+                  "text": "谢谢",
+                  "wordId": "w-谢谢-xie4xie5",
+                  "pinyin": "xièxie"
+                },
+                {
+                  "kind": "punct",
+                  "text": "！"
+                }
+              ],
+              "pinyin": "hǎo, xièxie!"
             },
             {
               "zh": "多少钱？",
@@ -245,7 +908,26 @@
               "why": {
                 "es": "Ya te dijeron el precio: veinte yuanes.",
                 "en": "They already told you the price: twenty yuan."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "多少",
+                  "wordId": "w-多少-duo1shao5",
+                  "pinyin": "duōshao"
+                },
+                {
+                  "kind": "word",
+                  "text": "钱",
+                  "wordId": "w-钱-qian2",
+                  "pinyin": "qián"
+                },
+                {
+                  "kind": "punct",
+                  "text": "？"
+                }
+              ],
+              "pinyin": "duōshao qián?"
             },
             {
               "zh": "没关系。",
@@ -254,10 +936,26 @@
               "why": {
                 "es": "没关系 responde a una disculpa.",
                 "en": "没关系 answers an apology."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "没关系",
+                  "wordId": "w-没关系-mei2guan1xi5",
+                  "pinyin": "méi guānxi"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "méi guānxi."
             }
           ]
         }
+      ],
+      "unitIds": [
+        "hsk1-u12"
       ]
     },
     {
@@ -276,9 +974,55 @@
         {
           "line": {
             "zh": "你好，你想买什么？",
-            "pinyin": "Nǐ hǎo, nǐ xiǎng mǎi shénme?",
+            "pinyin": "nǐ hǎo, nǐ xiǎng mǎi shénme?",
             "es": "Hola, ¿qué quieres comprar?",
-            "en": "Hello, what would you like to buy?"
+            "en": "Hello, what would you like to buy?",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "你",
+                "wordId": "w-你-ni3",
+                "pinyin": "nǐ"
+              },
+              {
+                "kind": "word",
+                "text": "好",
+                "wordId": "w-好-hao3",
+                "pinyin": "hǎo"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "你",
+                "wordId": "w-你-ni3",
+                "pinyin": "nǐ"
+              },
+              {
+                "kind": "word",
+                "text": "想",
+                "wordId": "w-想-xiang3",
+                "pinyin": "xiǎng"
+              },
+              {
+                "kind": "word",
+                "text": "买",
+                "wordId": "w-买-mai3",
+                "pinyin": "mǎi"
+              },
+              {
+                "kind": "word",
+                "text": "什么",
+                "wordId": "w-什么-shen2me5",
+                "pinyin": "shénme"
+              },
+              {
+                "kind": "punct",
+                "text": "？"
+              }
+            ]
           },
           "answer": "我想买一个杯子。",
           "options": [
@@ -289,7 +1033,50 @@
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "想",
+                  "wordId": "w-想-xiang3",
+                  "pinyin": "xiǎng"
+                },
+                {
+                  "kind": "word",
+                  "text": "买",
+                  "wordId": "w-买-mai3",
+                  "pinyin": "mǎi"
+                },
+                {
+                  "kind": "word",
+                  "text": "一",
+                  "wordId": "w-一-yi1",
+                  "pinyin": "yí"
+                },
+                {
+                  "kind": "word",
+                  "text": "个",
+                  "wordId": "w-个-ge4",
+                  "pinyin": "gè"
+                },
+                {
+                  "kind": "word",
+                  "text": "杯子",
+                  "wordId": "w-杯子-bei1zi5",
+                  "pinyin": "bēizi"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒ xiǎng mǎi yí gè bēizi."
             },
             {
               "zh": "我想买一杯子。",
@@ -298,25 +1085,130 @@
               "why": {
                 "es": "Falta el clasificador: 一个杯子.",
                 "en": "The measure word is missing: 一个杯子."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "想",
+                  "wordId": "w-想-xiang3",
+                  "pinyin": "xiǎng"
+                },
+                {
+                  "kind": "word",
+                  "text": "买",
+                  "wordId": "w-买-mai3",
+                  "pinyin": "mǎi"
+                },
+                {
+                  "kind": "word",
+                  "text": "一",
+                  "wordId": "w-一-yi1",
+                  "pinyin": "yì"
+                },
+                {
+                  "kind": "word",
+                  "text": "杯子",
+                  "wordId": "w-杯子-bei1zi5",
+                  "pinyin": "bēizi"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒ xiǎng mǎi yì bēizi."
             },
             {
-              "zh": "我想卖杯子。",
-              "es": "Quiero vender tazas.",
-              "en": "I want to sell cups.",
+              "zh": "我想喝杯子。",
+              "es": "Quiero beber una taza.",
+              "en": "I want to drink a cup.",
               "why": {
-                "es": "卖 (mài) es vender; comprar es 买 (mǎi).",
-                "en": "卖 (mài) is to sell; to buy is 买 (mǎi)."
-              }
+                "en": "喝 is to drink. 买 is to buy.",
+                "es": "喝 significa beber y 买 significa comprar."
+              },
+              "review": "pending",
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "想",
+                  "wordId": "w-想-xiang3",
+                  "pinyin": "xiǎng"
+                },
+                {
+                  "kind": "word",
+                  "text": "喝",
+                  "wordId": "w-喝-he1",
+                  "pinyin": "hē"
+                },
+                {
+                  "kind": "word",
+                  "text": "杯子",
+                  "wordId": "w-杯子-bei1zi5",
+                  "pinyin": "bēizi"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒ xiǎng hē bēizi."
             }
           ]
         },
         {
           "line": {
             "zh": "这个杯子很漂亮。",
-            "pinyin": "Zhège bēizi hěn piàoliang.",
+            "pinyin": "zhè gè bēizi hěn piàoliang.",
             "es": "Esta taza es muy bonita.",
-            "en": "This cup is very pretty."
+            "en": "This cup is very pretty.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "这",
+                "wordId": "w-这-zhe4",
+                "pinyin": "zhè"
+              },
+              {
+                "kind": "word",
+                "text": "个",
+                "wordId": "w-个-ge4",
+                "pinyin": "gè"
+              },
+              {
+                "kind": "word",
+                "text": "杯子",
+                "wordId": "w-杯子-bei1zi5",
+                "pinyin": "bēizi"
+              },
+              {
+                "kind": "word",
+                "text": "很",
+                "wordId": "w-很-hen3",
+                "pinyin": "hěn"
+              },
+              {
+                "kind": "word",
+                "text": "漂亮",
+                "wordId": "w-漂亮-piao4liang5",
+                "pinyin": "piàoliang"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
           },
           "answer": "多少钱？",
           "options": [
@@ -327,7 +1219,26 @@
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "多少",
+                  "wordId": "w-多少-duo1shao5",
+                  "pinyin": "duōshao"
+                },
+                {
+                  "kind": "word",
+                  "text": "钱",
+                  "wordId": "w-钱-qian2",
+                  "pinyin": "qián"
+                },
+                {
+                  "kind": "punct",
+                  "text": "？"
+                }
+              ],
+              "pinyin": "duōshao qián?"
             },
             {
               "zh": "几钱？",
@@ -336,7 +1247,26 @@
               "why": {
                 "es": "Para el precio se dice 多少钱.",
                 "en": "For a price, say 多少钱."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "几",
+                  "wordId": "w-几-ji3",
+                  "pinyin": "jǐ"
+                },
+                {
+                  "kind": "word",
+                  "text": "钱",
+                  "wordId": "w-钱-qian2",
+                  "pinyin": "qián"
+                },
+                {
+                  "kind": "punct",
+                  "text": "？"
+                }
+              ],
+              "pinyin": "jǐ qián?"
             },
             {
               "zh": "你多大？",
@@ -345,16 +1275,65 @@
               "why": {
                 "es": "Eso pregunta la edad.",
                 "en": "That asks someone's age."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "你",
+                  "wordId": "w-你-ni3",
+                  "pinyin": "nǐ"
+                },
+                {
+                  "kind": "word",
+                  "text": "多",
+                  "wordId": "w-多-duo1",
+                  "pinyin": "duō"
+                },
+                {
+                  "kind": "word",
+                  "text": "大",
+                  "wordId": "w-大-da4",
+                  "pinyin": "dà"
+                },
+                {
+                  "kind": "punct",
+                  "text": "？"
+                }
+              ],
+              "pinyin": "nǐ duō dà?"
             }
           ]
         },
         {
           "line": {
             "zh": "三十块。",
-            "pinyin": "Sānshí kuài.",
+            "pinyin": "sān shí kuài.",
             "es": "Treinta yuanes.",
-            "en": "Thirty yuan."
+            "en": "Thirty yuan.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "三",
+                "wordId": "w-三-san1",
+                "pinyin": "sān"
+              },
+              {
+                "kind": "word",
+                "text": "十",
+                "wordId": "w-十-shi2",
+                "pinyin": "shí"
+              },
+              {
+                "kind": "word",
+                "text": "块",
+                "wordId": "w-块-kuai4",
+                "pinyin": "kuài"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
           },
           "answer": "好，我买这个。",
           "options": [
@@ -365,7 +1344,48 @@
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "好",
+                  "wordId": "w-好-hao3",
+                  "pinyin": "hǎo"
+                },
+                {
+                  "kind": "punct",
+                  "text": "，"
+                },
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "买",
+                  "wordId": "w-买-mai3",
+                  "pinyin": "mǎi"
+                },
+                {
+                  "kind": "word",
+                  "text": "这",
+                  "wordId": "w-这-zhe4",
+                  "pinyin": "zhè"
+                },
+                {
+                  "kind": "word",
+                  "text": "个",
+                  "wordId": "w-个-ge4",
+                  "pinyin": "gè"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "hǎo, wǒ mǎi zhè gè."
             },
             {
               "zh": "我买那个吗。",
@@ -374,7 +1394,44 @@
               "why": {
                 "es": "吗 hace pregunta; aquí decides comprar.",
                 "en": "吗 makes a question; here you're deciding to buy."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "买",
+                  "wordId": "w-买-mai3",
+                  "pinyin": "mǎi"
+                },
+                {
+                  "kind": "word",
+                  "text": "那",
+                  "wordId": "w-那-na4",
+                  "pinyin": "nà"
+                },
+                {
+                  "kind": "word",
+                  "text": "个",
+                  "wordId": "w-个-ge4",
+                  "pinyin": "gè"
+                },
+                {
+                  "kind": "word",
+                  "text": "吗",
+                  "wordId": "w-吗-ma5",
+                  "pinyin": "ma"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒ mǎi nà gè ma."
             },
             {
               "zh": "对不起。",
@@ -383,10 +1440,26 @@
               "why": {
                 "es": "No hay nada de qué disculparse.",
                 "en": "There's nothing to apologise for."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "对不起",
+                  "wordId": "w-对不起-dui4bu5qi3",
+                  "pinyin": "duìbuqǐ"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "duìbuqǐ."
             }
           ]
         }
+      ],
+      "unitIds": [
+        "hsk1-u12"
       ]
     },
     {
@@ -405,9 +1478,43 @@
         {
           "line": {
             "zh": "你好，去哪儿？",
-            "pinyin": "Nǐ hǎo, qù nǎr?",
+            "pinyin": "nǐ hǎo, qù nǎr?",
             "es": "Hola, ¿adónde va?",
-            "en": "Hello, where to?"
+            "en": "Hello, where to?",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "你",
+                "wordId": "w-你-ni3",
+                "pinyin": "nǐ"
+              },
+              {
+                "kind": "word",
+                "text": "好",
+                "wordId": "w-好-hao3",
+                "pinyin": "hǎo"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "去",
+                "wordId": "w-去-qu4",
+                "pinyin": "qù"
+              },
+              {
+                "kind": "word",
+                "text": "哪儿",
+                "wordId": "w-哪儿-na3r",
+                "pinyin": "nǎr"
+              },
+              {
+                "kind": "punct",
+                "text": "？"
+              }
+            ]
           },
           "answer": "我去北京饭店。",
           "options": [
@@ -418,7 +1525,38 @@
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "去",
+                  "wordId": "w-去-qu4",
+                  "pinyin": "qù"
+                },
+                {
+                  "kind": "word",
+                  "text": "北京",
+                  "wordId": "w-北京-bei3jing1",
+                  "pinyin": "Běijīng"
+                },
+                {
+                  "kind": "word",
+                  "text": "饭店",
+                  "wordId": "w-饭店-fan4dian4",
+                  "pinyin": "fàndiàn"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒ qù Běijīng fàndiàn."
             },
             {
               "zh": "我在北京饭店。",
@@ -427,7 +1565,38 @@
               "why": {
                 "es": "在 dice dónde estás; para ir se usa 去.",
                 "en": "在 says where you are; to go somewhere use 去."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "在",
+                  "wordId": "w-在-zai4",
+                  "pinyin": "zài"
+                },
+                {
+                  "kind": "word",
+                  "text": "北京",
+                  "wordId": "w-北京-bei3jing1",
+                  "pinyin": "Běijīng"
+                },
+                {
+                  "kind": "word",
+                  "text": "饭店",
+                  "wordId": "w-饭店-fan4dian4",
+                  "pinyin": "fàndiàn"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒ zài Běijīng fàndiàn."
             },
             {
               "zh": "北京很大。",
@@ -436,27 +1605,136 @@
               "why": {
                 "es": "No responde adónde vas.",
                 "en": "It doesn't say where you're going."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "北京",
+                  "wordId": "w-北京-bei3jing1",
+                  "pinyin": "Běijīng"
+                },
+                {
+                  "kind": "word",
+                  "text": "很",
+                  "wordId": "w-很-hen3",
+                  "pinyin": "hěn"
+                },
+                {
+                  "kind": "word",
+                  "text": "大",
+                  "wordId": "w-大-da4",
+                  "pinyin": "dà"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "Běijīng hěn dà."
             }
           ]
         },
         {
           "line": {
             "zh": "好的。你是哪国人？",
-            "pinyin": "Hǎo de. Nǐ shì nǎ guó rén?",
+            "pinyin": "hǎo de. nǐ shì nǎ guó rén?",
             "es": "Bien. ¿De qué país es?",
-            "en": "OK. Which country are you from?"
+            "en": "OK. Which country are you from?",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "好",
+                "wordId": "w-好-hao3",
+                "pinyin": "hǎo"
+              },
+              {
+                "kind": "word",
+                "text": "的",
+                "wordId": "w-的-de5",
+                "pinyin": "de"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              },
+              {
+                "kind": "word",
+                "text": "你",
+                "wordId": "w-你-ni3",
+                "pinyin": "nǐ"
+              },
+              {
+                "kind": "word",
+                "text": "是",
+                "wordId": "w-是-shi4",
+                "pinyin": "shì"
+              },
+              {
+                "kind": "word",
+                "text": "哪",
+                "wordId": "w-哪-na3",
+                "pinyin": "nǎ"
+              },
+              {
+                "kind": "support",
+                "text": "国",
+                "supportId": "w-国-guo2",
+                "pinyin": "guó"
+              },
+              {
+                "kind": "word",
+                "text": "人",
+                "wordId": "w-人-ren2",
+                "pinyin": "rén"
+              },
+              {
+                "kind": "punct",
+                "text": "？"
+              }
+            ]
           },
-          "answer": "我是西班牙人。",
+          "answer": "我是中国人。",
           "options": [
             {
-              "zh": "我是西班牙人。",
-              "es": "Soy español.",
-              "en": "I'm Spanish.",
+              "zh": "我是中国人。",
+              "es": "Soy de China.",
+              "en": "I'm Chinese.",
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "review": "pending",
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "是",
+                  "wordId": "w-是-shi4",
+                  "pinyin": "shì"
+                },
+                {
+                  "kind": "word",
+                  "text": "中国",
+                  "wordId": "w-中国-zhong1guo2",
+                  "pinyin": "Zhōngguó"
+                },
+                {
+                  "kind": "word",
+                  "text": "人",
+                  "wordId": "w-人-ren2",
+                  "pinyin": "rén"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒ shì Zhōngguó rén."
             },
             {
               "zh": "我去中国。",
@@ -465,7 +1743,32 @@
               "why": {
                 "es": "Preguntan de dónde eres, no adónde vas.",
                 "en": "They asked where you're from, not where you're going."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "去",
+                  "wordId": "w-去-qu4",
+                  "pinyin": "qù"
+                },
+                {
+                  "kind": "word",
+                  "text": "中国",
+                  "wordId": "w-中国-zhong1guo2",
+                  "pinyin": "Zhōngguó"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒ qù Zhōngguó."
             },
             {
               "zh": "我是人。",
@@ -474,16 +1777,72 @@
               "why": {
                 "es": "Falta el país antes de 人.",
                 "en": "The country is missing before 人."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "我",
+                  "wordId": "w-我-wo3",
+                  "pinyin": "wǒ"
+                },
+                {
+                  "kind": "word",
+                  "text": "是",
+                  "wordId": "w-是-shi4",
+                  "pinyin": "shì"
+                },
+                {
+                  "kind": "word",
+                  "text": "人",
+                  "wordId": "w-人-ren2",
+                  "pinyin": "rén"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "wǒ shì rén."
             }
           ]
         },
         {
           "line": {
-            "zh": "到了。",
-            "pinyin": "Dào le.",
-            "es": "Llegamos.",
-            "en": "We're here."
+            "zh": "我们在饭店前面。",
+            "pinyin": "wǒmen zài fàndiàn qiánmiàn.",
+            "es": "Estamos frente al restaurante.",
+            "en": "We're in front of the restaurant.",
+            "review": "pending",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "我们",
+                "wordId": "w-我们-wo3men5",
+                "pinyin": "wǒmen"
+              },
+              {
+                "kind": "word",
+                "text": "在",
+                "wordId": "w-在-zai4",
+                "pinyin": "zài"
+              },
+              {
+                "kind": "word",
+                "text": "饭店",
+                "wordId": "w-饭店-fan4dian4",
+                "pinyin": "fàndiàn"
+              },
+              {
+                "kind": "word",
+                "text": "前面",
+                "wordId": "w-前面-qian2mian4",
+                "pinyin": "qiánmiàn"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
           },
           "answer": "谢谢，再见！",
           "options": [
@@ -494,7 +1853,30 @@
               "why": {
                 "es": "",
                 "en": ""
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "谢谢",
+                  "wordId": "w-谢谢-xie4xie5",
+                  "pinyin": "xièxie"
+                },
+                {
+                  "kind": "punct",
+                  "text": "，"
+                },
+                {
+                  "kind": "word",
+                  "text": "再见",
+                  "wordId": "w-再见-zai4jian4",
+                  "pinyin": "zàijiàn"
+                },
+                {
+                  "kind": "punct",
+                  "text": "！"
+                }
+              ],
+              "pinyin": "xièxie, zàijiàn!"
             },
             {
               "zh": "你好！",
@@ -503,7 +1885,26 @@
               "why": {
                 "es": "Al llegar te despides, no saludas.",
                 "en": "On arrival you say goodbye, not hello."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "你",
+                  "wordId": "w-你-ni3",
+                  "pinyin": "nǐ"
+                },
+                {
+                  "kind": "word",
+                  "text": "好",
+                  "wordId": "w-好-hao3",
+                  "pinyin": "hǎo"
+                },
+                {
+                  "kind": "punct",
+                  "text": "！"
+                }
+              ],
+              "pinyin": "nǐ hǎo!"
             },
             {
               "zh": "不客气。",
@@ -512,10 +1913,26 @@
               "why": {
                 "es": "Eres tú quien agradece.",
                 "en": "You're the one who thanks."
-              }
+              },
+              "tokens": [
+                {
+                  "kind": "word",
+                  "text": "不客气",
+                  "wordId": "w-不客气-bu4ke4qi5",
+                  "pinyin": "búkèqi"
+                },
+                {
+                  "kind": "punct",
+                  "text": "。"
+                }
+              ],
+              "pinyin": "búkèqi."
             }
           ]
         }
+      ],
+      "unitIds": [
+        "hsk1-u11"
       ]
     }
   ]

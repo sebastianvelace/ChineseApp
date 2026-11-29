@@ -235,7 +235,7 @@
     {
       "id": "hsk1-u01-l2-s03",
       "hanzi": "她不是李明，她是王兰。",
-      "pinyin": "tā bù shì Lǐ Míng, tā shì Wáng Lán.",
+      "pinyin": "tā bú shì Lǐ Míng, tā shì Wáng Lán.",
       "translation": {
         "en": "She isn't Li Ming, she's Wang Lan.",
         "es": "Ella no es Li Ming, es Wang Lan."
@@ -250,7 +250,7 @@
         {
           "kind": "word",
           "text": "不",
-          "pinyin": "bù",
+          "pinyin": "bú",
           "wordId": "w-不-bu4"
         },
         {
@@ -299,7 +299,7 @@
     {
       "id": "hsk1-u01-l2-s04",
       "hanzi": "我不是他。",
-      "pinyin": "wǒ bù shì tā.",
+      "pinyin": "wǒ bú shì tā.",
       "translation": {
         "en": "I'm not him.",
         "es": "Yo no soy él."
@@ -314,7 +314,7 @@
         {
           "kind": "word",
           "text": "不",
-          "pinyin": "bù",
+          "pinyin": "bú",
           "wordId": "w-不-bu4"
         },
         {
@@ -791,7 +791,7 @@
     {
       "id": "hsk1-u02-l2-s03",
       "hanzi": "她不是中国人。",
-      "pinyin": "tā bù shì Zhōngguó rén.",
+      "pinyin": "tā bú shì Zhōngguó rén.",
       "translation": {
         "en": "She isn't Chinese.",
         "es": "Ella no es china."
@@ -806,7 +806,7 @@
         {
           "kind": "word",
           "text": "不",
-          "pinyin": "bù",
+          "pinyin": "bú",
           "wordId": "w-不-bu4"
         },
         {
@@ -995,7 +995,7 @@
     {
       "id": "hsk1-u02-l3-s04",
       "hanzi": "我不认识她。",
-      "pinyin": "wǒ bù rènshi tā.",
+      "pinyin": "wǒ bú rènshi tā.",
       "translation": {
         "en": "I don't know her.",
         "es": "No la conozco."
@@ -1010,7 +1010,7 @@
         {
           "kind": "word",
           "text": "不",
-          "pinyin": "bù",
+          "pinyin": "bú",
           "wordId": "w-不-bu4"
         },
         {
@@ -2187,7 +2187,7 @@
     {
       "id": "hsk1-u04-l3-s03",
       "hanzi": "他是一个医生。",
-      "pinyin": "tā shì yī gè yīshēng.",
+      "pinyin": "tā shì yí gè yīshēng.",
       "translation": {
         "en": "He is a doctor.",
         "es": "Es médico."
@@ -2208,7 +2208,7 @@
         {
           "kind": "word",
           "text": "一",
-          "pinyin": "yī",
+          "pinyin": "yí",
           "wordId": "w-一-yi1"
         },
         {
@@ -2561,7 +2561,7 @@
     {
       "id": "hsk1-u05-l2-s01",
       "hanzi": "我有一个女儿。",
-      "pinyin": "wǒ yǒu yī gè nǚ'ér.",
+      "pinyin": "wǒ yǒu yí gè nǚ'ér.",
       "translation": {
         "en": "I have a daughter.",
         "es": "Tengo una hija."
@@ -2582,7 +2582,7 @@
         {
           "kind": "word",
           "text": "一",
-          "pinyin": "yī",
+          "pinyin": "yí",
           "wordId": "w-一-yi1"
         },
         {
@@ -4838,7 +4838,7 @@
     {
       "id": "hsk1-u09-l1-s05",
       "hanzi": "一个苹果两块钱。",
-      "pinyin": "yī gè píngguǒ liǎng kuài qián.",
+      "pinyin": "yí gè píngguǒ liǎng kuài qián.",
       "translation": {
         "en": "One apple is two yuan.",
         "es": "Una manzana cuesta dos yuanes."
@@ -4847,7 +4847,7 @@
         {
           "kind": "word",
           "text": "一",
-          "pinyin": "yī",
+          "pinyin": "yí",
           "wordId": "w-一-yi1"
         },
         {
@@ -5210,7 +5210,7 @@
     {
       "id": "hsk1-u09-l3-s02",
       "hanzi": "我想买一些水果。",
-      "pinyin": "wǒ xiǎng mǎi yī xiē shuǐguǒ.",
+      "pinyin": "wǒ xiǎng mǎi yì xiē shuǐguǒ.",
       "translation": {
         "en": "I want to buy some fruit.",
         "es": "Quiero comprar algo de fruta."
@@ -5237,7 +5237,7 @@
         {
           "kind": "word",
           "text": "一",
-          "pinyin": "yī",
+          "pinyin": "yì",
           "wordId": "w-一-yi1"
         },
         {
@@ -5528,7 +5528,7 @@
     {
       "id": "hsk1-u10-l1-s04",
       "hanzi": "爸爸不在家。",
-      "pinyin": "bàba bù zài jiā.",
+      "pinyin": "bàba bú zài jiā.",
       "translation": {
         "en": "Dad isn't home.",
         "es": "Papá no está en casa."
@@ -5543,7 +5543,7 @@
         {
           "kind": "word",
           "text": "不",
-          "pinyin": "bù",
+          "pinyin": "bú",
           "wordId": "w-不-bu4"
         },
         {
@@ -6044,7 +6044,7 @@
     {
       "id": "hsk1-u10-l3-s05",
       "hanzi": "桌子上有一个杯子。",
-      "pinyin": "zhuōzi shàng yǒu yī gè bēizi.",
+      "pinyin": "zhuōzi shàng yǒu yí gè bēizi.",
       "translation": {
         "en": "There's a cup on the table.",
         "es": "Hay un vaso sobre la mesa."
@@ -6071,7 +6071,7 @@
         {
           "kind": "word",
           "text": "一",
-          "pinyin": "yī",
+          "pinyin": "yí",
           "wordId": "w-一-yi1"
         },
         {
@@ -7303,7 +7303,7 @@
     {
       "id": "hsk1-u12-l3-s05",
       "hanzi": "他不会开车。",
-      "pinyin": "tā bù huì kāichē.",
+      "pinyin": "tā bú huì kāichē.",
       "translation": {
         "en": "He can't drive.",
         "es": "No sabe conducir."
@@ -7318,7 +7318,7 @@
         {
           "kind": "word",
           "text": "不",
-          "pinyin": "bù",
+          "pinyin": "bú",
           "wordId": "w-不-bu4"
         },
         {
@@ -7787,7 +7787,7 @@
     {
       "id": "hsk1-u13-l2-s05",
       "hanzi": "我想买一个电脑。",
-      "pinyin": "wǒ xiǎng mǎi yī gè diànnǎo.",
+      "pinyin": "wǒ xiǎng mǎi yí gè diànnǎo.",
       "translation": {
         "en": "I want to buy a computer.",
         "es": "Quiero comprar una computadora."
@@ -7814,7 +7814,7 @@
         {
           "kind": "word",
           "text": "一",
-          "pinyin": "yī",
+          "pinyin": "yí",
           "wordId": "w-一-yi1"
         },
         {
@@ -8339,7 +8339,7 @@
     {
       "id": "hsk1-u14-l2-s04",
       "hanzi": "我买了一些水果。",
-      "pinyin": "wǒ mǎi le yī xiē shuǐguǒ.",
+      "pinyin": "wǒ mǎi le yì xiē shuǐguǒ.",
       "translation": {
         "en": "I bought some fruit.",
         "es": "Compré algo de fruta."
@@ -8366,7 +8366,7 @@
         {
           "kind": "word",
           "text": "一",
-          "pinyin": "yī",
+          "pinyin": "yì",
           "wordId": "w-一-yi1"
         },
         {

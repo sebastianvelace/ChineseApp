@@ -205,7 +205,7 @@
     {
       "id": "ev-u01-l2-s02",
       "hanzi": "我不是李明。",
-      "pinyin": "wǒ bù shì Lǐ Míng.",
+      "pinyin": "wǒ bú shì Lǐ Míng.",
       "translation": {
         "en": "I'm not Li Ming.",
         "es": "No soy Li Ming."
@@ -220,7 +220,7 @@
         {
           "kind": "word",
           "text": "不",
-          "pinyin": "bù",
+          "pinyin": "bú",
           "wordId": "w-不-bu4"
         },
         {
@@ -289,7 +289,7 @@
     {
       "id": "ev-u01-l2-s04",
       "hanzi": "她不是王兰。",
-      "pinyin": "tā bù shì Wáng Lán.",
+      "pinyin": "tā bú shì Wáng Lán.",
       "translation": {
         "en": "She isn't Wang Lan.",
         "es": "Ella no es Wang Lan."
@@ -304,7 +304,7 @@
         {
           "kind": "word",
           "text": "不",
-          "pinyin": "bù",
+          "pinyin": "bú",
           "wordId": "w-不-bu4"
         },
         {
@@ -1331,7 +1331,7 @@
     {
       "id": "ev-u03-l2-s03",
       "hanzi": "一个学生。",
-      "pinyin": "yī gè xuésheng.",
+      "pinyin": "yí gè xuésheng.",
       "translation": {
         "en": "One student.",
         "es": "Un estudiante."
@@ -1340,7 +1340,7 @@
         {
           "kind": "word",
           "text": "一",
-          "pinyin": "yī",
+          "pinyin": "yí",
           "wordId": "w-一-yi1"
         },
         {
@@ -1403,7 +1403,7 @@
     {
       "id": "ev-u03-l3-s01",
       "hanzi": "我有一个朋友。",
-      "pinyin": "wǒ yǒu yī gè péngyou.",
+      "pinyin": "wǒ yǒu yí gè péngyou.",
       "translation": {
         "en": "I have one friend.",
         "es": "Tengo un amigo."
@@ -1424,7 +1424,7 @@
         {
           "kind": "word",
           "text": "一",
-          "pinyin": "yī",
+          "pinyin": "yí",
           "wordId": "w-一-yi1"
         },
         {
