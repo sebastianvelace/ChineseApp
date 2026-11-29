@@ -191,9 +191,9 @@
         "en": "Chinese doesn't say 'three books' directly: it says 'three [unit] books'. 个 is the general measure word for people and many things. Others: 本 for books, 杯 for cups or glasses of a drink, 块 for money (yuan) and 岁 for age. 两 (two) takes one too: 两个人."
       },
       "patterns": [
-        "数字 + 个 + 名词",
-        "这 / 那 + 本 + 书",
-        "两杯茶"
+        "三 + 个 + 人",
+        "这 + 本 + 书",
+        "两 + 杯 + 茶"
       ],
       "examples": [
         {
@@ -364,9 +364,9 @@
         "en": "不 negates what you are, what you usually do or what you will do: 我不喝茶 (I don't drink tea). 没 negates something that didn't happen: 我昨天没去 (I didn't go yesterday). 有 only takes 没: 我没有钱, never 不有. 是 only takes 不: 不是."
       },
       "patterns": [
-        "不 + 动词 (hábito, futuro)",
-        "没 + 动词 (no pasó)",
-        "没有 / 不是"
+        "不 + 喝",
+        "没 + 去",
+        "没有 · 不是"
       ],
       "examples": [
         {
@@ -620,8 +620,8 @@
         "en": "The basic order is: who + when + where + what they do. Time (今天, 明天, 下午) goes before the verb, and can also start the sentence. Place with 在 goes before the verb: 我在学校学习, not 我学习在学校."
       },
       "patterns": [
-        "主语 + 时间 + 在 + 地点 + 动词",
-        "今天我在家。"
+        "我 + 明天 + 在家 + 吃饭",
+        "今天我在学校。"
       ],
       "examples": [
         {
@@ -870,8 +870,8 @@
         "en": "To say A is more… than B: A 比 B + adjective. 今天比昨天冷 (today is colder than yesterday). Don't put 很 before the adjective: 他比我很高 is wrong. For 'much more', add 多了 at the end: 他比我高多了."
       },
       "patterns": [
-        "A + 比 + B + 形容词",
-        "A + 比 + B + 形容词 + 多了"
+        "他 + 比 + 我 + 高",
+        "他比我高多了。"
       ],
       "examples": [
         {
@@ -974,7 +974,7 @@
         "en": "With 把, the order is subject + 把 + object + verb + result. Use it when you do something to a specific object and it changes: you finish it, move it, put it somewhere. The verb can't stand alone: it needs a result (完, 好, 在桌子上) or 了."
       },
       "patterns": [
-        "主语 + 把 + 宾语 + 动词 + 结果"
+        "我 + 把 + 书 + 看完了"
       ],
       "examples": [
         {
@@ -1040,7 +1040,7 @@
         "en": "The order is: what's affected + 被 + who did it + verb + result. It's mostly used when the result is bad or unexpected. As with 把, the verb needs a result or 了. The doer can be left out: 我的书被拿走了."
       },
       "patterns": [
-        "受事 + 被 + 施事 + 动词 + 结果"
+        "书 + 被 + 朋友 + 拿走了"
       ],
       "examples": [
         {
