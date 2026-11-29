@@ -1,5 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { readFileSync } from "node:fs";
+import { getLearnable } from "./content";
+import { canonicalContentId } from "./content-ids";
+import { mergeProgress } from "./sync-merge";
 import { emptyProgress } from "./progress-rules";
 import { normalizeProgress, parseProgressExport, serializeProgress } from "./progress-schema";
 import { defaultPracticeSettings } from "./practice-settings";
@@ -15,7 +19,7 @@ test("progress export round-trips the current schema", () => {
 
 test("unversioned progress migrates with safe defaults", () => {
   const migrated = normalizeProgress({ onboarded: true, dailyGoal: 50, streak: { current: 3, activeDays: ["2026-10-13"] } });
-  assert.equal(migrated.schemaVersion, 2);
+  assert.equal(migrated.schemaVersion, 3);
   assert.deepEqual(migrated.practice, defaultPracticeSettings());
   assert.equal(migrated.onboarded, true);
   assert.equal(migrated.dailyGoal, 50);
@@ -56,4 +60,36 @@ test("old pinyin settings migrate to pinyin modes", () => {
   assert.equal(normalizeProgress({ pinyin: false }).pinyinMode, "never");
   assert.equal(normalizeProgress({ pinyin: false }).pinyin, false);
   assert.equal(normalizeProgress({ pinyinMode: "always" }).pinyinMode, "always");
+});
+
+const v2Export = readFileSync("tests/fixtures/progress-v2.json", "utf8");
+
+test("an export produced by the v2 app migrates ids without changing FSRS schedules or XP events", () => {
+  const legacy = JSON.parse(v2Export).progress;
+  const imported = parseProgressExport(v2Export);
+  assert.ok(imported.ok);
+  const { data } = imported;
+  assert.equal(data.schemaVersion, 3);
+  assert.deepEqual(data.xpEvents, legacy.xpEvents);
+  assert.deepEqual(data.passed, legacy.passed);
+  assert.deepEqual(data.readings, legacy.readings);
+  assert.deepEqual(data.seen, legacy.seen.map((row: typeof data.seen[number]) => ({ ...row, id: canonicalContentId(row.id) })));
+  assert.deepEqual(data.cards, legacy.cards.map((row: typeof data.cards[number]) => ({ ...row, itemId: canonicalContentId(row.itemId) })));
+  assert.deepEqual(data.reviews, legacy.reviews.map((row: typeof data.reviews[number]) => ({ ...row, itemId: canonicalContentId(row.itemId) })));
+  assert.deepEqual(getLearnable("hsk1-w072"), getLearnable("w-你-ni3"));
+  assert.deepEqual(getLearnable("sup-ba"), getLearnable("w-吧-ba5"));
+  assert.deepEqual(parseProgressExport(serializeProgress(data)), imported);
+});
+
+test("sync merges v2 with v3 on canonical ids and keeps the newest review schedule", () => {
+  const legacy = JSON.parse(v2Export).progress;
+  const migrated = normalizeProgress(legacy);
+  const newer = { ...migrated.cards[0], last_review: "2026-11-30T15:00:00.000Z", stability: 20 };
+  const local = { ...migrated, cards: [newer, ...migrated.cards.slice(1)] };
+  const merged = mergeProgress(local, legacy);
+  assert.equal(merged.cards.length, migrated.cards.length);
+  assert.deepEqual(merged.cards[0], newer);
+  assert.equal(merged.seen.length, migrated.seen.length);
+  assert.equal(merged.reviews.length, migrated.reviews.length);
+  assert.deepEqual(merged.xpEvents, [...migrated.xpEvents].sort((a, b) => a.at.localeCompare(b.at)));
 });

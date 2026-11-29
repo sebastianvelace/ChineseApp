@@ -1,5 +1,6 @@
-import readingsJson from "@/content/readings.json";
-import { allUnits } from "./content";
+import { levels } from "@/content/levels";
+import characters from "@/content/lexicon/characters.json";
+import { allUnits, isName } from "./content";
 import type { Localized } from "./types";
 
 export type ReadingToken = { kind: "word" | "support" | "punct"; text: string; pinyin?: string; wordId?: string; supportId?: string };
@@ -7,7 +8,8 @@ export type ReadingSentence = { id: string; hanzi: string; tokens: ReadingToken[
 export type ReadingTopic = "daily" | "food" | "travel" | "culture";
 export type Reading = {
   id: string;
-  level: "hsk1";
+  level: string;
+  glosses?: Record<string, Localized>;
   topic: ReadingTopic;
   unitIds: string[];
   emoji: string;
@@ -16,13 +18,14 @@ export type Reading = {
   sentences: ReadingSentence[];
 };
 
-const data = readingsJson as { readings: Reading[]; traditional: Record<string, string> };
-const byId = new Map(data.readings.map((reading) => [reading.id, reading]));
+const readings = levels.flatMap((level) => level.readings as Reading[]);
+const traditional = new Map(characters.characters.map((row) => [row.hanzi, "trad" in row ? row.trad : row.hanzi]));
+const byId = new Map(readings.map((reading) => [reading.id, reading]));
 
 export const TOPICS: ReadingTopic[] = ["daily", "food", "travel", "culture"];
 
 export function allReadings(): Reading[] {
-  return data.readings;
+  return readings;
 }
 
 export function getReading(id: string): Reading | undefined {
@@ -31,11 +34,11 @@ export function getReading(id: string): Reading | undefined {
 
 /** Readings placed at the end of a unit. */
 export function readingsForUnit(unitId: string): Reading[] {
-  return data.readings.filter((reading) => reading.unitIds.includes(unitId));
+  return readings.filter((reading) => reading.unitIds.includes(unitId));
 }
 
 export function toTraditional(text: string): string {
-  return [...text].map((char) => data.traditional[char] ?? char).join("");
+  return [...text].map((char) => traditional.get(char) ?? char).join("");
 }
 
 export function tokenId(token: ReadingToken): string | undefined {
@@ -61,12 +64,9 @@ export function knownThrough(unitId: string): Set<string> {
   return ids;
 }
 
-/** People's names are glossed on tap and don't count as vocabulary to know. */
-const NAMES = new Set(["sup-li3ming2", "sup-wang2lan2", "sup-li3", "sup-wang2"]);
-
 /** Share of word tokens a learner knows; graded reading aims for about 98%. */
 export function knownRatio(reading: Reading, known: ReadonlySet<string>): number {
-  const words = reading.sentences.flatMap((sentence) => sentence.tokens).filter((token) => token.kind !== "punct" && !NAMES.has(tokenId(token) ?? ""));
+  const words = reading.sentences.flatMap((sentence) => sentence.tokens).filter((token) => token.kind !== "punct" && !isName(token.text));
   if (words.length === 0) return 1;
   return words.filter((token) => known.has(tokenId(token) ?? "")).length / words.length;
 }

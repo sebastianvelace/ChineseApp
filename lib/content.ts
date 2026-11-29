@@ -1,11 +1,12 @@
 import characterNotesJson from "@/content/character-notes.json";
-import charactersJson from "@/content/characters.json";
-import curriculumJson from "@/content/curriculum.json";
-import namesJson from "@/content/names.json";
+import charactersJson from "@/content/lexicon/characters.json";
+import namesJson from "@/content/lexicon/names.json";
 import radicalsJson from "@/content/radicals.json";
-import sentencesJson from "@/content/hsk1-sentences.json";
-import wordsJson from "@/content/hsk1-words.json";
-import type { Learnable, Lesson, Localized, Review, Sentence, Support, Talk, Track, Unit, Word } from "./types";
+import tracksJson from "@/content/tracks.json";
+import wordsJson from "@/content/lexicon/words.json";
+import { levels } from "@/content/levels";
+import { canonicalContentId } from "./content-ids";
+import type { Learnable, Lesson, LexiconItem, Localized, Review, Sentence, Talk, Track, Unit } from "./types";
 
 export type Radical = {
   id: string;
@@ -16,25 +17,45 @@ export type Radical = {
   hint: Localized;
 };
 
-const tracks = (curriculumJson as { tracks: Track[] }).tracks;
-const words = (wordsJson as { words: Word[] }).words;
-const support = (wordsJson as { support: Support[] }).support;
-const sentences = (sentencesJson as { sentences: Sentence[] }).sentences;
-const dialogues = (sentencesJson as { dialogues: { id: string; unitId: string; lines: Sentence[] }[] }).dialogues;
+const levelsById = new Map(levels.map(({ curriculum }) => [curriculum.id, curriculum as Track["levels"][number]]));
+const tracks: Track[] = tracksJson.tracks.map(({ levelIds, ...track }) => ({
+  ...track,
+  levels: levelIds.map((id) => {
+    const level = levelsById.get(id);
+    if (!level) throw new Error(`Missing curriculum for ${id}`);
+    return level;
+  }),
+}));
+const words = wordsJson.words as LexiconItem[];
+const sentences: Sentence[] = levels.flatMap((level) => level.sentences as Sentence[]);
+const dialogues = levels.flatMap((level) => level.dialogues as { id: string; unitId: string; lines: Sentence[] }[]);
 
 const radicals = (radicalsJson as { radicals: Radical[] }).radicals;
-const characters = (charactersJson as { characters: { hanzi: string; radicalId: string | null }[] }).characters;
 const radicalById = new Map(radicals.map((r) => [r.id, r]));
-const radicalIdByChar = new Map(characters.filter((c) => c.radicalId).map((c) => [c.hanzi, c.radicalId as string]));
+const radicalIdByChar = new Map(charactersJson.characters.map((row) => [row.hanzi, row.radicalId]));
 
-const wordById = new Map(words.map((w) => [w.id, w]));
-const supportById = new Map(support.map((s) => [s.id, s]));
+const wordById = new Map(words.map((word) => [word.id, word]));
 const sentenceById = new Map(sentences.map((s) => [s.id, s]));
 for (const dialogue of dialogues) {
   for (const line of dialogue.lines) sentenceById.set(line.id, line);
 }
-const units: Unit[] = tracks.flatMap((t) => t.levels.flatMap((l) => l.units));
-const unitById = new Map(units.map((u) => [u.id, u]));
+const units = tracks.flatMap((track) => track.levels.flatMap((level) => level.units));
+const unitById = new Map(units.map((unit) => [unit.id, unit]));
+
+const taughtInById = new Map<string, Record<string, string>>();
+for (const unit of units) {
+  for (const lesson of unit.lessons) {
+    for (const id of [...lesson.targetWordIds, ...lesson.supportTargetIds]) {
+      const taughtIn = taughtInById.get(id) ?? {};
+      taughtIn[unit.trackId] ??= lesson.id;
+      taughtInById.set(id, taughtIn);
+    }
+  }
+}
+
+export function teachingLocations(id: string): Readonly<Partial<Record<string, string>>> {
+  return taughtInById.get(canonicalContentId(id)) ?? {};
+}
 
 export function allTracks(): Track[] {
   return tracks;
@@ -61,37 +82,29 @@ export function getDialogue(id: string) {
 }
 
 export function keepsCards(id: string): boolean {
-  if (wordById.has(id)) return true;
-  return supportById.get(id)?.srs === true;
+  const word = wordById.get(canonicalContentId(id));
+  return word?.kind === "hsk" || word?.srs === true;
 }
 
 export function getLearnable(id: string): Learnable | undefined {
-  const word = wordById.get(id);
-  if (word) {
-    return {
-      id: word.id,
-      hanzi: word.hanzi,
-      pinyin: word.pinyin,
-      pinyinNumbered: (word as Word & { pinyinNumbered?: string }).pinyinNumbered ?? "",
-      gloss: word.senses[0]?.gloss ?? { en: word.hanzi, es: word.hanzi },
-      senses: word.senses,
-      teachSentenceId: word.teachSentenceId,
-    };
-  }
-  const extra = supportById.get(id);
-  if (!extra) return undefined;
+  const word = wordById.get(canonicalContentId(id));
+  if (!word) return undefined;
   return {
-    id: extra.id,
-    hanzi: extra.hanzi,
-    pinyin: extra.pinyin,
-    pinyinNumbered: (extra as Support & { pinyinNumbered?: string }).pinyinNumbered ?? "",
-    gloss: extra.gloss,
-    senses: [],
-    teachSentenceId: null,
+    id: word.id,
+    hanzi: word.hanzi,
+    pinyin: word.pinyin,
+    pinyinNumbered: word.pinyinNumbered,
+    pinyinSpoken: word.pinyinSpoken ?? word.pinyin,
+    gloss: word.gloss ?? word.senses?.[0]?.gloss ?? { en: word.hanzi, es: word.hanzi },
+    senses: word.senses ?? [],
+    teachSentenceId: word.teachSentenceId ?? null,
   };
 }
 
-const learnableIdByHanzi = new Map<string, string>([...support.map((s) => [s.hanzi, s.id] as const), ...words.map((w) => [w.hanzi, w.id] as const)]);
+const learnableIdByHanzi = new Map<string, string>();
+for (const word of words) {
+  if (word.kind === "hsk" || !learnableIdByHanzi.has(word.hanzi)) learnableIdByHanzi.set(word.hanzi, word.id);
+}
 
 /** The word (or support item) written this way, if the course has one. */
 export function learnableByHanzi(hanzi: string): Learnable | undefined {
@@ -107,7 +120,7 @@ export function isName(hanzi: string): boolean {
 }
 
 export function allLearnableIds(): string[] {
-  return [...words.map((w) => w.id), ...support.filter((s) => s.srs).map((s) => s.id)];
+  return words.filter(({ id }) => keepsCards(id)).map(({ id }) => id);
 }
 
 export function findLesson(id: string): { unit: Unit; lesson: Lesson } | undefined {
@@ -159,9 +172,7 @@ export function allRadicals(): Radical[] {
 }
 
 export function firstTone(id: string): number | null {
-  const word = wordById.get(id) as (Word & { syllables?: { tone: number }[] }) | undefined;
-  const extra = supportById.get(id) as (Support & { syllables?: { tone: number }[] }) | undefined;
-  const tone = word?.syllables?.[0]?.tone ?? extra?.syllables?.[0]?.tone;
+  const tone = wordById.get(canonicalContentId(id))?.syllables[0]?.tone;
   return typeof tone === "number" ? tone : null;
 }
 
@@ -171,7 +182,7 @@ export function exampleSentence(item: Learnable): Sentence | undefined {
     if (taught) return taught;
   }
   const matches = sentences.filter((sentence) => sentence.tokens.some((token) => token.wordId === item.id || token.supportId === item.id));
-  const lessonId = supportById.get(item.id)?.canonicalLessonId;
+  const lessonId = wordById.get(item.id)?.kind === "support" ? teachingLocations(item.id).everyday : undefined;
   if (lessonId) {
     const own = matches.find((sentence) => sentence.id.startsWith(`${lessonId}-`) || sentence.id === lessonId);
     if (own) return own;

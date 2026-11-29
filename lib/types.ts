@@ -17,13 +17,20 @@ export type Sentence = {
   translation: Localized;
   tokens: Token[];
   speaker?: string;
+  level?: string;
+  grammarIds?: string[];
+  review?: "ok" | "pending";
+  audio?: AudioRef | null;
   /** Other correct ways to write the sentence. A build distractor may never appear in one. */
   acceptedAnswers?: string[];
 };
 
+export type AudioRef = { normal: string; slow: string };
+
 export type Sense = {
   id: string;
   pos: string;
+  level: number;
   gloss: Localized;
   dictionaryExample?: {
     translation: Localized;
@@ -31,22 +38,27 @@ export type Sense = {
   };
 };
 
-export type Word = {
-  id: string;
-  hanzi: string;
-  pinyin: string;
-  senses: Sense[];
-  teachSentenceId: string | null;
-  canonicalLessonId: string;
-};
+export type Syllable = { hanzi: string; pinyin: string; numbered: string; tone: number; erhua: boolean };
 
-export type Support = {
+export type LexiconItem = {
   id: string;
+  legacyIds: string[];
+  kind: "hsk" | "support";
   hanzi: string;
+  trad: string;
   pinyin: string;
-  gloss: Localized;
-  srs: boolean;
-  canonicalLessonId: string | null;
+  pinyinNumbered: string;
+  pinyinSpoken?: string;
+  syllables: Syllable[];
+  pos: string[];
+  senses?: Sense[];
+  gloss?: Localized;
+  srs?: boolean;
+  teachSentenceId?: string | null;
+  measureWords: unknown[];
+  tags: { hsk2025Level?: number; hsk2025Index?: number; hsk20Level?: number; gf2021Level?: number };
+  audio?: AudioRef | null;
+  review?: "ok" | "pending";
 };
 
 export type Lesson = {
@@ -107,6 +119,7 @@ export type Learnable = {
   hanzi: string;
   pinyin: string;
   pinyinNumbered: string;
+  pinyinSpoken: string;
   gloss: Localized;
   senses: Sense[];
   teachSentenceId: string | null;

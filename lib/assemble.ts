@@ -1,4 +1,5 @@
 import { allRadicals, allUnits, contentTokens, findLesson, firstTone, getDialogue, getLearnable, getSentence, isName, learnableByHanzi, radicalFor, radicalIsMeaningful } from "./content";
+import { canonicalContentId } from "./content-ids";
 import { firstNumberedTone, markPinyin, toneless, withFirstTone } from "./pinyin";
 import { pickStroke } from "./stroke-pack";
 import { shuffle } from "./shuffle";
@@ -177,7 +178,7 @@ export function assembleLesson(lessonId: string, seenWordIds: readonly string[] 
   void contentVersion;
   const lesson = findLesson(lessonId)?.lesson;
   if (!lesson) return [];
-  const seen = new Set(seenWordIds);
+  const seen = new Set(seenWordIds.map(canonicalContentId));
   const targets = [...lesson.targetWordIds, ...lesson.supportTargetIds];
   const items: ExerciseItem[] = [];
   const pool = introducedIds(lesson.id);

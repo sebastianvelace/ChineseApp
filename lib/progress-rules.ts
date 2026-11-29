@@ -18,7 +18,7 @@ export const READER_SPEEDS = [0.5, 0.75, 1, 1.25, 1.5] as const;
 export function defaultReaderPrefs(): ReaderPrefs {
   return { pinyin: true, traditional: false, spaces: false, size: 1, speed: 0.75 };
 }
-export const PROGRESS_SCHEMA_VERSION = 2;
+export const PROGRESS_SCHEMA_VERSION = 3;
 export type XpEvent = { id: string; amount: number; at: string };
 export type Passed = { ratio: number | null; at: string };
 export type ReviewRow = { id: string; itemId: string; cardType: CardType; rating: number; at: string; source: "lesson" | "review" | "practice" };

@@ -1,0 +1,1111 @@
+{
+  "id": "everyday-1",
+  "hskLevel": null,
+  "title": {
+    "en": "First steps",
+    "es": "Primeros pasos"
+  },
+  "units": [
+    {
+      "id": "ev-u01",
+      "slug": "first-meeting",
+      "trackId": "everyday",
+      "levelId": "everyday-1",
+      "order": 1,
+      "title": {
+        "en": "First Meeting",
+        "es": "El primer encuentro"
+      },
+      "icon": "👋",
+      "color": "#E25B45",
+      "requiresUnitId": null,
+      "lessons": [
+        {
+          "id": "ev-u01-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Hello, thanks, goodbye",
+            "es": "Hola, gracias, adiós"
+          },
+          "targetWordIds": [
+            "w-你-ni3",
+            "w-好-hao3",
+            "w-谢谢-xie4xie5",
+            "w-不客气-bu4ke4qi5",
+            "w-再见-zai4jian4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u01-l1",
+            "pattern": "你好！ · 谢谢！ · 再见！",
+            "title": {
+              "en": "Say them as wholes",
+              "es": "Dilas enteras"
+            },
+            "body": {
+              "en": "你好, 谢谢, 不客气 and 再见 are set phrases. Learn each one as a single block, the way you learned 'hello' as a child. 谢谢你 just adds 'you'.",
+              "es": "你好, 谢谢, 不客气 y 再见 son frases hechas. Aprende cada una como un solo bloque, como aprendiste 'hola' de niño. 谢谢你 solo añade 'tú'."
+            }
+          },
+          "sentenceIds": [
+            "ev-u01-l1-s01",
+            "ev-u01-l3-s01",
+            "ev-u01-l3-s02",
+            "ev-u01-l3-s03",
+            "ev-u01-l3-s04"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev-u01-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Introduce yourself",
+            "es": "Preséntate"
+          },
+          "targetWordIds": [
+            "w-我-wo3",
+            "w-是-shi4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u01-l2",
+            "pattern": "A 是 B",
+            "title": {
+              "en": "To be",
+              "es": "El verbo ser"
+            },
+            "body": {
+              "en": "是 links who you are to a name or a role: 我是李明. It never changes: 我是, 你是, 他是.",
+              "es": "是 une quién eres con un nombre o un rol: 我是李明. Nunca cambia: 我是, 你是, 他是."
+            }
+          },
+          "sentenceIds": [
+            "ev-u01-l1-s02",
+            "ev-u01-l1-s03",
+            "ev-u01-l1-s04"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev-u01-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Asking and saying no",
+            "es": "Preguntar y negar"
+          },
+          "targetWordIds": [
+            "w-不-bu4",
+            "w-吗-ma5",
+            "w-他-ta1",
+            "w-她-ta1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u01-l3",
+            "pattern": "…吗？ / 不是",
+            "title": {
+              "en": "Asking and saying no",
+              "es": "Preguntar y negar"
+            },
+            "body": {
+              "en": "吗 at the end makes a yes/no question without moving any word. To say no to 是, put 不 right in front: 不是. 他 (he) and 她 (she) sound the same.",
+              "es": "吗 al final convierte la frase en pregunta de sí o no, sin mover ninguna palabra. Para negar 是, pon 不 justo delante: 不是. 他 (él) y 她 (ella) suenan igual."
+            }
+          },
+          "sentenceIds": [
+            "ev-u01-l2-s01",
+            "ev-u01-l2-s02",
+            "ev-u01-l2-s03",
+            "ev-u01-l2-s04"
+          ],
+          "estimatedMinutes": 5
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev-u01-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "Chunks before grammar",
+          "es": "Bloques antes que gramática"
+        },
+        "body": {
+          "en": "你好, 谢谢, 不客气, and 再见 are chunks. Say them as wholes. 是 is the first real grammar: it glues two nouns, and it does not change for I, you, he, or she. Chinese does not mark 'a' or 'the', and it does not mark singular or plural on the noun.",
+          "es": "你好, 谢谢, 不客气 y 再见 son bloques. Dilos enteros. 是 es la primera gramática de verdad: pega dos sustantivos y no cambia para yo, tú, él o ella. El chino no marca 'un' ni 'el', y no marca singular o plural en el sustantivo."
+        },
+        "checks": [
+          {
+            "id": "ev-u01-tt-c1",
+            "prompt": {
+              "en": "Which word means 'to be'?",
+              "es": "¿Qué palabra significa 'ser'?"
+            },
+            "answer": "是"
+          },
+          {
+            "id": "ev-u01-tt-c2",
+            "prompt": {
+              "en": "What replies to 谢谢?",
+              "es": "¿Qué responde a 谢谢?"
+            },
+            "answer": "不客气"
+          }
+        ],
+        "estimatedMinutes": 3
+      },
+      "review": {
+        "id": "ev-u01-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review",
+          "es": "Repaso"
+        },
+        "sentenceIds": [
+          "ev-u01-l1-s01",
+          "ev-u01-l1-s02",
+          "ev-u01-l1-s03",
+          "ev-u01-l1-s04",
+          "ev-u01-l2-s01",
+          "ev-u01-l2-s02",
+          "ev-u01-l2-s03",
+          "ev-u01-l2-s04",
+          "ev-u01-l3-s01",
+          "ev-u01-l3-s02",
+          "ev-u01-l3-s03",
+          "ev-u01-l3-s04"
+        ],
+        "dialogueId": "ev-u01-d01",
+        "estimatedMinutes": 6
+      }
+    },
+    {
+      "id": "ev-u02",
+      "slug": "who-and-where",
+      "trackId": "everyday",
+      "levelId": "everyday-1",
+      "order": 2,
+      "title": {
+        "en": "Who and Where From",
+        "es": "Quién y de dónde"
+      },
+      "icon": "🪪",
+      "color": "#E09A2B",
+      "requiresUnitId": "ev-u01",
+      "lessons": [
+        {
+          "id": "ev-u02-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "What, and you?",
+            "es": "Qué, ¿y tú?"
+          },
+          "targetWordIds": [
+            "w-叫-jiao4",
+            "w-什么-shen2me5",
+            "w-名字-ming2zi5",
+            "w-呢-ne5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u02-l1",
+            "pattern": "什么 / 呢",
+            "title": {
+              "en": "What, and you?",
+              "es": "Qué, ¿y tú?"
+            },
+            "body": {
+              "en": "什么 stands where the missing noun would be: 什么名字, 叫什么. 呢 is not 吗. 呢 returns a question you just answered: 我叫王兰，你呢？",
+              "es": "什么 ocupa el lugar del sustantivo que falta: 什么名字, 叫什么. 呢 no es 吗. 呢 devuelve una pregunta que acabas de contestar: 我叫王兰，你呢？"
+            }
+          },
+          "sentenceIds": [
+            "ev-u02-l1-s01",
+            "ev-u02-l1-s02",
+            "ev-u02-l1-s03",
+            "ev-u02-l1-s04"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev-u02-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Pointing at people",
+            "es": "Señalar a personas"
+          },
+          "targetWordIds": [
+            "w-这-zhe4",
+            "w-那-na4",
+            "w-谁-shei2",
+            "w-老师-lao3shi1",
+            "w-学生-xue2sheng5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u02-l2",
+            "pattern": "这是 / 那是 / 谁",
+            "title": {
+              "en": "Pointing at people",
+              "es": "Señalar a personas"
+            },
+            "body": {
+              "en": "这是 + noun introduces someone near you. 那是 introduces someone farther away. 谁 replaces the person when you don't know them: 这是谁？",
+              "es": "这是 + sustantivo presenta a alguien cerca de ti. 那是 presenta a alguien más lejos. 谁 sustituye a la persona cuando no la conoces: 这是谁？"
+            }
+          },
+          "sentenceIds": [
+            "ev-u02-l2-s01",
+            "ev-u02-l2-s02",
+            "ev-u02-l2-s03",
+            "ev-u02-l2-s04",
+            "ev-u02-l2-s05"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev-u02-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Mine, and where from",
+            "es": "Mío, y de dónde"
+          },
+          "targetWordIds": [
+            "w-的-de5",
+            "w-哪儿-na3r",
+            "w-哪-na3",
+            "w-中国-zhong1guo2",
+            "w-人-ren2"
+          ],
+          "supportTargetIds": [
+            "w-国-guo2"
+          ],
+          "grammar": {
+            "id": "g-ev-u02-l3",
+            "pattern": "的 / 哪儿人 / 哪国人",
+            "title": {
+              "en": "Mine, and where from",
+              "es": "Mío, y de dónde"
+            },
+            "body": {
+              "en": "的 marks possession: 我的老师. 你是哪儿人？ and 你是哪国人？ both ask where someone is from. 哪儿人 is the more common spoken question. 国 is 'country'.",
+              "es": "的 marca la posesión: 我的老师. 你是哪儿人？ y 你是哪国人？ preguntan de dónde es alguien. 哪儿人 es la pregunta más habitual al hablar. 国 es 'país'."
+            }
+          },
+          "sentenceIds": [
+            "ev-u02-l3-s01",
+            "ev-u02-l3-s02",
+            "ev-u02-l3-s03",
+            "ev-u02-l3-s04",
+            "ev-u02-l3-s05"
+          ],
+          "estimatedMinutes": 5
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev-u02-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "Questions that don't move words",
+          "es": "Preguntas que no mueven palabras"
+        },
+        "body": {
+          "en": "Chinese questions mostly keep the word order of the answer. 吗 is a yes/no tag. 什么, 谁, and 哪儿 sit in the slot of the thing you are asking about, so 你去哪儿？ has 哪儿 where 中国 would be in the answer 我去中国. 的 is doing possession, like 's in English.",
+          "es": "Las preguntas en chino casi siempre conservan el orden de la respuesta. 吗 es la marca de sí o no. 什么, 谁 y 哪儿 ocupan el hueco de lo que preguntas, así que 你去哪儿？ lleva 哪儿 donde 中国 estaría en la respuesta 我去中国. 的 marca la posesión."
+        },
+        "checks": [
+          {
+            "id": "ev-u02-tt-c1",
+            "prompt": {
+              "en": "Where does 哪儿 go in 'where are you going'?",
+              "es": "¿Dónde va 哪儿 en 'adónde vas'?"
+            },
+            "answer": "你去哪儿"
+          },
+          {
+            "id": "ev-u02-tt-c2",
+            "prompt": {
+              "en": "Which particle makes a yes/no question?",
+              "es": "¿Qué partícula hace una pregunta de sí o no?"
+            },
+            "answer": "吗"
+          }
+        ],
+        "estimatedMinutes": 3
+      },
+      "review": {
+        "id": "ev-u02-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review",
+          "es": "Repaso"
+        },
+        "sentenceIds": [
+          "ev-u02-l1-s01",
+          "ev-u02-l1-s02",
+          "ev-u02-l1-s03",
+          "ev-u02-l1-s04",
+          "ev-u02-l2-s01",
+          "ev-u02-l2-s02",
+          "ev-u02-l2-s03",
+          "ev-u02-l2-s04",
+          "ev-u02-l2-s05",
+          "ev-u02-l3-s01",
+          "ev-u02-l3-s02",
+          "ev-u02-l3-s03",
+          "ev-u02-l3-s04",
+          "ev-u02-l3-s05"
+        ],
+        "dialogueId": "ev-u02-d01",
+        "estimatedMinutes": 6
+      }
+    },
+    {
+      "id": "ev-u03",
+      "slug": "how-many",
+      "trackId": "everyday",
+      "levelId": "everyday-1",
+      "order": 3,
+      "title": {
+        "en": "How Many",
+        "es": "Cuántos"
+      },
+      "icon": "🔢",
+      "color": "#1F8A70",
+      "requiresUnitId": "ev-u02",
+      "lessons": [
+        {
+          "id": "ev-u03-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "set",
+          "title": {
+            "en": "Building bigger numbers",
+            "es": "Formar números mayores"
+          },
+          "targetWordIds": [
+            "w-一-yi1",
+            "w-二-er4",
+            "w-三-san1",
+            "w-四-si4",
+            "w-五-wu3",
+            "w-六-liu4",
+            "w-七-qi1",
+            "w-八-ba1",
+            "w-九-jiu3",
+            "w-十-shi2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u03-l1",
+            "pattern": "十一 / 二十 / 三十五",
+            "title": {
+              "en": "Building bigger numbers",
+              "es": "Formar números mayores"
+            },
+            "body": {
+              "en": "Once you know 1–10, bigger numbers are sums. 十一 = 10+1, 二十 = 2×10, 三十五 = 3×10+5. Read them left to right.",
+              "es": "Cuando sabes 1–10, los números mayores son sumas. 十一 = 10+1, 二十 = 2×10, 三十五 = 3×10+5. Se leen de izquierda a derecha."
+            }
+          },
+          "sentenceIds": [
+            "ev-u03-l1-s01",
+            "ev-u03-l1-s02",
+            "ev-u03-l1-s03",
+            "ev-u03-l1-s04",
+            "ev-u03-l1-s05"
+          ],
+          "estimatedMinutes": 7
+        },
+        {
+          "id": "ev-u03-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Measure word 个",
+            "es": "El clasificador 个"
+          },
+          "targetWordIds": [
+            "w-个-ge4",
+            "w-几-ji3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u03-l2",
+            "pattern": "数字 + 个 + 名词",
+            "title": {
+              "en": "Measure word 个",
+              "es": "El clasificador 个"
+            },
+            "body": {
+              "en": "几个人？ asks a small quantity. The pattern is number + 个 + noun: 一个学生, 五个老师. Skipping 个 is a mistake.",
+              "es": "几个人？ pregunta una cantidad pequeña. El patrón es número + 个 + sustantivo: 一个学生, 五个老师. Saltarse 个 es un error."
+            }
+          },
+          "sentenceIds": [
+            "ev-u03-l2-s01",
+            "ev-u03-l2-s02",
+            "ev-u03-l2-s03",
+            "ev-u03-l2-s04"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev-u03-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "I have, two, how many",
+            "es": "Tengo, dos, cuántos"
+          },
+          "targetWordIds": [
+            "w-有-you3",
+            "w-朋友-peng2you5",
+            "w-多少-duo1shao5",
+            "w-我们-wo3men5"
+          ],
+          "supportTargetIds": [
+            "w-两-liang3"
+          ],
+          "grammar": {
+            "id": "g-ev-u03-l3",
+            "pattern": "有 / 两 / 多少",
+            "title": {
+              "en": "I have, two, how many",
+              "es": "Tengo, dos, cuántos"
+            },
+            "body": {
+              "en": "有 means 'have'. 没有 would negate it. Before a measure word, 'two' is 两, not 二: 两个朋友. 几 expects a small answer; 多少 is the open 'how many'.",
+              "es": "有 significa 'tener'. 没有 lo niega. Antes de un clasificador, 'dos' es 两, no 二: 两个朋友. 几 espera una respuesta pequeña; 多少 es un 'cuántos' abierto."
+            }
+          },
+          "sentenceIds": [
+            "ev-u03-l3-s01",
+            "ev-u03-l3-s02",
+            "ev-u03-l3-s03",
+            "ev-u03-l3-s04",
+            "ev-u03-l3-s05"
+          ],
+          "estimatedMinutes": 5
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev-u03-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "The measure word habit",
+          "es": "El hábito del clasificador"
+        },
+        "body": {
+          "en": "个 is the measure word you can use while you are still learning the specific ones (本 for books comes on the HSK track). The habit is number + measure + noun. 两, not 二, is 'two' in that slot. Friends and teachers are counted with 个: 两个朋友, 三个老师.",
+          "es": "个 es el clasificador que puedes usar mientras aprendes los específicos (本 para libros llega en la vía HSK). El hábito es número + clasificador + sustantivo. 两, no 二, es 'dos' en ese hueco. Amigos y profesores se cuentan con 个: 两个朋友, 三个老师."
+        },
+        "checks": [
+          {
+            "id": "ev-u03-tt-c1",
+            "prompt": {
+              "en": "What sits between 三 and 老师?",
+              "es": "¿Qué va entre 三 y 老师?"
+            },
+            "answer": "个"
+          },
+          {
+            "id": "ev-u03-tt-c2",
+            "prompt": {
+              "en": "How do you say two friends?",
+              "es": "¿Cómo se dice dos amigos?"
+            },
+            "answer": "两个朋友"
+          }
+        ],
+        "estimatedMinutes": 3
+      },
+      "review": {
+        "id": "ev-u03-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review",
+          "es": "Repaso"
+        },
+        "sentenceIds": [
+          "ev-u03-l1-s01",
+          "ev-u03-l1-s02",
+          "ev-u03-l1-s03",
+          "ev-u03-l1-s04",
+          "ev-u03-l1-s05",
+          "ev-u03-l2-s01",
+          "ev-u03-l2-s02",
+          "ev-u03-l2-s03",
+          "ev-u03-l2-s04",
+          "ev-u03-l3-s01",
+          "ev-u03-l3-s02",
+          "ev-u03-l3-s03",
+          "ev-u03-l3-s04",
+          "ev-u03-l3-s05"
+        ],
+        "dialogueId": "ev-u03-d01",
+        "estimatedMinutes": 6
+      }
+    },
+    {
+      "id": "ev-u04",
+      "slug": "eat-and-drink",
+      "trackId": "everyday",
+      "levelId": "everyday-1",
+      "order": 4,
+      "title": {
+        "en": "Eat and Drink",
+        "es": "Comer y beber"
+      },
+      "icon": "🍵",
+      "color": "#C45B86",
+      "requiresUnitId": "ev-u03",
+      "lessons": [
+        {
+          "id": "ev-u04-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Eat and drink",
+            "es": "Comer y beber"
+          },
+          "targetWordIds": [
+            "w-吃-chi1",
+            "w-喝-he1",
+            "w-茶-cha2",
+            "w-水-shui3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u04-l1",
+            "pattern": "吃 / 喝 + 名词",
+            "title": {
+              "en": "Eat and drink",
+              "es": "Comer y beber"
+            },
+            "body": {
+              "en": "The object follows the verb: 喝茶, 吃米饭. 不 comes before the verb, not before the object: 不喝茶, never 喝不茶.",
+              "es": "El objeto va después del verbo: 喝茶, 吃米饭. 不 va antes del verbo, no antes del objeto: 不喝茶, nunca 喝不茶."
+            }
+          },
+          "sentenceIds": [
+            "ev-u04-l1-s01",
+            "ev-u04-l1-s02",
+            "ev-u04-l1-s03",
+            "ev-u04-l1-s04"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev-u04-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Want and like",
+            "es": "Querer y gustar"
+          },
+          "targetWordIds": [
+            "w-米饭-mi3fan4",
+            "w-想-xiang3",
+            "w-喜欢-xi3huan5",
+            "w-很-hen3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u04-l2",
+            "pattern": "想 / 喜欢 / 很",
+            "title": {
+              "en": "Want and like",
+              "es": "Querer y gustar"
+            },
+            "body": {
+              "en": "想 + verb is 'want to'. 喜欢 + verb or noun is 'like'. 很 before 喜欢 or an adjective is the normal unstressed 'pretty, quite', not a strong 'very': 茶很好, 我很喜欢茶.",
+              "es": "想 + verbo es 'querer'. 喜欢 + verbo o sustantivo es 'gustar'. 很 antes de 喜欢 o de un adjetivo es el 'bastante' normal, no un 'muy' fuerte: 茶很好, 我很喜欢茶."
+            }
+          },
+          "sentenceIds": [
+            "ev-u04-l2-s01",
+            "ev-u04-l2-s02",
+            "ev-u04-l2-s03",
+            "ev-u04-l2-s04",
+            "ev-u04-l2-s05"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev-u04-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Love versus like",
+            "es": "Encantar y gustar"
+          },
+          "targetWordIds": [
+            "w-苹果-ping2guo3",
+            "w-水果-shui3guo3",
+            "w-爱-ai4"
+          ],
+          "supportTargetIds": [
+            "w-好吃-hao3chi1"
+          ],
+          "grammar": {
+            "id": "g-ev-u04-l3",
+            "pattern": "爱 vs 喜欢",
+            "title": {
+              "en": "Love versus like",
+              "es": "Encantar y gustar"
+            },
+            "body": {
+              "en": "爱 is stronger than 喜欢. 我爱吃苹果 means you really love eating apples. 好吃 is 'delicious' and describes food, not people.",
+              "es": "爱 es más fuerte que 喜欢. 我爱吃苹果 significa que te encanta comer manzanas. 好吃 es 'rico' y describe comida, no personas."
+            }
+          },
+          "sentenceIds": [
+            "ev-u04-l3-s01",
+            "ev-u04-l3-s02",
+            "ev-u04-l3-s03",
+            "ev-u04-l3-s04"
+          ],
+          "estimatedMinutes": 5
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev-u04-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "Verbs don't change",
+          "es": "Los verbos no cambian"
+        },
+        "body": {
+          "en": "吃, 喝, 想, and 喜欢 do not conjugate. Person and number stay on the pronoun. 不 is the switch that turns a verb off, and it always stands immediately in front of that verb. 很 in 茶很好 is the ordinary way to complete an adjective sentence; a bare 茶好 sounds incomplete.",
+          "es": "吃, 喝, 想 y 喜欢 no se conjugan. La persona y el número se quedan en el pronombre. 不 es el interruptor que apaga un verbo, y va siempre justo delante de ese verbo. 很 en 茶很好 es la forma normal de completar una frase con adjetivo; un 茶好 a secas suena incompleto."
+        },
+        "checks": [
+          {
+            "id": "ev-u04-tt-c1",
+            "prompt": {
+              "en": "Where does 不 go in 'he doesn't drink tea'?",
+              "es": "¿Dónde va 不 en 'él no bebe té'?"
+            },
+            "answer": "他不喝茶"
+          },
+          {
+            "id": "ev-u04-tt-c2",
+            "prompt": {
+              "en": "Which word means 'want to' before a verb?",
+              "es": "¿Qué palabra significa 'querer' antes de un verbo?"
+            },
+            "answer": "想"
+          }
+        ],
+        "estimatedMinutes": 3
+      },
+      "review": {
+        "id": "ev-u04-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review",
+          "es": "Repaso"
+        },
+        "sentenceIds": [
+          "ev-u04-l1-s01",
+          "ev-u04-l1-s02",
+          "ev-u04-l1-s03",
+          "ev-u04-l1-s04",
+          "ev-u04-l2-s01",
+          "ev-u04-l2-s02",
+          "ev-u04-l2-s03",
+          "ev-u04-l2-s04",
+          "ev-u04-l2-s05",
+          "ev-u04-l3-s01",
+          "ev-u04-l3-s02",
+          "ev-u04-l3-s03",
+          "ev-u04-l3-s04"
+        ],
+        "dialogueId": "ev-u04-d01",
+        "estimatedMinutes": 6
+      }
+    },
+    {
+      "id": "ev-u05",
+      "slug": "time-and-place",
+      "trackId": "everyday",
+      "levelId": "everyday-1",
+      "order": 5,
+      "title": {
+        "en": "Time and Place",
+        "es": "Tiempo y lugar"
+      },
+      "icon": "⏰",
+      "color": "#3D7A9C",
+      "requiresUnitId": "ev-u04",
+      "lessons": [
+        {
+          "id": "ev-u05-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Asking the time",
+            "es": "Preguntar la hora"
+          },
+          "targetWordIds": [
+            "w-今天-jin1tian1",
+            "w-明天-ming2tian1",
+            "w-现在-xian4zai4",
+            "w-点-dian3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u05-l1",
+            "pattern": "现在几点？",
+            "title": {
+              "en": "Asking the time",
+              "es": "Preguntar la hora"
+            },
+            "body": {
+              "en": "现在几点？ is 'what time is it now?' Answer with a number plus 点: 三点. 今天 and 明天 go before the verb: 明天我吃米饭.",
+              "es": "现在几点？ es '¿qué hora es?' Responde con un número más 点: 三点. 今天 y 明天 van antes del verbo: 明天我吃米饭."
+            }
+          },
+          "sentenceIds": [
+            "ev-u05-l1-s01",
+            "ev-u05-l1-s02",
+            "ev-u05-l1-s03",
+            "ev-u05-l1-s04"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev-u05-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Where you are, where you go",
+            "es": "Dónde estás, adónde vas"
+          },
+          "targetWordIds": [
+            "w-在-zai4",
+            "w-家-jia1",
+            "w-去-qu4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u05-l2",
+            "pattern": "在 / 去",
+            "title": {
+              "en": "Where you are, where you go",
+              "es": "Dónde estás, adónde vas"
+            },
+            "body": {
+              "en": "在 + place says where something is: 我在家, 你在哪儿？ 去 + place says where you are going: 我去中国, 你去哪儿？",
+              "es": "在 + lugar dice dónde está algo: 我在家, 你在哪儿？ 去 + lugar dice adónde vas: 我去中国, 你去哪儿？"
+            }
+          },
+          "sentenceIds": [
+            "ev-u05-l2-s01",
+            "ev-u05-l2-s02",
+            "ev-u05-l2-s03",
+            "ev-u05-l2-s04",
+            "ev-u05-l2-s05"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev-u05-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Past negative 没",
+            "es": "La negación 没"
+          },
+          "targetWordIds": [
+            "w-上午-shang4wu3",
+            "w-下午-xia4wu3",
+            "w-昨天-zuo2tian1"
+          ],
+          "supportTargetIds": [
+            "w-没-mei2"
+          ],
+          "grammar": {
+            "id": "g-ev-u05-l3",
+            "pattern": "没 + 动词",
+            "title": {
+              "en": "Past negative 没",
+              "es": "La negación 没"
+            },
+            "body": {
+              "en": "没 + verb denies that something happened: 昨天我没去. Do not add 了 to a 没 sentence. 不 is for habits and the present (不喝茶); 没 is for 'did not'. 上午 and 下午 sit before the verb like 今天.",
+              "es": "没 + verbo niega que algo ocurrió: 昨天我没去. No añadas 了 a una frase con 没. 不 es para hábitos y el presente (不喝茶); 没 es 'no lo hice'. 上午 y 下午 van antes del verbo, como 今天."
+            }
+          },
+          "sentenceIds": [
+            "ev-u05-l3-s01",
+            "ev-u05-l3-s02",
+            "ev-u05-l3-s03",
+            "ev-u05-l3-s04"
+          ],
+          "estimatedMinutes": 5
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev-u05-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "没 is not 不",
+          "es": "没 no es 不"
+        },
+        "body": {
+          "en": "不 negates what is generally true or what you don't want: 不喝茶. 没 negates an event: 昨天我没去. Mixing them is the classic beginner error. Time words (今天, 上午, 三点) prefer a slot before the verb, and 在 + place answers where, while 去 + place answers where to.",
+          "es": "不 niega lo que es verdad en general o lo que no quieres: 不喝茶. 没 niega un hecho: 昨天我没去. Mezclarlos es el error clásico del principiante. Las palabras de tiempo (今天, 上午, 三点) prefieren un hueco antes del verbo, y 在 + lugar responde dónde, mientras 去 + lugar responde adónde."
+        },
+        "checks": [
+          {
+            "id": "ev-u05-tt-c1",
+            "prompt": {
+              "en": "How do you say you did not go yesterday?",
+              "es": "¿Cómo se dice que ayer no fuiste?"
+            },
+            "answer": "昨天我没去"
+          },
+          {
+            "id": "ev-u05-tt-c2",
+            "prompt": {
+              "en": "Which word says where you are?",
+              "es": "¿Qué palabra dice dónde estás?"
+            },
+            "answer": "在"
+          }
+        ],
+        "estimatedMinutes": 3
+      },
+      "review": {
+        "id": "ev-u05-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review",
+          "es": "Repaso"
+        },
+        "sentenceIds": [
+          "ev-u05-l1-s01",
+          "ev-u05-l1-s02",
+          "ev-u05-l1-s03",
+          "ev-u05-l1-s04",
+          "ev-u05-l2-s01",
+          "ev-u05-l2-s02",
+          "ev-u05-l2-s03",
+          "ev-u05-l2-s04",
+          "ev-u05-l2-s05",
+          "ev-u05-l3-s01",
+          "ev-u05-l3-s02",
+          "ev-u05-l3-s03",
+          "ev-u05-l3-s04"
+        ],
+        "dialogueId": "ev-u05-d01",
+        "estimatedMinutes": 6
+      }
+    },
+    {
+      "id": "ev-u06",
+      "slug": "out-and-about",
+      "trackId": "everyday",
+      "levelId": "everyday-1",
+      "order": 6,
+      "title": {
+        "en": "Out and About",
+        "es": "En la calle"
+      },
+      "icon": "🚕",
+      "color": "#D4722C",
+      "requiresUnitId": "ev-u05",
+      "lessons": [
+        {
+          "id": "ev-u06-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "How much",
+            "es": "Cuánto cuesta"
+          },
+          "targetWordIds": [
+            "w-买-mai3",
+            "w-钱-qian2",
+            "w-块-kuai4",
+            "w-商店-shang1dian4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u06-l1",
+            "pattern": "多少钱 / 块",
+            "title": {
+              "en": "How much",
+              "es": "Cuánto cuesta"
+            },
+            "body": {
+              "en": "这个多少钱？ asks the price of something you can point at. The answer is a number + 块 + 钱: 三块钱. 两块 uses 两, not 二.",
+              "es": "这个多少钱？ pregunta el precio de algo que puedes señalar. La respuesta es número + 块 + 钱: 三块钱. 两块 usa 两, no 二."
+            }
+          },
+          "sentenceIds": [
+            "ev-u06-l1-s01",
+            "ev-u06-l1-s02",
+            "ev-u06-l1-s03",
+            "ev-u06-l1-s04",
+            "ev-u06-l1-s05"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev-u06-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Getting there, please",
+            "es": "Cómo ir, por favor"
+          },
+          "targetWordIds": [
+            "w-坐-zuo4",
+            "w-出租车-chu1zu1che1",
+            "w-怎么-zen3me5",
+            "w-请-qing3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "g-ev-u06-l2",
+            "pattern": "怎么去 / 坐 / 请",
+            "title": {
+              "en": "Getting there, please",
+              "es": "Cómo ir, por favor"
+            },
+            "body": {
+              "en": "怎么去 asks how someone gets somewhere. 坐 + vehicle is the answer: 坐出租车去. 请 before a verb softens a request: 请坐, 请喝茶.",
+              "es": "怎么去 pregunta cómo se llega. 坐 + vehículo es la respuesta: 坐出租车去. 请 antes de un verbo suaviza una petición: 请坐, 请喝茶."
+            }
+          },
+          "sentenceIds": [
+            "ev-u06-l2-s01",
+            "ev-u06-l2-s02",
+            "ev-u06-l2-s03",
+            "ev-u06-l2-s04"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev-u06-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Suggestions",
+            "es": "Propuestas"
+          },
+          "targetWordIds": [
+            "w-看-kan4",
+            "w-电影-dian4ying3",
+            "w-怎么样-zen3me5yang4"
+          ],
+          "supportTargetIds": [
+            "w-吧-ba5",
+            "w-也-ye3"
+          ],
+          "grammar": {
+            "id": "g-ev-u06-l3",
+            "pattern": "…，怎么样？ / 吧 / 也",
+            "title": {
+              "en": "Suggestions",
+              "es": "Propuestas"
+            },
+            "body": {
+              "en": "A suggestion plus 怎么样？ asks 'how about it?' 吧 at the end softens 我们去 into 'let's go'. 也 means 'also' and goes before the verb: 我也去.",
+              "es": "Una propuesta más 怎么样？ pregunta '¿qué te parece?' 吧 al final suaviza 我们去 y lo vuelve 'vamos'. 也 significa 'también' y va antes del verbo: 我也去."
+            }
+          },
+          "sentenceIds": [
+            "ev-u06-l3-s01",
+            "ev-u06-l3-s02",
+            "ev-u06-l3-s03",
+            "ev-u06-l3-s04"
+          ],
+          "estimatedMinutes": 5
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev-u06-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "Getting what you need",
+          "es": "Conseguir lo que necesitas"
+        },
+        "body": {
+          "en": "With 多少钱, 坐出租车, 请, and 怎么样 you can shop, move, and propose a plan. 吧 is the softener on suggestions: 我们去吧 is gentler than a bare 我们去. 也 adds 'too' and must go before the verb, so 我也去, not 我去也.",
+          "es": "Con 多少钱, 坐出租车, 请 y 怎么样 puedes comprar, moverte y proponer un plan. 吧 suaviza las propuestas: 我们去吧 es más suave que un 我们去 seco. 也 añade 'también' y debe ir antes del verbo: 我也去, no 我去也."
+        },
+        "checks": [
+          {
+            "id": "ev-u06-tt-c1",
+            "prompt": {
+              "en": "How do you soften 'let's go'?",
+              "es": "¿Cómo se suaviza 'vamos'?"
+            },
+            "answer": "我们去吧"
+          },
+          {
+            "id": "ev-u06-tt-c2",
+            "prompt": {
+              "en": "Where does 也 go in 'I'm going too'?",
+              "es": "¿Dónde va 也 en 'yo también voy'?"
+            },
+            "answer": "我也去"
+          }
+        ],
+        "estimatedMinutes": 3
+      },
+      "review": {
+        "id": "ev-u06-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review",
+          "es": "Repaso"
+        },
+        "sentenceIds": [
+          "ev-u06-l1-s01",
+          "ev-u06-l1-s02",
+          "ev-u06-l1-s03",
+          "ev-u06-l1-s04",
+          "ev-u06-l1-s05",
+          "ev-u06-l2-s01",
+          "ev-u06-l2-s02",
+          "ev-u06-l2-s03",
+          "ev-u06-l2-s04",
+          "ev-u06-l3-s01",
+          "ev-u06-l3-s02",
+          "ev-u06-l3-s03",
+          "ev-u06-l3-s04"
+        ],
+        "dialogueId": "ev-u06-d01",
+        "estimatedMinutes": 6
+      }
+    }
+  ],
+  "trackId": "everyday"
+}

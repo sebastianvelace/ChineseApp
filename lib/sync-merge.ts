@@ -1,5 +1,7 @@
 import { PROGRESS_SCHEMA_VERSION, type ProgressState } from "./progress-rules";
-import { cardKey, type SavedCard } from "./srs";
+import { cardKey } from "./srs";
+import { combinePass, newerCard } from "./progress-identity";
+import { normalizeProgress } from "./progress-schema";
 
 /** Latest moment this progress shows any learning activity. */
 export function lastActivity(state: ProgressState): string {
@@ -27,27 +29,21 @@ function unionBy<T>(left: readonly T[], right: readonly T[], key: (row: T) => st
   return [...map.values()];
 }
 
-/** For a card on both devices, keep the one reviewed most recently (then the one with more reviews). */
-function newerCard(a: SavedCard, b: SavedCard): SavedCard {
-  const left = a.last_review ?? "";
-  const right = b.last_review ?? "";
-  if (left !== right) return left > right ? a : b;
-  return b.reps > a.reps ? b : a;
-}
-
 /**
  * Combine progress from this device and the cloud without losing anything:
  * every word, lesson, review, XP event and reading from either side is kept.
  * Settings come from the side that studied most recently.
  */
-export function mergeProgress(local: ProgressState, remote: ProgressState): ProgressState {
+export function mergeProgress(localData: ProgressState, remoteData: unknown): ProgressState {
+  const local = normalizeProgress(localData);
+  const remote = normalizeProgress(remoteData);
   const localNewer = lastActivity(local) >= lastActivity(remote);
   const settingsFrom = local.onboarded && !remote.onboarded ? local : remote.onboarded && !local.onboarded ? remote : localNewer ? local : remote;
 
   const passed: ProgressState["passed"] = { ...remote.passed };
   for (const [id, row] of Object.entries(local.passed)) {
     const other = passed[id];
-    passed[id] = other ? { at: earlier(row.at, other.at), ratio: Math.max(row.ratio ?? -1, other.ratio ?? -1) < 0 ? null : Math.max(row.ratio ?? -1, other.ratio ?? -1) } : row;
+    passed[id] = other ? combinePass(row, other) : row;
   }
 
   const readings: Record<string, string> = { ...remote.readings };

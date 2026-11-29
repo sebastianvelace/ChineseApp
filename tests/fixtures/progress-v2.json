@@ -1,0 +1,257 @@
+{
+  "format": "hanlu-progress",
+  "version": 2,
+  "exportedAt": "2026-11-29T15:06:00.000Z",
+  "progress": {
+    "schemaVersion": 2,
+    "onboarded": true,
+    "locale": "es",
+    "pinyin": true,
+    "pinyinMode": "auto",
+    "dailyGoal": 10,
+    "track": "hsk",
+    "practice": {
+      "retention": 0.9,
+      "newPerDay": 10,
+      "sessionSize": 20,
+      "cardTypes": {
+        "meaning": true,
+        "pinyin": true,
+        "hanzi": true,
+        "listen": false,
+        "write": false
+      },
+      "answerMode": "quiz"
+    },
+    "profile": {
+      "motive": null,
+      "level": null
+    },
+    "readings": {
+      "read-hello": "2026-11-29T15:00:00.000Z"
+    },
+    "reader": {
+      "pinyin": true,
+      "traditional": false,
+      "spaces": false,
+      "size": 1,
+      "speed": 0.75
+    },
+    "achievementsSeen": [],
+    "seen": [
+      {
+        "id": "hsk1-w072",
+        "at": "2026-11-29T15:00:00.000Z",
+        "nodeId": "hsk1-u01-l1"
+      },
+      {
+        "id": "hsk1-w035",
+        "at": "2026-11-29T15:00:00.000Z",
+        "nodeId": "hsk1-u01-l1"
+      },
+      {
+        "id": "sup-ba",
+        "at": "2026-11-29T15:00:00.000Z",
+        "nodeId": "read-hello"
+      }
+    ],
+    "passed": {
+      "hsk1-u01-l1": {
+        "ratio": 0.9,
+        "at": "2026-11-29T15:00:00.000Z"
+      }
+    },
+    "xpEvents": [
+      {
+        "id": "lesson:hsk1-u01-l1",
+        "amount": 20,
+        "at": "2026-11-29T15:00:00.000Z"
+      },
+      {
+        "id": "lesson-replay:hsk1-u01-l1:2026-11-29T15:05:00.000Z",
+        "amount": 9,
+        "at": "2026-11-29T15:05:00.000Z"
+      },
+      {
+        "id": "reading:read-hello",
+        "amount": 5,
+        "at": "2026-11-29T15:00:00.000Z"
+      }
+    ],
+    "cards": [
+      {
+        "itemId": "hsk1-w072",
+        "cardType": "meaning",
+        "introducedOn": "2026-11-29",
+        "due": "2026-11-29T18:16:57.584Z",
+        "stability": 2.3065,
+        "difficulty": 2.11810397,
+        "elapsed_days": 0,
+        "scheduled_days": 0,
+        "learning_steps": 1,
+        "reps": 1,
+        "lapses": 0,
+        "state": 1,
+        "last_review": "2026-11-29T18:06:57.584Z"
+      },
+      {
+        "itemId": "hsk1-w072",
+        "cardType": "pinyin",
+        "introducedOn": "2026-11-29",
+        "due": "2026-11-29T18:16:57.586Z",
+        "stability": 2.3065,
+        "difficulty": 2.11810397,
+        "elapsed_days": 0,
+        "scheduled_days": 0,
+        "learning_steps": 1,
+        "reps": 1,
+        "lapses": 0,
+        "state": 1,
+        "last_review": "2026-11-29T18:06:57.586Z"
+      },
+      {
+        "itemId": "hsk1-w072",
+        "cardType": "hanzi",
+        "introducedOn": "2026-11-29",
+        "due": "2026-11-29T18:16:57.586Z",
+        "stability": 2.3065,
+        "difficulty": 2.11810397,
+        "elapsed_days": 0,
+        "scheduled_days": 0,
+        "learning_steps": 1,
+        "reps": 1,
+        "lapses": 0,
+        "state": 1,
+        "last_review": "2026-11-29T18:06:57.586Z"
+      },
+      {
+        "itemId": "hsk1-w035",
+        "cardType": "meaning",
+        "introducedOn": "2026-11-29",
+        "due": "2026-11-29T15:00:00.000Z",
+        "stability": 0,
+        "difficulty": 0,
+        "elapsed_days": 0,
+        "scheduled_days": 0,
+        "learning_steps": 0,
+        "reps": 0,
+        "lapses": 0,
+        "state": 0,
+        "last_review": null
+      },
+      {
+        "itemId": "hsk1-w035",
+        "cardType": "pinyin",
+        "introducedOn": "2026-11-29",
+        "due": "2026-11-29T15:00:00.000Z",
+        "stability": 0,
+        "difficulty": 0,
+        "elapsed_days": 0,
+        "scheduled_days": 0,
+        "learning_steps": 0,
+        "reps": 0,
+        "lapses": 0,
+        "state": 0,
+        "last_review": null
+      },
+      {
+        "itemId": "hsk1-w035",
+        "cardType": "hanzi",
+        "introducedOn": "2026-11-29",
+        "due": "2026-11-29T15:00:00.000Z",
+        "stability": 0,
+        "difficulty": 0,
+        "elapsed_days": 0,
+        "scheduled_days": 0,
+        "learning_steps": 0,
+        "reps": 0,
+        "lapses": 0,
+        "state": 0,
+        "last_review": null
+      },
+      {
+        "itemId": "sup-ba",
+        "cardType": "meaning",
+        "introducedOn": "2026-11-29",
+        "due": "2026-11-29T15:00:00.000Z",
+        "stability": 0,
+        "difficulty": 0,
+        "elapsed_days": 0,
+        "scheduled_days": 0,
+        "learning_steps": 0,
+        "reps": 0,
+        "lapses": 0,
+        "state": 0,
+        "last_review": null
+      },
+      {
+        "itemId": "sup-ba",
+        "cardType": "pinyin",
+        "introducedOn": "2026-11-29",
+        "due": "2026-11-29T15:00:00.000Z",
+        "stability": 0,
+        "difficulty": 0,
+        "elapsed_days": 0,
+        "scheduled_days": 0,
+        "learning_steps": 0,
+        "reps": 0,
+        "lapses": 0,
+        "state": 0,
+        "last_review": null
+      },
+      {
+        "itemId": "sup-ba",
+        "cardType": "hanzi",
+        "introducedOn": "2026-11-29",
+        "due": "2026-11-29T15:00:00.000Z",
+        "stability": 0,
+        "difficulty": 0,
+        "elapsed_days": 0,
+        "scheduled_days": 0,
+        "learning_steps": 0,
+        "reps": 0,
+        "lapses": 0,
+        "state": 0,
+        "last_review": null
+      }
+    ],
+    "reviews": [
+      {
+        "id": "lesson:hsk1-u01-l1:0:hsk1-w072:meaning",
+        "itemId": "hsk1-w072",
+        "cardType": "meaning",
+        "rating": 3,
+        "at": "2026-11-29T15:00:00.000Z",
+        "source": "lesson"
+      },
+      {
+        "id": "lesson:hsk1-u01-l1:0:hsk1-w072:pinyin",
+        "itemId": "hsk1-w072",
+        "cardType": "pinyin",
+        "rating": 3,
+        "at": "2026-11-29T15:00:00.000Z",
+        "source": "lesson"
+      },
+      {
+        "id": "lesson:hsk1-u01-l1:0:hsk1-w072:hanzi",
+        "itemId": "hsk1-w072",
+        "cardType": "hanzi",
+        "rating": 3,
+        "at": "2026-11-29T15:00:00.000Z",
+        "source": "lesson"
+      }
+    ],
+    "streak": {
+      "current": 1,
+      "longest": 1,
+      "lastActive": "2026-11-29",
+      "freezes": 0,
+      "granted": [],
+      "freezeNotice": null,
+      "activeDays": [
+        "2026-11-29"
+      ]
+    },
+    "streakBurst": null
+  }
+}

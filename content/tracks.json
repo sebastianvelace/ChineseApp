@@ -1,0 +1,32 @@
+{
+  "tracks": [
+    {
+      "id": "hsk",
+      "title": {
+        "en": "HSK",
+        "es": "HSK"
+      },
+      "description": {
+        "en": "The official HSK 1 word list in exam order: every word, with grammar as it comes up. Best if you want the certificate or a complete base.",
+        "es": "La lista oficial de HSK 1 en el orden del examen: todas las palabras, con la gramática a medida que aparece. Ideal si quieres el certificado o una base completa."
+      },
+      "levelIds": [
+        "hsk1"
+      ]
+    },
+    {
+      "id": "everyday",
+      "title": {
+        "en": "Everyday",
+        "es": "Día a día"
+      },
+      "description": {
+        "en": "Phrases for real situations first: greeting, thanking, ordering, paying and getting around. It uses part of HSK 1 so you can speak sooner.",
+        "es": "Primero, frases para situaciones reales: saludar, agradecer, pedir comida, pagar y moverte. Usa una parte de HSK 1 para que hables antes."
+      },
+      "levelIds": [
+        "everyday-1"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-const CACHE = "hanlu-v7";
+const CACHE = "hanlu-v8";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

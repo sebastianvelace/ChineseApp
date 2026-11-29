@@ -29,13 +29,13 @@
               "kind": "word",
               "text": "你",
               "pinyin": "nǐ",
-              "wordId": "hsk1-w072"
+              "wordId": "w-你-ni3"
             },
             {
               "kind": "word",
               "text": "好",
               "pinyin": "hǎo",
-              "wordId": "hsk1-w035"
+              "wordId": "w-好-hao3"
             },
             {
               "kind": "punct",
@@ -55,19 +55,19 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "support",
               "text": "李明",
               "pinyin": "Lǐ Míng",
-              "supportId": "sup-li3ming2"
+              "supportId": "w-李明-li3ming2"
             },
             {
               "kind": "punct",
@@ -87,25 +87,25 @@
               "kind": "word",
               "text": "你",
               "pinyin": "nǐ",
-              "wordId": "hsk1-w072"
+              "wordId": "w-你-ni3"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "support",
               "text": "王兰",
               "pinyin": "Wáng Lán",
-              "supportId": "sup-wang2lan2"
+              "supportId": "w-王兰-wang2lan2"
             },
             {
               "kind": "word",
               "text": "吗",
               "pinyin": "ma",
-              "wordId": "hsk1-w060"
+              "wordId": "w-吗-ma5"
             },
             {
               "kind": "punct",
@@ -125,7 +125,7 @@
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "punct",
@@ -135,19 +135,19 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "support",
               "text": "王兰",
               "pinyin": "Wáng Lán",
-              "supportId": "sup-wang2lan2"
+              "supportId": "w-王兰-wang2lan2"
             },
             {
               "kind": "punct",
@@ -167,13 +167,13 @@
               "kind": "word",
               "text": "谢谢",
               "pinyin": "xièxie",
-              "wordId": "hsk1-w125"
+              "wordId": "w-谢谢-xie4xie5"
             },
             {
               "kind": "word",
               "text": "你",
               "pinyin": "nǐ",
-              "wordId": "hsk1-w072"
+              "wordId": "w-你-ni3"
             },
             {
               "kind": "punct",
@@ -193,7 +193,7 @@
               "kind": "word",
               "text": "不客气",
               "pinyin": "búkèqi",
-              "wordId": "hsk1-w007"
+              "wordId": "w-不客气-bu4ke4qi5"
             },
             {
               "kind": "punct",
@@ -203,7 +203,7 @@
               "kind": "word",
               "text": "再见",
               "pinyin": "zàijiàn",
-              "wordId": "hsk1-w138"
+              "wordId": "w-再见-zai4jian4"
             },
             {
               "kind": "punct",
@@ -243,25 +243,25 @@
               "kind": "word",
               "text": "你",
               "pinyin": "nǐ",
-              "wordId": "hsk1-w072"
+              "wordId": "w-你-ni3"
             },
             {
               "kind": "word",
               "text": "叫",
               "pinyin": "jiào",
-              "wordId": "hsk1-w045"
+              "wordId": "w-叫-jiao4"
             },
             {
               "kind": "word",
               "text": "什么",
               "pinyin": "shénme",
-              "wordId": "hsk1-w092"
+              "wordId": "w-什么-shen2me5"
             },
             {
               "kind": "word",
               "text": "名字",
               "pinyin": "míngzi",
-              "wordId": "hsk1-w066"
+              "wordId": "w-名字-ming2zi5"
             },
             {
               "kind": "punct",
@@ -281,19 +281,19 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "叫",
               "pinyin": "jiào",
-              "wordId": "hsk1-w045"
+              "wordId": "w-叫-jiao4"
             },
             {
               "kind": "support",
               "text": "王兰",
               "pinyin": "Wáng Lán",
-              "supportId": "sup-wang2lan2"
+              "supportId": "w-王兰-wang2lan2"
             },
             {
               "kind": "punct",
@@ -313,31 +313,31 @@
               "kind": "word",
               "text": "你",
               "pinyin": "nǐ",
-              "wordId": "hsk1-w072"
+              "wordId": "w-你-ni3"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "中国",
               "pinyin": "Zhōngguó",
-              "wordId": "hsk1-w143"
+              "wordId": "w-中国-zhong1guo2"
             },
             {
               "kind": "word",
               "text": "人",
               "pinyin": "rén",
-              "wordId": "hsk1-w084"
+              "wordId": "w-人-ren2"
             },
             {
               "kind": "word",
               "text": "吗",
               "pinyin": "ma",
-              "wordId": "hsk1-w060"
+              "wordId": "w-吗-ma5"
             },
             {
               "kind": "punct",
@@ -357,7 +357,7 @@
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "punct",
@@ -367,25 +367,25 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "中国",
               "pinyin": "Zhōngguó",
-              "wordId": "hsk1-w143"
+              "wordId": "w-中国-zhong1guo2"
             },
             {
               "kind": "word",
               "text": "人",
               "pinyin": "rén",
-              "wordId": "hsk1-w084"
+              "wordId": "w-人-ren2"
             },
             {
               "kind": "punct",
@@ -405,31 +405,31 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "很",
               "pinyin": "hěn",
-              "wordId": "hsk1-w039"
+              "wordId": "w-很-hen3"
             },
             {
               "kind": "word",
               "text": "高兴",
               "pinyin": "gāoxìng",
-              "wordId": "hsk1-w031"
+              "wordId": "w-高兴-gao1xing4"
             },
             {
               "kind": "word",
               "text": "认识",
               "pinyin": "rènshi",
-              "wordId": "hsk1-w085"
+              "wordId": "w-认识-ren4shi5"
             },
             {
               "kind": "word",
               "text": "你",
               "pinyin": "nǐ",
-              "wordId": "hsk1-w072"
+              "wordId": "w-你-ni3"
             },
             {
               "kind": "punct",
@@ -449,13 +449,13 @@
               "kind": "word",
               "text": "认识",
               "pinyin": "rènshi",
-              "wordId": "hsk1-w085"
+              "wordId": "w-认识-ren4shi5"
             },
             {
               "kind": "word",
               "text": "你",
               "pinyin": "nǐ",
-              "wordId": "hsk1-w072"
+              "wordId": "w-你-ni3"
             },
             {
               "kind": "punct",
@@ -465,25 +465,25 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "support",
               "text": "也",
               "pinyin": "yě",
-              "supportId": "sup-ye"
+              "supportId": "w-也-ye3"
             },
             {
               "kind": "word",
               "text": "很",
               "pinyin": "hěn",
-              "wordId": "hsk1-w039"
+              "wordId": "w-很-hen3"
             },
             {
               "kind": "word",
               "text": "高兴",
               "pinyin": "gāoxìng",
-              "wordId": "hsk1-w031"
+              "wordId": "w-高兴-gao1xing4"
             },
             {
               "kind": "punct",
@@ -523,31 +523,31 @@
               "kind": "word",
               "text": "这",
               "pinyin": "zhè",
-              "wordId": "hsk1-w142"
+              "wordId": "w-这-zhe4"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "的",
               "pinyin": "de",
-              "wordId": "hsk1-w015"
+              "wordId": "w-的-de5"
             },
             {
               "kind": "word",
               "text": "老师",
               "pinyin": "lǎoshī",
-              "wordId": "hsk1-w053"
+              "wordId": "w-老师-lao3shi1"
             },
             {
               "kind": "punct",
@@ -567,25 +567,25 @@
               "kind": "word",
               "text": "她",
               "pinyin": "tā",
-              "wordId": "hsk1-w105"
+              "wordId": "w-她-ta1"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "中国",
               "pinyin": "Zhōngguó",
-              "wordId": "hsk1-w143"
+              "wordId": "w-中国-zhong1guo2"
             },
             {
               "kind": "word",
               "text": "人",
               "pinyin": "rén",
-              "wordId": "hsk1-w084"
+              "wordId": "w-人-ren2"
             },
             {
               "kind": "punct",
@@ -605,19 +605,19 @@
               "kind": "word",
               "text": "那",
               "pinyin": "nà",
-              "wordId": "hsk1-w069"
+              "wordId": "w-那-na4"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "谁",
               "pinyin": "shéi",
-              "wordId": "hsk1-w091"
+              "wordId": "w-谁-shei2"
             },
             {
               "kind": "punct",
@@ -637,31 +637,31 @@
               "kind": "word",
               "text": "那",
               "pinyin": "nà",
-              "wordId": "hsk1-w069"
+              "wordId": "w-那-na4"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "的",
               "pinyin": "de",
-              "wordId": "hsk1-w015"
+              "wordId": "w-的-de5"
             },
             {
               "kind": "word",
               "text": "同学",
               "pinyin": "tóngxué",
-              "wordId": "hsk1-w109"
+              "wordId": "w-同学-tong2xue2"
             },
             {
               "kind": "punct",
@@ -681,19 +681,19 @@
               "kind": "word",
               "text": "他",
               "pinyin": "tā",
-              "wordId": "hsk1-w104"
+              "wordId": "w-他-ta1"
             },
             {
               "kind": "word",
               "text": "叫",
               "pinyin": "jiào",
-              "wordId": "hsk1-w045"
+              "wordId": "w-叫-jiao4"
             },
             {
               "kind": "support",
               "text": "李明",
               "pinyin": "Lǐ Míng",
-              "supportId": "sup-li3ming2"
+              "supportId": "w-李明-li3ming2"
             },
             {
               "kind": "punct",
@@ -703,13 +703,13 @@
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "学生",
               "pinyin": "xuésheng",
-              "wordId": "hsk1-w127"
+              "wordId": "w-学生-xue2sheng5"
             },
             {
               "kind": "punct",
@@ -729,19 +729,19 @@
               "kind": "word",
               "text": "我们",
               "pinyin": "wǒmen",
-              "wordId": "hsk1-w112"
+              "wordId": "w-我们-wo3men5"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "朋友",
               "pinyin": "péngyou",
-              "wordId": "hsk1-w075"
+              "wordId": "w-朋友-peng2you5"
             },
             {
               "kind": "punct",
@@ -781,37 +781,37 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "家",
               "pinyin": "jiā",
-              "wordId": "hsk1-w044"
+              "wordId": "w-家-jia1"
             },
             {
               "kind": "word",
               "text": "有",
               "pinyin": "yǒu",
-              "wordId": "hsk1-w136"
+              "wordId": "w-有-you3"
             },
             {
               "kind": "word",
               "text": "三",
               "pinyin": "sān",
-              "wordId": "hsk1-w086"
+              "wordId": "w-三-san1"
             },
             {
               "kind": "word",
               "text": "个",
               "pinyin": "gè",
-              "wordId": "hsk1-w032"
+              "wordId": "w-个-ge4"
             },
             {
               "kind": "word",
               "text": "人",
               "pinyin": "rén",
-              "wordId": "hsk1-w084"
+              "wordId": "w-人-ren2"
             },
             {
               "kind": "punct",
@@ -821,7 +821,7 @@
               "kind": "word",
               "text": "爸爸",
               "pinyin": "bàba",
-              "wordId": "hsk1-w003"
+              "wordId": "w-爸爸-ba4ba5"
             },
             {
               "kind": "punct",
@@ -831,19 +831,19 @@
               "kind": "word",
               "text": "妈妈",
               "pinyin": "māma",
-              "wordId": "hsk1-w059"
+              "wordId": "w-妈妈-ma1ma5"
             },
             {
               "kind": "word",
               "text": "和",
               "pinyin": "hé",
-              "wordId": "hsk1-w038"
+              "wordId": "w-和-he2"
             },
             {
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "punct",
@@ -863,25 +863,25 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "爸爸",
               "pinyin": "bàba",
-              "wordId": "hsk1-w003"
+              "wordId": "w-爸爸-ba4ba5"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "医生",
               "pinyin": "yīshēng",
-              "wordId": "hsk1-w133"
+              "wordId": "w-医生-yi1sheng1"
             },
             {
               "kind": "punct",
@@ -901,25 +901,25 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "妈妈",
               "pinyin": "māma",
-              "wordId": "hsk1-w059"
+              "wordId": "w-妈妈-ma1ma5"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "老师",
               "pinyin": "lǎoshī",
-              "wordId": "hsk1-w053"
+              "wordId": "w-老师-lao3shi1"
             },
             {
               "kind": "punct",
@@ -939,19 +939,19 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "十",
               "pinyin": "shí",
-              "wordId": "hsk1-w093"
+              "wordId": "w-十-shi2"
             },
             {
               "kind": "word",
               "text": "岁",
               "pinyin": "suì",
-              "wordId": "hsk1-w103"
+              "wordId": "w-岁-sui4"
             },
             {
               "kind": "punct",
@@ -971,31 +971,31 @@
               "kind": "word",
               "text": "我们",
               "pinyin": "wǒmen",
-              "wordId": "hsk1-w112"
+              "wordId": "w-我们-wo3men5"
             },
             {
               "kind": "word",
               "text": "的",
               "pinyin": "de",
-              "wordId": "hsk1-w015"
+              "wordId": "w-的-de5"
             },
             {
               "kind": "word",
               "text": "家",
               "pinyin": "jiā",
-              "wordId": "hsk1-w044"
+              "wordId": "w-家-jia1"
             },
             {
               "kind": "word",
               "text": "不",
               "pinyin": "bù",
-              "wordId": "hsk1-w008"
+              "wordId": "w-不-bu4"
             },
             {
               "kind": "word",
               "text": "大",
               "pinyin": "dà",
-              "wordId": "hsk1-w014"
+              "wordId": "w-大-da4"
             },
             {
               "kind": "punct",
@@ -1005,13 +1005,13 @@
               "kind": "word",
               "text": "很",
               "pinyin": "hěn",
-              "wordId": "hsk1-w039"
+              "wordId": "w-很-hen3"
             },
             {
               "kind": "word",
               "text": "小",
               "pinyin": "xiǎo",
-              "wordId": "hsk1-w121"
+              "wordId": "w-小-xiao3"
             },
             {
               "kind": "punct",
@@ -1031,37 +1031,37 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "很",
               "pinyin": "hěn",
-              "wordId": "hsk1-w039"
+              "wordId": "w-很-hen3"
             },
             {
               "kind": "word",
               "text": "喜欢",
               "pinyin": "xǐhuan",
-              "wordId": "hsk1-w114"
+              "wordId": "w-喜欢-xi3huan5"
             },
             {
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "的",
               "pinyin": "de",
-              "wordId": "hsk1-w015"
+              "wordId": "w-的-de5"
             },
             {
               "kind": "word",
               "text": "家",
               "pinyin": "jiā",
-              "wordId": "hsk1-w044"
+              "wordId": "w-家-jia1"
             },
             {
               "kind": "punct",
@@ -1102,25 +1102,25 @@
               "kind": "word",
               "text": "你",
               "pinyin": "nǐ",
-              "wordId": "hsk1-w072"
+              "wordId": "w-你-ni3"
             },
             {
               "kind": "word",
               "text": "想",
               "pinyin": "xiǎng",
-              "wordId": "hsk1-w120"
+              "wordId": "w-想-xiang3"
             },
             {
               "kind": "word",
               "text": "吃",
               "pinyin": "chī",
-              "wordId": "hsk1-w011"
+              "wordId": "w-吃-chi1"
             },
             {
               "kind": "word",
               "text": "什么",
               "pinyin": "shénme",
-              "wordId": "hsk1-w092"
+              "wordId": "w-什么-shen2me5"
             },
             {
               "kind": "punct",
@@ -1140,25 +1140,25 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "想",
               "pinyin": "xiǎng",
-              "wordId": "hsk1-w120"
+              "wordId": "w-想-xiang3"
             },
             {
               "kind": "word",
               "text": "吃",
               "pinyin": "chī",
-              "wordId": "hsk1-w011"
+              "wordId": "w-吃-chi1"
             },
             {
               "kind": "word",
               "text": "米饭",
               "pinyin": "mǐfàn",
-              "wordId": "hsk1-w064"
+              "wordId": "w-米饭-mi3fan4"
             },
             {
               "kind": "punct",
@@ -1178,25 +1178,25 @@
               "kind": "word",
               "text": "你",
               "pinyin": "nǐ",
-              "wordId": "hsk1-w072"
+              "wordId": "w-你-ni3"
             },
             {
               "kind": "word",
               "text": "喝",
               "pinyin": "hē",
-              "wordId": "hsk1-w037"
+              "wordId": "w-喝-he1"
             },
             {
               "kind": "word",
               "text": "茶",
               "pinyin": "chá",
-              "wordId": "hsk1-w010"
+              "wordId": "w-茶-cha2"
             },
             {
               "kind": "word",
               "text": "吗",
               "pinyin": "ma",
-              "wordId": "hsk1-w060"
+              "wordId": "w-吗-ma5"
             },
             {
               "kind": "punct",
@@ -1216,13 +1216,13 @@
               "kind": "word",
               "text": "不",
               "pinyin": "bù",
-              "wordId": "hsk1-w008"
+              "wordId": "w-不-bu4"
             },
             {
               "kind": "word",
               "text": "喝",
               "pinyin": "hē",
-              "wordId": "hsk1-w037"
+              "wordId": "w-喝-he1"
             },
             {
               "kind": "punct",
@@ -1232,19 +1232,19 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "喝",
               "pinyin": "hē",
-              "wordId": "hsk1-w037"
+              "wordId": "w-喝-he1"
             },
             {
               "kind": "word",
               "text": "水",
               "pinyin": "shuǐ",
-              "wordId": "hsk1-w097"
+              "wordId": "w-水-shui3"
             },
             {
               "kind": "punct",
@@ -1264,25 +1264,25 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "喜欢",
               "pinyin": "xǐhuan",
-              "wordId": "hsk1-w114"
+              "wordId": "w-喜欢-xi3huan5"
             },
             {
               "kind": "word",
               "text": "吃",
               "pinyin": "chī",
-              "wordId": "hsk1-w011"
+              "wordId": "w-吃-chi1"
             },
             {
               "kind": "word",
               "text": "苹果",
               "pinyin": "píngguǒ",
-              "wordId": "hsk1-w077"
+              "wordId": "w-苹果-ping2guo3"
             },
             {
               "kind": "punct",
@@ -1302,19 +1302,19 @@
               "kind": "word",
               "text": "苹果",
               "pinyin": "píngguǒ",
-              "wordId": "hsk1-w077"
+              "wordId": "w-苹果-ping2guo3"
             },
             {
               "kind": "word",
               "text": "很",
               "pinyin": "hěn",
-              "wordId": "hsk1-w039"
+              "wordId": "w-很-hen3"
             },
             {
               "kind": "support",
               "text": "好吃",
               "pinyin": "hǎochī",
-              "supportId": "sup-haochi"
+              "supportId": "w-好吃-hao3chi1"
             },
             {
               "kind": "punct",
@@ -1354,37 +1354,37 @@
               "kind": "word",
               "text": "今天",
               "pinyin": "jīntiān",
-              "wordId": "hsk1-w046"
+              "wordId": "w-今天-jin1tian1"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "几",
               "pinyin": "jǐ",
-              "wordId": "hsk1-w043"
+              "wordId": "w-几-ji3"
             },
             {
               "kind": "word",
               "text": "月",
               "pinyin": "yuè",
-              "wordId": "hsk1-w137"
+              "wordId": "w-月-yue4"
             },
             {
               "kind": "word",
               "text": "几",
               "pinyin": "jǐ",
-              "wordId": "hsk1-w043"
+              "wordId": "w-几-ji3"
             },
             {
               "kind": "word",
               "text": "号",
               "pinyin": "hào",
-              "wordId": "hsk1-w036"
+              "wordId": "w-号-hao4"
             },
             {
               "kind": "punct",
@@ -1404,37 +1404,37 @@
               "kind": "word",
               "text": "今天",
               "pinyin": "jīntiān",
-              "wordId": "hsk1-w046"
+              "wordId": "w-今天-jin1tian1"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "十",
               "pinyin": "shí",
-              "wordId": "hsk1-w093"
+              "wordId": "w-十-shi2"
             },
             {
               "kind": "word",
               "text": "月",
               "pinyin": "yuè",
-              "wordId": "hsk1-w137"
+              "wordId": "w-月-yue4"
             },
             {
               "kind": "word",
               "text": "九",
               "pinyin": "jiǔ",
-              "wordId": "hsk1-w047"
+              "wordId": "w-九-jiu3"
             },
             {
               "kind": "word",
               "text": "号",
               "pinyin": "hào",
-              "wordId": "hsk1-w036"
+              "wordId": "w-号-hao4"
             },
             {
               "kind": "punct",
@@ -1444,13 +1444,13 @@
               "kind": "word",
               "text": "星期",
               "pinyin": "xīngqī",
-              "wordId": "hsk1-w126"
+              "wordId": "w-星期-xing1qi1"
             },
             {
               "kind": "word",
               "text": "一",
               "pinyin": "yī",
-              "wordId": "hsk1-w130"
+              "wordId": "w-一-yi1"
             },
             {
               "kind": "punct",
@@ -1470,25 +1470,25 @@
               "kind": "word",
               "text": "昨天",
               "pinyin": "zuótiān",
-              "wordId": "hsk1-w148"
+              "wordId": "w-昨天-zuo2tian1"
             },
             {
               "kind": "word",
               "text": "是",
               "pinyin": "shì",
-              "wordId": "hsk1-w095"
+              "wordId": "w-是-shi4"
             },
             {
               "kind": "word",
               "text": "星期",
               "pinyin": "xīngqī",
-              "wordId": "hsk1-w126"
+              "wordId": "w-星期-xing1qi1"
             },
             {
               "kind": "support",
               "text": "日",
               "pinyin": "rì",
-              "supportId": "sup-ri4"
+              "supportId": "w-日-ri4"
             },
             {
               "kind": "punct",
@@ -1509,31 +1509,31 @@
               "kind": "word",
               "text": "明天",
               "pinyin": "míngtiān",
-              "wordId": "hsk1-w065"
+              "wordId": "w-明天-ming2tian1"
             },
             {
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "去",
               "pinyin": "qù",
-              "wordId": "hsk1-w082"
+              "wordId": "w-去-qu4"
             },
             {
               "kind": "word",
               "text": "朋友",
               "pinyin": "péngyou",
-              "wordId": "hsk1-w075"
+              "wordId": "w-朋友-peng2you5"
             },
             {
               "kind": "word",
               "text": "家",
               "pinyin": "jiā",
-              "wordId": "hsk1-w044"
+              "wordId": "w-家-jia1"
             },
             {
               "kind": "punct",
@@ -1553,19 +1553,19 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "很",
               "pinyin": "hěn",
-              "wordId": "hsk1-w039"
+              "wordId": "w-很-hen3"
             },
             {
               "kind": "word",
               "text": "高兴",
               "pinyin": "gāoxìng",
-              "wordId": "hsk1-w031"
+              "wordId": "w-高兴-gao1xing4"
             },
             {
               "kind": "punct",
@@ -1605,37 +1605,37 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "想",
               "pinyin": "xiǎng",
-              "wordId": "hsk1-w120"
+              "wordId": "w-想-xiang3"
             },
             {
               "kind": "word",
               "text": "买",
               "pinyin": "mǎi",
-              "wordId": "hsk1-w061"
+              "wordId": "w-买-mai3"
             },
             {
               "kind": "word",
               "text": "一",
               "pinyin": "yī",
-              "wordId": "hsk1-w130"
+              "wordId": "w-一-yi1"
             },
             {
               "kind": "word",
               "text": "些",
               "pinyin": "xiē",
-              "wordId": "hsk1-w123"
+              "wordId": "w-些-xie1"
             },
             {
               "kind": "word",
               "text": "东西",
               "pinyin": "dōngxi",
-              "wordId": "hsk1-w020"
+              "wordId": "w-东西-dong1xi5"
             },
             {
               "kind": "punct",
@@ -1655,31 +1655,31 @@
               "kind": "word",
               "text": "这",
               "pinyin": "zhè",
-              "wordId": "hsk1-w142"
+              "wordId": "w-这-zhe4"
             },
             {
               "kind": "word",
               "text": "个",
               "pinyin": "gè",
-              "wordId": "hsk1-w032"
+              "wordId": "w-个-ge4"
             },
             {
               "kind": "word",
               "text": "杯子",
               "pinyin": "bēizi",
-              "wordId": "hsk1-w004"
+              "wordId": "w-杯子-bei1zi5"
             },
             {
               "kind": "word",
               "text": "多少",
               "pinyin": "duōshao",
-              "wordId": "hsk1-w025"
+              "wordId": "w-多少-duo1shao5"
             },
             {
               "kind": "word",
               "text": "钱",
               "pinyin": "qián",
-              "wordId": "hsk1-w079"
+              "wordId": "w-钱-qian2"
             },
             {
               "kind": "punct",
@@ -1699,19 +1699,19 @@
               "kind": "word",
               "text": "三",
               "pinyin": "sān",
-              "wordId": "hsk1-w086"
+              "wordId": "w-三-san1"
             },
             {
               "kind": "word",
               "text": "十",
               "pinyin": "shí",
-              "wordId": "hsk1-w093"
+              "wordId": "w-十-shi2"
             },
             {
               "kind": "word",
               "text": "块",
               "pinyin": "kuài",
-              "wordId": "hsk1-w051"
+              "wordId": "w-块-kuai4"
             },
             {
               "kind": "punct",
@@ -1731,25 +1731,25 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "买",
               "pinyin": "mǎi",
-              "wordId": "hsk1-w061"
+              "wordId": "w-买-mai3"
             },
             {
               "kind": "support",
               "text": "两",
               "pinyin": "liǎng",
-              "supportId": "sup-liang"
+              "supportId": "w-两-liang3"
             },
             {
               "kind": "word",
               "text": "个",
               "pinyin": "gè",
-              "wordId": "hsk1-w032"
+              "wordId": "w-个-ge4"
             },
             {
               "kind": "punct",
@@ -1769,31 +1769,31 @@
               "kind": "word",
               "text": "这",
               "pinyin": "zhè",
-              "wordId": "hsk1-w142"
+              "wordId": "w-这-zhe4"
             },
             {
               "kind": "word",
               "text": "个",
               "pinyin": "gè",
-              "wordId": "hsk1-w032"
+              "wordId": "w-个-ge4"
             },
             {
               "kind": "word",
               "text": "商店",
               "pinyin": "shāngdiàn",
-              "wordId": "hsk1-w087"
+              "wordId": "w-商店-shang1dian4"
             },
             {
               "kind": "word",
               "text": "很",
               "pinyin": "hěn",
-              "wordId": "hsk1-w039"
+              "wordId": "w-很-hen3"
             },
             {
               "kind": "word",
               "text": "大",
               "pinyin": "dà",
-              "wordId": "hsk1-w014"
+              "wordId": "w-大-da4"
             },
             {
               "kind": "punct",
@@ -1803,19 +1803,19 @@
               "kind": "word",
               "text": "东西",
               "pinyin": "dōngxi",
-              "wordId": "hsk1-w020"
+              "wordId": "w-东西-dong1xi5"
             },
             {
               "kind": "word",
               "text": "很",
               "pinyin": "hěn",
-              "wordId": "hsk1-w039"
+              "wordId": "w-很-hen3"
             },
             {
               "kind": "word",
               "text": "多",
               "pinyin": "duō",
-              "wordId": "hsk1-w024"
+              "wordId": "w-多-duo1"
             },
             {
               "kind": "punct",
@@ -1855,25 +1855,25 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "想",
               "pinyin": "xiǎng",
-              "wordId": "hsk1-w120"
+              "wordId": "w-想-xiang3"
             },
             {
               "kind": "word",
               "text": "去",
               "pinyin": "qù",
-              "wordId": "hsk1-w082"
+              "wordId": "w-去-qu4"
             },
             {
               "kind": "word",
               "text": "北京",
               "pinyin": "Běijīng",
-              "wordId": "hsk1-w005"
+              "wordId": "w-北京-bei3jing1"
             },
             {
               "kind": "punct",
@@ -1893,19 +1893,19 @@
               "kind": "word",
               "text": "我们",
               "pinyin": "wǒmen",
-              "wordId": "hsk1-w112"
+              "wordId": "w-我们-wo3men5"
             },
             {
               "kind": "word",
               "text": "怎么",
               "pinyin": "zěnme",
-              "wordId": "hsk1-w140"
+              "wordId": "w-怎么-zen3me5"
             },
             {
               "kind": "word",
               "text": "去",
               "pinyin": "qù",
-              "wordId": "hsk1-w082"
+              "wordId": "w-去-qu4"
             },
             {
               "kind": "punct",
@@ -1925,19 +1925,19 @@
               "kind": "word",
               "text": "坐",
               "pinyin": "zuò",
-              "wordId": "hsk1-w149"
+              "wordId": "w-坐-zuo4"
             },
             {
               "kind": "word",
               "text": "飞机",
               "pinyin": "fēijī",
-              "wordId": "hsk1-w029"
+              "wordId": "w-飞机-fei1ji1"
             },
             {
               "kind": "word",
               "text": "去",
               "pinyin": "qù",
-              "wordId": "hsk1-w082"
+              "wordId": "w-去-qu4"
             },
             {
               "kind": "punct",
@@ -1957,13 +1957,13 @@
               "kind": "word",
               "text": "在",
               "pinyin": "zài",
-              "wordId": "hsk1-w139"
+              "wordId": "w-在-zai4"
             },
             {
               "kind": "word",
               "text": "北京",
               "pinyin": "Běijīng",
-              "wordId": "hsk1-w005"
+              "wordId": "w-北京-bei3jing1"
             },
             {
               "kind": "punct",
@@ -1973,19 +1973,19 @@
               "kind": "word",
               "text": "我们",
               "pinyin": "wǒmen",
-              "wordId": "hsk1-w112"
+              "wordId": "w-我们-wo3men5"
             },
             {
               "kind": "word",
               "text": "坐",
               "pinyin": "zuò",
-              "wordId": "hsk1-w149"
+              "wordId": "w-坐-zuo4"
             },
             {
               "kind": "word",
               "text": "出租车",
               "pinyin": "chūzūchē",
-              "wordId": "hsk1-w012"
+              "wordId": "w-出租车-chu1zu1che1"
             },
             {
               "kind": "punct",
@@ -2005,37 +2005,37 @@
               "kind": "word",
               "text": "我们",
               "pinyin": "wǒmen",
-              "wordId": "hsk1-w112"
+              "wordId": "w-我们-wo3men5"
             },
             {
               "kind": "word",
               "text": "去",
               "pinyin": "qù",
-              "wordId": "hsk1-w082"
+              "wordId": "w-去-qu4"
             },
             {
               "kind": "word",
               "text": "饭店",
               "pinyin": "fàndiàn",
-              "wordId": "hsk1-w028"
+              "wordId": "w-饭店-fan4dian4"
             },
             {
               "kind": "word",
               "text": "吃",
               "pinyin": "chī",
-              "wordId": "hsk1-w011"
+              "wordId": "w-吃-chi1"
             },
             {
               "kind": "word",
               "text": "中国",
               "pinyin": "Zhōngguó",
-              "wordId": "hsk1-w143"
+              "wordId": "w-中国-zhong1guo2"
             },
             {
               "kind": "word",
               "text": "菜",
               "pinyin": "cài",
-              "wordId": "hsk1-w009"
+              "wordId": "w-菜-cai4"
             },
             {
               "kind": "punct",
@@ -2056,19 +2056,19 @@
               "kind": "word",
               "text": "北京",
               "pinyin": "Běijīng",
-              "wordId": "hsk1-w005"
+              "wordId": "w-北京-bei3jing1"
             },
             {
               "kind": "word",
               "text": "很",
               "pinyin": "hěn",
-              "wordId": "hsk1-w039"
+              "wordId": "w-很-hen3"
             },
             {
               "kind": "word",
               "text": "大",
               "pinyin": "dà",
-              "wordId": "hsk1-w014"
+              "wordId": "w-大-da4"
             },
             {
               "kind": "punct",
@@ -2078,13 +2078,13 @@
               "kind": "word",
               "text": "很",
               "pinyin": "hěn",
-              "wordId": "hsk1-w039"
+              "wordId": "w-很-hen3"
             },
             {
               "kind": "word",
               "text": "漂亮",
               "pinyin": "piàoliang",
-              "wordId": "hsk1-w076"
+              "wordId": "w-漂亮-piao4liang5"
             },
             {
               "kind": "punct",
@@ -2124,13 +2124,13 @@
               "kind": "word",
               "text": "星期",
               "pinyin": "xīngqī",
-              "wordId": "hsk1-w126"
+              "wordId": "w-星期-xing1qi1"
             },
             {
               "kind": "word",
               "text": "六",
               "pinyin": "liù",
-              "wordId": "hsk1-w058"
+              "wordId": "w-六-liu4"
             },
             {
               "kind": "punct",
@@ -2140,19 +2140,19 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "不",
               "pinyin": "bù",
-              "wordId": "hsk1-w008"
+              "wordId": "w-不-bu4"
             },
             {
               "kind": "word",
               "text": "工作",
               "pinyin": "gōngzuò",
-              "wordId": "hsk1-w033"
+              "wordId": "w-工作-gong1zuo4"
             },
             {
               "kind": "punct",
@@ -2172,37 +2172,37 @@
               "kind": "word",
               "text": "上午",
               "pinyin": "shàngwǔ",
-              "wordId": "hsk1-w089"
+              "wordId": "w-上午-shang4wu3"
             },
             {
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "在",
               "pinyin": "zài",
-              "wordId": "hsk1-w139"
+              "wordId": "w-在-zai4"
             },
             {
               "kind": "word",
               "text": "家",
               "pinyin": "jiā",
-              "wordId": "hsk1-w044"
+              "wordId": "w-家-jia1"
             },
             {
               "kind": "word",
               "text": "看",
               "pinyin": "kàn",
-              "wordId": "hsk1-w049"
+              "wordId": "w-看-kan4"
             },
             {
               "kind": "word",
               "text": "书",
               "pinyin": "shū",
-              "wordId": "hsk1-w096"
+              "wordId": "w-书-shu1"
             },
             {
               "kind": "punct",
@@ -2222,43 +2222,43 @@
               "kind": "word",
               "text": "下午",
               "pinyin": "xiàwǔ",
-              "wordId": "hsk1-w116"
+              "wordId": "w-下午-xia4wu3"
             },
             {
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "和",
               "pinyin": "hé",
-              "wordId": "hsk1-w038"
+              "wordId": "w-和-he2"
             },
             {
               "kind": "word",
               "text": "朋友",
               "pinyin": "péngyou",
-              "wordId": "hsk1-w075"
+              "wordId": "w-朋友-peng2you5"
             },
             {
               "kind": "word",
               "text": "去",
               "pinyin": "qù",
-              "wordId": "hsk1-w082"
+              "wordId": "w-去-qu4"
             },
             {
               "kind": "word",
               "text": "看",
               "pinyin": "kàn",
-              "wordId": "hsk1-w049"
+              "wordId": "w-看-kan4"
             },
             {
               "kind": "word",
               "text": "电影",
               "pinyin": "diànyǐng",
-              "wordId": "hsk1-w019"
+              "wordId": "w-电影-dian4ying3"
             },
             {
               "kind": "punct",
@@ -2278,25 +2278,25 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "喜欢",
               "pinyin": "xǐhuan",
-              "wordId": "hsk1-w114"
+              "wordId": "w-喜欢-xi3huan5"
             },
             {
               "kind": "word",
               "text": "中国",
               "pinyin": "Zhōngguó",
-              "wordId": "hsk1-w143"
+              "wordId": "w-中国-zhong1guo2"
             },
             {
               "kind": "word",
               "text": "电影",
               "pinyin": "diànyǐng",
-              "wordId": "hsk1-w019"
+              "wordId": "w-电影-dian4ying3"
             },
             {
               "kind": "punct",
@@ -2316,31 +2316,31 @@
               "kind": "word",
               "text": "你",
               "pinyin": "nǐ",
-              "wordId": "hsk1-w072"
+              "wordId": "w-你-ni3"
             },
             {
               "kind": "word",
               "text": "喜欢",
               "pinyin": "xǐhuan",
-              "wordId": "hsk1-w114"
+              "wordId": "w-喜欢-xi3huan5"
             },
             {
               "kind": "word",
               "text": "看",
               "pinyin": "kàn",
-              "wordId": "hsk1-w049"
+              "wordId": "w-看-kan4"
             },
             {
               "kind": "word",
               "text": "电视",
               "pinyin": "diànshì",
-              "wordId": "hsk1-w018"
+              "wordId": "w-电视-dian4shi4"
             },
             {
               "kind": "word",
               "text": "吗",
               "pinyin": "ma",
-              "wordId": "hsk1-w060"
+              "wordId": "w-吗-ma5"
             },
             {
               "kind": "punct",
@@ -2380,37 +2380,37 @@
               "kind": "word",
               "text": "中国",
               "pinyin": "Zhōngguó",
-              "wordId": "hsk1-w143"
+              "wordId": "w-中国-zhong1guo2"
             },
             {
               "kind": "word",
               "text": "人",
               "pinyin": "rén",
-              "wordId": "hsk1-w084"
+              "wordId": "w-人-ren2"
             },
             {
               "kind": "word",
               "text": "很",
               "pinyin": "hěn",
-              "wordId": "hsk1-w039"
+              "wordId": "w-很-hen3"
             },
             {
               "kind": "word",
               "text": "喜欢",
               "pinyin": "xǐhuan",
-              "wordId": "hsk1-w114"
+              "wordId": "w-喜欢-xi3huan5"
             },
             {
               "kind": "word",
               "text": "喝",
               "pinyin": "hē",
-              "wordId": "hsk1-w037"
+              "wordId": "w-喝-he1"
             },
             {
               "kind": "word",
               "text": "茶",
               "pinyin": "chá",
-              "wordId": "hsk1-w010"
+              "wordId": "w-茶-cha2"
             },
             {
               "kind": "punct",
@@ -2430,25 +2430,25 @@
               "kind": "word",
               "text": "朋友",
               "pinyin": "péngyou",
-              "wordId": "hsk1-w075"
+              "wordId": "w-朋友-peng2you5"
             },
             {
               "kind": "word",
               "text": "来",
               "pinyin": "lái",
-              "wordId": "hsk1-w052"
+              "wordId": "w-来-lai2"
             },
             {
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "家",
               "pinyin": "jiā",
-              "wordId": "hsk1-w044"
+              "wordId": "w-家-jia1"
             },
             {
               "kind": "punct",
@@ -2458,31 +2458,31 @@
               "kind": "word",
               "text": "我",
               "pinyin": "wǒ",
-              "wordId": "hsk1-w111"
+              "wordId": "w-我-wo3"
             },
             {
               "kind": "word",
               "text": "请",
               "pinyin": "qǐng",
-              "wordId": "hsk1-w081"
+              "wordId": "w-请-qing3"
             },
             {
               "kind": "support",
               "text": "他们",
               "pinyin": "tāmen",
-              "supportId": "sup-ta1men5"
+              "supportId": "w-他们-ta1men5"
             },
             {
               "kind": "word",
               "text": "喝",
               "pinyin": "hē",
-              "wordId": "hsk1-w037"
+              "wordId": "w-喝-he1"
             },
             {
               "kind": "word",
               "text": "茶",
               "pinyin": "chá",
-              "wordId": "hsk1-w010"
+              "wordId": "w-茶-cha2"
             },
             {
               "kind": "punct",
@@ -2502,25 +2502,25 @@
               "kind": "word",
               "text": "天气",
               "pinyin": "tiānqì",
-              "wordId": "hsk1-w107"
+              "wordId": "w-天气-tian1qi4"
             },
             {
               "kind": "word",
               "text": "冷",
               "pinyin": "lěng",
-              "wordId": "hsk1-w055"
+              "wordId": "w-冷-leng3"
             },
             {
               "kind": "word",
               "text": "的",
               "pinyin": "de",
-              "wordId": "hsk1-w015"
+              "wordId": "w-的-de5"
             },
             {
               "kind": "word",
               "text": "时候",
               "pinyin": "shíhou",
-              "wordId": "hsk1-w094"
+              "wordId": "w-时候-shi2hou5"
             },
             {
               "kind": "punct",
@@ -2530,25 +2530,25 @@
               "kind": "word",
               "text": "我们",
               "pinyin": "wǒmen",
-              "wordId": "hsk1-w112"
+              "wordId": "w-我们-wo3men5"
             },
             {
               "kind": "word",
               "text": "喝",
               "pinyin": "hē",
-              "wordId": "hsk1-w037"
+              "wordId": "w-喝-he1"
             },
             {
               "kind": "word",
               "text": "热",
               "pinyin": "rè",
-              "wordId": "hsk1-w083"
+              "wordId": "w-热-re4"
             },
             {
               "kind": "word",
               "text": "茶",
               "pinyin": "chá",
-              "wordId": "hsk1-w010"
+              "wordId": "w-茶-cha2"
             },
             {
               "kind": "punct",
@@ -2568,25 +2568,25 @@
               "kind": "word",
               "text": "天气",
               "pinyin": "tiānqì",
-              "wordId": "hsk1-w107"
+              "wordId": "w-天气-tian1qi4"
             },
             {
               "kind": "word",
               "text": "热",
               "pinyin": "rè",
-              "wordId": "hsk1-w083"
+              "wordId": "w-热-re4"
             },
             {
               "kind": "word",
               "text": "的",
               "pinyin": "de",
-              "wordId": "hsk1-w015"
+              "wordId": "w-的-de5"
             },
             {
               "kind": "word",
               "text": "时候",
               "pinyin": "shíhou",
-              "wordId": "hsk1-w094"
+              "wordId": "w-时候-shi2hou5"
             },
             {
               "kind": "punct",
@@ -2596,19 +2596,19 @@
               "kind": "support",
               "text": "也",
               "pinyin": "yě",
-              "supportId": "sup-ye"
+              "supportId": "w-也-ye3"
             },
             {
               "kind": "word",
               "text": "喝",
               "pinyin": "hē",
-              "wordId": "hsk1-w037"
+              "wordId": "w-喝-he1"
             },
             {
               "kind": "word",
               "text": "茶",
               "pinyin": "chá",
-              "wordId": "hsk1-w010"
+              "wordId": "w-茶-cha2"
             },
             {
               "kind": "punct",
@@ -2628,31 +2628,31 @@
               "kind": "word",
               "text": "你",
               "pinyin": "nǐ",
-              "wordId": "hsk1-w072"
+              "wordId": "w-你-ni3"
             },
             {
               "kind": "word",
               "text": "喜欢",
               "pinyin": "xǐhuan",
-              "wordId": "hsk1-w114"
+              "wordId": "w-喜欢-xi3huan5"
             },
             {
               "kind": "word",
               "text": "喝",
               "pinyin": "hē",
-              "wordId": "hsk1-w037"
+              "wordId": "w-喝-he1"
             },
             {
               "kind": "word",
               "text": "茶",
               "pinyin": "chá",
-              "wordId": "hsk1-w010"
+              "wordId": "w-茶-cha2"
             },
             {
               "kind": "word",
               "text": "吗",
               "pinyin": "ma",
-              "wordId": "hsk1-w060"
+              "wordId": "w-吗-ma5"
             },
             {
               "kind": "punct",
@@ -2666,46 +2666,5 @@
         }
       ]
     }
-  ],
-  "traditional": {
-    "东": "東",
-    "两": "兩",
-    "个": "個",
-    "么": "麼",
-    "书": "書",
-    "买": "買",
-    "们": "們",
-    "兰": "蘭",
-    "兴": "興",
-    "几": "幾",
-    "医": "醫",
-    "号": "號",
-    "吗": "嗎",
-    "国": "國",
-    "块": "塊",
-    "妈": "媽",
-    "学": "學",
-    "岁": "歲",
-    "师": "師",
-    "时": "時",
-    "机": "機",
-    "来": "來",
-    "欢": "歡",
-    "气": "氣",
-    "热": "熱",
-    "电": "電",
-    "苹": "蘋",
-    "见": "見",
-    "视": "視",
-    "认": "認",
-    "识": "識",
-    "请": "請",
-    "谁": "誰",
-    "谢": "謝",
-    "车": "車",
-    "这": "這",
-    "钱": "錢",
-    "飞": "飛",
-    "饭": "飯"
-  }
+  ]
 }

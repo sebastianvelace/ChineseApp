@@ -1,0 +1,5837 @@
+{
+  "characters": [
+    {
+      "id": "ch-7231",
+      "hanzi": "爱",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-516b",
+      "hanzi": "八",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-7238",
+      "hanzi": "爸",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "父",
+        "巴"
+      ]
+    },
+    {
+      "id": "ch-676f",
+      "hanzi": "杯",
+      "radicalId": "rad-mu",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "木",
+        "不"
+      ]
+    },
+    {
+      "id": "ch-5b50",
+      "hanzi": "子",
+      "radicalId": "rad-zi",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-5317",
+      "hanzi": "北",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": true
+    },
+    {
+      "id": "ch-4eac",
+      "hanzi": "京",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": null,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-672c",
+      "hanzi": "本",
+      "radicalId": "rad-mu",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "木",
+        "一"
+      ]
+    },
+    {
+      "id": "ch-4e0d",
+      "hanzi": "不",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5ba2",
+      "hanzi": "客",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-6c14",
+      "hanzi": "气",
+      "radicalId": null,
+      "role": "target",
+      "trad": "氣",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-83dc",
+      "hanzi": "菜",
+      "radicalId": "rad-cao",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "艹",
+        "采"
+      ]
+    },
+    {
+      "id": "ch-8336",
+      "hanzi": "茶",
+      "radicalId": "rad-cao",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "艹",
+        "人",
+        "木"
+      ]
+    },
+    {
+      "id": "ch-5403",
+      "hanzi": "吃",
+      "radicalId": "rad-kou",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "口",
+        "乞"
+      ]
+    },
+    {
+      "id": "ch-51fa",
+      "hanzi": "出",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-79df",
+      "hanzi": "租",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-8f66",
+      "hanzi": "车",
+      "radicalId": null,
+      "role": "target",
+      "trad": "車",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-6253",
+      "hanzi": "打",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-7535",
+      "hanzi": "电",
+      "radicalId": null,
+      "role": "target",
+      "trad": "電",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-8bdd",
+      "hanzi": "话",
+      "radicalId": "rad-yan",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "讠",
+        "舌"
+      ]
+    },
+    {
+      "id": "ch-5927",
+      "hanzi": "大",
+      "radicalId": "rad-da",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-7684",
+      "hanzi": "的",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-70b9",
+      "hanzi": "点",
+      "radicalId": "rad-huo",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "占",
+        "灬"
+      ]
+    },
+    {
+      "id": "ch-8111",
+      "hanzi": "脑",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-89c6",
+      "hanzi": "视",
+      "radicalId": null,
+      "role": "target",
+      "trad": "視",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-5f71",
+      "hanzi": "影",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e1c",
+      "hanzi": "东",
+      "radicalId": null,
+      "role": "target",
+      "trad": "東",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-897f",
+      "hanzi": "西",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-90fd",
+      "hanzi": "都",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-8bfb",
+      "hanzi": "读",
+      "radicalId": "rad-yan",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "讠",
+        "卖"
+      ]
+    },
+    {
+      "id": "ch-5bf9",
+      "hanzi": "对",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-8d77",
+      "hanzi": "起",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-591a",
+      "hanzi": "多",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5c11",
+      "hanzi": "少",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-513f",
+      "hanzi": "儿",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e8c",
+      "hanzi": "二",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-996d",
+      "hanzi": "饭",
+      "radicalId": "rad-shi",
+      "role": "target",
+      "trad": "飯",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "饣",
+        "反"
+      ]
+    },
+    {
+      "id": "ch-5e97",
+      "hanzi": "店",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-98de",
+      "hanzi": "飞",
+      "radicalId": null,
+      "role": "target",
+      "trad": "飛",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-673a",
+      "hanzi": "机",
+      "radicalId": "rad-mu",
+      "role": "target",
+      "trad": "機",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "木",
+        "几"
+      ]
+    },
+    {
+      "id": "ch-5206",
+      "hanzi": "分",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-949f",
+      "hanzi": "钟",
+      "radicalId": "rad-jin",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "钅",
+        "中"
+      ]
+    },
+    {
+      "id": "ch-9ad8",
+      "hanzi": "高",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-5174",
+      "hanzi": "兴",
+      "radicalId": null,
+      "role": "target",
+      "trad": "興",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e2a",
+      "hanzi": "个",
+      "radicalId": null,
+      "role": "target",
+      "trad": "個",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5de5",
+      "hanzi": "工",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-4f5c",
+      "hanzi": "作",
+      "radicalId": "rad-ren",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "亻",
+        "乍"
+      ]
+    },
+    {
+      "id": "ch-6c49",
+      "hanzi": "汉",
+      "radicalId": "rad-shui",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "氵",
+        "又"
+      ]
+    },
+    {
+      "id": "ch-8bed",
+      "hanzi": "语",
+      "radicalId": "rad-yan",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "讠",
+        "吾"
+      ]
+    },
+    {
+      "id": "ch-597d",
+      "hanzi": "好",
+      "radicalId": "rad-nv",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "女",
+        "子"
+      ]
+    },
+    {
+      "id": "ch-53f7",
+      "hanzi": "号",
+      "radicalId": "rad-kou",
+      "role": "target",
+      "trad": "號",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "口",
+        "丂"
+      ]
+    },
+    {
+      "id": "ch-559d",
+      "hanzi": "喝",
+      "radicalId": "rad-kou",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "口",
+        "曷"
+      ]
+    },
+    {
+      "id": "ch-548c",
+      "hanzi": "和",
+      "radicalId": "rad-kou",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "禾",
+        "口"
+      ]
+    },
+    {
+      "id": "ch-5f88",
+      "hanzi": "很",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-540e",
+      "hanzi": "后",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-9762",
+      "hanzi": "面",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-56de",
+      "hanzi": "回",
+      "radicalId": "rad-wei",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "囗",
+        "口"
+      ]
+    },
+    {
+      "id": "ch-4f1a",
+      "hanzi": "会",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-51e0",
+      "hanzi": "几",
+      "radicalId": null,
+      "role": "target",
+      "trad": "幾",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5bb6",
+      "hanzi": "家",
+      "radicalId": "rad-mian",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "宀",
+        "豕"
+      ]
+    },
+    {
+      "id": "ch-53eb",
+      "hanzi": "叫",
+      "radicalId": "rad-kou",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "口",
+        "丩"
+      ]
+    },
+    {
+      "id": "ch-4eca",
+      "hanzi": "今",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5929",
+      "hanzi": "天",
+      "radicalId": "rad-da",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "一",
+        "大"
+      ]
+    },
+    {
+      "id": "ch-4e5d",
+      "hanzi": "九",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5f00",
+      "hanzi": "开",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-770b",
+      "hanzi": "看",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "手",
+        "目"
+      ]
+    },
+    {
+      "id": "ch-89c1",
+      "hanzi": "见",
+      "radicalId": null,
+      "role": "target",
+      "trad": "見",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "目",
+        "儿"
+      ]
+    },
+    {
+      "id": "ch-5757",
+      "hanzi": "块",
+      "radicalId": "rad-tu",
+      "role": "target",
+      "trad": "塊",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "土",
+        "夬"
+      ]
+    },
+    {
+      "id": "ch-6765",
+      "hanzi": "来",
+      "radicalId": null,
+      "role": "target",
+      "trad": "來",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-8001",
+      "hanzi": "老",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-5e08",
+      "hanzi": "师",
+      "radicalId": null,
+      "role": "target",
+      "trad": "師",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e86",
+      "hanzi": "了",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-51b7",
+      "hanzi": "冷",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "冫",
+        "令"
+      ]
+    },
+    {
+      "id": "ch-91cc",
+      "hanzi": "里",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-96f6",
+      "hanzi": "零",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-516d",
+      "hanzi": "六",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5988",
+      "hanzi": "妈",
+      "radicalId": "rad-nv",
+      "role": "target",
+      "trad": "媽",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "女",
+        "马"
+      ]
+    },
+    {
+      "id": "ch-5417",
+      "hanzi": "吗",
+      "radicalId": "rad-kou",
+      "role": "target",
+      "trad": "嗎",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "口",
+        "马"
+      ]
+    },
+    {
+      "id": "ch-4e70",
+      "hanzi": "买",
+      "radicalId": null,
+      "role": "target",
+      "trad": "買",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-6ca1",
+      "hanzi": "没",
+      "radicalId": "rad-shui",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "氵",
+        "殳"
+      ]
+    },
+    {
+      "id": "ch-5173",
+      "hanzi": "关",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-7cfb",
+      "hanzi": "系",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-6709",
+      "hanzi": "有",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-7c73",
+      "hanzi": "米",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-660e",
+      "hanzi": "明",
+      "radicalId": "rad-ri",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "日",
+        "月"
+      ]
+    },
+    {
+      "id": "ch-540d",
+      "hanzi": "名",
+      "radicalId": "rad-kou",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "夕",
+        "口"
+      ]
+    },
+    {
+      "id": "ch-5b57",
+      "hanzi": "字",
+      "radicalId": "rad-zi",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "宀",
+        "子"
+      ]
+    },
+    {
+      "id": "ch-54ea",
+      "hanzi": "哪",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-90a3",
+      "hanzi": "那",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5462",
+      "hanzi": "呢",
+      "radicalId": "rad-kou",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "口",
+        "尼"
+      ]
+    },
+    {
+      "id": "ch-80fd",
+      "hanzi": "能",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-4f60",
+      "hanzi": "你",
+      "radicalId": "rad-ren",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "亻",
+        "尔"
+      ]
+    },
+    {
+      "id": "ch-5e74",
+      "hanzi": "年",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5973",
+      "hanzi": "女",
+      "radicalId": "rad-nv",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-670b",
+      "hanzi": "朋",
+      "radicalId": "rad-yue",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "月",
+        "月"
+      ]
+    },
+    {
+      "id": "ch-53cb",
+      "hanzi": "友",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-6f02",
+      "hanzi": "漂",
+      "radicalId": "rad-shui",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "氵",
+        "票"
+      ]
+    },
+    {
+      "id": "ch-4eae",
+      "hanzi": "亮",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-82f9",
+      "hanzi": "苹",
+      "radicalId": "rad-cao",
+      "role": "target",
+      "trad": "蘋",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "艹",
+        "平"
+      ]
+    },
+    {
+      "id": "ch-679c",
+      "hanzi": "果",
+      "radicalId": "rad-mu",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "田",
+        "木"
+      ]
+    },
+    {
+      "id": "ch-4e03",
+      "hanzi": "七",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-94b1",
+      "hanzi": "钱",
+      "radicalId": "rad-jin",
+      "role": "target",
+      "trad": "錢",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "钅",
+        "戋"
+      ]
+    },
+    {
+      "id": "ch-524d",
+      "hanzi": "前",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-8bf7",
+      "hanzi": "请",
+      "radicalId": "rad-yan",
+      "role": "target",
+      "trad": "請",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "讠",
+        "青"
+      ]
+    },
+    {
+      "id": "ch-53bb",
+      "hanzi": "去",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "土",
+        "厶"
+      ]
+    },
+    {
+      "id": "ch-70ed",
+      "hanzi": "热",
+      "radicalId": "rad-huo",
+      "role": "target",
+      "trad": "熱",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "执",
+        "灬"
+      ]
+    },
+    {
+      "id": "ch-4eba",
+      "hanzi": "人",
+      "radicalId": "rad-ren",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-8ba4",
+      "hanzi": "认",
+      "radicalId": "rad-yan",
+      "role": "target",
+      "trad": "認",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "讠",
+        "人"
+      ]
+    },
+    {
+      "id": "ch-8bc6",
+      "hanzi": "识",
+      "radicalId": "rad-yan",
+      "role": "target",
+      "trad": "識",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "讠",
+        "只"
+      ]
+    },
+    {
+      "id": "ch-4e09",
+      "hanzi": "三",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-5546",
+      "hanzi": "商",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e0a",
+      "hanzi": "上",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-5348",
+      "hanzi": "午",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-8c01",
+      "hanzi": "谁",
+      "radicalId": "rad-yan",
+      "role": "target",
+      "trad": "誰",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "讠",
+        "隹"
+      ]
+    },
+    {
+      "id": "ch-4ec0",
+      "hanzi": "什",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e48",
+      "hanzi": "么",
+      "radicalId": null,
+      "role": "target",
+      "trad": "麼",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5341",
+      "hanzi": "十",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-65f6",
+      "hanzi": "时",
+      "radicalId": "rad-ri",
+      "role": "target",
+      "trad": "時",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "日",
+        "寸"
+      ]
+    },
+    {
+      "id": "ch-5019",
+      "hanzi": "候",
+      "radicalId": "rad-ren",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "亻",
+        "侯"
+      ]
+    },
+    {
+      "id": "ch-662f",
+      "hanzi": "是",
+      "radicalId": "rad-ri",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "日",
+        "疋"
+      ]
+    },
+    {
+      "id": "ch-4e66",
+      "hanzi": "书",
+      "radicalId": null,
+      "role": "target",
+      "trad": "書",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-6c34",
+      "hanzi": "水",
+      "radicalId": "rad-shui",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-7761",
+      "hanzi": "睡",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-89c9",
+      "hanzi": "觉",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-8bf4",
+      "hanzi": "说",
+      "radicalId": "rad-yan",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "讠",
+        "兑"
+      ]
+    },
+    {
+      "id": "ch-56db",
+      "hanzi": "四",
+      "radicalId": "rad-wei",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "囗",
+        "儿"
+      ]
+    },
+    {
+      "id": "ch-5c81",
+      "hanzi": "岁",
+      "radicalId": null,
+      "role": "target",
+      "trad": "歲",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-4ed6",
+      "hanzi": "他",
+      "radicalId": "rad-ren",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "亻",
+        "也"
+      ]
+    },
+    {
+      "id": "ch-5979",
+      "hanzi": "她",
+      "radicalId": "rad-nv",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "女",
+        "也"
+      ]
+    },
+    {
+      "id": "ch-592a",
+      "hanzi": "太",
+      "radicalId": "rad-da",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "大",
+        "丶"
+      ]
+    },
+    {
+      "id": "ch-542c",
+      "hanzi": "听",
+      "radicalId": "rad-kou",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "口",
+        "斤"
+      ]
+    },
+    {
+      "id": "ch-540c",
+      "hanzi": "同",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5b66",
+      "hanzi": "学",
+      "radicalId": "rad-zi",
+      "role": "target",
+      "trad": "學",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "⺍",
+        "冖",
+        "子"
+      ]
+    },
+    {
+      "id": "ch-5582",
+      "hanzi": "喂",
+      "radicalId": "rad-kou",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "口",
+        "畏"
+      ]
+    },
+    {
+      "id": "ch-6211",
+      "hanzi": "我",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-4eec",
+      "hanzi": "们",
+      "radicalId": "rad-ren",
+      "role": "target",
+      "trad": "們",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "亻",
+        "门"
+      ]
+    },
+    {
+      "id": "ch-4e94",
+      "hanzi": "五",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-559c",
+      "hanzi": "喜",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-6b22",
+      "hanzi": "欢",
+      "radicalId": null,
+      "role": "target",
+      "trad": "歡",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e0b",
+      "hanzi": "下",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-96e8",
+      "hanzi": "雨",
+      "radicalId": "rad-yu",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-5148",
+      "hanzi": "先",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-751f",
+      "hanzi": "生",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-73b0",
+      "hanzi": "现",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-5728",
+      "hanzi": "在",
+      "radicalId": "rad-tu",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-60f3",
+      "hanzi": "想",
+      "radicalId": "rad-xin",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "相",
+        "心"
+      ]
+    },
+    {
+      "id": "ch-5c0f",
+      "hanzi": "小",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-59d0",
+      "hanzi": "姐",
+      "radicalId": "rad-nv",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "女",
+        "且"
+      ]
+    },
+    {
+      "id": "ch-4e9b",
+      "hanzi": "些",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-5199",
+      "hanzi": "写",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-8c22",
+      "hanzi": "谢",
+      "radicalId": "rad-yan",
+      "role": "target",
+      "trad": "謝",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "讠",
+        "射"
+      ]
+    },
+    {
+      "id": "ch-661f",
+      "hanzi": "星",
+      "radicalId": "rad-ri",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "日",
+        "生"
+      ]
+    },
+    {
+      "id": "ch-671f",
+      "hanzi": "期",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e60",
+      "hanzi": "习",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-6821",
+      "hanzi": "校",
+      "radicalId": "rad-mu",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "木",
+        "交"
+      ]
+    },
+    {
+      "id": "ch-4e00",
+      "hanzi": "一",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-8863",
+      "hanzi": "衣",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-670d",
+      "hanzi": "服",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-533b",
+      "hanzi": "医",
+      "radicalId": null,
+      "role": "target",
+      "trad": "醫",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-9662",
+      "hanzi": "院",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-6905",
+      "hanzi": "椅",
+      "radicalId": "rad-mu",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "木",
+        "奇"
+      ]
+    },
+    {
+      "id": "ch-6708",
+      "hanzi": "月",
+      "radicalId": "rad-yue",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-518d",
+      "hanzi": "再",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-600e",
+      "hanzi": "怎",
+      "radicalId": "rad-xin",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "乍",
+        "心"
+      ]
+    },
+    {
+      "id": "ch-6837",
+      "hanzi": "样",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-8fd9",
+      "hanzi": "这",
+      "radicalId": null,
+      "role": "target",
+      "trad": "這",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e2d",
+      "hanzi": "中",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-56fd",
+      "hanzi": "国",
+      "radicalId": "rad-wei",
+      "role": "target",
+      "trad": "國",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true,
+      "components": [
+        "囗",
+        "玉"
+      ]
+    },
+    {
+      "id": "ch-4f4f",
+      "hanzi": "住",
+      "radicalId": "rad-ren",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "亻",
+        "主"
+      ]
+    },
+    {
+      "id": "ch-684c",
+      "hanzi": "桌",
+      "radicalId": "rad-mu",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-6628",
+      "hanzi": "昨",
+      "radicalId": "rad-ri",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "日",
+        "乍"
+      ]
+    },
+    {
+      "id": "ch-5750",
+      "hanzi": "坐",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "人",
+        "人",
+        "土"
+      ]
+    },
+    {
+      "id": "ch-505a",
+      "hanzi": "做",
+      "radicalId": "rad-ren",
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true,
+      "components": [
+        "亻",
+        "故"
+      ]
+    },
+    {
+      "id": "ch-5427",
+      "hanzi": "吧",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e24",
+      "hanzi": "两",
+      "radicalId": null,
+      "role": "target",
+      "trad": "兩",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e5f",
+      "hanzi": "也",
+      "radicalId": null,
+      "role": "target",
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": true
+    },
+    {
+      "id": "ch-4e07",
+      "hanzi": "万",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e08",
+      "hanzi": "丈",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e14",
+      "hanzi": "且",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e16",
+      "hanzi": "世",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e1a",
+      "hanzi": "业",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e22",
+      "hanzi": "丢",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e3a",
+      "hanzi": "为",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e3b",
+      "hanzi": "主",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e45",
+      "hanzi": "久",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e4e",
+      "hanzi": "乎",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e50",
+      "hanzi": "乐",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e8b",
+      "hanzi": "事",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4e8e",
+      "hanzi": "于",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-4ea4",
+      "hanzi": "交",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4ecb",
+      "hanzi": "介",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4ece",
+      "hanzi": "从",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4ee5",
+      "hanzi": "以",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-4ef6",
+      "hanzi": "件",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4f11",
+      "hanzi": "休",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false,
+      "components": [
+        "亻",
+        "木"
+      ]
+    },
+    {
+      "id": "ch-4f1e",
+      "hanzi": "伞",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-4f46",
+      "hanzi": "但",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4f4d",
+      "hanzi": "位",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4f53",
+      "hanzi": "体",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4fbf",
+      "hanzi": "便",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-4fe1",
+      "hanzi": "信",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-501f",
+      "hanzi": "借",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5047",
+      "hanzi": "假",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5065",
+      "hanzi": "健",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-50cf",
+      "hanzi": "像",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5143",
+      "hanzi": "元",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5168",
+      "hanzi": "全",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-516c",
+      "hanzi": "公",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5170",
+      "hanzi": "兰",
+      "radicalId": null,
+      "trad": "蘭",
+      "readLevel2025": null,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5171",
+      "hanzi": "共",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5176",
+      "hanzi": "其",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5178",
+      "hanzi": "典",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-517b",
+      "hanzi": "养",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5192",
+      "hanzi": "冒",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-51ac",
+      "hanzi": "冬",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-51b0",
+      "hanzi": "冰",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-51b3",
+      "hanzi": "决",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-51c0",
+      "hanzi": "净",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-51c6",
+      "hanzi": "准",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-51c9",
+      "hanzi": "凉",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-51cc",
+      "hanzi": "凌",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-521a",
+      "hanzi": "刚",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-521d",
+      "hanzi": "初",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-522b",
+      "hanzi": "别",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-522e",
+      "hanzi": "刮",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5230",
+      "hanzi": "到",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5237",
+      "hanzi": "刷",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-523b",
+      "hanzi": "刻",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-529b",
+      "hanzi": "力",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-529e",
+      "hanzi": "办",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-52a0",
+      "hanzi": "加",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-52a1",
+      "hanzi": "务",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-52a8",
+      "hanzi": "动",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-52a9",
+      "hanzi": "助",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-52aa",
+      "hanzi": "努",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-52fa",
+      "hanzi": "勺",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5305",
+      "hanzi": "包",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5316",
+      "hanzi": "化",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-533a",
+      "hanzi": "区",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5343",
+      "hanzi": "千",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-534a",
+      "hanzi": "半",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5355",
+      "hanzi": "单",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5356",
+      "hanzi": "卖",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5357",
+      "hanzi": "南",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5361",
+      "hanzi": "卡",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-536b",
+      "hanzi": "卫",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5386",
+      "hanzi": "历",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-53c2",
+      "hanzi": "参",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-53c8",
+      "hanzi": "又",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-53cc",
+      "hanzi": "双",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-53d1",
+      "hanzi": "发",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-53d4",
+      "hanzi": "叔",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-53d7",
+      "hanzi": "受",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-53d8",
+      "hanzi": "变",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-53e3",
+      "hanzi": "口",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-53e5",
+      "hanzi": "句",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-53ea",
+      "hanzi": "只",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-53ef",
+      "hanzi": "可",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-53f2",
+      "hanzi": "史",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-53f3",
+      "hanzi": "右",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-53f8",
+      "hanzi": "司",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5408",
+      "hanzi": "合",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5411",
+      "hanzi": "向",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-544a",
+      "hanzi": "告",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5458",
+      "hanzi": "员",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5468",
+      "hanzi": "周",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5496",
+      "hanzi": "咖",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-54b1",
+      "hanzi": "咱",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-54cd",
+      "hanzi": "响",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-54e5",
+      "hanzi": "哥",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-54ed",
+      "hanzi": "哭",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5531",
+      "hanzi": "唱",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-554a",
+      "hanzi": "啊",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5561",
+      "hanzi": "啡",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5564",
+      "hanzi": "啤",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5634",
+      "hanzi": "嘴",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-56e0",
+      "hanzi": "因",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-56ed",
+      "hanzi": "园",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-56fe",
+      "hanzi": "图",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5730",
+      "hanzi": "地",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-573a",
+      "hanzi": "场",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-574f",
+      "hanzi": "坏",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-575a",
+      "hanzi": "坚",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-57ce",
+      "hanzi": "城",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5883",
+      "hanzi": "境",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-58eb",
+      "hanzi": "士",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-58f0",
+      "hanzi": "声",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5904",
+      "hanzi": "处",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5907",
+      "hanzi": "备",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-590d",
+      "hanzi": "复",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-590f",
+      "hanzi": "夏",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5916",
+      "hanzi": "外",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-592b",
+      "hanzi": "夫",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5934",
+      "hanzi": "头",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5947",
+      "hanzi": "奇",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5976",
+      "hanzi": "奶",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5982",
+      "hanzi": "如",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-59b9",
+      "hanzi": "妹",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-59bb",
+      "hanzi": "妻",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-59cb",
+      "hanzi": "始",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-59d3",
+      "hanzi": "姓",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-59e8",
+      "hanzi": "姨",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5a5a",
+      "hanzi": "婚",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5b63",
+      "hanzi": "季",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5b69",
+      "hanzi": "孩",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5b83",
+      "hanzi": "它",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5b89",
+      "hanzi": "安",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5b8c",
+      "hanzi": "完",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5b9a",
+      "hanzi": "定",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5b9c",
+      "hanzi": "宜",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5b9e",
+      "hanzi": "实",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5ba4",
+      "hanzi": "室",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5bb3",
+      "hanzi": "害",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5bb9",
+      "hanzi": "容",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5bbe",
+      "hanzi": "宾",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5c01",
+      "hanzi": "封",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5c1d",
+      "hanzi": "尝",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5c31",
+      "hanzi": "就",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5c42",
+      "hanzi": "层",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5c45",
+      "hanzi": "居",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5c4b",
+      "hanzi": "屋",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5c55",
+      "hanzi": "展",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5c71",
+      "hanzi": "山",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5de6",
+      "hanzi": "左",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5dee",
+      "hanzi": "差",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5df1",
+      "hanzi": "己",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5df2",
+      "hanzi": "已",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5e02",
+      "hanzi": "市",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5e0c",
+      "hanzi": "希",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5e26",
+      "hanzi": "带",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5e2e",
+      "hanzi": "帮",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5e38",
+      "hanzi": "常",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5e72",
+      "hanzi": "干",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5e73",
+      "hanzi": "平",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5e8a",
+      "hanzi": "床",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5e94",
+      "hanzi": "应",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5eb7",
+      "hanzi": "康",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5f1f",
+      "hanzi": "弟",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5f20",
+      "hanzi": "张",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5f53",
+      "hanzi": "当",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5f80",
+      "hanzi": "往",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5f97",
+      "hanzi": "得",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5fc3",
+      "hanzi": "心",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5fc5",
+      "hanzi": "必",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-5fd8",
+      "hanzi": "忘",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5fd9",
+      "hanzi": "忙",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-5feb",
+      "hanzi": "快",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6015",
+      "hanzi": "怕",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-601d",
+      "hanzi": "思",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6025",
+      "hanzi": "急",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-602a",
+      "hanzi": "怪",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-603b",
+      "hanzi": "总",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-606f",
+      "hanzi": "息",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-60a8",
+      "hanzi": "您",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-60c5",
+      "hanzi": "情",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-60ef",
+      "hanzi": "惯",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-610f",
+      "hanzi": "意",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-611f",
+      "hanzi": "感",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-613f",
+      "hanzi": "愿",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6162",
+      "hanzi": "慢",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-61c2",
+      "hanzi": "懂",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-620f",
+      "hanzi": "戏",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6210",
+      "hanzi": "成",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6216",
+      "hanzi": "或",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-623f",
+      "hanzi": "房",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6240",
+      "hanzi": "所",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-624b",
+      "hanzi": "手",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-624d",
+      "hanzi": "才",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-626b",
+      "hanzi": "扫",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-627e",
+      "hanzi": "找",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-628a",
+      "hanzi": "把",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-62a4",
+      "hanzi": "护",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-62a5",
+      "hanzi": "报",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-62c5",
+      "hanzi": "担",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-62cd",
+      "hanzi": "拍",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-62e9",
+      "hanzi": "择",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-62ff",
+      "hanzi": "拿",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6301",
+      "hanzi": "持",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-633a",
+      "hanzi": "挺",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6362",
+      "hanzi": "换",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-636e",
+      "hanzi": "据",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-63a5",
+      "hanzi": "接",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-63d0",
+      "hanzi": "提",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-642c",
+      "hanzi": "搬",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6536",
+      "hanzi": "收",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-653e",
+      "hanzi": "放",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6545",
+      "hanzi": "故",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6559",
+      "hanzi": "教",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6570",
+      "hanzi": "数",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6587",
+      "hanzi": "文",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6599",
+      "hanzi": "料",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-65a4",
+      "hanzi": "斤",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-65b0",
+      "hanzi": "新",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-65b9",
+      "hanzi": "方",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-65c1",
+      "hanzi": "旁",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-65c5",
+      "hanzi": "旅",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-65e5",
+      "hanzi": "日",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-65e7",
+      "hanzi": "旧",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-65e9",
+      "hanzi": "早",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6613",
+      "hanzi": "易",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6625",
+      "hanzi": "春",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-665a",
+      "hanzi": "晚",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6674",
+      "hanzi": "晴",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-66f4",
+      "hanzi": "更",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6700",
+      "hanzi": "最",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-671b",
+      "hanzi": "望",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-672b",
+      "hanzi": "末",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6735",
+      "hanzi": "朵",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-674e",
+      "hanzi": "李",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-675f",
+      "hanzi": "束",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6761",
+      "hanzi": "条",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-677f",
+      "hanzi": "板",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6781",
+      "hanzi": "极",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-67e5",
+      "hanzi": "查",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6811",
+      "hanzi": "树",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6839",
+      "hanzi": "根",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-68af",
+      "hanzi": "梯",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-68c0",
+      "hanzi": "检",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-695a",
+      "hanzi": "楚",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-697c",
+      "hanzi": "楼",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6982",
+      "hanzi": "概",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6b21",
+      "hanzi": "次",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6b4c",
+      "hanzi": "歌",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6b63",
+      "hanzi": "正",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6b65",
+      "hanzi": "步",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6bb5",
+      "hanzi": "段",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6bcf",
+      "hanzi": "每",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6bd4",
+      "hanzi": "比",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6bdb",
+      "hanzi": "毛",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6c42",
+      "hanzi": "求",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6c7d",
+      "hanzi": "汽",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6c99",
+      "hanzi": "沙",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6cb3",
+      "hanzi": "河",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6cc9",
+      "hanzi": "泉",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6cd5",
+      "hanzi": "法",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6ce8",
+      "hanzi": "注",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6cf3",
+      "hanzi": "泳",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6d17",
+      "hanzi": "洗",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6d3b",
+      "hanzi": "活",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6d77",
+      "hanzi": "海",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6e05",
+      "hanzi": "清",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6e34",
+      "hanzi": "渴",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-6e38",
+      "hanzi": "游",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6ee1",
+      "hanzi": "满",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6f14",
+      "hanzi": "演",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6fa1",
+      "hanzi": "澡",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-6fc0",
+      "hanzi": "激",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-706b",
+      "hanzi": "火",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-706f",
+      "hanzi": "灯",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-70bc",
+      "hanzi": "炼",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-70e7",
+      "hanzi": "烧",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7136",
+      "hanzi": "然",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7167",
+      "hanzi": "照",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-718a",
+      "hanzi": "熊",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-722c",
+      "hanzi": "爬",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7237",
+      "hanzi": "爷",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7247",
+      "hanzi": "片",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7259",
+      "hanzi": "牙",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-725b",
+      "hanzi": "牛",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7269",
+      "hanzi": "物",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7279",
+      "hanzi": "特",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-72d7",
+      "hanzi": "狗",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-732b",
+      "hanzi": "猫",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-73a9",
+      "hanzi": "玩",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-73af",
+      "hanzi": "环",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-73ed",
+      "hanzi": "班",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7403",
+      "hanzi": "球",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7406",
+      "hanzi": "理",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-74dc",
+      "hanzi": "瓜",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-74f6",
+      "hanzi": "瓶",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-751c",
+      "hanzi": "甜",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7528",
+      "hanzi": "用",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7537",
+      "hanzi": "男",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-753b",
+      "hanzi": "画",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-754c",
+      "hanzi": "界",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7559",
+      "hanzi": "留",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-75bc",
+      "hanzi": "疼",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-75c5",
+      "hanzi": "病",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7626",
+      "hanzi": "瘦",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-767d",
+      "hanzi": "白",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-767e",
+      "hanzi": "百",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-76d8",
+      "hanzi": "盘",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-76ee",
+      "hanzi": "目",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-76f4",
+      "hanzi": "直",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-76f8",
+      "hanzi": "相",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-771f",
+      "hanzi": "真",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-773c",
+      "hanzi": "眼",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7740",
+      "hanzi": "着",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-775b",
+      "hanzi": "睛",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-77e5",
+      "hanzi": "知",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-77ed",
+      "hanzi": "短",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-77ee",
+      "hanzi": "矮",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-77ff",
+      "hanzi": "矿",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7801",
+      "hanzi": "码",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7897",
+      "hanzi": "碗",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-793c",
+      "hanzi": "礼",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7968",
+      "hanzi": "票",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-79bb",
+      "hanzi": "离",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-79cb",
+      "hanzi": "秋",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-79cd",
+      "hanzi": "种",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7a7a",
+      "hanzi": "空",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7a7f",
+      "hanzi": "穿",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7a81",
+      "hanzi": "突",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7ad9",
+      "hanzi": "站",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7b11",
+      "hanzi": "笑",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7b14",
+      "hanzi": "笔",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7b2c",
+      "hanzi": "第",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7b49",
+      "hanzi": "等",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7b54",
+      "hanzi": "答",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7b77",
+      "hanzi": "筷",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7b80",
+      "hanzi": "简",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7b97",
+      "hanzi": "算",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7bb1",
+      "hanzi": "箱",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7bee",
+      "hanzi": "篮",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7cd5",
+      "hanzi": "糕",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7cd6",
+      "hanzi": "糖",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7d2f",
+      "hanzi": "累",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7ea2",
+      "hanzi": "红",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7ea7",
+      "hanzi": "级",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7eb8",
+      "hanzi": "纸",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7ec3",
+      "hanzi": "练",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7ec8",
+      "hanzi": "终",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7ecd",
+      "hanzi": "绍",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7ecf",
+      "hanzi": "经",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7ed3",
+      "hanzi": "结",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7ed9",
+      "hanzi": "给",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7ee9",
+      "hanzi": "绩",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7eff",
+      "hanzi": "绿",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7f51",
+      "hanzi": "网",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-7f8a",
+      "hanzi": "羊",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-7fbd",
+      "hanzi": "羽",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8003",
+      "hanzi": "考",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8005",
+      "hanzi": "者",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-800c",
+      "hanzi": "而",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-8033",
+      "hanzi": "耳",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-804a",
+      "hanzi": "聊",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-806a",
+      "hanzi": "聪",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8089",
+      "hanzi": "肉",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-80b2",
+      "hanzi": "育",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-80d6",
+      "hanzi": "胖",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-810f",
+      "hanzi": "脏",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-811a",
+      "hanzi": "脚",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8138",
+      "hanzi": "脸",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-817f",
+      "hanzi": "腿",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-81ea",
+      "hanzi": "自",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8212",
+      "hanzi": "舒",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-821e",
+      "hanzi": "舞",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-822c",
+      "hanzi": "般",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-8239",
+      "hanzi": "船",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8272",
+      "hanzi": "色",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8282",
+      "hanzi": "节",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-82b1",
+      "hanzi": "花",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8349",
+      "hanzi": "草",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-836f",
+      "hanzi": "药",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-84dd",
+      "hanzi": "蓝",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8549",
+      "hanzi": "蕉",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-867d",
+      "hanzi": "虽",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-86cb",
+      "hanzi": "蛋",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-884c",
+      "hanzi": "行",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-8857",
+      "hanzi": "街",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8868",
+      "hanzi": "表",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-886b",
+      "hanzi": "衫",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-886c",
+      "hanzi": "衬",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-88ab",
+      "hanzi": "被",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-88d9",
+      "hanzi": "裙",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-88e4",
+      "hanzi": "裤",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8981",
+      "hanzi": "要",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-89d2",
+      "hanzi": "角",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-89e3",
+      "hanzi": "解",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8a00",
+      "hanzi": "言",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-8ba9",
+      "hanzi": "让",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8bae",
+      "hanzi": "议",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8bb0",
+      "hanzi": "记",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8bb2",
+      "hanzi": "讲",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-8bc9",
+      "hanzi": "诉",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8bcd",
+      "hanzi": "词",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8bd5",
+      "hanzi": "试",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8be5",
+      "hanzi": "该",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-8bfe",
+      "hanzi": "课",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8c03",
+      "hanzi": "调",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-8d35",
+      "hanzi": "贵",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8d5b",
+      "hanzi": "赛",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8d70",
+      "hanzi": "走",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8d85",
+      "hanzi": "超",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8d8a",
+      "hanzi": "越",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8da3",
+      "hanzi": "趣",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8db3",
+      "hanzi": "足",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8dd1",
+      "hanzi": "跑",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8ddf",
+      "hanzi": "跟",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8def",
+      "hanzi": "路",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8df3",
+      "hanzi": "跳",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8e22",
+      "hanzi": "踢",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8eab",
+      "hanzi": "身",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8f7b",
+      "hanzi": "轻",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-8f83",
+      "hanzi": "较",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8f86",
+      "hanzi": "辆",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8fb9",
+      "hanzi": "边",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-8fc7",
+      "hanzi": "过",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-8fce",
+      "hanzi": "迎",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8fd0",
+      "hanzi": "运",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8fd1",
+      "hanzi": "近",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8fd8",
+      "hanzi": "还",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-8fdb",
+      "hanzi": "进",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8fdc",
+      "hanzi": "远",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-8fdf",
+      "hanzi": "迟",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9001",
+      "hanzi": "送",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9002",
+      "hanzi": "适",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-9009",
+      "hanzi": "选",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-9047",
+      "hanzi": "遇",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-904d",
+      "hanzi": "遍",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9053",
+      "hanzi": "道",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-90ae",
+      "hanzi": "邮",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-90bb",
+      "hanzi": "邻",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9152",
+      "hanzi": "酒",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-91cd",
+      "hanzi": "重",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-94c1",
+      "hanzi": "铁",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-94c5",
+      "hanzi": "铅",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-94f6",
+      "hanzi": "银",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9519",
+      "hanzi": "错",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-953b",
+      "hanzi": "锻",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-957f",
+      "hanzi": "长",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-95e8",
+      "hanzi": "门",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-95ee",
+      "hanzi": "问",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-95f4",
+      "hanzi": "间",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": "L1-2",
+      "strokeData": false
+    },
+    {
+      "id": "ch-95fb",
+      "hanzi": "闻",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-9633",
+      "hanzi": "阳",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-9634",
+      "hanzi": "阴",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-963f",
+      "hanzi": "阿",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9644",
+      "hanzi": "附",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9664",
+      "hanzi": "除",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-96be",
+      "hanzi": "难",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-96ea",
+      "hanzi": "雪",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9700",
+      "hanzi": "需",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9759",
+      "hanzi": "静",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-975e",
+      "hanzi": "非",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-978b",
+      "hanzi": "鞋",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-97f3",
+      "hanzi": "音",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-9875",
+      "hanzi": "页",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-987b",
+      "hanzi": "须",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-987e",
+      "hanzi": "顾",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9898",
+      "hanzi": "题",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-989c",
+      "hanzi": "颜",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-98ce",
+      "hanzi": "风",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-996e",
+      "hanzi": "饮",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-9971",
+      "hanzi": "饱",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-997a",
+      "hanzi": "饺",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-997f",
+      "hanzi": "饿",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9986",
+      "hanzi": "馆",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9999",
+      "hanzi": "香",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false
+    },
+    {
+      "id": "ch-9a6c",
+      "hanzi": "马",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": "L3",
+      "strokeData": false,
+      "components": [
+        ""
+      ]
+    },
+    {
+      "id": "ch-9a91",
+      "hanzi": "骑",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9c7c",
+      "hanzi": "鱼",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9c9c",
+      "hanzi": "鲜",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9e1f",
+      "hanzi": "鸟",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9e21",
+      "hanzi": "鸡",
+      "radicalId": null,
+      "readLevel2025": 1,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9ec4",
+      "hanzi": "黄",
+      "radicalId": null,
+      "readLevel2025": 3,
+      "writeLevel2025": null,
+      "strokeData": false
+    },
+    {
+      "id": "ch-9ed1",
+      "hanzi": "黑",
+      "radicalId": null,
+      "readLevel2025": 2,
+      "writeLevel2025": null,
+      "strokeData": false
+    }
+  ]
+}

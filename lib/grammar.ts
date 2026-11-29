@@ -1,4 +1,5 @@
-import grammarJson from "@/content/grammar.json";
+import pointsJson from "@/content/grammar/points.json";
+import grammarJson from "@/content/grammar/hubs.json";
 import { shuffle } from "./shuffle";
 import type { Localized } from "./types";
 
@@ -28,4 +29,23 @@ export function getGrammarHub(id: string): GrammarHub | undefined {
 /** The hub's exercises with options in a stable shuffled order. */
 export function grammarRound(hub: GrammarHub, seed: string): GrammarExercise[] {
   return shuffle(hub.exercises, `${hub.id}:${seed}`).map((exercise) => ({ ...exercise, options: shuffle(exercise.options, `${hub.id}:${exercise.prompt}:${seed}`) }));
+}
+
+export type GrammarPoint = {
+  id: string;
+  level: number;
+  section: string;
+  officialText: string;
+  title?: Localized;
+  explanation?: Localized;
+  patterns?: string[];
+  examples?: string[];
+  commonErrors?: Localized[];
+  contrastWith?: string[];
+  exercises?: { type: string }[];
+  taughtIn?: Record<string, string>;
+};
+
+export function allGrammarPoints(): readonly GrammarPoint[] {
+  return pointsJson.points;
 }

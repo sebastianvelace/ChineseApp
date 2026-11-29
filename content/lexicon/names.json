@@ -1,4 +1,9 @@
 {
   "note": "Proper names used in sentences and readings. They are exempt from the known-words (i+1) check; the reader glosses them as names.",
-  "names": ["李明", "王兰", "李", "王"]
+  "names": [
+    "李明",
+    "王兰",
+    "李",
+    "王"
+  ]
 }

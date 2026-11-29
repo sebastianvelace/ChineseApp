@@ -1,3 +1,4 @@
+import { canonicalContentId } from "./content-ids";
 import { localDayFromIso, type XpEvent } from "./progress-rules";
 
 /**
@@ -40,7 +41,10 @@ export function baseXp(kind: XpNode, result: { correct?: number; ratio?: number 
 
 /** Event ids a node's completions use: `kind:node` the first time, `kind-replay:node:…` after. */
 export function isEventFor(event: Pick<XpEvent, "id">, kind: string, nodeId: string): boolean {
-  return event.id === `${kind}:${nodeId}` || event.id.startsWith(`${kind}-replay:${nodeId}:`);
+  if (event.id === `${kind}:${nodeId}` || event.id.startsWith(`${kind}-replay:${nodeId}:`)) return true;
+  const [eventKind, eventNode, replaySuffix] = event.id.split(":", 3);
+  return ((eventKind === kind && !replaySuffix) || (eventKind === `${kind}-replay` && !!replaySuffix)) &&
+    eventNode !== undefined && canonicalContentId(eventNode) === canonicalContentId(nodeId);
 }
 
 /** Did this node already earn XP on that local day? */

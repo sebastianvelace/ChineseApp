@@ -1,0 +1,1468 @@
+{
+  "points": [
+    {
+      "id": "g25-1-1.1-1",
+      "level": 1,
+      "section": "1.1",
+      "officialText": "小—、第—"
+    },
+    {
+      "id": "g25-1-1.2-1",
+      "level": 1,
+      "section": "1.2",
+      "officialText": "—们、—边"
+    },
+    {
+      "id": "g25-1-2.1.1-1",
+      "level": 1,
+      "section": "2.1.1",
+      "officialText": "上、下、里、外、前、后"
+    },
+    {
+      "id": "g25-1-2.2.1-1",
+      "level": 1,
+      "section": "2.2.1",
+      "officialText": "会、能"
+    },
+    {
+      "id": "g25-1-2.2.1-2",
+      "level": 1,
+      "section": "2.2.1",
+      "officialText": "想、要"
+    },
+    {
+      "id": "g25-1-2.2.1-3",
+      "level": 1,
+      "section": "2.2.1",
+      "officialText": "可以"
+    },
+    {
+      "id": "g25-1-2.2.2-1",
+      "level": 1,
+      "section": "2.2.2",
+      "officialText": "看病、睡觉、说话、上课、下课、上班、下班、生病"
+    },
+    {
+      "id": "g25-1-2.3.1-1",
+      "level": 1,
+      "section": "2.3.1",
+      "officialText": "多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么、怎么样"
+    },
+    {
+      "id": "g25-1-2.3.2-1",
+      "level": 1,
+      "section": "2.3.2",
+      "officialText": "我、你、您、他、她、我们、你们、他们、她们、它、它们、大家"
+    },
+    {
+      "id": "g25-1-2.3.3-1",
+      "level": 1,
+      "section": "2.3.3",
+      "officialText": "这、那、这儿、那儿、这里、那里、这些、那些、有的、这个、那个、有些"
+    },
+    {
+      "id": "g25-1-2.4-1",
+      "level": 1,
+      "section": "2.4",
+      "officialText": "一、二/两、三、四、五、六、七、八、九、零、十、百、半、千"
+    },
+    {
+      "id": "g25-1-2.5.1-1",
+      "level": 1,
+      "section": "2.5.1",
+      "officialText": "（1）专用名量词：本、个、家、口、块、件、只、元"
+    },
+    {
+      "id": "g25-1-2.5.1-2",
+      "level": 1,
+      "section": "2.5.1",
+      "officialText": "（2）借用名量词：杯"
+    },
+    {
+      "id": "g25-1-2.5.2-1",
+      "level": 1,
+      "section": "2.5.2",
+      "officialText": "日、号、岁、点、分、年、天"
+    },
+    {
+      "id": "g25-1-2.6.1-1",
+      "level": 1,
+      "section": "2.6.1",
+      "officialText": "非常、很、太、真、有（一）点儿"
+    },
+    {
+      "id": "g25-1-2.6.2-1",
+      "level": 1,
+      "section": "2.6.2",
+      "officialText": "都1"
+    },
+    {
+      "id": "g25-1-2.6.3-1",
+      "level": 1,
+      "section": "2.6.3",
+      "officialText": "在、正在"
+    },
+    {
+      "id": "g25-1-2.6.4-1",
+      "level": 1,
+      "section": "2.6.4",
+      "officialText": "再1"
+    },
+    {
+      "id": "g25-1-2.6.5-1",
+      "level": 1,
+      "section": "2.6.5",
+      "officialText": "还1、也"
+    },
+    {
+      "id": "g25-1-2.6.6-1",
+      "level": 1,
+      "section": "2.6.6",
+      "officialText": "不、没（有）、不要"
+    },
+    {
+      "id": "g25-1-2.7.1-1",
+      "level": 1,
+      "section": "2.7.1",
+      "officialText": "在"
+    },
+    {
+      "id": "g25-1-2.7.2-1",
+      "level": 1,
+      "section": "2.7.2",
+      "officialText": "和1、对"
+    },
+    {
+      "id": "g25-1-2.8.1-1",
+      "level": 1,
+      "section": "2.8.1",
+      "officialText": "和2"
+    },
+    {
+      "id": "g25-1-2.9.1-1",
+      "level": 1,
+      "section": "2.9.1",
+      "officialText": "的1"
+    },
+    {
+      "id": "g25-1-2.9.2-1",
+      "level": 1,
+      "section": "2.9.2",
+      "officialText": "了1"
+    },
+    {
+      "id": "g25-1-2.9.3-1",
+      "level": 1,
+      "section": "2.9.3",
+      "officialText": "吧1、了2 、吗、呢1、呢2、呢3"
+    },
+    {
+      "id": "g25-1-2.10-1",
+      "level": 1,
+      "section": "2.10",
+      "officialText": "喂"
+    },
+    {
+      "id": "g25-1-3.1.1-1",
+      "level": 1,
+      "section": "3.1.1",
+      "officialText": "（1）联合短语"
+    },
+    {
+      "id": "g25-1-3.1.1-2",
+      "level": 1,
+      "section": "3.1.1",
+      "officialText": "（2）偏正短语"
+    },
+    {
+      "id": "g25-1-3.1.1-3",
+      "level": 1,
+      "section": "3.1.1",
+      "officialText": "（3）动宾短语"
+    },
+    {
+      "id": "g25-1-3.1.1-4",
+      "level": 1,
+      "section": "3.1.1",
+      "officialText": "（4）主谓短语"
+    },
+    {
+      "id": "g25-1-3.1.2-1",
+      "level": 1,
+      "section": "3.1.2",
+      "officialText": "（1）数量短语"
+    },
+    {
+      "id": "g25-1-3.1.2-2",
+      "level": 1,
+      "section": "3.1.2",
+      "officialText": "（2）介宾短语"
+    },
+    {
+      "id": "g25-1-3.1.2-3",
+      "level": 1,
+      "section": "3.1.2",
+      "officialText": "（3）方位短语"
+    },
+    {
+      "id": "g25-1-4.1-1",
+      "level": 1,
+      "section": "4.1",
+      "officialText": "名词、代词或名词性短语作主语"
+    },
+    {
+      "id": "g25-1-4.2-1",
+      "level": 1,
+      "section": "4.2",
+      "officialText": "名词、代词、数词或数量短语作谓语"
+    },
+    {
+      "id": "g25-1-4.2-2",
+      "level": 1,
+      "section": "4.2",
+      "officialText": "动词或动词性短语、形容词或形容词性短语作谓语"
+    },
+    {
+      "id": "g25-1-4.3-1",
+      "level": 1,
+      "section": "4.3",
+      "officialText": "名词、代词或名词性短语作宾语"
+    },
+    {
+      "id": "g25-1-4.4-1",
+      "level": 1,
+      "section": "4.4",
+      "officialText": "名词性词语、形容词性短语、数量短语作定语"
+    },
+    {
+      "id": "g25-1-4.5-1",
+      "level": 1,
+      "section": "4.5",
+      "officialText": "副词、形容词作状语表示时间、处所的词语作状语"
+    },
+    {
+      "id": "g25-1-4.6.1-1",
+      "level": 1,
+      "section": "4.6.1",
+      "officialText": "动词+动量补语"
+    },
+    {
+      "id": "g25-1-5.1.1-1",
+      "level": 1,
+      "section": "5.1.1",
+      "officialText": "主谓句1：动词谓语句"
+    },
+    {
+      "id": "g25-1-5.1.1-2",
+      "level": 1,
+      "section": "5.1.1",
+      "officialText": "主谓句2：形容词谓语句"
+    },
+    {
+      "id": "g25-1-5.1.1-3",
+      "level": 1,
+      "section": "5.1.1",
+      "officialText": "主谓句3：名词谓语句"
+    },
+    {
+      "id": "g25-1-5.1.1-4",
+      "level": 1,
+      "section": "5.1.1",
+      "officialText": "非主谓句"
+    },
+    {
+      "id": "g25-1-5.2.1-1",
+      "level": 1,
+      "section": "5.2.1",
+      "officialText": "陈述句"
+    },
+    {
+      "id": "g25-1-5.2.2-1",
+      "level": 1,
+      "section": "5.2.2",
+      "officialText": "（1）是非问句"
+    },
+    {
+      "id": "g25-1-5.2.2-2",
+      "level": 1,
+      "section": "5.2.2",
+      "officialText": "（2）特指问句"
+    },
+    {
+      "id": "g25-1-5.2.2-3",
+      "level": 1,
+      "section": "5.2.2",
+      "officialText": "（3）正反问句"
+    },
+    {
+      "id": "g25-1-5.2.3-1",
+      "level": 1,
+      "section": "5.2.3",
+      "officialText": "祈使句"
+    },
+    {
+      "id": "g25-1-5.2.4-1",
+      "level": 1,
+      "section": "5.2.4",
+      "officialText": "感叹句"
+    },
+    {
+      "id": "g25-1-5.3.1-1",
+      "level": 1,
+      "section": "5.3.1",
+      "officialText": "表示等同或类属"
+    },
+    {
+      "id": "g25-1-5.3.2-1",
+      "level": 1,
+      "section": "5.3.2",
+      "officialText": "表示领有"
+    },
+    {
+      "id": "g25-1-5.3.3-1",
+      "level": 1,
+      "section": "5.3.3",
+      "officialText": "（1）所处+是+名词"
+    },
+    {
+      "id": "g25-1-5.3.3-2",
+      "level": 1,
+      "section": "5.3.3",
+      "officialText": "（2）处所+有+数量短语+名词"
+    },
+    {
+      "id": "g25-1-5.3.4-1",
+      "level": 1,
+      "section": "5.3.4",
+      "officialText": "（1）前后动作先后发生，后一动作是前一动作的目的"
+    },
+    {
+      "id": "g25-1-5.3.4-2",
+      "level": 1,
+      "section": "5.3.4",
+      "officialText": "（2）前一动作是后一动作的方式"
+    },
+    {
+      "id": "g25-1-5.3.5-1",
+      "level": 1,
+      "section": "5.3.5",
+      "officialText": "主语+动词+宾语1+宾语2"
+    },
+    {
+      "id": "g25-1-5.4.1-1",
+      "level": 1,
+      "section": "5.4.1",
+      "officialText": "不用关联词语的复句"
+    },
+    {
+      "id": "g25-1-5.4.2-1",
+      "level": 1,
+      "section": "5.4.2",
+      "officialText": "……，也……"
+    },
+    {
+      "id": "g25-1-5.4.2-2",
+      "level": 1,
+      "section": "5.4.2",
+      "officialText": "……，还……"
+    },
+    {
+      "id": "g25-1-6.1.1-1",
+      "level": 1,
+      "section": "6.1.1",
+      "officialText": "用动态助词“了1”表示"
+    },
+    {
+      "id": "g25-1-6.1.2-1",
+      "level": 1,
+      "section": "6.1.2",
+      "officialText": "用动态助词“了2”表示"
+    },
+    {
+      "id": "g25-1-6.1.3-1",
+      "level": 1,
+      "section": "6.1.3",
+      "officialText": "（1）……在/正在+动词"
+    },
+    {
+      "id": "g25-1-6.1.3-2",
+      "level": 1,
+      "section": "6.1.3",
+      "officialText": "（2）……在/正在+动词……+呢"
+    },
+    {
+      "id": "g25-1-6.1.3-3",
+      "level": 1,
+      "section": "6.1.3",
+      "officialText": "（3）……呢"
+    },
+    {
+      "id": "g25-1-7.1-1",
+      "level": 1,
+      "section": "7.1",
+      "officialText": "钱数表示法"
+    },
+    {
+      "id": "g25-1-7.1-2",
+      "level": 1,
+      "section": "7.1",
+      "officialText": "序数表达法1：第+数词"
+    },
+    {
+      "id": "g25-1-7.2-1",
+      "level": 1,
+      "section": "7.2",
+      "officialText": "（1）年、月、日、星期表示法"
+    },
+    {
+      "id": "g25-1-7.2-2",
+      "level": 1,
+      "section": "7.2",
+      "officialText": "（2）钟点表示法"
+    },
+    {
+      "id": "g25-2-1.1-1",
+      "level": 2,
+      "section": "1.1",
+      "officialText": "面"
+    },
+    {
+      "id": "g25-2-2.1.1-1",
+      "level": 2,
+      "section": "2.1.1",
+      "officialText": "左、右"
+    },
+    {
+      "id": "g25-2-2.2.1-1",
+      "level": 2,
+      "section": "2.2.1",
+      "officialText": "AA、A一A、A了A、ABAB"
+    },
+    {
+      "id": "g25-2-2.2.2-1",
+      "level": 2,
+      "section": "2.2.2",
+      "officialText": "可能"
+    },
+    {
+      "id": "g25-2-2.2.3-1",
+      "level": 2,
+      "section": "2.2.3",
+      "officialText": "帮忙、游泳、跳舞、跑步"
+    },
+    {
+      "id": "g25-2-2.3.1-1",
+      "level": 2,
+      "section": "2.3.1",
+      "officialText": "为什么"
+    },
+    {
+      "id": "g25-2-2.3.2-1",
+      "level": 2,
+      "section": "2.3.2",
+      "officialText": "自己"
+    },
+    {
+      "id": "g25-2-2.3.3-1",
+      "level": 2,
+      "section": "2.3.3",
+      "officialText": "那么、那样、这么、这样、每"
+    },
+    {
+      "id": "g25-2-2.4.1-1",
+      "level": 2,
+      "section": "2.4.1",
+      "officialText": "AA、AABB"
+    },
+    {
+      "id": "g25-2-2.5-1",
+      "level": 2,
+      "section": "2.5",
+      "officialText": "万、好多、多"
+    },
+    {
+      "id": "g25-2-2.6.1-1",
+      "level": 2,
+      "section": "2.6.1",
+      "officialText": "（1）专用名量词：条、位、间、名"
+    },
+    {
+      "id": "g25-2-2.6.1-2",
+      "level": 2,
+      "section": "2.6.1",
+      "officialText": "（2）借用名量词：包"
+    },
+    {
+      "id": "g25-2-2.6.2-1",
+      "level": 2,
+      "section": "2.6.2",
+      "officialText": "次"
+    },
+    {
+      "id": "g25-2-2.7.1-1",
+      "level": 2,
+      "section": "2.7.1",
+      "officialText": "多、好、最"
+    },
+    {
+      "id": "g25-2-2.7.2-1",
+      "level": 2,
+      "section": "2.7.2",
+      "officialText": "一起"
+    },
+    {
+      "id": "g25-2-2.7.3-1",
+      "level": 2,
+      "section": "2.7.3",
+      "officialText": "还2、已经、有时（候）、快、快要、正"
+    },
+    {
+      "id": "g25-2-2.7.4-1",
+      "level": 2,
+      "section": "2.7.4",
+      "officialText": "常、经常"
+    },
+    {
+      "id": "g25-2-2.7.5-1",
+      "level": 2,
+      "section": "2.7.5",
+      "officialText": "别"
+    },
+    {
+      "id": "g25-2-2.7.6-1",
+      "level": 2,
+      "section": "2.7.6",
+      "officialText": "再2、就1"
+    },
+    {
+      "id": "g25-2-2.7.7-1",
+      "level": 2,
+      "section": "2.7.7",
+      "officialText": "都2、就2、还是1"
+    },
+    {
+      "id": "g25-2-2.8.1-1",
+      "level": 2,
+      "section": "2.8.1",
+      "officialText": "从1"
+    },
+    {
+      "id": "g25-2-2.8.2-1",
+      "level": 2,
+      "section": "2.8.2",
+      "officialText": "往"
+    },
+    {
+      "id": "g25-2-2.8.2-2",
+      "level": 2,
+      "section": "2.8.2",
+      "officialText": "从2"
+    },
+    {
+      "id": "g25-2-2.8.3-1",
+      "level": 2,
+      "section": "2.8.3",
+      "officialText": "给"
+    },
+    {
+      "id": "g25-2-2.8.3-2",
+      "level": 2,
+      "section": "2.8.3",
+      "officialText": "比"
+    },
+    {
+      "id": "g25-2-2.8.3-3",
+      "level": 2,
+      "section": "2.8.3",
+      "officialText": "跟1"
+    },
+    {
+      "id": "g25-2-2.8.4-1",
+      "level": 2,
+      "section": "2.8.4",
+      "officialText": "因为1"
+    },
+    {
+      "id": "g25-2-2.9.1-1",
+      "level": 2,
+      "section": "2.9.1",
+      "officialText": "跟2"
+    },
+    {
+      "id": "g25-2-2.9.2-1",
+      "level": 2,
+      "section": "2.9.2",
+      "officialText": "但、但是、那、虽然、还是2、因为2、所以"
+    },
+    {
+      "id": "g25-2-2.10.1-1",
+      "level": 2,
+      "section": "2.10.1",
+      "officialText": "得、地"
+    },
+    {
+      "id": "g25-2-2.10.2-1",
+      "level": 2,
+      "section": "2.10.2",
+      "officialText": "过"
+    },
+    {
+      "id": "g25-2-2.10.2-2",
+      "level": 2,
+      "section": "2.10.2",
+      "officialText": "着"
+    },
+    {
+      "id": "g25-2-2.10.3-1",
+      "level": 2,
+      "section": "2.10.3",
+      "officialText": "呢4、吧2、的2、啊1"
+    },
+    {
+      "id": "g25-2-3.1.1-1",
+      "level": 2,
+      "section": "3.1.1",
+      "officialText": "动补短语1"
+    },
+    {
+      "id": "g25-2-3.1.2-1",
+      "level": 2,
+      "section": "3.1.2",
+      "officialText": "（1）“的”字短语"
+    },
+    {
+      "id": "g25-2-3.1.2-2",
+      "level": 2,
+      "section": "3.1.2",
+      "officialText": "（2）连谓短语"
+    },
+    {
+      "id": "g25-2-3.1.2-3",
+      "level": 2,
+      "section": "3.1.2",
+      "officialText": "（3）兼语短语"
+    },
+    {
+      "id": "g25-2-3.2.1-1",
+      "level": 2,
+      "section": "3.2.1",
+      "officialText": "名词性短语"
+    },
+    {
+      "id": "g25-2-3.2.2-1",
+      "level": 2,
+      "section": "3.2.2",
+      "officialText": "动词性短语"
+    },
+    {
+      "id": "g25-2-3.2.3-1",
+      "level": 2,
+      "section": "3.2.3",
+      "officialText": "形容词性短语"
+    },
+    {
+      "id": "g25-2-3.3.1-1",
+      "level": 2,
+      "section": "3.3.1",
+      "officialText": "什么的"
+    },
+    {
+      "id": "g25-2-4-1",
+      "level": 2,
+      "section": "4",
+      "officialText": "还是……吧"
+    },
+    {
+      "id": "g25-2-4-2",
+      "level": 2,
+      "section": "4",
+      "officialText": "要/快要/就要……了"
+    },
+    {
+      "id": "g25-2-4-3",
+      "level": 2,
+      "section": "4",
+      "officialText": "都……了"
+    },
+    {
+      "id": "g25-2-5.1-1",
+      "level": 2,
+      "section": "5.1",
+      "officialText": "受事主语"
+    },
+    {
+      "id": "g25-2-5.2-1",
+      "level": 2,
+      "section": "5.2",
+      "officialText": "名词性短语作谓语"
+    },
+    {
+      "id": "g25-2-5.3-1",
+      "level": 2,
+      "section": "5.3",
+      "officialText": "动词或动词性短语、主谓短语作定语"
+    },
+    {
+      "id": "g25-2-5.4.1-1",
+      "level": 2,
+      "section": "5.4.1",
+      "officialText": "动词+错/懂/好/会/完"
+    },
+    {
+      "id": "g25-2-5.4.2-1",
+      "level": 2,
+      "section": "5.4.2",
+      "officialText": "简单趋向补语的趋向意义用法：（1）动词+来/去"
+    },
+    {
+      "id": "g25-2-5.4.2-2",
+      "level": 2,
+      "section": "5.4.2",
+      "officialText": "（2）动词+上/下/进/出/过/回"
+    },
+    {
+      "id": "g25-2-5.4.2-3",
+      "level": 2,
+      "section": "5.4.2",
+      "officialText": "复合趋向补语的趋向意义用法：动词+出来/出去/过来/过去/回来/回去/进来/进去/起来/上来/上去/下来/下去"
+    },
+    {
+      "id": "g25-2-5.4.3-1",
+      "level": 2,
+      "section": "5.4.3",
+      "officialText": "动词+得+形容词性短语"
+    },
+    {
+      "id": "g25-2-5.4.4-1",
+      "level": 2,
+      "section": "5.4.4",
+      "officialText": "（1）表示动作持续的时间"
+    },
+    {
+      "id": "g25-2-5.4.4-2",
+      "level": 2,
+      "section": "5.4.4",
+      "officialText": "（2）形容词+数量补语"
+    },
+    {
+      "id": "g25-2-6.1.1-1",
+      "level": 2,
+      "section": "6.1.1",
+      "officialText": "主谓句4：主谓谓语句"
+    },
+    {
+      "id": "g25-2-6.2.1-1",
+      "level": 2,
+      "section": "6.2.1",
+      "officialText": "用“还是”连接的选择问句"
+    },
+    {
+      "id": "g25-2-6.2.2-1",
+      "level": 2,
+      "section": "6.2.2",
+      "officialText": "用“别”的祈使句"
+    },
+    {
+      "id": "g25-2-6.3.1-1",
+      "level": 2,
+      "section": "6.3.1",
+      "officialText": "表示说明或特征"
+    },
+    {
+      "id": "g25-2-6.3.2-1",
+      "level": 2,
+      "section": "6.3.2",
+      "officialText": "表示达到"
+    },
+    {
+      "id": "g25-2-6.3.3-1",
+      "level": 2,
+      "section": "6.3.3",
+      "officialText": "处所+动词+着(+数量短语)+名词"
+    },
+    {
+      "id": "g25-2-6.3.4-1",
+      "level": 2,
+      "section": "6.3.4",
+      "officialText": "（1）A比B+形容词"
+    },
+    {
+      "id": "g25-2-6.3.4-2",
+      "level": 2,
+      "section": "6.3.4",
+      "officialText": "（2）A比B+形容词+数量补语/程度补语"
+    },
+    {
+      "id": "g25-2-6.3.4-3",
+      "level": 2,
+      "section": "6.3.4",
+      "officialText": "（3）A有/没有B（+这么/那么）+形容词"
+    },
+    {
+      "id": "g25-2-6.3.4-4",
+      "level": 2,
+      "section": "6.3.4",
+      "officialText": "（4）A比B+动词+得+形容词/A+动词+得+比+B+形容词"
+    },
+    {
+      "id": "g25-2-6.3.5-1",
+      "level": 2,
+      "section": "6.3.5",
+      "officialText": "强调时间、地点、方式、动作者"
+    },
+    {
+      "id": "g25-2-6.3.6-1",
+      "level": 2,
+      "section": "6.3.6",
+      "officialText": "表使令：主语+请/叫/让……+宾语1+动词+宾语2"
+    },
+    {
+      "id": "g25-2-6.3.7-1",
+      "level": 2,
+      "section": "6.3.7",
+      "officialText": "主语+动词+给+宾语1+宾语2"
+    },
+    {
+      "id": "g25-2-6.4.1-1",
+      "level": 2,
+      "section": "6.4.1",
+      "officialText": "（是）……，还是……"
+    },
+    {
+      "id": "g25-2-6.4.2-1",
+      "level": 2,
+      "section": "6.4.2",
+      "officialText": "虽然……，但是……"
+    },
+    {
+      "id": "g25-2-6.4.3-1",
+      "level": 2,
+      "section": "6.4.3",
+      "officialText": "因为……，所以……"
+    },
+    {
+      "id": "g25-2-6.4.4-1",
+      "level": 2,
+      "section": "6.4.4",
+      "officialText": "一……就……"
+    },
+    {
+      "id": "g25-2-7.1.1-1",
+      "level": 2,
+      "section": "7.1.1",
+      "officialText": "动词+着：（1）表示状态的持续"
+    },
+    {
+      "id": "g25-2-7.1.1-2",
+      "level": 2,
+      "section": "7.1.1",
+      "officialText": "（2）表示动作的持续"
+    },
+    {
+      "id": "g25-2-7.1.2-1",
+      "level": 2,
+      "section": "7.1.2",
+      "officialText": "用动态助词“过”表示"
+    },
+    {
+      "id": "g25-2-8.1-1",
+      "level": 2,
+      "section": "8.1",
+      "officialText": "序数表示法2：数词+量词"
+    },
+    {
+      "id": "g25-2-8.1-2",
+      "level": 2,
+      "section": "8.1",
+      "officialText": "概数表达法1：（1）用“几”表示概数"
+    },
+    {
+      "id": "g25-2-8.1-3",
+      "level": 2,
+      "section": "8.1",
+      "officialText": "（2）数词+多+量词"
+    },
+    {
+      "id": "g25-2-8.1-4",
+      "level": 2,
+      "section": "8.1",
+      "officialText": "（3）数词+量词+多"
+    },
+    {
+      "id": "g25-3-1.1-1",
+      "level": 3,
+      "section": "1.1",
+      "officialText": "老—"
+    },
+    {
+      "id": "g25-3-1.2-1",
+      "level": 3,
+      "section": "1.2",
+      "officialText": "—家、—子、—员"
+    },
+    {
+      "id": "g25-3-2.1.1-1",
+      "level": 3,
+      "section": "2.1.1",
+      "officialText": "东、南、西、北、北方、东方、南方、西方、中间"
+    },
+    {
+      "id": "g25-3-2.2.1-1",
+      "level": 3,
+      "section": "2.2.1",
+      "officialText": "需要、该、应该、愿意、得"
+    },
+    {
+      "id": "g25-3-2.2.2-1",
+      "level": 3,
+      "section": "2.2.2",
+      "officialText": "动宾式离合词：放假、见面、结婚、洗澡"
+    },
+    {
+      "id": "g25-3-2.2.2-2",
+      "level": 3,
+      "section": "2.2.2",
+      "officialText": "动补式离合词：离开、完成、分开"
+    },
+    {
+      "id": "g25-3-2.3.1-1",
+      "level": 3,
+      "section": "2.3.1",
+      "officialText": "怎样"
+    },
+    {
+      "id": "g25-3-2.3.1-2",
+      "level": 3,
+      "section": "2.3.1",
+      "officialText": "疑问代词的非疑问用法：（1）任指用法：①疑问代词+都……②疑问代词+疑问代词"
+    },
+    {
+      "id": "g25-3-2.3.1-3",
+      "level": 3,
+      "section": "2.3.1",
+      "officialText": "（2）不定指用法"
+    },
+    {
+      "id": "g25-3-2.3.2-1",
+      "level": 3,
+      "section": "2.3.2",
+      "officialText": "别人、咱们"
+    },
+    {
+      "id": "g25-3-2.3.3-1",
+      "level": 3,
+      "section": "2.3.3",
+      "officialText": "别的、其他"
+    },
+    {
+      "id": "g25-3-2.4.1-1",
+      "level": 3,
+      "section": "2.4.1",
+      "officialText": "（1）专用名量词：把、双、张、种、层、封、页、辆、节、所、班、段、头、句公斤、斤、角、毛、刻、米"
+    },
+    {
+      "id": "g25-3-2.4.1-2",
+      "level": 3,
+      "section": "2.4.1",
+      "officialText": "（2）借用名量词：碗、盘"
+    },
+    {
+      "id": "g25-3-2.4.2-1",
+      "level": 3,
+      "section": "2.4.2",
+      "officialText": "口、回、遍、声"
+    },
+    {
+      "id": "g25-3-2.4.3-1",
+      "level": 3,
+      "section": "2.4.3",
+      "officialText": "个个、张张"
+    },
+    {
+      "id": "g25-3-2.5.1-1",
+      "level": 3,
+      "section": "2.5.1",
+      "officialText": "比较、还3、更、特别、挺、有些、越、极"
+    },
+    {
+      "id": "g25-3-2.5.2-1",
+      "level": 3,
+      "section": "2.5.2",
+      "officialText": "就3、一块儿、一共、只、到处、只是"
+    },
+    {
+      "id": "g25-3-2.5.3-1",
+      "level": 3,
+      "section": "2.5.3",
+      "officialText": "才1、马上、先、一会儿、刚、刚刚、一直"
+    },
+    {
+      "id": "g25-3-2.5.4-1",
+      "level": 3,
+      "section": "2.5.4",
+      "officialText": "总、总是、又、常常"
+    },
+    {
+      "id": "g25-3-2.5.5-1",
+      "level": 3,
+      "section": "2.5.5",
+      "officialText": "一边"
+    },
+    {
+      "id": "g25-3-2.5.6-1",
+      "level": 3,
+      "section": "2.5.6",
+      "officialText": "大概、必须、差不多、一定、好像、几乎"
+    },
+    {
+      "id": "g25-3-2.5.7-1",
+      "level": 3,
+      "section": "2.5.7",
+      "officialText": "当然、其实、终于、才2、才3、就4"
+    },
+    {
+      "id": "g25-3-2.5.8-1",
+      "level": 3,
+      "section": "2.5.8",
+      "officialText": "不必、不用"
+    },
+    {
+      "id": "g25-3-2.6.1-1",
+      "level": 3,
+      "section": "2.6.1",
+      "officialText": "为1、向1、关于"
+    },
+    {
+      "id": "g25-3-2.6.2-1",
+      "level": 3,
+      "section": "2.6.2",
+      "officialText": "向2"
+    },
+    {
+      "id": "g25-3-2.6.3-1",
+      "level": 3,
+      "section": "2.6.3",
+      "officialText": "为了、为2"
+    },
+    {
+      "id": "g25-3-2.6.4-1",
+      "level": 3,
+      "section": "2.6.4",
+      "officialText": "把、被"
+    },
+    {
+      "id": "g25-3-2.6.5-1",
+      "level": 3,
+      "section": "2.6.5",
+      "officialText": "根据"
+    },
+    {
+      "id": "g25-3-2.7.1-1",
+      "level": 3,
+      "section": "2.7.1",
+      "officialText": "或、或者"
+    },
+    {
+      "id": "g25-3-2.7.2-1",
+      "level": 3,
+      "section": "2.7.2",
+      "officialText": "只有、只要、不但、而且、如果、可1、可是、然后"
+    },
+    {
+      "id": "g25-3-2.8.1-1",
+      "level": 3,
+      "section": "2.8.1",
+      "officialText": "的话"
+    },
+    {
+      "id": "g25-3-3.1.1-1",
+      "level": 3,
+      "section": "3.1.1",
+      "officialText": "同位短语"
+    },
+    {
+      "id": "g25-3-3.1.1-2",
+      "level": 3,
+      "section": "3.1.1",
+      "officialText": "动补短语2"
+    },
+    {
+      "id": "g25-3-3.1.1-3",
+      "level": 3,
+      "section": "3.1.1",
+      "officialText": "数量重叠：数词+量词+数词+量词"
+    },
+    {
+      "id": "g25-3-3.2.1-1",
+      "level": 3,
+      "section": "3.2.1",
+      "officialText": "不A 不 B"
+    },
+    {
+      "id": "g25-3-3.2.2-1",
+      "level": 3,
+      "section": "3.2.2",
+      "officialText": "不一会儿"
+    },
+    {
+      "id": "g25-3-3.2.2-2",
+      "level": 3,
+      "section": "3.2.2",
+      "officialText": "看来"
+    },
+    {
+      "id": "g25-3-3.2.2-3",
+      "level": 3,
+      "section": "3.2.2",
+      "officialText": "在……看来"
+    },
+    {
+      "id": "g25-3-3.2.2-4",
+      "level": 3,
+      "section": "3.2.2",
+      "officialText": "越来越"
+    },
+    {
+      "id": "g25-3-3.2.2-5",
+      "level": 3,
+      "section": "3.2.2",
+      "officialText": "看起来"
+    },
+    {
+      "id": "g25-3-3.2.2-6",
+      "level": 3,
+      "section": "3.2.2",
+      "officialText": "看上去"
+    },
+    {
+      "id": "g25-3-3.2.2-7",
+      "level": 3,
+      "section": "3.2.2",
+      "officialText": "一般来说"
+    },
+    {
+      "id": "g25-3-3.2.2-8",
+      "level": 3,
+      "section": "3.2.2",
+      "officialText": "不怎么样"
+    },
+    {
+      "id": "g25-3-4-1",
+      "level": 3,
+      "section": "4",
+      "officialText": "除了 ……（以外），……还/也/都……"
+    },
+    {
+      "id": "g25-3-4-2",
+      "level": 3,
+      "section": "4",
+      "officialText": "从……起"
+    },
+    {
+      "id": "g25-3-4-3",
+      "level": 3,
+      "section": "4",
+      "officialText": "对……来说"
+    },
+    {
+      "id": "g25-3-4-4",
+      "level": 3,
+      "section": "4",
+      "officialText": "一……也/都+不/没……"
+    },
+    {
+      "id": "g25-3-4-5",
+      "level": 3,
+      "section": "4",
+      "officialText": "一点儿也不"
+    },
+    {
+      "id": "g25-3-4-6",
+      "level": 3,
+      "section": "4",
+      "officialText": "越……越……"
+    },
+    {
+      "id": "g25-3-4-7",
+      "level": 3,
+      "section": "4",
+      "officialText": "（在）……以前/以后/前/后"
+    },
+    {
+      "id": "g25-3-4-8",
+      "level": 3,
+      "section": "4",
+      "officialText": "X什么（啊）"
+    },
+    {
+      "id": "g25-3-4-9",
+      "level": 3,
+      "section": "4",
+      "officialText": "该……了"
+    },
+    {
+      "id": "g25-3-4-10",
+      "level": 3,
+      "section": "4",
+      "officialText": "在……上/下/中"
+    },
+    {
+      "id": "g25-3-5.1-1",
+      "level": 3,
+      "section": "5.1",
+      "officialText": "动词或动词性短语、形容词或形容词性短语作主语"
+    },
+    {
+      "id": "g25-3-5.1-2",
+      "level": 3,
+      "section": "5.1",
+      "officialText": "主谓短语作主语"
+    },
+    {
+      "id": "g25-3-5.2-1",
+      "level": 3,
+      "section": "5.2",
+      "officialText": "多项定语"
+    },
+    {
+      "id": "g25-3-5.3.1-1",
+      "level": 3,
+      "section": "5.3.1",
+      "officialText": "动词+到/住/走/上"
+    },
+    {
+      "id": "g25-3-5.3.2-1",
+      "level": 3,
+      "section": "5.3.2",
+      "officialText": "趋向补语的引申用法：（1）表示结果意义：动词+出/起/下"
+    },
+    {
+      "id": "g25-3-5.3.2-2",
+      "level": 3,
+      "section": "5.3.2",
+      "officialText": "（2）表示动作行为的开始：动词+上/起来"
+    },
+    {
+      "id": "g25-3-5.3.2-3",
+      "level": 3,
+      "section": "5.3.2",
+      "officialText": "（3）表示动作行为的持续：动词+下去/下来"
+    },
+    {
+      "id": "g25-3-5.3.3-1",
+      "level": 3,
+      "section": "5.3.3",
+      "officialText": "动词+得/不+动词/形容词"
+    },
+    {
+      "id": "g25-3-5.3.4-1",
+      "level": 3,
+      "section": "5.3.4",
+      "officialText": "（1）形容词+得很"
+    },
+    {
+      "id": "g25-3-5.3.4-2",
+      "level": 3,
+      "section": "5.3.4",
+      "officialText": "（2）形容词/动词+极了/坏了"
+    },
+    {
+      "id": "g25-3-5.3.5-1",
+      "level": 3,
+      "section": "5.3.5",
+      "officialText": "表示动作结束到某个时间点的间隔时间"
+    },
+    {
+      "id": "g25-3-6.1.1-1",
+      "level": 3,
+      "section": "6.1.1",
+      "officialText": "“怎样+动词”的特指问句"
+    },
+    {
+      "id": "g25-3-6.1.2-1",
+      "level": 3,
+      "section": "6.1.2",
+      "officialText": "用反问句表示强调：不是……吗？"
+    },
+    {
+      "id": "g25-3-6.2.1-1",
+      "level": 3,
+      "section": "6.2.1",
+      "officialText": "（1）主语+把+宾语+动词+在/到+处所"
+    },
+    {
+      "id": "g25-3-6.2.1-2",
+      "level": 3,
+      "section": "6.2.1",
+      "officialText": "（2）主语+把+宾语1+动词（+给）+宾语2"
+    },
+    {
+      "id": "g25-3-6.2.1-3",
+      "level": 3,
+      "section": "6.2.1",
+      "officialText": "（3）主语+把+宾语+动词+结果补语/趋向补语/状态补语"
+    },
+    {
+      "id": "g25-3-6.2.2-1",
+      "level": 3,
+      "section": "6.2.2",
+      "officialText": "（1）主语+被+宾语+动词+其他成分"
+    },
+    {
+      "id": "g25-3-6.2.2-2",
+      "level": 3,
+      "section": "6.2.2",
+      "officialText": "（2）主语+被+动词+其他成分"
+    },
+    {
+      "id": "g25-3-6.2.3-1",
+      "level": 3,
+      "section": "6.2.3",
+      "officialText": "“着”表示动作的伴随：动词1+着+动词2"
+    },
+    {
+      "id": "g25-3-6.2.4-1",
+      "level": 3,
+      "section": "6.2.4",
+      "officialText": "（1）A比B+更/还+形容词"
+    },
+    {
+      "id": "g25-3-6.2.4-2",
+      "level": 3,
+      "section": "6.2.4",
+      "officialText": "（2）A跟B一样"
+    },
+    {
+      "id": "g25-3-6.2.4-3",
+      "level": 3,
+      "section": "6.2.4",
+      "officialText": "（3）A跟B一样+形容词"
+    },
+    {
+      "id": "g25-3-6.2.4-4",
+      "level": 3,
+      "section": "6.2.4",
+      "officialText": "（4）A不比B+形容词"
+    },
+    {
+      "id": "g25-3-6.2.4-5",
+      "level": 3,
+      "section": "6.2.4",
+      "officialText": "（5）A比B+多/少/早/晚+动词+数量短语"
+    },
+    {
+      "id": "g25-3-6.2.5-1",
+      "level": 3,
+      "section": "6.2.5",
+      "officialText": "（1）表示出现：处所词+动词+趋向补语/结果补语+动态助词（了）+数量短语+人/物"
+    },
+    {
+      "id": "g25-3-6.2.5-2",
+      "level": 3,
+      "section": "6.2.5",
+      "officialText": "（2）表示消失：处所词+动词+结果补语+动态助词（了）+数量短语+人/物"
+    },
+    {
+      "id": "g25-3-6.2.6-1",
+      "level": 3,
+      "section": "6.2.6",
+      "officialText": "强调说话人的看法或态度"
+    },
+    {
+      "id": "g25-3-6.2.7-1",
+      "level": 3,
+      "section": "6.2.7",
+      "officialText": "主语+动词+宾语+动词+补语"
+    },
+    {
+      "id": "g25-3-6.3.1-1",
+      "level": 3,
+      "section": "6.3.1",
+      "officialText": "先……，再/然后……"
+    },
+    {
+      "id": "g25-3-6.3.2-1",
+      "level": 3,
+      "section": "6.3.2",
+      "officialText": "或者……，或者……"
+    },
+    {
+      "id": "g25-3-6.3.3-1",
+      "level": 3,
+      "section": "6.3.3",
+      "officialText": "一会儿……，一会儿……"
+    },
+    {
+      "id": "g25-3-6.3.3-2",
+      "level": 3,
+      "section": "6.3.3",
+      "officialText": "又……，又……"
+    },
+    {
+      "id": "g25-3-6.3.3-3",
+      "level": 3,
+      "section": "6.3.3",
+      "officialText": "一边……，一边……"
+    },
+    {
+      "id": "g25-3-6.3.4-1",
+      "level": 3,
+      "section": "6.3.4",
+      "officialText": "不但……，而且……"
+    },
+    {
+      "id": "g25-3-6.3.5-1",
+      "level": 3,
+      "section": "6.3.5",
+      "officialText": "虽然……，可是……"
+    },
+    {
+      "id": "g25-3-6.3.6-1",
+      "level": 3,
+      "section": "6.3.6",
+      "officialText": "如果……，就……"
+    },
+    {
+      "id": "g25-3-6.3.6-2",
+      "level": 3,
+      "section": "6.3.6",
+      "officialText": "……的话，就……"
+    },
+    {
+      "id": "g25-3-6.3.7-1",
+      "level": 3,
+      "section": "6.3.7",
+      "officialText": "只有……，才……"
+    },
+    {
+      "id": "g25-3-6.3.7-2",
+      "level": 3,
+      "section": "6.3.7",
+      "officialText": "只要……，就……"
+    },
+    {
+      "id": "g25-3-6.3.8-1",
+      "level": 3,
+      "section": "6.3.8",
+      "officialText": "为了……，……"
+    },
+    {
+      "id": "g25-3-6.3.9-1",
+      "level": 3,
+      "section": "6.3.9",
+      "officialText": "……了……（就）……"
+    },
+    {
+      "id": "g25-3-7.1-1",
+      "level": 3,
+      "section": "7.1",
+      "officialText": "概数表达法2：（1）用“大概”表示概数"
+    },
+    {
+      "id": "g25-3-7.1-2",
+      "level": 3,
+      "section": "7.1",
+      "officialText": "（2）相邻数词连用表示概数"
+    }
+  ]
+}

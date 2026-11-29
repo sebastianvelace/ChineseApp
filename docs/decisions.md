@@ -2,6 +2,13 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Phase 1 (multilevel content)
+
+- **Identity.** Lexicon IDs use the simplified spelling and numbered dictionary pinyin at creation. IDs are stable even if spelling or pronunciation is corrected later. Existing word and support IDs are aliases. Lesson, unit, reading, dialogue, sentence, and XP event IDs are kept because published URLs and saved progress use them.
+- **Progress.** v3 resolves seen and review item IDs and FSRS keys at import, local load and cloud merge. If two aliases identify the same card, the most recently reviewed schedule wins. The v2 fixture comes from the original serializer at `9336b0e` with controlled data. The Supabase column still accepts existing v2 rows. Old clients need to reload before using v3 data. The service worker cache version forces cached course assets to refresh.
+- **Catalog.** The lexicon stores words and support items together. A word's first teaching lesson per track is derived from the curriculum. Track metadata orders level files. Existing grammar hubs keep their public IDs and remain navigable. The syllabus point registry has one row per printed bullet, with IDs made from the section number and one-based bullet position. Teaching coverage requires evidence at the individual point.
+- **Reference sources.** The CLEC November 2025 syllabus governs the new levels. The legacy HSK 2.0 and GF0025-2021 snapshots are separate reference tags. Each transcription keeps its upstream license notice.
+
 ## Phase 0 (bugs)
 
 - **Retries (B2).** A missed graded question comes back 3 turns later (`RETRY_GAP`), until it is right once. After 3 retries it stops coming back (`MAX_RETRIES`), so a stroke the learner keeps giving up on cannot loop forever. The retry repeats the same exercise; switching format (meaning → pinyin) needs new options and waits for Phase 6.

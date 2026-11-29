@@ -2,7 +2,6 @@
 
 import type { Session } from "@supabase/supabase-js";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
-import { normalizeProgress } from "./progress-schema";
 import { PROGRESS_SCHEMA_VERSION, type ProgressState } from "./progress-rules";
 import { useProgress } from "./progress";
 import { accountsEnabled, supabase } from "./supabase";
@@ -83,7 +82,7 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
     let next = latest.current;
     if (data?.data) {
       try {
-        next = mergeProgress(latest.current, normalizeProgress(data.data));
+        next = mergeProgress(latest.current, data.data);
         replaceState(next);
       } catch {
         // A newer app version wrote the cloud copy: keep this device's data and don't overwrite it.

@@ -1,3 +1,4 @@
+import { migrateContentIds } from "./progress-identity";
 import { defaultReaderPrefs, emptyProgress, PROGRESS_SCHEMA_VERSION, READER_SIZES, READER_SPEEDS, type ProgressState } from "./progress-rules";
 import { normalizePinyinMode } from "./pinyin-fade";
 import { normalizePracticeSettings } from "./practice-settings";
@@ -89,7 +90,7 @@ export function normalizeProgress(value: unknown): ProgressState {
   const reviews = Array.isArray(value.reviews)
     ? value.reviews.filter(isRecord).flatMap((row) => typeof row.id === "string" && typeof row.itemId === "string" && typeof row.cardType === "string" && typeof row.rating === "number" && typeof row.at === "string" && ["lesson", "review", "practice"].includes(row.source as string) ? [{ id: row.id, itemId: row.itemId, cardType: row.cardType as CardType, rating: row.rating, at: row.at, source: row.source as "lesson" | "review" | "practice" }] : [])
     : [];
-  return {
+  return migrateContentIds({
     ...base,
     schemaVersion: PROGRESS_SCHEMA_VERSION,
     onboarded: value.onboarded === true,
@@ -118,7 +119,7 @@ export function normalizeProgress(value: unknown): ProgressState {
       activeDays: Array.isArray(streak.activeDays) ? streak.activeDays.filter((day): day is string => typeof day === "string") : [],
     },
     streakBurst: typeof value.streakBurst === "number" && Number.isFinite(value.streakBurst) ? value.streakBurst : null,
-  };
+  });
 }
 
 export function serializeProgress(value: ProgressState, exportedAt = new Date().toISOString()): string {

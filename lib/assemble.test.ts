@@ -29,7 +29,7 @@ test("lesson 1 is stable, teaches four words, and stays inside that set", () => 
   }
   const stroke = first.find((item) => item.type === "stroke");
   assert.ok(stroke && stroke.type === "stroke");
-  assert.equal(stroke.itemId, "hsk1-w072");
+  assert.equal(stroke.itemId, "w-你-ni3");
   assert.equal(stroke.char, "你");
   const radicals = first.filter((item) => item.type === "radical");
   assert.equal(radicals.length, 2);
@@ -67,24 +67,24 @@ test("lesson 1 is stable, teaches four words, and stays inside that set", () => 
 });
 
 test("an everyday lesson skips a word already seen on HSK", () => {
-  const items = assembleLesson("ev-u01-l1", ["hsk1-w072"], "1.0.0");
-  assert.equal(items.some((item) => item.type === "teach" && item.itemId === "hsk1-w072"), false);
-  assert.equal(items.some((item) => item.type === "meaning" && item.itemId === "hsk1-w072"), true);
-  assert.equal(items.find((item) => item.type === "teach")?.itemId, "hsk1-w035");
+  const items = assembleLesson("ev-u01-l1", ["w-你-ni3"], "1.0.0");
+  assert.equal(items.some((item) => item.type === "teach" && item.itemId === "w-你-ni3"), false);
+  assert.equal(items.some((item) => item.type === "meaning" && item.itemId === "w-你-ni3"), true);
+  assert.equal(items.find((item) => item.type === "teach")?.itemId, "w-好-hao3");
 });
 
 test("a support word uses a sentence from its own lesson", () => {
   const items = assembleLesson("ev-u06-l3", [], "1.0.0");
-  const card = items.find((item) => item.type === "teach" && item.itemId === "sup-ba");
+  const card = items.find((item) => item.type === "teach" && item.itemId === "w-吧-ba5");
   assert.ok(card && card.type === "teach");
   assert.equal(card.exampleId?.startsWith("ev-u06-l3"), true);
   const sentence = getSentence(card.exampleId ?? "");
-  assert.equal(sentence?.tokens.some((token) => token.supportId === "sup-ba"), true);
+  assert.equal(sentence?.tokens.some((token) => token.supportId === "w-吧-ba5"), true);
   assert.equal(items.find((item) => item.type === "teach")?.showGrammar, true);
 });
 
 test("a lone word still gets four tone choices", () => {
-  const options = pinyinChoices("hsk1-w072", ["hsk1-w072"], [], "practice");
+  const options = pinyinChoices("w-你-ni3", ["w-你-ni3"], [], "practice");
   assert.deepEqual([...options].sort(), ["nì", "ní", "nī", "nǐ"]);
 });
 
@@ -156,16 +156,16 @@ test("radical quizzes prefer a one-character word", () => {
 });
 
 test("a support word's example is from its own lesson", () => {
-  const item = getLearnable("sup-ba");
+  const item = getLearnable("w-吧-ba5");
   assert.ok(item);
   assert.equal(exampleSentence(item)?.id.startsWith("ev-u06-l3"), true);
-  assert.equal(exampleSentence(getLearnable("hsk1-w072")!)?.hanzi, "你好！");
+  assert.equal(exampleSentence(getLearnable("w-你-ni3")!)?.hanzi, "你好！");
 });
 
 test("gloss-only support does not get practice cards", () => {
-  assert.equal(keepsCards("hsk1-w072"), true);
-  assert.equal(keepsCards("sup-ba"), true);
-  assert.equal(keepsCards("sup-men5"), false);
+  assert.equal(keepsCards("w-你-ni3"), true);
+  assert.equal(keepsCards("w-吧-ba5"), true);
+  assert.equal(keepsCards("w-们-men5"), false);
 });
 
 test("sentence building uses 4 to 6 tiles when the lesson has such a sentence, plus distractors", () => {
