@@ -34,6 +34,7 @@ Live: https://hanlu-alpha.vercel.app
 - Pinyin that hides on words you have mastered (Always / Auto / Never).
 - Light and dark mode, reduced motion and transparency, AA contrast, keyboard and screen reader support.
 - Works offline after the first visit (production build).
+- Optional account (Google or an email link) that syncs progress across devices; local and cloud progress are merged so nothing is lost.
 
 Audio uses the browser's Chinese voice. If the browser has none, the app says so instead of failing silently.
 
@@ -52,6 +53,17 @@ Offline mode needs a production server:
 npm run build
 npm start
 ```
+
+## Optional accounts (Supabase)
+
+Guests need nothing. To enable sign-in and sync, set these public values (they are safe in the browser; row level security protects the data):
+
+```bash
+NEXT_PUBLIC_SUPABASE_URL=https://<project>.supabase.co
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
+```
+
+The table and its policies are in `supabase/migrations/`. Google sign-in is configured in the Supabase dashboard (Authentication → Providers) with an OAuth client whose redirect URI is `https://<project>.supabase.co/auth/v1/callback`; add the site URL and `/**` redirect URLs under Authentication → URL Configuration.
 
 ## Checks
 
