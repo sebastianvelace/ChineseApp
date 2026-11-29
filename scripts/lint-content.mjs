@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { copyProblemsInJson } from "./validate/copy.mjs";
 import { knownWordViolations } from "./validate/known-words.mjs";
 
 const dir = process.argv[2] ?? join(process.cwd(), "content");
@@ -145,6 +146,11 @@ if (wordsFile && curriculum && sentencesFile && radicalsFile && indexFile) {
   for (const sentence of sentences) claim(sentence.id, "sentences");
   for (const dialogue of dialogues) for (const line of dialogue.lines ?? []) claim(line.id, "sentences");
   for (const radical of radicals) claim(radical.id, "radicals");
+
+  // Copy: neutral Spanish with tú, ¿¡ openers, no doubled spaces or punctuation.
+  for (const [name, file] of Object.entries({ "curriculum.json": curriculum, "hsk1-sentences.json": sentencesFile, "hsk1-words.json": wordsFile, "readings.json": readingsFile })) {
+    for (const problem of copyProblemsInJson(file, name)) errors.push(problem);
+  }
 
   // i+1: sentences in lessons, reviews, unit tests and readings use only words taught by then in their track.
   if (readingsFile && namesFile) {
