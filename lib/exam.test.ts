@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { allTracks, courseUnits, isName, learnableByHanzi } from "./content";
-import { advanceExam, buildUnitExam, examItems, expireExam, HSK1_SECTIONS, mockExams, scoreExam, startExam } from "./exam";
+import { allTracks, courseUnits, getUnit, isName, learnableByHanzi } from "./content";
+import { advanceExam, answersToPass, buildUnitExam, examItems, expireExam, HSK1_SECTIONS, mockExams, reviewExam, scoreExam, startExam } from "./exam";
 import { emptyProgress, passNode } from "./progress-rules";
 
 test("the two mocks each contain eight original sections of five questions", () => {
@@ -89,4 +89,39 @@ test("finishing a mock awards XP and records a pass only at 60 percent or above"
   state = passNode(state, id, "mock", { ratio: .6, correct: 24, itemIds: [] }, now);
   assert.equal(state.passed[id].ratio, .6);
   assert.equal(state.xpEvents[1].amount, 15);
+});
+
+test("unit exam listening choices are text in the learner's language, with the Chinese held back for the review", () => {
+  const exam = buildUnitExam(getUnit("h25-u01")!);
+  const listening = exam.sections.find((section) => section.type === "listen-text")!;
+  assert.ok(listening.items.length > 0);
+  for (const item of listening.items) {
+    assert.equal(item.choices!.length, 3);
+    for (const choice of item.choices!) {
+      assert.ok("label" in choice && "reveal" in choice);
+      if (!("label" in choice)) continue;
+      assert.doesNotMatch(choice.label.es + choice.label.en, /[㐀-鿿]/);
+      assert.doesNotMatch(choice.label.es + choice.label.en, /[āēīōūǎěǐǒǔǖǘǚǜàèìòù]/);
+    }
+    const right = item.choices![item.answer]!;
+    assert.ok("reveal" in right && right.reveal.hanzi === item.transcript!.hanzi);
+    assert.equal(new Set(item.choices!.map((choice) => ("label" in choice ? choice.label.es : ""))).size, 3);
+  }
+});
+
+test("answers to pass counts what is still missing against the pass mark", () => {
+  assert.equal(answersToPass(3, 5), 1);
+  assert.equal(answersToPass(4, 5), 0);
+  assert.equal(answersToPass(0, 5), 4);
+  assert.equal(answersToPass(5, 5), 0);
+});
+
+test("the review lists every question with the pick and whether it was right", () => {
+  const exam = buildUnitExam(getUnit("h25-u01")!);
+  const items = examItems(exam);
+  const answers = Object.fromEntries(items.map((row, index) => [index, index === 0 ? row.item.answer : (row.item.answer + 1) % row.choices.length]));
+  const rows = reviewExam(exam, { answers, mode: "practice" });
+  assert.equal(rows.length, items.length);
+  assert.equal(rows[0]!.correct, true);
+  assert.ok(rows.slice(1).every((row) => !row.correct));
 });

@@ -6,7 +6,7 @@ import { LoadingRows } from "@/components/LoadingRows";
 import { ExamPlayer } from "@/components/ExamPlayer";
 import { Player } from "@/components/Player";
 import { assembleLesson, assembleUnitTest, lessonTargets, unitTargets } from "@/lib/assemble";
-import { buildUnitExam } from "@/lib/exam";
+import { buildUnitExam, UNIT_EXAM_PASS } from "@/lib/exam";
 import { completionXp } from "@/lib/xp";
 import { findLesson, getLearnable, getUnit, nextCourseUnit } from "@/lib/content";
 import { useT } from "@/lib/i18n";
@@ -47,9 +47,11 @@ export default function UnitTestPage() {
       accent="var(--color-secondary)" />;
   }
   if (unit.levelId.endsWith("-2025")) {
-    return <ExamPlayer key={unit.id} exam={buildUnitExam(unit)} checkpoint
+    const following = nextCourseUnit(unit.id);
+    return <ExamPlayer key={unit.id} exam={buildUnitExam(unit)} checkpoint passMark={UNIT_EXAM_PASS}
+      unlocks={following ? { order: following.order, title: following.title } : null}
       onComplete={(score, mode) => {
-        if (mode !== "reading" && score.ratio >= .8) passUnits([unit], `unit-test:${unit.id}`, [], score.ratio);
+        if (mode !== "reading" && score.ratio >= UNIT_EXAM_PASS) passUnits([unit], `unit-test:${unit.id}`, [], score.ratio);
       }}
       onExit={() => go(`/app/unit/${unit.id}`)} />;
   }

@@ -9,7 +9,26 @@ export const HSK1_SECTIONS = [
   "read-image", "read-reply", "read-gap", "read-question",
 ] as const;
 export type SectionType = typeof HSK1_SECTIONS[number];
-export type Choice = MandarinText | { picture: string; label: Localized };
+/** A listening choice shown as text in the learner's language; the Chinese is revealed only in the review. */
+export type LabelChoice = { label: Localized; reveal: MandarinText };
+export type Choice = MandarinText | { picture: string; label: Localized } | LabelChoice;
+
+/** Share of a unit exam that must be right to pass it. */
+export const UNIT_EXAM_PASS = 0.8;
+
+/** Correct answers still needed to pass, or 0 once passed. */
+export function answersToPass(correct: number, total: number, passMark = UNIT_EXAM_PASS): number {
+  return Math.max(0, Math.ceil(total * passMark) - correct);
+}
+
+/** Every question with the learner's pick and the right answer, for the review after the exam. */
+export function reviewExam(exam: Exam, state: Pick<Attempt, "answers" | "mode">) {
+  return examItems(exam).flatMap(({ type, item, choices }, index) => {
+    if (isListening(type) && state.mode === "reading") return [];
+    const picked = state.answers[index];
+    return [{ index, type, item, choices, picked, correct: picked === item.answer }];
+  });
+}
 export type ExamItem = {
   transcript?: MandarinText;
   prompt?: MandarinText;
@@ -134,11 +153,14 @@ export function buildUnitExam(unit: Unit): Exam {
   const title = unit.title;
   const lines = getDialogue(unit.review.dialogueId)?.lines ?? [];
   const available = unit.lessons.flatMap((lesson) => lesson.sentenceIds.flatMap((id) => getSentence(id) ?? []));
+  // The choices are what the line means, in the learner's language: hanzi and pinyin would let them read the answer.
   const listening: ExamItem[] = lines.slice(0, 2).map((line, index) => {
-    const alternatives = [...new Map(available.filter(({ hanzi }) => hanzi !== line.hanzi)
-      .map((sentence) => [sentence.hanzi, sentence])).values()];
-    const choices = shuffle([line, ...shuffle(alternatives, line.id).slice(0, 2)], `${unit.id}:${index}`);
-    return { transcript: line, choices, answer: choices.indexOf(line) };
+    const alternatives = [...new Map(available.filter(({ hanzi, translation }) => hanzi !== line.hanzi && translation.es !== line.translation.es && translation.en !== line.translation.en)
+      .map((sentence) => [sentence.translation.es, sentence])).values()];
+    const asChoice = (sentence: { hanzi: string; pinyin: string; translation: Localized }): LabelChoice => ({ label: sentence.translation, reveal: { hanzi: sentence.hanzi, pinyin: sentence.pinyin } });
+    const right = asChoice(line);
+    const choices = shuffle([right, ...shuffle(alternatives, line.id).slice(0, 2).map(asChoice)], `${unit.id}:${index}`);
+    return { transcript: line, choices, answer: choices.indexOf(right) };
   });
   const reading: ExamItem[] = unit.lessons.flatMap((lesson) => {
     const point = lesson.grammarPointId ? getGrammarPoint(lesson.grammarPointId) : undefined;
