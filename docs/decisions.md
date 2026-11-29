@@ -2,6 +2,15 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Phase 2.5, section 3 (translations and accepted answers)
+
+- **Review.** All 441 distinct active sentences (lessons, reviews, grammar examples, dialogues) were read in both directions. 29 translations changed: "querer" without 想/要, "usted" under 你, Spain-only forms (sois, vale, vais, vuestra) and clashing duplicates of the same hanzi. Edited sentences are `review: "pending"` and listed in `docs/review-queue.md`.
+- **Hello.** 你好 and 您好 stay separate: the respectful one is labelled "(trato respetuoso)", and the plain "¡Hola!" accepts 您好 too.
+- **Accepted answers.** Generated for 37 sentences: time word and subject in either order (今天我… / 我今天…), 是/有 questions with 吗 or V不V (lesson sentences only, never the grammar examples that teach 吗), and 谢谢你 / 谢谢. 两/二 has no valid swap in these sentences, so none was added. Subject-dropping variants were left out: Chinese needs the subject here.
+- **Tiles.** The bank also holds the tiles an accepted answer needs and the others do not provide (你 for 您好, 不 and a second 是 for 是不是). Those are not distractors, so the "N tiles are extra" line is hidden for such sentences, and Check opens at two tiles because answers can differ in length.
+- **Validator.** `validate:sentences` fails when a distractor is part of an answer, when an accepted answer cannot be built from the bank, when Spanish says "querer" and the Chinese has no 想 or 要, when it addresses someone as usted and has no 您 (unless an accepted answer has it), and when one sentence has two different translations. Accepted answers also go through the known-words check, which removed two that used a word not yet taught.
+- **Copy lint.** Forms of "vosotros" and Spain-only words (vale, coger, ordenador, móvil) are now flagged in content and UI text.
+
 ## Phase 2.5, section 2 (strokes)
 
 - **Show me.** It draws the answer stroke by stroke with the counter following, then lets the learner trace it over the guide. The result is "assisted": it is not requeued and does not count as a miss. In Practice, writing cards treat assisted like a miss for the schedule, since the answer was shown.
