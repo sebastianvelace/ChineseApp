@@ -18,6 +18,7 @@ import {
   type Locale,
   type PassKind,
   type Passed,
+  type Profile,
   type ProgressState,
 } from "./progress-rules";
 import { showPinyinFor, showSentencePinyin, type PinyinMode } from "./pinyin-fade";
@@ -55,7 +56,8 @@ type ProgressApi = {
   cards: SavedCard[];
   activeDays: string[];
   weekDates: string[];
-  completeOnboarding: (locale: Locale, pinyin: boolean) => void;
+  completeOnboarding: (setup: { locale: Locale; track: "hsk" | "everyday"; dailyGoal: 10 | 20 | 50; profile: Profile }) => void;
+  profile: Profile;
   setLocale: (locale: Locale) => void;
   setPinyin: (pinyin: boolean) => void;
   setGoal: (goal: 10 | 20 | 50) => void;
@@ -155,7 +157,8 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       cards: current.cards,
       activeDays,
       weekDates,
-      completeOnboarding: (locale, pinyin) => setData((prev) => ({ ...normalizeProgress(prev), onboarded: true, locale, pinyin, pinyinMode: pinyin ? "auto" : "never" })),
+      completeOnboarding: (setup) => setData((prev) => ({ ...normalizeProgress(prev), onboarded: true, ...setup })),
+      profile: current.profile,
       setLocale: (locale) => setData((prev) => ({ ...normalizeProgress(prev), locale })),
       setPinyin: (pinyin) => setData((prev) => ({ ...normalizeProgress(prev), pinyin, pinyinMode: pinyin ? "auto" : "never" })),
       setGoal: (dailyGoal) => setData((prev) => ({ ...normalizeProgress(prev), dailyGoal })),

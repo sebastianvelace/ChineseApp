@@ -9,6 +9,13 @@ export type ImportProgressResult =
   | { ok: true; data: ProgressState }
   | { ok: false; reason: "invalid" | "future-version" };
 
+function normalizeProfile(value: unknown): ProgressState["profile"] {
+  const row = isRecord(value) ? value : {};
+  const motive = ["travel", "work", "hsk", "culture"].includes(String(row.motive)) ? (row.motive as ProgressState["profile"]["motive"]) : null;
+  const level = ["new", "some", "hsk1"].includes(String(row.level)) ? (row.level as ProgressState["profile"]["level"]) : null;
+  return { motive, level };
+}
+
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null;
 }
@@ -78,6 +85,7 @@ export function normalizeProgress(value: unknown): ProgressState {
     dailyGoal,
     track,
     practice: normalizePracticeSettings(value.practice),
+    profile: normalizeProfile(value.profile),
     seen,
     passed,
     xpEvents,

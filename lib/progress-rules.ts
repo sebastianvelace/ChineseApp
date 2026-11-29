@@ -6,6 +6,10 @@ import { applyLessonRatings, cardKey, freshCard, rateCard, type CardType, type L
 import type { Grade } from "ts-fsrs";
 
 export type Locale = "en" | "es";
+export type Motive = "travel" | "work" | "hsk" | "culture";
+export type StartLevel = "new" | "some" | "hsk1";
+/** Answers from onboarding, used to suggest a path and a starting point. */
+export type Profile = { motive: Motive | null; level: StartLevel | null };
 export const PROGRESS_SCHEMA_VERSION = 2;
 export type XpEvent = { id: string; amount: number; at: string };
 export type Passed = { ratio: number | null; at: string };
@@ -22,6 +26,7 @@ export type ProgressState = {
   dailyGoal: 10 | 20 | 50;
   track: "hsk" | "everyday";
   practice: PracticeSettings;
+  profile: Profile;
   seen: { id: string; at: string; nodeId: string }[];
   passed: Record<string, Passed>;
   xpEvents: XpEvent[];
@@ -62,6 +67,7 @@ export function emptyProgress(): ProgressState {
     dailyGoal: 10,
     track: "hsk",
     practice: defaultPracticeSettings(),
+    profile: { motive: null, level: null },
     seen: [],
     passed: {},
     xpEvents: [],

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import { finishOnboarding } from "./helpers";
 
 async function openStable(page: Page) {
   await page.goto("/");
@@ -16,8 +17,7 @@ test.beforeEach(async ({ page }) => {
 
 test("onboarding reaches the first lesson", async ({ page }) => {
   await openStable(page);
-  await page.getByRole("button", { name: "Start" }).click();
-  await expect(page).toHaveURL(/\/learn$/);
+  await finishOnboarding(page);
   await page.locator('a[href="/unit/hsk1-u01"]').click();
   await page.locator('a[href="/lesson/hsk1-u01-l1"]').click();
   await expect(page.getByText("Lesson 1")).toBeVisible();
@@ -25,9 +25,8 @@ test("onboarding reaches the first lesson", async ({ page }) => {
 
 test("account progress can be exported, imported, and reset", async ({ page }) => {
   await openStable(page);
-  await page.getByRole("button", { name: "Start" }).click();
-  await expect(page).toHaveURL(/\/learn$/);
-  await page.getByRole("link", { name: "Me" }).click();
+  await finishOnboarding(page);
+  await page.getByRole("link", { name: "Me", exact: true }).click();
   await expect(page).toHaveURL(/\/me$/);
   await page.getByRole("button", { name: /Account.*Guest/ }).click();
 
@@ -48,8 +47,7 @@ test("production shell reopens the learning page offline", async ({ page, contex
   test.skip(process.env.E2E_PRODUCTION !== "1", "requires the production service worker");
   await openStable(page);
   await page.waitForFunction(() => Boolean(navigator.serviceWorker?.controller), undefined, { timeout: 10_000 });
-  await page.getByRole("button", { name: "Start" }).click();
-  await expect(page).toHaveURL(/\/learn$/);
+  await finishOnboarding(page);
   await page.waitForFunction(() => {
     const raw = localStorage.getItem("hanlu-progress-v1");
     return Boolean(raw && JSON.parse(raw).onboarded);
