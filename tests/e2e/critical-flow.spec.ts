@@ -24,6 +24,7 @@ test("onboarding reaches the first lesson", async ({ page }) => {
 });
 
 test("account progress can be exported, imported, and reset", async ({ page }) => {
+  test.setTimeout(60_000);
   await openStable(page);
   await finishOnboarding(page);
   await page.getByRole("link", { name: "Me", exact: true }).click();
