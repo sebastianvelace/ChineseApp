@@ -28,7 +28,7 @@ function ink() {
     drawingWidth: 9,
     strokeColor: token("--color-ink", "#1c1917"),
     outlineColor: token("--color-line", "#e7e0d6"),
-    highlightColor: token("--color-gold", "#a0700f"),
+    highlightColor: token("--color-gold", "#8a5f0a"),
     radicalColor: null,
   };
 }

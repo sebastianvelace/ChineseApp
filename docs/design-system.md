@@ -28,7 +28,7 @@ Use the Tailwind names (`bg-surface`, `text-muted`…). Never hardcode hex in co
 | `primary` | `#e25b45` | `#f2826d` | Vermilion: streak, brand mark |
 | `success` | `#1f8a70` | `#4fc4a3` | Correct answers, goal reached |
 | `danger` | `#9f1239` | `#f2879a` | Wrong answers, destructive actions |
-| `gold` | `#a0700f` | `#e2b04f` | XP, review phase |
+| `gold` | `#8a5f0a` | `#e2b04f` | XP, review phase |
 | `clay` | `#9f5b27` | `#e1a374` | Culture notes, warm chips |
 
 All text pairs are checked to WCAG AA (4.5:1) on `paper` and `surface` in both themes. `prefers-contrast: more` turns translucent materials solid with an ink border.
