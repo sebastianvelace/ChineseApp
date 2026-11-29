@@ -36,6 +36,15 @@ async function warmPage(path: string): Promise<void> {
 
 let warmedCatalog = false;
 
+/**
+ * The worker just took control (first visit): warm everything again so the
+ * fetches go through it and get cached, without reloading the page under the learner.
+ */
+export async function rewarmAfterControl(current: string): Promise<void> {
+  warmedCatalog = false;
+  await warmAppShell(current);
+}
+
 /** Cache the learning tabs, units, and the page on screen so they reopen offline. */
 export async function warmAppShell(current: string): Promise<void> {
   const path = current.split("?")[0] || "/";
