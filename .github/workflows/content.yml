@@ -20,27 +20,12 @@ jobs:
       - run: npm run lint:content
       - run: npm run validate:i1
       - run: npm run validate:pinyin
-      - name: Generate coverage report
+      - name: Enforce coverage and generate report
         id: coverage
         run: npm run coverage
         env:
+          COVERAGE_STRICT: ${{ vars.COVERAGE_STRICT || '1' }}
           COVERAGE_LEVEL: ${{ vars.COVERAGE_LEVEL || '1' }}
-      - name: Enforce coverage or report expected gaps
-        env:
-          COVERAGE_STRICT: ${{ vars.COVERAGE_STRICT || '0' }}
-          COVERAGE_LEVEL: ${{ vars.COVERAGE_LEVEL || '1' }}
-        run: |
-          if [ "$COVERAGE_STRICT" = "1" ]; then
-            npm run coverage
-          else
-            coverage_status=0
-            COVERAGE_STRICT=1 npm run coverage || coverage_status=$?
-            case "$coverage_status" in
-              0) echo "::notice::Coverage is complete for the configured levels" ;;
-              2) echo "::notice::Expected coverage gaps during Phase 1" ;;
-              *) exit "$coverage_status" ;;
-            esac
-          fi
       - name: Upload coverage report
         if: ${{ !cancelled() && steps.coverage.outcome == 'success' }}
         uses: actions/upload-artifact@v4
