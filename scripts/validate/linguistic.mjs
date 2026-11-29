@@ -100,7 +100,7 @@ export function linguisticProblems(model) {
     if (word.syllables.map(({ hanzi }) => hanzi).join("") !== word.hanzi) problems.push(`lexicon/words.json ${word.id} syllables do not reproduce ${word.hanzi}`);
   }
   for (const [file, contents] of Object.entries(model.files)) {
-    const spellingsInCourse = file.startsWith("levels/") && file.includes("-2025/")
+    const spellingsInCourse = (file.startsWith("levels/") && file.includes("-2025/")) || file.startsWith("exams/")
       ? lexicon
       : legacySpellings;
     walk(contents, file, (row, path) => {

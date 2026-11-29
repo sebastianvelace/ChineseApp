@@ -36,3 +36,18 @@ test("read a text: toggle pinyin, add a word to review, mark it read", async ({ 
   await page.getByRole("link", { name: /^Practice/ }).click();
   await expect(page.getByText("茶", { exact: true }).first()).toBeVisible();
 });
+
+test("a graded 2025 reading can check an answer drawn from its story", async ({ page }) => {
+  await page.addInitScript(() => {
+    if (sessionStorage.getItem("hanlu-reading-v25")) return;
+    sessionStorage.setItem("hanlu-reading-v25", "1");
+    sessionStorage.setItem("hanlu-e2e-reset", "1");
+    localStorage.setItem("hanlu-progress-v1", JSON.stringify({ schemaVersion: 3, onboarded: true, locale: "en" }));
+  });
+  await page.goto("/app/read/read25-01");
+  await expect(page.getByRole("heading", { name: "A greeting in the hallway" })).toBeVisible();
+  await expect(page.getByText("王兰是老师吗？", { exact: true })).toBeVisible();
+  await page.getByRole("group", { name: "Answer options" }).getByRole("button").first().click();
+  await page.getByRole("button", { name: "Check", exact: true }).click();
+  await expect(page.getByRole("status").filter({ hasText: "Correct" })).toContainText("是");
+});

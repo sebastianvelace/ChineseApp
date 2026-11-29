@@ -49,7 +49,7 @@ export type ProgressState = {
   streakBurst: number | null;
 };
 
-export type PassKind = "lesson" | "review" | "talk";
+export type PassKind = "lesson" | "review" | "talk" | "mock";
 
 export function localDay(date: Date): string {
   const month = String(date.getMonth() + 1).padStart(2, "0");
@@ -183,7 +183,9 @@ export function passNode(
   const already = state.passed[nodeId];
   const amount = completionXp(state.xpEvents, kind, nodeId, dayNow, { correct: info?.correct, ratio: info?.ratio });
   const xpEvents = [...state.xpEvents, completionEvent(state.xpEvents, kind, nodeId, now, amount)];
-  const passed = { ...state.passed, [nodeId]: { ratio: info?.ratio ?? 1, at: already?.at ?? now.toISOString() } };
+  const passed = kind === "mock" && (info?.ratio ?? 0) < 0.6
+    ? state.passed
+    : { ...state.passed, [nodeId]: { ratio: kind === "mock" ? Math.max(already?.ratio ?? 0, info?.ratio ?? 1) : info?.ratio ?? 1, at: already?.at ?? now.toISOString() } };
   const seen = [...state.seen];
   const seenIds = new Set(seen.map((row) => row.id));
   for (const id of info?.itemIds ?? []) {

@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { contentDirectory, indexContent, loadContent } from "./content-model.mjs";
+import { examProblems } from "./validate/exams.mjs";
 import { copyProblemsInJson } from "./validate/copy.mjs";
 import { knownWordViolations } from "./validate/known-words.mjs";
 import { linguisticProblems } from "./validate/linguistic.mjs";
@@ -18,7 +19,7 @@ if (mode === "all") {
   const index = JSON.stringify(idIndex, null, 2) + "\n";
   if (process.argv.includes("--write-index") && problems.length === 0) writeFileSync(indexPath, index);
   else if (readFileSync(indexPath, "utf8") !== index) problems.push("id-index.json is stale. Run npm run content:index.");
-  problems.push(...referenceProblems(model));
+  problems.push(...referenceProblems(model), ...examProblems(model));
   for (const [name, file] of Object.entries(model.files)) problems.push(...copyProblemsInJson(file, name));
 }
 if (mode !== "i1") problems.push(...linguisticProblems(model));

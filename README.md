@@ -11,7 +11,8 @@ Live: https://hanlu-alpha.vercel.app
 - Units shown as cards with their topics and a progress line. Each lesson opens with "what you'll learn" and ends with "what you learned".
 - Exercises: meaning, pinyin, tones (by ear, no tone marks on screen), sentence building with distractor tiles, fill in the blank, matching, radicals, and stroke order with per-stroke feedback.
 - Missed questions come back in a review phase; a failed attempt shows the words you missed and a "review only my mistakes" drill.
-- Onboarding with a one-minute mini-lesson, a placement test, and a short test to skip any unit.
+- Onboarding with a one-minute mini-lesson, a placement test, and checks to skip a unit or a lesson with familiar words.
+- Two original HSK 1 mock exams with 40 questions each, timed or untimed practice, and a reading-only option.
 - Character composition notes (好 = 女 + 子) instead of forced radical hints.
 
 **Practice**

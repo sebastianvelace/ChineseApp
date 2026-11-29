@@ -1913,6 +1913,8 @@
     "hsk": "tracks.json.tracks[0]",
     "hsk1": "levels/hsk1/curriculum.json",
     "hsk1-2025": "levels/hsk1-2025/curriculum.json",
+    "hsk1-mock-01": "exams/hsk1-mocks.json.exams[0]",
+    "hsk1-mock-02": "exams/hsk1-mocks.json.exams[1]",
     "hsk1-u01": "levels/hsk1/curriculum.json.units[0]",
     "hsk1-u01-d01": "levels/hsk1/dialogues.json.dialogues[0]",
     "hsk1-u01-d01-l01": "levels/hsk1/dialogues.json.dialogues[0].lines[0]",

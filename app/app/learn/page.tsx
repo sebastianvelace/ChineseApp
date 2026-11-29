@@ -8,6 +8,7 @@ import { useAccount } from "@/lib/account";
 import { useState, useSyncExternalStore } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
 import { OfflineLesson } from "@/components/OfflineLesson";
+import { mockExams } from "@/lib/exam";
 import { trackById } from "@/lib/content";
 import { dailyCultureFact } from "@/lib/culture";
 import { useT } from "@/lib/i18n";
@@ -80,6 +81,12 @@ export default function LearnPage() {
         </button>
       </div>
       {trackById(track)?.description ? <p className="mt-2 px-1 text-sm text-muted">{trackById(track)?.description?.[locale]}</p> : null}
+      {track === "hsk" ? <section className="mt-4 rounded-2xl bg-surface p-4 shadow-card">
+        <h2 className="font-semibold">{t("exam.mocks")}</h2>
+        <div className="mt-2 flex flex-wrap gap-2">
+          {mockExams().map((exam) => <Link key={exam.id} href={`/app/exam/${exam.id}`} className="btn-ghost inline-flex">{exam.title[locale]}</Link>)}
+        </div>
+      </section> : null}
       {firstTime ? (
         <Link href="/app/placement" onClick={(event) => openOffline(event, "/app/placement")} className="pressable mt-3 flex items-center gap-3 rounded-2xl border-2 border-dashed border-secondary/40 bg-surface px-4 py-3">
           <GraduationCap size={22} className="shrink-0 text-secondary" aria-hidden />
