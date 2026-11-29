@@ -34,3 +34,10 @@ test("a distractor tile in the answer fails the sentence", () => {
   assert.equal(buildMatches(["0", "1", "2"], tokens, ["老师"]), true);
   assert.equal(buildMatches(["0", "1", "3"], tokens, ["老师"]), false);
 });
+
+test("building accepts another correct word order listed for the sentence", () => {
+  const tokens = [{ text: "今天" }, { text: "我" }, { text: "很" }, { text: "高兴" }];
+  assert.equal(buildMatches(["1", "0", "2", "3"], tokens, [], ["我今天很高兴。"]), true);
+  assert.equal(buildMatches(["1", "0", "2", "3"], tokens), false);
+  assert.equal(buildMatches(["2", "0", "1", "3"], tokens, [], ["我今天很高兴。"]), false);
+});

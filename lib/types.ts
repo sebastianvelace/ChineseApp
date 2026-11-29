@@ -17,6 +17,8 @@ export type Sentence = {
   translation: Localized;
   tokens: Token[];
   speaker?: string;
+  /** Other correct ways to write the sentence. A build distractor may never appear in one. */
+  acceptedAnswers?: string[];
 };
 
 export type Sense = {

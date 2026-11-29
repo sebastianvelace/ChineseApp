@@ -1,5 +1,5 @@
-import { allRadicals, allUnits, contentTokens, findLesson, firstTone, getDialogue, getLearnable, getSentence, radicalFor, radicalIsMeaningful } from "./content";
-import { firstNumberedTone, markPinyin, withFirstTone } from "./pinyin";
+import { allRadicals, allUnits, contentTokens, findLesson, firstTone, getDialogue, getLearnable, getSentence, isName, learnableByHanzi, radicalFor, radicalIsMeaningful } from "./content";
+import { firstNumberedTone, markPinyin, toneless, withFirstTone } from "./pinyin";
 import { pickStroke } from "./stroke-pack";
 import { shuffle } from "./shuffle";
 import type { ExerciseItem, Lesson, Review, Unit } from "./types";
@@ -59,10 +59,20 @@ function pinyinItem(itemId: string, lessonTargets: string[], pool: string[], see
   return { type: "pinyin", itemId, options: pinyinChoices(itemId, lessonTargets, pool, seed) };
 }
 
-function exampleIdFor(itemId: string, sentenceIds: string[]): string | undefined {
+/** Every word in the sentence is in `known` (names and punctuation don't count). */
+function usesOnly(sentenceId: string, known: ReadonlySet<string>): boolean {
+  const sentence = getSentence(sentenceId);
+  return !!sentence && contentTokens(sentence).every((token) => {
+    const id = token.wordId ?? token.supportId;
+    return !id || known.has(id) || isName(token.text);
+  });
+}
+
+/** The word's own example if the learner can read it here, else a lesson sentence with the word. */
+function exampleIdFor(itemId: string, sentenceIds: string[], known: ReadonlySet<string> = new Set()): string | undefined {
   const item = getLearnable(itemId);
   if (!item) return undefined;
-  if (item.teachSentenceId && getSentence(item.teachSentenceId)) return item.teachSentenceId;
+  if (item.teachSentenceId && getSentence(item.teachSentenceId) && usesOnly(item.teachSentenceId, known)) return item.teachSentenceId;
   for (const id of sentenceIds) {
     const sentence = getSentence(id);
     if (sentence && contentTokens(sentence).some((token) => token.wordId === itemId || token.supportId === itemId)) return id;
@@ -78,24 +88,36 @@ function setBuildSentence(sentenceIds: string[]) {
   return getSentence(sentenceIds[0] ?? "");
 }
 
-/** Every lesson target in course order. */
-function courseWordIds(): string[] {
-  return allUnits().flatMap((unit) => unit.lessons.flatMap((lesson) => lesson.targetWordIds));
-}
-
 export const BUILD_MIN_TILES = 4;
 export const BUILD_MAX_TILES = 6;
 
-/** Two or three distractor tiles from known words that are not in the sentence, so the order is not obvious. */
-export function buildDistractors(sentenceTexts: string[], pool: string[], seed: string): string[] {
+/** How easily a known word is mistaken for one in the sentence: shared character, then same syllables. */
+function confusability(text: string, sentenceTexts: readonly string[]): number {
+  const chars = new Set(sentenceTexts.join(""));
+  if ([...text].some((char) => chars.has(char))) return 2;
+  const syllables = new Set(sentenceTexts.map((part) => toneless(pinyinOf(part))));
+  return syllables.has(toneless(pinyinOf(text))) ? 1 : 0;
+}
+
+function pinyinOf(hanzi: string): string {
+  return learnableByHanzi(hanzi)?.pinyinNumbered ?? "";
+}
+
+/**
+ * Two or three distractor tiles, only from words the learner already knows, so the order is
+ * not obvious. Look-alikes come first. A tile that appears in an accepted answer is never a
+ * distractor: the learner could use it and still be right. Early lessons may get fewer tiles.
+ */
+export function buildDistractors(sentenceTexts: string[], pool: string[], seed: string, accepted: readonly string[] = []): string[] {
   const count = sentenceTexts.length < BUILD_MIN_TILES ? 3 : 2;
   const taken = new Set(sentenceTexts);
-  const usable = (ids: string[]) => [...new Set(ids.map((id) => getLearnable(id)?.hanzi ?? "").filter((text) => text && !taken.has(text)))];
-  const known = shuffle(usable(pool), `${seed}:extra`);
-  if (known.length >= count) return known.slice(0, count);
-  // Early lessons know too few words: top up with the next words of the course.
-  const upcoming = usable(courseWordIds()).filter((text) => !known.includes(text));
-  return [...known, ...shuffle(upcoming.slice(0, 12), `${seed}:upcoming`)].slice(0, count);
+  const valid = (text: string) => !!text && !taken.has(text) && !accepted.some((answer) => answer.includes(text));
+  const known = shuffle([...new Set(pool.map((id) => getLearnable(id)?.hanzi ?? ""))].filter(valid), `${seed}:extra`);
+  return known
+    .map((text, order) => ({ text, order, score: confusability(text, sentenceTexts) }))
+    .sort((a, b) => b.score - a.score || a.order - b.order)
+    .slice(0, count)
+    .map((row) => row.text);
 }
 
 function buildItem(sentenceId: string, seed: string, pool: string[] = []): ExerciseItem | null {
@@ -103,7 +125,7 @@ function buildItem(sentenceId: string, seed: string, pool: string[] = []): Exerc
   if (!sentence) return null;
   const texts = contentTokens(sentence).map((token) => token.text);
   if (texts.length === 0) return null;
-  const extras = buildDistractors(texts, pool, seed);
+  const extras = buildDistractors(texts, pool, seed, sentence.acceptedAnswers ?? []);
   const indexes = [...texts, ...extras].map((_, i) => i);
   return { type: "build", sentenceId, order: shuffle(indexes, seed), extras };
 }
@@ -163,7 +185,7 @@ export function assembleLesson(lessonId: string, seenWordIds: readonly string[] 
   if (lesson.presentation === "set") {
     const exampleIds: Record<string, string> = {};
     for (const id of targets) {
-      const exampleId = exampleIdFor(id, lesson.sentenceIds);
+      const exampleId = exampleIdFor(id, lesson.sentenceIds, new Set(pool));
       if (exampleId) exampleIds[id] = exampleId;
     }
     items.push({ type: "teach-set", itemIds: targets, showGrammar: true, exampleIds });
@@ -184,7 +206,7 @@ export function assembleLesson(lessonId: string, seenWordIds: readonly string[] 
   let grammarShown = false;
   for (const id of targets) {
     if (!seen.has(id)) {
-      items.push({ type: "teach", itemId: id, showGrammar: !grammarShown, exampleId: exampleIdFor(id, lesson.sentenceIds) });
+      items.push({ type: "teach", itemId: id, showGrammar: !grammarShown, exampleId: exampleIdFor(id, lesson.sentenceIds, new Set(pool)) });
       grammarShown = true;
     }
   }

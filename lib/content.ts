@@ -1,6 +1,7 @@
 import characterNotesJson from "@/content/character-notes.json";
 import charactersJson from "@/content/characters.json";
 import curriculumJson from "@/content/curriculum.json";
+import namesJson from "@/content/names.json";
 import radicalsJson from "@/content/radicals.json";
 import sentencesJson from "@/content/hsk1-sentences.json";
 import wordsJson from "@/content/hsk1-words.json";
@@ -88,6 +89,21 @@ export function getLearnable(id: string): Learnable | undefined {
     senses: [],
     teachSentenceId: null,
   };
+}
+
+const learnableIdByHanzi = new Map<string, string>([...support.map((s) => [s.hanzi, s.id] as const), ...words.map((w) => [w.hanzi, w.id] as const)]);
+
+/** The word (or support item) written this way, if the course has one. */
+export function learnableByHanzi(hanzi: string): Learnable | undefined {
+  const id = learnableIdByHanzi.get(hanzi);
+  return id ? getLearnable(id) : undefined;
+}
+
+const names = new Set((namesJson as { names: string[] }).names);
+
+/** Proper names (李明, 王兰…): glossed where they appear, never vocabulary to learn first. */
+export function isName(hanzi: string): boolean {
+  return names.has(hanzi);
 }
 
 export function allLearnableIds(): string[] {

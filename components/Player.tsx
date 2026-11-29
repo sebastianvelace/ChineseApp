@@ -239,7 +239,7 @@ export function Player({
     if (item.type === "build") {
       const sentence = getSentence(item.sentenceId);
       const tokens = sentence ? contentTokens(sentence) : [];
-      const ok = buildMatches(placed, tokens, item.extras);
+      const ok = buildMatches(placed, tokens, item.extras, sentence?.acceptedAnswers ?? []);
       finish(ok, sentence?.hanzi ?? "", sentence?.translation[locale] ?? "", sentenceWordIds(tokens).filter(keepsCards));
       return;
     }
