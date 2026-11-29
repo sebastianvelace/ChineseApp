@@ -24,6 +24,7 @@ export default function LearnPage() {
   if (blocked) return <OfflineLesson onBack={() => setBlocked(false)} />;
   const units = trackById(track)?.levels[0]?.units ?? [];
   const next = resumeTarget(units, passed);
+  const firstTime = Object.keys(passed).length === 0;
   const due = practiceQueue(cards, seenItems, new Date(), queueOptions(practice));
   const cultureFact = dailyCultureFact();
   const nextLabel = next ? next.kind === "lesson" ? t("unit.lesson", { order: next.order ?? 1 }) : next.kind === "talk" ? t("unit.talk") : t("unit.review") : "";
@@ -68,8 +69,8 @@ export default function LearnPage() {
         </button>
       </div>
       <section className="animate-enter mt-4 rounded-3xl bg-ink p-5 text-white shadow-[0_12px_32px_rgb(28_25_23/14%)]" aria-labelledby="today-title">
-        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A9BBF5]">{t("today.kicker")}</p>
-        <h2 id="today-title" className="mt-2 text-2xl font-bold">{t("today.title")}</h2>
+        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A9BBF5]">{t(firstTime ? "today.startKicker" : "today.kicker")}</p>
+        <h2 id="today-title" className="mt-2 text-2xl font-bold">{t(firstTime ? "today.startTitle" : "today.title")}</h2>
         <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-line">
           <span>{t("today.goal", { done: xpToday, goal: dailyGoal })}</span>
           <span>{t("today.words", { count: seen.size })}</span>
@@ -93,7 +94,7 @@ export default function LearnPage() {
               openOffline(event, next.href);
             }}
           >
-            <span className="text-sm font-semibold text-secondary-soft">{t("today.keepGoing")}</span>
+            <span className="text-sm font-semibold text-secondary-soft">{t(firstTime ? "today.start" : "today.keepGoing")}</span>
             <span className="mt-1 block text-lg font-bold">{nextLabel}</span>
             {next.hanzi ? <span className="mt-1 block font-[family-name:var(--font-hanzi)] text-[22px] font-medium">{next.hanzi}</span> : null}
           </Link>

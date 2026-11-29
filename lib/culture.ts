@@ -23,7 +23,7 @@ export const CULTURE_FACTS: CultureFact[] = [
     title: { en: "A greeting you can see", es: "Un saludo que se puede leer" },
     body: {
       en: "你好 combines 你 (you) and 好 (good). Many useful Chinese phrases become easier when you notice the meaning of each character.",
-      es: "你好 combina 你 (tú) y 好 (bueno). Muchas frases útiles se entienden mejor cuando observás el sentido de cada carácter.",
+      es: "你好 combina 你 (tú) y 好 (bueno). Muchas frases útiles se entienden mejor cuando observas el sentido de cada carácter.",
     },
   },
   {
