@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { answerCard, daysThatCount, emptyProgress, localDay, passNode, type ProgressState } from "./progress-rules";
+import { answerCard, daysThatCount, emptyProgress, localDay, passNode, passUnits, type ProgressState } from "./progress-rules";
 import { freshCard } from "./srs";
 import { Rating } from "ts-fsrs";
 
@@ -177,4 +177,15 @@ test("answering an unsaved write card stores it", () => {
   assert.equal(state.cards.length, 1);
   assert.equal(state.cards[0]?.cardType, "write");
   assert.equal(state.cards[0]?.reps, 1);
+});
+
+test("passing a unit test marks every lesson, note and review, adds cards, and gives one small XP event", () => {
+  const unit = { lessons: [{ id: "u-l1", targetWordIds: ["hsk1-w072"], supportTargetIds: [] }, { id: "u-l2", targetWordIds: ["hsk1-w035"], supportTargetIds: [] }], teacherTalk: { id: "u-tt" }, review: { id: "u-rv" } };
+  const now = new Date(2026, 9, 9, 12);
+  const state = passUnits(emptyProgress(), [unit], "u", [{ itemId: "hsk1-w072", rating: 3 }], now);
+  for (const id of ["u-l1", "u-l2", "u-tt", "u-rv"]) assert.ok(state.passed[id], id);
+  assert.deepEqual(state.seen.map((row) => row.id), ["hsk1-w072", "hsk1-w035"]);
+  assert.ok(state.cards.some((card) => card.itemId === "hsk1-w035"));
+  assert.equal(state.xpEvents.reduce((sum, event) => sum + event.amount, 0), 15);
+  assert.equal(state.streak.current, 1);
 });

@@ -287,3 +287,22 @@ export function lessonTargets(lesson: Lesson): string[] {
 export function unitTargets(unit: Unit): string[] {
   return [...new Set(unit.lessons.flatMap((l) => lessonTargets(l)))];
 }
+
+/**
+ * "Test out" of a unit: meaning for up to 8 words, pinyin for 3, and one
+ * sentence to build. No teaching cards. Passing (80%) marks the unit as known.
+ */
+export function assembleUnitTest(unit: Unit): ExerciseItem[] {
+  const last = unit.lessons[unit.lessons.length - 1];
+  const pool = last ? introducedIds(last.id) : [];
+  const targets = unitTargets(unit).filter((id) => getLearnable(id));
+  const picked = shuffle(targets, `${unit.id}:test`).slice(0, 8);
+  const items: ExerciseItem[] = picked.map((id) => meaningItem(id, shuffle(pool.filter((other) => other !== id), `${unit.id}:test:${id}`), `${unit.id}:test:meaning:${id}`));
+  for (const id of picked.slice(0, 3)) items.push(pinyinItem(id, targets, pool, `${unit.id}:test:pinyin:${id}`));
+  const sentence = pickBuildSentence(unit.review.sentenceIds, targets, new Set());
+  if (sentence) {
+    const built = buildItem(sentence.id, `${unit.id}:test:build`, pool);
+    if (built) items.push(built);
+  }
+  return shuffle(items, `${unit.id}:test:order`);
+}

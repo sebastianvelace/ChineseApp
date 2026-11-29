@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { assembleLesson, pinyinChoices } from "./assemble";
+import { assembleLesson, assembleUnitTest, pinyinChoices } from "./assemble";
 import { allUnits, exampleSentence, findLesson, getLearnable, getSentence, keepsCards } from "./content";
 
 function hanzi(id: string): string {
@@ -186,4 +186,13 @@ test("sentence building uses 4 to 6 tiles when the lesson has such a sentence, p
       assert.equal(build.order.length, texts.length + build.extras.length);
     }
   }
+});
+
+test("a unit test checks the unit's words without teaching cards", () => {
+  const unit = allUnits()[1]!;
+  const items = assembleUnitTest(unit);
+  assert.ok(items.length >= 8 && items.length <= 12, String(items.length));
+  assert.equal(items.some((item) => item.type === "teach" || item.type === "teach-set"), false);
+  const targets = new Set(unit.lessons.flatMap((lesson) => [...lesson.targetWordIds, ...lesson.supportTargetIds]));
+  for (const item of items) if (item.type === "meaning") assert.ok(targets.has(item.itemId));
 });

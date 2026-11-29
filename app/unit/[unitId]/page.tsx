@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ChevronLeft, ChevronRight, Lock } from "lucide-react";
+import { Check, ChevronLeft, ChevronRight, GraduationCap, Lock } from "lucide-react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useState } from "react";
@@ -11,7 +11,7 @@ import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { canOpenOffline } from "@/lib/saved-here";
 import { openOffline } from "@/lib/warm-shell";
-import { extraStatus, lessonStatus } from "@/lib/unlock";
+import { extraStatus, lessonStatus, unitState } from "@/lib/unlock";
 
 /** Units share the secondary blue; the tint keeps the page light enough to read. */
 const UNIT_TINT = "color-mix(in srgb, var(--color-secondary) 12%, transparent)";
@@ -39,6 +39,20 @@ export default function UnitPage() {
         <ChevronLeft size={22} aria-hidden />
       </Link>
       <h1 className="mt-2 text-3xl font-bold">{unit.title[locale]}</h1>
+      {unitState(unit, passed) !== "done" ? (
+        <Link
+          href={`/test/${unit.id}`}
+          onClick={(event) => openOffline(event, `/test/${unit.id}`)}
+          className="pressable mt-4 flex items-center gap-3 rounded-2xl border-2 border-dashed border-secondary/40 bg-surface px-4 py-3"
+        >
+          <GraduationCap size={22} className="shrink-0 text-secondary" aria-hidden />
+          <span className="flex-1">
+            <span className="block font-semibold text-secondary-strong">{t("test.cta")}</span>
+            <span className="block text-sm text-muted">{t("test.ctaBody")}</span>
+          </span>
+          <ChevronRight size={20} className="text-muted" aria-hidden />
+        </Link>
+      ) : null}
       <ul className="mt-6 flex flex-col gap-3">
         {unit.lessons.map((lesson) => {
           const status = lessonStatus(unit, lesson, passed);

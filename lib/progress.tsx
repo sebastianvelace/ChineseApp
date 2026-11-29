@@ -11,6 +11,7 @@ import {
   emptyProgress,
   localDay,
   passNode as recordPass,
+  passUnits as recordUnits,
   setPracticeSettings,
   daysThatCount,
   xpOnDay,
@@ -22,6 +23,7 @@ import {
 import { showPinyinFor, showSentencePinyin, type PinyinMode } from "./pinyin-fade";
 import { type PracticeSettings } from "./practice-settings";
 import { type LessonRating, type SavedCard } from "./srs";
+import type { Unit } from "./types";
 import { type Grade } from "ts-fsrs";
 
 export type { Locale };
@@ -61,6 +63,8 @@ type ProgressApi = {
   saveError: boolean;
   dismissFreezeNotice: () => void;
   passNode: (nodeId: string, kind: PassKind, info?: { ratio: number; correct: number; itemIds: string[]; ratings?: LessonRating[] }) => void;
+  /** Mark units as known after a unit test or the placement test. */
+  passUnits: (units: Unit[], testId: string, ratings: LessonRating[]) => void;
   answerCard: (card: SavedCard, rating: Grade, review: { id: string; sessionId: string }) => void;
   exportProgress: () => string;
   importProgress: (raw: string) => ImportProgressResult;
@@ -158,6 +162,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       setTrack: (track) => setData((prev) => ({ ...normalizeProgress(prev), track })),
       dismissFreezeNotice: () => setData((prev) => dismissFreezeNotice(normalizeProgress(prev))),
       passNode: (nodeId, kind, info) => setData((prev) => recordPass(normalizeProgress(prev), nodeId, kind, info, new Date())),
+      passUnits: (units, testId, ratings) => setData((prev) => recordUnits(normalizeProgress(prev), units, testId, ratings, new Date())),
       answerCard: (card, rating, review) => setData((prev) => recordAnswer(normalizeProgress(prev), card, rating, review, new Date())),
       exportProgress: () => serializeProgress(current),
       importProgress: (raw) => {

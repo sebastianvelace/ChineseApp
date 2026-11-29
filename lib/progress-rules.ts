@@ -195,6 +195,56 @@ export function passNode(
   return { ...state, xpEvents, passed, seen, cards, reviews, streak, streakBurst };
 }
 
+/**
+ * Mark whole units as known after a unit test or the placement test.
+ * Lessons, the culture note and the review count as passed; the words enter
+ * Practice with the answers from the test. One small XP event, not lesson XP,
+ * so skipping does not inflate levels.
+ */
+export function passUnits(
+  state: ProgressState,
+  units: readonly { lessons: readonly { id: string; targetWordIds: string[]; supportTargetIds: string[] }[]; teacherTalk: { id: string }; review: { id: string } }[],
+  testId: string,
+  ratings: LessonRating[],
+  now: Date,
+): ProgressState {
+  if (units.length === 0) return state;
+  const dayNow = localDay(now);
+  const at = now.toISOString();
+  const passed = { ...state.passed };
+  const seen = [...state.seen];
+  const seenIds = new Set(seen.map((row) => row.id));
+  let cards = state.cards;
+  for (const unit of units) {
+    for (const lesson of unit.lessons) {
+      if (!passed[lesson.id]) passed[lesson.id] = { ratio: null, at };
+      const ids = [...lesson.targetWordIds, ...lesson.supportTargetIds];
+      for (const id of ids) {
+        if (!seenIds.has(id)) {
+          seen.push({ id, at, nodeId: lesson.id });
+          seenIds.add(id);
+        }
+      }
+      cards = ensureCards(cards, ids.filter((id) => keepsCards(id)), dayNow, now);
+    }
+    for (const id of [unit.teacherTalk.id, unit.review.id]) {
+      if (!passed[id]) passed[id] = { ratio: null, at };
+    }
+  }
+  const rated = new Set(cards.map((card) => card.itemId));
+  const usable = ratings.filter((row) => rated.has(row.itemId));
+  let reviews = state.reviews;
+  if (usable.length) {
+    cards = applyLessonRatings(cards, usable, state.practice.retention);
+    reviews = [...reviews, ...lessonReviewRows(testId, usable, at, reviews, "review")];
+  }
+  cards = deferExtraNewCards(cards, seen, dayNow, state.practice.newPerDay);
+  const eventId = `test:${testId}`;
+  const xpEvents = state.xpEvents.some((event) => event.id === eventId) ? state.xpEvents : [...state.xpEvents, { id: eventId, amount: 15, at }];
+  const streak = bumpStreak(state.streak, dayNow);
+  return { ...state, passed, seen, cards, reviews, xpEvents, streak };
+}
+
 export function answerCard(
   state: ProgressState,
   card: SavedCard,

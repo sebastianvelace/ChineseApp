@@ -34,6 +34,7 @@ export function Player({
   nextLabel,
   learned,
   minutes,
+  variant = "lesson",
   xpFor,
   accent,
 }: {
@@ -47,6 +48,8 @@ export function Player({
   /** Item ids this lesson teaches: shown before starting and on the pass screen. */
   learned?: string[];
   minutes?: number;
+  /** "test" reframes the intro and pass screen for testing out of a unit. */
+  variant?: "lesson" | "test";
   xpFor: (correct: number) => number;
   accent?: string;
 }) {
@@ -124,6 +127,7 @@ export function Player({
         itemIds={learned ?? []}
         grammar={grammar}
         minutes={minutes}
+        variant={variant}
         locale={locale}
         showPinyin={sentencePinyin(learned ?? [])}
         onStart={() => setPhase("play")}
@@ -140,7 +144,7 @@ export function Player({
         <span className="pop-in flex h-16 w-16 items-center justify-center rounded-full bg-success text-on-accent" aria-hidden>
           <Check size={34} strokeWidth={3} />
         </span>
-        <h1 className="mt-4 text-3xl font-bold">{t("lesson.passTitle")}</h1>
+        <h1 className="mt-4 text-3xl font-bold">{t(variant === "test" ? "test.passTitle" : "lesson.passTitle")}</h1>
         <div className="mt-4 flex flex-wrap gap-2">
           <Chip tone="accent">{t("pass.score", { score: Math.round(ratio * 100) })}</Chip>
           <Chip tone="warm">{t("lesson.xp", { count: xpFor(finalCorrect) })}</Chip>
@@ -152,7 +156,7 @@ export function Player({
         </div>
         {words.length ? (
           <section className="mt-6" aria-labelledby="learned-title">
-            <h2 id="learned-title" className="text-sm font-semibold uppercase tracking-wide text-muted">{t("pass.learned")}</h2>
+            <h2 id="learned-title" className="text-sm font-semibold uppercase tracking-wide text-muted">{t(variant === "test" ? "test.known" : "pass.learned")}</h2>
             <ul className="mt-2 grid gap-2 sm:grid-cols-2">
               {words.map((row) => (
                 <li key={row.id} className="flex items-center justify-between gap-3 rounded-2xl bg-surface px-4 py-3 shadow-card">
@@ -793,6 +797,7 @@ function LessonIntro({
   itemIds,
   grammar,
   minutes,
+  variant,
   locale,
   showPinyin,
   onStart,
@@ -802,6 +807,7 @@ function LessonIntro({
   itemIds: string[];
   grammar?: Lesson["grammar"];
   minutes?: number;
+  variant: "lesson" | "test";
   locale: Locale;
   showPinyin: boolean;
   onStart: () => void;
@@ -815,7 +821,8 @@ function LessonIntro({
         <X size={22} aria-hidden />
       </button>
       <p className="mt-2 text-sm font-semibold uppercase tracking-wide text-muted">{title}</p>
-      <h1 className="mt-1 text-3xl font-bold">{t("intro.title")}</h1>
+      <h1 className="mt-1 text-3xl font-bold">{t(variant === "test" ? "test.introTitle" : "intro.title")}</h1>
+      {variant === "test" ? <p className="mt-2 text-base text-muted">{t("test.introBody")}</p> : null}
       {minutes ? (
         <p className="mt-2 inline-flex items-center gap-1.5 text-muted">
           <Clock size={16} aria-hidden /> {t("intro.minutes", { count: minutes })}

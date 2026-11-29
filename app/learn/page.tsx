@@ -131,7 +131,7 @@ export default function LearnPage() {
           return (
             <li key={unit.id} className="flex w-full flex-col items-center">
               {index > 0 ? <span className="my-1 h-8 w-px bg-line-strong" /> : null}
-              {locked ? <div aria-label={t("unit.locked")}>{node}</div> : <Link href={`/unit/${unit.id}`} onClick={(event) => openOffline(event, `/unit/${unit.id}`)}>{node}</Link>}
+              <Link href={`/unit/${unit.id}`} aria-label={locked ? `${unit.title[locale]} · ${t("unit.locked")}` : undefined} onClick={(event) => openOffline(event, `/unit/${unit.id}`)}>{node}</Link>
               <p className="mt-2 text-center text-sm font-semibold">{unit.title[locale]}</p>
               <p className="text-center text-xs text-muted">
                 {state === "done" ? t("unit.done") : state === "locked" ? t("unit.locked") : t("unit.progress", { done, total: unit.lessons.length })}
