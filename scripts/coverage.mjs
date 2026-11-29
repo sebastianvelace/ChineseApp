@@ -9,6 +9,29 @@ const reference = (path) => readFileSync(new URL(`data/official/${path}`, root),
 const overlap = (rows, known) => rows.filter((value) => known.has(value)).length;
 const label = (count, total) => `${count}/${total} (${(100 * count / total).toFixed(1)}%)`;
 
+function officialGrammar(level) {
+  const rows = JSON.parse(readFileSync(new URL(`data/official/hsk2025/grammar-L${level}.json`, root), "utf8"));
+  const points = new Map();
+  let section;
+  let bullet = 0;
+  let rowIndex = 0;
+  for (const line of reference(`hsk2025/grammar-L${level}.txt`)) {
+    const heading = /^\s*(\d+(?:\.\d+)*)\.?\s/.exec(line);
+    if (heading) {
+      section = heading[1];
+      bullet = 0;
+    }
+    if (!line.trimStart().startsWith("-")) continue;
+    const text = line.trimStart().slice(1).trim();
+    const row = rows[rowIndex++];
+    if (text !== row?.["语法内容"]) throw new Error(`HSK ${level} grammar reference differs at row ${rowIndex}`);
+    const officialText = text || row["细目"] || row["类别名称"] || row["类别"];
+    points.set(`g25-${level}-${section}-${++bullet}`, { section, officialText });
+  }
+  if (rowIndex !== rows.length) throw new Error(`HSK ${level} grammar reference has unnumbered rows`);
+  return points;
+}
+
 function courseIntroductions(model) {
   const occurrences = new Map();
   const course = model.curriculum.tracks.find(({ id }) => id === "hsk");
@@ -59,10 +82,20 @@ export function computeCoverage(model, { practiced, hasStroke }) {
       }
       present.add(index);
     }
-    const taught = new Set(lexicon.filter(({ id }) => {
-      const entries = introductions.get(id);
-      return entries?.length === 1 && entries[0].level === level;
-    }).map((word) => word.tags.hsk2025Index));
+    const canonicalByRow = new Map();
+    for (const word of lexicon) {
+      const entries = introductions.get(word.id);
+      if (!entries?.length) continue;
+      const index = word.tags.hsk2025Index;
+      canonicalByRow.set(index, [...(canonicalByRow.get(index) ?? []), ...entries]);
+    }
+    const taught = new Set();
+    for (const [index, entries] of canonicalByRow) {
+      if (entries.length === 1 && entries[0].level === level) taught.add(index);
+      else if (entries.length > 1 && !duplicates.some(([id]) => id === wordRows[index - 1])) {
+        duplicates.push([wordRows[index - 1], entries]);
+      }
+    }
     for (const word of model.words) {
       if (introductions.get(word.id)?.some((row) => row.level === level)) {
         for (const char of word.hanzi) taughtHanzi.add(char);
@@ -78,9 +111,12 @@ export function computeCoverage(model, { practiced, hasStroke }) {
     for (const unit of model.curriculum.tracks.find(({ id }) => id === "hsk")?.levels.find((row) => row.hskLevel === level)?.units ?? []) {
       for (const lesson of unit.lessons) lessonIds.add(lesson.id);
     }
-    const officialPoints = JSON.parse(readFileSync(new URL(`data/official/hsk2025/grammar-L${level}.json`, root), "utf8"));
+    const officialPoints = officialGrammar(level);
     const points = model.points.filter((point) => point.level === level);
-    if (points.length !== officialPoints.length) throw new Error(`HSK ${level} grammar registry does not match the reference row count`);
+    if (points.length !== officialPoints.size || points.some(({ id, section, officialText }) => {
+      const expected = officialPoints.get(id);
+      return section !== expected?.section || officialText !== expected?.officialText;
+    })) throw new Error(`HSK ${level} grammar registry does not match the reference`);
     const grammarMissing = points.filter((point) => !grammarPointCovered(point, lessonIds, sentenceIds));
     const wordMissing = wordRows.filter((_, index) => !taught.has(index + 1));
     const legacy = JSON.parse(readFileSync(new URL(`data/official/hsk20/L${level}.json`, root), "utf8")).map((word) => word.simplified);
@@ -88,7 +124,7 @@ export function computeCoverage(model, { practiced, hasStroke }) {
     const hanzi = new Set(model.words.map((item) => item.hanzi));
     levels.push({
       level, wordRows, present, taught, wordMissing, readingTotal: reading.length, readingMissing,
-      writing, writingAssets, writingPracticed, grammarTotal: officialPoints.length, grammarMissing,
+      writing, writingAssets, writingPracticed, grammarTotal: officialPoints.size, grammarMissing,
       legacy: label(overlap(legacy, hanzi), legacy.length), gf: label(overlap(gf, hanzi), gf.length),
     });
   }
