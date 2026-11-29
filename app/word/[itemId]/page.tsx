@@ -10,6 +10,7 @@ import { StrokeReplay } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
 import { exampleSentence, getLearnable, radicalFor } from "@/lib/content";
 import { useT } from "@/lib/i18n";
+import { sentenceWordIds } from "@/lib/lesson-score";
 import { useProgress } from "@/lib/progress";
 import { openOffline } from "@/lib/warm-shell";
 
@@ -17,7 +18,7 @@ export default function WordPage() {
   const params = useParams<{ itemId: string }>();
   const router = useRouter();
   const item = getLearnable(params.itemId);
-  const { ready, locale, pinyin, seen, cards } = useProgress();
+  const { ready, locale, pinyinFor, sentencePinyin, seen, cards } = useProgress();
   const t = useT();
   const missing = !item || !seen.has(item.id);
   useEffect(() => {
@@ -39,7 +40,7 @@ export default function WordPage() {
         <p className="text-center font-[family-name:var(--font-hanzi)] text-7xl">{item.hanzi}</p>
         <SpeechButton text={item.hanzi} />
       </div>
-      {pinyin ? <p className="mt-2 text-center text-lg text-muted">{item.pinyin}</p> : null}
+      {pinyinFor(item.id) ? <p className="mt-2 text-center text-lg text-muted">{item.pinyin}</p> : null}
       <p className="mt-3 text-center text-lg">{item.gloss[locale]}</p>
       {radicals.length ? (
         <ul className="mx-auto mt-4 flex max-w-sm flex-col gap-2">
@@ -62,7 +63,7 @@ export default function WordPage() {
       {example ? (
         <article className="mt-6 rounded-2xl bg-surface p-4">
           <TokenLine tokens={example.tokens} />
-          {pinyin ? <p className="text-lg text-muted">{example.pinyin}</p> : null}
+          {sentencePinyin(sentenceWordIds(example.tokens)) ? <p className="text-lg text-muted">{example.pinyin}</p> : null}
           <p className="mt-2">{example.translation[locale]}</p>
         </article>
       ) : null}
@@ -73,7 +74,7 @@ export default function WordPage() {
             <div key={i} className="mt-2">
               {line.speaker ? <p className="text-sm font-semibold">{line.speaker}</p> : null}
               {line.tokens ? <TokenLine tokens={line.tokens} /> : <p className="font-[family-name:var(--font-hanzi)] text-[22px]">{line.hanzi}</p>}
-              {pinyin && line.pinyin ? <p className="text-lg">{line.pinyin}</p> : null}
+              {line.pinyin && sentencePinyin(sentenceWordIds(line.tokens ?? [])) ? <p className="text-lg">{line.pinyin}</p> : null}
             </div>
           ))}
           <p className="mt-2 text-base">{dictionary.translation[locale]}</p>

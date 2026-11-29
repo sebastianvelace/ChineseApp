@@ -50,3 +50,10 @@ test("the type answer mode survives a save", () => {
   assert.equal(normalizeProgress(progress).practice.answerMode, "type");
   assert.equal(normalizeProgress({ ...progress, practice: { answerMode: "nope" } }).practice.answerMode, "quiz");
 });
+
+test("old pinyin settings migrate to pinyin modes", () => {
+  assert.equal(normalizeProgress({ pinyin: true }).pinyinMode, "auto");
+  assert.equal(normalizeProgress({ pinyin: false }).pinyinMode, "never");
+  assert.equal(normalizeProgress({ pinyin: false }).pinyin, false);
+  assert.equal(normalizeProgress({ pinyinMode: "always" }).pinyinMode, "always");
+});

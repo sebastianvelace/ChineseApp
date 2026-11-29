@@ -1,4 +1,5 @@
 import { emptyProgress, PROGRESS_SCHEMA_VERSION, type ProgressState } from "./progress-rules";
+import { normalizePinyinMode } from "./pinyin-fade";
 import { normalizePracticeSettings } from "./practice-settings";
 import { type CardType, type SavedCard } from "./srs";
 
@@ -72,7 +73,8 @@ export function normalizeProgress(value: unknown): ProgressState {
     schemaVersion: PROGRESS_SCHEMA_VERSION,
     onboarded: value.onboarded === true,
     locale,
-    pinyin: value.pinyin !== false,
+    pinyin: normalizePinyinMode(value.pinyinMode, value.pinyin) !== "never",
+    pinyinMode: normalizePinyinMode(value.pinyinMode, value.pinyin),
     dailyGoal,
     track,
     practice: normalizePracticeSettings(value.practice),

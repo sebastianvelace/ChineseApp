@@ -47,7 +47,7 @@ const GRADE_KEY: Record<Grade, string> = {
 function Deck() {
   const params = useSearchParams();
   const only = params.get("item");
-  const { cards, answerCard, locale, pinyin, seen, seenItems, xp, practice } = useProgress();
+  const { cards, answerCard, locale, pinyinFor, seen, seenItems, xp, practice } = useProgress();
   const t = useT();
   const router = useRouter();
   const [sessionId] = useState(() => crypto.randomUUID());
@@ -176,7 +176,7 @@ function Deck() {
       </div>
       <VoiceNotice />
       <p className="text-center text-sm font-semibold uppercase tracking-wide text-muted">{t(`card.${card.cardType}`)}</p>
-      <Prompt card={card} pinyin={pinyin} locale={locale} />
+      <Prompt card={card} pinyin={pinyinFor(card.itemId)} locale={locale} />
 
       {card.cardType === "write" && item ? (
         <WriteCard key={`${card.itemId}:${index}`} hanzi={item.hanzi} disabled={!!feedback} onDone={wrote} />

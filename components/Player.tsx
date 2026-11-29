@@ -51,7 +51,7 @@ export function Player({
   accent?: string;
 }) {
   const t = useT();
-  const { locale, pinyin, streakBurst } = useProgress();
+  const { locale, streakBurst, sentencePinyin } = useProgress();
   const planned = useMemo(() => items.filter(isGraded).length, [items]);
   const [queue, setQueue] = useState<Play[]>(() => items.map((item) => ({ item, recycle: false })));
   const [index, setIndex] = useState(0);
@@ -125,7 +125,7 @@ export function Player({
         grammar={grammar}
         minutes={minutes}
         locale={locale}
-        showPinyin={pinyin}
+        showPinyin={sentencePinyin(learned ?? [])}
         onStart={() => setPhase("play")}
         onExit={onExit}
       />
@@ -324,7 +324,7 @@ export function Player({
           item={current.item}
           grammar={grammar}
           locale={locale}
-          showPinyin={pinyin || revealPinyin}
+          showPinyin={revealPinyin || sentencePinyin(itemIdsOf(current.item))}
           selected={selected}
           placed={placed}
           checked={checked}
@@ -864,4 +864,15 @@ function Confetti() {
       ))}
     </div>
   );
+}
+
+/** Words an exercise shows, to decide whether its pinyin is still needed. */
+function itemIdsOf(item: ExerciseItem): string[] {
+  if ("itemId" in item) return [item.itemId];
+  if ("itemIds" in item) return item.itemIds;
+  if ("sentenceId" in item) {
+    const sentence = getSentence(item.sentenceId);
+    return sentence ? sentenceWordIds(contentTokens(sentence)) : [];
+  }
+  return [];
 }

@@ -14,7 +14,7 @@ import { resumeHref } from "@/lib/unlock";
 import { openOffline } from "@/lib/warm-shell";
 
 export default function PracticePage() {
-  const { ready, cards, seen, seenItems, locale, pinyin, track, passed, practice, setPractice } = useProgress();
+  const { ready, cards, seen, seenItems, locale, pinyinFor, track, passed, practice, setPractice } = useProgress();
   const [settingsOpen, setSettingsOpen] = useState(false);
   const t = useT();
   const [query, setQuery] = useState("");
@@ -75,7 +75,7 @@ export default function PracticePage() {
             <Link href={`/word/${item.id}`} onClick={(event) => openOffline(event, `/word/${item.id}`)} className="flex items-baseline justify-between gap-3 rounded-2xl bg-surface px-4 py-3">
               <span className="font-[family-name:var(--font-hanzi)] text-[22px] font-medium">{item.hanzi}</span>
               <span className="text-base">
-                {pinyin ? <span className="mr-2 text-lg text-muted">{item.pinyin}</span> : null}
+                {pinyinFor(item.id) ? <span className="mr-2 text-lg text-muted">{item.pinyin}</span> : null}
                 {item.gloss[locale]}
               </span>
             </Link>

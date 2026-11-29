@@ -14,7 +14,7 @@ type SheetId = "goal" | "language" | "pinyin" | "theme" | "account";
 
 export default function MePage() {
   const theme = useTheme();
-  const { ready, xp, xpToday, streak, freezes, dailyGoal, setGoal, locale, setLocale, pinyin, setPinyin, seen, activeDays, weekDates, exportProgress, importProgress, resetProgress } = useProgress();
+  const { ready, xp, xpToday, streak, freezes, dailyGoal, setGoal, locale, setLocale, pinyinMode, setPinyinMode, seen, activeDays, weekDates, exportProgress, importProgress, resetProgress } = useProgress();
   const t = useT();
   const [open, setOpen] = useState<SheetId | null>(null);
   const [accountMessage, setAccountMessage] = useState<"imported" | "invalid" | "resetDone" | "resetFailed" | null>(null);
@@ -23,7 +23,7 @@ export default function MePage() {
   const level = levelFor(xp, locale);
   const span = levelSpan(xp);
   const languageName = locale === "es" ? "Español" : "English";
-  const pinyinName = pinyin ? t("onboarding.shown") : t("onboarding.hidden");
+  const pinyinName = t(`pinyinMode.${pinyinMode}`);
 
   return (
     <main className="px-5 py-6">
@@ -93,14 +93,14 @@ export default function MePage() {
       ) : null}
       {open === "pinyin" ? (
         <Sheet title={t("me.pinyin")} closeLabel={t("sheet.close")} onClose={() => setOpen(null)}>
-          <div className="grid grid-cols-2 gap-2">
-            <Choice pressed={pinyin} onClick={() => setPinyin(true)}>
-              {t("onboarding.shown")}
-            </Choice>
-            <Choice pressed={!pinyin} onClick={() => setPinyin(false)}>
-              {t("onboarding.hidden")}
-            </Choice>
+          <div className="grid grid-cols-3 gap-2">
+            {(["always", "auto", "never"] as const).map((mode) => (
+              <Choice key={mode} pressed={pinyinMode === mode} onClick={() => setPinyinMode(mode)}>
+                {t(`pinyinMode.${mode}`)}
+              </Choice>
+            ))}
           </div>
+          <p className="mt-3 text-sm text-muted">{t(`pinyinMode.${pinyinMode}Hint`)}</p>
         </Sheet>
       ) : null}
       {open === "theme" ? (

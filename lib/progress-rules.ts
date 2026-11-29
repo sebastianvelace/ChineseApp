@@ -1,6 +1,7 @@
 import { keepsCards } from "./content";
 import { deferExtraNewCards } from "./practice-queue";
 import { defaultPracticeSettings, type PracticeSettings } from "./practice-settings";
+import type { PinyinMode } from "./pinyin-fade";
 import { applyLessonRatings, cardKey, freshCard, rateCard, type CardType, type LessonRating, type SavedCard } from "./srs";
 import type { Grade } from "ts-fsrs";
 
@@ -15,7 +16,9 @@ export type ProgressState = {
   schemaVersion: number;
   onboarded: boolean;
   locale: Locale;
+  /** Kept for old saves and exports: true unless pinyinMode is "never". */
   pinyin: boolean;
+  pinyinMode: PinyinMode;
   dailyGoal: 10 | 20 | 50;
   track: "hsk" | "everyday";
   practice: PracticeSettings;
@@ -55,6 +58,7 @@ export function emptyProgress(): ProgressState {
     onboarded: false,
     locale: "en",
     pinyin: true,
+    pinyinMode: "auto",
     dailyGoal: 10,
     track: "hsk",
     practice: defaultPracticeSettings(),

@@ -19,6 +19,7 @@ import {
   type Passed,
   type ProgressState,
 } from "./progress-rules";
+import { showPinyinFor, showSentencePinyin, type PinyinMode } from "./pinyin-fade";
 import { type PracticeSettings } from "./practice-settings";
 import { type LessonRating, type SavedCard } from "./srs";
 import { type Grade } from "ts-fsrs";
@@ -30,6 +31,12 @@ type ProgressApi = {
   onboarded: boolean;
   locale: Locale;
   pinyin: boolean;
+  pinyinMode: PinyinMode;
+  setPinyinMode: (mode: PinyinMode) => void;
+  /** Whether to show pinyin for this word under the current mode. */
+  pinyinFor: (itemId?: string) => boolean;
+  /** Whether a sentence with these words shows its pinyin line. */
+  sentencePinyin: (itemIds: readonly string[]) => boolean;
   dailyGoal: 10 | 20 | 50;
   track: "hsk" | "everyday";
   practice: PracticeSettings;
@@ -122,7 +129,11 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       ready: data !== null,
       onboarded: current.onboarded,
       locale: current.locale,
-      pinyin: current.pinyin,
+      pinyin: current.pinyinMode !== "never",
+      pinyinMode: current.pinyinMode,
+      setPinyinMode: (pinyinMode) => setData((prev) => ({ ...normalizeProgress(prev), pinyinMode, pinyin: pinyinMode !== "never" })),
+      pinyinFor: (itemId) => showPinyinFor(current.pinyinMode, current.cards, itemId),
+      sentencePinyin: (itemIds) => showSentencePinyin(current.pinyinMode, current.cards, itemIds),
       dailyGoal: current.dailyGoal,
       track: current.track,
       practice: current.practice,
@@ -140,9 +151,9 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       cards: current.cards,
       activeDays,
       weekDates,
-      completeOnboarding: (locale, pinyin) => setData((prev) => ({ ...normalizeProgress(prev), onboarded: true, locale, pinyin })),
+      completeOnboarding: (locale, pinyin) => setData((prev) => ({ ...normalizeProgress(prev), onboarded: true, locale, pinyin, pinyinMode: pinyin ? "auto" : "never" })),
       setLocale: (locale) => setData((prev) => ({ ...normalizeProgress(prev), locale })),
-      setPinyin: (pinyin) => setData((prev) => ({ ...normalizeProgress(prev), pinyin })),
+      setPinyin: (pinyin) => setData((prev) => ({ ...normalizeProgress(prev), pinyin, pinyinMode: pinyin ? "auto" : "never" })),
       setGoal: (dailyGoal) => setData((prev) => ({ ...normalizeProgress(prev), dailyGoal })),
       setTrack: (track) => setData((prev) => ({ ...normalizeProgress(prev), track })),
       dismissFreezeNotice: () => setData((prev) => dismissFreezeNotice(normalizeProgress(prev))),
