@@ -13,6 +13,7 @@ import { pinyinChoices } from "@/lib/assemble";
 import { getLearnable } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
+import { useChineseVoice } from "@/lib/speech";
 import { queueOptions } from "@/lib/practice-options";
 import { practiceQueue, wordSession } from "@/lib/practice-queue";
 import { shuffle } from "@/lib/shuffle";
@@ -273,11 +274,7 @@ function Prompt({ card, pinyin, locale }: { card: SavedCard; pinyin: boolean; lo
   const item = getLearnable(card.itemId);
   if (!item) return null;
   if (card.cardType === "listen") {
-    return (
-      <div className="mt-4 flex justify-center">
-        <SpeechButton text={item.hanzi} autoPlay large />
-      </div>
-    );
+    return <ListenPrompt hanzi={item.hanzi} pinyin={item.pinyin} />;
   }
   if (card.cardType === "hanzi" || card.cardType === "write") {
     return (
@@ -364,4 +361,23 @@ function optionsFor(card: SavedCard, locale: "en" | "es", seen: Set<string>): { 
     const showHanzi = card.cardType === "hanzi" || card.cardType === "listen";
     return { value: id, label: showHanzi ? row?.hanzi ?? id : row?.gloss[locale] ?? id };
   });
+}
+
+/** Listen card. Without a Chinese voice, the marked pinyin stands in for the sound. */
+function ListenPrompt({ hanzi, pinyin }: { hanzi: string; pinyin: string }) {
+  const t = useT();
+  const voice = useChineseVoice();
+  if (voice === "missing" || voice === "unsupported") {
+    return (
+      <div className="mt-4 text-center">
+        <p className="text-4xl font-semibold">{pinyin}</p>
+        <p className="mt-2 text-sm text-muted">{t("audio.readInstead")}</p>
+      </div>
+    );
+  }
+  return (
+    <div className="mt-4 flex justify-center">
+      <SpeechButton text={hanzi} autoPlay large />
+    </div>
+  );
 }

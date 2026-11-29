@@ -3,10 +3,11 @@
 import { BookOpen, Check, Clock, Flame, X } from "lucide-react";
 import { CharacterNotes } from "@/components/CharacterNotes";
 import { Chip } from "@/components/ui";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { withHanzi } from "@/components/Hanzi";
 import { Sheet } from "@/components/Sheet";
 import { SpeechButton, VoiceNotice } from "@/components/SpeechButton";
+import { useChineseVoice } from "@/lib/speech";
 import { StrokePad } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
 import { buildMatches, lessonPassed, sentenceWordIds } from "@/lib/lesson-score";
@@ -56,7 +57,8 @@ export function Player({
 }) {
   const t = useT();
   const { locale, streakBurst, sentencePinyin } = useProgress();
-  const planned = useMemo(() => items.filter(isGraded).length, [items]);
+  const voice = useChineseVoice();
+  const silent = voice === "missing" || voice === "unsupported";
   const [queue, setQueue] = useState<Play[]>(() => initialPlays(items));
   // Right or wrong per turn (play key): drives the "mastered" bar and the review counter.
   const [answers, setAnswers] = useState<ReadonlyMap<string, boolean>>(() => new Map());
@@ -257,8 +259,15 @@ export function Player({
 
   function onContinue() {
     const ok = checked?.ok ?? false;
-    const nextQueue = isGraded(current.item) ? afterAnswer(queue, index, ok) : queue;
-    const nextIndex = index + 1;
+    advance(isGraded(current.item) ? afterAnswer(queue, index, ok) : queue, index + 1);
+  }
+
+  /** Without a Chinese voice a "which tone do you hear?" question can't be answered: drop it, ungraded. */
+  function skipUnplayable() {
+    advance(queue.filter((_, at) => at !== index), index);
+  }
+
+  function advance(nextQueue: Play[], nextIndex: number) {
     if (nextIndex >= nextQueue.length) {
       setQueue(nextQueue);
       if (drill === "on") {
@@ -268,7 +277,7 @@ export function Player({
       }
       // The score counts first tries only; retries just make sure every miss gets fixed.
       const answeredCorrect = correctRef.current;
-      const graded = nextQueue.filter((row) => !row.recycle && isGraded(row.item)).length || planned;
+      const graded = nextQueue.filter((row) => !row.recycle && isGraded(row.item)).length;
       const nextRatio = graded === 0 ? 1 : answeredCorrect / graded;
       setFinalXp(xpFor({ correct: answeredCorrect, ratio: nextRatio }));
       setRatio(nextRatio);
@@ -327,6 +336,9 @@ export function Player({
       <VoiceNotice />
       <p className="mb-4 text-sm text-muted">{reviewing ? <span className="font-semibold text-ink"><span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-gold align-middle" aria-hidden />{t("lesson.reviewPhase")} · </span> : null}{title}</p>
       <div className="flex-1">
+        {silent && current.item.type === "tone" ? (
+          <p role="note" className="rounded-2xl bg-secondary-soft px-4 py-3 text-base text-secondary-strong">{t("audio.skipListening")}</p>
+        ) : (
         <Card
           key={current.key}
           item={current.item}
@@ -341,6 +353,7 @@ export function Player({
           onReveal={() => setRevealPinyin(true)}
           onResolved={(ok, answer) => finish(ok, answer, "", undefined, current.key)}
         />
+        )}
       </div>
       <div className="mt-auto bg-paper py-4">
         {checked ? (
@@ -358,7 +371,11 @@ export function Player({
             )}
           </div>
         ) : null}
-        {current.item.type === "teach" || current.item.type === "teach-set" || current.item.type === "line" || ((current.item.type === "stroke" || current.item.type === "match") && checked) ? (
+        {silent && current.item.type === "tone" && !checked ? (
+          <button type="button" className="btn-primary" onClick={skipUnplayable}>
+            {t("lesson.continue")}
+          </button>
+        ) : current.item.type === "teach" || current.item.type === "teach-set" || current.item.type === "line" || ((current.item.type === "stroke" || current.item.type === "match") && checked) ? (
           <button className="btn-primary" onClick={onContinue}>
             {t("lesson.continue")}
           </button>
