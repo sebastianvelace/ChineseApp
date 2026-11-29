@@ -445,6 +445,7 @@ function Card({
                 <p className="font-[family-name:var(--font-hanzi)] text-[64px] font-medium leading-none">{row.hanzi}</p>
                 <SpeechButton text={row.hanzi} />
                 {showPinyin ? <p className="mt-2 text-lg text-muted">{row.pinyin}</p> : null}
+                {showPinyin && row.pinyinSpoken !== row.pinyin ? <p className="text-sm text-muted">{t("word.pronounced", { pinyin: row.pinyinSpoken })}</p> : null}
                 <p className="mt-1 text-base text-muted">{row.gloss[locale]}</p>
               </article>
             );
@@ -477,6 +478,7 @@ function Card({
                 {showPinyin ? <p className="mt-2 text-lg text-muted">{row.pinyin}</p> : (
                   <button type="button" className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-secondary" onClick={onReveal}>{t("lesson.showPinyin")}</button>
                 )}
+                {showPinyin && row.pinyinSpoken !== row.pinyin ? <p className="text-sm text-muted">{t("word.pronounced", { pinyin: row.pinyinSpoken })}</p> : null}
                 <p className="mt-3 text-lg">{row.gloss[locale]}</p>
                 <CharacterNotes hanzi={row.hanzi} locale={locale} className="mt-4" />
                 {example ? (
@@ -514,7 +516,7 @@ function Card({
     return (
       <div>
         <p className="text-center text-base font-semibold">{t(item.type === "meaning" ? "prompt.meaning" : "prompt.pinyin")}</p>
-        {item.type === "pinyin" ? <p className="mt-1 text-center text-sm text-muted">{t("prompt.pinyinListen")}</p> : null}
+        {item.type === "pinyin" ? <p className="mt-1 text-center text-sm text-muted">{t(row && row.pinyin !== row.pinyinSpoken ? "prompt.pinyinDictionary" : "prompt.pinyinListen")}</p> : null}
         <div className="mt-2 flex items-center justify-center gap-2">
           <p className="text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium">{row?.hanzi}</p>
           {row?.hanzi ? <SpeechButton text={row.hanzi} /> : null}

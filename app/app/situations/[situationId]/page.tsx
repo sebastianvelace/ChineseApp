@@ -1,23 +1,37 @@
 "use client";
 
+import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useState } from "react";
 import { Drill } from "@/components/Drill";
 import { LoadingRows } from "@/components/LoadingRows";
+import { getUnit } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
-import { getSituation, situationTurns } from "@/lib/situations";
-import { assignIfOffline } from "@/lib/warm-shell";
+import { getSituation, situationAvailable, situationTurns } from "@/lib/situations";
+import { assignIfOffline, openOffline } from "@/lib/warm-shell";
 
 export default function SituationPage() {
   const params = useParams<{ situationId: string }>();
   const router = useRouter();
-  const { ready, locale, pinyinMode } = useProgress();
+  const { ready, locale, pinyinMode, passed } = useProgress();
   const t = useT();
   const [round, setRound] = useState(1);
   const situation = getSituation(params.situationId);
   if (!ready) return <LoadingRows />;
   if (!situation) return <p className="p-6">{t("situation.missing")}</p>;
+  if (!situationAvailable(situation, passed)) {
+    const unit = situation.unitIds.map(getUnit).find((row) => !!row);
+    if (!unit) return <p className="p-6">{t("situation.missing")}</p>;
+    const href = `/app/unit/${unit.id}`;
+    return (
+      <main className="px-5 py-6">
+        <h1 className="text-3xl font-bold">{situation.title[locale]}</h1>
+        <p className="mt-3 text-muted">{t("situation.unlock", { unit: unit.title[locale] })}</p>
+        <Link href={href} onClick={(event) => openOffline(event, href)} className="btn-primary mt-5 inline-flex">{unit.title[locale]}</Link>
+      </main>
+    );
+  }
   const questions = situationTurns(situation, String(round)).map((turn, index) => {
     const right = turn.options.find((option) => option.zh === turn.answer);
     return {

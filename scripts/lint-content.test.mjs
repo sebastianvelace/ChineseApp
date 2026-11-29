@@ -54,3 +54,44 @@ test("grammar coverage requires distinct linked examples and two exercise types"
   assert.equal(grammarPointCovered({ ...point, examples: ["s1", "s1", "s2"] }, lessons, sentences), false);
   assert.equal(grammarPointCovered({ ...point, exercises: point.exercises.map(() => ({ type: "fill" })) }, lessons, sentences), false);
 });
+
+test("pinyin validation rejects an unlicensed tone and mismatched hanzi", async () => {
+  const { linguisticProblems } = await import("./validate/linguistic.mjs");
+  const model = load();
+  assert.deepEqual(linguisticProblems(model), []);
+  const row = model.sentences.find((sentence) => sentence.hanzi === "你好！");
+  row.tokens[0].pinyin = "ní";
+  row.hanzi = "你好吗！";
+  const errors = linguisticProblems(model).join("\n");
+  assert.match(errors, /tokens do not reproduce hanzi/);
+  assert.match(errors, /segmentation/);
+  assert.match(errors, /你 expects nǐ in pinyin/);
+});
+
+test("a reading allows at most two percent unknown word tokens with bilingual glosses", () => {
+  const model = load();
+  const unitId = model.curriculum.tracks[0].levels[0].units[0].id;
+  const known = model.words.find(({ hanzi }) => hanzi === "你");
+  const unknown = model.words.find(({ hanzi }) => hanzi === "坐");
+  const makeToken = (word) => ({ kind: "word", wordId: word.id, text: word.hanzi });
+  const tokens = Array.from({ length: 49 }, () => makeToken(known)).concat(makeToken(unknown));
+  const reading = {
+    id: "fixture-reading", level: "hsk1", unitIds: [unitId], sentences: [{ tokens }],
+    glosses: { 坐: { en: "to sit", es: "sentarse" } },
+  };
+  model.readings = [reading];
+  assert.deepEqual(knownWordViolations(model), []);
+  tokens.shift();
+  assert.ok(knownWordViolations(model).some((row) => row.id === "(glossed share)"));
+  tokens.unshift(makeToken(known));
+  delete reading.glosses.坐.es;
+  assert.ok(knownWordViolations(model).some((row) => row.id === unknown.id));
+});
+
+test("a situation option reports its later teaching location when moved too early", () => {
+  const model = load();
+  const taxi = model.situations.find(({ id }) => id === "taxi");
+  taxi.unitIds = ["hsk1-u01"];
+  const problems = knownWordViolations(model);
+  assert.ok(problems.some((row) => row.where.includes("taxi") && row.where.includes("option") && row.text === "北京" && row.taughtIn === "hsk1-u11-l3"));
+});

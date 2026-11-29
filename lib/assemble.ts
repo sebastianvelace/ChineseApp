@@ -43,7 +43,7 @@ export function pinyinChoices(itemId: string, lessonTargets: string[], pool: str
     for (const tone of [1, 2, 3, 4, 5]) {
       if (tone === trueTone) continue;
       const marked = markPinyin(withFirstTone(numbered, tone));
-      if (marked && !options.includes(marked)) options.push(marked);
+      if (marked && marked !== item?.pinyinSpoken && !options.includes(marked)) options.push(marked);
       if (options.length === 4) break;
     }
   }
@@ -51,7 +51,7 @@ export function pinyinChoices(itemId: string, lessonTargets: string[], pool: str
   for (const id of rest) {
     if (options.length >= 4) break;
     const py = getLearnable(id)?.pinyin ?? "";
-    if (py && !options.includes(py)) options.push(py);
+    if (py && py !== item?.pinyinSpoken && !options.includes(py)) options.push(py);
   }
   return shuffle(options.slice(0, 4), seed);
 }

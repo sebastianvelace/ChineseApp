@@ -43,6 +43,7 @@ export default function WordPage() {
         <SpeechButton text={item.hanzi} />
       </div>
       {pinyinFor(item.id) ? <p className="mt-2 text-center text-lg text-muted">{item.pinyin}</p> : null}
+      {pinyinFor(item.id) && item.pinyinSpoken !== item.pinyin ? <p className="text-center text-sm text-muted">{t("word.pronounced", { pinyin: item.pinyinSpoken })}</p> : null}
       <p className="mt-3 text-center text-lg">{item.gloss[locale]}</p>
       <CharacterNotes hanzi={item.hanzi} locale={locale} className="mx-auto mt-4 max-w-sm" />
       {radicals.length ? (

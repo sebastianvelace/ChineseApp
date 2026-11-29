@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { allUnits } from "../../lib/content";
 import { finishOnboarding } from "./helpers";
 
 test.beforeEach(async ({ page }) => {
@@ -35,10 +36,26 @@ test("grammar practice explains why a wrong option is wrong", async ({ page }) =
   await expect(page.getByText("0 of 4 correct")).toBeVisible();
 });
 
-test("a situation walks through a conversation", async ({ page }) => {
+test("a situation is locked until the learner reaches its vocabulary", async ({ page }) => {
   await page.goto("/app");
   await page.waitForLoadState("networkidle");
   await finishOnboarding(page);
+  await page.goto("/app/situations/taxi");
+  await expect(page.getByText(/Complete the course through/)).toBeVisible();
+  await expect(page.getByText("你好，去哪儿？")).toHaveCount(0);
+});
+
+test("a situation walks through a conversation", async ({ page }) => {
+  const units = allUnits().filter((unit) => unit.trackId === "hsk");
+  const taxiUnit = units.findIndex((unit) => unit.id === "hsk1-u11");
+  const lessonIds = units.slice(0, taxiUnit + 1).flatMap((unit) => unit.lessons.map((lesson) => lesson.id));
+  await page.addInitScript((ids) => {
+    if (sessionStorage.getItem("hanlu-taxi-progress")) return;
+    sessionStorage.setItem("hanlu-taxi-progress", "1");
+    sessionStorage.setItem("hanlu-e2e-reset", "1");
+    const passed = Object.fromEntries(ids.map((id) => [id, { at: new Date().toISOString(), ratio: 1 }]));
+    localStorage.setItem("hanlu-progress-v1", JSON.stringify({ onboarded: true, locale: "en", passed }));
+  }, lessonIds);
   await page.goto("/app/situations/taxi");
   await expect(page.getByText("你好，去哪儿？")).toBeVisible();
   await page.getByRole("button", { name: "我在北京饭店。", exact: true }).click();

@@ -34,9 +34,12 @@ test("account progress can be exported, imported, and reset", async ({ page }) =
   await page.getByRole("button", { name: "Export progress" }).click();
   expect((await download).suggestedFilename()).toMatch(/^hanlu-progress-\d{4}-\d{2}-\d{2}\.json$/);
 
-  const imported = JSON.stringify({ format: "hanlu-progress", version: 1, exportedAt: new Date().toISOString(), progress: { onboarded: true, locale: "es" } });
-  await page.locator('input[type="file"]').setInputFiles({ name: "progress.json", mimeType: "application/json", buffer: Buffer.from(imported) });
+  await page.locator('input[type="file"]').setInputFiles("tests/fixtures/progress-v2.json");
   await expect(page.getByRole("status")).toHaveText("Progreso importado.");
+  await page.goto("/app/word/hsk1-w072");
+  await expect(page.getByText("你", { exact: true }).first()).toBeVisible();
+  await page.goto("/app/me");
+  await page.getByRole("button", { name: /Cuenta.*Invitado/ }).click();
 
   page.on("dialog", (dialog) => dialog.accept());
   await page.getByRole("button", { name: "Reiniciar progreso" }).click();
@@ -56,8 +59,8 @@ test("production shell reopens the learning page offline", async ({ page, contex
   await expect(page).toHaveURL(/\/learn$/);
   await page.waitForFunction(async () => {
     const names = await caches.keys();
-    if (!names.includes("hanlu-v7")) return false;
-    return Boolean(await (await caches.open("hanlu-v7")).match("/app/learn"));
+    if (!names.includes("hanlu-v8")) return false;
+    return Boolean(await (await caches.open("hanlu-v8")).match("/app/learn"));
   });
 
   await context.setOffline(true);

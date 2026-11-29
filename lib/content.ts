@@ -5,6 +5,7 @@ import radicalsJson from "@/content/radicals.json";
 import tracksJson from "@/content/tracks.json";
 import wordsJson from "@/content/lexicon/words.json";
 import { levels } from "@/content/levels";
+import { numberedTone, sandhi } from "./sandhi";
 import { canonicalContentId } from "./content-ids";
 import type { Learnable, Lesson, LexiconItem, Localized, Review, Sentence, Talk, Track, Unit } from "./types";
 
@@ -94,7 +95,7 @@ export function getLearnable(id: string): Learnable | undefined {
     hanzi: word.hanzi,
     pinyin: word.pinyin,
     pinyinNumbered: word.pinyinNumbered,
-    pinyinSpoken: word.pinyinSpoken ?? word.pinyin,
+    pinyinSpoken: word.pinyinSpoken,
     gloss: word.gloss ?? word.senses?.[0]?.gloss ?? { en: word.hanzi, es: word.hanzi },
     senses: word.senses ?? [],
     teachSentenceId: word.teachSentenceId ?? null,
@@ -172,8 +173,8 @@ export function allRadicals(): Radical[] {
 }
 
 export function firstTone(id: string): number | null {
-  const tone = wordById.get(canonicalContentId(id))?.syllables[0]?.tone;
-  return typeof tone === "number" ? tone : null;
+  const word = wordById.get(canonicalContentId(id));
+  return word ? numberedTone(sandhi(word.syllables)[0] ?? "") || null : null;
 }
 
 export function exampleSentence(item: Learnable): Sentence | undefined {

@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { assembleLesson, assembleReview, assembleUnitTest } from "./assemble";
 import { allTracks, contentTokens, getLearnable, getSentence, isName } from "./content";
+import { placementQuestions } from "./placement";
 import type { ExerciseItem } from "./types";
 
 /** Hanzi of every word an exercise puts on screen: prompts, options, tiles and sentences. */
@@ -70,6 +71,19 @@ test("no distractor tile can be part of a correct answer", () => {
             assert.ok(!answer.includes(extra), `${sentence.id}: distractor ${extra} is in the answer ${answer}`);
           }
         }
+      }
+    }
+  }
+});
+
+test("placement questions and their options use only the current and earlier units", () => {
+  for (const track of allTracks()) {
+    const units = track.levels.flatMap(({ units }) => units);
+    const known = new Set<string>();
+    for (const [index, unit] of units.entries()) {
+      for (const lesson of unit.lessons) for (const id of [...lesson.targetWordIds, ...lesson.supportTargetIds]) known.add(id);
+      for (const question of placementQuestions(unit, units.slice(0, index))) {
+        for (const id of [question.itemId, ...question.options]) assert.ok(known.has(id), `${unit.id} placement uses ${id} before introduction`);
       }
     }
   }

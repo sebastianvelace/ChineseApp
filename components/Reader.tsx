@@ -143,6 +143,8 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
             pinyin={reader.pinyin}
             spaces={reader.spaces}
             text={text}
+            glosses={reading.glosses}
+            locale={locale}
             showTranslation={shown.has(sentence.id)}
             translation={sentence.translation[locale]}
             canSpeak={canSpeak}
@@ -180,6 +182,7 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
       {word ? (
         <WordSheet
           token={word}
+          gloss={reading.glosses?.[word.text]?.[locale]}
           traditional={reader.traditional}
           inReview={seen.has(tokenId(word) ?? "")}
           onAdd={() => {
@@ -214,6 +217,8 @@ function Sentence({
   pinyin,
   spaces,
   text,
+  glosses,
+  locale,
   showTranslation,
   translation,
   canSpeak,
@@ -227,6 +232,8 @@ function Sentence({
   pinyin: boolean;
   spaces: boolean;
   text: (value: string) => string;
+  glosses: Reading["glosses"];
+  locale: keyof Reading["summary"];
   showTranslation: boolean;
   translation: string;
   canSpeak: boolean;
@@ -251,7 +258,7 @@ function Sentence({
             token.kind === "punct" ? (
               <span key={index}>{text(token.text)}</span>
             ) : (
-              <button key={index} type="button" className={`reader-word rounded-md hover:bg-secondary-soft ${spaces ? "mr-[0.35em]" : ""}`} onClick={() => onWord(token)}>
+              <button key={index} type="button" title={glosses?.[token.text]?.[locale]} className={`reader-word rounded-md hover:bg-secondary-soft ${spaces ? "mr-[0.35em]" : ""}`} onClick={() => onWord(token)}>
                 {pinyin ? (
                   <ruby>
                     {text(token.text)}
@@ -270,12 +277,13 @@ function Sentence({
   );
 }
 
-function WordSheet({ token, traditional, inReview, onAdd, onClose }: { token: ReadingToken; traditional: boolean; inReview: boolean; onAdd: () => void; onClose: () => void }) {
+function WordSheet({ token, gloss, traditional, inReview, onAdd, onClose }: { token: ReadingToken; gloss?: string; traditional: boolean; inReview: boolean; onAdd: () => void; onClose: () => void }) {
   const t = useT();
   const { locale } = useProgress();
   const id = tokenId(token) ?? "";
   const item = getLearnable(id);
   const chars = [...token.text];
+  const meaning = gloss ?? item?.gloss[locale];
   return (
     <Sheet title={t("reader.word")} closeLabel={t("sheet.close")} onClose={onClose}>
       <div className="max-h-[70vh] overflow-y-auto pb-2">
@@ -284,7 +292,7 @@ function WordSheet({ token, traditional, inReview, onAdd, onClose }: { token: Re
           <SpeechButton text={token.text} />
         </div>
         <p className="mt-1 text-xl text-muted">{token.pinyin}</p>
-        {item ? <p className="mt-1 text-lg">{item.gloss[locale]}</p> : null}
+        {meaning ? <p className="mt-1 text-lg">{meaning}</p> : null}
         {chars.length <= 2 ? (
           <div className="mt-4 flex flex-wrap gap-3">
             {chars.map((char, index) => (

@@ -8,9 +8,11 @@
     "build": "next build",
     "start": "next start -p 4317 -H 0.0.0.0",
     "lint": "eslint",
+    "validate:pinyin": "node --import tsx scripts/lint-content.mjs --validate-pinyin",
+    "validate:i1": "node --import tsx scripts/lint-content.mjs --validate-i1 && node --import tsx --test --test-isolation=none lib/assemble-known.test.ts",
     "coverage": "node --import tsx scripts/coverage.mjs",
-    "content:index": "node scripts/lint-content.mjs --write-index",
-    "lint:content": "node scripts/lint-content.mjs && node scripts/lint-content.test.mjs",
+    "content:index": "node --import tsx scripts/lint-content.mjs --write-index",
+    "lint:content": "node --import tsx scripts/lint-content.mjs && node --import tsx scripts/lint-content.test.mjs",
     "test": "tsx --test lib/*.test.ts",
     "test:e2e": "playwright test"
   },

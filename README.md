@@ -1,13 +1,13 @@
 # Hanlu 汉路
 
-Mobile-first web app for learning Mandarin Chinese, in Spanish or English. It covers HSK 1 (150 words) through two paths, spaced repetition, writing practice and graded readings. Progress stays on the device; no account is needed.
+Mobile-first web app for learning Mandarin Chinese, in Spanish or English. It offers an introductory HSK course based on the earlier 150-word curriculum, plus an Everyday path, spaced repetition, writing practice and graded readings. Progress stays on the device; no account is needed.
 
 Live: https://hanlu-alpha.vercel.app
 
 ## Features
 
 **Learn**
-- Two paths: **HSK** (the official HSK 1 list in exam order) and **Everyday** (phrases for real situations first).
+- Two paths: **HSK** (the introductory exam track) and **Everyday** (phrases for real situations first).
 - Units shown as cards with their topics and a progress line. Each lesson opens with "what you'll learn" and ends with "what you learned".
 - Exercises: meaning, pinyin, tones (by ear, no tone marks on screen), sentence building with distractor tiles, fill in the blank, matching, radicals, and stroke order with per-stroke feedback.
 - Missed questions come back in a review phase; a failed attempt shows the words you missed and a "review only my mistakes" drill.
@@ -25,7 +25,7 @@ Live: https://hanlu-alpha.vercel.app
 - Situations: short real-life conversations where you pick your reply.
 
 **Read**
-- Ten graded HSK 1 readings, 94–100% known words at the unit where they appear.
+- Ten graded HSK 1 readings, with vocabulary checked against the point where each reading appears.
 - Pinyin above each word, simplified/traditional, word spacing, text size, sentence translation on tap, per-word card with strokes and "add to my review", and read-aloud with the current sentence highlighted (0.5×–1.5×).
 
 **Everywhere**
@@ -68,7 +68,9 @@ The table and its policies are in `supabase/migrations/`. Google sign-in is conf
 ## Checks
 
 ```bash
-npm run lint:content   # course JSON: ids, words, sentences
+npm run lint:content   # references, copy, pinyin and known words
+npm run coverage       # generates docs/coverage.md
+npm run content:index  # refresh after editing content IDs
 npm test               # unit tests (node:test)
 npm run lint
 npm run build
@@ -92,7 +94,7 @@ All interface text lives in `lib/i18n.tsx` (`es` uses neutral Latin American Spa
 
 ## Content review
 
-The graded readings, character notes and traditional forms were written for this project. Have a Chinese teacher review them before relying on them.
+See the [native speaker review queue](docs/review-queue.md) for content awaiting review and the [coverage report](docs/coverage.md) for progress against the 2025 syllabus.
 
 ## License
 

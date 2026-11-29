@@ -48,7 +48,8 @@ export type LexiconItem = {
   trad: string;
   pinyin: string;
   pinyinNumbered: string;
-  pinyinSpoken?: string;
+  pinyinSpoken: string;
+  variants?: Record<string, string>;
   syllables: Syllable[];
   pos: string[];
   senses?: Sense[];
