@@ -166,7 +166,11 @@
           "audio": null,
           "speaker": "B",
           "level": "everyday-1",
-          "grammarIds": []
+          "grammarIds": [],
+          "acceptedAnswers": [
+            "你是不是李明？"
+          ],
+          "review": "pending"
         },
         {
           "id": "ev-u01-d01-l05",
@@ -490,7 +494,11 @@
           "audio": null,
           "speaker": "B",
           "level": "everyday-1",
-          "grammarIds": []
+          "grammarIds": [],
+          "acceptedAnswers": [
+            "他是不是中国人？"
+          ],
+          "review": "pending"
         },
         {
           "id": "ev-u02-d01-l05",
@@ -551,7 +559,7 @@
           "pinyin": "wǒ shì Zhōngguó rén.",
           "translation": {
             "en": "I'm Chinese.",
-            "es": "Soy china."
+            "es": "Soy de China."
           },
           "tokens": [
             {
@@ -586,7 +594,8 @@
           "audio": null,
           "speaker": "B",
           "level": "everyday-1",
-          "grammarIds": []
+          "grammarIds": [],
+          "review": "pending"
         }
       ]
     },
@@ -1546,7 +1555,7 @@
           "pinyin": "hǎo. wǒmen yě qù kàn diànyǐng, zěnmeyàng?",
           "translation": {
             "en": "OK. And let's see a movie too?",
-            "es": "Vale. ¿Y vamos también al cine?"
+            "es": "Está bien. ¿Y vamos también al cine?"
           },
           "tokens": [
             {
@@ -1607,7 +1616,8 @@
           "audio": null,
           "speaker": "A",
           "level": "everyday-1",
-          "grammarIds": []
+          "grammarIds": [],
+          "review": "pending"
         },
         {
           "id": "ev-u06-d01-l06",
@@ -1615,7 +1625,7 @@
           "pinyin": "hǎo, wǒmen qù ba.",
           "translation": {
             "en": "OK, let's go.",
-            "es": "Vale, vamos."
+            "es": "Está bien, vamos."
           },
           "tokens": [
             {
@@ -1654,7 +1664,8 @@
           "audio": null,
           "speaker": "B",
           "level": "everyday-1",
-          "grammarIds": []
+          "grammarIds": [],
+          "review": "pending"
         }
       ]
     }

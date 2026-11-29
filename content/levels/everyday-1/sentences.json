@@ -200,7 +200,11 @@
       ],
       "audio": null,
       "level": "everyday-1",
-      "grammarIds": []
+      "grammarIds": [],
+      "acceptedAnswers": [
+        "你是不是李明？"
+      ],
+      "review": "pending"
     },
     {
       "id": "ev-u01-l2-s02",
@@ -284,7 +288,11 @@
       ],
       "audio": null,
       "level": "everyday-1",
-      "grammarIds": []
+      "grammarIds": [],
+      "acceptedAnswers": [
+        "他是不是李明？"
+      ],
+      "review": "pending"
     },
     {
       "id": "ev-u01-l2-s04",
@@ -898,7 +906,11 @@
       ],
       "audio": null,
       "level": "everyday-1",
-      "grammarIds": []
+      "grammarIds": [],
+      "acceptedAnswers": [
+        "你是不是中国人？"
+      ],
+      "review": "pending"
     },
     {
       "id": "ev-u02-l3-s03",

@@ -873,7 +873,7 @@
           "options": [
             {
               "zh": "好，谢谢！",
-              "es": "Vale, ¡gracias!",
+              "es": "Está bien, ¡gracias!",
               "en": "OK, thanks!",
               "why": {
                 "es": "",
@@ -1343,7 +1343,7 @@
           "options": [
             {
               "zh": "好，我买这个。",
-              "es": "Vale, me llevo esta.",
+              "es": "Está bien, me llevo esta.",
               "en": "OK, I'll take this one.",
               "why": {
                 "es": "",

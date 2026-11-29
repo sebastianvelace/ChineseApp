@@ -513,7 +513,7 @@
           "presentation": "standard",
           "title": {
             "en": "We, you and they",
-            "es": "Nosotros, vosotros y ellos"
+            "es": "Nosotros, ustedes y ellos"
           },
           "targetWordIds": [
             "w-我们-wo3men5",
@@ -994,7 +994,7 @@
           "presentation": "standard",
           "title": {
             "en": "How many are you",
-            "es": "Cuántos sois"
+            "es": "Cuántos son"
           },
           "targetWordIds": [
             "w-没有-mei2you3",

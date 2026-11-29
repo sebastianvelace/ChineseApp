@@ -2577,7 +2577,10 @@
             "en": "Dad is a little busy today. Mom isn't busy.",
             "es": "Hoy mi papá está un poco ocupado. Mi mamá está libre."
           },
-          "review": "pending"
+          "review": "pending",
+          "acceptedAnswers": [
+            "今天爸爸有点儿忙，妈妈不忙。"
+          ]
         },
         {
           "id": "read25-06-s4",
@@ -3235,7 +3238,10 @@
             "en": "At noon Wang Lan and I go to a restaurant for lunch.",
             "es": "Al mediodía Wang Lan y yo vamos a almorzar a un restaurante."
           },
-          "review": "pending"
+          "review": "pending",
+          "acceptedAnswers": [
+            "我中午和王兰去饭店吃午饭。"
+          ]
         },
         {
           "id": "read25-08-s2",
@@ -3714,7 +3720,10 @@
             "en": "I met Wang Lan yesterday. She is very busy today.",
             "es": "Ayer vi a Wang Lan. Hoy está muy ocupada."
           },
-          "review": "pending"
+          "review": "pending",
+          "acceptedAnswers": [
+            "昨天我见了王兰，她今天很忙。"
+          ]
         },
         {
           "id": "read25-09-s3",
@@ -4240,7 +4249,10 @@
             "en": "I go to sleep at ten at night.",
             "es": "Me acuesto a las diez de la noche."
           },
-          "review": "pending"
+          "review": "pending",
+          "acceptedAnswers": [
+            "晚上我十点睡觉。"
+          ]
         }
       ],
       "review": "pending",
@@ -5259,7 +5271,10 @@
             "en": "Today my older sister and I go to a shop to buy clothes.",
             "es": "Hoy mi hermana mayor y yo vamos a una tienda a comprar ropa."
           },
-          "review": "pending"
+          "review": "pending",
+          "acceptedAnswers": [
+            "我今天和姐姐去商店买衣服。"
+          ]
         },
         {
           "id": "read25-13-s2",
@@ -5956,7 +5971,10 @@
             "en": "In the afternoon Dad drives home and I take a taxi to the restaurant.",
             "es": "Por la tarde mi papá vuelve a casa en auto y yo voy en taxi al restaurante."
           },
-          "review": "pending"
+          "review": "pending",
+          "acceptedAnswers": [
+            "爸爸下午开车回家，我坐出租车去饭店。"
+          ]
         }
       ],
       "review": "pending",
@@ -6838,7 +6856,10 @@
             "en": "In the evening my brother wants to watch TV at home. I want to hear the film's songs again.",
             "es": "Por la noche mi hermano quiere ver televisión en casa. Yo quiero volver a escuchar las canciones de la película."
           },
-          "review": "pending"
+          "review": "pending",
+          "acceptedAnswers": [
+            "弟弟晚上想在家看电视，我想再听一下电影里的歌。"
+          ]
         }
       ],
       "review": "pending",

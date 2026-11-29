@@ -21,7 +21,10 @@
         "en": "Hello!",
         "es": "¡Hola!"
       },
-      "review": "pending"
+      "review": "pending",
+      "acceptedAnswers": [
+        "您好！"
+      ]
     },
     {
       "id": "h25-intro-2",
@@ -48,7 +51,7 @@
       "level": "hsk1-2025",
       "translation": {
         "en": "Hello!",
-        "es": "¡Hola!"
+        "es": "¡Hola! (trato respetuoso)"
       },
       "review": "pending"
     },
@@ -559,7 +562,7 @@
       ],
       "translation": {
         "en": "I know how to speak Mandarin.",
-        "es": "Sé hablar mandarín."
+        "es": "Sé hablar chino."
       }
     },
     {
@@ -626,7 +629,10 @@
       "translation": {
         "en": "I'm busy today and can't go.",
         "es": "Hoy estoy ocupado y no puedo ir."
-      }
+      },
+      "acceptedAnswers": [
+        "今天我很忙，不能去。"
+      ]
     },
     {
       "id": "g25-1-2.2.1-1-example-3",
@@ -706,8 +712,8 @@
         }
       ],
       "translation": {
-        "en": "I'd like to drink tea.",
-        "es": "Me gustaría tomar té."
+        "en": "I want to drink tea.",
+        "es": "Quiero tomar té."
       }
     },
     {
@@ -1032,7 +1038,10 @@
       "translation": {
         "en": "She attended class in the morning.",
         "es": "Ella fue a clase por la mañana."
-      }
+      },
+      "acceptedAnswers": [
+        "上午她上了课。"
+      ]
     },
     {
       "id": "g25-1-2.2.2-1-example-3",
@@ -1076,7 +1085,10 @@
       "translation": {
         "en": "I got sick yesterday.",
         "es": "Ayer me enfermé."
-      }
+      },
+      "acceptedAnswers": [
+        "昨天我生病了。"
+      ]
     },
     {
       "id": "g25-1-2.3.1-1-example-1",
@@ -1200,8 +1212,8 @@
         }
       ],
       "translation": {
-        "en": "What kind of person do you know?",
-        "es": "¿A qué tipo de persona conoces?"
+        "en": "What kind of people do you know?",
+        "es": "¿Qué tipo de personas conoces?"
       }
     },
     {
@@ -2190,7 +2202,10 @@
       "translation": {
         "en": "She is busy today.",
         "es": "Hoy está ocupada."
-      }
+      },
+      "acceptedAnswers": [
+        "今天她很忙。"
+      ]
     },
     {
       "id": "g25-1-2.6.2-1-example-1",
@@ -2365,7 +2380,7 @@
       ],
       "translation": {
         "en": "I'm looking for my phone right now.",
-        "es": "Estoy buscando mi celular ahora."
+        "es": "Ahora mismo estoy buscando mi celular."
       }
     },
     {
@@ -2542,7 +2557,10 @@
       "translation": {
         "en": "We will go again tomorrow.",
         "es": "Mañana volveremos a ir."
-      }
+      },
+      "acceptedAnswers": [
+        "我们明天再去。"
+      ]
     },
     {
       "id": "g25-1-2.6.4-1-example-3",
@@ -2878,7 +2896,10 @@
       "translation": {
         "en": "I didn't go yesterday.",
         "es": "Ayer no fui."
-      }
+      },
+      "acceptedAnswers": [
+        "昨天我没去。"
+      ]
     },
     {
       "id": "g25-1-2.7.1-1-example-1",
@@ -3746,7 +3767,10 @@
       "translation": {
         "en": "Let's meet tomorrow.",
         "es": "Veámonos mañana."
-      }
+      },
+      "acceptedAnswers": [
+        "明天我们见吧。"
+      ]
     },
     {
       "id": "g25-1-2.10-1-example-1",
@@ -4773,7 +4797,7 @@
       ],
       "translation": {
         "en": "The cup is on the table.",
-        "es": "La taza está sobre la mesa."
+        "es": "El vaso está sobre la mesa."
       }
     },
     {
@@ -5554,7 +5578,10 @@
       "translation": {
         "en": "I study Mandarin today.",
         "es": "Hoy estudio mandarín."
-      }
+      },
+      "acceptedAnswers": [
+        "今天我学汉语。"
+      ]
     },
     {
       "id": "g25-1-4.5-1-example-2",
@@ -5654,7 +5681,10 @@
       "translation": {
         "en": "I attended class at school yesterday.",
         "es": "Ayer fui a clase en la escuela."
-      }
+      },
+      "acceptedAnswers": [
+        "昨天我在学校上课。"
+      ]
     },
     {
       "id": "g25-1-4.6.1-1-example-1",
@@ -5974,8 +6004,8 @@
         }
       ],
       "translation": {
-        "en": "You are very kind.",
-        "es": "Es usted muy amable."
+        "en": "You are very well.",
+        "es": "Usted está muy bien."
       }
     },
     {
@@ -6642,8 +6672,8 @@
         }
       ],
       "translation": {
-        "en": "Do you want to drink tea?",
-        "es": "¿Quieres tomar té?"
+        "en": "Do you drink tea or not?",
+        "es": "¿Tomas té o no?"
       }
     },
     {
@@ -6775,7 +6805,7 @@
       ],
       "translation": {
         "en": "Please have some tea.",
-        "es": "Por favor, toma té."
+        "es": "Toma un poco de té, por favor."
       }
     },
     {
@@ -7367,7 +7397,7 @@
       ],
       "translation": {
         "en": "The train station is over by the shop.",
-        "es": "Por la tienda está la estación de tren."
+        "es": "Allá, junto a la tienda, está la estación de tren."
       }
     },
     {
@@ -8636,7 +8666,10 @@
       "translation": {
         "en": "I bought a book yesterday.",
         "es": "Ayer compré un libro."
-      }
+      },
+      "acceptedAnswers": [
+        "昨天我买了一本书。"
+      ]
     },
     {
       "id": "g25-1-6.1.1-1-example-2",

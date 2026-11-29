@@ -2828,7 +2828,7 @@
                 "pinyin": "nǐmen xuéxiào yǒu duōshao xuésheng?",
                 "translation": {
                   "en": "How many students does your school have?",
-                  "es": "¿Cuántos estudiantes tiene vuestra escuela?"
+                  "es": "¿Cuántos estudiantes tiene su escuela?"
                 },
                 "tokens": [
                   {
@@ -2870,7 +2870,7 @@
             ],
             "translation": {
               "en": "How many students does your school have?",
-              "es": "¿Cuántos estudiantes tiene vuestra escuela?"
+              "es": "¿Cuántos estudiantes tiene su escuela?"
             },
             "source": "hsk1-vocabulary.pdf"
           },
@@ -3993,7 +3993,7 @@
           "pos": "adj",
           "gloss": {
             "en": "OK; all right",
-            "es": "vale; de acuerdo"
+            "es": "de acuerdo; está bien"
           },
           "dictionaryExample": {
             "id": "hsk1-w035-s2-ex",
@@ -4004,7 +4004,7 @@
                 "pinyin": "nǐ tīng wǒ shuō, hǎo ma?",
                 "translation": {
                   "en": "Listen to me, OK?",
-                  "es": "Escúchame, ¿vale?"
+                  "es": "Escúchame, ¿te parece?"
                 },
                 "tokens": [
                   {
@@ -4056,7 +4056,7 @@
             ],
             "translation": {
               "en": "Listen to me, OK?",
-              "es": "Escúchame, ¿vale?"
+              "es": "Escúchame, ¿te parece?"
             },
             "source": "hsk1-vocabulary.pdf"
           },

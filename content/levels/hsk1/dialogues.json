@@ -107,7 +107,11 @@
           "audio": null,
           "speaker": "A",
           "level": "hsk1",
-          "grammarIds": []
+          "grammarIds": [],
+          "acceptedAnswers": [
+            "你是不是李明？"
+          ],
+          "review": "pending"
         },
         {
           "id": "hsk1-u01-d01-l04",
@@ -745,7 +749,11 @@
           "audio": null,
           "speaker": "A",
           "level": "hsk1",
-          "grammarIds": []
+          "grammarIds": [],
+          "acceptedAnswers": [
+            "他是不是学生？"
+          ],
+          "review": "pending"
         },
         {
           "id": "hsk1-u03-d01-l04",
@@ -932,7 +940,7 @@
           "pinyin": "nǐmen jǐ gè rén?",
           "translation": {
             "en": "How many of you are there?",
-            "es": "¿Cuántos sois?"
+            "es": "¿Cuántos son ustedes?"
           },
           "tokens": [
             {
@@ -967,7 +975,8 @@
           "audio": null,
           "speaker": "A",
           "level": "hsk1",
-          "grammarIds": []
+          "grammarIds": [],
+          "review": "pending"
         },
         {
           "id": "hsk1-u04-d01-l02",
@@ -1447,7 +1456,11 @@
           "audio": null,
           "speaker": "A",
           "level": "hsk1",
-          "grammarIds": []
+          "grammarIds": [],
+          "acceptedAnswers": [
+            "你有没有儿子？"
+          ],
+          "review": "pending"
         },
         {
           "id": "hsk1-u05-d01-l06",
@@ -1528,8 +1541,8 @@
           "hanzi": "我想喝茶。",
           "pinyin": "wǒ xiǎng hē chá.",
           "translation": {
-            "en": "I'd like tea.",
-            "es": "Quiero té."
+            "en": "I want to drink tea.",
+            "es": "Quiero tomar té."
           },
           "tokens": [
             {
@@ -1564,7 +1577,8 @@
           "audio": null,
           "speaker": "B",
           "level": "hsk1",
-          "grammarIds": []
+          "grammarIds": [],
+          "review": "pending"
         },
         {
           "id": "hsk1-u06-d01-l03",
@@ -1852,7 +1866,7 @@
           "pinyin": "jīntiān xīngqī jǐ?",
           "translation": {
             "en": "What day of the week is it?",
-            "es": "¿Qué día de la semana es?"
+            "es": "¿Qué día de la semana es hoy?"
           },
           "tokens": [
             {
@@ -1881,7 +1895,8 @@
           "audio": null,
           "speaker": "A",
           "level": "hsk1",
-          "grammarIds": []
+          "grammarIds": [],
+          "review": "pending"
         },
         {
           "id": "hsk1-u07-d01-l04",
@@ -2958,7 +2973,7 @@
           "pinyin": "nǐmen zěnme qù fàndiàn?",
           "translation": {
             "en": "How are you getting to the hotel?",
-            "es": "¿Cómo vais al hotel?"
+            "es": "¿Cómo van al hotel?"
           },
           "tokens": [
             {
@@ -3038,7 +3053,7 @@
           "pinyin": "wèi, nǐ shì Wáng lǎoshī ma?",
           "translation": {
             "en": "Hello? Are you Teacher Wang?",
-            "es": "¿Aló? ¿Es usted la profesora Wang?"
+            "es": "¿Aló? ¿Eres la profesora Wang?"
           },
           "tokens": [
             {
@@ -3089,7 +3104,8 @@
           "audio": null,
           "speaker": "A",
           "level": "hsk1",
-          "grammarIds": []
+          "grammarIds": [],
+          "review": "pending"
         },
         {
           "id": "hsk1-u12-d01-l02",
@@ -3144,7 +3160,7 @@
           "pinyin": "nǐ shì Wáng lǎoshī ma?",
           "translation": {
             "en": "Are you Teacher Wang?",
-            "es": "¿Es usted la profesora Wang?"
+            "es": "¿Eres la profesora Wang?"
           },
           "tokens": [
             {
@@ -3185,7 +3201,11 @@
           "audio": null,
           "speaker": "A",
           "level": "hsk1",
-          "grammarIds": []
+          "grammarIds": [],
+          "review": "pending",
+          "acceptedAnswers": [
+            "你是不是王老师？"
+          ]
         },
         {
           "id": "hsk1-u12-d01-l04",
@@ -3484,7 +3504,7 @@
           "pinyin": "wǒmen qù kàn diànyǐng, hǎo ma?",
           "translation": {
             "en": "Let's go see a movie, OK?",
-            "es": "Vamos a ver una película, ¿vale?"
+            "es": "Vamos a ver una película, ¿te parece?"
           },
           "tokens": [
             {
@@ -3535,7 +3555,8 @@
           "audio": null,
           "speaker": "A",
           "level": "hsk1",
-          "grammarIds": []
+          "grammarIds": [],
+          "review": "pending"
         },
         {
           "id": "hsk1-u13-d01-l06",
@@ -3543,7 +3564,7 @@
           "pinyin": "hǎo!",
           "translation": {
             "en": "OK!",
-            "es": "¡Vale!"
+            "es": "¡Bien!"
           },
           "tokens": [
             {
@@ -3560,7 +3581,8 @@
           "audio": null,
           "speaker": "B",
           "level": "hsk1",
-          "grammarIds": []
+          "grammarIds": [],
+          "review": "pending"
         }
       ]
     },

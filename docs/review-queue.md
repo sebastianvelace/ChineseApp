@@ -4,7 +4,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 ## h25-u01
 
-- `h25-intro-1` 你好！
+- `h25-intro-1` 你好！ (accepted variants: 您好！)
 - `h25-intro-2` 您好！
 - `h25-intro-3` 我是老师。
 - `h25-intro-4` 你是老师吗？
@@ -20,6 +20,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-5.2.2-1-example-1` 你是老师吗？
 - `g25-1-5.2.2-1-example-2` 我是李明吗？
 - `g25-1-5.2.2-1-example-3` 老师，您好吗？
+- `hsk1-u01-l1-s01` 你好！
+- `hsk1-u01-l3-s01` 谢谢你！ (accepted variants: 谢谢！)
 - `read25-01-s1` 李明：老师，您好！
 - `read25-01-s2` 王兰：你好！我是王老师。你是李明吗？
 - `read25-01-s3` 李明：是。王老师，对不起！
@@ -51,6 +53,10 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-5.3.1-1-example-1` 我是老师。
 - `g25-1-5.3.1-1-example-2` 您是王老师吗？
 - `g25-1-5.3.1-1-example-3` 我是李明。
+- `hsk1-u02-l1-s03` 我叫王兰，你呢？
+- `hsk1-u02-l2-s01` 我是中国人。
+- `hsk1-u02-l3-s02` 我很好。
+- `hsk1-u02-l3-s05` 我很高兴。
 - `read25-02-s1` 王兰：你好！请问，你叫什么名字？
 - `read25-02-s2` 李明：我叫李明。你呢？
 - `read25-02-s3` 王兰：我叫王兰。我是中国人。我学汉语，你也学汉语吗？
@@ -83,12 +89,13 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-5.4.1-1-example-1` 我叫李明，我学汉语。
 - `g25-1-5.4.1-1-example-2` 王老师很高兴，我很好。
 - `g25-1-5.4.1-1-example-3` 我叫王兰，你叫什么名字？
+- `hsk1-u01-l2-s02` 他是李明吗？ (accepted variants: 他是不是李明？)
 - `read25-03-s1` 大家好！我叫王兰，是学生。
 - `read25-03-s2` 李明是我的同学，也是我的朋友。
 - `read25-03-s3` 我们学汉语。她们也学汉语。
 - `read25-03-s4` 王先生是我们的老师。他是中国人。
 - `read25-03-s5` 我们很高兴认识他。
-- `h25-u03-dialogue-1` 他是你的老师吗？
+- `h25-u03-dialogue-1` 他是你的老师吗？ (accepted variants: 他是不是你的老师？)
 - `h25-u03-dialogue-2` 不是。他是我的同学。
 - `w-大家-da4jia1` 大家 (dàjiā)
 - `w-对-dui4` 对 (duì)
@@ -113,6 +120,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-5.2.2-2-example-1` 你叫什么名字？
 - `g25-1-5.2.2-2-example-2` 您叫什么？
 - `g25-1-5.2.2-2-example-3` 你学什么？
+- `hsk1-u04-l3-s01` 你们几个人？
 - `read25-04-s1` 王老师：我们有多少个学生？
 - `read25-04-s2` 李明：我们有十个学生。您问王兰。
 - `read25-04-s3` 王兰：对，十个学生，两个老师。
@@ -170,9 +178,10 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-5.3.2-1-example-1` 我有一个哥哥。
 - `g25-1-5.3.2-1-example-2` 她没有弟弟。
 - `g25-1-5.3.2-1-example-3` 我家有五口人。
+- `hsk1-u05-l2-s02` 你有儿子吗？ (accepted variants: 你有没有儿子？)
 - `read25-06-s1` 我妹妹七岁。她是个很好的孩子。
 - `read25-06-s2` 她的朋友也七岁。她们都是学生。
-- `read25-06-s3` 爸爸今天有点儿忙，妈妈不忙。
+- `read25-06-s3` 爸爸今天有点儿忙，妈妈不忙。 (accepted variants: 今天爸爸有点儿忙，妈妈不忙。)
 - `read25-06-s4` 妈妈认识妹妹的朋友，她很高兴。
 - `h25-u06-dialogue-1` 你弟弟多大了？
 - `h25-u06-dialogue-2` 他六岁。
@@ -195,7 +204,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 - `g25-1-2.6.1-1-example-1` 她很高兴。
 - `g25-1-2.6.1-1-example-2` 爸爸有点儿忙。
-- `g25-1-2.6.1-1-example-3` 她今天很忙。
+- `g25-1-2.6.1-1-example-3` 她今天很忙。 (accepted variants: 今天她很忙。)
 - `g25-1-3.1.1-3-example-1` 我学汉语。
 - `g25-1-3.1.1-3-example-2` 她喝茶。
 - `g25-1-3.1.1-3-example-3` 我吃包子。
@@ -206,6 +215,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-5.4.2-1-example-2` 妈妈喝茶，我也喝茶。
 - `g25-1-5.4.2-1-example-3` 老师很高兴，我也很高兴。
 - `hsk1-u06-l1-s02` 你喝水吗？
+- `hsk1-u06-l3-s01` 我想喝茶。
 - `read25-07-s1` 早上，我想吃面包，也想喝牛奶。
 - `read25-07-s2` 爸爸不喝牛奶，他想喝茶。
 - `read25-07-s3` 妈妈想吃包子。我妹妹要两个鸡蛋。
@@ -242,7 +252,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-5.3.5-1-example-2` 他给我一杯茶。
 - `g25-1-5.3.5-1-example-3` 老师给我一个包子。
 - `hsk1-u08-l2-s03` 你中午吃什么？ (accepted variants: 中午你吃什么？)
-- `read25-08-s1` 中午我和王兰去饭店吃午饭。
+- `read25-08-s1` 中午我和王兰去饭店吃午饭。 (accepted variants: 我中午和王兰去饭店吃午饭。)
 - `read25-08-s2` 王兰要一杯茶，也要一些水果。
 - `read25-08-s3` 我想吃饺子。饭店的饺子很好吃。
 - `read25-08-s4` 王兰想吃一个苹果，我也想吃一个。
@@ -281,7 +291,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `hsk1-u07-l1-s04` 昨天我很好。 (accepted variants: 我昨天很好。)
 - `hsk1-u07-l3-s04` 我们现在去。 (accepted variants: 现在我们去。)
 - `read25-09-s1` 今天是星期日，昨天是星期六。
-- `read25-09-s2` 我昨天见了王兰，她今天很忙。
+- `read25-09-s2` 我昨天见了王兰，她今天很忙。 (accepted variants: 昨天我见了王兰，她今天很忙。)
 - `read25-09-s3` 明天是星期一，我们可以见。
 - `read25-09-s4` 今年十二月，我们还想见老师。
 - `h25-u09-dialogue-1` 今天星期几？
@@ -315,8 +325,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read25-10-s1` 我早上六点半起床。妈妈七点上班。
 - `read25-10-s2` 上午我喝一杯水。中午我吃午饭。
 - `read25-10-s3` 爸爸下午五点下班。晚上我们吃晚饭。
-- `read25-10-s4` 我晚上十点睡觉。
-- `h25-u10-dialogue-1` 你早上几点起床？
+- `read25-10-s4` 我晚上十点睡觉。 (accepted variants: 晚上我十点睡觉。)
+- `h25-u10-dialogue-1` 你早上几点起床？ (accepted variants: 早上你几点起床？)
 - `h25-u10-dialogue-2` 六点半。
 - `w-白天-bai2tian1` 白天 (báitiān)
 - `w-分-fen1` 分 (fēn)
@@ -340,7 +350,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 ## h25-u11
 
 - `g25-1-2.2.1-1-example-1` 我会说汉语。
-- `g25-1-2.2.1-1-example-2` 我今天很忙，不能去。
+- `g25-1-2.2.1-1-example-2` 我今天很忙，不能去。 (accepted variants: 今天我很忙，不能去。)
 - `g25-1-2.2.1-1-example-3` 她会做饭。
 - `g25-1-2.8.1-1-example-1` 李明和王兰学汉语。
 - `g25-1-2.8.1-1-example-2` 爸爸和妈妈在家。
@@ -355,7 +365,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read25-11-s2` 上午八点，我和同学去学校上课。
 - `read25-11-s3` 我们和王老师读书、写汉字。
 - `read25-11-s4` 十点下课，我和王兰吃早饭。
-- `h25-u11-dialogue-1` 你今天上什么课？
+- `h25-u11-dialogue-1` 你今天上什么课？ (accepted variants: 今天你上什么课？)
 - `h25-u11-dialogue-2` 我上汉语课。
 - `w-大学-da4xue2` 大学 (dàxué)
 - `w-大学生-da4xue2sheng1` 大学生 (dàxuéshēng)
@@ -389,9 +399,9 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-3.1.2-2-example-1` 我在家喝茶。
 - `g25-1-3.1.2-2-example-2` 他对妈妈很好。
 - `g25-1-3.1.2-2-example-3` 我和同学上课。
-- `g25-1-4.5-1-example-1` 我今天学汉语。
+- `g25-1-4.5-1-example-1` 我今天学汉语。 (accepted variants: 今天我学汉语。)
 - `g25-1-4.5-1-example-2` 她在家喝茶。
-- `g25-1-4.5-1-example-3` 我昨天在学校上课。
+- `g25-1-4.5-1-example-3` 我昨天在学校上课。 (accepted variants: 昨天我在学校上课。)
 - `read25-12-s1` 王兰：请问，学校在哪儿？
 - `read25-12-s2` 李明：学校在这边，饭店在那边。
 - `read25-12-s3` 王兰：饭店外边有两个人。他们是老师吗？
@@ -437,7 +447,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-7.1-1-example-1` 这件衣服八十元。
 - `g25-1-7.1-1-example-2` 一杯茶三块钱。
 - `g25-1-7.1-1-example-3` 一个包子一元。
-- `read25-13-s1` 今天我和姐姐去商店买衣服。
+- `read25-13-s1` 今天我和姐姐去商店买衣服。 (accepted variants: 我今天和姐姐去商店买衣服。)
 - `read25-13-s2` 我问一件衣服多少钱。这件衣服一百元。
 - `read25-13-s3` 姐姐说太贵了。她买了一件便宜的。
 - `read25-13-s4` 新衣服很好看。我也想买一件。
@@ -482,7 +492,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read25-14-s1` 上午九点，我和妈妈坐火车到北京。
 - `read25-14-s2` 爸爸在火车站外边。他开车来。
 - `read25-14-s3` 我们坐爸爸的车去学校。
-- `read25-14-s4` 下午爸爸开车回家，我坐出租车去饭店。
+- `read25-14-s4` 下午爸爸开车回家，我坐出租车去饭店。 (accepted variants: 爸爸下午开车回家，我坐出租车去饭店。)
 - `h25-u14-dialogue-1` 你怎么回家？
 - `h25-u14-dialogue-2` 我坐出租车回家。
 - `w-到-dao4` 到 (dào)
@@ -507,7 +517,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-2.6.3-1-example-3` 我们正在写字。
 - `g25-1-2.6.6-1-example-1` 我不是老师。
 - `g25-1-2.6.6-1-example-2` 我没有哥哥。
-- `g25-1-2.6.6-1-example-3` 我昨天没去。
+- `g25-1-2.6.6-1-example-3` 我昨天没去。 (accepted variants: 昨天我没去。)
 - `g25-1-2.10-1-example-1` 喂，你是王兰吗？
 - `g25-1-2.10-1-example-2` 喂，我是李明。
 - `g25-1-2.10-1-example-3` 喂，你听见了吗？
@@ -540,9 +550,9 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 ## h25-u16
 
 - `g25-1-2.6.4-1-example-1` 我想再看电影。
-- `g25-1-2.6.4-1-example-2` 明天我们再去。
+- `g25-1-2.6.4-1-example-2` 明天我们再去。 (accepted variants: 我们明天再去。)
 - `g25-1-2.6.4-1-example-3` 你再说一下。
-- `g25-1-6.1.1-1-example-1` 我昨天买了一本书。
+- `g25-1-6.1.1-1-example-1` 我昨天买了一本书。 (accepted variants: 昨天我买了一本书。)
 - `g25-1-6.1.1-1-example-2` 爸爸喝了两杯茶。
 - `g25-1-6.1.1-1-example-3` 她写了三个字。
 - `g25-1-6.1.3-3-example-1` 他睡觉呢。
@@ -551,10 +561,11 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-7.1-2-example-1` 今天上第一课。
 - `g25-1-7.1-2-example-2` 这是我上课的第一天。
 - `g25-1-7.1-2-example-3` 我看第二课。
+- `hsk1-u13-l1-s04` 我们去看电影，好吗？
 - `read25-16-s1` 星期天我和弟弟去电影院看电影。
 - `read25-16-s2` 下午两点去，四点回家。
 - `read25-16-s3` 电影很好看，电影里的歌也好听。
-- `read25-16-s4` 晚上弟弟想在家看电视，我想再听一下电影里的歌。
+- `read25-16-s4` 晚上弟弟想在家看电视，我想再听一下电影里的歌。 (accepted variants: 弟弟晚上想在家看电视，我想再听一下电影里的歌。)
 - `h25-u16-dialogue-1` 电影好看吗？
 - `h25-u16-dialogue-2` 很好看。我想再看。
 - `w-唱-chang4` 唱 (chàng)
@@ -577,7 +588,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 - `g25-1-2.9.3-1-example-1` 你是学生吗？
 - `g25-1-2.9.3-1-example-2` 我叫王兰，你呢？
-- `g25-1-2.9.3-1-example-3` 我们明天见吧。
+- `g25-1-2.9.3-1-example-3` 我们明天见吧。 (accepted variants: 明天我们见吧。)
 - `g25-1-5.2.4-1-example-1` 太贵了！
 - `g25-1-5.2.4-1-example-2` 她真好！
 - `g25-1-5.2.4-1-example-3` 太热了！
@@ -587,6 +598,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-6.1.3-1-example-1` 她在读书。
 - `g25-1-6.1.3-1-example-2` 大家正在喝茶。
 - `g25-1-6.1.3-1-example-3` 我正在找手机。
+- `hsk1-u03-l3-s05` 你是医生吗？ (accepted variants: 你是不是医生？)
 - `read25-17-s1` 昨天的天气非常热，今天很冷。
 - `read25-17-s2` 早上外边下雨了，我和妹妹在家。
 - `read25-17-s3` 妹妹想去学校，我说今天是星期天。
@@ -597,7 +609,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read25-18-s4` 下午她说没事了。我们都很高兴。
 - `h25-u17-dialogue-1` 今天外边冷吗？
 - `h25-u17-dialogue-2` 很冷。下雨了。
-- `h25-u18-dialogue-1` 你今天去医院吗？
+- `h25-u18-dialogue-1` 你今天去医院吗？ (accepted variants: 今天你去医院吗？)
 - `h25-u18-dialogue-2` 不去了。我想在家休息。
 - `w-病-bing4` 病 (bìng)
 - `w-穿-chuan1` 穿 (chuān)
@@ -618,8 +630,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-2.1.1-1-example-2` 我在房间里。
 - `g25-1-2.1.1-1-example-3` 老师在学校外边。
 - `g25-1-2.2.2-1-example-1` 我们上汉语课。
-- `g25-1-2.2.2-1-example-2` 她上午上了课。
-- `g25-1-2.2.2-1-example-3` 我昨天生病了。
+- `g25-1-2.2.2-1-example-2` 她上午上了课。 (accepted variants: 上午她上了课。)
+- `g25-1-2.2.2-1-example-3` 我昨天生病了。 (accepted variants: 昨天我生病了。)
 - `g25-1-3.1.2-3-example-1` 杯子在桌子上。
 - `g25-1-3.1.2-3-example-2` 我在学校外边。
 - `g25-1-3.1.2-3-example-3` 她在饭店后面。
@@ -669,7 +681,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 ## ev25-u03
 
-- `ev25-u03-dialogue-1` 他是你的老师吗？
+- `ev25-u03-dialogue-1` 他是你的老师吗？ (accepted variants: 他是不是你的老师？)
 - `ev25-u03-dialogue-2` 不是。他是我的同学。
 - Culture note `ev25-u03-tt`
 
@@ -717,13 +729,13 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 ## ev25-u10
 
-- `ev25-u10-dialogue-1` 你早上几点起床？
+- `ev25-u10-dialogue-1` 你早上几点起床？ (accepted variants: 早上你几点起床？)
 - `ev25-u10-dialogue-2` 六点半。
 - Culture note `ev25-u10-tt`
 
 ## ev25-u11
 
-- `ev25-u11-dialogue-1` 你今天上什么课？
+- `ev25-u11-dialogue-1` 你今天上什么课？ (accepted variants: 今天你上什么课？)
 - `ev25-u11-dialogue-2` 我上汉语课。
 - Culture note `ev25-u11-tt`
 
@@ -755,7 +767,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 - `ev25-u17-dialogue-1` 今天外边冷吗？
 - `ev25-u17-dialogue-2` 很冷。下雨了。
-- `ev25-u18-dialogue-1` 你今天去医院吗？
+- `ev25-u18-dialogue-1` 你今天去医院吗？ (accepted variants: 今天你去医院吗？)
 - `ev25-u18-dialogue-2` 不去了。我想在家休息。
 - Culture note `ev25-u17-tt`
 
@@ -767,11 +779,37 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `ev25-u20-dialogue-2` 好！我们中午见吧。
 - Culture note `ev25-u18-tt`
 
+## hsk1-u01
+
+- `hsk1-u01-d01-l03` 你是李明吗？ (accepted variants: 你是不是李明？)
+
+## hsk1-u02
+
+- `hsk1-u02-l2-s02` 你是中国人吗？ (accepted variants: 你是不是中国人？)
+
+## hsk1-u03
+
+- `hsk1-u03-l2-s04` 你是老师吗？ (accepted variants: 你是不是老师？)
+- `hsk1-u03-d01-l03` 他是学生吗？ (accepted variants: 他是不是学生？)
+
+## hsk1-u04
+
+- `hsk1-u04-d01-l01` 你们几个人？
+
+## hsk1-u05
+
+- `hsk1-u05-d01-l05` 你有儿子吗？ (accepted variants: 你有没有儿子？)
+
+## hsk1-u06
+
+- `hsk1-u06-d01-l02` 我想喝茶。
+
 ## hsk1-u07
 
 - `hsk1-u07-l1-s01` 今天我很高兴。 (accepted variants: 我今天很高兴。)
 - `hsk1-u07-l1-s03` 今天你想吃什么？ (accepted variants: 你今天想吃什么？)
 - `read-dates-s03` 昨天是星期日。
+- `hsk1-u07-d01-l03` 今天星期几？
 - `hsk1-u07-d01-l05` 你明天去朋友家吗？ (accepted variants: 明天你去朋友家吗？)
 
 ## hsk1-u08
@@ -784,12 +822,39 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 - `read-beijing-s05` 我们去饭店吃中国菜。
 
+## hsk1-u12
+
+- `hsk1-u12-d01-l01` 喂，你是王老师吗？
+- `hsk1-u12-d01-l03` 你是王老师吗？ (accepted variants: 你是不是王老师？)
+
+## hsk1-u13
+
+- `hsk1-u13-d01-l05` 我们去看电影，好吗？
+- `hsk1-u13-d01-l06` 好！
+
+## ev-u01
+
+- `ev-u01-l2-s01` 你是李明吗？ (accepted variants: 你是不是李明？)
+- `ev-u01-l2-s03` 他是李明吗？ (accepted variants: 他是不是李明？)
+- `ev-u01-d01-l04` 你是李明吗？ (accepted variants: 你是不是李明？)
+
+## ev-u02
+
+- `ev-u02-l3-s02` 你是中国人吗？ (accepted variants: 你是不是中国人？)
+- `ev-u02-d01-l04` 他是中国人吗？ (accepted variants: 他是不是中国人？)
+- `ev-u02-d01-l06` 我是中国人。
+
 ## ev-u05
 
 - `ev-u05-l1-s03` 今天我喝茶。 (accepted variants: 我今天喝茶。)
 - `ev-u05-l1-s04` 明天我吃米饭。 (accepted variants: 我明天吃米饭。)
 - `ev-u05-l3-s03` 昨天我没在家。 (accepted variants: 我昨天没在家。)
 - `ev-u05-d01-l06` 昨天我没去。明天我去。 (accepted variants: 我昨天没去。明天我去。)
+
+## ev-u06
+
+- `ev-u06-d01-l05` 好。我们也去看电影，怎么样？
+- `ev-u06-d01-l06` 好，我们去吧。
 
 ## hsk1-mock-01
 

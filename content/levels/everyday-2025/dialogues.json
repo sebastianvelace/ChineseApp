@@ -282,7 +282,10 @@
           "review": "pending",
           "id": "ev25-u03-dialogue-1",
           "level": "everyday-2025",
-          "speaker": "A"
+          "speaker": "A",
+          "acceptedAnswers": [
+            "他是不是你的老师？"
+          ]
         },
         {
           "hanzi": "不是。他是我的同学。",
@@ -826,8 +829,8 @@
             }
           ],
           "translation": {
-            "en": "Would you like some tea?",
-            "es": "¿Quieres té?"
+            "en": "Do you drink tea or not?",
+            "es": "¿Tomas té o no?"
           },
           "review": "pending",
           "id": "ev25-u08-dialogue-1",
@@ -927,7 +930,7 @@
           ],
           "translation": {
             "en": "What day is it today?",
-            "es": "¿Qué día es hoy?"
+            "es": "¿Qué día de la semana es hoy?"
           },
           "review": "pending",
           "id": "ev25-u09-dialogue-1",
@@ -1016,7 +1019,10 @@
           "review": "pending",
           "id": "ev25-u10-dialogue-1",
           "level": "everyday-2025",
-          "speaker": "A"
+          "speaker": "A",
+          "acceptedAnswers": [
+            "早上你几点起床？"
+          ]
         },
         {
           "hanzi": "六点半。",
@@ -1106,7 +1112,10 @@
           "review": "pending",
           "id": "ev25-u11-dialogue-1",
           "level": "everyday-2025",
-          "speaker": "A"
+          "speaker": "A",
+          "acceptedAnswers": [
+            "今天你上什么课？"
+          ]
         },
         {
           "hanzi": "我上汉语课。",
@@ -1794,7 +1803,10 @@
           "review": "pending",
           "id": "ev25-u18-dialogue-1",
           "level": "everyday-2025",
-          "speaker": "A"
+          "speaker": "A",
+          "acceptedAnswers": [
+            "今天你去医院吗？"
+          ]
         },
         {
           "hanzi": "不去了。我想在家休息。",
