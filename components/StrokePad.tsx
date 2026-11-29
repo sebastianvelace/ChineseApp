@@ -74,10 +74,22 @@ function StrokePadInner({
   const [done, setDone] = useState(0);
   const [status, setStatus] = useState<"idle" | "good" | "miss" | "watching">("idle");
   const startQuiz = useRef<() => void>(() => undefined);
+  // One result per pad: a second "Show me" tap or a late timer must not answer the next question.
+  const resolved = useRef(false);
+  const giveUpTimer = useRef<number | undefined>(undefined);
+  const [givingUp, setGivingUp] = useState(false);
+  const report = (ok: boolean, mistakes: number) => {
+    if (resolved.current) return;
+    resolved.current = true;
+    window.clearTimeout(giveUpTimer.current);
+    onResultRef.current(ok, mistakes);
+  };
 
   useEffect(() => {
     onResultRef.current = onResult;
   }, [onResult]);
+
+  useEffect(() => () => window.clearTimeout(giveUpTimer.current), []);
 
   useEffect(() => {
     let dead = false;
@@ -118,7 +130,7 @@ function StrokePadInner({
             if (!dead) setStatus("miss");
           },
           onComplete: (summary) => {
-            if (!dead) onResultRef.current(true, summary?.totalMistakes ?? 0);
+            if (!dead) report(true, summary?.totalMistakes ?? 0);
           },
         });
       };
@@ -151,7 +163,7 @@ function StrokePadInner({
       </p>
       {state === "loading" ? <p className="mt-1 text-base text-muted">{t("stroke.loading")}</p> : null}
       {state === "missing" ? <p className="mt-1 text-base text-muted">{t("stroke.missing")}</p> : null}
-      {state === "ready" && !disabled ? (
+      {state === "ready" && !disabled && !givingUp ? (
         <div className="mt-3 grid w-full grid-cols-2 gap-2">
           {mode === "trace" ? (
             <button
@@ -173,15 +185,12 @@ function StrokePadInner({
             className={`btn-ghost ${mode === "trace" ? "" : "col-span-2"}`}
             onClick={() => {
               const pad = writer.current;
+              setGivingUp(true);
               pad?.cancelQuiz();
-              let settled = false;
-              const finish = () => {
-                if (settled) return;
-                settled = true;
-                onResultRef.current(false, 0);
-              };
+              const finish = () => report(false, 0);
               pad?.animateCharacter({ onComplete: finish });
-              window.setTimeout(finish, 5000);
+              // Fallback if the animation never reports back; cleared once a result is in or the pad unmounts.
+              giveUpTimer.current = window.setTimeout(finish, 5000);
             }}
           >
             {t("stroke.giveUp")}
@@ -189,7 +198,7 @@ function StrokePadInner({
         </div>
       ) : null}
       {state === "missing" && !disabled ? (
-        <button className="btn-ghost mt-4" onClick={() => onResultRef.current(false, 0)}>
+        <button className="btn-ghost mt-4" onClick={() => report(false, 0)}>
           {t("stroke.giveUp")}
         </button>
       ) : null}
