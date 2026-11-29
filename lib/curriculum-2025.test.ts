@@ -55,6 +55,10 @@ test("an old unit pass restores vocabulary without rewriting XP and only fully k
   const restored = new Set(state.seen.map(({ id }) => id));
   for (const id of unit.lessons.flatMap(lessonTargets)) assert.ok(restored.has(id), id);
   assert.equal(courseUnits(unit.id)[0].id, "hsk1-u01");
+  const lessonPasses = Object.fromEntries(unit.lessons.map(({ id }) => [id, { at, ratio: null }]));
+  const oldExport = normalizeProgress({ schemaVersion: 3, passed: lessonPasses, xpEvents });
+  for (const id of unit.lessons.flatMap(lessonTargets)) assert.ok(oldExport.seen.some((row) => row.id === id), id);
+  assert.deepEqual(oldExport.xpEvents, xpEvents);
   const current = getUnit("h25-u01")!;
   const first = current.lessons[0];
   assert.equal(canTestLesson(current, first, {}, restored), false);

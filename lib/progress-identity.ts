@@ -38,7 +38,9 @@ export function migrateContentIds(state: ProgressState): ProgressState {
     passed.set(id, existing ? combinePass(existing, row) : row);
   }
   for (const unit of archivedUnits()) {
-    const unitPass = passed.get(unit.id) ?? passed.get(`unit-test:${unit.id}`);
+    const completedLessons = unit.lessons.every((lesson) => passed.has(lesson.id));
+    const unitPass = passed.get(unit.id) ?? passed.get(`unit-test:${unit.id}`) ??
+      (completedLessons ? passed.get(unit.lessons.at(-1)?.id ?? "") : undefined);
     if (!unitPass) continue;
     for (const lesson of unit.lessons) {
       const evidence = passed.get(lesson.id) ?? unitPass;
