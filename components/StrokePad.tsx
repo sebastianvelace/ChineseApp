@@ -14,7 +14,13 @@ type Writer = {
   quiz: (opts: QuizOptions) => void;
   cancelQuiz: () => void;
   animateCharacter: (opts?: { onComplete?: () => void }) => void;
+  animateStroke: (strokeNum: number, opts?: { onComplete?: () => void }) => void;
+  hideCharacter: () => void;
+  showOutline: () => void;
 };
+
+/** How a pad ended: drawn unaided, drawn after watching the answer, or skipped. */
+export type StrokeHow = "clean" | "assisted" | "skipped";
 
 /**
  * Visible ink: the learner's stroke draws in blue and thick enough to see on a phone.
@@ -49,14 +55,20 @@ function loadStrokeData(glyph: string, onLoad: (data: never) => void, onErr: (er
 type StrokePadProps = {
   char: string;
   disabled: boolean;
-  /** Mistakes counts wrong strokes. Gave-up results report ok=false. */
-  onResult: (ok: boolean, mistakes: number) => void;
+  /** Mistakes counts wrong strokes. A skip reports ok=false; "assisted" means it was drawn after "Show me". */
+  onResult: (ok: boolean, mistakes: number, how: StrokeHow) => void;
   /** recall hides the outline so the learner writes from memory. */
   mode?: "trace" | "recall";
 };
 
 export function StrokePad(props: StrokePadProps) {
   return <StrokePadInner key={`${props.char}:${props.mode ?? "trace"}`} {...props} />;
+}
+
+/** Grid side in px, rounded so small layout jitters do not rebuild the pad. */
+function gridSize(host: HTMLElement | null): number {
+  const width = host?.parentElement?.clientWidth ?? 300;
+  return Math.max(160, Math.min(300, Math.floor(width / 20) * 20));
 }
 
 function StrokePadInner({
@@ -72,33 +84,55 @@ function StrokePadInner({
   const [state, setState] = useState<"loading" | "ready" | "missing">("loading");
   const [total, setTotal] = useState(0);
   const [done, setDone] = useState(0);
-  const [status, setStatus] = useState<"idle" | "good" | "miss" | "watching">("idle");
+  const [status, setStatus] = useState<"idle" | "good" | "miss" | "watching" | "guided">("idle");
+  const [busy, setBusy] = useState(false);
+  const [guidedOn, setGuidedOn] = useState(false);
+  const [size, setSize] = useState(0);
   const startQuiz = useRef<() => void>(() => undefined);
-  // One result per pad: a second "Show me" tap or a late timer must not answer the next question.
+  // One result per pad: a second tap or a late callback must not answer the next question.
   const resolved = useRef(false);
-  const giveUpTimer = useRef<number | undefined>(undefined);
-  const [givingUp, setGivingUp] = useState(false);
-  const report = (ok: boolean, mistakes: number) => {
+  const guided = useRef(false);
+  // Bumped to cancel an animation that is still running (skip, resize, unmount).
+  const run = useRef(0);
+  const report = (ok: boolean, mistakes: number, how: StrokeHow) => {
     if (resolved.current) return;
     resolved.current = true;
-    window.clearTimeout(giveUpTimer.current);
-    onResultRef.current(ok, mistakes);
+    run.current += 1;
+    onResultRef.current(ok, mistakes, how);
   };
 
   useEffect(() => {
     onResultRef.current = onResult;
   }, [onResult]);
 
-  useEffect(() => () => window.clearTimeout(giveUpTimer.current), []);
+  // The grid follows the screen: rotating a phone or resizing the window rebuilds it at the new size.
+  useEffect(() => {
+    const parent = host.current?.parentElement;
+    if (!parent || typeof ResizeObserver === "undefined") {
+      setSize(gridSize(host.current));
+      return;
+    }
+    setSize(gridSize(host.current));
+    let frame = 0;
+    const observer = new ResizeObserver(() => {
+      window.cancelAnimationFrame(frame);
+      frame = window.requestAnimationFrame(() => setSize((current) => (resolved.current ? current : gridSize(host.current))));
+    });
+    observer.observe(parent);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      observer.disconnect();
+    };
+  }, []);
 
   useEffect(() => {
+    if (!size) return;
     let dead = false;
     (async () => {
       const mod = await import("hanzi-writer");
       const HanziWriter = mod.default;
       if (dead || !host.current) return;
       host.current.innerHTML = "";
-      const size = Math.min(300, host.current.parentElement?.clientWidth ?? 300);
       const created = HanziWriter.create(host.current, char, {
         width: size,
         height: size,
@@ -118,9 +152,9 @@ function StrokePadInner({
       setState("ready");
       startQuiz.current = () => {
         setDone(0);
-        setStatus("idle");
+        setStatus(guided.current ? "guided" : "idle");
         created.quiz({
-          showHintAfterMisses: mode === "recall" ? 2 : 3,
+          showHintAfterMisses: guided.current ? 1 : mode === "recall" ? 2 : 3,
           onCorrectStroke: (data) => {
             if (dead) return;
             setDone(data.strokeNum + 1);
@@ -130,7 +164,7 @@ function StrokePadInner({
             if (!dead) setStatus("miss");
           },
           onComplete: (summary) => {
-            if (!dead) report(true, summary?.totalMistakes ?? 0);
+            if (!dead) report(true, summary?.totalMistakes ?? 0, guided.current ? "assisted" : "clean");
           },
         });
       };
@@ -140,11 +174,51 @@ function StrokePadInner({
     });
     return () => {
       dead = true;
+      run.current += 1;
     };
-  }, [char, mode]);
+  }, [char, mode, size]);
+
+  /** Draw the answer one stroke at a time with the counter following, then let the learner trace it. */
+  function showMe() {
+    const pad = writer.current;
+    if (!pad || busy || resolved.current) return;
+    guided.current = true;
+    setGuidedOn(true);
+    pad.cancelQuiz();
+    pad.hideCharacter();
+    setStatus("watching");
+    setDone(0);
+    setBusy(true);
+    const mine = ++run.current;
+    const step = (n: number) => {
+      if (run.current !== mine) return;
+      if (n >= total) {
+        pad.showOutline();
+        setBusy(false);
+        startQuiz.current();
+        return;
+      }
+      pad.animateStroke(n, {
+        onComplete: () => {
+          if (run.current !== mine) return;
+          setDone(n + 1);
+          step(n + 1);
+        },
+      });
+    };
+    step(0);
+  }
+
+  function skip() {
+    if (resolved.current) return;
+    writer.current?.cancelQuiz();
+    setBusy(false);
+    report(false, 0, "skipped");
+  }
 
   const feedback =
-    status === "miss" ? t("stroke.miss") : status === "watching" ? t("stroke.watching") : total ? t("stroke.count", { done, total }) : "";
+    status === "miss" ? t("stroke.miss") : status === "watching" && done === 0 ? t("stroke.watching") : status === "guided" && done === 0 ? t("stroke.guided") : total ? t("stroke.count", { done, total }) : "";
+  const canAct = state === "ready" && !disabled;
 
   return (
     <div className="flex flex-col items-center">
@@ -158,48 +232,24 @@ function StrokePadInner({
         aria-label={t("stroke.gridLabel", { char: mode === "recall" ? "" : char })}
         role="img"
       />
-      <p className={`mt-3 min-h-6 text-center text-base font-semibold ${status === "miss" ? "text-danger" : status === "good" ? "text-success" : "text-muted"}`} aria-live="polite">
+      <p className={`mt-3 min-h-6 text-center text-base font-semibold ${status === "miss" ? "text-danger" : status === "good" ? "text-success" : "text-muted"}`} aria-live="polite" data-stroke-status>
         {state === "ready" ? feedback : null}
       </p>
       {state === "loading" ? <p className="mt-1 text-base text-muted">{t("stroke.loading")}</p> : null}
       {state === "missing" ? <p className="mt-1 text-base text-muted">{t("stroke.missing")}</p> : null}
-      {state === "ready" && !disabled && !givingUp ? (
+      {canAct ? (
         <div className="mt-3 grid w-full grid-cols-2 gap-2">
-          {mode === "trace" ? (
-            <button
-              type="button"
-              className="btn-ghost"
-              onClick={() => {
-                const pad = writer.current;
-                if (!pad) return;
-                pad.cancelQuiz();
-                setStatus("watching");
-                pad.animateCharacter({ onComplete: () => startQuiz.current() });
-              }}
-            >
-              {t("stroke.watch")}
-            </button>
-          ) : null}
-          <button
-            type="button"
-            className={`btn-ghost ${mode === "trace" ? "" : "col-span-2"}`}
-            onClick={() => {
-              const pad = writer.current;
-              setGivingUp(true);
-              pad?.cancelQuiz();
-              const finish = () => report(false, 0);
-              pad?.animateCharacter({ onComplete: finish });
-              // Fallback if the animation never reports back; cleared once a result is in or the pad unmounts.
-              giveUpTimer.current = window.setTimeout(finish, 5000);
-            }}
-          >
+          <button type="button" className="btn-ghost" disabled={busy || guidedOn} onClick={showMe}>
             {t("stroke.giveUp")}
+          </button>
+          <button type="button" className="btn-ghost" onClick={skip}>
+            {t("stroke.skip")}
           </button>
         </div>
       ) : null}
       {state === "missing" && !disabled ? (
-        <button className="btn-ghost mt-4" onClick={() => report(false, 0)}>
-          {t("stroke.giveUp")}
+        <button className="btn-ghost mt-4" onClick={() => report(false, 0, "skipped")}>
+          {t("stroke.skip")}
         </button>
       ) : null}
     </div>

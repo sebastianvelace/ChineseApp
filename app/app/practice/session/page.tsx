@@ -308,7 +308,9 @@ function WriteCard({ hanzi, disabled, onDone }: { hanzi: string; disabled: boole
         char={char}
         mode="recall"
         disabled={disabled}
-        onResult={(ok, slips) => {
+        onResult={(done, slips, how) => {
+          // Watching the answer first is not recalling it: it counts as a miss for the schedule.
+          const ok = done && how === "clean";
           const sum = mistakes + slips;
           if (!ok) {
             onDone(false, sum);
