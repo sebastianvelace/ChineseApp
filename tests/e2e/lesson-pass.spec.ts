@@ -57,13 +57,13 @@ test("passing lesson 1 shows the intro, then what you learned", async ({ page })
       await page.getByRole("button", { name: "Continue", exact: true }).click();
     } else if (item.type === "stroke") {
       // Drawing is not automated: giving up counts one miss, still above the 80% pass mark.
-      await page.getByRole("button", { name: "Show me" }).click();
+      await page.getByRole("button", { name: "Skip" }).click();
       await page.getByRole("button", { name: "Continue", exact: true }).click({ timeout: 10_000 });
     }
   }
   // The missed stroke comes back once in the review phase.
-  while (await page.getByRole("button", { name: "Show me" }).isVisible().catch(() => false)) {
-    await page.getByRole("button", { name: "Show me" }).click();
+  while (await page.getByRole("button", { name: "Skip" }).isVisible().catch(() => false)) {
+    await page.getByRole("button", { name: "Skip" }).click();
     await page.getByRole("button", { name: "Continue", exact: true }).click({ timeout: 10_000 });
   }
 

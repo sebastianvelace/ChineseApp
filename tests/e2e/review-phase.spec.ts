@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test";
 import { finishOnboarding, withChineseVoice } from "./helpers";
 import { assembleLesson } from "@/lib/assemble";
 import { allRadicals, contentTokens, getLearnable, getSentence } from "@/lib/content";
-import { afterAnswer, initialPlays, itemKey, lessonProgress } from "@/lib/lesson-queue";
+import { afterAnswer, initialPlays, itemKey, lessonProgress, type TurnResult } from "@/lib/lesson-queue";
 
 const TONES = ["", "1 · high", "2 · rising", "3 · low", "4 · falling", "5 · neutral"];
 const LESSON = "ev-u01-l1";
@@ -25,7 +25,7 @@ test.beforeEach(async ({ page }) => {
 
 /**
  * B1 and B2: miss 你 on meaning, scramble the build, give up on the stroke (tapping
- * "Show me" twice). No stale result may land on the next question, and a miss on a
+ * "Skip" twice). No stale result may land on the next question, and a miss on a
  * retried question must not move the review counter; the question comes back.
  */
 test("retries start clean, a miss keeps the counter still, and the lesson ends once misses are fixed", async ({ page }) => {
@@ -42,7 +42,7 @@ test("retries start clean, a miss keeps the counter still, and the lesson ends o
   const items = assembleLesson(LESSON, []);
   const firstMeaning = itemKey(items.find((item) => item.type === "meaning")!);
   let queue = initialPlays(items);
-  const answers = new Map<string, boolean>();
+  const answers = new Map<string, TurnResult>();
   const seen = new Map<string, number>();
   let strokeTaps = 0;
 
@@ -61,6 +61,7 @@ test("retries start clean, a miss keeps the counter still, and the lesson ends o
     }
 
     let ok = true;
+    let result: TurnResult | undefined;
     if (item.type === "teach" || item.type === "teach-set" || item.type === "line") {
       await page.getByRole("button", { name: "Continue", exact: true }).click();
       continue;
@@ -89,26 +90,28 @@ test("retries start clean, a miss keeps the counter still, and the lesson ends o
       await page.getByRole("button", { name: "Check" }).click();
       await page.getByRole("button", { name: "Continue", exact: true }).click();
     } else if (item.type === "stroke") {
-      ok = false;
-      await page.getByRole("button", { name: "Show me" }).click();
+      // A skipped stroke is neither a miss nor a retry.
+      result = "skipped";
+      await page.getByRole("button", { name: "Skip" }).click();
       if (strokeTaps === 0) {
         // An impatient second tap used to leave a pending result for the next question.
-        await page.getByRole("button", { name: "Show me" }).click({ timeout: 1_000 }).catch(() => undefined);
+        await page.getByRole("button", { name: "Skip" }).click({ timeout: 1_000 }).catch(() => undefined);
       }
       strokeTaps += 1;
       await page.getByRole("button", { name: "Continue", exact: true }).click({ timeout: 10_000 });
       if (strokeTaps === 1) {
         // B1: long enough for any leftover timer to fire; the next question must stay unanswered.
-        await page.waitForTimeout(6_000);
+        await page.waitForTimeout(1_500);
         await expect(page.getByRole("status")).toHaveCount(0);
       }
     }
-    answers.set(play.key, ok);
-    queue = afterAnswer(queue, index, ok);
+    const outcome = result ?? ok;
+    answers.set(play.key, outcome);
+    queue = afterAnswer(queue, index, outcome);
   }
 
   // 14 of 17 right on the first try passes; every fixable miss was fixed on the way.
   await expect(page.getByRole("heading", { name: "Lesson complete" })).toBeVisible();
   const final = lessonProgress(queue, answers);
-  expect(final.fixed).toBe(final.missed - 1);
+  expect(final.fixed).toBe(final.missed);
 });

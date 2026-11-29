@@ -56,12 +56,12 @@ test("without a Chinese voice the notice shows and tone questions are skipped, n
       await page.getByRole("button", { name: "Check" }).click();
       await page.getByRole("button", { name: "Continue", exact: true }).click();
     } else if (item.type === "stroke") {
-      await page.getByRole("button", { name: "Show me" }).click();
+      await page.getByRole("button", { name: "Skip" }).click();
       await page.getByRole("button", { name: "Continue", exact: true }).click({ timeout: 10_000 });
     }
   }
-  while (await page.getByRole("button", { name: "Show me" }).isVisible().catch(() => false)) {
-    await page.getByRole("button", { name: "Show me" }).click();
+  while (await page.getByRole("button", { name: "Skip" }).isVisible().catch(() => false)) {
+    await page.getByRole("button", { name: "Skip" }).click();
     await page.getByRole("button", { name: "Continue", exact: true }).click({ timeout: 10_000 });
   }
   expect(skipped).toBeGreaterThan(0);
