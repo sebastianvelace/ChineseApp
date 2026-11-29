@@ -12,6 +12,8 @@ import {
   localDay,
   passNode as recordPass,
   passUnits as recordUnits,
+  markReadingDone,
+  addWordToReview,
   setPracticeSettings,
   daysThatCount,
   xpOnDay,
@@ -19,6 +21,7 @@ import {
   type PassKind,
   type Passed,
   type Profile,
+  type ReaderPrefs,
   type ProgressState,
 } from "./progress-rules";
 import { showPinyinFor, showSentencePinyin, type PinyinMode } from "./pinyin-fade";
@@ -67,6 +70,12 @@ type ProgressApi = {
   passNode: (nodeId: string, kind: PassKind, info?: { ratio: number; correct: number; itemIds: string[]; ratings?: LessonRating[] }) => void;
   /** Mark units as known after a unit test or the placement test. */
   passUnits: (units: Unit[], testId: string, ratings: LessonRating[]) => void;
+  readings: Record<string, string>;
+  markRead: (readingId: string) => void;
+  reader: ReaderPrefs;
+  setReader: (prefs: ReaderPrefs) => void;
+  /** Add a word met while reading to Practice. */
+  addToReview: (itemId: string, source: string) => void;
   answerCard: (card: SavedCard, rating: Grade, review: { id: string; sessionId: string }) => void;
   exportProgress: () => string;
   importProgress: (raw: string) => ImportProgressResult;
@@ -166,6 +175,11 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       dismissFreezeNotice: () => setData((prev) => dismissFreezeNotice(normalizeProgress(prev))),
       passNode: (nodeId, kind, info) => setData((prev) => recordPass(normalizeProgress(prev), nodeId, kind, info, new Date())),
       passUnits: (units, testId, ratings) => setData((prev) => recordUnits(normalizeProgress(prev), units, testId, ratings, new Date())),
+      readings: current.readings,
+      markRead: (readingId) => setData((prev) => markReadingDone(normalizeProgress(prev), readingId, new Date())),
+      reader: current.reader,
+      setReader: (reader) => setData((prev) => ({ ...normalizeProgress(prev), reader })),
+      addToReview: (itemId, source) => setData((prev) => addWordToReview(normalizeProgress(prev), itemId, source, new Date())),
       answerCard: (card, rating, review) => setData((prev) => recordAnswer(normalizeProgress(prev), card, rating, review, new Date())),
       exportProgress: () => serializeProgress(current),
       importProgress: (raw) => {

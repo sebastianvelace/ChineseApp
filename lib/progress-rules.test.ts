@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { answerCard, daysThatCount, emptyProgress, localDay, passNode, passUnits, type ProgressState } from "./progress-rules";
+import { addWordToReview, answerCard, daysThatCount, emptyProgress, localDay, markReadingDone, passNode, passUnits, type ProgressState } from "./progress-rules";
 import { freshCard } from "./srs";
 import { Rating } from "ts-fsrs";
 
@@ -188,4 +188,22 @@ test("passing a unit test marks every lesson, note and review, adds cards, and g
   assert.ok(state.cards.some((card) => card.itemId === "hsk1-w035"));
   assert.equal(state.xpEvents.reduce((sum, event) => sum + event.amount, 0), 15);
   assert.equal(state.streak.current, 1);
+});
+
+test("finishing a reading is remembered once and counts the day", () => {
+  const now = new Date(2026, 9, 9, 12);
+  const once = markReadingDone(emptyProgress(), "read-hello", now);
+  const twice = markReadingDone(once, "read-hello", now);
+  assert.ok(once.readings["read-hello"]);
+  assert.equal(twice.xpEvents.length, 1);
+  assert.equal(once.streak.current, 1);
+});
+
+test("adding a word from the reader puts it in Practice once", () => {
+  const now = new Date(2026, 9, 9, 12);
+  const added = addWordToReview(emptyProgress(), "hsk1-w072", "read-hello", now);
+  assert.deepEqual(added.seen.map((row) => row.id), ["hsk1-w072"]);
+  assert.equal(added.cards.filter((card) => card.itemId === "hsk1-w072").length, 3);
+  assert.equal(addWordToReview(added, "hsk1-w072", "read-hello", now), added);
+  assert.equal(addWordToReview(emptyProgress(), "sup-men5", "read-hello", now).seen.length, 0);
 });

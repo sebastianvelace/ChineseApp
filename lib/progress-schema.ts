@@ -1,4 +1,4 @@
-import { emptyProgress, PROGRESS_SCHEMA_VERSION, type ProgressState } from "./progress-rules";
+import { defaultReaderPrefs, emptyProgress, PROGRESS_SCHEMA_VERSION, READER_SIZES, READER_SPEEDS, type ProgressState } from "./progress-rules";
 import { normalizePinyinMode } from "./pinyin-fade";
 import { normalizePracticeSettings } from "./practice-settings";
 import { type CardType, type SavedCard } from "./srs";
@@ -8,6 +8,20 @@ const FORMAT = "hanlu-progress";
 export type ImportProgressResult =
   | { ok: true; data: ProgressState }
   | { ok: false; reason: "invalid" | "future-version" };
+
+function normalizeReader(value: unknown): ProgressState["reader"] {
+  const base = defaultReaderPrefs();
+  const row = isRecord(value) ? value : {};
+  const size = typeof row.size === "number" && Number.isInteger(row.size) && row.size >= 0 && row.size < READER_SIZES.length ? row.size : base.size;
+  const speed = typeof row.speed === "number" && (READER_SPEEDS as readonly number[]).includes(row.speed) ? row.speed : base.speed;
+  return {
+    pinyin: typeof row.pinyin === "boolean" ? row.pinyin : base.pinyin,
+    traditional: row.traditional === true,
+    spaces: row.spaces === true,
+    size,
+    speed,
+  };
+}
 
 function normalizeProfile(value: unknown): ProgressState["profile"] {
   const row = isRecord(value) ? value : {};
@@ -86,6 +100,8 @@ export function normalizeProgress(value: unknown): ProgressState {
     track,
     practice: normalizePracticeSettings(value.practice),
     profile: normalizeProfile(value.profile),
+    readings: isRecord(value.readings) ? Object.fromEntries(Object.entries(value.readings).filter((row): row is [string, string] => typeof row[1] === "string")) : {},
+    reader: normalizeReader(value.reader),
     seen,
     passed,
     xpEvents,

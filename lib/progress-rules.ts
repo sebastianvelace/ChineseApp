@@ -10,6 +10,13 @@ export type Motive = "travel" | "work" | "hsk" | "culture";
 export type StartLevel = "new" | "some" | "hsk1";
 /** Answers from onboarding, used to suggest a path and a starting point. */
 export type Profile = { motive: Motive | null; level: StartLevel | null };
+/** Reader display choices, kept with progress so they follow an export. */
+export type ReaderPrefs = { pinyin: boolean; traditional: boolean; spaces: boolean; size: number; speed: number };
+export const READER_SIZES = [22, 26, 30, 36, 42] as const;
+export const READER_SPEEDS = [0.5, 0.75, 1, 1.25, 1.5] as const;
+export function defaultReaderPrefs(): ReaderPrefs {
+  return { pinyin: true, traditional: false, spaces: false, size: 1, speed: 0.75 };
+}
 export const PROGRESS_SCHEMA_VERSION = 2;
 export type XpEvent = { id: string; amount: number; at: string };
 export type Passed = { ratio: number | null; at: string };
@@ -27,6 +34,9 @@ export type ProgressState = {
   track: "hsk" | "everyday";
   practice: PracticeSettings;
   profile: Profile;
+  /** Reading id → when it was first finished. */
+  readings: Record<string, string>;
+  reader: ReaderPrefs;
   seen: { id: string; at: string; nodeId: string }[];
   passed: Record<string, Passed>;
   xpEvents: XpEvent[];
@@ -68,6 +78,8 @@ export function emptyProgress(): ProgressState {
     track: "hsk",
     practice: defaultPracticeSettings(),
     profile: { motive: null, level: null },
+    readings: {},
+    reader: defaultReaderPrefs(),
     seen: [],
     passed: {},
     xpEvents: [],
@@ -249,6 +261,22 @@ export function passUnits(
   const xpEvents = state.xpEvents.some((event) => event.id === eventId) ? state.xpEvents : [...state.xpEvents, { id: eventId, amount: 15, at }];
   const streak = bumpStreak(state.streak, dayNow);
   return { ...state, passed, seen, cards, reviews, xpEvents, streak };
+}
+
+/** Reading finished: remember it and count the day as active. */
+export function markReadingDone(state: ProgressState, readingId: string, now: Date): ProgressState {
+  if (state.readings[readingId]) return state;
+  const eventId = `reading:${readingId}`;
+  const xpEvents = state.xpEvents.some((event) => event.id === eventId) ? state.xpEvents : [...state.xpEvents, { id: eventId, amount: 5, at: now.toISOString() }];
+  return { ...state, readings: { ...state.readings, [readingId]: now.toISOString() }, xpEvents, streak: bumpStreak(state.streak, localDay(now)) };
+}
+
+/** "Add to my review" from the reader: the word joins Practice like a lesson word. */
+export function addWordToReview(state: ProgressState, itemId: string, source: string, now: Date): ProgressState {
+  if (!keepsCards(itemId) || state.seen.some((row) => row.id === itemId)) return state;
+  const seen = [...state.seen, { id: itemId, at: now.toISOString(), nodeId: source }];
+  const cards = deferExtraNewCards(ensureCards(state.cards, [itemId], localDay(now), now), seen, localDay(now), state.practice.newPerDay);
+  return { ...state, seen, cards };
 }
 
 export function answerCard(
