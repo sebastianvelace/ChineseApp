@@ -23,8 +23,10 @@ type AccountApi = {
 const AccountContext = createContext<AccountApi | null>(null);
 const SAVE_DELAY_MS = 2000;
 
+/** Come back to the page the learner signed in from; from the sign-in page, go to learning. */
 function returnUrl(): string {
-  return `${window.location.origin}/me`;
+  const path = window.location.pathname;
+  return `${window.location.origin}${path === "/app/login" || !path.startsWith("/app") ? "/app/learn" : path}`;
 }
 
 /**
