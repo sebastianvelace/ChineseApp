@@ -18,10 +18,12 @@ import { useProgress } from "@/lib/progress";
 import { canOpenOffline } from "@/lib/saved-here";
 import { openOffline } from "@/lib/warm-shell";
 import { resumeTarget, unitLockReason, unitState } from "@/lib/unlock";
+import { wordCounts } from "@/lib/word-counts";
+import { GoalLine } from "@/components/GoalCard";
 
 export default function LearnPage() {
   const account = useAccount();
-  const { ready, track, setTrack, streak, xpToday, dailyGoal, locale, passed, freezeNotice, dismissFreezeNotice, cards, seen, seenItems, practice } = useProgress();
+  const { ready, track, setTrack, streak, xpToday, dailyGoal, locale, passed, freezeNotice, dismissFreezeNotice, cards, seenItems, practice } = useProgress();
   const t = useT();
   const [blocked, setBlocked] = useState(false);
   const banner = useSyncExternalStore(subscribeBanner, getBannerSnapshot, getBannerServerSnapshot);
@@ -32,6 +34,7 @@ export default function LearnPage() {
   const firstTime = Object.keys(passed).length === 0;
   const due = practiceQueue(cards, seenItems, new Date(), queueOptions(practice));
   const cultureFact = dailyCultureFact();
+  const counts = wordCounts({ seen: seenItems, passed }, units);
   const nextLabel = next ? next.kind === "lesson" ? t("unit.lesson", { order: next.order ?? 1 }) : next.kind === "talk" ? t("unit.talk") : t("unit.review") : "";
   return (
     <main className="px-5 py-6">
@@ -39,7 +42,7 @@ export default function LearnPage() {
         <h1 className="font-[family-name:var(--font-hanzi)] text-3xl">汉路</h1>
         <div className="flex items-center gap-3">
           <p className="text-sm font-semibold text-muted">
-            {streak > 0 ? <span className="inline-flex items-center gap-1"><Flame size={16} className="text-primary" aria-hidden /> {streak}</span> : null} {xpToday}/{dailyGoal} XP
+            {streak > 0 ? <span className="inline-flex items-center gap-1"><Flame size={16} className="text-primary" aria-hidden /> {streak}</span> : null} <GoalLine />
           </p>
           {account.status === "guest" ? (
             <Link href="/app/login" className="pressable inline-flex min-h-10 items-center gap-1.5 rounded-full bg-secondary-soft px-3 text-sm font-semibold text-secondary-strong">
@@ -87,6 +90,11 @@ export default function LearnPage() {
           {mockExams().map((exam) => <Link key={exam.id} href={`/app/exam/${exam.id}`} className="btn-ghost inline-flex">{exam.title[locale]}</Link>)}
         </div>
       </section> : null}
+      {counts.skippableLessons > 0 ? (
+        <p className="mt-3 rounded-2xl bg-secondary-soft px-4 py-3 text-sm text-secondary-strong" data-skippable>
+          {t("learn.skippable", { count: counts.skippableLessons })}
+        </p>
+      ) : null}
       {firstTime ? (
         <Link href="/app/placement" onClick={(event) => openOffline(event, "/app/placement")} className="pressable mt-3 flex items-center gap-3 rounded-2xl border-2 border-dashed border-secondary/40 bg-surface px-4 py-3">
           <GraduationCap size={22} className="shrink-0 text-secondary" aria-hidden />
@@ -101,8 +109,8 @@ export default function LearnPage() {
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A9BBF5]">{t(firstTime ? "today.startKicker" : "today.kicker")}</p>
         <h2 id="today-title" className="mt-2 text-2xl font-bold">{t(firstTime ? "today.startTitle" : "today.title")}</h2>
         <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-white/75">
-          <span>{t("today.goal", { done: xpToday, goal: dailyGoal })}</span>
-          <span>{t("today.words", { count: seen.size })}</span>
+          <span><GoalLine /></span>
+          <span>{t("today.words", { count: counts.seen })}</span>
         </div>
         {due.length ? (
           <Link href="/app/practice/session" onClick={(event) => openOffline(event, "/app/practice/session")} className="mt-4 flex min-h-12 items-center justify-between pressable rounded-2xl bg-secondary px-4 py-3 font-bold text-on-accent">
