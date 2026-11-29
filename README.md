@@ -19,12 +19,18 @@ Live: https://hanlu-alpha.vercel.app
 - Quiz, typed (pinyin with tone numbers or marks, meanings with typo tolerance) or classic self-graded mode.
 - Adjustable target retention, new cards per day and session size. The Practice tab shows how many words are due.
 
+**Train**
+- Pinyin and tones: the four tones, tone pairs, tricky initials and finals, tone changes (不, 一, 3+3) and pinyin dictation.
+- Grammar by topic: questions, measure words, 不 vs 没, 的, word order, particles, plus 比 and previews of 把 and 被. Every wrong option explains why.
+- Situations: short real-life conversations where you pick your reply.
+
 **Read**
 - Ten graded HSK 1 readings, 94–100% known words at the unit where they appear.
 - Pinyin above each word, simplified/traditional, word spacing, text size, sentence translation on tap, per-word card with strokes and "add to my review", and read-aloud with the current sentence highlighted (0.5×–1.5×).
 
 **Everywhere**
 - Daily goal, streak with freezes, XP and levels, with first-run explanations instead of empty zeros.
+- Three daily quests tied to learning actions and 16 achievements.
 - Pinyin that hides on words you have mastered (Always / Auto / Never).
 - Light and dark mode, reduced motion and transparency, AA contrast, keyboard and screen reader support.
 - Works offline after the first visit (production build).

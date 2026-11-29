@@ -159,7 +159,7 @@ Reviewed on GitHub (2026-11-28). Ideas only: the GPL/AGPL projects must not be c
 2. Daily quests + first achievements (one small rules module, reuses the review log).
 3. Blitz mode over known words.
 
-## 6. Status (2026-11-29)
+## 6. Status (2026-11-29, updated after phase 5)
 
 | Phase | Scope | Status |
 |---|---|---|
@@ -167,7 +167,7 @@ Reviewed on GitHub (2026-11-28). Ideas only: the GPL/AGPL projects must not be c
 | 2 | Design system, dark mode, desktop layout, lesson intro and celebration | Done |
 | 3 | Onboarding, placement test, unit tests, fading pinyin, distinct paths, character notes | Done |
 | 4 | Graded reader and reading library | Done |
-| 5 | Grammar hubs, pinyin trainer (initials, finals, tones, 一/不 sandhi), dictation, mini-dialogues, achievements and quests | Next |
+| 5 | Grammar hubs, pinyin trainer (initials, finals, tones, 一/不 sandhi), dictation, mini-dialogues, achievements and quests | Done |
 | 6 | Optional account with sync (Supabase + Google), HSK mock tests | Later; needs a Supabase project and Google OAuth credentials |
 
 Open items outside the phases: recorded audio (today: browser voice), a mascot, new situational content for the Everyday path, HSK 2 content (decide HSK 2.0 vs 3.0 first), and a review of readings and character notes by a Chinese teacher.
