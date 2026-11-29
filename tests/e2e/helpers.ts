@@ -17,3 +17,22 @@ export async function finishOnboarding(page: Page) {
   await page.getByRole("button", { name: "Start learning" }).click();
   await expect(page).toHaveURL(/\/learn$/);
 }
+
+/** Headless Chrome has no voices; give it a Chinese one so listening questions behave as on a phone. */
+export async function withChineseVoice(page: Page) {
+  await page.addInitScript(() => {
+    const synth = {
+      getVoices: () => [{ lang: "zh-CN", name: "Chinese", localService: true, default: false, voiceURI: "zh" }],
+      speak() {},
+      cancel() {},
+      pause() {},
+      resume() {},
+      addEventListener() {},
+      removeEventListener() {},
+      speaking: false,
+      pending: false,
+      paused: false,
+    };
+    Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
+  });
+}

@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { finishOnboarding } from "./helpers";
+import { finishOnboarding, withChineseVoice } from "./helpers";
 import { assembleLesson } from "@/lib/assemble";
 import { allRadicals, contentTokens, getLearnable, getSentence } from "@/lib/content";
 
@@ -12,6 +12,7 @@ async function choose(page: Page, label: string) {
 }
 
 test.beforeEach(async ({ page }) => {
+  await withChineseVoice(page);
   await page.addInitScript(() => {
     if (sessionStorage.getItem("hanlu-e2e-reset") === "1") return;
     indexedDB.deleteDatabase("hanlu");
