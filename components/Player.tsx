@@ -10,6 +10,7 @@ import { SpeechButton, VoiceNotice } from "@/components/SpeechButton";
 import { StrokePad } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
 import { buildMatches, lessonPassed, sentenceWordIds } from "@/lib/lesson-score";
+import { afterAnswer, initialPlays, itemKey, lessonProgress, type Play } from "@/lib/lesson-queue";
 import { gradedItemIds, lessonRatings } from "@/lib/srs";
 import { allRadicals, contentTokens, getLearnable, getSentence, keepsCards } from "@/lib/content";
 import { useT } from "@/lib/i18n";
@@ -18,8 +19,6 @@ import { toneless } from "@/lib/pinyin";
 import { shuffle } from "@/lib/shuffle";
 import type { ExerciseItem, Lesson, Locale } from "@/lib/types";
 import { isGraded } from "@/lib/types";
-
-type Play = { item: ExerciseItem; recycle: boolean };
 
 function gloss(id: string, locale: Locale): string {
   return getLearnable(id)?.gloss[locale] ?? id;
@@ -57,7 +56,11 @@ export function Player({
   const t = useT();
   const { locale, streakBurst, sentencePinyin } = useProgress();
   const planned = useMemo(() => items.filter(isGraded).length, [items]);
-  const [queue, setQueue] = useState<Play[]>(() => items.map((item) => ({ item, recycle: false })));
+  const [queue, setQueue] = useState<Play[]>(() => initialPlays(items));
+  // Right or wrong per turn (play key): drives the "mastered" bar and the review counter.
+  const [answers, setAnswers] = useState<ReadonlyMap<string, boolean>>(() => new Map());
+  // The turn on screen now. A result reported for any other turn (a late timer, a second tap) is dropped.
+  const liveKey = useRef("");
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
   const [placed, setPlaced] = useState<string[]>([]);
@@ -80,13 +83,17 @@ export function Player({
     window.scrollTo(0, 0);
   }, [index, phase]);
   const current = queue[index];
+  useEffect(() => {
+    liveKey.current = current?.key ?? "";
+  }, [current?.key]);
   function restart() {
     reported.current = false;
     answeredLock.current = false;
     outcomes.current = [];
     correctRef.current = 0;
     setDrill("off");
-    setQueue(items.map((item) => ({ item, recycle: false })));
+    setQueue(initialPlays(items));
+    setAnswers(new Map());
     setIndex(0);
     setSelected(null);
     setPlaced([]);
@@ -98,7 +105,8 @@ export function Player({
   function startDrill() {
     answeredLock.current = false;
     setDrill("on");
-    setQueue(missedItems.map((item) => ({ item, recycle: true })));
+    setQueue(initialPlays(missedItems, true));
+    setAnswers(new Map());
     setIndex(0);
     setSelected(null);
     setPlaced([]);
@@ -188,16 +196,19 @@ export function Player({
   }
 
 
-  const gradedSoFar = queue.slice(0, index).filter((row) => !row.recycle && isGraded(row.item)).length;
-  // Missed questions come back at the end as a separate "Review" phase with its own count.
+  // The bar fills with exercises answered right at least once; a miss never moves it.
+  // On a retried question the counter shows fixed misses out of all misses.
+  const progress = lessonProgress(queue, answers);
   const reviewing = current.recycle;
-  const reviewTotal = queue.filter((row) => row.recycle).length;
-  const reviewDone = queue.slice(0, index).filter((row) => row.recycle).length;
-  const bar = reviewing ? (reviewTotal ? reviewDone / reviewTotal : 1) : planned === 0 ? 1 : gradedSoFar / planned;
+  // In the error drill every question is a review: right answers out of the questions missed.
+  const reviewTotal = drill === "on" ? progress.planned : progress.missed;
+  const reviewDone = drill === "on" ? progress.mastered : progress.fixed;
+  const bar = reviewing ? (reviewTotal ? reviewDone / reviewTotal : 1) : progress.planned === 0 ? 1 : progress.mastered / progress.planned;
 
-  function finish(ok: boolean, answer: string, glossText = "", itemIds?: string[]) {
-    if (answeredLock.current) return;
+  function finish(ok: boolean, answer: string, glossText = "", itemIds?: string[], forKey = current.key) {
+    if (answeredLock.current || forKey !== liveKey.current) return;
     answeredLock.current = true;
+    setAnswers((prev) => new Map(prev).set(current.key, ok));
     if (!current.recycle && ok) correctRef.current += 1;
     if (!current.recycle) {
       for (const itemId of itemIds ?? gradedItemIds(current.item)) outcomes.current.push({ itemId, ok });
@@ -244,34 +255,24 @@ export function Player({
   }
 
   function onContinue() {
-    const item = current.item;
     const ok = checked?.ok ?? false;
-    if (drill === "on") {
-      if (index + 1 >= queue.length) {
+    const nextQueue = isGraded(current.item) ? afterAnswer(queue, index, ok) : queue;
+    const nextIndex = index + 1;
+    if (nextIndex >= nextQueue.length) {
+      setQueue(nextQueue);
+      if (drill === "on") {
         setDrill("done");
         setPhase("end");
         return;
       }
-      setIndex(index + 1);
-      answeredLock.current = false;
-      setSelected(null);
-      setPlaced([]);
-      setChecked(null);
-      setRevealPinyin(false);
-      return;
-    }
-    let nextQueue = queue;
-    if (!ok && !current.recycle && isGraded(item)) nextQueue = [...queue, { item, recycle: true }];
-    const nextIndex = index + 1;
-    const firstTries = nextQueue.filter((row) => !row.recycle && isGraded(row.item));
-    const answeredCorrect = correctRef.current;
-    if (nextIndex >= nextQueue.length) {
-      const graded = firstTries.length || planned;
+      // The score counts first tries only; retries just make sure every miss gets fixed.
+      const answeredCorrect = correctRef.current;
+      const graded = nextQueue.filter((row) => !row.recycle && isGraded(row.item)).length || planned;
       const nextRatio = graded === 0 ? 1 : answeredCorrect / graded;
       setFinalCorrect(answeredCorrect);
       setRatio(nextRatio);
-      setQueue(nextQueue);
-      setMissedItems(nextQueue.filter((row) => row.recycle).map((row) => row.item));
+      const firstMisses = new Set(nextQueue.filter((row) => row.recycle).map((row) => itemKey(row.item)));
+      setMissedItems(nextQueue.filter((row) => !row.recycle && firstMisses.has(itemKey(row.item))).map((row) => row.item));
       setMissedIds([...new Set(outcomes.current.filter((row) => !row.ok).map((row) => row.itemId))]);
       setPhase("end");
       if (lessonPassed(answeredCorrect, graded) && !reported.current) {
@@ -314,18 +315,19 @@ export function Player({
           className="h-2 flex-1 overflow-hidden rounded-full bg-line"
           role="progressbar"
           aria-valuemin={0}
-          aria-valuemax={reviewing ? reviewTotal : planned}
-          aria-valuenow={reviewing ? reviewDone : gradedSoFar}
+          aria-valuemax={reviewing ? reviewTotal : progress.planned}
+          aria-valuenow={reviewing ? reviewDone : progress.mastered}
           aria-label={reviewing ? t("lesson.reviewPhase") : t("lesson.progress")}
         >
           <div className={`progress-fill h-full rounded-full ${reviewing ? "bg-gold" : "bg-secondary"}`} style={{ width: `${Math.min(100, bar * 100)}%` }} />
         </div>
-        <p className="text-sm font-semibold tabular-nums text-muted">{reviewing ? `${reviewDone}/${reviewTotal}` : `${gradedSoFar}/${planned}`}</p>
+        <p className="text-sm font-semibold tabular-nums text-muted">{reviewing ? `${reviewDone}/${reviewTotal}` : `${progress.mastered}/${progress.planned}`}</p>
       </div>
       <VoiceNotice />
       <p className="mb-4 text-sm text-muted">{reviewing ? <span className="font-semibold text-ink"><span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-gold align-middle" aria-hidden />{t("lesson.reviewPhase")} · </span> : null}{title}</p>
       <div className="flex-1">
         <Card
+          key={current.key}
           item={current.item}
           grammar={grammar}
           locale={locale}
@@ -336,7 +338,7 @@ export function Player({
           onSelect={setSelected}
           onPlace={setPlaced}
           onReveal={() => setRevealPinyin(true)}
-          onResolved={(ok, answer) => finish(ok, answer)}
+          onResolved={(ok, answer) => finish(ok, answer, "", undefined, current.key)}
         />
       </div>
       <div className="mt-auto bg-paper py-4">

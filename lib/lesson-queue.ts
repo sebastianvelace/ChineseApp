@@ -1,0 +1,72 @@
+import { isGraded, type ExerciseItem } from "./types";
+
+/** One turn in a lesson. `key` is unique per turn, so each turn mounts fresh UI state. */
+export type Play = { item: ExerciseItem; recycle: boolean; key: string };
+
+/** A missed item comes back this many turns later (spaced, not immediately). */
+export const RETRY_GAP = 3;
+/** After this many retries a still-missed item stops coming back, so a lesson always ends. */
+export const MAX_RETRIES = 3;
+
+/** Stable identity of an exercise, shared by its first try and its retries. */
+export function itemKey(item: ExerciseItem): string {
+  switch (item.type) {
+    case "teach":
+    case "meaning":
+    case "pinyin":
+    case "tone":
+    case "radical":
+      return `${item.type}:${item.itemId}`;
+    case "stroke":
+      return `stroke:${item.itemId}:${item.char}`;
+    case "teach-set":
+    case "match":
+      return `${item.type}:${item.itemIds.join(",")}`;
+    case "build":
+    case "blank":
+    case "line":
+      return `${item.type}:${item.sentenceId}`;
+  }
+}
+
+export function initialPlays(items: readonly ExerciseItem[], recycle = false): Play[] {
+  return items.map((item, index) => ({ item, recycle, key: `${recycle ? "r" : "p"}${index}:${itemKey(item)}` }));
+}
+
+/**
+ * Queue after answering the play at `index`. A miss puts the same exercise back
+ * RETRY_GAP turns later (or at the end), until it is answered right once or
+ * has been retried MAX_RETRIES times.
+ */
+export function afterAnswer(queue: readonly Play[], index: number, ok: boolean): Play[] {
+  const play = queue[index];
+  if (!play || ok || !isGraded(play.item)) return [...queue];
+  const key = itemKey(play.item);
+  const retries = queue.filter((row) => row.recycle && itemKey(row.item) === key).length;
+  if (retries >= MAX_RETRIES) return [...queue];
+  const at = Math.min(index + 1 + RETRY_GAP, queue.length);
+  const next = [...queue];
+  next.splice(at, 0, { item: play.item, recycle: true, key: `r${retries + 1}@${index}:${key}` });
+  return next;
+}
+
+/**
+ * Progress through the lesson. `mastered` counts graded exercises answered right
+ * at least once; `missed` counts those missed at least once and `fixed` those
+ * of them since answered right. `answers` maps play keys to right/wrong.
+ */
+export function lessonProgress(queue: readonly Play[], answers: ReadonlyMap<string, boolean>) {
+  const planned = new Set<string>();
+  const mastered = new Set<string>();
+  const missed = new Set<string>();
+  for (const play of queue) {
+    if (!isGraded(play.item)) continue;
+    const key = itemKey(play.item);
+    planned.add(key);
+    const answer = answers.get(play.key);
+    if (answer === true) mastered.add(key);
+    if (answer === false) missed.add(key);
+  }
+  const fixed = [...missed].filter((key) => mastered.has(key)).length;
+  return { planned: planned.size, mastered: mastered.size, missed: missed.size, fixed };
+}
