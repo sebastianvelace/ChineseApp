@@ -12,8 +12,11 @@ test.beforeEach(async ({ page }) => {
 test("a learner who knows some words goes from onboarding to the placement test", async ({ page }) => {
   await page.goto("/");
   await page.waitForLoadState("networkidle");
-  await page.getByRole("button", { name: "Español" }).click();
-  await page.getByRole("button", { name: "Empezar", exact: true }).click();
+  await expect(async () => {
+    await page.getByRole("button", { name: "Español" }).click();
+    await page.getByRole("button", { name: "Empezar", exact: true }).click();
+    await expect(page.getByRole("heading", { name: "Di hola en chino" })).toBeVisible({ timeout: 1_000 });
+  }).toPass({ timeout: 20_000 });
   await page.getByRole("button", { name: "Seguir", exact: true }).click();
   await page.getByRole("button", { name: "adiós", exact: true }).click();
   await expect(page.getByRole("status")).toContainText("Significa");

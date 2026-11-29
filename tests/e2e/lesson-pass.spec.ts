@@ -28,7 +28,10 @@ test("passing lesson 1 shows the intro, then what you learned", async ({ page })
   await page.goto("/lesson/hsk1-u01-l1");
 
   await expect(page.getByRole("heading", { name: "In this lesson you'll learn" })).toBeVisible();
-  await page.getByRole("button", { name: "Start" }).click();
+  await expect(async () => {
+    await page.getByRole("button", { name: "Start" }).click();
+    await expect(page.getByRole("heading", { name: "In this lesson you'll learn" })).toBeHidden({ timeout: 1_000 });
+  }).toPass({ timeout: 20_000 });
 
   for (const item of assembleLesson("hsk1-u01-l1", [])) {
     if (item.type === "teach" || item.type === "teach-set" || item.type === "line") {
