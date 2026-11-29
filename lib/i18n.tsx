@@ -9,6 +9,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "today.title": "Your next step",
     "today.goal": "{done}/{goal} XP today",
     "today.words": "{count} words learned",
+    "today.words#one": "{count} word learned",
     "today.review": "Review due words",
     "today.reviewCount": "{count} ready to review",
     "today.keepGoing": "Keep the path moving",
@@ -26,6 +27,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "prompt.blank": "Complete the sentence",
     "prompt.build": "Put the tiles in order to say this sentence",
     "prompt.buildExtras": "{count} tiles are extra. Leave them out.",
+    "prompt.buildExtras#one": "{count} tile is extra. Leave it out.",
     "prompt.tileBank": "Tiles to place",
     "tone.listen": "Listen, then pick the tone of the first syllable",
     "nav.learn": "Learn",
@@ -66,6 +68,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "grammar.body": "One topic at a time: a short explanation, examples you can hear, and practice that tells you why.",
     "grammar.examples": "Examples",
     "grammar.practice": "Practice ({count} questions)",
+    "grammar.practice#one": "Practice ({count} question)",
     "grammar.fill": "Pick what fills the gap",
     "grammar.missing": "That topic isn't here.",
     "situation.title": "Situations",
@@ -78,8 +81,11 @@ const STR: Record<Locale, Record<string, string>> = {
     "quest.goal": "Reach your daily goal ({count} XP)",
     "quest.lesson": "Finish a lesson",
     "quest.reviews": "Review {count} words in Practice",
+    "quest.reviews#one": "Review {count} word in Practice",
     "quest.write": "Write {count} characters from memory",
+    "quest.write#one": "Write {count} character from memory",
     "quest.listen": "Answer {count} listening cards",
+    "quest.listen#one": "Answer {count} listening card",
     "quest.read": "Finish a reading",
     "achievements.title": "Achievements",
     "achievements.new": "New achievement",
@@ -346,6 +352,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "placement.stop": "Finish the test here",
     "placement.resultTitle": "Your starting point",
     "placement.resultKnown": "You already know {count} units. They'll be marked as done and their words go to Practice.",
+    "placement.resultKnown#one": "You already know {count} unit. It'll be marked as done and its words go to Practice.",
     "placement.resultNew": "Best to start from the beginning. The first lessons go fast.",
     "placement.startAt": "Start at",
     "placement.apply": "Start there",
@@ -442,6 +449,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "grade.good": "Good",
     "grade.easy": "Easy",
     "write.mistakes": "{count} wrong strokes",
+    "write.mistakes#one": "{count} wrong stroke",
     "word.also": "Also",
     "word.dictionary": "Dictionary",
     "word.practice": "Practice this word",
@@ -473,9 +481,11 @@ const STR: Record<Locale, Record<string, string>> = {
     "sheet.close": "Close",
     "me.level": "Level {level} · {title}",
     "me.words": "{count} words",
+    "me.words#one": "{count} word",
     "me.stats": "{xp} XP · {words} words",
     "me.firstXp": "Each lesson earns XP. Your first one gets you most of the way to level 2.",
     "streak.freezes": "{count} streak freezes",
+    "streak.freezes#one": "{count} streak freeze",
     "streak.freezeUsed": "A freeze covered yesterday.",
     "streak.days": "{count}-day streak",
     "streak.keep": "Study today to keep it going.",
@@ -489,6 +499,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "rail.goalLeft": "{left} XP to go",
     "rail.goalDone": "Goal reached. Nice work!",
     "rail.due": "{count} words to review",
+    "rail.due#one": "{count} word to review",
     "rail.dueBody": "A few minutes now keeps them from fading.",
     "rail.noDue": "Reviews are up to date",
     "rail.noDueBody": "Words come back here right before you'd forget them.",
@@ -510,8 +521,10 @@ const STR: Record<Locale, Record<string, string>> = {
     "today.title": "Tu siguiente paso",
     "today.goal": "{done}/{goal} XP hoy",
     "today.words": "{count} palabras aprendidas",
+    "today.words#one": "{count} palabra aprendida",
     "today.review": "Repasar palabras pendientes",
     "today.reviewCount": "{count} listas para repasar",
+    "today.reviewCount#one": "{count} lista para repasar",
     "today.keepGoing": "Sigue avanzando por el camino",
     "today.startKicker": "Empieza aquí",
     "today.startTitle": "Tu primera lección",
@@ -527,6 +540,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "prompt.blank": "Completa la frase",
     "prompt.build": "Ordena las fichas para decir esta frase",
     "prompt.buildExtras": "Sobran {count} fichas. Déjalas fuera.",
+    "prompt.buildExtras#one": "Sobra {count} ficha. Déjala fuera.",
     "prompt.tileBank": "Fichas para colocar",
     "tone.listen": "Escucha y elige el tono de la primera sílaba",
     "nav.learn": "Aprender",
@@ -567,6 +581,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "grammar.body": "Un tema a la vez: explicación corta, ejemplos que puedes escuchar y práctica que te dice por qué.",
     "grammar.examples": "Ejemplos",
     "grammar.practice": "Practicar ({count} preguntas)",
+    "grammar.practice#one": "Practicar ({count} pregunta)",
     "grammar.fill": "Elige lo que completa el hueco",
     "grammar.missing": "Ese tema no está aquí.",
     "situation.title": "Situaciones",
@@ -579,8 +594,11 @@ const STR: Record<Locale, Record<string, string>> = {
     "quest.goal": "Llega a tu meta diaria ({count} XP)",
     "quest.lesson": "Termina una lección",
     "quest.reviews": "Repasa {count} palabras en Práctica",
+    "quest.reviews#one": "Repasa {count} palabra en Práctica",
     "quest.write": "Escribe {count} caracteres de memoria",
+    "quest.write#one": "Escribe {count} carácter de memoria",
     "quest.listen": "Responde {count} tarjetas de escucha",
+    "quest.listen#one": "Responde {count} tarjeta de escucha",
     "quest.read": "Termina una lectura",
     "achievements.title": "Logros",
     "achievements.new": "Nuevo logro",
@@ -831,6 +849,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "pass.inPractice": "Estas palabras ya están en Práctica. Volverán justo antes de que las olvides.",
     "intro.title": "En esta lección vas a aprender",
     "intro.minutes": "Unos {count} min",
+    "intro.minutes#one": "Alrededor de {count} min",
     "intro.start": "Empezar",
     "test.cta": "¿Ya sabes esto? Pasa la unidad con un examen",
     "test.ctaBody": "Aprueba un examen corto (80%) para desbloquear toda la unidad.",
@@ -847,6 +866,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "placement.stop": "Terminar la prueba aquí",
     "placement.resultTitle": "Tu punto de partida",
     "placement.resultKnown": "Ya sabes {count} unidades. Se marcarán como hechas y sus palabras pasarán a Práctica.",
+    "placement.resultKnown#one": "Ya sabes {count} unidad. Se marcará como hecha y sus palabras pasarán a Práctica.",
     "placement.resultNew": "Lo mejor es empezar desde el principio. Las primeras lecciones van rápido.",
     "placement.startAt": "Empieza en",
     "placement.apply": "Empezar ahí",
@@ -891,6 +911,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "lesson.xp": "{count} XP",
     "lesson.leave": "Salir",
     "practice.due": "{count} pendientes",
+    "practice.due#one": "{count} pendiente",
     "practice.review": "Repasar",
     "practice.continue": "Seguir aprendiendo",
     "practice.words": "Palabras que ya viste",
@@ -903,6 +924,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "practice.leaveTitle": "¿Salir de la práctica?",
     "practice.leaveBody": "Las tarjetas que ya comprobaste quedan guardadas.",
     "practice.remembered": "{count} recordadas",
+    "practice.remembered#one": "{count} recordada",
     "practice.missed": "{count} para repasar otra vez",
     "practice.nextDue": "Próximo repaso {when}",
     "practice.settings": "Ajustes de práctica",
@@ -943,6 +965,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "grade.good": "Bien",
     "grade.easy": "Fácil",
     "write.mistakes": "{count} trazos incorrectos",
+    "write.mistakes#one": "{count} trazo incorrecto",
     "word.also": "También",
     "word.dictionary": "Diccionario",
     "word.practice": "Practicar esta palabra",
@@ -974,11 +997,14 @@ const STR: Record<Locale, Record<string, string>> = {
     "sheet.close": "Cerrar",
     "me.level": "Nivel {level} · {title}",
     "me.words": "{count} palabras",
+    "me.words#one": "{count} palabra",
     "me.stats": "{xp} XP · {words} palabras",
     "me.firstXp": "Cada lección suma XP. La primera te deja muy cerca del nivel 2.",
     "streak.freezes": "{count} protecciones de racha",
+    "streak.freezes#one": "{count} protección de racha",
     "streak.freezeUsed": "Una protección cubrió ayer.",
     "streak.days": "Racha de {count} días",
+    "streak.days#one": "Racha de {count} día",
     "streak.keep": "Estudia hoy para mantenerla.",
     "streak.startTitle": "Tu racha empieza hoy",
     "streak.startBody": "Termina una lección o llega a tu meta diaria para encender el día 1.",
@@ -990,6 +1016,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "rail.goalLeft": "Te faltan {left} XP",
     "rail.goalDone": "¡Meta cumplida! Buen trabajo.",
     "rail.due": "{count} palabras por repasar",
+    "rail.due#one": "{count} palabra por repasar",
     "rail.dueBody": "Unos minutos ahora evitan que se te olviden.",
     "rail.noDue": "Repasos al día",
     "rail.noDueBody": "Las palabras vuelven aquí justo antes de que las olvides.",
@@ -1043,8 +1070,28 @@ export function levelSpan(xp: number): { floor: number; next: number } {
 }
 
 /** Translate for an explicit locale, for screens that show a language before it is saved. */
+/** Every message for a locale, for checks in tests. */
+export function messagesFor(locale: Locale): Readonly<Record<string, string>> {
+  return STR[locale];
+}
+
+const PLURAL_RULES: Record<Locale, Intl.PluralRules> = { en: new Intl.PluralRules("en"), es: new Intl.PluralRules("es") };
+
+/** Pick the singular or plural form for a count, by the locale's plural rules. */
+export function plural(locale: Locale, count: number, forms: { one: string; other: string }): string {
+  return PLURAL_RULES[locale].select(count) === "one" ? forms.one : forms.other;
+}
+
+/**
+ * A key can carry a singular form as `key#one`; it is used when `vars.count` is 1
+ * (by the locale's plural rules). Without one, the key's text works for every count.
+ */
 export function translate(locale: Locale, key: string, vars?: Record<string, string | number>): string {
   let text = STR[locale][key] ?? STR.en[key] ?? key;
+  if (typeof vars?.count === "number") {
+    const one = STR[locale][`${key}#one`];
+    if (one) text = plural(locale, vars.count, { one, other: text });
+  }
   if (vars) {
     for (const [name, value] of Object.entries(vars)) text = text.replaceAll(`{${name}}`, String(value));
   }
