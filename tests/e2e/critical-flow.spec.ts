@@ -20,7 +20,7 @@ test("onboarding reaches the first lesson", async ({ page }) => {
   await finishOnboarding(page);
   await page.locator('a[href="/app/unit/h25-u01"]').click();
   await page.locator('a[href="/app/lesson/h25-u01-l1"]').click();
-  await expect(page.getByText("Lesson 1")).toBeVisible();
+  await expect(page.getByRole("link", { name: /^Lesson 1/ })).toBeVisible();
 });
 
 test("account progress can be exported, imported, and reset", async ({ page }) => {

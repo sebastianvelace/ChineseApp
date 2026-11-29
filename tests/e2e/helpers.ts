@@ -34,5 +34,7 @@ export async function withChineseVoice(page: Page) {
       paused: false,
     };
     Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
+    // The real utterance rejects the plain-object voice above, so use a plain one too.
+    Object.defineProperty(window, "SpeechSynthesisUtterance", { value: function (this: { text: string }, text: string) { this.text = text; }, configurable: true });
   });
 }

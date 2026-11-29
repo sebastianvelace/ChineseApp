@@ -1,64 +1,91 @@
-import { expect, test } from "@playwright/test";
-import { examItems, getMockExam } from "../../lib/exam";
+import { expect, test, type Page } from "@playwright/test";
+import { withChineseVoice } from "./helpers";
+import { buildUnitExam, examItems } from "@/lib/exam";
+import { getUnit } from "@/lib/content";
+
+const UNIT = "h25-u01";
+const HANZI = /[㐀-鿿]/;
+const PINYIN_MARKS = /[āēīōūǎěǐǒǔǖǘǚǜàèìòù]/;
 
 test.beforeEach(async ({ page }) => {
+  await withChineseVoice(page);
   await page.addInitScript(() => {
-    if (!sessionStorage.getItem("hanlu-exam-start")) {
-      sessionStorage.setItem("hanlu-exam-start", "1");
-      localStorage.setItem("hanlu-progress-v1", JSON.stringify({ schemaVersion: 3, onboarded: true, locale: "en" }));
-    }
+    if (sessionStorage.getItem("hanlu-exam-seeded") === "1") return;
+    sessionStorage.setItem("hanlu-exam-seeded", "1");
+    indexedDB.deleteDatabase("hanlu");
+    localStorage.setItem("hanlu-progress-v1", JSON.stringify({ schemaVersion: 3, curriculumRev: 2, onboarded: true, locale: "en", dailyGoal: 10, track: "hsk", passed: {}, seen: [], cards: [], xpEvents: [] }));
   });
 });
 
-test("a timed HSK 1 mock plays each listening prompt twice, grades 40 answers and credits completion", async ({ page }) => {
-  test.setTimeout(120_000);
-  await page.addInitScript(() => {
-    class TestUtterance {
-      constructor(public text: string) {}
-    }
-    Object.defineProperty(window, "SpeechSynthesisUtterance", { value: TestUtterance, configurable: true });
-    const synth = {
-      getVoices: () => [{ lang: "zh-CN", name: "Chinese", localService: true }],
-      speak(utterance: SpeechSynthesisUtterance) {
-        const key = "e2e-spoken-lines";
-        sessionStorage.setItem(key, String(Number(sessionStorage.getItem(key)) + 1));
-        queueMicrotask(() => utterance.onend?.({} as SpeechSynthesisEvent));
-      },
-      cancel() {},
-      addEventListener() {},
-      removeEventListener() {},
-    };
-    Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
-  });
-  await page.goto("/app/exam/hsk1-mock-01");
-  await expect(page.getByRole("navigation")).toHaveCount(0);
-  await page.getByRole("button", { name: "Start timed exam" }).click();
-  const exam = getMockExam("hsk1-mock-01")!;
-  for (const [index, { item }] of examItems(exam).entries()) {
-    if (index === 20) {
-      await expect(page.getByRole("heading", { name: /Listening is over/ })).toBeVisible();
-      await page.getByRole("button", { name: "Start reading" }).click();
-    }
-    await expect(page.getByText(`Question ${index + 1} of 40`, { exact: true })).toBeVisible();
-    if (item.transcript) await page.getByRole("button", { name: "Play audio" }).click();
-    await page.getByRole("group", { name: "Answer options" }).getByRole("button").nth(item.answer).click();
+async function start(page: Page) {
+  await page.goto(`/app/test/${UNIT}`);
+  await expect(async () => {
+    await page.getByRole("button", { name: "Start unit test" }).click();
+    await expect(page.getByRole("group", { name: "Answer options" })).toBeVisible({ timeout: 1_000 });
+  }).toPass({ timeout: 20_000 });
+}
+
+/** Answer every question, right or wrong, by option position. */
+async function answerAll(page: Page, right: boolean) {
+  const items = examItems(buildUnitExam(getUnit(UNIT)!));
+  for (const row of items) {
+    const pick = right ? row.item.answer : (row.item.answer + 1) % row.choices.length;
+    const group = page.getByRole("group", { name: "Answer options" });
+    await group.getByRole("button").nth(pick).click();
     await page.getByRole("button", { name: "Continue", exact: true }).click();
   }
-  await expect(page.getByText("40 / 40", { exact: true })).toBeVisible();
-  await expect.poll(() => page.evaluate(() => sessionStorage.getItem("e2e-spoken-lines"))).toBe("40");
-  await expect.poll(() => page.evaluate(() => {
-    const state = JSON.parse(localStorage.getItem("hanlu-progress-v1") ?? "{}");
-    return state.xpEvents?.some((event: { id: string }) => event.id === "mock:hsk1-mock-01");
-  })).toBe(true);
+  return items.length;
+}
+
+test("listening options are plain text, and Continue works while the audio is still playing", async ({ page }) => {
+  await start(page);
+  const options = page.getByRole("group", { name: "Answer options" });
+  const text = await options.innerText();
+  expect(text).not.toMatch(HANZI);
+  expect(text).not.toMatch(PINYIN_MARKS);
+  // The audio never ends in this browser: Play stays on "Playing", and answering still moves on.
+  await page.getByRole("button", { name: "Play audio" }).click();
+  await expect(page.getByRole("button", { name: "Playing" })).toBeDisabled();
+  await options.getByRole("button").first().click();
+  await expect(page.getByRole("button", { name: "Continue", exact: true })).toBeEnabled();
 });
 
-test("a browser without Mandarin can take reading practice from either mock", async ({ page }) => {
-  await page.addInitScript(() => {
-    Object.defineProperty(window, "speechSynthesis", { value: { getVoices: () => [] }, configurable: true });
-  });
-  await page.goto("/app/exam/hsk1-mock-02");
-  await expect(page.getByRole("button", { name: "Start timed exam" })).toBeDisabled();
-  await page.getByRole("button", { name: "Practice reading only" }).click();
-  await expect(page.getByText("Question 21 of 40", { exact: true })).toBeVisible();
-  await expect(page.getByRole("group", { name: "Answer options" }).getByRole("button")).toHaveCount(6);
+test("a failed unit exam shows the score, the pass mark, what is missing, and the review", async ({ page }) => {
+  test.setTimeout(90_000);
+  await start(page);
+  const total = await answerAll(page, false);
+  await expect(page.getByRole("heading", { name: "Not passed yet" })).toBeVisible();
+  await expect(page.getByText("You need 80% to pass.")).toBeVisible();
+  await expect(page.getByText(`0 / ${total} · 0%`)).toBeVisible();
+  await expect(page.locator("[data-exam-unlock]")).toContainText("more correct answers to pass");
+  // Every question is reviewed, now with the Chinese shown.
+  await expect(page.locator("[data-review-row]")).toHaveCount(total);
+  expect(await page.locator("[data-review-row]").first().innerText()).toMatch(HANZI);
+  await page.getByRole("button", { name: "Review mistakes" }).click();
+  await expect(page.locator("[data-review-row]")).toHaveCount(total);
+  await expect(page.getByRole("button", { name: "Try again" })).toBeVisible();
+});
+
+test("passing tells you which unit you unlocked and lets you review", async ({ page }) => {
+  test.setTimeout(90_000);
+  await start(page);
+  const total = await answerAll(page, true);
+  await expect(page.getByRole("heading", { name: "Passed" })).toBeVisible();
+  await expect(page.getByText(`${total} / ${total} · 100%`)).toBeVisible();
+  await expect(page.locator("[data-exam-unlock]")).toContainText("You unlocked Unit 2");
+  await expect(page.locator("[data-review-row]")).toHaveCount(total);
+});
+
+test("a closed unit says why", async ({ page }) => {
+  await page.goto("/app/learn");
+  const reasons = page.locator("[data-lock-reason]");
+  await expect(reasons.first()).toContainText("Finish Unit 1");
+  await page.goto("/app/unit/h25-u03");
+  const banner = page.locator("[data-lock-reason]").first();
+  await expect(banner).toContainText("Finish Unit 2");
+  await page.goto("/app/unit/h25-u02");
+  await expect(page.locator("[data-lock-reason]").first()).toContainText("Finish Unit 1");
+  await expect(page.locator("[data-lock-reason]").first()).toContainText("pass the Unit 1 exam");
+  await page.goto("/app/unit/h25-u01");
+  await expect(page.getByText("Finish lesson 1 first").first()).toBeVisible();
 });
