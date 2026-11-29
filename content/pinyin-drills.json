@@ -1,0 +1,438 @@
+{
+  "contentVersion": "1.0.0",
+  "licenseNote": "Pinyin drills written for Hanlu. Characters are chosen to have one common reading.",
+  "intros": {
+    "tones": {
+      "es": "El chino tiene 4 tonos y un tono neutro. El mismo sonido con otro tono es otra palabra: mā (mamá), má (cáñamo), mǎ (caballo), mà (regañar). Escucha y elige el tono.",
+      "en": "Chinese has 4 tones plus a neutral tone. The same sound with another tone is another word: mā (mom), má (hemp), mǎ (horse), mà (scold). Listen and pick the tone."
+    },
+    "pairs": {
+      "es": "En el habla real los tonos van de dos en dos. Escucha palabras de dos sílabas y elige la pareja de tonos.",
+      "en": "In real speech tones come in pairs. Listen to two-syllable words and pick the tone pair."
+    },
+    "initials": {
+      "es": "Grupos que se confunden: zh/z/j, ch/c/q, sh/s/x. zh, ch, sh llevan la lengua hacia atrás; z, c, s van detrás de los dientes; j, q, x con la lengua plana y una sonrisa.",
+      "en": "Groups that get mixed up: zh/z/j, ch/c/q, sh/s/x. zh, ch, sh curl the tongue back; z, c, s sit behind the teeth; j, q, x use a flat tongue and a smile."
+    },
+    "finals": {
+      "es": "Finales parecidas: -n se cierra con la lengua arriba, -ng suena al fondo, como en «tango». ü se dice con los labios de «u» y la lengua de «i».",
+      "en": "Similar finals: -n closes with the tongue up front, -ng rings at the back, as in 'sing'. ü is 'ee' said with rounded 'oo' lips."
+    },
+    "sandhi": {
+      "es": "Algunos tonos cambian al hablar. 不 (bù) pasa a bú antes de un 4.º tono. 一 (yī) pasa a yí antes de un 4.º tono y a yì antes de los demás, pero se queda yī al contar o en fechas. Dos 3.º tonos seguidos: el primero suena como 2.º.",
+      "en": "Some tones change in speech. 不 (bù) becomes bú before a 4th tone. 一 (yī) becomes yí before a 4th tone and yì before the others, but stays yī when counting or in dates. Two 3rd tones in a row: the first sounds like a 2nd."
+    },
+    "dictation": {
+      "es": "Escucha una palabra que ya aprendiste y escribe su pinyin. Tonos con números (ni3) o con tildes (nǐ).",
+      "en": "Listen to a word you've learned and type its pinyin. Tones as numbers (ni3) or marks (nǐ)."
+    }
+  },
+  "toneSets": [
+    {
+      "chars": [
+        "妈",
+        "麻",
+        "马",
+        "骂"
+      ],
+      "pinyin": [
+        "mā",
+        "má",
+        "mǎ",
+        "mà"
+      ]
+    },
+    {
+      "chars": [
+        "八",
+        "拔",
+        "把",
+        "爸"
+      ],
+      "pinyin": [
+        "bā",
+        "bá",
+        "bǎ",
+        "bà"
+      ]
+    },
+    {
+      "chars": [
+        "汤",
+        "糖",
+        "躺",
+        "烫"
+      ],
+      "pinyin": [
+        "tāng",
+        "táng",
+        "tǎng",
+        "tàng"
+      ]
+    },
+    {
+      "chars": [
+        "诗",
+        "十",
+        "使",
+        "是"
+      ],
+      "pinyin": [
+        "shī",
+        "shí",
+        "shǐ",
+        "shì"
+      ]
+    },
+    {
+      "chars": [
+        "一",
+        "姨",
+        "以",
+        "意"
+      ],
+      "pinyin": [
+        "yī",
+        "yí",
+        "yǐ",
+        "yì"
+      ]
+    },
+    {
+      "chars": [
+        "温",
+        "文",
+        "稳",
+        "问"
+      ],
+      "pinyin": [
+        "wēn",
+        "wén",
+        "wěn",
+        "wèn"
+      ]
+    },
+    {
+      "chars": [
+        "灰",
+        "回",
+        "毁",
+        "会"
+      ],
+      "pinyin": [
+        "huī",
+        "huí",
+        "huǐ",
+        "huì"
+      ]
+    },
+    {
+      "chars": [
+        "通",
+        "同",
+        "统",
+        "痛"
+      ],
+      "pinyin": [
+        "tōng",
+        "tóng",
+        "tǒng",
+        "tòng"
+      ]
+    }
+  ],
+  "initialSets": [
+    {
+      "label": "zh · z · j",
+      "chars": [
+        "知",
+        "资",
+        "鸡"
+      ],
+      "pinyin": [
+        "zhī",
+        "zī",
+        "jī"
+      ]
+    },
+    {
+      "label": "ch · c · q",
+      "chars": [
+        "吃",
+        "疵",
+        "七"
+      ],
+      "pinyin": [
+        "chī",
+        "cī",
+        "qī"
+      ]
+    },
+    {
+      "label": "sh · s · x",
+      "chars": [
+        "诗",
+        "思",
+        "西"
+      ],
+      "pinyin": [
+        "shī",
+        "sī",
+        "xī"
+      ]
+    },
+    {
+      "label": "b · p",
+      "chars": [
+        "八",
+        "趴"
+      ],
+      "pinyin": [
+        "bā",
+        "pā"
+      ]
+    },
+    {
+      "label": "d · t",
+      "chars": [
+        "搭",
+        "他"
+      ],
+      "pinyin": [
+        "dā",
+        "tā"
+      ]
+    },
+    {
+      "label": "g · k",
+      "chars": [
+        "哥",
+        "科"
+      ],
+      "pinyin": [
+        "gē",
+        "kē"
+      ]
+    },
+    {
+      "label": "zh · ch · sh",
+      "chars": [
+        "猪",
+        "出",
+        "书"
+      ],
+      "pinyin": [
+        "zhū",
+        "chū",
+        "shū"
+      ]
+    }
+  ],
+  "finalSets": [
+    {
+      "label": "an · ang",
+      "chars": [
+        "班",
+        "帮"
+      ],
+      "pinyin": [
+        "bān",
+        "bāng"
+      ]
+    },
+    {
+      "label": "en · eng",
+      "chars": [
+        "分",
+        "风"
+      ],
+      "pinyin": [
+        "fēn",
+        "fēng"
+      ]
+    },
+    {
+      "label": "in · ing",
+      "chars": [
+        "心",
+        "星"
+      ],
+      "pinyin": [
+        "xīn",
+        "xīng"
+      ]
+    },
+    {
+      "label": "u · ü",
+      "chars": [
+        "路",
+        "绿"
+      ],
+      "pinyin": [
+        "lù",
+        "lǜ"
+      ]
+    },
+    {
+      "label": "ian · iang",
+      "chars": [
+        "先",
+        "香"
+      ],
+      "pinyin": [
+        "xiān",
+        "xiāng"
+      ]
+    },
+    {
+      "label": "un · ong",
+      "chars": [
+        "吞",
+        "通"
+      ],
+      "pinyin": [
+        "tūn",
+        "tōng"
+      ]
+    }
+  ],
+  "sandhi": [
+    {
+      "phrase": "不是",
+      "target": "不",
+      "options": [
+        "bù",
+        "bú"
+      ],
+      "answer": "bú",
+      "es": "是 es 4.º tono, así que 不 se dice bú: bú shì.",
+      "en": "是 is a 4th tone, so 不 becomes bú: bú shì."
+    },
+    {
+      "phrase": "不好",
+      "target": "不",
+      "options": [
+        "bù",
+        "bú"
+      ],
+      "answer": "bù",
+      "es": "好 es 3.er tono: 不 se queda en bù.",
+      "en": "好 is a 3rd tone: 不 stays bù."
+    },
+    {
+      "phrase": "不去",
+      "target": "不",
+      "options": [
+        "bù",
+        "bú"
+      ],
+      "answer": "bú",
+      "es": "去 es 4.º tono: bú qù.",
+      "en": "去 is a 4th tone: bú qù."
+    },
+    {
+      "phrase": "不吃",
+      "target": "不",
+      "options": [
+        "bù",
+        "bú"
+      ],
+      "answer": "bù",
+      "es": "吃 es 1.er tono: 不 se queda en bù.",
+      "en": "吃 is a 1st tone: 不 stays bù."
+    },
+    {
+      "phrase": "不客气",
+      "target": "不",
+      "options": [
+        "bù",
+        "bú"
+      ],
+      "answer": "bú",
+      "es": "客 es 4.º tono: bú kèqi.",
+      "en": "客 is a 4th tone: bú kèqi."
+    },
+    {
+      "phrase": "一个",
+      "target": "一",
+      "options": [
+        "yī",
+        "yí",
+        "yì"
+      ],
+      "answer": "yí",
+      "es": "个 es 4.º tono (gè), así que 一 se dice yí.",
+      "en": "个 is a 4th tone (gè), so 一 becomes yí."
+    },
+    {
+      "phrase": "一天",
+      "target": "一",
+      "options": [
+        "yī",
+        "yí",
+        "yì"
+      ],
+      "answer": "yì",
+      "es": "天 es 1.er tono: antes de un tono que no es el 4.º, 一 se dice yì.",
+      "en": "天 is a 1st tone: before anything but a 4th tone, 一 becomes yì."
+    },
+    {
+      "phrase": "一点儿",
+      "target": "一",
+      "options": [
+        "yī",
+        "yí",
+        "yì"
+      ],
+      "answer": "yì",
+      "es": "点 es 3.er tono: yìdiǎnr.",
+      "en": "点 is a 3rd tone: yìdiǎnr."
+    },
+    {
+      "phrase": "一月",
+      "target": "一",
+      "options": [
+        "yī",
+        "yí",
+        "yì"
+      ],
+      "answer": "yī",
+      "es": "En fechas y al contar, 一 no cambia: yī yuè (enero).",
+      "en": "In dates and when counting, 一 doesn't change: yī yuè (January)."
+    },
+    {
+      "phrase": "第一",
+      "target": "一",
+      "options": [
+        "yī",
+        "yí",
+        "yì"
+      ],
+      "answer": "yī",
+      "es": "Como número ordinal, 一 se queda en yī: dì yī.",
+      "en": "As an ordinal, 一 stays yī: dì yī."
+    },
+    {
+      "phrase": "你好",
+      "target": "你",
+      "options": [
+        "nǐ",
+        "ní"
+      ],
+      "answer": "ní",
+      "es": "Dos 3.er tonos seguidos: el primero suena como 2.º. Se escribe nǐ hǎo pero se dice ní hǎo.",
+      "en": "Two 3rd tones in a row: the first sounds like a 2nd. Written nǐ hǎo, said ní hǎo."
+    },
+    {
+      "phrase": "很好",
+      "target": "很",
+      "options": [
+        "hěn",
+        "hén"
+      ],
+      "answer": "hén",
+      "es": "很 y 好 son 3.er tono: el primero sube, hén hǎo.",
+      "en": "很 and 好 are both 3rd tones: the first rises, hén hǎo."
+    }
+  ]
+}
