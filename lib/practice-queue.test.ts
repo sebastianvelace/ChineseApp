@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { deferExtraNewCards, localDay, nextMorning, practiceQueue, rankNewCards, wordSession } from "./practice-queue";
+import { deferExtraNewCards, extraPractice, localDay, nextMorning, nextReviewAt, practiceQueue, rankNewCards, untilText, wordSession } from "./practice-queue";
+import { freshCard } from "./srs";
 import type { CardType, SavedCard } from "./srs";
 
 const now = new Date(2026, 9, 9, 15, 0, 0);
@@ -149,4 +150,17 @@ test("word session adds unsaved enabled types", () => {
     wordSession(cards, "ni", { types: ["meaning", "write"], eligible: () => true }, now).map((row) => row.cardType),
     ["meaning", "write"],
   );
+});
+
+test("next review time and practice-anyway cards come from seen words with later due dates", () => {
+  const now = new Date("2026-11-29T12:00:00.000Z");
+  const make = (itemId: string, hours: number) => ({ ...freshCard(itemId, "meaning", "2026-11-28", new Date(now.getTime() + hours * 3_600_000)), state: 2 });
+  const cards = [make("a", 3), make("b", 30), make("c", 5)];
+  const seen = [{ id: "a", at: "x" }, { id: "b", at: "x" }, { id: "c", at: "x" }];
+  assert.equal(nextReviewAt(cards, seen, now), now.getTime() + 3 * 3_600_000);
+  assert.deepEqual(extraPractice(cards, seen, now).map((card) => card.itemId), ["a", "c", "b"]);
+  assert.equal(nextReviewAt(cards, [], now), null);
+  assert.equal(untilText(now.getTime() + 3 * 3_600_000, now.getTime()), "3 h");
+  assert.equal(untilText(now.getTime() + 20 * 60_000, now.getTime()), "20 min");
+  assert.equal(untilText(now.getTime() + 50 * 3_600_000, now.getTime()), "2 d");
 });

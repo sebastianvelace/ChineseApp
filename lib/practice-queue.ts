@@ -111,3 +111,32 @@ export function practiceQueue(cards: SavedCard[], seen: SeenStamp[], now = new D
     .sort((a, b) => new Date(a.due).getTime() - new Date(b.due).getTime() || TYPE_ORDER.indexOf(a.cardType) - TYPE_ORDER.indexOf(b.cardType))
     .slice(0, size);
 }
+
+function seenCards(cards: SavedCard[], seen: SeenStamp[], options: QueueOptions) {
+  const types = options.types ?? BASE_TYPES;
+  const seenIds = new Set(seen.map((row) => row.id));
+  return cards.filter((card) => types.includes(card.cardType) && seenIds.has(card.itemId));
+}
+
+/** When the next card comes due (ms since the epoch), or null when none is waiting for a later time. */
+export function nextReviewAt(cards: SavedCard[], seen: SeenStamp[], now = new Date(), options: QueueOptions = {}): number | null {
+  const later = seenCards(cards, seen, options).map((card) => new Date(card.due).getTime()).filter((time) => time > now.getTime());
+  return later.length ? Math.min(...later) : null;
+}
+
+/** "Practice anyway": the cards that will come due soonest, for a learner with nothing due. */
+export function extraPractice(cards: SavedCard[], seen: SeenStamp[], now = new Date(), options: QueueOptions = {}): SavedCard[] {
+  const size = options.sessionSize ?? SESSION_CAP;
+  return seenCards(cards, seen, options)
+    .filter((card) => !isDue(card, now))
+    .sort((a, b) => new Date(a.due).getTime() - new Date(b.due).getTime() || TYPE_ORDER.indexOf(a.cardType) - TYPE_ORDER.indexOf(b.cardType))
+    .slice(0, size);
+}
+
+/** "3 min", "2 h" or "4 d" until a time, for "next review in …". */
+export function untilText(at: number, now: number): string {
+  const minutes = Math.max(1, Math.round((at - now) / 60_000));
+  if (minutes < 60) return `${minutes} min`;
+  const hours = Math.round(minutes / 60);
+  return hours < 24 ? `${hours} h` : `${Math.round(hours / 24)} d`;
+}

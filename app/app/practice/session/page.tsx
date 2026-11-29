@@ -15,7 +15,7 @@ import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { useChineseVoice } from "@/lib/speech";
 import { queueOptions } from "@/lib/practice-options";
-import { practiceQueue, wordSession } from "@/lib/practice-queue";
+import { extraPractice, practiceQueue, wordSession } from "@/lib/practice-queue";
 import { shuffle } from "@/lib/shuffle";
 import { practiceRating, writingRating, type SavedCard } from "@/lib/srs";
 import { assignIfOffline } from "@/lib/warm-shell";
@@ -48,13 +48,14 @@ const GRADE_KEY: Record<Grade, string> = {
 function Deck() {
   const params = useSearchParams();
   const only = params.get("item");
+  const extra = params.get("extra") === "1";
   const { cards, answerCard, locale, pinyinFor, seen, seenItems, xp, practice } = useProgress();
   const t = useT();
   const router = useRouter();
   const [sessionId] = useState(() => crypto.randomUUID());
   const [xpStart] = useState(xp);
   const [options] = useState(() => queueOptions(practice));
-  const [deck] = useState(() => (only && seen.has(only) ? wordSession(cards, only, options) : only ? [] : practiceQueue(cards, seenItems, new Date(), options)));
+  const [deck] = useState(() => (only && seen.has(only) ? wordSession(cards, only, options) : only ? [] : extra && practiceQueue(cards, seenItems, new Date(), options).length === 0 ? extraPractice(cards, seenItems, new Date(), options) : practiceQueue(cards, seenItems, new Date(), options)));
   useEffect(() => {
     if (only && !seen.has(only)) router.replace("/app/practice");
   }, [only, seen, router]);

@@ -2,11 +2,12 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { GoalCelebration } from "@/components/GoalCelebration";
 import { SideRail } from "@/components/SideRail";
 import { useAccount } from "@/lib/account";
 import { queueOptions } from "@/lib/practice-options";
-import { practiceQueue } from "@/lib/practice-queue";
+import { nextReviewAt, practiceQueue } from "@/lib/practice-queue";
 import { BookOpen, GraduationCap, Layers, LogIn, User, type LucideIcon } from "lucide-react";
 import { useT } from "@/lib/i18n";
 import { useOnline } from "@/lib/online";
@@ -21,7 +22,9 @@ export function Shell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
   const router = useRouter();
   const { ready, onboarded, saveError, cards, seenItems, practice } = useProgress();
+  const [now] = useState(() => Date.now());
   const due = useMemo(() => (ready ? practiceQueue(cards, seenItems, new Date(), queueOptions(practice)).length : 0), [ready, cards, seenItems, practice]);
+  const nextAt = useMemo(() => (ready ? nextReviewAt(cards, seenItems, new Date(), queueOptions(practice)) : null), [ready, cards, seenItems, practice]);
   const online = useOnline();
   const t = useT();
   useEffect(() => {
@@ -43,12 +46,13 @@ export function Shell({ children }: { children: React.ReactNode }) {
       {/* Desktop: nav on the left, a readable centre column, progress on the right (xl). */}
       <div className={wide && !hide ? `min-h-full w-full pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-10 lg:pl-56 ${rail ? "xl:pr-80" : ""}` : "mx-auto min-h-full w-full max-w-[480px]"}>
         <div className={wide && !hide ? "mx-auto w-full max-w-[480px] lg:max-w-[640px]" : ""}>
+          {hide ? null : <GoalCelebration />}
           {saveError ? <p className="px-5 pt-4 text-base font-semibold text-danger">{t("error.save")}</p> : null}
           {online === false && !hide ? <p className="px-5 pt-4 text-base font-semibold text-muted">{t("offline.banner")}</p> : null}
           {children}
         </div>
       </div>
-      {rail ? <SideRail due={due} /> : null}
+      {rail ? <SideRail due={due} nextAt={nextAt} now={now} hasWords={seenItems.length > 0} /> : null}
       {hide ? null : (
         <nav className="material-bar fixed inset-x-0 bottom-0 z-20 pb-[env(safe-area-inset-bottom)] lg:inset-y-0 lg:right-auto lg:w-56 lg:pb-0">
           <div className="mx-auto flex max-w-[480px] lg:max-w-none lg:flex-col lg:gap-2 lg:p-4">

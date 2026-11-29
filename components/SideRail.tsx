@@ -1,52 +1,25 @@
 "use client";
 
-import { Flame, Layers, Shield, Sparkles } from "lucide-react";
-import Link from "next/link";
-import { Card, GoalRing, ProgressBar } from "@/components/ui";
+import { Flame, Shield, Sparkles } from "lucide-react";
+import { GoalCard } from "@/components/GoalCard";
+import { ReviewCard } from "@/components/ReviewCard";
+import { Card, ProgressBar } from "@/components/ui";
 import { levelFor, levelSpan, useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
-import { openOffline } from "@/lib/warm-shell";
 
 /** Desktop right column: today's goal, streak, reviews waiting and level. Hidden below xl. */
-export function SideRail({ due }: { due: number }) {
+export function SideRail({ due, nextAt, now, hasWords }: { due: number; nextAt: number | null; now: number; hasWords: boolean }) {
   const t = useT();
-  const { xp, xpToday, dailyGoal, streak, freezes, weekDates, activeDays, locale } = useProgress();
+  const { xp, streak, freezes, weekDates, activeDays, locale } = useProgress();
   const level = levelFor(xp, locale);
   const span = levelSpan(xp);
   return (
     <aside className="fixed inset-y-0 right-0 hidden w-80 flex-col gap-4 overflow-y-auto border-l border-line p-5 xl:flex" aria-label={t("rail.label")}>
-      <Card>
-        <div className="flex items-center gap-4">
-          <GoalRing value={xpToday} max={dailyGoal} label={t("today.goal", { done: xpToday, goal: dailyGoal })} />
-          <div>
-            <p className="text-sm font-semibold text-muted">{t("rail.goal")}</p>
-            <p className="text-2xl font-bold tabular-nums">
-              {xpToday}
-              <span className="text-base font-semibold text-muted">/{dailyGoal} XP</span>
-            </p>
-            <p className="text-sm text-muted">{t(xpToday >= dailyGoal ? "rail.goalDone" : "rail.goalLeft", { left: Math.max(0, dailyGoal - xpToday) })}</p>
-          </div>
-        </div>
-      </Card>
+      <GoalCard />
 
       <StreakCard streak={streak} freezes={freezes} weekDates={weekDates} activeDays={activeDays} locale={locale} />
 
-      <Card>
-        <div className="flex items-center gap-3">
-          <span className="flex h-10 w-10 items-center justify-center rounded-full bg-secondary-soft text-secondary" aria-hidden>
-            <Layers size={20} />
-          </span>
-          <div className="flex-1">
-            <p className="font-bold">{due ? t("rail.due", { count: due }) : t("rail.noDue")}</p>
-            <p className="text-sm text-muted">{t(due ? "rail.dueBody" : "rail.noDueBody")}</p>
-          </div>
-        </div>
-        {due ? (
-          <Link href="/app/practice/session" onClick={(event) => openOffline(event, "/app/practice/session")} className="btn-primary pressable mt-4 inline-flex items-center justify-center">
-            {t("practice.review")}
-          </Link>
-        ) : null}
-      </Card>
+      <ReviewCard due={due} nextAt={nextAt} now={now} hasWords={hasWords} />
 
       <Card>
         <div className="flex items-center gap-2">
