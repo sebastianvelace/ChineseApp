@@ -31,6 +31,7 @@ test("a timed HSK 1 mock plays each listening prompt twice, grades 40 answers an
     Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
   });
   await page.goto("/app/exam/hsk1-mock-01");
+  await expect(page.getByRole("navigation")).toHaveCount(0);
   await page.getByRole("button", { name: "Start timed exam" }).click();
   const exam = getMockExam("hsk1-mock-01")!;
   for (const [index, { item }] of examItems(exam).entries()) {
