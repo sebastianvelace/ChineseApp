@@ -1,0 +1,522 @@
+{
+  "contentVersion": "1.0.0",
+  "licenseNote": "Dialogues written for Hanlu. Ask a teacher to review.",
+  "situations": [
+    {
+      "id": "meet",
+      "emoji": "🤝",
+      "level": "HSK 1",
+      "title": {
+        "es": "Conocer a alguien",
+        "en": "Meeting someone"
+      },
+      "setting": {
+        "es": "En una fiesta, alguien se te acerca.",
+        "en": "At a party, someone comes up to you."
+      },
+      "turns": [
+        {
+          "line": {
+            "zh": "你好！你叫什么名字？",
+            "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+            "es": "¡Hola! ¿Cómo te llamas?",
+            "en": "Hi! What's your name?"
+          },
+          "answer": "你好！我叫李明。",
+          "options": [
+            {
+              "zh": "你好！我叫李明。",
+              "es": "¡Hola! Me llamo Li Ming.",
+              "en": "Hi! My name is Li Ming.",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "谢谢！",
+              "es": "¡Gracias!",
+              "en": "Thank you!",
+              "why": {
+                "es": "Te preguntan el nombre; 谢谢 no responde.",
+                "en": "They asked your name; 谢谢 doesn't answer."
+              }
+            },
+            {
+              "zh": "我很好。",
+              "es": "Estoy bien.",
+              "en": "I'm fine.",
+              "why": {
+                "es": "Eso responde a «¿cómo estás?», no a «¿cómo te llamas?».",
+                "en": "That answers 'how are you?', not 'what's your name?'."
+              }
+            }
+          ]
+        },
+        {
+          "line": {
+            "zh": "你是中国人吗？",
+            "pinyin": "Nǐ shì Zhōngguó rén ma?",
+            "es": "¿Eres chino?",
+            "en": "Are you Chinese?"
+          },
+          "answer": "不是，我不是中国人。",
+          "options": [
+            {
+              "zh": "不是，我不是中国人。",
+              "es": "No, no soy chino.",
+              "en": "No, I'm not Chinese.",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "我没是中国人。",
+              "es": "(incorrecto)",
+              "en": "(incorrect)",
+              "why": {
+                "es": "是 se niega con 不, nunca con 没.",
+                "en": "是 is negated with 不, never 没."
+              }
+            },
+            {
+              "zh": "中国人吗？",
+              "es": "¿Chino?",
+              "en": "Chinese?",
+              "why": {
+                "es": "Repite la pregunta en vez de responderla.",
+                "en": "It repeats the question instead of answering it."
+              }
+            }
+          ]
+        },
+        {
+          "line": {
+            "zh": "认识你很高兴！",
+            "pinyin": "Rènshi nǐ hěn gāoxìng!",
+            "es": "¡Encantado de conocerte!",
+            "en": "Nice to meet you!"
+          },
+          "answer": "我也很高兴！",
+          "options": [
+            {
+              "zh": "我也很高兴！",
+              "es": "¡Yo también!",
+              "en": "Me too!",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "不客气。",
+              "es": "De nada.",
+              "en": "You're welcome.",
+              "why": {
+                "es": "不客气 responde a 谢谢, no a «encantado».",
+                "en": "不客气 answers 谢谢, not 'nice to meet you'."
+              }
+            },
+            {
+              "zh": "再见！",
+              "es": "¡Adiós!",
+              "en": "Goodbye!",
+              "why": {
+                "es": "Despedirse aquí sería cortante: devuelve el saludo.",
+                "en": "Saying bye here is abrupt: return the greeting."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "emoji": "🍵",
+      "level": "HSK 1",
+      "title": {
+        "es": "En una casa de té",
+        "en": "At a tea house"
+      },
+      "setting": {
+        "es": "Entras a una casa de té con un amigo.",
+        "en": "You walk into a tea house with a friend."
+      },
+      "turns": [
+        {
+          "line": {
+            "zh": "你好！你们几个人？",
+            "pinyin": "Nǐ hǎo! Nǐmen jǐ ge rén?",
+            "es": "¡Hola! ¿Cuántos son?",
+            "en": "Hello! How many of you?"
+          },
+          "answer": "两个人。",
+          "options": [
+            {
+              "zh": "两个人。",
+              "es": "Dos personas.",
+              "en": "Two people.",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "二个人。",
+              "es": "(incorrecto)",
+              "en": "(incorrect)",
+              "why": {
+                "es": "Antes de un clasificador se dice 两, no 二.",
+                "en": "Before a measure word, say 两, not 二."
+              }
+            },
+            {
+              "zh": "我们是人。",
+              "es": "Somos personas.",
+              "en": "We are people.",
+              "why": {
+                "es": "Preguntan cuántos, no qué son.",
+                "en": "They asked how many, not what you are."
+              }
+            }
+          ]
+        },
+        {
+          "line": {
+            "zh": "你们想喝什么？",
+            "pinyin": "Nǐmen xiǎng hē shénme?",
+            "es": "¿Qué quieren tomar?",
+            "en": "What would you like to drink?"
+          },
+          "answer": "我们想喝茶。",
+          "options": [
+            {
+              "zh": "我们想喝茶。",
+              "es": "Queremos tomar té.",
+              "en": "We'd like tea.",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "我们想吃米饭。",
+              "es": "Queremos comer arroz.",
+              "en": "We'd like rice.",
+              "why": {
+                "es": "Preguntan qué quieren beber (喝), no comer.",
+                "en": "They asked what to drink (喝), not eat."
+              }
+            },
+            {
+              "zh": "我们喝。",
+              "es": "Tomamos.",
+              "en": "We drink.",
+              "why": {
+                "es": "Falta qué: 喝 necesita un objeto aquí.",
+                "en": "Missing what: 喝 needs an object here."
+              }
+            }
+          ]
+        },
+        {
+          "line": {
+            "zh": "好的。一共二十块。",
+            "pinyin": "Hǎo de. Yígòng èrshí kuài.",
+            "es": "Muy bien. Son veinte yuanes en total.",
+            "en": "OK. Twenty yuan altogether."
+          },
+          "answer": "好，谢谢！",
+          "options": [
+            {
+              "zh": "好，谢谢！",
+              "es": "Vale, ¡gracias!",
+              "en": "OK, thanks!",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "多少钱？",
+              "es": "¿Cuánto cuesta?",
+              "en": "How much?",
+              "why": {
+                "es": "Ya te dijeron el precio: veinte yuanes.",
+                "en": "They already told you the price: twenty yuan."
+              }
+            },
+            {
+              "zh": "没关系。",
+              "es": "No pasa nada.",
+              "en": "No problem.",
+              "why": {
+                "es": "没关系 responde a una disculpa.",
+                "en": "没关系 answers an apology."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "emoji": "🛍️",
+      "level": "HSK 1",
+      "title": {
+        "es": "Comprar en una tienda",
+        "en": "Shopping"
+      },
+      "setting": {
+        "es": "Buscas una taza de regalo.",
+        "en": "You're looking for a cup as a gift."
+      },
+      "turns": [
+        {
+          "line": {
+            "zh": "你好，你想买什么？",
+            "pinyin": "Nǐ hǎo, nǐ xiǎng mǎi shénme?",
+            "es": "Hola, ¿qué quieres comprar?",
+            "en": "Hello, what would you like to buy?"
+          },
+          "answer": "我想买一个杯子。",
+          "options": [
+            {
+              "zh": "我想买一个杯子。",
+              "es": "Quiero comprar una taza.",
+              "en": "I'd like to buy a cup.",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "我想买一杯子。",
+              "es": "(incorrecto)",
+              "en": "(incorrect)",
+              "why": {
+                "es": "Falta el clasificador: 一个杯子.",
+                "en": "The measure word is missing: 一个杯子."
+              }
+            },
+            {
+              "zh": "我想卖杯子。",
+              "es": "Quiero vender tazas.",
+              "en": "I want to sell cups.",
+              "why": {
+                "es": "卖 (mài) es vender; comprar es 买 (mǎi).",
+                "en": "卖 (mài) is to sell; to buy is 买 (mǎi)."
+              }
+            }
+          ]
+        },
+        {
+          "line": {
+            "zh": "这个杯子很漂亮。",
+            "pinyin": "Zhège bēizi hěn piàoliang.",
+            "es": "Esta taza es muy bonita.",
+            "en": "This cup is very pretty."
+          },
+          "answer": "多少钱？",
+          "options": [
+            {
+              "zh": "多少钱？",
+              "es": "¿Cuánto cuesta?",
+              "en": "How much is it?",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "几钱？",
+              "es": "(incorrecto)",
+              "en": "(incorrect)",
+              "why": {
+                "es": "Para el precio se dice 多少钱.",
+                "en": "For a price, say 多少钱."
+              }
+            },
+            {
+              "zh": "你多大？",
+              "es": "¿Cuántos años tienes?",
+              "en": "How old are you?",
+              "why": {
+                "es": "Eso pregunta la edad.",
+                "en": "That asks someone's age."
+              }
+            }
+          ]
+        },
+        {
+          "line": {
+            "zh": "三十块。",
+            "pinyin": "Sānshí kuài.",
+            "es": "Treinta yuanes.",
+            "en": "Thirty yuan."
+          },
+          "answer": "好，我买这个。",
+          "options": [
+            {
+              "zh": "好，我买这个。",
+              "es": "Vale, me llevo esta.",
+              "en": "OK, I'll take this one.",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "我买那个吗。",
+              "es": "(incorrecto)",
+              "en": "(incorrect)",
+              "why": {
+                "es": "吗 hace pregunta; aquí decides comprar.",
+                "en": "吗 makes a question; here you're deciding to buy."
+              }
+            },
+            {
+              "zh": "对不起。",
+              "es": "Perdón.",
+              "en": "Sorry.",
+              "why": {
+                "es": "No hay nada de qué disculparse.",
+                "en": "There's nothing to apologise for."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taxi",
+      "emoji": "🚕",
+      "level": "HSK 1",
+      "title": {
+        "es": "En taxi",
+        "en": "Taking a taxi"
+      },
+      "setting": {
+        "es": "Subes a un taxi en Pekín.",
+        "en": "You get into a taxi in Beijing."
+      },
+      "turns": [
+        {
+          "line": {
+            "zh": "你好，去哪儿？",
+            "pinyin": "Nǐ hǎo, qù nǎr?",
+            "es": "Hola, ¿adónde va?",
+            "en": "Hello, where to?"
+          },
+          "answer": "我去北京饭店。",
+          "options": [
+            {
+              "zh": "我去北京饭店。",
+              "es": "Voy al hotel Beijing.",
+              "en": "I'm going to the Beijing Hotel.",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "我在北京饭店。",
+              "es": "Estoy en el hotel Beijing.",
+              "en": "I'm at the Beijing Hotel.",
+              "why": {
+                "es": "在 dice dónde estás; para ir se usa 去.",
+                "en": "在 says where you are; to go somewhere use 去."
+              }
+            },
+            {
+              "zh": "北京很大。",
+              "es": "Pekín es grande.",
+              "en": "Beijing is big.",
+              "why": {
+                "es": "No responde adónde vas.",
+                "en": "It doesn't say where you're going."
+              }
+            }
+          ]
+        },
+        {
+          "line": {
+            "zh": "好的。你是哪国人？",
+            "pinyin": "Hǎo de. Nǐ shì nǎ guó rén?",
+            "es": "Bien. ¿De qué país es?",
+            "en": "OK. Which country are you from?"
+          },
+          "answer": "我是西班牙人。",
+          "options": [
+            {
+              "zh": "我是西班牙人。",
+              "es": "Soy español.",
+              "en": "I'm Spanish.",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "我去中国。",
+              "es": "Voy a China.",
+              "en": "I'm going to China.",
+              "why": {
+                "es": "Preguntan de dónde eres, no adónde vas.",
+                "en": "They asked where you're from, not where you're going."
+              }
+            },
+            {
+              "zh": "我是人。",
+              "es": "Soy una persona.",
+              "en": "I'm a person.",
+              "why": {
+                "es": "Falta el país antes de 人.",
+                "en": "The country is missing before 人."
+              }
+            }
+          ]
+        },
+        {
+          "line": {
+            "zh": "到了。",
+            "pinyin": "Dào le.",
+            "es": "Llegamos.",
+            "en": "We're here."
+          },
+          "answer": "谢谢，再见！",
+          "options": [
+            {
+              "zh": "谢谢，再见！",
+              "es": "¡Gracias, adiós!",
+              "en": "Thanks, bye!",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "zh": "你好！",
+              "es": "¡Hola!",
+              "en": "Hello!",
+              "why": {
+                "es": "Al llegar te despides, no saludas.",
+                "en": "On arrival you say goodbye, not hello."
+              }
+            },
+            {
+              "zh": "不客气。",
+              "es": "De nada.",
+              "en": "You're welcome.",
+              "why": {
+                "es": "Eres tú quien agradece.",
+                "en": "You're the one who thanks."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
