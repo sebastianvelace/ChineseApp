@@ -7,12 +7,13 @@ import { copyProblemsInJson } from "./validate/copy.mjs";
 import { knownWordViolations } from "./validate/known-words.mjs";
 import { linguisticProblems } from "./validate/linguistic.mjs";
 import { referenceProblems } from "./validate/references.mjs";
+import { sentenceProblems } from "./validate/sentences.mjs";
 import { themeReport } from "./validate/themes.mjs";
 
 const dir = resolve(process.argv.find((arg, index) => index > 1 && !arg.startsWith("--")) ?? fileURLToPath(contentDirectory));
 const model = loadContent(dir);
 const problems = [];
-const mode = process.argv.includes("--validate-i1") ? "i1" : process.argv.includes("--validate-pinyin") ? "pinyin" : process.argv.includes("--validate-themes") ? "themes" : "all";
+const mode = process.argv.includes("--validate-i1") ? "i1" : process.argv.includes("--validate-pinyin") ? "pinyin" : process.argv.includes("--validate-themes") ? "themes" : process.argv.includes("--validate-sentences") ? "sentences" : "all";
 if (mode === "all") {
   const { problems: indexProblems, idIndex } = indexContent(model.files);
   problems.push(...indexProblems);
@@ -28,6 +29,7 @@ if (mode === "all" || mode === "themes") {
   problems.push(...errors);
   for (const warning of warnings) console.warn(`warning: ${warning}`);
 }
+if (mode === "all" || mode === "sentences") problems.push(...sentenceProblems(model));
 if (mode === "all" || mode === "pinyin") problems.push(...linguisticProblems(model));
 if (mode === "all" || mode === "i1") {
   for (const row of knownWordViolations(model)) {

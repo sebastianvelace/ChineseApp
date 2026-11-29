@@ -4,6 +4,8 @@
  */
 const VOSEO = /\b(seguí|observás|tenés|podés|querés|sabés|hacé|decí|mirá|elegí|escribí|escuchá|tocá|probá|andá|vení|fijate|sos)\b/i;
 
+const VOSOTROS = /\b(sois|vosotros|vosotras|vuestr[oa]s?|vais|tenéis|podéis|sabéis|queréis|vale|coger|ordenador|móvil)\b/i;
+
 /** Problems in one string, as short messages. `lang` is "es" or "en". */
 export function copyProblems(text, lang) {
   const problems = [];
@@ -14,6 +16,7 @@ export function copyProblems(text, lang) {
   if (text !== text.trim()) problems.push("leading or trailing space");
   if (lang === "es") {
     if (VOSEO.test(text)) problems.push(`voseo "${text.match(VOSEO)[0]}"`);
+    if (VOSOTROS.test(text)) problems.push(`vosotros form "${text.match(VOSOTROS)[0]}": use ustedes`);
     if (/\bDílos\b/.test(text)) problems.push('"Dílos": write "Dilos"');
     const count = (char) => [...text].filter((c) => c === char).length;
     if (count("?") !== count("¿")) problems.push("question without ¿ (or ¿ without ?)");

@@ -1009,7 +1009,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "type.pinyinLabel": "Pinyin",
     "type.meaningLabel": "Significado",
     "type.pinyinHint": "Tonos con números o tildes: ni3 hao3 o nǐ hǎo",
-    "type.meaningHint": "Vale cualquiera de sus significados",
+    "type.meaningHint": "Cualquiera de sus significados cuenta",
     "type.dontKnow": "No lo sé",
     "type.typo": "Casi. Revisa la ortografía.",
     "type.tones": "Sílabas correctas, tonos incorrectos.",
