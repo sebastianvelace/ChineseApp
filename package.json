@@ -9,6 +9,7 @@
     "start": "next start -p 4317 -H 0.0.0.0",
     "lint": "eslint",
     "validate:pinyin": "node --import tsx scripts/lint-content.mjs --validate-pinyin",
+    "validate:themes": "node --import tsx scripts/lint-content.mjs --validate-themes",
     "validate:i1": "node --import tsx scripts/lint-content.mjs --validate-i1 && node --import tsx --test --test-isolation=none lib/assemble-known.test.ts lib/exam.test.ts",
     "coverage": "node --import tsx scripts/coverage.mjs",
     "content:index": "node --import tsx scripts/lint-content.mjs --write-index",
