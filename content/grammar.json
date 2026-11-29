@@ -1,0 +1,1094 @@
+{
+  "contentVersion": "1.0.0",
+  "licenseNote": "Grammar notes written for Hanlu. Ask a teacher to review.",
+  "hubs": [
+    {
+      "id": "questions",
+      "level": "HSK 1",
+      "title": {
+        "es": "Hacer preguntas",
+        "en": "Asking questions"
+      },
+      "summary": {
+        "es": "吗 para sí o no, palabras interrogativas en el lugar de la respuesta, y 呢 para devolver la pregunta.",
+        "en": "吗 for yes/no, question words where the answer goes, and 呢 to bounce a question back."
+      },
+      "body": {
+        "es": "Para una pregunta de sí o no, añade 吗 al final de una frase normal, sin cambiar el orden. Con palabras interrogativas (什么, 谁, 哪儿, 几, 多少, 怎么) no se usa 吗: la palabra va justo donde iría la respuesta. 呢 al final pregunta «¿y…?» sobre algo ya mencionado.",
+        "en": "For a yes/no question, add 吗 to the end of a normal sentence without changing the order. With question words (什么, 谁, 哪儿, 几, 多少, 怎么) you don't use 吗: the word sits exactly where the answer would go. 呢 at the end asks 'and…?' about something already mentioned."
+      },
+      "patterns": [
+        "……吗？",
+        "你叫什么？ → 我叫李明。",
+        "我很好，你呢？"
+      ],
+      "examples": [
+        {
+          "zh": "你是老师吗？",
+          "pinyin": "Nǐ shì lǎoshī ma?",
+          "es": "¿Eres profesor?",
+          "en": "Are you a teacher?"
+        },
+        {
+          "zh": "他是谁？",
+          "pinyin": "Tā shì shéi?",
+          "es": "¿Quién es él?",
+          "en": "Who is he?"
+        },
+        {
+          "zh": "你去哪儿？",
+          "pinyin": "Nǐ qù nǎr?",
+          "es": "¿Adónde vas?",
+          "en": "Where are you going?"
+        },
+        {
+          "zh": "我很好，你呢？",
+          "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+          "es": "Estoy bien, ¿y tú?",
+          "en": "I'm fine, and you?"
+        }
+      ],
+      "exercises": [
+        {
+          "prompt": "你是学生＿＿？",
+          "translation": {
+            "es": "¿Eres estudiante?",
+            "en": "Are you a student?"
+          },
+          "answer": "吗",
+          "options": [
+            {
+              "value": "吗",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "呢",
+              "why": {
+                "es": "呢 devuelve una pregunta («¿y tú?»); aquí es una pregunta de sí o no.",
+                "en": "呢 bounces a question back ('and you?'); this is a yes/no question."
+              }
+            },
+            {
+              "value": "什么",
+              "why": {
+                "es": "什么 significa «qué»; no hace falta en una pregunta de sí o no.",
+                "en": "什么 means 'what'; a yes/no question doesn't need it."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "你叫什么名字＿＿",
+          "translation": {
+            "es": "¿Cómo te llamas?",
+            "en": "What's your name?"
+          },
+          "answer": "？",
+          "options": [
+            {
+              "value": "？",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "吗？",
+              "why": {
+                "es": "Ya hay una palabra interrogativa (什么): no se añade 吗.",
+                "en": "There's already a question word (什么): don't add 吗."
+              }
+            },
+            {
+              "value": "呢？",
+              "why": {
+                "es": "呢 sirve para «¿y…?»; aquí la pregunta ya está completa con 什么.",
+                "en": "呢 is for 'and…?'; the question is already complete with 什么."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "我是中国人，你＿＿？",
+          "translation": {
+            "es": "Soy chino, ¿y tú?",
+            "en": "I'm Chinese, and you?"
+          },
+          "answer": "呢",
+          "options": [
+            {
+              "value": "呢",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "吗",
+              "why": {
+                "es": "你吗？ no es una pregunta completa; para «¿y tú?» se usa 你呢？",
+                "en": "你吗？ isn't a full question; 'and you?' is 你呢？"
+              }
+            },
+            {
+              "value": "谁",
+              "why": {
+                "es": "谁 es «quién»; aquí preguntas «¿y tú?».",
+                "en": "谁 means 'who'; here you're asking 'and you?'."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "你去＿＿？",
+          "translation": {
+            "es": "¿Adónde vas?",
+            "en": "Where are you going?"
+          },
+          "answer": "哪儿",
+          "options": [
+            {
+              "value": "哪儿",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "谁",
+              "why": {
+                "es": "谁 pregunta por una persona, no por un lugar.",
+                "en": "谁 asks about a person, not a place."
+              }
+            },
+            {
+              "value": "几",
+              "why": {
+                "es": "几 pregunta por un número pequeño.",
+                "en": "几 asks about a small number."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "measure",
+      "level": "HSK 1",
+      "title": {
+        "es": "Clasificadores",
+        "en": "Measure words"
+      },
+      "summary": {
+        "es": "Entre un número (o 这/那) y un sustantivo va un clasificador: 一个人, 三本书.",
+        "en": "Between a number (or 这/那) and a noun goes a measure word: 一个人, 三本书."
+      },
+      "body": {
+        "es": "En chino no se dice «tres libros» directamente: se dice «tres [unidad] libros». 个 es el clasificador general y sirve para personas y muchas cosas. Otros: 本 para libros, 杯 para tazas o vasos de bebida, 块 para el dinero (yuanes) y 岁 para la edad. Con 两 (dos) también va clasificador: 两个人.",
+        "en": "Chinese doesn't say 'three books' directly: it says 'three [unit] books'. 个 is the general measure word for people and many things. Others: 本 for books, 杯 for cups or glasses of a drink, 块 for money (yuan) and 岁 for age. 两 (two) takes one too: 两个人."
+      },
+      "patterns": [
+        "数字 + 个 + 名词",
+        "这 / 那 + 本 + 书",
+        "两杯茶"
+      ],
+      "examples": [
+        {
+          "zh": "我有三个朋友。",
+          "pinyin": "Wǒ yǒu sān ge péngyou.",
+          "es": "Tengo tres amigos.",
+          "en": "I have three friends."
+        },
+        {
+          "zh": "这本书很好。",
+          "pinyin": "Zhè běn shū hěn hǎo.",
+          "es": "Este libro es muy bueno.",
+          "en": "This book is very good."
+        },
+        {
+          "zh": "我要两杯茶。",
+          "pinyin": "Wǒ yào liǎng bēi chá.",
+          "es": "Quiero dos tazas de té.",
+          "en": "I'd like two cups of tea."
+        },
+        {
+          "zh": "这个杯子二十块。",
+          "pinyin": "Zhège bēizi èrshí kuài.",
+          "es": "Esta taza cuesta veinte yuanes.",
+          "en": "This cup is twenty yuan."
+        }
+      ],
+      "exercises": [
+        {
+          "prompt": "我有一＿＿儿子。",
+          "translation": {
+            "es": "Tengo un hijo.",
+            "en": "I have a son."
+          },
+          "answer": "个",
+          "options": [
+            {
+              "value": "个",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "本",
+              "why": {
+                "es": "本 es para libros, no para personas.",
+                "en": "本 is for books, not people."
+              }
+            },
+            {
+              "value": "杯",
+              "why": {
+                "es": "杯 es para bebidas en taza o vaso.",
+                "en": "杯 is for drinks in a cup or glass."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "他买了三＿＿书。",
+          "translation": {
+            "es": "Compró tres libros.",
+            "en": "He bought three books."
+          },
+          "answer": "本",
+          "options": [
+            {
+              "value": "本",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "个",
+              "why": {
+                "es": "个 es muy general, pero con libros se usa 本.",
+                "en": "个 is very general, but books take 本."
+              }
+            },
+            {
+              "value": "块",
+              "why": {
+                "es": "块 es para dinero o trozos, no para libros.",
+                "en": "块 is for money or pieces, not books."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "我女儿六＿＿。",
+          "translation": {
+            "es": "Mi hija tiene seis años.",
+            "en": "My daughter is six."
+          },
+          "answer": "岁",
+          "options": [
+            {
+              "value": "岁",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "个",
+              "why": {
+                "es": "Para la edad se usa 岁, sin 个.",
+                "en": "Age takes 岁, without 个."
+              }
+            },
+            {
+              "value": "年",
+              "why": {
+                "es": "年 es «año» del calendario; la edad se dice con 岁.",
+                "en": "年 is a calendar year; age is said with 岁."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "请给我一＿＿水。",
+          "translation": {
+            "es": "Un vaso de agua, por favor.",
+            "en": "A glass of water, please."
+          },
+          "answer": "杯",
+          "options": [
+            {
+              "value": "杯",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "本",
+              "why": {
+                "es": "本 es para libros.",
+                "en": "本 is for books."
+              }
+            },
+            {
+              "value": "岁",
+              "why": {
+                "es": "岁 es para la edad.",
+                "en": "岁 is for age."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negation",
+      "level": "HSK 1",
+      "title": {
+        "es": "Negar: 不 y 没",
+        "en": "Saying no: 不 and 没"
+      },
+      "summary": {
+        "es": "不 para costumbres, el presente y el futuro; 没 para el pasado y para negar 有.",
+        "en": "不 for habits, the present and the future; 没 for the past and to negate 有."
+      },
+      "body": {
+        "es": "不 niega lo que eres, lo que haces normalmente o lo que vas a hacer: 我不喝茶 (no tomo té). 没 niega algo que no pasó: 我昨天没去 (ayer no fui). 有 solo se niega con 没: 我没有钱, nunca 不有. 是 solo se niega con 不: 不是.",
+        "en": "不 negates what you are, what you usually do or what you will do: 我不喝茶 (I don't drink tea). 没 negates something that didn't happen: 我昨天没去 (I didn't go yesterday). 有 only takes 没: 我没有钱, never 不有. 是 only takes 不: 不是."
+      },
+      "patterns": [
+        "不 + 动词 (hábito, futuro)",
+        "没 + 动词 (no pasó)",
+        "没有 / 不是"
+      ],
+      "examples": [
+        {
+          "zh": "我不喝茶。",
+          "pinyin": "Wǒ bù hē chá.",
+          "es": "No tomo té.",
+          "en": "I don't drink tea."
+        },
+        {
+          "zh": "我昨天没去。",
+          "pinyin": "Wǒ zuótiān méi qù.",
+          "es": "Ayer no fui.",
+          "en": "I didn't go yesterday."
+        },
+        {
+          "zh": "我没有钱。",
+          "pinyin": "Wǒ méiyǒu qián.",
+          "es": "No tengo dinero.",
+          "en": "I don't have money."
+        },
+        {
+          "zh": "他不是老师。",
+          "pinyin": "Tā bú shì lǎoshī.",
+          "es": "Él no es profesor.",
+          "en": "He isn't a teacher."
+        }
+      ],
+      "exercises": [
+        {
+          "prompt": "我＿＿有女儿。",
+          "translation": {
+            "es": "No tengo hija.",
+            "en": "I don't have a daughter."
+          },
+          "answer": "没",
+          "options": [
+            {
+              "value": "没",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "不",
+              "why": {
+                "es": "有 nunca se niega con 不: siempre 没有.",
+                "en": "有 is never negated with 不: always 没有."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "她＿＿是医生。",
+          "translation": {
+            "es": "Ella no es médica.",
+            "en": "She isn't a doctor."
+          },
+          "answer": "不",
+          "options": [
+            {
+              "value": "不",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "没",
+              "why": {
+                "es": "是 se niega con 不: 不是.",
+                "en": "是 is negated with 不: 不是."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "昨天我＿＿吃米饭。",
+          "translation": {
+            "es": "Ayer no comí arroz.",
+            "en": "I didn't eat rice yesterday."
+          },
+          "answer": "没",
+          "options": [
+            {
+              "value": "没",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "不",
+              "why": {
+                "es": "Habla de ayer, algo que no pasó: se usa 没.",
+                "en": "It's about yesterday, something that didn't happen: use 没."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "明天我＿＿去学校。",
+          "translation": {
+            "es": "Mañana no voy a la escuela.",
+            "en": "I'm not going to school tomorrow."
+          },
+          "answer": "不",
+          "options": [
+            {
+              "value": "不",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "没",
+              "why": {
+                "es": "Es una decisión sobre el futuro: se usa 不.",
+                "en": "It's a decision about the future: use 不."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de",
+      "level": "HSK 1",
+      "title": {
+        "es": "的: de quién y cómo",
+        "en": "的: whose and what kind"
+      },
+      "summary": {
+        "es": "的 une al dueño o la descripción con la cosa: 我的书, 漂亮的衣服.",
+        "en": "的 links an owner or a description to a thing: 我的书, 漂亮的衣服."
+      },
+      "body": {
+        "es": "En chino lo que describe va antes: «yo 的 libro» = mi libro. Con familia y personas cercanas se suele omitir: 我妈妈, 我朋友. Si el sustantivo ya se entiende, puede quedar solo 的: 这是我的 (es mío).",
+        "en": "In Chinese the describing part comes first: 'I 的 book' = my book. With family and close people it's often dropped: 我妈妈, 我朋友. If the noun is clear, 的 can stand alone: 这是我的 (it's mine)."
+      },
+      "patterns": [
+        "我 + 的 + 书",
+        "老师的名字",
+        "这是我的。"
+      ],
+      "examples": [
+        {
+          "zh": "这是我的书。",
+          "pinyin": "Zhè shì wǒ de shū.",
+          "es": "Este es mi libro.",
+          "en": "This is my book."
+        },
+        {
+          "zh": "老师的名字叫什么？",
+          "pinyin": "Lǎoshī de míngzi jiào shénme?",
+          "es": "¿Cómo se llama la profesora?",
+          "en": "What's the teacher's name?"
+        },
+        {
+          "zh": "那是我妈妈。",
+          "pinyin": "Nà shì wǒ māma.",
+          "es": "Esa es mi mamá.",
+          "en": "That's my mom."
+        },
+        {
+          "zh": "这个杯子是我的。",
+          "pinyin": "Zhège bēizi shì wǒ de.",
+          "es": "Esta taza es mía.",
+          "en": "This cup is mine."
+        }
+      ],
+      "exercises": [
+        {
+          "prompt": "这是＿＿书。",
+          "translation": {
+            "es": "Este es mi libro.",
+            "en": "This is my book."
+          },
+          "answer": "我的",
+          "options": [
+            {
+              "value": "我的",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "的我",
+              "why": {
+                "es": "El dueño va antes de 的: 我的, no 的我.",
+                "en": "The owner comes before 的: 我的, not 的我."
+              }
+            },
+            {
+              "value": "我",
+              "why": {
+                "es": "Con objetos se usa 的: 我的书.",
+                "en": "With objects you use 的: 我的书."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "他是＿＿老师。",
+          "translation": {
+            "es": "Él es nuestro profesor.",
+            "en": "He's our teacher."
+          },
+          "answer": "我们的",
+          "options": [
+            {
+              "value": "我们的",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "的我们",
+              "why": {
+                "es": "El orden es dueño + 的: 我们的.",
+                "en": "The order is owner + 的: 我们的."
+              }
+            },
+            {
+              "value": "我们是",
+              "why": {
+                "es": "Sobra 是: ya hay un 是 en la frase.",
+                "en": "Extra 是: the sentence already has one."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "level": "HSK 1",
+      "title": {
+        "es": "Orden: cuándo y dónde",
+        "en": "Order: when and where"
+      },
+      "summary": {
+        "es": "Tiempo y lugar van antes del verbo: 我明天在家吃饭.",
+        "en": "Time and place come before the verb: 我明天在家吃饭."
+      },
+      "body": {
+        "es": "El orden básico es: quién + cuándo + dónde + qué hace. El tiempo (今天, 明天, 下午) va antes del verbo, y puede ir también al principio. El lugar con 在 va antes del verbo: 我在学校学习, no 我学习在学校.",
+        "en": "The basic order is: who + when + where + what they do. Time (今天, 明天, 下午) goes before the verb, and can also start the sentence. Place with 在 goes before the verb: 我在学校学习, not 我学习在学校."
+      },
+      "patterns": [
+        "主语 + 时间 + 在 + 地点 + 动词",
+        "今天我在家。"
+      ],
+      "examples": [
+        {
+          "zh": "我明天去北京。",
+          "pinyin": "Wǒ míngtiān qù Běijīng.",
+          "es": "Mañana voy a Pekín.",
+          "en": "I'm going to Beijing tomorrow."
+        },
+        {
+          "zh": "他在学校学习汉语。",
+          "pinyin": "Tā zài xuéxiào xuéxí Hànyǔ.",
+          "es": "Él estudia chino en la escuela.",
+          "en": "He studies Chinese at school."
+        },
+        {
+          "zh": "下午我们在家看电视。",
+          "pinyin": "Xiàwǔ wǒmen zài jiā kàn diànshì.",
+          "es": "Por la tarde vemos la tele en casa.",
+          "en": "In the afternoon we watch TV at home."
+        }
+      ],
+      "exercises": [
+        {
+          "prompt": "我＿＿吃饭。",
+          "translation": {
+            "es": "Como en casa.",
+            "en": "I eat at home."
+          },
+          "answer": "在家",
+          "options": [
+            {
+              "value": "在家",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "家在",
+              "why": {
+                "es": "Primero 在 y luego el lugar: 在家.",
+                "en": "在 comes first, then the place: 在家."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "＿＿我去商店。",
+          "translation": {
+            "es": "Mañana voy a la tienda.",
+            "en": "Tomorrow I'll go to the shop."
+          },
+          "answer": "明天",
+          "options": [
+            {
+              "value": "明天",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "昨天",
+              "why": {
+                "es": "昨天 es «ayer»; la frase habla de mañana.",
+                "en": "昨天 is 'yesterday'; the sentence is about tomorrow."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "他＿＿工作。",
+          "translation": {
+            "es": "Él trabaja en un hospital.",
+            "en": "He works at a hospital."
+          },
+          "answer": "在医院",
+          "options": [
+            {
+              "value": "在医院",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "医院在",
+              "why": {
+                "es": "El orden es 在 + lugar antes del verbo: 在医院工作.",
+                "en": "The order is 在 + place before the verb: 在医院工作."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "level": "HSK 1",
+      "title": {
+        "es": "Partículas: 吧, 了, 呢",
+        "en": "Particles: 吧, 了, 呢"
+      },
+      "summary": {
+        "es": "吧 para proponer, 了 para algo que ya pasó o cambió, 呢 para «¿y…?».",
+        "en": "吧 to suggest, 了 for something that happened or changed, 呢 for 'and…?'."
+      },
+      "body": {
+        "es": "Las partículas van al final y cambian el tono de la frase. 吧 suaviza: propone o pide confirmación (我们走吧, «vámonos»). 了 marca que algo ya pasó o que hay un cambio (下雨了, «ya llueve»). 呢 devuelve la pregunta o pregunta por algo que falta (你呢？).",
+        "en": "Particles go at the end and change the tone. 吧 softens: it suggests or checks (我们走吧, 'let's go'). 了 marks that something happened or changed (下雨了, 'it's started raining'). 呢 bounces a question back or asks about something missing (你呢？)."
+      },
+      "patterns": [
+        "……吧。",
+        "……了。",
+        "……呢？"
+      ],
+      "examples": [
+        {
+          "zh": "我们去吃饭吧。",
+          "pinyin": "Wǒmen qù chīfàn ba.",
+          "es": "Vamos a comer.",
+          "en": "Let's go eat."
+        },
+        {
+          "zh": "下雨了。",
+          "pinyin": "Xià yǔ le.",
+          "es": "Ya está lloviendo.",
+          "en": "It's started raining."
+        },
+        {
+          "zh": "你妈妈呢？",
+          "pinyin": "Nǐ māma ne?",
+          "es": "¿Y tu mamá?",
+          "en": "And your mom?"
+        }
+      ],
+      "exercises": [
+        {
+          "prompt": "我们去看电影＿＿。",
+          "translation": {
+            "es": "Vamos al cine.",
+            "en": "Let's go to the movies."
+          },
+          "answer": "吧",
+          "options": [
+            {
+              "value": "吧",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "吗",
+              "why": {
+                "es": "吗 lo convierte en pregunta; aquí es una propuesta.",
+                "en": "吗 makes it a question; this is a suggestion."
+              }
+            },
+            {
+              "value": "呢",
+              "why": {
+                "es": "呢 no propone: pregunta «¿y…?».",
+                "en": "呢 doesn't suggest: it asks 'and…?'."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "下雨＿＿！",
+          "translation": {
+            "es": "¡Ya está lloviendo!",
+            "en": "It's started raining!"
+          },
+          "answer": "了",
+          "options": [
+            {
+              "value": "了",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "吧",
+              "why": {
+                "es": "吧 propone o supone; aquí anuncias un cambio que ya ocurrió.",
+                "en": "吧 suggests or guesses; here you're announcing a change that happened."
+              }
+            },
+            {
+              "value": "吗",
+              "why": {
+                "es": "No es una pregunta.",
+                "en": "It isn't a question."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "我喝茶，你＿＿？",
+          "translation": {
+            "es": "Yo tomo té, ¿y tú?",
+            "en": "I'll have tea, and you?"
+          },
+          "answer": "呢",
+          "options": [
+            {
+              "value": "呢",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "了",
+              "why": {
+                "es": "了 marca un cambio; aquí devuelves la pregunta.",
+                "en": "了 marks a change; here you're bouncing the question back."
+              }
+            },
+            {
+              "value": "吧",
+              "why": {
+                "es": "你吧 no pregunta nada.",
+                "en": "你吧 doesn't ask anything."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "level": "HSK 2",
+      "title": {
+        "es": "Comparar con 比",
+        "en": "Comparing with 比"
+      },
+      "summary": {
+        "es": "A 比 B + adjetivo: 他比我高. No se usa 很 en la comparación.",
+        "en": "A 比 B + adjective: 他比我高. Don't use 很 in a comparison."
+      },
+      "body": {
+        "es": "Para decir que A es más… que B: A 比 B + adjetivo. 今天比昨天冷 (hoy hace más frío que ayer). No pongas 很 delante del adjetivo: 他比我很高 es incorrecto. Para decir «mucho más» se añade 多了 al final: 他比我高多了.",
+        "en": "To say A is more… than B: A 比 B + adjective. 今天比昨天冷 (today is colder than yesterday). Don't put 很 before the adjective: 他比我很高 is wrong. For 'much more', add 多了 at the end: 他比我高多了."
+      },
+      "patterns": [
+        "A + 比 + B + 形容词",
+        "A + 比 + B + 形容词 + 多了"
+      ],
+      "examples": [
+        {
+          "zh": "今天比昨天冷。",
+          "pinyin": "Jīntiān bǐ zuótiān lěng.",
+          "es": "Hoy hace más frío que ayer.",
+          "en": "Today is colder than yesterday."
+        },
+        {
+          "zh": "他比我高。",
+          "pinyin": "Tā bǐ wǒ gāo.",
+          "es": "Él es más alto que yo.",
+          "en": "He's taller than me."
+        },
+        {
+          "zh": "这个商店比那个大多了。",
+          "pinyin": "Zhège shāngdiàn bǐ nàge dà duō le.",
+          "es": "Esta tienda es mucho más grande que aquella.",
+          "en": "This shop is much bigger than that one."
+        }
+      ],
+      "exercises": [
+        {
+          "prompt": "苹果＿＿米饭贵。",
+          "translation": {
+            "es": "Las manzanas son más caras que el arroz.",
+            "en": "Apples are more expensive than rice."
+          },
+          "answer": "比",
+          "options": [
+            {
+              "value": "比",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "很",
+              "why": {
+                "es": "Para comparar dos cosas se usa 比.",
+                "en": "To compare two things, use 比."
+              }
+            },
+            {
+              "value": "和",
+              "why": {
+                "es": "和 significa «y»; no compara.",
+                "en": "和 means 'and'; it doesn't compare."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": "他比我＿＿。",
+          "translation": {
+            "es": "Él es más alto que yo.",
+            "en": "He's taller than me."
+          },
+          "answer": "高",
+          "options": [
+            {
+              "value": "高",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "很高",
+              "why": {
+                "es": "En una comparación con 比 no se usa 很.",
+                "en": "In a 比 comparison, don't use 很."
+              }
+            },
+            {
+              "value": "不高",
+              "why": {
+                "es": "比 + 不 + adjetivo no es la forma de «más alto».",
+                "en": "比 + 不 + adjective isn't how you say 'taller'."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba",
+      "level": "HSK 3",
+      "title": {
+        "es": "Avance: 把",
+        "en": "Preview: 把"
+      },
+      "summary": {
+        "es": "把 pone el objeto antes del verbo para decir qué le pasó: 我把书看完了.",
+        "en": "把 moves the object before the verb to say what happened to it: 我把书看完了."
+      },
+      "body": {
+        "es": "Con 把, el orden es sujeto + 把 + objeto + verbo + resultado. Se usa cuando haces algo con un objeto concreto y cambia: lo terminas, lo mueves, lo dejas en un sitio. El verbo no puede ir solo: necesita un resultado (完, 好, 在桌子上) o 了.",
+        "en": "With 把, the order is subject + 把 + object + verb + result. Use it when you do something to a specific object and it changes: you finish it, move it, put it somewhere. The verb can't stand alone: it needs a result (完, 好, 在桌子上) or 了."
+      },
+      "patterns": [
+        "主语 + 把 + 宾语 + 动词 + 结果"
+      ],
+      "examples": [
+        {
+          "zh": "我把书看完了。",
+          "pinyin": "Wǒ bǎ shū kàn wán le.",
+          "es": "Terminé de leer el libro.",
+          "en": "I finished reading the book."
+        },
+        {
+          "zh": "请把杯子放在桌子上。",
+          "pinyin": "Qǐng bǎ bēizi fàng zài zhuōzi shang.",
+          "es": "Pon la taza sobre la mesa, por favor.",
+          "en": "Please put the cup on the table."
+        }
+      ],
+      "exercises": [
+        {
+          "prompt": "请＿＿水喝了。",
+          "translation": {
+            "es": "Tómate el agua.",
+            "en": "Drink up the water."
+          },
+          "answer": "把",
+          "options": [
+            {
+              "value": "把",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "被",
+              "why": {
+                "es": "被 es para la voz pasiva (algo le pasa a alguien).",
+                "en": "被 is for the passive (something happens to someone)."
+              }
+            },
+            {
+              "value": "在",
+              "why": {
+                "es": "在 marca un lugar, no el objeto.",
+                "en": "在 marks a place, not the object."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bei",
+      "level": "HSK 3",
+      "title": {
+        "es": "Avance: 被",
+        "en": "Preview: 被"
+      },
+      "summary": {
+        "es": "被 forma la voz pasiva, sobre todo para cosas que salen mal: 我的杯子被他打碎了.",
+        "en": "被 forms the passive, mostly for things that go wrong: 我的杯子被他打碎了."
+      },
+      "body": {
+        "es": "El orden es: lo afectado + 被 + quién lo hizo + verbo + resultado. Suele usarse cuando el resultado es malo o inesperado. Como con 把, el verbo necesita un resultado o 了. Quién lo hizo se puede omitir: 我的书被拿走了.",
+        "en": "The order is: what's affected + 被 + who did it + verb + result. It's mostly used when the result is bad or unexpected. As with 把, the verb needs a result or 了. The doer can be left out: 我的书被拿走了."
+      },
+      "patterns": [
+        "受事 + 被 + 施事 + 动词 + 结果"
+      ],
+      "examples": [
+        {
+          "zh": "我的书被朋友拿走了。",
+          "pinyin": "Wǒ de shū bèi péngyou ná zǒu le.",
+          "es": "Un amigo se llevó mi libro.",
+          "en": "My book was taken by a friend."
+        },
+        {
+          "zh": "杯子被打碎了。",
+          "pinyin": "Bēizi bèi dǎsuì le.",
+          "es": "La taza se rompió.",
+          "en": "The cup got broken."
+        }
+      ],
+      "exercises": [
+        {
+          "prompt": "我的钱＿＿他拿走了。",
+          "translation": {
+            "es": "Él se llevó mi dinero.",
+            "en": "My money was taken by him."
+          },
+          "answer": "被",
+          "options": [
+            {
+              "value": "被",
+              "why": {
+                "es": "",
+                "en": ""
+              }
+            },
+            {
+              "value": "把",
+              "why": {
+                "es": "Con 把 el que actúa va primero; aquí el sujeto es el dinero afectado.",
+                "en": "With 把 the doer comes first; here the subject is the money that was affected."
+              }
+            },
+            {
+              "value": "比",
+              "why": {
+                "es": "比 compara; no forma la pasiva.",
+                "en": "比 compares; it doesn't form the passive."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
