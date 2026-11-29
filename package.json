@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start -p 4317 -H 0.0.0.0",
     "lint": "eslint",
+    "coverage": "node --import tsx scripts/coverage.mjs",
     "content:index": "node scripts/lint-content.mjs --write-index",
     "lint:content": "node scripts/lint-content.mjs && node scripts/lint-content.test.mjs",
     "test": "tsx --test lib/*.test.ts",
