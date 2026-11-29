@@ -76,6 +76,9 @@ type ProgressApi = {
   setReader: (prefs: ReaderPrefs) => void;
   /** Add a word met while reading to Practice. */
   addToReview: (itemId: string, source: string) => void;
+  /** The whole saved state, for derived views like achievements and quests. */
+  state: ProgressState;
+  markAchievementsSeen: (ids: string[]) => void;
   answerCard: (card: SavedCard, rating: Grade, review: { id: string; sessionId: string }) => void;
   exportProgress: () => string;
   importProgress: (raw: string) => ImportProgressResult;
@@ -180,6 +183,11 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       reader: current.reader,
       setReader: (reader) => setData((prev) => ({ ...normalizeProgress(prev), reader })),
       addToReview: (itemId, source) => setData((prev) => addWordToReview(normalizeProgress(prev), itemId, source, new Date())),
+      state: current,
+      markAchievementsSeen: (ids) => setData((prev) => {
+        const base = normalizeProgress(prev);
+        return { ...base, achievementsSeen: [...new Set([...base.achievementsSeen, ...ids])] };
+      }),
       answerCard: (card, rating, review) => setData((prev) => recordAnswer(normalizeProgress(prev), card, rating, review, new Date())),
       exportProgress: () => serializeProgress(current),
       importProgress: (raw) => {

@@ -2,6 +2,7 @@
 
 import { Check, ChevronRight, Flame, GraduationCap, Lock, X } from "lucide-react";
 import Link from "next/link";
+import { AchievementBanner, DailyQuests } from "@/components/Goals";
 import { ProgressBar } from "@/components/ui";
 import { useState, useSyncExternalStore } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -79,6 +80,7 @@ export default function LearnPage() {
           </span>
         </Link>
       ) : null}
+      <AchievementBanner />
       <section className="animate-enter mt-4 rounded-3xl bg-hero p-5 text-white shadow-raised" aria-labelledby="today-title">
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A9BBF5]">{t(firstTime ? "today.startKicker" : "today.kicker")}</p>
         <h2 id="today-title" className="mt-2 text-2xl font-bold">{t(firstTime ? "today.startTitle" : "today.title")}</h2>
@@ -111,6 +113,7 @@ export default function LearnPage() {
           </Link>
         ) : null}
       </section>
+      <DailyQuests />
       <section className="animate-enter mt-4 rounded-3xl border border-line bg-paper-sunken p-5" aria-labelledby="culture-title">
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-clay">{t("culture.kicker")}</p>
         <h2 id="culture-title" className="mt-2 font-[family-name:var(--font-hanzi)] text-3xl text-ink">{cultureFact.hanzi}</h2>

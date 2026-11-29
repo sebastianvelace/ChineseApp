@@ -1,0 +1,106 @@
+"use client";
+
+import { CheckCircle2, Circle, Trophy, X } from "lucide-react";
+import Link from "next/link";
+import { useState } from "react";
+import { Card, ProgressBar } from "@/components/ui";
+import { achievements, dailyQuests, newAchievements } from "@/lib/achievements";
+import { useT } from "@/lib/i18n";
+import { useProgress } from "@/lib/progress";
+
+/** Today's three quests, tied to things that teach (not just XP). */
+export function DailyQuests() {
+  const t = useT();
+  const { state } = useProgress();
+  // The quest set depends on the date; read it once per mount.
+  const [now] = useState(() => new Date());
+  const quests = dailyQuests(state, now);
+  const done = quests.filter((quest) => quest.done).length;
+  return (
+    <Card className="mt-4" aria-labelledby="quests-title">
+      <div className="flex items-baseline justify-between">
+        <h2 id="quests-title" className="text-lg font-bold">
+          {t("quests.title")}
+        </h2>
+        <span className="text-sm font-semibold text-muted">{t("quests.count", { done, total: quests.length })}</span>
+      </div>
+      <ul className="mt-3 flex flex-col gap-3">
+        {quests.map((quest) => (
+          <li key={quest.id} className="flex items-center gap-3">
+            {quest.done ? <CheckCircle2 size={22} className="shrink-0 text-success" aria-hidden /> : <Circle size={22} className="shrink-0 text-line-strong" aria-hidden />}
+            <div className="min-w-0 flex-1">
+              <p className={`text-base font-semibold ${quest.done ? "text-muted line-through" : ""}`}>{t(`quest.${quest.id}`, { count: quest.max })}</p>
+              <div className="mt-1 flex items-center gap-2">
+                <ProgressBar value={quest.value} max={quest.max} size="sm" label={t("quests.progress", { value: quest.value, max: quest.max })} />
+                <span className="shrink-0 text-xs font-semibold tabular-nums text-muted">
+                  {quest.value}/{quest.max}
+                </span>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </Card>
+  );
+}
+
+/** A short "new achievement" note, shown until dismissed. */
+export function AchievementBanner() {
+  const t = useT();
+  const { state, markAchievementsSeen } = useProgress();
+  const fresh = newAchievements(state, state.achievementsSeen);
+  const first = fresh[0];
+  if (!first) return null;
+  return (
+    <div className="pop-in mt-4 flex items-center gap-3 rounded-[var(--radius-card)] border-2 border-gold/40 bg-surface p-4 shadow-card" role="status">
+      <span className="text-3xl" aria-hidden>
+        {first.icon}
+      </span>
+      <div className="min-w-0 flex-1">
+        <p className="text-sm font-semibold text-gold">{t("achievements.new")}</p>
+        <p className="font-bold">{t(`achievement.${first.id}`)}</p>
+        {fresh.length > 1 ? <p className="text-sm text-muted">{t("achievements.more", { count: fresh.length - 1 })}</p> : null}
+      </div>
+      <Link href="/me#achievements" className="text-sm font-semibold text-secondary" onClick={() => markAchievementsSeen(fresh.map((row) => row.id))}>
+        {t("achievements.see")}
+      </Link>
+      <button type="button" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-muted" aria-label={t("sheet.close")} onClick={() => markAchievementsSeen(fresh.map((row) => row.id))}>
+        <X size={18} aria-hidden />
+      </button>
+    </div>
+  );
+}
+
+/** All achievements with progress toward the locked ones. */
+export function AchievementGrid() {
+  const t = useT();
+  const { state } = useProgress();
+  const rows = achievements(state);
+  const unlocked = rows.filter((row) => row.unlocked).length;
+  return (
+    <section id="achievements" className="mt-6" aria-labelledby="achievements-title">
+      <div className="flex items-baseline justify-between">
+        <h2 id="achievements-title" className="flex items-center gap-2 text-lg font-bold">
+          <Trophy size={20} className="text-gold" aria-hidden /> {t("achievements.title")}
+        </h2>
+        <span className="text-sm font-semibold text-muted">{t("quests.count", { done: unlocked, total: rows.length })}</span>
+      </div>
+      <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
+        {rows.map((row) => (
+          <li key={row.id} className={`flex flex-col rounded-2xl bg-surface p-3 shadow-card ${row.unlocked ? "" : "opacity-70"}`}>
+            <span className={`text-2xl ${row.unlocked ? "" : "grayscale"}`} aria-hidden>
+              {row.icon}
+            </span>
+            <span className="mt-1 text-sm font-bold">{t(`achievement.${row.id}`)}</span>
+            <span className="text-xs text-muted">{t(`achievement.${row.id}Body`, { count: row.max })}</span>
+            {row.unlocked ? null : (
+              <span className="mt-2">
+                <ProgressBar value={row.value} max={row.max} size="sm" label={t("quests.progress", { value: row.value, max: row.max })} />
+              </span>
+            )}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}

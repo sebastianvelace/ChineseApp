@@ -37,6 +37,8 @@ export type ProgressState = {
   /** Reading id → when it was first finished. */
   readings: Record<string, string>;
   reader: ReaderPrefs;
+  /** Achievement ids already celebrated. */
+  achievementsSeen: string[];
   seen: { id: string; at: string; nodeId: string }[];
   passed: Record<string, Passed>;
   xpEvents: XpEvent[];
@@ -80,6 +82,7 @@ export function emptyProgress(): ProgressState {
     profile: { motive: null, level: null },
     readings: {},
     reader: defaultReaderPrefs(),
+    achievementsSeen: [],
     seen: [],
     passed: {},
     xpEvents: [],

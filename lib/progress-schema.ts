@@ -102,6 +102,7 @@ export function normalizeProgress(value: unknown): ProgressState {
     profile: normalizeProfile(value.profile),
     readings: isRecord(value.readings) ? Object.fromEntries(Object.entries(value.readings).filter((row): row is [string, string] => typeof row[1] === "string")) : {},
     reader: normalizeReader(value.reader),
+    achievementsSeen: Array.isArray(value.achievementsSeen) ? value.achievementsSeen.filter((id): id is string => typeof id === "string") : [],
     seen,
     passed,
     xpEvents,

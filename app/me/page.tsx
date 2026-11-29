@@ -4,6 +4,7 @@ import { ChevronRight } from "lucide-react";
 import { useRef, useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
 import { Sheet } from "@/components/Sheet";
+import { AchievementGrid } from "@/components/Goals";
 import { StreakCard } from "@/components/SideRail";
 import { Card, GoalRing, ProgressBar } from "@/components/ui";
 import { levelFor, levelSpan, useT } from "@/lib/i18n";
@@ -61,6 +62,7 @@ export default function MePage() {
           <StreakCard streak={streak} freezes={freezes} weekDates={weekDates} activeDays={activeDays} locale={locale} />
         </div>
       </div>
+      <AchievementGrid />
       <div className="mt-6">
         <Row label={t("me.goal")} value={t("lesson.xp", { count: dailyGoal })} onClick={() => setOpen("goal")} />
         <Row label={t("me.language")} value={languageName} onClick={() => setOpen("language")} />
