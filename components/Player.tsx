@@ -63,11 +63,56 @@ export function Player({
   const reported = useRef(false);
   const answeredLock = useRef(false);
   const outcomes = useRef<{ itemId: string; ok: boolean }[]>([]);
+  // Error drill: replay only the missed questions after a failed attempt. It does not change the score.
+  const [drill, setDrill] = useState<"off" | "on" | "done">("off");
+  const [missedItems, setMissedItems] = useState<ExerciseItem[]>([]);
+  const [missedIds, setMissedIds] = useState<string[]>([]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [index, phase]);
   const current = queue[index];
+  function restart() {
+    reported.current = false;
+    answeredLock.current = false;
+    outcomes.current = [];
+    correctRef.current = 0;
+    setDrill("off");
+    setQueue(items.map((item) => ({ item, recycle: false })));
+    setIndex(0);
+    setSelected(null);
+    setPlaced([]);
+    setChecked(null);
+    setRatio(0);
+    setPhase("play");
+  }
+
+  function startDrill() {
+    answeredLock.current = false;
+    setDrill("on");
+    setQueue(missedItems.map((item) => ({ item, recycle: true })));
+    setIndex(0);
+    setSelected(null);
+    setPlaced([]);
+    setChecked(null);
+    setPhase("play");
+  }
+
+  if ((phase === "end" || !current) && !(passedNow(ratio))) {
+    return (
+      <FailScreen
+        ratio={ratio}
+        missedIds={missedIds}
+        canDrill={missedItems.length > 0}
+        drilled={drill === "done"}
+        locale={locale}
+        onDrill={startDrill}
+        onRetry={restart}
+        onExit={onExit}
+      />
+    );
+  }
+
   if (phase === "end" || !current) {
     const passed = ratio >= 0.8;
     return (
@@ -85,22 +130,7 @@ export function Player({
               {t("lesson.unit")}
             </button>
           ) : (
-            <button
-              className="btn-primary"
-              onClick={() => {
-                reported.current = false;
-                answeredLock.current = false;
-                outcomes.current = [];
-                correctRef.current = 0;
-                setQueue(items.map((item) => ({ item, recycle: false })));
-                setIndex(0);
-                setSelected(null);
-                setPlaced([]);
-                setChecked(null);
-                setRatio(0);
-                setPhase("play");
-              }}
-            >
+            <button className="btn-primary" onClick={restart}>
               {t("lesson.retry")}
             </button>
           )}
@@ -177,6 +207,20 @@ export function Player({
   function onContinue() {
     const item = current.item;
     const ok = checked?.ok ?? false;
+    if (drill === "on") {
+      if (index + 1 >= queue.length) {
+        setDrill("done");
+        setPhase("end");
+        return;
+      }
+      setIndex(index + 1);
+      answeredLock.current = false;
+      setSelected(null);
+      setPlaced([]);
+      setChecked(null);
+      setRevealPinyin(false);
+      return;
+    }
     let nextQueue = queue;
     if (!ok && !current.recycle && isGraded(item)) nextQueue = [...queue, { item, recycle: true }];
     const nextIndex = index + 1;
@@ -188,6 +232,8 @@ export function Player({
       setFinalCorrect(answeredCorrect);
       setRatio(nextRatio);
       setQueue(nextQueue);
+      setMissedItems(nextQueue.filter((row) => row.recycle).map((row) => row.item));
+      setMissedIds([...new Set(outcomes.current.filter((row) => !row.ok).map((row) => row.itemId))]);
       setPhase("end");
       if (lessonPassed(answeredCorrect, graded) && !reported.current) {
         reported.current = true;
@@ -631,5 +677,78 @@ function Choice({
     >
       {withHanzi(label)}
     </button>
+  );
+}
+
+const PASS_RATIO = 0.8;
+
+function passedNow(ratio: number): boolean {
+  return ratio >= PASS_RATIO;
+}
+
+/** Failed attempt: what went wrong, what passing needs, and a short way back in. */
+function FailScreen({
+  ratio,
+  missedIds,
+  canDrill,
+  drilled,
+  locale,
+  onDrill,
+  onRetry,
+  onExit,
+}: {
+  ratio: number;
+  missedIds: string[];
+  canDrill: boolean;
+  drilled: boolean;
+  locale: Locale;
+  onDrill: () => void;
+  onRetry: () => void;
+  onExit: () => void;
+}) {
+  const t = useT();
+  const score = Math.round(ratio * 100);
+  const need = Math.round(PASS_RATIO * 100);
+  const words = missedIds.map((id) => getLearnable(id)).filter((row) => !!row);
+  return (
+    <main className="animate-enter flex min-h-full flex-col px-5 py-8">
+      <h1 className="text-3xl font-bold">{t(drilled ? "fail.drilledTitle" : "lesson.failTitle")}</h1>
+      <p className="mt-2 text-lg">{t("fail.score", { score, need })}</p>
+      <div className="relative mt-4 h-3 rounded-full bg-line" role="img" aria-label={t("fail.score", { score, need })}>
+        <div className="progress-fill h-full rounded-full bg-secondary" style={{ width: `${score}%` }} />
+        <span className="absolute -top-1 h-5 w-0.5 rounded bg-ink" style={{ left: `${need}%` }} aria-hidden />
+      </div>
+      <p className="mt-4 text-base text-muted">{t(drilled ? "fail.drilledBody" : "fail.encourage")}</p>
+      {words.length ? (
+        <section className="mt-6" aria-labelledby="missed-title">
+          <h2 id="missed-title" className="text-sm font-semibold uppercase tracking-wide text-muted">{t("fail.missed")}</h2>
+          <ul className="mt-2 flex flex-col gap-2">
+            {words.map((row) => (
+              <li key={row.id} className="flex items-center justify-between gap-3 rounded-2xl bg-white px-4 py-3">
+                <span className="flex items-baseline gap-3">
+                  <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium">{row.hanzi}</span>
+                  <span className="text-muted">{row.pinyin}</span>
+                  <span>{row.gloss[locale]}</span>
+                </span>
+                <SpeechButton text={row.hanzi} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+      <div className="mt-8 flex flex-col gap-3">
+        {canDrill && !drilled ? (
+          <button type="button" className="btn-primary" onClick={onDrill}>
+            {t("fail.drill")}
+          </button>
+        ) : null}
+        <button type="button" className={canDrill && !drilled ? "btn-ghost" : "btn-primary"} onClick={onRetry}>
+          {t("lesson.retry")}
+        </button>
+        <button type="button" className="btn-ghost" onClick={onExit}>
+          {t("lesson.back")}
+        </button>
+      </div>
+    </main>
   );
 }
