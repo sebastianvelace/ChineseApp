@@ -29,6 +29,7 @@ import { type PracticeSettings } from "./practice-settings";
 import { type LessonRating, type SavedCard } from "./srs";
 import type { Unit } from "./types";
 import { type Grade } from "ts-fsrs";
+import type { DailyGoal } from "./goal";
 
 export type { Locale };
 
@@ -43,7 +44,7 @@ type ProgressApi = {
   pinyinFor: (itemId?: string) => boolean;
   /** Whether a sentence with these words shows its pinyin line. */
   sentencePinyin: (itemIds: readonly string[]) => boolean;
-  dailyGoal: 10 | 20 | 50;
+  dailyGoal: DailyGoal;
   track: "hsk" | "everyday";
   practice: PracticeSettings;
   setPractice: (practice: PracticeSettings) => void;
@@ -61,11 +62,11 @@ type ProgressApi = {
   cards: SavedCard[];
   activeDays: string[];
   weekDates: string[];
-  completeOnboarding: (setup: { locale: Locale; track: "hsk" | "everyday"; dailyGoal: 10 | 20 | 50; profile: Profile }) => void;
+  completeOnboarding: (setup: { locale: Locale; track: "hsk" | "everyday"; dailyGoal: DailyGoal; profile: Profile }) => void;
   profile: Profile;
   setLocale: (locale: Locale) => void;
   setPinyin: (pinyin: boolean) => void;
-  setGoal: (goal: 10 | 20 | 50) => void;
+  setGoal: (goal: DailyGoal) => void;
   setTrack: (track: "hsk" | "everyday") => void;
   saveError: boolean;
   dismissFreezeNotice: () => void;

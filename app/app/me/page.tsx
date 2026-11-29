@@ -1,5 +1,7 @@
 "use client";
 
+import { GoalCard } from "@/components/GoalCard";
+import { DAILY_GOALS } from "@/lib/goal";
 import { ChevronRight } from "lucide-react";
 import { useRef, useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -8,7 +10,7 @@ import { AccountPanel } from "@/components/AccountPanel";
 import { AchievementGrid } from "@/components/Goals";
 import { useAccount } from "@/lib/account";
 import { StreakCard } from "@/components/SideRail";
-import { Card, GoalRing, ProgressBar } from "@/components/ui";
+import { Card, ProgressBar } from "@/components/ui";
 import { levelFor, levelSpan, useT } from "@/lib/i18n";
 import { setTheme, useTheme } from "@/lib/theme";
 import { useProgress, type Locale } from "@/lib/progress";
@@ -18,7 +20,7 @@ type SheetId = "goal" | "language" | "pinyin" | "theme" | "account";
 export default function MePage() {
   const theme = useTheme();
   const account = useAccount();
-  const { ready, xp, xpToday, streak, freezes, dailyGoal, setGoal, locale, setLocale, pinyinMode, setPinyinMode, seen, activeDays, weekDates, exportProgress, importProgress, resetProgress } = useProgress();
+  const { ready, xp, streak, freezes, dailyGoal, setGoal, locale, setLocale, pinyinMode, setPinyinMode, seen, activeDays, weekDates, exportProgress, importProgress, resetProgress } = useProgress();
   const t = useT();
   const [open, setOpen] = useState<SheetId | null>(null);
   const [accountMessage, setAccountMessage] = useState<"imported" | "invalid" | "resetDone" | "resetFailed" | null>(null);
@@ -48,19 +50,7 @@ export default function MePage() {
           </div>
           <p className="mt-2 text-sm text-muted">{xp === 0 ? t("me.firstXp") : t("rail.levelNext", { left: span.next - xp })}</p>
         </Card>
-        <Card>
-          <div className="flex items-center gap-4">
-            <GoalRing value={xpToday} max={dailyGoal} label={t("today.goal", { done: xpToday, goal: dailyGoal })} />
-            <div>
-              <p className="text-sm font-semibold text-muted">{t("rail.goal")}</p>
-              <p className="text-2xl font-bold tabular-nums">
-                {xpToday}
-                <span className="text-base font-semibold text-muted">/{dailyGoal} XP</span>
-              </p>
-              <p className="text-sm text-muted">{t(xpToday >= dailyGoal ? "rail.goalDone" : "rail.goalLeft", { left: Math.max(0, dailyGoal - xpToday) })}</p>
-            </div>
-          </div>
-        </Card>
+        <GoalCard />
         <div className="lg:col-span-2">
           <StreakCard streak={streak} freezes={freezes} weekDates={weekDates} activeDays={activeDays} locale={locale} />
         </div>
@@ -76,7 +66,7 @@ export default function MePage() {
       {open === "goal" ? (
         <Sheet title={t("me.goal")} closeLabel={t("sheet.close")} onClose={() => setOpen(null)}>
           <div className="grid grid-cols-3 gap-2">
-            {([10, 20, 50] as const).map((goal) => (
+            {DAILY_GOALS.map((goal) => (
               <Choice key={goal} pressed={dailyGoal === goal} onClick={() => setGoal(goal)}>
                 {goal}
               </Choice>

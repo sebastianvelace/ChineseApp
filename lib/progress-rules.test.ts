@@ -104,7 +104,7 @@ test("freezes never go past 2", () => {
 test("practice counts toward the streak only after the daily goal", () => {
   const now = on(1);
   const card = freshCard("hsk1-w072", "meaning", localDay(now), now);
-  let state = { ...emptyProgress(), cards: [card] };
+  let state: ProgressState = { ...emptyProgress(), dailyGoal: 10, cards: [card] };
   state = answerCard(state, card, Rating.Good, { id: "review-1", sessionId: "session" }, now);
   assert.equal(state.streak.current, 0);
   state = answerCard(state, card, Rating.Good, { id: "review-1", sessionId: "session" }, now);

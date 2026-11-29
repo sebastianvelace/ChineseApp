@@ -1,5 +1,6 @@
 "use client";
 
+import { DEFAULT_DAILY_GOAL, type DailyGoal } from "@/lib/goal";
 import { Briefcase, Check, ChevronLeft, Clapperboard, GraduationCap, Plane } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -37,7 +38,7 @@ export default function Onboarding() {
   const [answer, setAnswer] = useState<string | null>(null);
   const [motive, setMotive] = useState<Motive | null>(null);
   const [level, setLevel] = useState<StartLevel | null>(null);
-  const [goal, setGoal] = useState<10 | 20 | 50>(20);
+  const [goal, setGoal] = useState<DailyGoal>(DEFAULT_DAILY_GOAL);
   // Labels follow the language picked on this screen, before it is saved.
   const t = (key: string, vars?: Record<string, string | number>) => translate(language, key, vars);
   // Set when this screen finishes onboarding, so its own redirect (to /placement) wins.

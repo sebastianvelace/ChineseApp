@@ -79,8 +79,8 @@ function dayNumber(day: string): number {
 export function dailyQuests(state: ProgressState, now: Date | string = new Date()): Quest[] {
   const day = typeof now === "string" ? now : localDay(now);
   const today = dailyGoalProgress(state, day);
-  // Uncapped, so the quest reads the same number as the goal ring and the header (14/10, not 10/10).
-  const goal = { id: "goal", max: today.goal, value: today.done };
+  // Capped like the quest bar: past the goal it simply reads done. The goal card says how much extra.
+  const goal = { id: "goal", max: today.goal, value: Math.min(today.goal, today.done) };
   const pool = QUESTS.filter((rule) => !rule.when || rule.when(state));
   const start = dayNumber(day) % Math.max(1, pool.length);
   const picked = [pool[start], pool[(start + 1) % pool.length]].filter((rule, index, list): rule is QuestRule => !!rule && list.indexOf(rule) === index);

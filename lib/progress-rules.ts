@@ -1,5 +1,6 @@
 import { keepsCards } from "./content";
 import { completionEvent, completionXp, XP } from "./xp";
+import { DEFAULT_DAILY_GOAL, type DailyGoal } from "./goal";
 import { deferExtraNewCards } from "./practice-queue";
 import { defaultPracticeSettings, type PracticeSettings } from "./practice-settings";
 import type { PinyinMode } from "./pinyin-fade";
@@ -34,7 +35,7 @@ export type ProgressState = {
   /** Kept for old saves and exports: true unless pinyinMode is "never". */
   pinyin: boolean;
   pinyinMode: PinyinMode;
-  dailyGoal: 10 | 20 | 50;
+  dailyGoal: DailyGoal;
   track: "hsk" | "everyday";
   practice: PracticeSettings;
   profile: Profile;
@@ -81,7 +82,7 @@ export function emptyProgress(): ProgressState {
     locale: "en",
     pinyin: true,
     pinyinMode: "auto",
-    dailyGoal: 10,
+    dailyGoal: DEFAULT_DAILY_GOAL,
     track: "hsk",
     practice: defaultPracticeSettings(),
     profile: { motive: null, level: null },

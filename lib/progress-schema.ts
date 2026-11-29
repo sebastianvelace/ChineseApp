@@ -1,3 +1,4 @@
+import { toDailyGoal } from "./goal";
 import { migrateContentIds } from "./progress-identity";
 import { CURRICULUM_REVISION, defaultReaderPrefs, emptyProgress, PROGRESS_SCHEMA_VERSION, READER_SIZES, READER_SPEEDS, type ProgressState } from "./progress-rules";
 import { normalizePinyinMode } from "./pinyin-fade";
@@ -73,7 +74,7 @@ export function normalizeProgress(value: unknown): ProgressState {
   if (!Number.isInteger(version) || version < 0 || version > PROGRESS_SCHEMA_VERSION) throw new Error("Unsupported progress version");
   const streak = isRecord(value.streak) ? value.streak : {};
   const locale = value.locale === "es" ? "es" : "en";
-  const dailyGoal = value.dailyGoal === 20 || value.dailyGoal === 50 ? value.dailyGoal : 10;
+  const dailyGoal = toDailyGoal(value.dailyGoal);
   const track = value.track === "everyday" ? "everyday" : "hsk";
   const seen = Array.isArray(value.seen)
     ? value.seen.filter(isRecord).flatMap((row) => typeof row.id === "string" && typeof row.at === "string" && typeof row.nodeId === "string" ? [{ id: row.id, at: row.at, nodeId: row.nodeId }] : [])
