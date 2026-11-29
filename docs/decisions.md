@@ -2,6 +2,14 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Phase 2.5, section 2 (strokes)
+
+- **Show me.** It draws the answer stroke by stroke with the counter following, then lets the learner trace it over the guide. The result is "assisted": it is not requeued and does not count as a miss. In Practice, writing cards treat assisted like a miss for the schedule, since the answer was shown.
+- **Skip.** It ends the exercise at once ("skipped"), is not requeued and gives the schedule nothing to rate.
+- **What counts toward passing.** Strokes and tone listening are practice, not a test, so they are left out of the 80% and shown apart on the pass screen ("Strokes and tones: x of y"). A missed tone still comes back, but only to practice it.
+- **Threshold.** It stays at 80% in every lesson. With strokes and tones out of the score the early lessons already lose their hardest items, and a lower bar in lessons 1–2 would mean a different rule to explain. Revisit with real pass rates.
+- **Resize.** The grid is rebuilt when its container changes width (phone rotation, window resize), in 20 px steps so layout jitter does not reset it. Rebuilding restarts the stroke in progress.
+
 ## Phase 2.5 (thematic order of HSK 1)
 
 - **18 units, not 20.** 325 entries have to fill the units, so every unit needs about 16. The weather, health, "what is happening" and opinion themes only own about 30 words together. Keeping four separate units would have meant half of their lessons were filler, the problem the reorder was meant to remove. They were merged into "Clima y salud" (unit 17) and "Ahora, planes y opiniones" (unit 18). Units 5, 12 and 13 have five lessons. The old unit 17–20 dialogues were joined into one per merged unit and the readings kept their text, attached to the merged unit.
