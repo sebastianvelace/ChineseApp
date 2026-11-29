@@ -13,6 +13,9 @@ import { canOpenOffline } from "@/lib/saved-here";
 import { openOffline } from "@/lib/warm-shell";
 import { extraStatus, lessonStatus } from "@/lib/unlock";
 
+/** Units share the secondary blue; the tint keeps the page light enough to read. */
+const UNIT_TINT = "color-mix(in srgb, var(--color-secondary) 12%, transparent)";
+
 export default function UnitPage() {
   const params = useParams<{ unitId: string }>();
   const unit = getUnit(params.unitId);
@@ -31,8 +34,8 @@ export default function UnitPage() {
   if (!unit) return <p className="p-6 text-base">{t("missing.unit")}</p>;
   if (blocked) return <OfflineLesson onBack={() => setBlocked(false)} />;
   return (
-    <main className="px-5 py-6" style={{ background: `${unit.color}1f` }}>
-      <Link href="/learn" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/learn")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-[#57534E]">
+    <main className="px-5 py-6" style={{ background: UNIT_TINT }}>
+      <Link href="/learn" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/learn")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
         <ChevronLeft size={22} aria-hidden />
       </Link>
       <h1 className="mt-2 text-3xl font-bold">{unit.title[locale]}</h1>
@@ -43,7 +46,7 @@ export default function UnitPage() {
           return <Row key={lesson.id} href={status === "locked" ? undefined : `/lesson/${lesson.id}`} title={t("unit.lesson", { order: lesson.order })} subtitle={hanzi} hanzi status={status} onNavigate={(event) => guard(event, lesson.id, `/lesson/${lesson.id}`)} />;
         })}
       </ul>
-      <h2 className="mt-8 text-sm font-semibold uppercase tracking-wide text-white/90" style={{ color: unit.color }}>{t("unit.further")}</h2>
+      <h2 className="mt-8 text-sm font-semibold uppercase tracking-wide text-secondary">{t("unit.further")}</h2>
       <ul className="mt-3 flex flex-col gap-3">
         <Row href={extraStatus(unit, unit.teacherTalk.id, passed) === "locked" ? undefined : `/talk/${unit.teacherTalk.id}`} title={t("unit.talk")} subtitle={unit.teacherTalk.title[locale]} status={extraStatus(unit, unit.teacherTalk.id, passed)} onNavigate={(event) => guard(event, unit.teacherTalk.id, `/talk/${unit.teacherTalk.id}`)} />
         <Row href={extraStatus(unit, unit.review.id, passed) === "locked" ? undefined : `/lesson/${unit.review.id}`} title={t("unit.review")} subtitle={unit.review.title[locale]} status={extraStatus(unit, unit.review.id, passed)} onNavigate={(event) => guard(event, unit.review.id, `/lesson/${unit.review.id}`)} />
@@ -59,9 +62,9 @@ function Row({ href, title, subtitle, status, onNavigate, hanzi = false }: { hre
     <span className="flex items-center justify-between gap-3 rounded-2xl bg-white px-4 py-4">
       <span>
         <span className="block font-semibold">{title}</span>
-        <span className={`mt-1 block text-[#57534E] ${hanzi ? "font-[family-name:var(--font-hanzi)] text-[22px]" : "text-sm"}`}>{subtitle}</span>
+        <span className={`mt-1 block text-muted ${hanzi ? "font-[family-name:var(--font-hanzi)] text-[22px]" : "text-sm"}`}>{subtitle}</span>
       </span>
-      <span className="text-[#57534E]">
+      <span className="text-muted">
         {status === "passed" ? <Check size={20} aria-hidden /> : status === "locked" ? <Lock size={20} aria-hidden /> : <ChevronRight size={20} aria-hidden />}
         {statusLabel ? <span className="sr-only">{statusLabel}</span> : null}
       </span>

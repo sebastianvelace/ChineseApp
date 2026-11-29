@@ -24,19 +24,19 @@ export default function MePage() {
     <main className="px-5 py-6">
       <h1 className="text-3xl font-bold">{t("nav.me")}</h1>
       <p className="mt-4 text-lg font-semibold">{t("me.level", { level: level.level, title: level.title })}</p>
-      <p className="mt-1 inline-flex items-center gap-1 text-[#57534E]">
-        <Flame size={16} className="text-[#E25B45]" aria-hidden /> {streak} · {xpToday} XP · {t("me.words", { count: seen.size })}
+      <p className="mt-1 inline-flex items-center gap-1 text-muted">
+        <Flame size={16} className="text-primary" aria-hidden /> {streak} · {xpToday} XP · {t("me.words", { count: seen.size })}
       </p>
-      <p className="text-sm text-[#57534E]">{t("streak.freezes", { count: freezes })}</p>
+      <p className="text-sm text-muted">{t("streak.freezes", { count: freezes })}</p>
       <ol className="mt-4 flex justify-between gap-1">
         {weekDates.map((date) => {
           const [year, month, day] = date.split("-").map(Number);
           const label = new Date(year ?? 1970, (month ?? 1) - 1, day ?? 1).toLocaleDateString(locale === "es" ? "es" : "en", { weekday: "narrow" });
           const on = activeDays.includes(date);
           return (
-            <li key={date} className="flex flex-1 flex-col items-center gap-1 text-xs text-[#57534E]">
+            <li key={date} className="flex flex-1 flex-col items-center gap-1 text-xs text-muted">
               <span>{label}</span>
-              <span className={`h-8 w-8 rounded-full ${on ? "bg-[#E25B45]" : "bg-[#E7E0D6]"}`} />
+              <span className={`h-8 w-8 rounded-full ${on ? "bg-primary" : "bg-line"}`} />
             </li>
           );
         })}
@@ -84,17 +84,17 @@ export default function MePage() {
       ) : null}
       {open === "account" ? (
         <Sheet title={t("me.account")} closeLabel={t("sheet.close")} onClose={() => setOpen(null)}>
-          <p className="text-base text-[#57534E]">{t("local.banner")}</p>
+          <p className="text-base text-muted">{t("local.banner")}</p>
           <div className="mt-5 grid gap-2">
-            <button type="button" className="min-h-12 rounded-xl bg-[#1C1917] px-4 font-semibold text-white" onClick={() => downloadProgress(exportProgress())}>
+            <button type="button" className="min-h-12 rounded-xl bg-ink px-4 font-semibold text-white" onClick={() => downloadProgress(exportProgress())}>
               {t("me.export")}
             </button>
-            <button type="button" className="min-h-12 rounded-xl bg-[#E7E0D6] px-4 font-semibold" onClick={() => fileInput.current?.click()}>
+            <button type="button" className="min-h-12 rounded-xl bg-line px-4 font-semibold" onClick={() => fileInput.current?.click()}>
               {t("me.import")}
             </button>
             <button
               type="button"
-              className="min-h-12 rounded-xl border border-[#E25B45] px-4 font-semibold text-[#B13D2D]"
+              className="min-h-12 rounded-xl border border-danger px-4 font-semibold text-danger"
               onClick={async () => {
                 if (!window.confirm(t("me.resetConfirm"))) return;
                 setAccountMessage((await resetProgress()) ? "resetDone" : "resetFailed");
@@ -115,7 +115,7 @@ export default function MePage() {
                 setAccountMessage(result.ok ? "imported" : "invalid");
               }}
             />
-            {accountMessage ? <p role="status" className="text-sm text-[#57534E]">{t(`me.${accountMessage}`)}</p> : null}
+            {accountMessage ? <p role="status" className="text-sm text-muted">{t(`me.${accountMessage}`)}</p> : null}
           </div>
         </Sheet>
       ) : null}
@@ -135,9 +135,9 @@ function downloadProgress(raw: string) {
 
 function Row({ label, value, onClick }: { label: string; value: string; onClick: () => void }) {
   return (
-    <button type="button" className="flex min-h-14 w-full items-center justify-between border-b border-[#E7E0D6] text-left" onClick={onClick}>
+    <button type="button" className="flex min-h-14 w-full items-center justify-between border-b border-line text-left" onClick={onClick}>
       <span className="font-semibold">{label}</span>
-      <span className="inline-flex items-center gap-1 text-[#57534E]">
+      <span className="inline-flex items-center gap-1 text-muted">
         {value}
         <ChevronRight size={18} aria-hidden />
       </span>
@@ -147,7 +147,7 @@ function Row({ label, value, onClick }: { label: string; value: string; onClick:
 
 function Choice({ pressed, onClick, children }: { pressed: boolean; onClick: () => void; children: React.ReactNode }) {
   return (
-    <button type="button" aria-pressed={pressed} className={`min-h-12 rounded-xl font-semibold ${pressed ? "bg-[#1C1917] text-white" : "bg-white"}`} onClick={onClick}>
+    <button type="button" aria-pressed={pressed} className={`min-h-12 rounded-xl font-semibold ${pressed ? "bg-secondary text-white" : "bg-white"}`} onClick={onClick}>
       {children}
     </button>
   );

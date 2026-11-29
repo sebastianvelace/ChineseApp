@@ -87,10 +87,10 @@ function StrokePadInner({
 
   return (
     <div className="flex flex-col items-center">
-      {mode === "recall" ? null : <p className="mb-3 text-center font-[family-name:var(--font-hanzi)] text-[22px] font-medium text-[#1C1917]">{char}</p>}
+      {mode === "recall" ? null : <p className="mb-3 text-center font-[family-name:var(--font-hanzi)] text-[22px] font-medium text-ink">{char}</p>}
       <div ref={host} className="rounded-2xl bg-white" />
-      {state === "loading" ? <p className="mt-3 text-base text-[#57534E]">{t("stroke.loading")}</p> : null}
-      {state === "missing" ? <p className="mt-3 text-base text-[#57534E]">{t("stroke.missing")}</p> : null}
+      {state === "loading" ? <p className="mt-3 text-base text-muted">{t("stroke.loading")}</p> : null}
+      {state === "missing" ? <p className="mt-3 text-base text-muted">{t("stroke.missing")}</p> : null}
       {state === "ready" && !disabled ? (
         <button
           className="btn-ghost mt-4"
@@ -158,11 +158,11 @@ export function StrokeReplay({ char }: { char: string }) {
     <figure className="flex flex-col items-center">
       <div ref={host} className="rounded-2xl bg-white" />
       {state === "ready" ? (
-        <button type="button" className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-[#E25B45]" onClick={() => writer.current?.animateCharacter()}>
+        <button type="button" className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-secondary" onClick={() => writer.current?.animateCharacter()}>
           {t("word.again")}
         </button>
       ) : (
-        <p className="mt-2 text-sm text-[#57534E]">{t("stroke.loading")}</p>
+        <p className="mt-2 text-sm text-muted">{t("stroke.loading")}</p>
       )}
     </figure>
   );

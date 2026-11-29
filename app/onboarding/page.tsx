@@ -19,13 +19,13 @@ export default function Onboarding() {
     <main className="flex min-h-full flex-col px-6 py-16">
       <p className="font-[family-name:var(--font-hanzi)] text-5xl">汉路</p>
       <p className="mt-3 text-lg">{language === "es" ? "Aprende chino, paso a paso." : "Learn Chinese, one step at a time."}</p>
-      <p className="mt-10 text-sm font-semibold text-[#57534E]">{t("onboarding.language")}</p>
+      <p className="mt-10 text-sm font-semibold text-muted">{t("onboarding.language")}</p>
       <div className="mt-2 grid grid-cols-2 gap-2">
         <Pick on={language === "en"} onClick={() => setLanguage("en")} label="English" />
         <Pick on={language === "es"} onClick={() => setLanguage("es")} label="Español" />
       </div>
-      <p className="mt-8 text-sm font-semibold text-[#57534E]">{t("onboarding.pinyin")}</p>
-      <p className="mt-1 text-lg text-[#57534E]">nǐ hǎo</p>
+      <p className="mt-8 text-sm font-semibold text-muted">{t("onboarding.pinyin")}</p>
+      <p className="mt-1 text-lg text-muted">nǐ hǎo</p>
       <div className="mt-2 grid grid-cols-2 gap-2">
         <Pick on={pinyin} onClick={() => setPinyin(true)} label={t("onboarding.shown")} />
         <Pick on={!pinyin} onClick={() => setPinyin(false)} label={t("onboarding.hidden")} />
@@ -42,7 +42,7 @@ export default function Onboarding() {
 
 function Pick({ on, label, onClick }: { on: boolean; label: string; onClick: () => void }) {
   return (
-    <button className={`min-h-12 rounded-xl border font-semibold ${on ? "border-[#1C1917] bg-white" : "border-[#E7E0D6] bg-white/60"}`} onClick={onClick}>
+    <button className={`min-h-12 rounded-xl border font-semibold ${on ? "border-secondary bg-secondary-soft text-secondary-strong" : "border-line bg-white/60"}`} onClick={onClick}>
       {label}
     </button>
   );

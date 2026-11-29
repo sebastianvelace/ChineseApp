@@ -79,7 +79,7 @@ function Deck() {
     return (
       <main className="px-6 py-16">
         <h1 className="text-3xl font-bold">{t("practice.none")}</h1>
-        <p className="mt-2 text-base text-[#57534E]">{seen.size ? t("practice.noneBody") : t("practice.noWords")}</p>
+        <p className="mt-2 text-base text-muted">{seen.size ? t("practice.noneBody") : t("practice.noWords")}</p>
         <button type="button" className="btn-primary mt-8" onClick={leave}>{t("talk.done")}</button>
       </main>
     );
@@ -96,8 +96,8 @@ function Deck() {
       <main className="px-6 py-16">
         <h1 className="text-3xl font-bold">{t("practice.done")}</h1>
         <p className="mt-2">{t("practice.remembered", { count: remembered })}</p>
-        <p className="mt-1 text-[#57534E]">{t("practice.missed", { count: missed })}</p>
-        <p className="mt-2 text-[#C48A16]">{t("lesson.xp", { count: Math.max(0, xp - xpStart) })}</p>
+        <p className="mt-1 text-muted">{t("practice.missed", { count: missed })}</p>
+        <p className="mt-2 text-gold">{t("lesson.xp", { count: Math.max(0, xp - xpStart) })}</p>
         {stillDue === 0 && when ? <p className="mt-4 font-semibold">{t("practice.nextDue", { when })}</p> : null}
         <button className="btn-primary mt-8" onClick={leave}>{t("talk.done")}</button>
       </main>
@@ -147,15 +147,15 @@ function Deck() {
   return (
     <main className="flex min-h-full flex-col px-5 py-4">
       <div className="mb-5 flex items-center gap-3">
-        <button type="button" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-[#57534E]" aria-label={t("lesson.leave")} onClick={() => setLeaving(true)}>
+        <button type="button" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-muted" aria-label={t("lesson.leave")} onClick={() => setLeaving(true)}>
           <X size={22} aria-hidden />
         </button>
-        <div className="h-1 flex-1 overflow-hidden rounded-full bg-[#E7E0D6]">
-          <div className="h-full bg-[#E25B45]" style={{ width: `${total ? Math.min(100, (done / total) * 100) : 0}%` }} />
+        <div className="h-1 flex-1 overflow-hidden rounded-full bg-line">
+          <div className="h-full bg-primary" style={{ width: `${total ? Math.min(100, (done / total) * 100) : 0}%` }} />
         </div>
-        <p className="text-sm font-semibold tabular-nums text-[#57534E]">{done}/{total}</p>
+        <p className="text-sm font-semibold tabular-nums text-muted">{done}/{total}</p>
       </div>
-      <p className="text-center text-sm font-semibold uppercase tracking-wide text-[#57534E]">{t(`card.${card.cardType}`)}</p>
+      <p className="text-center text-sm font-semibold uppercase tracking-wide text-muted">{t(`card.${card.cardType}`)}</p>
       <Prompt card={card} pinyin={pinyin} locale={locale} />
 
       {card.cardType === "write" && item ? (
@@ -166,7 +166,7 @@ function Deck() {
         <div className="choice-grid">
           {choices.map((option) => {
             const mark = !feedback ? null : option.value === correctValue ? "correct" : selected === option.value ? "wrong" : null;
-            const border = mark === "correct" ? "border-[#1F8A70]" : mark === "wrong" ? "border-[#9F1239]" : selected === option.value ? "border-[#1C1917]" : "border-[#E7E0D6]";
+            const border = mark === "correct" ? "border-success" : mark === "wrong" ? "border-danger" : selected === option.value ? "border-secondary" : "border-line";
             return (
               <button type="button" key={option.value} aria-pressed={selected === option.value} disabled={!!feedback} className={`select-ease min-h-12 rounded-xl border-2 bg-white px-4 text-left text-base font-semibold ${border}`} onClick={() => setSelected(option.value)}>
                 {withHanzi(option.label)}
@@ -179,17 +179,17 @@ function Deck() {
       {classic && revealed ? (
         <div className="mt-6 rounded-2xl bg-white p-4 text-center">
           <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-tight">{item?.hanzi}</p>
-          <p className="mt-1 text-lg text-[#57534E]">{item?.pinyin}</p>
+          <p className="mt-1 text-lg text-muted">{item?.pinyin}</p>
           <p className="mt-1 text-lg">{item?.gloss[locale]}</p>
         </div>
       ) : null}
 
       {feedback ? (
         <div className="mt-4" role="status" aria-live="polite">
-          <p className={`text-lg font-semibold ${feedback.ok ? "text-[#1F8A70]" : "text-[#9F1239]"}`}>
+          <p className={`text-lg font-semibold ${feedback.ok ? "text-success" : "text-danger"}`}>
             {feedback.ok ? t("lesson.correct") : t("lesson.wrong")} · {withHanzi(answer)}
           </p>
-          {feedback.note ? <p className="mt-1 text-base text-[#57534E]">{feedback.note}</p> : null}
+          {feedback.note ? <p className="mt-1 text-base text-muted">{feedback.note}</p> : null}
         </div>
       ) : null}
 
@@ -206,7 +206,7 @@ function Deck() {
       </div>
       {leaving ? (
         <Sheet title={t("practice.leaveTitle")} closeLabel={t("sheet.close")} onClose={() => setLeaving(false)}>
-          <p className="text-base text-[#57534E]">{t("practice.leaveBody")}</p>
+          <p className="text-base text-muted">{t("practice.leaveBody")}</p>
           <button type="button" className="btn-primary mt-6" onClick={leave}>{t("lesson.leave")}</button>
         </Sheet>
       ) : null}
@@ -228,14 +228,14 @@ function Prompt({ card, pinyin, locale }: { card: SavedCard; pinyin: boolean; lo
     return (
       <div className="mt-2 text-center">
         <p className="text-4xl font-semibold leading-tight">{item.gloss[locale]}</p>
-        {card.cardType === "write" && pinyin ? <p className="mt-2 text-lg text-[#57534E]">{item.pinyin}</p> : null}
+        {card.cardType === "write" && pinyin ? <p className="mt-2 text-lg text-muted">{item.pinyin}</p> : null}
       </div>
     );
   }
   return (
     <div className="mt-2 text-center">
       <p className="font-[family-name:var(--font-hanzi)] text-[64px] font-medium leading-none">{item.hanzi}</p>
-      {card.cardType === "meaning" && pinyin ? <p className="mt-2 text-lg text-[#57534E]">{item.pinyin}</p> : null}
+      {card.cardType === "meaning" && pinyin ? <p className="mt-2 text-lg text-muted">{item.pinyin}</p> : null}
     </div>
   );
 }
@@ -250,7 +250,7 @@ function WriteCard({ hanzi, disabled, onDone }: { hanzi: string; disabled: boole
   return (
     <div className="mt-4">
       {chars.length > 1 ? (
-        <p className="mb-2 text-center text-sm font-semibold tabular-nums text-[#57534E]">{at + 1}/{chars.length}</p>
+        <p className="mb-2 text-center text-sm font-semibold tabular-nums text-muted">{at + 1}/{chars.length}</p>
       ) : null}
       <StrokePad
         char={char}
@@ -285,7 +285,7 @@ function GradeButtons({ choices, suggested, label, onPick, continueLabel }: { ch
         <button
           type="button"
           key={grade}
-          className={`min-h-12 rounded-xl px-2 text-base font-semibold ${grade === suggested ? "bg-[#1C1917] text-white" : "border-2 border-[#E7E0D6] bg-white"}`}
+          className={`min-h-12 rounded-xl px-2 text-base font-semibold ${grade === suggested ? "bg-secondary text-white" : "border-2 border-line bg-white"}`}
           onClick={() => onPick(grade)}
         >
           {label(grade)}

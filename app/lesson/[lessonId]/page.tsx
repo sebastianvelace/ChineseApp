@@ -62,7 +62,7 @@ export default function LessonPage() {
         }}
         nextLabel={nextLessonStep(lessonHit.unit, lessonHit.lesson.id, passed)?.kind === "talk" ? t("unit.talk") : t("lesson.next")}
         learned={lessonTargets(lessonHit.lesson).map((id) => getLearnable(id)?.hanzi).filter((hanzi): hanzi is string => !!hanzi)}
-        accent={lessonHit.unit.color}
+        accent="var(--color-secondary)"
       />
     );
   }
@@ -83,7 +83,7 @@ export default function LessonPage() {
       onExit={() => go(`/unit/${reviewHit!.unit.id}`)}
       onNext={nextUnitHref(reviewHit!.unit.id) ? () => go(nextUnitHref(reviewHit!.unit.id)!) : undefined}
       nextLabel={t("lesson.nextUnit")}
-      accent={reviewHit!.unit.color}
+      accent="var(--color-secondary)"
     />
   );
 }
@@ -98,7 +98,7 @@ function Locked({ back }: { back: string }) {
   return (
     <main className="px-6 py-16">
       <h1 className="text-2xl font-bold">{t("unit.locked")}</h1>
-      <p className="mt-2 text-[#57534E]">{t("locked.body")}</p>
+      <p className="mt-2 text-muted">{t("locked.body")}</p>
       <Link href={back} className="btn-primary mt-8 inline-flex items-center justify-center">{t("lesson.back")}</Link>
     </main>
   );

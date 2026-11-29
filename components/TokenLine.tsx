@@ -36,7 +36,7 @@ export function TokenLine({
             <button
               key={index}
               type="button"
-              className={`inline-flex min-h-11 min-w-11 items-center justify-center underline decoration-[#E7E0D6] underline-offset-4 ${revealed ? "text-[#1F8A70]" : ""}`}
+              className={`inline-flex min-h-11 min-w-11 items-center justify-center underline decoration-line underline-offset-4 ${revealed ? "text-success" : ""}`}
               onClick={() => setOpen(open === index ? null : index)}
             >
               {part.text}
@@ -45,8 +45,8 @@ export function TokenLine({
         })}
       </div>
       {item ? (
-        <p className="mt-2 rounded-xl bg-[#F7F3EC] px-3 py-2 text-base text-[#57534E]">
-          <span className="font-[family-name:var(--font-hanzi)] text-base text-[#1C1917]">{item.hanzi}</span>
+        <p className="mt-2 rounded-xl bg-paper px-3 py-2 text-base text-muted">
+          <span className="font-[family-name:var(--font-hanzi)] text-base text-ink">{item.hanzi}</span>
           {pinyin ? <span className="text-lg"> {item.pinyin}</span> : null} · {item.gloss[locale]}
         </p>
       ) : null}

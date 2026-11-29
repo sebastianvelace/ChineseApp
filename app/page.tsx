@@ -13,5 +13,5 @@ export default function Home() {
     if (!ready) return;
     router.replace(onboarded ? "/learn" : "/onboarding");
   }, [ready, onboarded, router]);
-  return <p className="p-6 text-[#57534E]">{t("loading")}</p>;
+  return <p className="p-6 text-muted">{t("loading")}</p>;
 }

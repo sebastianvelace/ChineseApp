@@ -9,7 +9,7 @@ export function LoadingRows() {
       <p className="sr-only">{t("loading")}</p>
       <div className="flex flex-col gap-3">
         {[0, 1, 2].map((row) => (
-          <div key={row} className="h-16 animate-pulse rounded-2xl bg-[#E7E0D6]" />
+          <div key={row} className="h-16 animate-pulse rounded-2xl bg-line" />
         ))}
       </div>
     </main>

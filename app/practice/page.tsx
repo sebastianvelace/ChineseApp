@@ -31,7 +31,7 @@ export default function PracticePage() {
     <main className="px-5 py-6">
       <div className="flex items-center justify-between gap-3">
         <h1 className="text-3xl font-bold">{t("nav.practice")}</h1>
-        <button type="button" className="flex h-11 w-11 items-center justify-center rounded-full text-[#57534E]" aria-label={t("practice.settings")} title={t("practice.settings")} onClick={() => setSettingsOpen(true)}>
+        <button type="button" className="flex h-11 w-11 items-center justify-center rounded-full text-muted" aria-label={t("practice.settings")} title={t("practice.settings")} onClick={() => setSettingsOpen(true)}>
           <SlidersHorizontal size={22} aria-hidden />
         </button>
       </div>
@@ -43,7 +43,7 @@ export default function PracticePage() {
       ) : (
         <div className="mt-6">
           <p className="text-lg font-semibold">{t("practice.none")}</p>
-          <p className="mt-1 text-[#57534E]">{words.length ? t("practice.noneBody") : t("practice.noWords")}</p>
+          <p className="mt-1 text-muted">{words.length ? t("practice.noneBody") : t("practice.noWords")}</p>
           {resumeHref(trackById(track)?.levels[0]?.units ?? [], passed) ? (
             <Link href={resumeHref(trackById(track)?.levels[0]?.units ?? [], passed) ?? "/learn"} onClick={(event) => openOffline(event, resumeHref(trackById(track)?.levels[0]?.units ?? [], passed) ?? "/learn")} className="btn-primary mt-3 inline-flex items-center justify-center">
               {t("practice.continue")}
@@ -52,15 +52,15 @@ export default function PracticePage() {
         </div>
       )}
       <h2 className="mt-8 font-semibold">{t("practice.words")} · {words.length}</h2>
-      <input className="mt-3 w-full rounded-xl border border-[#E7E0D6] bg-white px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => setQuery(e.target.value)} />
-      {query.trim() && filtered.length === 0 ? <p className="mt-3 text-base text-[#57534E]">{t("practice.noMatch")}</p> : null}
+      <input className="mt-3 w-full rounded-xl border border-line bg-white px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => setQuery(e.target.value)} />
+      {query.trim() && filtered.length === 0 ? <p className="mt-3 text-base text-muted">{t("practice.noMatch")}</p> : null}
       <ul className="mt-3 flex flex-col gap-2">
         {filtered.map((item) => (
           <li key={item.id}>
             <Link href={`/word/${item.id}`} onClick={(event) => openOffline(event, `/word/${item.id}`)} className="flex items-baseline justify-between gap-3 rounded-2xl bg-white px-4 py-3">
               <span className="font-[family-name:var(--font-hanzi)] text-[22px] font-medium">{item.hanzi}</span>
               <span className="text-base">
-                {pinyin ? <span className="mr-2 text-lg text-[#57534E]">{item.pinyin}</span> : null}
+                {pinyin ? <span className="mr-2 text-lg text-muted">{item.pinyin}</span> : null}
                 {item.gloss[locale]}
               </span>
             </Link>

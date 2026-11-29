@@ -32,7 +32,7 @@ export function PracticeSettingsSheet({ value, onChange, onClose }: { value: Pra
             <Choice pressed={value.answerMode === "quiz"} onClick={() => update({ answerMode: "quiz" })}>{t("settings.quiz")}</Choice>
             <Choice pressed={value.answerMode === "classic"} onClick={() => update({ answerMode: "classic" })}>{t("settings.classic")}</Choice>
           </div>
-          <p className="mt-2 text-sm text-[#57534E]">{t(value.answerMode === "quiz" ? "settings.quizHint" : "settings.classicHint")}</p>
+          <p className="mt-2 text-sm text-muted">{t(value.answerMode === "quiz" ? "settings.quizHint" : "settings.classicHint")}</p>
         </fieldset>
 
         <fieldset>
@@ -41,11 +41,11 @@ export function PracticeSettingsSheet({ value, onChange, onClose }: { value: Pra
             {ALL_CARD_TYPES.map((type) => (
               <label key={type} className="flex min-h-12 items-center justify-between rounded-xl bg-white px-4">
                 <span>{t(`cardType.${type}`)}</span>
-                <input type="checkbox" className="h-5 w-5 accent-[#E25B45]" checked={value.cardTypes[type]} onChange={() => toggle(type)} />
+                <input type="checkbox" className="h-5 w-5 accent-secondary" checked={value.cardTypes[type]} onChange={() => toggle(type)} />
               </label>
             ))}
           </div>
-          {value.cardTypes.listen && !speech ? <p className="mt-2 text-sm text-[#9F1239]">{t("settings.noSpeech")}</p> : null}
+          {value.cardTypes.listen && !speech ? <p className="mt-2 text-sm text-danger">{t("settings.noSpeech")}</p> : null}
         </fieldset>
 
         <Row label={t("settings.retention")} hint={t("settings.retentionHint")}>
@@ -73,14 +73,14 @@ function Row({ label, hint, children }: { label: string; hint?: string; children
     <fieldset>
       <legend className="font-semibold">{label}</legend>
       <div className="mt-2 flex gap-2">{children}</div>
-      {hint ? <p className="mt-2 text-sm text-[#57534E]">{hint}</p> : null}
+      {hint ? <p className="mt-2 text-sm text-muted">{hint}</p> : null}
     </fieldset>
   );
 }
 
 function Choice({ pressed, onClick, children }: { pressed: boolean; onClick: () => void; children: React.ReactNode }) {
   return (
-    <button type="button" aria-pressed={pressed} className={`min-h-12 flex-1 rounded-xl px-2 font-semibold ${pressed ? "bg-[#1C1917] text-white" : "bg-white"}`} onClick={onClick}>
+    <button type="button" aria-pressed={pressed} className={`min-h-12 flex-1 rounded-xl px-2 font-semibold ${pressed ? "bg-secondary text-white" : "bg-white"}`} onClick={onClick}>
       {children}
     </button>
   );

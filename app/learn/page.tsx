@@ -31,12 +31,12 @@ export default function LearnPage() {
     <main className="px-5 py-6">
       <header className="flex items-baseline justify-between">
         <h1 className="font-[family-name:var(--font-hanzi)] text-3xl">汉路</h1>
-        <p className="text-sm font-semibold text-[#57534E]">
-          {streak > 0 ? <span className="inline-flex items-center gap-1"><Flame size={16} className="text-[#E25B45]" aria-hidden /> {streak}</span> : null} {xpToday}/{dailyGoal} XP
+        <p className="text-sm font-semibold text-muted">
+          {streak > 0 ? <span className="inline-flex items-center gap-1"><Flame size={16} className="text-primary" aria-hidden /> {streak}</span> : null} {xpToday}/{dailyGoal} XP
         </p>
       </header>
-      <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-[#E7E0D6]">
-        <div className="progress-fill h-full rounded-full bg-[#C84F3C]" style={{ width: `${Math.min(100, dailyGoal ? (xpToday / dailyGoal) * 100 : 0)}%` }} />
+      <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-line">
+        <div className="progress-fill h-full rounded-full bg-primary-strong" style={{ width: `${Math.min(100, dailyGoal ? (xpToday / dailyGoal) * 100 : 0)}%` }} />
       </div>
       {freezeNotice ? (
         <button type="button" className="mt-3 w-full rounded-2xl bg-white px-4 py-3 text-left text-sm font-semibold" onClick={dismissFreezeNotice}>
@@ -44,7 +44,7 @@ export default function LearnPage() {
         </button>
       ) : null}
       {banner ? (
-        <div className="mt-3 flex items-start gap-3 rounded-2xl bg-white px-4 py-3 text-sm text-[#57534E]">
+        <div className="mt-3 flex items-start gap-3 rounded-2xl bg-white px-4 py-3 text-sm text-muted">
           <p className="flex-1">{t("local.banner")}</p>
           <button
             type="button"
@@ -60,29 +60,29 @@ export default function LearnPage() {
         </div>
       ) : null}
       <div className="mt-4 grid grid-cols-2 gap-2">
-        <button type="button" className={`min-h-11 rounded-full font-semibold ${track === "hsk" ? "bg-[#1C1917] text-white" : "bg-white"}`} onClick={() => setTrack("hsk")}>
+        <button type="button" className={`min-h-11 rounded-full font-semibold ${track === "hsk" ? "bg-secondary text-white" : "bg-white"}`} onClick={() => setTrack("hsk")}>
           {t("track.hsk")}
         </button>
-        <button type="button" className={`min-h-11 rounded-full font-semibold ${track === "everyday" ? "bg-[#1C1917] text-white" : "bg-white"}`} onClick={() => setTrack("everyday")}>
+        <button type="button" className={`min-h-11 rounded-full font-semibold ${track === "everyday" ? "bg-secondary text-white" : "bg-white"}`} onClick={() => setTrack("everyday")}>
           {t("track.everyday")}
         </button>
       </div>
-      <section className="animate-enter mt-4 rounded-3xl bg-[#1C1917] p-5 text-white shadow-[0_12px_32px_rgb(28_25_23/14%)]" aria-labelledby="today-title">
-        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#F0B36A]">{t("today.kicker")}</p>
+      <section className="animate-enter mt-4 rounded-3xl bg-ink p-5 text-white shadow-[0_12px_32px_rgb(28_25_23/14%)]" aria-labelledby="today-title">
+        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A9BBF5]">{t("today.kicker")}</p>
         <h2 id="today-title" className="mt-2 text-2xl font-bold">{t("today.title")}</h2>
-        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-[#E7E0D6]">
+        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-line">
           <span>{t("today.goal", { done: xpToday, goal: dailyGoal })}</span>
           <span>{t("today.words", { count: seen.size })}</span>
         </div>
         {due.length ? (
-          <Link href="/practice/session" onClick={(event) => openOffline(event, "/practice/session")} className="mt-4 flex min-h-12 items-center justify-between rounded-2xl bg-[#F0B36A] px-4 py-3 font-bold text-[#1C1917]">
+          <Link href="/practice/session" onClick={(event) => openOffline(event, "/practice/session")} className="mt-4 flex min-h-12 items-center justify-between pressable rounded-2xl bg-secondary px-4 py-3 font-bold text-white">
             <span>{t("today.review")}</span>
             <span className="text-sm">{t("today.reviewCount", { count: due.length })}</span>
           </Link>
         ) : next ? (
           <Link
             href={next.href}
-            className="mt-4 block rounded-2xl bg-[#C84F3C] px-4 py-3"
+            className="pressable mt-4 block rounded-2xl bg-secondary px-4 py-3"
             onClick={(event) => {
               const id = next.href.split("/").filter(Boolean).pop() ?? "";
               if (!canOpenOffline(id)) {
@@ -93,17 +93,17 @@ export default function LearnPage() {
               openOffline(event, next.href);
             }}
           >
-            <span className="text-sm font-semibold text-[#FBE8D2]">{t("today.keepGoing")}</span>
+            <span className="text-sm font-semibold text-secondary-soft">{t("today.keepGoing")}</span>
             <span className="mt-1 block text-lg font-bold">{nextLabel}</span>
             {next.hanzi ? <span className="mt-1 block font-[family-name:var(--font-hanzi)] text-[22px] font-medium">{next.hanzi}</span> : null}
           </Link>
         ) : null}
       </section>
-      <section className="animate-enter mt-4 rounded-3xl border border-[#E7E0D6] bg-[#F3EFE8] p-5" aria-labelledby="culture-title">
+      <section className="animate-enter mt-4 rounded-3xl border border-line bg-paper-sunken p-5" aria-labelledby="culture-title">
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#9F5B27]">{t("culture.kicker")}</p>
-        <h2 id="culture-title" className="mt-2 font-[family-name:var(--font-hanzi)] text-3xl text-[#1C1917]">{cultureFact.hanzi}</h2>
+        <h2 id="culture-title" className="mt-2 font-[family-name:var(--font-hanzi)] text-3xl text-ink">{cultureFact.hanzi}</h2>
         <p className="mt-1 text-lg font-bold">{cultureFact.title[locale]}</p>
-        <p className="mt-2 leading-6 text-[#57534E]">{cultureFact.body[locale]}</p>
+        <p className="mt-2 leading-6 text-muted">{cultureFact.body[locale]}</p>
       </section>
       <ol className="mx-auto mt-8 flex w-full max-w-xs flex-col items-center">
         {units.map((unit, index) => {
@@ -117,10 +117,10 @@ export default function LearnPage() {
               style={{
                 width: size,
                 height: size,
-                background: locked ? "#E7E0D6" : unit.color,
-                color: locked ? "#57534E" : "#fff",
+                background: locked ? "var(--color-line)" : "var(--color-secondary)",
+                color: locked ? "var(--color-muted)" : "#fff",
                 outline: state === "current" ? "4px solid #fff" : undefined,
-                boxShadow: state === "current" ? `0 0 0 6px ${unit.color}` : undefined,
+                boxShadow: state === "current" ? "0 0 0 6px var(--color-secondary)" : undefined,
               }}
             >
               {state === "done" ? <Check size={32} aria-hidden /> : unit.icon}
@@ -131,7 +131,7 @@ export default function LearnPage() {
               {index > 0 ? <span className="my-1 h-8 w-px bg-[#D6D3D1]" /> : null}
               {locked ? <div aria-label={t("unit.locked")}>{node}</div> : <Link href={`/unit/${unit.id}`} onClick={(event) => openOffline(event, `/unit/${unit.id}`)}>{node}</Link>}
               <p className="mt-2 text-center text-sm font-semibold">{unit.title[locale]}</p>
-              <p className="text-center text-xs text-[#57534E]">
+              <p className="text-center text-xs text-muted">
                 {state === "done" ? t("unit.done") : state === "locked" ? t("unit.locked") : t("unit.progress", { done, total: unit.lessons.length })}
               </p>
             </li>

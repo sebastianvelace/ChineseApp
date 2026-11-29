@@ -70,11 +70,11 @@ export function Player({
   if (phase === "end" || !current) {
     const passed = ratio >= 0.8;
     return (
-      <main className="animate-enter flex min-h-full flex-col px-5 py-8" style={passed && accent ? { background: `${accent}1f` } : undefined}>
+      <main className="animate-enter flex min-h-full flex-col px-5 py-8" style={passed && accent ? { background: `color-mix(in srgb, ${accent} 12%, transparent)` } : undefined}>
         <h1 className="font-[family-name:var(--font-hanzi)] text-4xl">{passed ? t("lesson.passTitle") : t("lesson.failTitle")}</h1>
-        <p className="mt-3 text-lg text-[#57534E]">{Math.round(ratio * 100)}%</p>
-        {passed ? <p className="mt-2 text-[#C48A16]">{t("lesson.xp", { count: xpFor(finalCorrect) })}</p> : null}
-        {passed && streakBurst ? <p className="mt-2 inline-flex items-center gap-1 font-semibold"><Flame size={18} className="text-[#E25B45]" aria-hidden /> {t("lesson.streak", { count: streakBurst })}</p> : null}
+        <p className="mt-3 text-lg text-muted">{Math.round(ratio * 100)}%</p>
+        {passed ? <p className="mt-2 text-gold">{t("lesson.xp", { count: xpFor(finalCorrect) })}</p> : null}
+        {passed && streakBurst ? <p className="mt-2 inline-flex items-center gap-1 font-semibold"><Flame size={18} className="text-primary" aria-hidden /> {t("lesson.streak", { count: streakBurst })}</p> : null}
         {passed && learned && learned.length > 0 ? (
           <p className="mt-4 font-[family-name:var(--font-hanzi)] text-2xl leading-9">{learned.join("  ")}</p>
         ) : null}
@@ -214,18 +214,18 @@ export function Player({
     <main className="flex min-h-full flex-col px-5 py-4">
       <div className="mb-2 flex items-center gap-3">
         <button
-          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-[#57534E]"
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-muted"
           aria-label={t("lesson.leave")}
           onClick={() => setLeaving(true)}
         >
           <X size={22} aria-hidden />
         </button>
-        <div className="h-1 flex-1 overflow-hidden rounded-full bg-[#E7E0D6]">
-          <div className="h-full bg-[#E25B45]" style={{ width: `${Math.min(100, bar * 100)}%` }} />
+        <div className="h-1 flex-1 overflow-hidden rounded-full bg-line">
+          <div className="h-full bg-primary" style={{ width: `${Math.min(100, bar * 100)}%` }} />
         </div>
-        <p className="text-sm font-semibold tabular-nums text-[#57534E]">{gradedSoFar}/{planned}</p>
+        <p className="text-sm font-semibold tabular-nums text-muted">{gradedSoFar}/{planned}</p>
       </div>
-      <p className="mb-4 text-sm text-[#57534E]">{title}</p>
+      <p className="mb-4 text-sm text-muted">{title}</p>
       <div className="flex-1">
         <Card
           item={current.item}
@@ -241,17 +241,17 @@ export function Player({
           onResolved={(ok, answer) => finish(ok, answer)}
         />
       </div>
-      <div className="mt-auto bg-[#F7F3EC] py-4">
+      <div className="mt-auto bg-paper py-4">
         {checked ? (
           <div className="animate-feedback mb-3 rounded-2xl bg-white px-4 py-3" role="status" aria-live="polite">
-            <p className={checked.ok ? "font-semibold text-[#1F8A70]" : "font-semibold text-[#9F1239]"}>
+            <p className={checked.ok ? "font-semibold text-success" : "font-semibold text-danger"}>
               {checked.ok ? t("lesson.correct") : t("lesson.wrong")}
             </p>
             {checked.ok ? null : (
               <>
                 <p className={`mt-1 text-lg ${/[\u3400-\u9fff]/.test(checked.answer) ? "font-[family-name:var(--font-hanzi)]" : ""}`}>{checked.answer}</p>
                 {checked.gloss && checked.gloss !== checked.answer ? (
-                  <p className={`mt-1 text-[#57534E] ${/[\u3400-\u9fff]/.test(checked.gloss) ? "font-[family-name:var(--font-hanzi)] text-lg" : ""}`}>{checked.gloss}</p>
+                  <p className={`mt-1 text-muted ${/[\u3400-\u9fff]/.test(checked.gloss) ? "font-[family-name:var(--font-hanzi)] text-lg" : ""}`}>{checked.gloss}</p>
                 ) : null}
               </>
             )}
@@ -273,7 +273,7 @@ export function Player({
       </div>
       {leaving ? (
         <Sheet title={t("lesson.leaveTitle")} closeLabel={t("sheet.close")} onClose={() => setLeaving(false)}>
-          <p className="text-base text-[#57534E]">{t("lesson.leaveBody")}</p>
+          <p className="text-base text-muted">{t("lesson.leaveBody")}</p>
           <button type="button" className="btn-primary mt-6" onClick={onExit}>
             {t("lesson.leave")}
           </button>
@@ -315,7 +315,7 @@ function Card({
         {item.showGrammar && grammar ? (
           <div className="mb-4 rounded-2xl bg-white p-4">
             <p className="font-[family-name:var(--font-hanzi)] text-xl">{grammar.pattern}</p>
-            <p className="mt-2 text-base leading-6 text-[#57534E]">{grammar.body[locale]}</p>
+            <p className="mt-2 text-base leading-6 text-muted">{grammar.body[locale]}</p>
           </div>
         ) : null}
         <div className="grid grid-cols-3 gap-3">
@@ -326,14 +326,14 @@ function Card({
               <article key={id} className="rounded-2xl bg-white px-2 py-4 text-center">
                 <p className="font-[family-name:var(--font-hanzi)] text-[64px] font-medium leading-none">{row.hanzi}</p>
                 <SpeechButton text={row.hanzi} />
-                {showPinyin ? <p className="mt-2 text-lg text-[#57534E]">{row.pinyin}</p> : null}
-                <p className="mt-1 text-base text-[#57534E]">{row.gloss[locale]}</p>
+                {showPinyin ? <p className="mt-2 text-lg text-muted">{row.pinyin}</p> : null}
+                <p className="mt-1 text-base text-muted">{row.gloss[locale]}</p>
               </article>
             );
           })}
         </div>
         {!showPinyin ? (
-          <button type="button" className="mt-3 inline-flex min-h-11 items-center text-base font-semibold text-[#E25B45]" onClick={onReveal}>{t("lesson.showPinyin")}</button>
+          <button type="button" className="mt-3 inline-flex min-h-11 items-center text-base font-semibold text-secondary" onClick={onReveal}>{t("lesson.showPinyin")}</button>
         ) : null}
       </div>
     );
@@ -356,15 +356,15 @@ function Card({
               <article key={id} className="rounded-2xl bg-white p-5 text-center shadow-[0_8px_24px_rgb(28_25_23/6%)]">
                 <p className="font-[family-name:var(--font-hanzi)] text-[64px] font-medium leading-none">{row.hanzi}</p>
                 <SpeechButton text={row.hanzi} />
-                {showPinyin ? <p className="mt-2 text-lg text-[#57534E]">{row.pinyin}</p> : (
-                  <button type="button" className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-[#E25B45]" onClick={onReveal}>{t("lesson.showPinyin")}</button>
+                {showPinyin ? <p className="mt-2 text-lg text-muted">{row.pinyin}</p> : (
+                  <button type="button" className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-secondary" onClick={onReveal}>{t("lesson.showPinyin")}</button>
                 )}
                 <p className="mt-3 text-lg">{row.gloss[locale]}</p>
                 <RadicalHint hanzi={row.hanzi} locale={locale} />
                 {example ? (
                   <div className="mt-4 text-left">
                     <TokenLine tokens={example.tokens} />
-                    <p className="mt-1 text-base text-[#57534E]">{example.translation[locale]}</p>
+                    <p className="mt-1 text-base text-muted">{example.translation[locale]}</p>
                   </div>
                 ) : null}
               </article>
@@ -380,12 +380,12 @@ function Card({
     if (!sentence) return null;
     return (
       <article className="rounded-2xl bg-white p-5">
-        {sentence.speaker ? <p className="text-base font-semibold text-[#57534E]">{sentence.speaker}</p> : null}
+        {sentence.speaker ? <p className="text-base font-semibold text-muted">{sentence.speaker}</p> : null}
         <div className="mt-3 flex items-center justify-center gap-2">
           <TokenLine tokens={sentence.tokens} size="card" />
           <SpeechButton text={sentence.hanzi} />
         </div>
-        {showPinyin ? <p className="mt-2 text-lg text-[#57534E]">{sentence.pinyin}</p> : null}
+        {showPinyin ? <p className="mt-2 text-lg text-muted">{sentence.pinyin}</p> : null}
         <p className="mt-3">{sentence.translation[locale]}</p>
       </article>
     );
@@ -399,7 +399,7 @@ function Card({
           <p className="text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium">{row?.hanzi}</p>
           {row?.hanzi ? <SpeechButton text={row.hanzi} /> : null}
         </div>
-        {item.type === "meaning" && showPinyin ? <p className="mt-2 text-center text-lg text-[#57534E]">{row?.pinyin}</p> : null}
+        {item.type === "meaning" && showPinyin ? <p className="mt-2 text-center text-lg text-muted">{row?.pinyin}</p> : null}
         <div className="choice-grid">
           {item.options.map((option) => {
             const label = item.type === "meaning" ? gloss(option, locale) : option;
@@ -435,12 +435,12 @@ function Card({
     const row = getLearnable(item.itemId);
     return (
       <div>
-        <p className="text-center text-base text-[#57534E]">{t("tone.prompt")}</p>
+        <p className="text-center text-base text-muted">{t("tone.prompt")}</p>
         <div className="mt-2 flex items-center justify-center gap-2">
           <p className="text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium">{row?.hanzi}</p>
           {row?.hanzi ? <SpeechButton text={row.hanzi} /> : null}
         </div>
-        <p className="mt-2 text-center text-lg text-[#57534E]">{row?.pinyin}</p>
+        <p className="mt-2 text-center text-lg text-muted">{row?.pinyin}</p>
         <div className="choice-grid">
           {[1, 2, 3, 4, 5].map((tone) => (
             <Choice key={tone} label={t(`tone.${tone}`)} selected={selected === String(tone)} verdict={verdict(checked, selected, String(tone), String(item.tone))} disabled={!!checked} onClick={() => onSelect(String(tone))} />
@@ -453,7 +453,7 @@ function Card({
   if (item.type === "radical") {
     return (
       <div>
-        <p className="text-center text-base text-[#57534E]">{t("radical.prompt")}</p>
+        <p className="text-center text-base text-muted">{t("radical.prompt")}</p>
         <p className="mt-2 text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium">{item.char}</p>
         <div className="choice-grid">
           {item.options.map((id) => {
@@ -511,8 +511,8 @@ function RadicalHint({ hanzi, locale }: { hanzi: string; locale: Locale }) {
   const radical = [...hanzi].map((char) => radicalFor(char)).find(Boolean);
   if (!radical) return null;
   return (
-    <p className="mt-3 text-left text-base leading-6 text-[#57534E]">
-      <span className="font-[family-name:var(--font-hanzi)] text-[22px] text-[#1C1917]">{radical.variant}</span> · {radical.gloss[locale]}. {radical.hint[locale]}
+    <p className="mt-3 text-left text-base leading-6 text-muted">
+      <span className="font-[family-name:var(--font-hanzi)] text-[22px] text-ink">{radical.variant}</span> · {radical.gloss[locale]}. {radical.hint[locale]}
     </p>
   );
 }
@@ -553,14 +553,14 @@ function MatchBoard({ itemIds, locale, disabled, onDone }: { itemIds: string[]; 
 
   function pairClass(side: "hanzi" | "gloss", id: string) {
     const selected = picked?.side === side && picked.id === id;
-    const border = selected ? "border-[#1C1917]" : "border-[#E7E0D6]";
+    const border = selected ? "border-secondary" : "border-line";
     const shaking = side === "hanzi" ? shake?.hanzi === id : shake?.gloss === id;
     return `select-ease min-h-12 rounded-xl border-2 bg-white px-2 ${border} ${matched.includes(id) ? "opacity-40" : ""} ${shaking ? "shake" : ""}`;
   }
 
   return (
     <div>
-      <p className="mb-3 text-base text-[#57534E]">{t("match.prompt")}</p>
+      <p className="mb-3 text-base text-muted">{t("match.prompt")}</p>
       <div className="grid grid-cols-2 gap-2">
         <div className="flex flex-col gap-2">
           {hanzi.map((id) => (
@@ -601,7 +601,7 @@ function Choice({
   disabled: boolean;
   onClick: () => void;
 }) {
-  const border = mark === "correct" ? "border-[#1F8A70]" : mark === "wrong" ? "border-[#9F1239]" : selected ? "border-[#1C1917]" : "border-[#E7E0D6]";
+  const border = mark === "correct" ? "border-success" : mark === "wrong" ? "border-danger" : selected ? "border-secondary" : "border-line";
   return (
     <button
       type="button"

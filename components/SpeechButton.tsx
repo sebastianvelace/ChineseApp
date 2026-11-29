@@ -35,7 +35,7 @@ export function SpeechButton({ text, autoPlay = false, large = false }: { text: 
   return (
     <button
       type="button"
-      className={large ? "audio-button h-20 w-20 bg-[#E6F3EF]" : "audio-button"}
+      className={large ? "audio-button h-20 w-20 bg-secondary-soft" : "audio-button"}
       aria-label={t(speaking ? "audio.stop" : "audio.play")}
       title={t(speaking ? "audio.stop" : "audio.play")}
       onClick={speak}

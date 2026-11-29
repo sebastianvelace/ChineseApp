@@ -44,7 +44,7 @@ export default function TalkPage() {
   const checks = hit.talk.checks;
   const leave = leaving ? (
     <Sheet title={t("lesson.leaveTitle")} closeLabel={t("sheet.close")} onClose={() => setLeaving(false)}>
-      <p className="text-base text-[#57534E]">{t("lesson.leaveBody")}</p>
+      <p className="text-base text-muted">{t("lesson.leaveBody")}</p>
       <button type="button" className="btn-primary mt-6" onClick={() => { if (!assignIfOffline(`/unit/${hit.unit.id}`)) router.push(`/unit/${hit.unit.id}`); }}>{t("lesson.leave")}</button>
     </Sheet>
   ) : null;
@@ -54,7 +54,7 @@ export default function TalkPage() {
     return (
       <main className="px-6 py-16">
         <h1 className="text-3xl font-bold">{t("talk.done")}</h1>
-        <p className="mt-2 text-[#C48A16]">{t("lesson.xp", { count: replay ? 0 : 10 })}</p>
+        <p className="mt-2 text-gold">{t("lesson.xp", { count: replay ? 0 : 10 })}</p>
         <button className="btn-primary mt-8" onClick={() => { if (!assignIfOffline(`/unit/${hit.unit.id}`)) router.push(`/unit/${hit.unit.id}`); }}>{t("lesson.back")}</button>
       </main>
     );
@@ -63,7 +63,7 @@ export default function TalkPage() {
   if (phase === "read") {
     return (
       <main className="flex min-h-full flex-col px-5 py-6">
-        <button type="button" className="flex h-11 w-11 items-center justify-center rounded-full text-[#57534E]" aria-label={t("lesson.leave")} onClick={() => setLeaving(true)}>
+        <button type="button" className="flex h-11 w-11 items-center justify-center rounded-full text-muted" aria-label={t("lesson.leave")} onClick={() => setLeaving(true)}>
           <X size={22} aria-hidden />
         </button>
         <h1 className="mt-3 text-2xl font-bold">{hit.talk.title[locale]}</h1>
@@ -82,7 +82,7 @@ export default function TalkPage() {
   const last = step === checks.length - 1;
   return (
     <main className="flex min-h-full flex-col px-5 py-6">
-      <button type="button" className="flex h-11 w-11 items-center justify-center rounded-full text-[#57534E]" aria-label={t("lesson.leave")} onClick={() => setLeaving(true)}>
+      <button type="button" className="flex h-11 w-11 items-center justify-center rounded-full text-muted" aria-label={t("lesson.leave")} onClick={() => setLeaving(true)}>
         <X size={22} aria-hidden />
       </button>
       <h1 className="mt-3 text-2xl font-bold">{hit.talk.title[locale]}</h1>
@@ -91,7 +91,7 @@ export default function TalkPage() {
         {options.map((option) => {
           const correct = picked !== null && talkAnswerMatches(option, check.answer);
           const wrong = picked === option && !talkAnswerMatches(option, check.answer);
-          const border = correct ? "border-[#1F8A70]" : wrong ? "border-[#9F1239]" : "border-[#E7E0D6]";
+          const border = correct ? "border-success" : wrong ? "border-danger" : "border-line";
           return (
             <button type="button" key={option} aria-pressed={picked === option} disabled={picked !== null} className={`select-ease min-h-12 rounded-xl border-2 bg-white px-4 text-left text-base font-semibold ${border}`} onClick={() => setPicked(option)}>
               {withHanzi(option)}
@@ -100,7 +100,7 @@ export default function TalkPage() {
         })}
       </div>
       {picked ? (
-        <p className={`mt-4 text-base font-semibold ${talkAnswerMatches(picked, check.answer) ? "text-[#1F8A70]" : "text-[#9F1239]"}`} role="status" aria-live="polite">
+        <p className={`mt-4 text-base font-semibold ${talkAnswerMatches(picked, check.answer) ? "text-success" : "text-danger"}`} role="status" aria-live="polite">
           {talkAnswerMatches(picked, check.answer) ? t("lesson.correct") : t("lesson.wrong")} · {check.answer}
         </p>
       ) : null}

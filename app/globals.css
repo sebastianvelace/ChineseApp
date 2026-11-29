@@ -1,8 +1,33 @@
 @import "tailwindcss";
 
+/*
+ * Design tokens. Primary (vermilion) drives the path and main actions.
+ * Secondary (royal blue) marks selection, focus, audio and other "your choice" states.
+ * Success and danger stay green and red: they carry meaning, not brand.
+ */
+@theme {
+  --color-paper: #f7f3ec;
+  --color-paper-sunken: #f3efe8;
+  --color-ink: #1c1917;
+  --color-muted: #57534e;
+  --color-line: #e7e0d6;
+  --color-primary: #e25b45;
+  --color-primary-strong: #c84f3c;
+  --color-primary-deep: #b13d2d;
+  --color-secondary: #2f54d1;
+  --color-secondary-strong: #2443b3;
+  --color-secondary-soft: #e8edfc;
+  --color-success: #1f8a70;
+  --color-danger: #9f1239;
+  --color-gold: #c48a16;
+
+  /* Critically damped spring approximation (no overshoot), Apple "response" ≈ 0.35s. */
+  --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
 :root {
-  --paper: #f7f3ec;
-  --ink: #1c1917;
+  --paper: var(--color-paper);
+  --ink: var(--color-ink);
   --font-hanzi: "Noto Sans SC", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
@@ -10,40 +35,87 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font-nunito), Nunito, sans-serif;
+  font-optical-sizing: auto;
 }
 
-button {
-  cursor: pointer;
+@layer base {
+  /* Type: tracking tightens as size grows, leading tightens with it. Body stays near 0. */
+  h1 {
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  h2 {
+    letter-spacing: -0.01em;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  /* No tap delay and no grey flash: our own press state is the feedback. */
+  :where(button, a, label, [role="button"]) {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /*
+   * Press feedback lands on pointer-down and is near instant; the release eases back
+   * on a spring-like curve so it never feels like a hard cut.
+   */
+  :where(button, a.pressable) {
+    transition: transform 240ms var(--ease-spring);
+  }
+
+  :where(button, a.pressable):not(:disabled):active {
+    transform: scale(0.97);
+    transition-duration: 80ms;
+  }
 }
 
 .select-ease {
-  transition: border-color 120ms ease-out, background-color 120ms ease-out;
+  transition: border-color 120ms ease-out, background-color 120ms ease-out, transform 240ms var(--ease-spring);
 }
 
-button:focus-visible {
-  outline: 3px solid #1c1917;
+:where(button, a, input, [tabindex]):focus-visible {
+  outline: 3px solid var(--color-secondary);
   outline-offset: 2px;
+}
+
+@layer components {
+  /* Materials: translucent layers that let content scroll underneath. */
+  .material-bar {
+    background: rgb(255 255 255 / 72%);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 60%), 0 -1px 0 rgb(28 25 23 / 6%);
+  }
+
+  .material-thick {
+    background: rgb(247 243 236 / 97%);
+    backdrop-filter: blur(30px) saturate(160%);
+    -webkit-backdrop-filter: blur(30px) saturate(160%);
+    box-shadow: 0 -12px 40px rgb(28 25 23 / 16%);
+  }
+
+  .sheet-panel {
+    will-change: transform;
+  }
 }
 
 .btn-primary {
   min-height: 48px;
   width: 100%;
-  border-radius: 12px;
-  background: #c84f3c;
+  border-radius: 14px;
+  background: var(--color-secondary);
   color: white;
   font-weight: 700;
-  transition: transform 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+  transition: transform 240ms var(--ease-spring), background-color 160ms ease, box-shadow 160ms ease;
 }
 
 .btn-primary:hover {
-  background: #b84232;
-  box-shadow: 0 8px 20px rgb(184 66 50 / 18%);
-}
-
-.btn-primary:active,
-.audio-button:active,
-.select-ease:active {
-  transform: scale(0.98);
+  background: var(--color-secondary-strong);
+  box-shadow: 0 8px 20px rgb(47 84 209 / 22%);
 }
 
 .btn-primary:disabled {
@@ -53,8 +125,9 @@ button:focus-visible {
 .btn-ghost {
   min-height: 48px;
   width: 100%;
-  border-radius: 12px;
+  border-radius: 14px;
   background: white;
+  color: var(--color-secondary);
   font-weight: 700;
 }
 
@@ -72,24 +145,24 @@ button:focus-visible {
   align-items: center;
   justify-content: center;
   border-radius: 9999px;
-  color: #1f8a70;
-  transition: background-color 160ms ease, transform 160ms ease;
+  color: var(--color-secondary);
+  transition: background-color 160ms ease, transform 240ms var(--ease-spring);
 }
 
 .audio-button:hover {
-  background: #e6f3ef;
+  background: var(--color-secondary-soft);
 }
 
 .animate-enter {
-  animation: hanlu-enter 420ms ease both;
+  animation: hanlu-enter 420ms var(--ease-spring) both;
 }
 
 .animate-feedback {
-  animation: hanlu-feedback 300ms ease both;
+  animation: hanlu-feedback 300ms var(--ease-spring) both;
 }
 
 .progress-fill {
-  transition: width 500ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: width 500ms var(--ease-spring);
 }
 
 @media (min-width: 768px) {
@@ -122,6 +195,16 @@ button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 
+  /* Keep feedback, drop movement: presses dim instead of shrinking. */
+  :where(button, a.pressable):not(:disabled):active {
+    transform: none;
+    opacity: 0.7;
+  }
+
+  .sheet-panel {
+    animation: hanlu-fade 200ms ease both;
+  }
+
   .shake {
     animation: none;
   }
@@ -144,4 +227,34 @@ button:focus-visible {
   padding: 0 14px;
   font-family: var(--font-hanzi);
   font-size: 22px;
+}
+
+@keyframes hanlu-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .material-bar {
+    background: white;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .material-thick {
+    background: var(--color-paper);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .material-bar,
+  .material-thick {
+    background: white;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow: none;
+    border: 1px solid var(--color-ink);
+  }
 }
