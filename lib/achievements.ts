@@ -1,5 +1,5 @@
 import { allUnits, keepsCards } from "./content";
-import { localDay, localDayFromIso, xpOnDay, type ProgressState } from "./progress-rules";
+import { dailyGoalProgress, localDay, localDayFromIso, type ProgressState } from "./progress-rules";
 
 export type Achievement = { id: string; icon: string; value: number; max: number; unlocked: boolean };
 
@@ -76,9 +76,11 @@ function dayNumber(day: string): number {
  * date among the ones that make sense for this learner (no review quests
  * before they have cards, no writing quest with writing cards off).
  */
-export function dailyQuests(state: ProgressState, now = new Date()): Quest[] {
-  const day = localDay(now);
-  const goal = { id: "goal", max: state.dailyGoal, value: Math.min(state.dailyGoal, xpOnDay(state.xpEvents, day)) };
+export function dailyQuests(state: ProgressState, now: Date | string = new Date()): Quest[] {
+  const day = typeof now === "string" ? now : localDay(now);
+  const today = dailyGoalProgress(state, day);
+  // Uncapped, so the quest reads the same number as the goal ring and the header (14/10, not 10/10).
+  const goal = { id: "goal", max: today.goal, value: today.done };
   const pool = QUESTS.filter((rule) => !rule.when || rule.when(state));
   const start = dayNumber(day) % Math.max(1, pool.length);
   const picked = [pool[start], pool[(start + 1) % pool.length]].filter((rule, index, list): rule is QuestRule => !!rule && list.indexOf(rule) === index);

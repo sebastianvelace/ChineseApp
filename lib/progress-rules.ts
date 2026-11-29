@@ -93,6 +93,11 @@ export function emptyProgress(): ProgressState {
   };
 }
 
+/** The one source for "today's goal": XP earned on a local day against the learner's goal. */
+export function dailyGoalProgress(state: Pick<ProgressState, "xpEvents" | "dailyGoal">, day: string): { done: number; goal: number } {
+  return { done: xpOnDay(state.xpEvents, day), goal: state.dailyGoal };
+}
+
 export function xpOnDay(events: XpEvent[], day: string): number {
   return events.filter((event) => localDayFromIso(event.at) === day).reduce((sum, event) => sum + event.amount, 0);
 }

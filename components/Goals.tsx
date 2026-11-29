@@ -2,7 +2,6 @@
 
 import { CheckCircle2, Circle, Trophy, X } from "lucide-react";
 import Link from "next/link";
-import { useState } from "react";
 import { Card, ProgressBar } from "@/components/ui";
 import { achievements, dailyQuests, newAchievements } from "@/lib/achievements";
 import { useT } from "@/lib/i18n";
@@ -11,10 +10,9 @@ import { useProgress } from "@/lib/progress";
 /** Today's three quests, tied to things that teach (not just XP). */
 export function DailyQuests() {
   const t = useT();
-  const { state } = useProgress();
-  // The quest set depends on the date; read it once per mount.
-  const [now] = useState(() => new Date());
-  const quests = dailyQuests(state, now);
+  // Same day as the goal ring and the header, so all of them show the same XP.
+  const { state, today } = useProgress();
+  const quests = dailyQuests(state, today);
   const done = quests.filter((quest) => quest.done).length;
   return (
     <Card className="mt-4" aria-labelledby="quests-title">

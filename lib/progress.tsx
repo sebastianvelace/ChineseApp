@@ -16,7 +16,7 @@ import {
   addWordToReview,
   setPracticeSettings,
   daysThatCount,
-  xpOnDay,
+  dailyGoalProgress,
   type Locale,
   type PassKind,
   type Passed,
@@ -52,6 +52,8 @@ type ProgressApi = {
   passed: Record<string, Passed>;
   xp: number;
   xpToday: number;
+  /** Today's local date (YYYY-MM-DD), the same clock every goal and quest view reads. */
+  today: string;
   streak: number;
   freezes: number;
   freezeNotice: boolean;
@@ -142,7 +144,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     const current = data ?? emptyProgress();
     const seen = new Set(current.seen.map((row) => row.id));
     const xp = current.xpEvents.reduce((sum, event) => sum + event.amount, 0);
-    const xpToday = xpOnDay(current.xpEvents, day);
+    const xpToday = dailyGoalProgress(current, day).done;
     const activeDays = daysThatCount(current);
     const weekDates = [6, 5, 4, 3, 2, 1, 0].map((offset) => addDays(day, -offset));
     return {
@@ -163,6 +165,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       passed: current.passed,
       xp,
       xpToday,
+      today: day,
       streak: current.streak.current,
       freezes: current.streak.freezes,
       freezeNotice: current.streak.freezeNotice === day,
