@@ -1,10 +1,12 @@
 "use client";
 
-import { ChevronRight, Flame } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { useRef, useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
 import { Sheet } from "@/components/Sheet";
-import { levelFor, useT } from "@/lib/i18n";
+import { StreakCard } from "@/components/SideRail";
+import { Card, GoalRing, ProgressBar } from "@/components/ui";
+import { levelFor, levelSpan, useT } from "@/lib/i18n";
 import { setTheme, useTheme } from "@/lib/theme";
 import { useProgress, type Locale } from "@/lib/progress";
 
@@ -19,30 +21,46 @@ export default function MePage() {
   const fileInput = useRef<HTMLInputElement>(null);
   if (!ready) return <LoadingRows />;
   const level = levelFor(xp, locale);
+  const span = levelSpan(xp);
   const languageName = locale === "es" ? "Español" : "English";
   const pinyinName = pinyin ? t("onboarding.shown") : t("onboarding.hidden");
 
   return (
     <main className="px-5 py-6">
       <h1 className="text-3xl font-bold">{t("nav.me")}</h1>
-      <p className="mt-4 text-lg font-semibold">{t("me.level", { level: level.level, title: level.title })}</p>
-      <p className="mt-1 inline-flex items-center gap-1 text-muted">
-        <Flame size={16} className="text-primary" aria-hidden /> {streak} · {xpToday} XP · {t("me.words", { count: seen.size })}
-      </p>
-      <p className="text-sm text-muted">{t("streak.freezes", { count: freezes })}</p>
-      <ol className="mt-4 flex justify-between gap-1">
-        {weekDates.map((date) => {
-          const [year, month, day] = date.split("-").map(Number);
-          const label = new Date(year ?? 1970, (month ?? 1) - 1, day ?? 1).toLocaleDateString(locale === "es" ? "es" : "en", { weekday: "narrow" });
-          const on = activeDays.includes(date);
-          return (
-            <li key={date} className="flex flex-1 flex-col items-center gap-1 text-xs text-muted">
-              <span>{label}</span>
-              <span className={`h-8 w-8 rounded-full ${on ? "bg-primary" : "bg-line"}`} />
-            </li>
-          );
-        })}
-      </ol>
+      <div className="mt-5 grid gap-4 lg:grid-cols-2">
+        <Card>
+          <div className="flex items-center gap-4">
+            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-secondary-soft text-xl font-bold text-secondary-strong" aria-hidden>
+              {level.level}
+            </span>
+            <div className="flex-1">
+              <p className="text-lg font-bold">{t("me.level", { level: level.level, title: level.title })}</p>
+              <p className="text-sm text-muted">{t("me.stats", { xp, words: seen.size })}</p>
+            </div>
+          </div>
+          <div className="mt-4">
+            <ProgressBar value={xp - span.floor} max={span.next - span.floor} label={t("rail.levelNext", { left: span.next - xp })} size="sm" />
+          </div>
+          <p className="mt-2 text-sm text-muted">{xp === 0 ? t("me.firstXp") : t("rail.levelNext", { left: span.next - xp })}</p>
+        </Card>
+        <Card>
+          <div className="flex items-center gap-4">
+            <GoalRing value={xpToday} max={dailyGoal} label={t("today.goal", { done: xpToday, goal: dailyGoal })} />
+            <div>
+              <p className="text-sm font-semibold text-muted">{t("rail.goal")}</p>
+              <p className="text-2xl font-bold tabular-nums">
+                {xpToday}
+                <span className="text-base font-semibold text-muted">/{dailyGoal} XP</span>
+              </p>
+              <p className="text-sm text-muted">{t(xpToday >= dailyGoal ? "rail.goalDone" : "rail.goalLeft", { left: Math.max(0, dailyGoal - xpToday) })}</p>
+            </div>
+          </div>
+        </Card>
+        <div className="lg:col-span-2">
+          <StreakCard streak={streak} freezes={freezes} weekDates={weekDates} activeDays={activeDays} locale={locale} />
+        </div>
+      </div>
       <div className="mt-6">
         <Row label={t("me.goal")} value={t("lesson.xp", { count: dailyGoal })} onClick={() => setOpen("goal")} />
         <Row label={t("me.language")} value={languageName} onClick={() => setOpen("language")} />
