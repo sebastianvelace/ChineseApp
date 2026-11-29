@@ -19,7 +19,7 @@ test("lesson 1 is stable, teaches four words, and stays inside that set", () => 
     ["你", "好", "我", "是"],
   );
   for (const item of first) {
-    if ("itemId" in item) assert.ok(allowed.has(item.itemId), item.itemId);
+    if ("itemId" in item && item.itemId) assert.ok(allowed.has(item.itemId), item.itemId);
     if (item.type === "meaning") {
       for (const option of item.options) assert.ok(allowed.has(option), option);
     }

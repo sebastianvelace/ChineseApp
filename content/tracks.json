@@ -7,10 +7,13 @@
         "es": "HSK"
       },
       "description": {
-        "en": "Start with the original 150-word HSK curriculum, with grammar and writing practice.",
-        "es": "Empieza con el currículo original de 150 palabras del HSK, con práctica de gramática y escritura."
+        "es": "Estudia las 300 entradas de HSK 1 de 2025, con práctica de lectura, gramática y escritura.",
+        "en": "Study all 300 entries in the 2025 HSK 1 syllabus with reading, grammar, and writing practice."
       },
       "levelIds": [
+        "hsk1-2025"
+      ],
+      "archivedLevelIds": [
         "hsk1"
       ]
     },
@@ -21,10 +24,13 @@
         "es": "Día a día"
       },
       "description": {
-        "en": "Phrases for real situations first: greeting, thanking, ordering, paying and getting around. It uses part of HSK 1 so you can speak sooner.",
-        "es": "Primero, frases para situaciones reales: saludar, agradecer, pedir comida, pagar y moverte. Usa una parte de HSK 1 para que hables antes."
+        "es": "Aprende el mismo chino de nivel inicial en situaciones cotidianas.",
+        "en": "Learn the same beginner vocabulary through everyday situations."
       },
       "levelIds": [
+        "everyday-2025"
+      ],
+      "archivedLevelIds": [
         "everyday-1"
       ]
     }

@@ -12,7 +12,7 @@ import { useProgress } from "@/lib/progress";
 import { canOpenOffline } from "@/lib/saved-here";
 import { openOffline } from "@/lib/warm-shell";
 import { readingsForUnit } from "@/lib/readings";
-import { extraStatus, lessonStatus, unitState } from "@/lib/unlock";
+import { canTestLesson, extraStatus, lessonStatus, unitState } from "@/lib/unlock";
 
 /** Units share the secondary blue; the tint keeps the page light enough to read. */
 const UNIT_TINT = "color-mix(in srgb, var(--color-secondary) 12%, transparent)";
@@ -20,7 +20,7 @@ const UNIT_TINT = "color-mix(in srgb, var(--color-secondary) 12%, transparent)";
 export default function UnitPage() {
   const params = useParams<{ unitId: string }>();
   const unit = getUnit(params.unitId);
-  const { ready, locale, passed, readings } = useProgress();
+  const { ready, locale, passed, readings, seen } = useProgress();
   const t = useT();
   const [blocked, setBlocked] = useState(false);
   function guard(event: { preventDefault: () => void; defaultPrevented?: boolean }, id: string, href: string) {
@@ -58,7 +58,11 @@ export default function UnitPage() {
         {unit.lessons.map((lesson) => {
           const status = lessonStatus(unit, lesson, passed);
           const hanzi = [...lesson.targetWordIds, ...lesson.supportTargetIds].map((id) => getLearnable(id)?.hanzi).filter(Boolean).join("、");
-          return <Row key={lesson.id} href={status === "locked" ? undefined : `/app/lesson/${lesson.id}`} title={t("unit.lesson", { order: lesson.order })} subtitle={hanzi} hanzi status={status} onNavigate={(event) => guard(event, lesson.id, `/app/lesson/${lesson.id}`)} />;
+          const skip = canTestLesson(unit, lesson, passed, seen);
+          const href = skip ? `/app/test/${lesson.id}` : `/app/lesson/${lesson.id}`;
+          return <Row key={lesson.id} href={status === "locked" ? undefined : href} title={t("unit.lesson", { order: lesson.order })}
+            subtitle={skip ? t("test.skipLesson") : hanzi} hanzi={!skip} status={status}
+            onNavigate={(event) => skip ? openOffline(event, href) : guard(event, lesson.id, href)} />;
         })}
       </ul>
       <h2 className="mt-8 text-sm font-semibold uppercase tracking-wide text-secondary">{t("unit.further")}</h2>

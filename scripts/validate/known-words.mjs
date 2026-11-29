@@ -31,12 +31,13 @@ const tokenId = (token) => token.wordId ?? token.supportId;
 const wordTokens = (tokens, names) => tokens.filter(({ kind, text }) => !["punct", "digits"].includes(kind) && !names.has(text));
 
 export function knownWordViolations({
-  curriculum, sentences, dialogues, readings, names, words, situations = [], maxGlossed = 0.02,
+  curriculum, sentences, dialogues, readings, names, words, points = [], situations = [], maxGlossed = 0.02,
 }) {
   const { afterLesson, afterUnit, teaching } = knownByNode(curriculum);
   const tracks = unitsByTrack(curriculum);
   const trackByUnit = new Map([...tracks].flatMap(([track, units]) => units.map(({ id }) => [id, track])));
   const unitById = new Map([...tracks.values()].flat().map((unit) => [unit.id, unit]));
+  const pointById = new Map(points.map((row) => [row.id, row]));
   const sentenceById = new Map(sentences.map((row) => [row.id, row]));
   const dialogueById = new Map(dialogues.map((row) => [row.id, row]));
   const exempt = new Set(names);
@@ -70,7 +71,17 @@ export function knownWordViolations({
     for (const unit of units) {
       const path = `levels/${unit.levelId}`;
       for (const lesson of unit.lessons) {
-        for (const id of lesson.sentenceIds) check(sentenceById.get(id), afterLesson.get(lesson.id), `${path}/sentences.json ${lesson.id} sentence ${id}`, track);
+        const known = afterLesson.get(lesson.id);
+        for (const id of lesson.sentenceIds) check(sentenceById.get(id), known, `${path}/sentences.json ${lesson.id} sentence ${id}`, track);
+        const point = pointById.get(lesson.grammarPointId);
+        for (const id of point?.examples ?? []) check(sentenceById.get(id), known, `grammar/points.json ${point.id} in ${lesson.id} example ${id}`, track);
+        for (const exercise of point?.exercises ?? []) {
+          for (const option of exercise.options ?? []) {
+            if (!dict.bySpelling.get(option)?.some(({ id }) => known.has(id))) {
+              report(`grammar/points.json ${point.id} in ${lesson.id} option`, dict.bySpelling.get(option)?.[0]?.id, option, track);
+            }
+          }
+        }
       }
       const known = afterUnit.get(unit.id);
       for (const id of unit.review.sentenceIds) check(sentenceById.get(id), known, `${path}/sentences.json ${unit.review.id} sentence ${id}`, track);
@@ -89,6 +100,10 @@ export function knownWordViolations({
       if (!known) {
         report(where, unitId, "(unknown unit)", track);
         continue;
+      }
+      if (reading.question) {
+        check(reading.question.prompt, known, `${where} question`, track);
+        for (const option of reading.question.choices) check(option, known, `${where} answer option`, track);
       }
       const unknown = tokens.filter((token) => !known.has(tokenId(token)));
       for (const token of unknown) {
@@ -114,8 +129,8 @@ export function knownWordViolations({
       }
       for (const [index, turn] of situation.turns.entries()) {
         const where = `situations.json ${situation.id} turn ${index + 1} at ${unit.id}`;
-        check(turn.line, afterUnit.get(unit.id), `${where} prompt`, unit.trackId);
-        for (const option of turn.options) check(option, afterUnit.get(unit.id), `${where} option`, unit.trackId);
+        check(turn.line, afterUnit.get(unit.id), `${where} prompt`, trackByUnit.get(unitId));
+        for (const option of turn.options) check(option, afterUnit.get(unit.id), `${where} option`, trackByUnit.get(unitId));
       }
     }
   }

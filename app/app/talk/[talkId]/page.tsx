@@ -44,6 +44,13 @@ export default function TalkPage() {
   }
 
   const checks = hit.talk.checks;
+  function completeTalk() {
+    if (!hit) return;
+    const amount = completionXp(state.xpEvents, "talk", hit.talk.id, today);
+    setEarned(amount);
+    passNode(hit.talk.id, "talk");
+    setPhase("end");
+  }
   const leave = leaving ? (
     <Sheet title={t("lesson.leaveTitle")} closeLabel={t("sheet.close")} onClose={() => setLeaving(false)}>
       <p className="text-base text-muted">{t("lesson.leaveBody")}</p>
@@ -69,7 +76,7 @@ export default function TalkPage() {
         </button>
         <h1 className="mt-3 text-2xl font-bold">{hit.talk.title[locale]}</h1>
         <p className="mt-4 whitespace-pre-wrap text-base leading-7">{hit.talk.body[locale]}</p>
-        <button type="button" className="btn-primary mt-8" onClick={() => setPhase("check")}>{t("lesson.continue")}</button>
+        <button type="button" className="btn-primary mt-8" onClick={() => checks.length ? setPhase("check") : completeTalk()}>{t("lesson.continue")}</button>
         {leave}
       </main>
     );

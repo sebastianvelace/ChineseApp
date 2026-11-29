@@ -4,11 +4,12 @@ import { ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useState } from "react";
+import { GrammarPoint } from "@/components/GrammarPoint";
 import { Drill } from "@/components/Drill";
 import { LoadingRows } from "@/components/LoadingRows";
 import { SpeechButton } from "@/components/SpeechButton";
 import { Card, Chip } from "@/components/ui";
-import { getGrammarHub, grammarRound } from "@/lib/grammar";
+import { getGrammarHub, getGrammarPoint, grammarRound } from "@/lib/grammar";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { openOffline } from "@/lib/warm-shell";
@@ -20,7 +21,10 @@ export default function GrammarHubPage() {
   const [practicing, setPracticing] = useState(0);
   const hub = getGrammarHub(params.hubId);
   if (!ready) return <LoadingRows />;
-  if (!hub) return <p className="p-6">{t("grammar.missing")}</p>;
+  if (!hub) {
+    const point = getGrammarPoint(params.hubId);
+    return point?.title ? <GrammarPoint point={point} /> : <p className="p-6">{t("grammar.missing")}</p>;
+  }
 
   if (practicing) {
     const questions = grammarRound(hub, String(practicing)).map((exercise, index) => ({

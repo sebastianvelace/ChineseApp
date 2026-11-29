@@ -65,7 +65,7 @@ test("pinyin validation rejects an unlicensed tone and mismatched hanzi", async 
   const errors = linguisticProblems(model).join("\n");
   assert.match(errors, /tokens do not reproduce hanzi/);
   assert.match(errors, /segmentation/);
-  assert.match(errors, /你 expects nǐ in pinyin/);
+  assert.match(errors, /你好 expects nǐhǎo in pinyin/);
 });
 
 test("a reading allows at most two percent unknown word tokens with bilingual glosses", () => {

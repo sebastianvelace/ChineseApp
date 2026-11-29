@@ -23,15 +23,22 @@ function jsonPaths(dir) {
 export function loadContent(dir) {
   const files = Object.fromEntries(jsonPaths(dir).filter((name) => name !== "id-index.json")
     .map((name) => [name, JSON.parse(readFileSync(join(dir, name), "utf8"))]));
-  const tracks = files["tracks.json"].tracks.map(({ levelIds, ...track }) => ({
-    ...track,
-    levels: levelIds.map((id) => {
-      const level = files[`levels/${id}/curriculum.json`];
-      if (!level || level.id !== id || level.trackId !== track.id) throw new Error(`Invalid curriculum ${id} for track ${track.id}`);
-      return level;
-    }),
+  const metadata = files["tracks.json"].tracks;
+  const readLevel = (trackId, id) => {
+    const level = files[`levels/${id}/curriculum.json`];
+    if (!level || level.id !== id || level.trackId !== trackId) throw new Error(`Invalid curriculum ${id} for track ${trackId}`);
+    return level;
+  };
+  const tracks = metadata.map(({ id, title, description, levelIds }) => ({
+    id, title, description,
+    levels: levelIds.map((levelId) => readLevel(id, levelId)),
   }));
+  for (const track of metadata) {
+    if (!track.archivedLevelIds?.length) continue;
+    tracks.push({ id: `${track.id}-archive`, levels: track.archivedLevelIds.map((id) => readLevel(track.id, id)) });
+  }
   const readLevelFiles = (key) => tracks.flatMap(({ levels }) => levels.flatMap(({ id }) => files[`levels/${id}/${key}.json`][key]));
+  const readings = readLevelFiles("readings");
   return {
     files,
     curriculum: { tracks },
@@ -40,9 +47,9 @@ export function loadContent(dir) {
     names: files["lexicon/names.json"].names,
     points: files["grammar/points.json"].points,
     situations: files["situations.json"].situations,
-    sentences: readLevelFiles("sentences"),
+    sentences: [...readLevelFiles("sentences"), ...readings.flatMap((reading) => reading.sentences)],
     dialogues: readLevelFiles("dialogues"),
-    readings: readLevelFiles("readings"),
+    readings,
   };
 }
 

@@ -1,4 +1,5 @@
 import { canonicalContentId } from "./content-ids";
+import { archivedUnits } from "./content";
 import type { ProgressState } from "./progress-rules";
 import { cardKey, type SavedCard } from "./srs";
 
@@ -35,6 +36,16 @@ export function migrateContentIds(state: ProgressState): ProgressState {
     const id = canonicalContentId(legacyId);
     const existing = passed.get(id);
     passed.set(id, existing ? combinePass(existing, row) : row);
+  }
+  for (const unit of archivedUnits()) {
+    const unitPass = passed.get(unit.id) ?? passed.get(`unit-test:${unit.id}`);
+    if (!unitPass) continue;
+    for (const lesson of unit.lessons) {
+      const evidence = passed.get(lesson.id) ?? unitPass;
+      for (const id of [...lesson.targetWordIds, ...lesson.supportTargetIds]) {
+        if (!seen.has(id)) seen.set(id, { id, at: evidence.at, nodeId: lesson.id });
+      }
+    }
   }
   return {
     ...state,

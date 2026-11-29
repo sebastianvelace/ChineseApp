@@ -8,7 +8,9 @@
       "topic": "daily",
       "unitIds": [
         "hsk1-u01",
-        "ev-u01"
+        "ev-u01",
+        "h25-u01",
+        "ev25-u01"
       ],
       "emoji": "👋",
       "title": {
@@ -222,7 +224,9 @@
       "level": "hsk1",
       "topic": "daily",
       "unitIds": [
-        "hsk1-u02"
+        "hsk1-u02",
+        "h25-u02",
+        "ev25-u02"
       ],
       "emoji": "🤝",
       "title": {
@@ -502,7 +506,9 @@
       "level": "hsk1",
       "topic": "daily",
       "unitIds": [
-        "hsk1-u03"
+        "hsk1-u03",
+        "h25-u14",
+        "ev25-u14"
       ],
       "emoji": "🏫",
       "title": {
@@ -760,7 +766,9 @@
       "level": "hsk1",
       "topic": "daily",
       "unitIds": [
-        "hsk1-u11"
+        "hsk1-u11",
+        "h25-u20",
+        "ev25-u20"
       ],
       "emoji": "👨‍👩‍👧",
       "title": {
@@ -1081,7 +1089,9 @@
       "topic": "food",
       "unitIds": [
         "hsk1-u06",
-        "ev-u04"
+        "ev-u04",
+        "h25-u20",
+        "ev25-u20"
       ],
       "emoji": "🍚",
       "title": {
@@ -1333,7 +1343,9 @@
       "level": "hsk1",
       "topic": "daily",
       "unitIds": [
-        "hsk1-u07"
+        "hsk1-u07",
+        "h25-u11",
+        "ev25-u11"
       ],
       "emoji": "📅",
       "title": {
@@ -1584,7 +1596,9 @@
       "level": "hsk1",
       "topic": "travel",
       "unitIds": [
-        "hsk1-u09"
+        "hsk1-u09",
+        "h25-u16",
+        "ev25-u16"
       ],
       "emoji": "🛍️",
       "title": {
@@ -1834,7 +1848,9 @@
       "level": "hsk1",
       "topic": "travel",
       "unitIds": [
-        "hsk1-u11"
+        "hsk1-u11",
+        "h25-u17",
+        "ev25-u17"
       ],
       "emoji": "✈️",
       "title": {
@@ -2103,7 +2119,9 @@
       "level": "hsk1",
       "topic": "daily",
       "unitIds": [
-        "hsk1-u13"
+        "hsk1-u13",
+        "h25-u20",
+        "ev25-u20"
       ],
       "emoji": "🎬",
       "title": {
@@ -2359,7 +2377,9 @@
       "level": "hsk1",
       "topic": "culture",
       "unitIds": [
-        "hsk1-u14"
+        "hsk1-u14",
+        "h25-u20",
+        "ev25-u20"
       ],
       "emoji": "🍵",
       "title": {

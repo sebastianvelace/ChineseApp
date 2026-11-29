@@ -1,4 +1,4 @@
-import { allUnits, getLearnable, getUnit } from "./content";
+import { getLearnable, getUnit, nextCourseUnit } from "./content";
 import type { Lesson, Unit } from "./types";
 
 export type Resume = {
@@ -23,13 +23,18 @@ export function lessonStatus(unit: Unit, lesson: Lesson, passed: Record<string, 
   return previous && passed[previous.id] ? "available" : "locked";
 }
 
+export function canTestLesson(unit: Unit, lesson: Lesson, passed: Record<string, unknown>, seen: ReadonlySet<string>): boolean {
+  return lessonStatus(unit, lesson, passed) === "available" &&
+    [...lesson.targetWordIds, ...lesson.supportTargetIds].every((id) => seen.has(id));
+}
+
 export function nextLessonStep(unit: Unit, lessonId: string, passed: Record<string, unknown>): { href: string; kind: "lesson" | "talk" } | null {
   const lesson = unit.lessons.find((item) => item.id === lessonId);
   if (!lesson) return null;
   const following = unit.lessons.find((item) => item.order === lesson.order + 1);
   if (following) return { href: `/app/lesson/${following.id}`, kind: "lesson" };
   const withThis = { ...passed, [lesson.id]: passed[lesson.id] ?? true };
-  const nextUnit = allUnits().find((item) => item.requiresUnitId === unit.id);
+  const nextUnit = nextCourseUnit(unit.id);
   const first = nextUnit?.lessons[0];
   if (nextUnit && first && lessonStatus(nextUnit, first, withThis) === "available") {
     return { href: `/app/lesson/${first.id}`, kind: "lesson" };

@@ -9,6 +9,7 @@ export function referenceProblems({ files, curriculum, words, characters, points
   const dialogueById = new Map(dialogues.map((dialogue) => [dialogue.id, dialogue]));
   const pointById = new Map(points.map((point) => [point.id, point]));
   const radicalIds = new Set(files["radicals.json"].radicals.map(({ id }) => id));
+  const glyphs = new Map(characters.map((char) => [char.hanzi, char]));
   const audio = new Set(Object.keys(files["audio-manifest.json"]));
   const requireRef = (map, id, where) => {
     if (!map.has(id)) errors.push(`${where} references missing id ${id}`);
@@ -39,6 +40,7 @@ export function referenceProblems({ files, curriculum, words, characters, points
   }
 
   for (const word of words) {
+    if (word.tags.hsk2025VariantOf) requireRef(wordById, word.tags.hsk2025VariantOf, word.id);
     if (word.teachSentenceId) requireRef(sentenceById, word.teachSentenceId, word.id);
   }
   for (const char of characters) {
@@ -50,17 +52,43 @@ export function referenceProblems({ files, curriculum, words, characters, points
       const ids = [...lesson.targetWordIds, ...lesson.supportTargetIds];
       if (new Set(ids).size !== ids.length) errors.push(`${lesson.id} introduces duplicate words`);
       for (const id of ids) requireRef(wordById, id, lesson.id);
+      if (lesson.grammarPointId) requireRef(pointById, lesson.grammarPointId, lesson.id);
       for (const id of lesson.sentenceIds) requireRef(sentenceById, id, lesson.id);
+      if (new Set(lesson.writing ?? []).size !== (lesson.writing ?? []).length) errors.push(`${lesson.id} repeats a writing glyph`);
+      for (const char of lesson.writing ?? []) {
+        if (!glyphs.get(char)?.strokeData) errors.push(`${lesson.id} uses writing glyph ${char} without stroke data`);
+      }
     }
     for (const id of unit.review.sentenceIds) requireRef(sentenceById, id, unit.review.id);
     requireRef(dialogueById, unit.review.dialogueId, unit.review.id);
   }
   for (const dialogue of dialogues) requireRef(unitById, dialogue.unitId, dialogue.id);
-  for (const reading of readings) for (const id of reading.unitIds) requireRef(unitById, id, reading.id);
+  for (const reading of readings) {
+    for (const id of reading.unitIds) requireRef(unitById, id, reading.id);
+    const question = reading.question;
+    if (question && (new Set(question.choices.map(({ hanzi }) => hanzi)).size !== 3 || !question.choices[question.answer])) {
+      errors.push(`${reading.id} has an invalid comprehension check`);
+    }
+  }
   for (const point of points) {
     for (const id of point.examples ?? []) requireRef(sentenceById, id, point.id);
     for (const id of point.contrastWith ?? []) requireRef(pointById, id, point.id);
-    for (const id of Object.values(point.taughtIn ?? {})) requireRef(lessonById, id, point.id);
+    for (const id of Object.values(point.taughtIn ?? {})) {
+      if (lessonById.get(id)?.grammarPointId !== point.id) errors.push(`${point.id} is not assigned in ${id}`);
+    }
+    for (const exercise of point.exercises ?? []) {
+      const sentence = sentenceById.get(exercise.sentenceId);
+      if (!sentence || !point.examples?.includes(exercise.sentenceId)) {
+        errors.push(`${point.id} exercise requires a linked example`);
+      } else if (exercise.type === "cloze") {
+        const token = sentence.tokens.filter(({ kind }) => kind !== "punct")[exercise.blankAt];
+        if (!token || !exercise.options.includes(token.text) || new Set(exercise.options).size !== exercise.options.length) {
+          errors.push(`${point.id} has an invalid cloze exercise for ${sentence.id}`);
+        }
+      } else if (exercise.type !== "order" || sentence.tokens.filter(({ kind }) => kind !== "punct").length < 2) {
+        errors.push(`${point.id} requires at least two tiles for the order exercise`);
+      }
+    }
   }
   return errors;
 }

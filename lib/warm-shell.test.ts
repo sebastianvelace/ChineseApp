@@ -10,8 +10,8 @@ test("static asset urls come from script and stylesheet tags", () => {
 test("the offline catalog includes practice and the first unit", () => {
   const pages = shellPages();
   assert.ok(pages.includes("/app/practice"));
-  assert.ok(pages.includes("/app/unit/hsk1-u01"));
-  assert.ok(pages.includes("/app/unit/ev-u01"));
+  assert.ok(pages.includes("/app/unit/h25-u01"));
+  assert.ok(pages.includes("/app/unit/ev25-u01"));
 });
 
 test("encoded ampersands in asset urls are decoded", () => {

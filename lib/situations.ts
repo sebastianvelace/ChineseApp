@@ -1,6 +1,6 @@
 import situationsJson from "@/content/situations.json";
 import { shuffle } from "./shuffle";
-import { allUnits, getUnit } from "./content";
+import { courseUnits, getUnit } from "./content";
 import type { Localized, Token } from "./types";
 
 export type SituationLine = { zh: string; pinyin: string; es: string; en: string; tokens: Token[] };
@@ -27,8 +27,7 @@ export function situationAvailable(situation: Situation, passed: Readonly<Record
   return situation.unitIds.some((id) => {
     const unit = getUnit(id);
     if (!unit?.lessons.length) return false;
-    for (const earlier of allUnits()) {
-      if (earlier.trackId !== unit.trackId) continue;
+    for (const earlier of courseUnits(id)) {
       if (earlier.lessons.some((lesson) => !passed[lesson.id])) return false;
       if (earlier.id === unit.id) return true;
     }

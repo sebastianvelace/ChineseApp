@@ -17619,10 +17619,9 @@
         "sup-mei"
       ],
       "tags": {
-        "hsk2025Level": 1,
-        "hsk2025Index": 123,
         "hsk20Level": 1,
-        "gf2021Level": 1
+        "gf2021Level": 1,
+        "hsk2025VariantOf": "w-没有-mei2you3"
       },
       "trad": "没",
       "measureWords": [],
@@ -24922,6 +24921,347 @@
       },
       "measureWords": [],
       "teachSentenceId": null,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-选-xuan3",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "选",
+      "trad": "選",
+      "pinyin": "xuǎn",
+      "pinyinNumbered": "xuan3",
+      "pinyinSpoken": "xuǎn",
+      "syllables": [
+        {
+          "hanzi": "选",
+          "numbered": "xuan3",
+          "pinyin": "xuǎn",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "elegir",
+        "en": "to choose"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-走-zou3",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "走",
+      "trad": "走",
+      "pinyin": "zǒu",
+      "pinyinNumbered": "zou3",
+      "pinyinSpoken": "zǒu",
+      "syllables": [
+        {
+          "hanzi": "走",
+          "numbered": "zou3",
+          "pinyin": "zǒu",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "caminar; irse",
+        "en": "to walk; to leave"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-等-deng3",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "等",
+      "trad": "等",
+      "pinyin": "děng",
+      "pinyinNumbered": "deng3",
+      "pinyinSpoken": "děng",
+      "syllables": [
+        {
+          "hanzi": "等",
+          "numbered": "deng3",
+          "pinyin": "děng",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "esperar",
+        "en": "to wait"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-次-ci4",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "次",
+      "trad": "次",
+      "pinyin": "cì",
+      "pinyinNumbered": "ci4",
+      "pinyinSpoken": "cì",
+      "syllables": [
+        {
+          "hanzi": "次",
+          "numbered": "ci4",
+          "pinyin": "cì",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "vez (para contar acciones)",
+        "en": "time (counting actions)"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-角-jiao3",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "角",
+      "trad": "角",
+      "pinyin": "jiǎo",
+      "pinyinNumbered": "jiao3",
+      "pinyinSpoken": "jiǎo",
+      "syllables": [
+        {
+          "hanzi": "角",
+          "numbered": "jiao3",
+          "pinyin": "jiǎo",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "décima de yuan",
+        "en": "tenth of a yuan"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-毛-mao2",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "毛",
+      "trad": "毛",
+      "pinyin": "máo",
+      "pinyinNumbered": "mao2",
+      "pinyinSpoken": "máo",
+      "syllables": [
+        {
+          "hanzi": "毛",
+          "numbered": "mao2",
+          "pinyin": "máo",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "décima de yuan (coloquial)",
+        "en": "tenth of a yuan (colloquial)"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-地-di4",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "地",
+      "trad": "地",
+      "pinyin": "dì",
+      "pinyinNumbered": "di4",
+      "pinyinSpoken": "dì",
+      "syllables": [
+        {
+          "hanzi": "地",
+          "numbered": "di4",
+          "pinyin": "dì",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "suelo; tierra",
+        "en": "ground; earth"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-比-bi3",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "比",
+      "trad": "比",
+      "pinyin": "bǐ",
+      "pinyinNumbered": "bi3",
+      "pinyinSpoken": "bǐ",
+      "syllables": [
+        {
+          "hanzi": "比",
+          "numbered": "bi3",
+          "pinyin": "bǐ",
+          "tone": 3,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "más que; comparar",
+        "en": "than; to compare"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-过-guo4",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "过",
+      "trad": "過",
+      "pinyin": "guò",
+      "pinyinNumbered": "guo4",
+      "pinyinSpoken": "guò",
+      "syllables": [
+        {
+          "hanzi": "过",
+          "numbered": "guo4",
+          "pinyin": "guò",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "pasar; cruzar",
+        "en": "to pass; to cross"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-为-wei4",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "为",
+      "trad": "為",
+      "pinyin": "wèi",
+      "pinyinNumbered": "wei4",
+      "pinyinSpoken": "wèi",
+      "syllables": [
+        {
+          "hanzi": "为",
+          "numbered": "wei4",
+          "pinyin": "wèi",
+          "tone": 4,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "por; para",
+        "en": "for; on behalf of"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
+      "audio": null,
+      "review": "pending"
+    },
+    {
+      "id": "w-长-chang2",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "长",
+      "trad": "長",
+      "pinyin": "cháng",
+      "pinyinNumbered": "chang2",
+      "pinyinSpoken": "cháng",
+      "syllables": [
+        {
+          "hanzi": "长",
+          "numbered": "chang2",
+          "pinyin": "cháng",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "largo",
+        "en": "long"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
       "audio": null,
       "review": "pending"
     }

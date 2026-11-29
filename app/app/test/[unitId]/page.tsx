@@ -4,12 +4,13 @@ import { useParams, useRouter } from "next/navigation";
 import { useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
 import { Player } from "@/components/Player";
-import { assembleUnitTest, unitTargets } from "@/lib/assemble";
+import { assembleLesson, assembleUnitTest, lessonTargets, unitTargets } from "@/lib/assemble";
 import { completionXp } from "@/lib/xp";
-import { allUnits, getLearnable, getUnit } from "@/lib/content";
+import { findLesson, getLearnable, getUnit, nextCourseUnit } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
-import { unitState } from "@/lib/unlock";
+import { canTestLesson, nextLessonStep, unitState } from "@/lib/unlock";
+import { isGraded } from "@/lib/types";
 import { assignIfOffline } from "@/lib/warm-shell";
 
 /** Test out of a unit: pass 80% and the whole unit counts as done. */
@@ -17,7 +18,7 @@ export default function UnitTestPage() {
   const params = useParams<{ unitId: string }>();
   const router = useRouter();
   const t = useT();
-  const { ready, passed, passUnits, locale, state, today } = useProgress();
+  const { ready, passed, passNode, passUnits, seen, locale, state, today } = useProgress();
   const unit = getUnit(params.unitId);
   // Decide once, so passing the test does not flip this screen to "already done".
   const [doneAtStart] = useState(() => (unit ? unitState(unit, passed) === "done" : false));
@@ -25,7 +26,24 @@ export default function UnitTestPage() {
     if (!assignIfOffline(href)) router.push(href);
   }
   if (!ready) return <LoadingRows />;
-  if (!unit) return <p className="p-6 text-base">{t("missing.unit")}</p>;
+  if (!unit) {
+    const hit = findLesson(params.unitId);
+    if (!hit) return <p className="p-6">{t("missing.unit")}</p>;
+    if (!canTestLesson(hit.unit, hit.lesson, passed, seen) && !passed[hit.lesson.id]) {
+      return <main className="p-6">
+        <p>{t("test.skipRequiresWords")}</p>
+        <button type="button" className="btn-primary mt-4" onClick={() => go(`/app/unit/${hit.unit.id}`)}>{t("lesson.unit")}</button>
+      </main>;
+    }
+    const next = nextLessonStep(hit.unit, hit.lesson.id, passed);
+    return <Player key={hit.lesson.id} variant="test"
+      title={t("test.skipLesson")} items={assembleLesson(hit.lesson.id, [...seen]).filter(isGraded)}
+      xpFor={(result) => completionXp(state.xpEvents, "lesson", hit.lesson.id, today, result)}
+      onPass={(result) => passNode(hit.lesson.id, "lesson", { ...result, itemIds: lessonTargets(hit.lesson) })}
+      onExit={() => go(`/app/unit/${hit.unit.id}`)}
+      onNext={next ? () => go(next.href) : undefined} nextLabel={t("lesson.next")}
+      accent="var(--color-secondary)" />;
+  }
   if (doneAtStart) {
     return (
       <main className="px-6 py-16">
@@ -36,7 +54,7 @@ export default function UnitTestPage() {
       </main>
     );
   }
-  const next = allUnits().find((row) => row.requiresUnitId === unit.id);
+  const next = nextCourseUnit(unit.id);
   return (
     <Player
       key={unit.id}

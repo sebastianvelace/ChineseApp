@@ -6,7 +6,7 @@ import { nextLessonStep, resumeTarget } from "./unlock";
 const units = trackById("hsk")?.levels[0]?.units ?? [];
 
 test("a new learner continues at the first lesson", () => {
-  assert.equal(resumeTarget(units, {})?.href, "/app/lesson/hsk1-u01-l1");
+  assert.equal(resumeTarget(units, {})?.href, "/app/lesson/h25-u01-l1");
 });
 
 test("finished lessons continue into the next unit before the culture note", () => {
@@ -14,7 +14,7 @@ test("finished lessons continue into the next unit before the culture note", () 
   for (const lesson of units[0]?.lessons ?? []) passed[lesson.id] = { at: "t" };
   const next = resumeTarget(units, passed);
   assert.equal(next?.kind, "lesson");
-  assert.equal(next?.href, "/app/lesson/hsk1-u02-l1");
+  assert.equal(next?.href, "/app/lesson/h25-u02-l1");
 });
 
 test("the last lesson of a unit continues into the next unit's first lesson", () => {
@@ -33,5 +33,5 @@ test("lesson 1 continues to lesson 2", () => {
 test("the culture note is next only after the track lessons are done", () => {
   const passed: Record<string, unknown> = {};
   for (const unit of units) for (const lesson of unit.lessons) passed[lesson.id] = { at: "t" };
-  assert.equal(resumeTarget(units, passed)?.href, "/app/talk/hsk1-u01-tt");
+  assert.equal(resumeTarget(units, passed)?.href, "/app/talk/h25-u01-tt");
 });

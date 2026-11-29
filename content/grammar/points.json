@@ -4,421 +4,5054 @@
       "id": "g25-1-1.1-1",
       "level": 1,
       "section": "1.1",
-      "officialText": "小—、第—"
+      "officialText": "小—、第—",
+      "title": {
+        "en": "Prefixes 小 and 第",
+        "es": "Prefijos 小 y 第"
+      },
+      "explanation": {
+        "en": "小 can mark a young person or a small institution. 第 turns a cardinal into an ordinal.",
+        "es": "小 puede indicar una persona joven o una institución pequeña. 第 convierte un número cardinal en ordinal."
+      },
+      "commonErrors": [
+        {
+          "en": "Place 第 before the number. 小 goes before the noun.",
+          "es": "Pon 第 antes del número y 小 antes del sustantivo."
+        }
+      ],
+      "patterns": [
+        "小 + noun · 第 + number"
+      ],
+      "examples": [
+        "g25-1-1.1-1-example-1",
+        "g25-1-1.1-1-example-2",
+        "g25-1-1.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u13-l4",
+        "everyday": "ev25-u14-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-1.1-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "小学生",
+            "第",
+            "小"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-1.1-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "第",
+            "小",
+            "大"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-1.1-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "小学",
+            "第",
+            "小"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-1.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-1.2-1",
       "level": 1,
       "section": "1.2",
-      "officialText": "—们、—边"
+      "officialText": "—们、—边",
+      "title": {
+        "en": "Suffixes 们 and 边",
+        "es": "Sufijos 们 y 边"
+      },
+      "explanation": {
+        "en": "们 marks plural people or pronouns. 边 after a direction or demonstrative identifies a side or nearby area.",
+        "es": "们 marca el plural de personas o pronombres. 边 después de una dirección o un demostrativo indica un lado o una zona cercana."
+      },
+      "commonErrors": [
+        {
+          "en": "Do not add 们 after an explicit number and classifier.",
+          "es": "Evita 们 después de un número y un clasificador explícitos."
+        }
+      ],
+      "patterns": [
+        "pronoun + 们 · direction + 边"
+      ],
+      "examples": [
+        "g25-1-1.2-1-example-1",
+        "g25-1-1.2-1-example-2",
+        "g25-1-1.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u13-l2",
+        "everyday": "ev25-u14-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-1.2-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "们",
+            "前",
+            "后"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-1.2-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "那边",
+            "们",
+            "前"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-1.2-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "我们",
+            "们",
+            "前"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-1.2-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.1.1-1",
       "level": 1,
       "section": "2.1.1",
-      "officialText": "上、下、里、外、前、后"
+      "officialText": "上、下、里、外、前、后",
+      "title": {
+        "en": "Words for relative position",
+        "es": "Palabras de posición"
+      },
+      "explanation": {
+        "en": "The reference object normally comes first, followed by the position word. Standalone 前 or 后 can also express an order in time.",
+        "es": "El objeto de referencia suele ir primero, seguido de la posición. 前 o 后 también pueden indicar un orden temporal."
+      },
+      "commonErrors": [
+        {
+          "en": "桌子上 means on the table. Reverse order changes the construction.",
+          "es": "桌子上 significa «sobre la mesa». Invertir el orden cambia la construcción."
+        }
+      ],
+      "patterns": [
+        "noun + 上 / 下 / 里 / 外 / 前 / 后"
+      ],
+      "examples": [
+        "g25-1-2.1.1-1-example-1",
+        "g25-1-2.1.1-1-example-2",
+        "g25-1-2.1.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u19-l1",
+        "everyday": "ev25-u19-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.1.1-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "上",
+            "下",
+            "里"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.1.1-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "里",
+            "上",
+            "下"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.1.1-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "外边",
+            "上",
+            "下"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.1.1-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.2.1-1",
       "level": 1,
       "section": "2.2.1",
-      "officialText": "会、能"
+      "officialText": "会、能",
+      "title": {
+        "en": "Ability and possibility",
+        "es": "Habilidad y posibilidad"
+      },
+      "explanation": {
+        "en": "会 expresses a learned skill. 能 expresses whether a person can act under the circumstances.",
+        "es": "会 expresa una habilidad aprendida. 能 indica si las circunstancias permiten realizar una acción."
+      },
+      "commonErrors": [
+        {
+          "en": "Use 能 for an immediate obstacle such as having no time. 会 alone suggests ability or likelihood.",
+          "es": "Usa 能 si hay un obstáculo inmediato, como falta de tiempo. 会 por sí solo sugiere habilidad o probabilidad."
+        }
+      ],
+      "patterns": [
+        "会 / 能 + verb"
+      ],
+      "examples": [
+        "g25-1-2.2.1-1-example-1",
+        "g25-1-2.2.1-1-example-2",
+        "g25-1-2.2.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u20-l2",
+        "everyday": "ev25-u20-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.2.1-2",
+        "g25-1-2.2.1-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "会",
+            "能",
+            "要"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.1-1-example-2",
+          "blankAt": 5,
+          "options": [
+            "能",
+            "会",
+            "要"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "会",
+            "能",
+            "要"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.2.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-2.2.1-2",
       "level": 1,
       "section": "2.2.1",
-      "officialText": "想、要"
+      "officialText": "想、要",
+      "title": {
+        "en": "Wanting and intending",
+        "es": "Deseo e intención"
+      },
+      "explanation": {
+        "en": "想 often expresses a wish. 要 can express an intention or a direct request, and can take a noun.",
+        "es": "想 suele expresar un deseo. 要 puede indicar una intención o un pedido directo y puede llevar un sustantivo."
+      },
+      "commonErrors": [
+        {
+          "en": "不想 means not wanting to do something. 不要 followed by a verb can tell someone to stop or not do it.",
+          "es": "不想 significa «no querer». 不要 seguido de un verbo puede indicar que la otra persona debe evitar la acción."
+        }
+      ],
+      "patterns": [
+        "想 / 要 + verb"
+      ],
+      "examples": [
+        "g25-1-2.2.1-2-example-1",
+        "g25-1-2.2.1-2-example-2",
+        "g25-1-2.2.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u08-l2",
+        "everyday": "ev25-u08-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.2.1-1",
+        "g25-1-2.2.1-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.1-2-example-1",
+          "blankAt": 1,
+          "options": [
+            "想",
+            "要",
+            "喝"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.1-2-example-2",
+          "blankAt": 1,
+          "options": [
+            "要",
+            "想",
+            "喝"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.1-2-example-3",
+          "blankAt": 2,
+          "options": [
+            "想",
+            "要",
+            "喝"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.2.1-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-2.2.1-3",
       "level": 1,
       "section": "2.2.1",
-      "officialText": "可以"
+      "officialText": "可以",
+      "title": {
+        "en": "Permission with 可以",
+        "es": "Permiso con 可以"
+      },
+      "explanation": {
+        "en": "可以 asks about or grants permission. It can also say an arrangement works.",
+        "es": "可以 sirve para preguntar si algo está permitido o para dar permiso. También indica que un plan funciona."
+      },
+      "commonErrors": [
+        {
+          "en": "For asking if you may do something, 可以 is more precise than a learned-skill use of 会.",
+          "es": "Para pedir permiso, 可以 es más preciso que 会 en su sentido de habilidad aprendida."
+        }
+      ],
+      "patterns": [
+        "可以 + verb"
+      ],
+      "examples": [
+        "g25-1-2.2.1-3-example-1",
+        "g25-1-2.2.1-3-example-2",
+        "g25-1-2.2.1-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u09-l2",
+        "everyday": "ev25-u09-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.2.1-1",
+        "g25-1-2.2.1-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.1-3-example-1",
+          "blankAt": 1,
+          "options": [
+            "可以",
+            "想",
+            "要"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.1-3-example-2",
+          "blankAt": 1,
+          "options": [
+            "可以",
+            "想",
+            "要"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.1-3-example-3",
+          "blankAt": 2,
+          "options": [
+            "可以",
+            "想",
+            "要"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.2.1-3-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.2.2-1",
       "level": 1,
       "section": "2.2.2",
-      "officialText": "看病、睡觉、说话、上课、下课、上班、下班、生病"
+      "officialText": "看病、睡觉、说话、上课、下课、上班、下班、生病",
+      "title": {
+        "en": "Separable verbs",
+        "es": "Verbos separables"
+      },
+      "explanation": {
+        "en": "Many verb–object words act like a single expression and can split. A modifier can go inside when it describes the object.",
+        "es": "Muchas palabras formadas por verbo y objeto funcionan como una unidad y pueden separarse. Un modificador puede ir dentro cuando describe el objeto."
+      },
+      "commonErrors": [
+        {
+          "en": "Put 汉语 before 课 in 上汉语课, between the two parts.",
+          "es": "En 上汉语课, coloca 汉语 delante de 课 y entre las dos partes."
+        }
+      ],
+      "patterns": [
+        "说 + 话 · 上 + 课 · 生 + 病"
+      ],
+      "examples": [
+        "g25-1-2.2.2-1-example-1",
+        "g25-1-2.2.2-1-example-2",
+        "g25-1-2.2.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u18-l1",
+        "everyday": "ev25-u18-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.2-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "汉语",
+            "课",
+            "爸爸"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.2-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "课",
+            "汉语",
+            "八"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.2.2-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "生病",
+            "课",
+            "汉语"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.2.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-2.3.1-1",
       "level": 1,
       "section": "2.3.1",
-      "officialText": "多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么、怎么样"
+      "officialText": "多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么、怎么样",
+      "title": {
+        "en": "Question words inside a clause",
+        "es": "Interrogativos dentro de la oración"
+      },
+      "explanation": {
+        "en": "A question word stays where its answer would appear. 什么 asks what, 谁 asks who, and 几 and 多少 ask how many.",
+        "es": "La palabra interrogativa se queda donde aparecería la respuesta. 什么 pregunta qué, 谁 pregunta quién y 几 y 多少 preguntan cuántos."
+      },
+      "commonErrors": [
+        {
+          "en": "Do not move the question word to the beginning just because Spanish often does.",
+          "es": "Evita mover el interrogativo al principio solo porque el español suele hacerlo."
+        }
+      ],
+      "patterns": [
+        "你叫 + 什么 + 名字？"
+      ],
+      "examples": [
+        "g25-1-2.3.1-1-example-1",
+        "g25-1-2.3.1-1-example-2",
+        "g25-1-2.3.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u02-l4",
+        "everyday": "ev25-u02-l4"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-5.2.2-1",
+        "g25-1-5.2.2-2",
+        "g25-1-5.2.2-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.3.1-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "什么",
+            "呢",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.3.1-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "什么",
+            "呢",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.3.1-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "什么",
+            "呢",
+            "吗"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.3.1-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.3.2-1",
       "level": 1,
       "section": "2.3.2",
-      "officialText": "我、你、您、他、她、我们、你们、他们、她们、它、它们、大家"
+      "officialText": "我、你、您、他、她、我们、你们、他们、她们、它、它们、大家",
+      "title": {
+        "en": "Personal pronouns",
+        "es": "Pronombres personales"
+      },
+      "explanation": {
+        "en": "Use 您 for respectful address and 们 for many plural forms. 他, 她 and 它 share the sound tā but have different meanings in writing.",
+        "es": "Usa 您 para el trato respetuoso y 们 en muchas formas plurales. 他, 她 y 它 suenan tā, pero se distinguen por escrito."
+      },
+      "commonErrors": [
+        {
+          "en": "Choose the pronoun by whom you address or describe. A polite direct address uses 您.",
+          "es": "Elige el pronombre según a quién te diriges o describes. Para dirigirte a alguien con respeto, usa 您."
+        }
+      ],
+      "patterns": [
+        "我 · 你 / 您 · 他 / 她 / 它 · …们"
+      ],
+      "examples": [
+        "g25-1-2.3.2-1-example-1",
+        "g25-1-2.3.2-1-example-2",
+        "g25-1-2.3.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u01-l2",
+        "everyday": "ev25-u01-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.3.2-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "我",
+            "你",
+            "您"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.3.2-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "你",
+            "我",
+            "您"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.3.2-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "您",
+            "我",
+            "你"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.3.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-2.3.3-1",
       "level": 1,
       "section": "2.3.3",
-      "officialText": "这、那、这儿、那儿、这里、那里、这些、那些、有的、这个、那个、有些"
+      "officialText": "这、那、这儿、那儿、这里、那里、这些、那些、有的、这个、那个、有些",
+      "title": {
+        "en": "Demonstratives and groups",
+        "es": "Demostrativos y grupos"
+      },
+      "explanation": {
+        "en": "Use 这 for something close and 那 for something farther away. These can combine with a classifier or become place and group words.",
+        "es": "Usa 这 para lo cercano y 那 para lo más lejano. Pueden combinarse con un clasificador o formar palabras de lugar y de grupo."
+      },
+      "commonErrors": [
+        {
+          "en": "Keep the classifier in 这个 or 那个 when it stands for a singular item.",
+          "es": "Conserva el clasificador en 这个 o 那个 cuando se refiera a un solo objeto."
+        }
+      ],
+      "patterns": [
+        "这 / 那 + classifier · 这些 / 那些 · 有的 / 有些"
+      ],
+      "examples": [
+        "g25-1-2.3.3-1-example-1",
+        "g25-1-2.3.3-1-example-2",
+        "g25-1-2.3.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u15-l4",
+        "everyday": "ev25-u16-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.3.3-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "这里",
+            "这",
+            "那"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.3.3-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "那边",
+            "这",
+            "那"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.3.3-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "这些",
+            "这",
+            "那"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.3.3-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.4-1",
       "level": 1,
       "section": "2.4",
-      "officialText": "一、二/两、三、四、五、六、七、八、九、零、十、百、半、千"
+      "officialText": "一、二/两、三、四、五、六、七、八、九、零、十、百、半、千",
+      "title": {
+        "en": "Numbers and two forms of two",
+        "es": "Números y las dos formas de «dos»"
+      },
+      "explanation": {
+        "en": "二 normally goes in number strings and ordinals. 两 usually goes before a classifier. Put 零 between occupied place values when a value in between is skipped.",
+        "es": "二 suele ir en secuencias numéricas y ordinales. 两 va normalmente antes de un clasificador. Pon 零 cuando se salte una posición entre dos cifras."
+      },
+      "commonErrors": [
+        {
+          "en": "Say 两个 rather than treating 二 and 两 as freely interchangeable.",
+          "es": "Para «dos unidades», usa 两个. 二 y 两 no siempre son intercambiables."
+        }
+      ],
+      "patterns": [
+        "二十 · 两个 · 一百零五"
+      ],
+      "examples": [
+        "g25-1-2.4-1-example-1",
+        "g25-1-2.4-1-example-2",
+        "g25-1-2.4-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u05-l1",
+        "everyday": "ev25-u05-l1"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-3.1.2-1",
+        "g25-1-7.1-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.4-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "两",
+            "二",
+            "三"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.4-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "二",
+            "两",
+            "三"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.4-1-example-3",
+          "blankAt": 4,
+          "options": [
+            "零",
+            "两",
+            "二"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.4-1-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-2.5.1-1",
       "level": 1,
       "section": "2.5.1",
-      "officialText": "（1）专用名量词：本、个、家、口、块、件、只、元"
+      "officialText": "（1）专用名量词：本、个、家、口、块、件、只、元",
+      "title": {
+        "en": "Classifiers with nouns",
+        "es": "Clasificadores de sustantivos"
+      },
+      "explanation": {
+        "en": "Mandarin regularly places a classifier between the number and noun. The noun and context determine the classifier: 人 often takes 个, books take 本, garments take 件 and many animals take 只.",
+        "es": "El mandarín suele colocar un clasificador entre el número y el sustantivo. La elección depende del nombre y del contexto: 个 con personas, 本 con libros, 件 con prendas y 只 con muchos animales."
+      },
+      "commonErrors": [
+        {
+          "en": "Do not count a household as 三人 when practicing the family expression 三口人.",
+          "es": "Al practicar el número de integrantes del hogar, usa 三口人."
+        }
+      ],
+      "patterns": [
+        "number + 个 / 本 / 件 / 只 / 口 + noun"
+      ],
+      "examples": [
+        "g25-1-2.5.1-1-example-1",
+        "g25-1-2.5.1-1-example-2",
+        "g25-1-2.5.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u14-l3",
+        "everyday": "ev25-u13-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.5.1-2",
+        "g25-1-2.5.2-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.5.1-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "口",
+            "个",
+            "件"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.5.1-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "件",
+            "个",
+            "口"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.5.1-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "个",
+            "口",
+            "件"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.5.1-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.5.1-2",
       "level": 1,
       "section": "2.5.1",
-      "officialText": "（2）借用名量词：杯"
+      "officialText": "（2）借用名量词：杯",
+      "title": {
+        "en": "A cup of something",
+        "es": "Una taza de algo"
+      },
+      "explanation": {
+        "en": "The container word 杯 measures the amount of a drink. 杯子 names the object itself.",
+        "es": "La palabra 杯 mide la cantidad de bebida. 杯子 nombra la taza o el vaso como objeto."
+      },
+      "commonErrors": [
+        {
+          "en": "To order tea by the cup, say 一杯茶. Use 杯子 when the desired item is the container.",
+          "es": "Para pedir una taza de té, di 一杯茶. Usa 杯子 si lo que buscas es el recipiente."
+        }
+      ],
+      "patterns": [
+        "number + 杯 + drink"
+      ],
+      "examples": [
+        "g25-1-2.5.1-2-example-1",
+        "g25-1-2.5.1-2-example-2",
+        "g25-1-2.5.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u08-l3",
+        "everyday": "ev25-u08-l3"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.5.1-1",
+        "g25-1-2.5.2-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.5.1-2-example-1",
+          "blankAt": 3,
+          "options": [
+            "杯",
+            "个",
+            "口"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.5.1-2-example-2",
+          "blankAt": 3,
+          "options": [
+            "杯",
+            "个",
+            "口"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.5.1-2-example-3",
+          "blankAt": 4,
+          "options": [
+            "杯",
+            "个",
+            "口"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.5.1-2-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-2.5.2-1",
       "level": 1,
       "section": "2.5.2",
-      "officialText": "日、号、岁、点、分、年、天"
+      "officialText": "日、号、岁、点、分、年、天",
+      "title": {
+        "en": "Units for time",
+        "es": "Unidades de tiempo"
+      },
+      "explanation": {
+        "en": "The unit follows the number. Use 岁 for age, 点 for clock hours, 分 for minutes on a clock, 日 or 号 for calendar dates and 天 for days of duration.",
+        "es": "La unidad va después del número. Usa 岁 para la edad, 点 para la hora del reloj, 分 para los minutos del reloj, 日 o 号 para fechas y 天 para la duración en días."
+      },
+      "commonErrors": [
+        {
+          "en": "For a clock hour use 点. 小时 measures elapsed hours.",
+          "es": "Para una hora del reloj usa 点. 小时 sirve para medir una duración en horas."
+        }
+      ],
+      "patterns": [
+        "number + 日 / 号 / 岁 / 点 / 分 / 年 / 天"
+      ],
+      "examples": [
+        "g25-1-2.5.2-1-example-1",
+        "g25-1-2.5.2-1-example-2",
+        "g25-1-2.5.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u10-l3",
+        "everyday": "ev25-u10-l3"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.5.1-1",
+        "g25-1-2.5.1-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.5.2-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "岁",
+            "点",
+            "日"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.5.2-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "点",
+            "岁",
+            "日"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.5.2-1-example-3",
+          "blankAt": 4,
+          "options": [
+            "日",
+            "岁",
+            "点"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.5.2-1-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-2.6.1-1",
       "level": 1,
       "section": "2.6.1",
-      "officialText": "非常、很、太、真、有（一）点儿"
+      "officialText": "非常、很、太、真、有（一）点儿",
+      "title": {
+        "en": "Degrees of description",
+        "es": "Grados de una descripción"
+      },
+      "explanation": {
+        "en": "很 often links an adjective predicate to the subject. 非常 intensifies, 太 can mark excess, 真 expresses a reaction, and 有点儿 often suggests a slight drawback.",
+        "es": "很 suele ligar el adjetivo al sujeto. 非常 intensifica, 太 puede indicar exceso, 真 expresa una reacción y 有点儿 suele señalar un leve inconveniente."
+      },
+      "commonErrors": [
+        {
+          "en": "有点儿忙 means a bit busy. A modifier after an adjective has a different role, as in 贵一点儿.",
+          "es": "有点儿忙 significa «un poco ocupado». Un modificador después del adjetivo cumple otra función, como en 贵一点儿."
+        }
+      ],
+      "patterns": [
+        "很 / 非常 / 太 / 真 / 有点儿 + adjective"
+      ],
+      "examples": [
+        "g25-1-2.6.1-1-example-1",
+        "g25-1-2.6.1-1-example-2",
+        "g25-1-2.6.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u06-l3",
+        "everyday": "ev25-u06-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "太",
+            "有点儿"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "有点儿",
+            "很",
+            "太"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.1-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "很",
+            "太",
+            "有点儿"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.6.1-1-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-2.6.2-1",
       "level": 1,
       "section": "2.6.2",
-      "officialText": "都1"
+      "officialText": "都1",
+      "title": {
+        "en": "All of them with 都",
+        "es": "Todos con 都"
+      },
+      "explanation": {
+        "en": "都 covers the members of a group already named. Put it before the verb or adjectival predicate.",
+        "es": "都 abarca a los miembros de un grupo ya nombrado. Colócalo antes del verbo o del predicado adjetival."
+      },
+      "commonErrors": [
+        {
+          "en": "我们都不去 means that everybody stays away. Negation before 都 has a different scope.",
+          "es": "我们都不去 indica que ninguno va. La negación antes de 都 tiene otro alcance."
+        }
+      ],
+      "patterns": [
+        "plural subject + 都 + predicate"
+      ],
+      "examples": [
+        "g25-1-2.6.2-1-example-1",
+        "g25-1-2.6.2-1-example-2",
+        "g25-1-2.6.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u06-l1",
+        "everyday": "ev25-u06-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.2-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "都",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.2-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "都",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.2-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "都",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.6.2-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.6.3-1",
       "level": 1,
       "section": "2.6.3",
-      "officialText": "在、正在"
+      "officialText": "在、正在",
+      "title": {
+        "en": "An activity underway",
+        "es": "Una actividad en curso"
+      },
+      "explanation": {
+        "en": "在 and 正在 before an action can mark its progress. 正在 emphasizes that it is happening at the reference time.",
+        "es": "在 y 正在 antes de una acción pueden marcar que está en curso. 正在 recalca que ocurre en el momento indicado."
+      },
+      "commonErrors": [
+        {
+          "en": "在 before a place is locative. 在 before an action can indicate progress.",
+          "es": "在 antes de un lugar indica ubicación. Antes de una acción puede indicar que está en curso."
+        }
+      ],
+      "patterns": [
+        "subject + 在 / 正在 + verb"
+      ],
+      "examples": [
+        "g25-1-2.6.3-1-example-1",
+        "g25-1-2.6.3-1-example-2",
+        "g25-1-2.6.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u19-l3",
+        "everyday": "ev25-u19-l3"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.7.1-1",
+        "g25-1-6.1.3-1",
+        "g25-1-6.1.3-2",
+        "g25-1-6.1.3-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.3-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "正在",
+            "在",
+            "去"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.3-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "在",
+            "正在",
+            "去"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.3-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "正在",
+            "在",
+            "去"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.6.3-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.6.4-1",
       "level": 1,
       "section": "2.6.4",
-      "officialText": "再1"
+      "officialText": "再1",
+      "title": {
+        "en": "Doing it again with 再",
+        "es": "Hacerlo otra vez con 再"
+      },
+      "explanation": {
+        "en": "再 comes before a future repeated action or the next step in a sequence.",
+        "es": "再 va antes de una acción futura que se repite o del paso siguiente en una secuencia."
+      },
+      "commonErrors": [
+        {
+          "en": "Put 再 before the action. The verb does not take it as an object.",
+          "es": "Coloca 再 antes de la acción. El verbo no lo lleva como objeto."
+        }
+      ],
+      "patterns": [
+        "再 + verb"
+      ],
+      "examples": [
+        "g25-1-2.6.4-1-example-1",
+        "g25-1-2.6.4-1-example-2",
+        "g25-1-2.6.4-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u16-l3",
+        "everyday": "ev25-u16-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.4-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "再",
+            "也",
+            "想"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.4-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "再",
+            "也",
+            "想"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.4-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "再",
+            "也",
+            "想"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.6.4-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.6.5-1",
       "level": 1,
       "section": "2.6.5",
-      "officialText": "还1、也"
+      "officialText": "还1、也",
+      "title": {
+        "en": "Adding with 也 and 还",
+        "es": "Añadir con 也 y 还"
+      },
+      "explanation": {
+        "en": "也 adds a person or action that shares what was stated. 还 can add a further fact or show something is still true.",
+        "es": "也 añade una persona o acción que comparte lo anterior. 还 puede sumar otro hecho o señalar que algo sigue siendo cierto."
+      },
+      "commonErrors": [
+        {
+          "en": "The adverb usually comes before the predicate. Do not tack it onto the end like Spanish «también».",
+          "es": "El adverbio suele ir antes del predicado. Evita colocarlo al final como a veces se hace con «también»."
+        }
+      ],
+      "patterns": [
+        "subject + 也 / 还 + predicate"
+      ],
+      "examples": [
+        "g25-1-2.6.5-1-example-1",
+        "g25-1-2.6.5-1-example-2",
+        "g25-1-2.6.5-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u07-l2",
+        "everyday": "ev25-u07-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-5.4.2-1",
+        "g25-1-5.4.2-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.5-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "也",
+            "还",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.5-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "还",
+            "也",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.5-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "也",
+            "还",
+            "吗"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.6.5-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.6.6-1",
       "level": 1,
       "section": "2.6.6",
-      "officialText": "不、没（有）、不要"
+      "officialText": "不、没（有）、不要",
+      "title": {
+        "en": "Negating actions and existence",
+        "es": "Negar acciones y existencia"
+      },
+      "explanation": {
+        "en": "不 negates a habit, judgment or intention. 没 negates a completed event or possession. 不要 can tell the listener not to do an action.",
+        "es": "不 niega un hábito, un juicio o una intención. 没 niega una acción realizada o la posesión. 不要 puede indicar al oyente que evite una acción."
+      },
+      "commonErrors": [
+        {
+          "en": "有 takes 没 rather than 不 for negation.",
+          "es": "Para negar 有 usa 没."
+        }
+      ],
+      "patterns": [
+        "不 + verb · 没 / 没有 · 不要 + verb"
+      ],
+      "examples": [
+        "g25-1-2.6.6-1-example-1",
+        "g25-1-2.6.6-1-example-2",
+        "g25-1-2.6.6-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u09-l1",
+        "everyday": "ev25-u09-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.6-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "不",
+            "没",
+            "没有"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.6-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "没有",
+            "不",
+            "没"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.6.6-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "没",
+            "不",
+            "没有"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.6.6-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.7.1-1",
       "level": 1,
       "section": "2.7.1",
-      "officialText": "在"
+      "officialText": "在",
+      "title": {
+        "en": "Locations with 在",
+        "es": "Ubicación con 在"
+      },
+      "explanation": {
+        "en": "在 introduces the location of an action. The location phrase normally goes before the action verb.",
+        "es": "在 introduce el lugar de la acción. La expresión de lugar suele ir antes del verbo de acción."
+      },
+      "commonErrors": [
+        {
+          "en": "Use 在学校学汉语 for studying at school. Putting the location after 学汉语 changes the pattern.",
+          "es": "Para decir que estudias en la escuela, usa 在学校学汉语. Colocar el lugar después de 学汉语 cambia el patrón."
+        }
+      ],
+      "patterns": [
+        "subject + 在 + place + action"
+      ],
+      "examples": [
+        "g25-1-2.7.1-1-example-1",
+        "g25-1-2.7.1-1-example-2",
+        "g25-1-2.7.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u13-l3",
+        "everyday": "ev25-u14-l3"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.6.3-1",
+        "g25-1-6.1.3-1",
+        "g25-1-6.1.3-2",
+        "g25-1-6.1.3-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.7.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "在",
+            "去",
+            "和"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.7.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "在",
+            "去",
+            "和"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.7.1-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "那边",
+            "在",
+            "去"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.7.1-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.7.2-1",
       "level": 1,
       "section": "2.7.2",
-      "officialText": "和1、对"
+      "officialText": "和1、对",
+      "title": {
+        "en": "Company and attitude",
+        "es": "Compañía y actitud"
+      },
+      "explanation": {
+        "en": "和 before a person can identify company for an action. 对 identifies the person or thing toward whom an attitude is directed.",
+        "es": "和 antes de una persona puede indicar compañía. 对 señala hacia quién o qué se dirige una actitud."
+      },
+      "commonErrors": [
+        {
+          "en": "Put 和 or 对 before the person they introduce. 和 does not join two complete independent statements.",
+          "es": "Pon 和 o 对 antes de la persona que introducen. 和 no enlaza dos oraciones independientes completas."
+        }
+      ],
+      "patterns": [
+        "和 + person + verb · 对 + person + predicate"
+      ],
+      "examples": [
+        "g25-1-2.7.2-1-example-1",
+        "g25-1-2.7.2-1-example-2",
+        "g25-1-2.7.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u05-l4",
+        "everyday": "ev25-u05-l4"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.8.1-1",
+        "g25-1-3.1.1-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.7.2-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "和",
+            "对",
+            "是"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.7.2-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "对",
+            "和",
+            "是"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.7.2-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "和",
+            "对",
+            "是"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.7.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-2.8.1-1",
       "level": 1,
       "section": "2.8.1",
-      "officialText": "和2"
+      "officialText": "和2",
+      "title": {
+        "en": "Joining words with 和",
+        "es": "Unir palabras con 和"
+      },
+      "explanation": {
+        "en": "和 coordinates equivalent words or phrases, often nouns. Joined phrases can fill a single role in the sentence.",
+        "es": "和 coordina palabras o expresiones de la misma función, a menudo sustantivos. El grupo unido puede cumplir una sola función en la oración."
+      },
+      "commonErrors": [
+        {
+          "en": "Do not use 和 as a default connector between two independent clauses.",
+          "es": "Evita usar 和 como conector general entre dos oraciones independientes."
+        }
+      ],
+      "patterns": [
+        "noun + 和 + noun"
+      ],
+      "examples": [
+        "g25-1-2.8.1-1-example-1",
+        "g25-1-2.8.1-1-example-2",
+        "g25-1-2.8.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u12-l3",
+        "everyday": "ev25-u12-l3"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.7.2-1",
+        "g25-1-3.1.1-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.8.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "和",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.8.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "和",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.8.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "和",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.8.1-1-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-2.9.1-1",
       "level": 1,
       "section": "2.9.1",
-      "officialText": "的1"
+      "officialText": "的1",
+      "title": {
+        "en": "Possession and attributes with 的",
+        "es": "Posesión y atributos con 的"
+      },
+      "explanation": {
+        "en": "的 links a possessor or descriptive phrase to the noun that follows. 我的老师 means my teacher.",
+        "es": "的 une un poseedor o una descripción con el sustantivo que le sigue. 我的老师 significa «mi profesor»."
+      },
+      "commonErrors": [
+        {
+          "en": "The owner comes before 的. Keep the thing owned after it.",
+          "es": "El poseedor va antes de 的. Lo poseído va después."
+        }
+      ],
+      "patterns": [
+        "modifier + 的 + noun"
+      ],
+      "examples": [
+        "g25-1-2.9.1-1-example-1",
+        "g25-1-2.9.1-1-example-2",
+        "g25-1-2.9.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u04-l2",
+        "everyday": "ev25-u04-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-3.1.1-2",
+        "g25-1-4.4-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.9.1-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "的",
+            "是",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.9.1-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "的",
+            "是",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.9.1-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "的",
+            "是",
+            "吗"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.9.1-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.9.2-1",
       "level": 1,
       "section": "2.9.2",
-      "officialText": "了1"
+      "officialText": "了1",
+      "title": {
+        "en": "The verb particle 了",
+        "es": "La partícula verbal 了"
+      },
+      "explanation": {
+        "en": "了 directly after the verb presents an event as completed or bounded in the context.",
+        "es": "Después del verbo, 了 presenta el hecho como concluido o delimitado en el contexto."
+      },
+      "commonErrors": [
+        {
+          "en": "For a past event that did not happen, use 没 and leave out this verbal 了.",
+          "es": "Para una acción pasada que no ocurrió, usa 没 y omite esta partícula verbal 了."
+        }
+      ],
+      "patterns": [
+        "verb + 了 + object"
+      ],
+      "examples": [
+        "g25-1-2.9.2-1-example-1",
+        "g25-1-2.9.2-1-example-2",
+        "g25-1-2.9.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u04-l4",
+        "everyday": "ev25-u04-l4"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-6.1.1-1",
+        "g25-1-6.1.2-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.9.2-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "了",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.9.2-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "了",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.9.2-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "了",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.9.2-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-2.9.3-1",
       "level": 1,
       "section": "2.9.3",
-      "officialText": "吧1、了2 、吗、呢1、呢2、呢3"
+      "officialText": "吧1、了2 、吗、呢1、呢2、呢3",
+      "title": {
+        "en": "Particles at the end",
+        "es": "Partículas al final"
+      },
+      "explanation": {
+        "en": "吗 asks for yes or no. 呢 can return a question or keep a topic open. 吧 softens a suggestion. Sentence-final 了 signals a new state.",
+        "es": "吗 pide una respuesta de sí o no. 呢 devuelve una pregunta o deja abierto el tema. 吧 suaviza una sugerencia. 了 al final marca un estado nuevo."
+      },
+      "commonErrors": [
+        {
+          "en": "Pick the particle by what you are doing with the sentence, rather than adding 吗 to every question.",
+          "es": "Elige la partícula según lo que quieras expresar. Evita añadir 吗 a todas las preguntas."
+        }
+      ],
+      "patterns": [
+        "…吗 · …呢 · …吧 · …了"
+      ],
+      "examples": [
+        "g25-1-2.9.3-1-example-1",
+        "g25-1-2.9.3-1-example-2",
+        "g25-1-2.9.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u17-l4",
+        "everyday": "ev25-u18-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.9.3-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "吗",
+            "呢",
+            "吧"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.9.3-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "呢",
+            "吗",
+            "吧"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.9.3-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "吧",
+            "吗",
+            "呢"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.9.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-2.10-1",
       "level": 1,
       "section": "2.10",
-      "officialText": "喂"
+      "officialText": "喂",
+      "title": {
+        "en": "Answering a call with 喂",
+        "es": "Contestar una llamada con 喂"
+      },
+      "explanation": {
+        "en": "喂 is a routine way to open a call or check that the other person can hear.",
+        "es": "喂 es una forma habitual de iniciar una llamada o comprobar que te oyen."
+      },
+      "commonErrors": [
+        {
+          "en": "In a face-to-face greeting choose 你好. 喂 can sound abrupt in person.",
+          "es": "En un saludo cara a cara, usa 你好. 喂 puede sonar brusco en persona."
+        }
+      ],
+      "patterns": [
+        "喂 + name or question"
+      ],
+      "examples": [
+        "g25-1-2.10-1-example-1",
+        "g25-1-2.10-1-example-2",
+        "g25-1-2.10-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u15-l2",
+        "everyday": "ev25-u15-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.10-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "喂",
+            "你好",
+            "再见"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.10-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "喂",
+            "你好",
+            "再见"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-2.10-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "喂",
+            "你好",
+            "再见"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-2.10-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-3.1.1-1",
       "level": 1,
       "section": "3.1.1",
-      "officialText": "（1）联合短语"
+      "officialText": "（1）联合短语",
+      "title": {
+        "en": "Coordinated phrases",
+        "es": "Frases coordinadas"
+      },
+      "explanation": {
+        "en": "Two parts can fill the same role. With 和, the two items are parallel rather than one describing the other.",
+        "es": "Dos partes pueden cumplir la misma función. Con 和, los elementos van en paralelo y ninguno describe al otro."
+      },
+      "commonErrors": [
+        {
+          "en": "To express one person's teacher, use a modifier, for example 李明的老师, instead of coordination.",
+          "es": "Para indicar el profesor de alguien, usa un modificador, como en 李明的老师."
+        }
+      ],
+      "patterns": [
+        "noun + 和 + noun"
+      ],
+      "examples": [
+        "g25-1-3.1.1-1-example-1",
+        "g25-1-3.1.1-1-example-2",
+        "g25-1-3.1.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u05-l3",
+        "everyday": "ev25-u05-l3"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.7.2-1",
+        "g25-1-2.8.1-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "和",
+            "的",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "和",
+            "的",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "和",
+            "的",
+            "也"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-3.1.1-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-3.1.1-2",
       "level": 1,
       "section": "3.1.1",
-      "officialText": "（2）偏正短语"
+      "officialText": "（2）偏正短语",
+      "title": {
+        "en": "The noun comes after its modifier",
+        "es": "El sustantivo va después del modificador"
+      },
+      "explanation": {
+        "en": "Words that specify which thing or what it is like come before the noun. The noun is the head of the phrase.",
+        "es": "Las palabras que indican qué cosa es o cómo es van antes del sustantivo. El sustantivo es el núcleo de la frase."
+      },
+      "commonErrors": [
+        {
+          "en": "The word order differs from Spanish in 新衣服. 新 comes first.",
+          "es": "En 新衣服 el orden difiere del español. 新 va primero."
+        }
+      ],
+      "patterns": [
+        "modifier (+ 的) + head noun"
+      ],
+      "examples": [
+        "g25-1-3.1.1-2-example-1",
+        "g25-1-3.1.1-2-example-2",
+        "g25-1-3.1.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u04-l3",
+        "everyday": "ev25-u04-l3"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.9.1-1",
+        "g25-1-4.4-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-2-example-1",
+          "blankAt": 1,
+          "options": [
+            "的",
+            "呢",
+            "八"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-2-example-2",
+          "blankAt": 1,
+          "options": [
+            "的",
+            "呢",
+            "八"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-2-example-3",
+          "blankAt": 1,
+          "options": [
+            "的",
+            "呢",
+            "八"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-3.1.1-2-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-3.1.1-3",
       "level": 1,
       "section": "3.1.1",
-      "officialText": "（3）动宾短语"
+      "officialText": "（3）动宾短语",
+      "title": {
+        "en": "Verb followed by its object",
+        "es": "Verbo seguido de su objeto"
+      },
+      "explanation": {
+        "en": "In a verb–object phrase the action comes first, then the thing the action affects.",
+        "es": "En un grupo de verbo y objeto, la acción va primero y después aquello sobre lo que recae."
+      },
+      "commonErrors": [
+        {
+          "en": "Put 茶 after 喝 in a basic sentence. Topic-fronting is a separate pattern.",
+          "es": "En una oración básica, pon 茶 después de 喝. Llevar un tema al inicio es otra estructura."
+        }
+      ],
+      "patterns": [
+        "verb + object"
+      ],
+      "examples": [
+        "g25-1-3.1.1-3-example-1",
+        "g25-1-3.1.1-3-example-2",
+        "g25-1-3.1.1-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u08-l1",
+        "everyday": "ev25-u08-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-3-example-1",
+          "blankAt": 1,
+          "options": [
+            "学",
+            "吃",
+            "喝"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-3-example-2",
+          "blankAt": 1,
+          "options": [
+            "喝",
+            "吃",
+            "学"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-3-example-3",
+          "blankAt": 1,
+          "options": [
+            "吃",
+            "喝",
+            "学"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-3.1.1-3-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-3.1.1-4",
       "level": 1,
       "section": "3.1.1",
-      "officialText": "（4）主谓短语"
+      "officialText": "（4）主谓短语",
+      "title": {
+        "en": "Subject and predicate as a phrase",
+        "es": "Sujeto y predicado como grupo"
+      },
+      "explanation": {
+        "en": "A subject–predicate group names something and says what it does or what it is like. It can form a sentence or appear within a larger sentence.",
+        "es": "Un grupo de sujeto y predicado nombra algo y dice qué hace o cómo es. Puede formar una oración o integrar otra más larga."
+      },
+      "commonErrors": [
+        {
+          "en": "If the subject is known, Mandarin may omit it. Keep it when the listener needs to know who acts.",
+          "es": "Si el sujeto se sobreentiende, el mandarín puede omitirlo. Consérvalo cuando haya que aclarar quién actúa."
+        }
+      ],
+      "patterns": [
+        "person or thing + action or description"
+      ],
+      "examples": [
+        "g25-1-3.1.1-4-example-1",
+        "g25-1-3.1.1-4-example-2",
+        "g25-1-3.1.1-4-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u03-l1",
+        "everyday": "ev25-u03-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-4-example-1",
+          "blankAt": 1,
+          "options": [
+            "学",
+            "很",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-4-example-2",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "学",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.1-4-example-3",
+          "blankAt": 1,
+          "options": [
+            "认识",
+            "很",
+            "学"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-3.1.1-4-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-3.1.2-1",
       "level": 1,
       "section": "3.1.2",
-      "officialText": "（1）数量短语"
+      "officialText": "（1）数量短语",
+      "title": {
+        "en": "Number and measure phrases",
+        "es": "Grupos de número y medida"
+      },
+      "explanation": {
+        "en": "A quantity phrase combines a number with a classifier. The phrase can stand alone when the noun is clear.",
+        "es": "Un grupo de cantidad combina un número con un clasificador. Puede aparecer solo cuando el sustantivo se sobreentiende."
+      },
+      "commonErrors": [
+        {
+          "en": "In an answer like 两个, retain the classifier even though the noun is omitted.",
+          "es": "En una respuesta como 两个, conserva el clasificador aunque se omita el sustantivo."
+        }
+      ],
+      "patterns": [
+        "number + classifier"
+      ],
+      "examples": [
+        "g25-1-3.1.2-1-example-1",
+        "g25-1-3.1.2-1-example-2",
+        "g25-1-3.1.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u05-l2",
+        "everyday": "ev25-u05-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.4-1",
+        "g25-1-7.1-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.2-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "个",
+            "几",
+            "八"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.2-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "几",
+            "个",
+            "八"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.2-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "两",
+            "个",
+            "几"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-3.1.2-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-3.1.2-2",
       "level": 1,
       "section": "3.1.2",
-      "officialText": "（2）介宾短语"
+      "officialText": "（2）介宾短语",
+      "title": {
+        "en": "Preposition and its object",
+        "es": "Preposición y su término"
+      },
+      "explanation": {
+        "en": "A prepositional phrase is built from the preposition and its object. The resulting phrase usually modifies the predicate.",
+        "es": "Un grupo preposicional se construye con la preposición y su término. El grupo resultante suele modificar el predicado."
+      },
+      "commonErrors": [
+        {
+          "en": "In 我在家喝茶 the group is 在家. Keep the preposition with its object.",
+          "es": "En 我在家喝茶, el grupo es 在家. Mantén unida la preposición con su término."
+        }
+      ],
+      "patterns": [
+        "在 + place · 对 + person · 和 + person"
+      ],
+      "examples": [
+        "g25-1-3.1.2-2-example-1",
+        "g25-1-3.1.2-2-example-2",
+        "g25-1-3.1.2-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u12-l4",
+        "everyday": "ev25-u12-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.2-2-example-1",
+          "blankAt": 1,
+          "options": [
+            "在",
+            "和",
+            "对"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.2-2-example-2",
+          "blankAt": 1,
+          "options": [
+            "对",
+            "在",
+            "和"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.2-2-example-3",
+          "blankAt": 1,
+          "options": [
+            "和",
+            "在",
+            "对"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-3.1.2-2-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-3.1.2-3",
       "level": 1,
       "section": "3.1.2",
-      "officialText": "（3）方位短语"
+      "officialText": "（3）方位短语",
+      "title": {
+        "en": "Phrases that locate things",
+        "es": "Grupos de lugar"
+      },
+      "explanation": {
+        "en": "A position phrase uses a reference object followed by a word such as 上, 下, 里 or 外.",
+        "es": "Un grupo de posición lleva un objeto de referencia seguido por una palabra como 上, 下, 里 o 外."
+      },
+      "commonErrors": [
+        {
+          "en": "Distinguish the reference object from the thing being located. In 桌子上有书, the table is the reference.",
+          "es": "Distingue el objeto de referencia de aquello que se ubica. En 桌子上有书, la mesa es la referencia."
+        }
+      ],
+      "patterns": [
+        "reference noun + position"
+      ],
+      "examples": [
+        "g25-1-3.1.2-3-example-1",
+        "g25-1-3.1.2-3-example-2",
+        "g25-1-3.1.2-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u19-l2",
+        "everyday": "ev25-u19-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.2-3-example-1",
+          "blankAt": 3,
+          "options": [
+            "上",
+            "下",
+            "里"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.2-3-example-2",
+          "blankAt": 3,
+          "options": [
+            "外边",
+            "上",
+            "下"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-3.1.2-3-example-3",
+          "blankAt": 3,
+          "options": [
+            "后面",
+            "上",
+            "下"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-3.1.2-3-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-4.1-1",
       "level": 1,
       "section": "4.1",
-      "officialText": "名词、代词或名词性短语作主语"
+      "officialText": "名词、代词或名词性短语作主语",
+      "title": {
+        "en": "What the sentence is about",
+        "es": "De quién se habla en la oración"
+      },
+      "explanation": {
+        "en": "The subject says who or what the predicate is about. It can be a pronoun, a noun or a larger noun phrase.",
+        "es": "El sujeto indica de quién o de qué habla el predicado. Puede ser un pronombre, un sustantivo o un grupo nominal."
+      },
+      "commonErrors": [
+        {
+          "en": "Do not insert 是 automatically after a subject. The predicate can already be a verb.",
+          "es": "Evita poner 是 automáticamente después del sujeto. El predicado ya puede ser un verbo."
+        }
+      ],
+      "patterns": [
+        "noun / pronoun / noun phrase + predicate"
+      ],
+      "examples": [
+        "g25-1-4.1-1-example-1",
+        "g25-1-4.1-1-example-2",
+        "g25-1-4.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u02-l3",
+        "everyday": "ev25-u02-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.1-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "我",
+            "你",
+            "不"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "老师",
+            "我",
+            "你"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.1-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "你",
+            "我",
+            "不"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-4.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-4.2-1",
       "level": 1,
       "section": "4.2",
-      "officialText": "名词、代词、数词或数量短语作谓语"
+      "officialText": "名词、代词、数词或数量短语作谓语",
+      "title": {
+        "en": "A noun phrase can be the predicate",
+        "es": "Un grupo nominal puede ser el predicado"
+      },
+      "explanation": {
+        "en": "Some predicates identify the date, age or quantity directly. These expressions often need no copula.",
+        "es": "Algunos predicados indican directamente la fecha, edad o cantidad. En estas construcciones suele omitirse la cópula."
+      },
+      "commonErrors": [
+        {
+          "en": "Say 她七岁 when stating an age. Adding 是 as a constant equivalent of «ser» makes the age expression unnatural.",
+          "es": "Di 她七岁 para indicar la edad. Añadir 是 como equivalente fijo de «ser» vuelve poco natural la expresión."
+        }
+      ],
+      "patterns": [
+        "subject + name, date or quantity"
+      ],
+      "examples": [
+        "g25-1-4.2-1-example-1",
+        "g25-1-4.2-1-example-2",
+        "g25-1-4.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u11-l4",
+        "everyday": "ev25-u11-l4"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-4.2-2",
+        "g25-1-5.1.1-1",
+        "g25-1-5.1.1-2",
+        "g25-1-5.1.1-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.2-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "岁",
+            "月",
+            "个"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.2-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "号",
+            "岁",
+            "月"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.2-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "个",
+            "岁",
+            "月"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-4.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-4.2-2",
       "level": 1,
       "section": "4.2",
-      "officialText": "动词或动词性短语、形容词或形容词性短语作谓语"
+      "officialText": "动词或动词性短语、形容词或形容词性短语作谓语",
+      "title": {
+        "en": "Actions and descriptions as predicates",
+        "es": "Acciones y descripciones como predicado"
+      },
+      "explanation": {
+        "en": "A predicate can tell what the subject does or what it is like. A verb phrase can already form the predicate without 是.",
+        "es": "El predicado puede indicar qué hace el sujeto o cómo es. Un grupo verbal ya puede ser el predicado sin 是."
+      },
+      "commonErrors": [
+        {
+          "en": "For a simple adjective description, 很 can link subject and adjective. Avoid using 是 as a default link to adjectives.",
+          "es": "En una descripción sencilla, 很 puede ligar sujeto y adjetivo. Evita usar 是 como enlace general para adjetivos."
+        }
+      ],
+      "patterns": [
+        "subject + verb phrase / adjective phrase"
+      ],
+      "examples": [
+        "g25-1-4.2-2-example-1",
+        "g25-1-4.2-2-example-2",
+        "g25-1-4.2-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u06-l2",
+        "everyday": "ev25-u06-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-4.2-1",
+        "g25-1-5.1.1-1",
+        "g25-1-5.1.1-2",
+        "g25-1-5.1.1-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.2-2-example-1",
+          "blankAt": 1,
+          "options": [
+            "学习",
+            "很",
+            "是"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.2-2-example-2",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "是",
+            "都"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.2-2-example-3",
+          "blankAt": 1,
+          "options": [
+            "都",
+            "很",
+            "是"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-4.2-2-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-4.3-1",
       "level": 1,
       "section": "4.3",
-      "officialText": "名词、代词或名词性短语作宾语"
+      "officialText": "名词、代词或名词性短语作宾语",
+      "title": {
+        "en": "What receives an action",
+        "es": "Qué recibe una acción"
+      },
+      "explanation": {
+        "en": "A noun, pronoun or noun phrase can be the object. In a basic clause, it follows the verb.",
+        "es": "Un sustantivo, pronombre o grupo nominal puede ser el objeto. En una oración básica va después del verbo."
+      },
+      "commonErrors": [
+        {
+          "en": "In 我认识她, 她 is the person you know. Moving it before the verb can change its role.",
+          "es": "En 我认识她, 她 indica a quién conoces. Moverlo antes del verbo puede cambiar su función."
+        }
+      ],
+      "patterns": [
+        "subject + verb + noun or pronoun"
+      ],
+      "examples": [
+        "g25-1-4.3-1-example-1",
+        "g25-1-4.3-1-example-2",
+        "g25-1-4.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u03-l2",
+        "everyday": "ev25-u03-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.3-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "汉语",
+            "他",
+            "朋友"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.3-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "你",
+            "汉语",
+            "他"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.3-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "老师",
+            "汉语",
+            "他"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-4.3-1-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-4.4-1",
       "level": 1,
       "section": "4.4",
-      "officialText": "名词性词语、形容词性短语、数量短语作定语"
+      "officialText": "名词性词语、形容词性短语、数量短语作定语",
+      "title": {
+        "en": "What modifies a noun",
+        "es": "Qué modifica a un sustantivo"
+      },
+      "explanation": {
+        "en": "A modifier specifies whose, which or how many. Mandarin normally puts it before the noun, sometimes with 的.",
+        "es": "Un modificador señala de quién es algo, cuál es o cuántos hay. El mandarín suele ponerlo antes del sustantivo, a veces con 的."
+      },
+      "commonErrors": [
+        {
+          "en": "Put 一个 before 学生. For possession like 我的书, 的 follows the possessor.",
+          "es": "Coloca 一个 antes de 学生. En la posesión, como en 我的书, 的 va después del poseedor."
+        }
+      ],
+      "patterns": [
+        "[owner / description / quantity] + noun"
+      ],
+      "examples": [
+        "g25-1-4.4-1-example-1",
+        "g25-1-4.4-1-example-2",
+        "g25-1-4.4-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u06-l4",
+        "everyday": "ev25-u06-l4"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.9.1-1",
+        "g25-1-3.1.1-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.4-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "个",
+            "的",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.4-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "的",
+            "个",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.4-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "两",
+            "的",
+            "个"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-4.4-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-4.5-1",
       "level": 1,
       "section": "4.5",
-      "officialText": "副词、形容词作状语表示时间、处所的词语作状语"
+      "officialText": "副词、形容词作状语表示时间、处所的词语作状语",
+      "title": {
+        "en": "Time and place around the predicate",
+        "es": "Tiempo y lugar en el predicado"
+      },
+      "explanation": {
+        "en": "Time can go before or after the subject. The place introduced by 在 typically goes before the action.",
+        "es": "El tiempo puede ir antes o después del sujeto. El lugar introducido por 在 suele ir antes de la acción."
+      },
+      "commonErrors": [
+        {
+          "en": "In 今天我在学校学习, 学习 comes after the time and place. The place is part of the predicate's context.",
+          "es": "En 今天我在学校学习, 学习 va después del tiempo y el lugar. El lugar forma parte del contexto del predicado."
+        }
+      ],
+      "patterns": [
+        "[time] + subject + [place] + action"
+      ],
+      "examples": [
+        "g25-1-4.5-1-example-1",
+        "g25-1-4.5-1-example-2",
+        "g25-1-4.5-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u13-l1",
+        "everyday": "ev25-u14-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.5-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "今天",
+            "在",
+            "昨天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.5-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "在",
+            "今天",
+            "昨天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.5-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "昨天",
+            "在",
+            "今天"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-4.5-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-4.6.1-1",
       "level": 1,
       "section": "4.6.1",
-      "officialText": "动词+动量补语"
+      "officialText": "动词+动量补语",
+      "title": {
+        "en": "Counting or briefly doing an action",
+        "es": "Contar o hacer brevemente una acción"
+      },
+      "explanation": {
+        "en": "一下 can indicate a brief action or soften a request. 次 counts occasions rather than objects.",
+        "es": "一下 puede indicar una acción breve o suavizar una petición. 次 cuenta ocasiones en vez de objetos."
+      },
+      "commonErrors": [
+        {
+          "en": "Place 一下 after the verb. Use 次 when the number of occurrences is what matters.",
+          "es": "Pon 一下 después del verbo. Usa 次 si importa el número de veces."
+        }
+      ],
+      "patterns": [
+        "verb + 一下 / number + 次"
+      ],
+      "examples": [
+        "g25-1-4.6.1-1-example-1",
+        "g25-1-4.6.1-1-example-2",
+        "g25-1-4.6.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u10-l4",
+        "everyday": "ev25-u10-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.6.1-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "一下",
+            "个",
+            "呢"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.6.1-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "一下",
+            "个",
+            "呢"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-4.6.1-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "一下",
+            "个",
+            "呢"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-4.6.1-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-5.1.1-1",
       "level": 1,
       "section": "5.1.1",
-      "officialText": "主谓句1：动词谓语句"
+      "officialText": "主谓句1：动词谓语句",
+      "title": {
+        "en": "A verbal sentence",
+        "es": "Oración con predicado verbal"
+      },
+      "explanation": {
+        "en": "A verbal predicate makes a complete clause and can take an object. Its subject usually comes first.",
+        "es": "Un predicado verbal forma una oración completa y puede llevar un objeto. Su sujeto suele ir primero."
+      },
+      "commonErrors": [
+        {
+          "en": "Before an ordinary action like 学, avoid inserting 是.",
+          "es": "Antes de una acción habitual como 学, evita insertar 是."
+        }
+      ],
+      "patterns": [
+        "subject + verb (+ object)"
+      ],
+      "examples": [
+        "g25-1-5.1.1-1-example-1",
+        "g25-1-5.1.1-1-example-2",
+        "g25-1-5.1.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u03-l3",
+        "everyday": "ev25-u03-l3"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-4.2-1",
+        "g25-1-4.2-2",
+        "g25-1-5.1.1-2",
+        "g25-1-5.1.1-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "学",
+            "是",
+            "说"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "叫",
+            "学",
+            "是"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "叫",
+            "学",
+            "是"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.1.1-1-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-5.1.1-2",
       "level": 1,
       "section": "5.1.1",
-      "officialText": "主谓句2：形容词谓语句"
+      "officialText": "主谓句2：形容词谓语句",
+      "title": {
+        "en": "An adjectival sentence",
+        "es": "Oración con predicado adjetival"
+      },
+      "explanation": {
+        "en": "An adjective can be the predicate. 很 is common in a neutral description and does not always mean «very».",
+        "es": "Un adjetivo puede ser el predicado. 很 es habitual en una descripción neutra y no siempre significa «muy»."
+      },
+      "commonErrors": [
+        {
+          "en": "Use 王兰很高兴 for a neutral description. Do not translate «está» as 是 here.",
+          "es": "Usa 王兰很高兴 en una descripción neutra. Aquí «está» no se traduce como 是."
+        }
+      ],
+      "patterns": [
+        "subject + 很 + adjective"
+      ],
+      "examples": [
+        "g25-1-5.1.1-2-example-1",
+        "g25-1-5.1.1-2-example-2",
+        "g25-1-5.1.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u02-l2",
+        "everyday": "ev25-u02-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-4.2-1",
+        "g25-1-4.2-2",
+        "g25-1-5.1.1-1",
+        "g25-1-5.1.1-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-2-example-1",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "是",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-2-example-2",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "是",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-2-example-3",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "是",
+            "也"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.1.1-2-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-5.1.1-3",
       "level": 1,
       "section": "5.1.1",
-      "officialText": "主谓句3：名词谓语句"
+      "officialText": "主谓句3：名词谓语句",
+      "title": {
+        "en": "A nominal sentence",
+        "es": "Oración con predicado nominal"
+      },
+      "explanation": {
+        "en": "Some short descriptions are complete with a nominal predicate. Dates, age and quantities are common examples.",
+        "es": "Algunas descripciones breves se completan con un grupo nominal. Las fechas, la edad y las cantidades son ejemplos comunes."
+      },
+      "commonErrors": [
+        {
+          "en": "Keep the date order in 今天星期日. A separate verb is optional in that date construction.",
+          "es": "Conserva el orden de 今天星期日. En esa construcción de fecha, el verbo es opcional."
+        }
+      ],
+      "patterns": [
+        "subject + nominal predicate"
+      ],
+      "examples": [
+        "g25-1-5.1.1-3-example-1",
+        "g25-1-5.1.1-3-example-2",
+        "g25-1-5.1.1-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u12-l1",
+        "everyday": "ev25-u12-l1"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-4.2-1",
+        "g25-1-4.2-2",
+        "g25-1-5.1.1-1",
+        "g25-1-5.1.1-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-3-example-1",
+          "blankAt": 1,
+          "options": [
+            "星期日",
+            "岁",
+            "号"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-3-example-2",
+          "blankAt": 2,
+          "options": [
+            "岁",
+            "星期日",
+            "号"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-3-example-3",
+          "blankAt": 4,
+          "options": [
+            "号",
+            "星期日",
+            "岁"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.1.1-3-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-5.1.1-4",
       "level": 1,
       "section": "5.1.1",
-      "officialText": "非主谓句"
+      "officialText": "非主谓句",
+      "title": {
+        "en": "Short complete expressions",
+        "es": "Expresiones breves e independientes"
+      },
+      "explanation": {
+        "en": "Greetings and short replies can work as complete utterances in context. They can omit an explicit subject and predicate.",
+        "es": "Los saludos y respuestas breves pueden funcionar como mensajes completos en contexto. Pueden omitir un sujeto y un predicado explícitos."
+      },
+      "commonErrors": [
+        {
+          "en": "Avoid adding a literal pronoun and copula to a fixed farewell like 再见.",
+          "es": "Evita añadir pronombre y cópula al pie de la letra a una despedida fija como 再见."
+        }
+      ],
+      "patterns": [
+        "response / greeting / interjection"
+      ],
+      "examples": [
+        "g25-1-5.1.1-4-example-1",
+        "g25-1-5.1.1-4-example-2",
+        "g25-1-5.1.1-4-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u01-l1",
+        "everyday": "ev25-u01-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-4-example-1",
+          "blankAt": 0,
+          "options": [
+            "您",
+            "你好",
+            "好"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-4-example-2",
+          "blankAt": 0,
+          "options": [
+            "你好",
+            "好",
+            "你"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.1.1-4-example-3",
+          "blankAt": 0,
+          "options": [
+            "好",
+            "你好",
+            "你"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.1.1-4-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-5.2.1-1",
       "level": 1,
       "section": "5.2.1",
-      "officialText": "陈述句"
+      "officialText": "陈述句",
+      "title": {
+        "en": "Making a statement",
+        "es": "Hacer una afirmación"
+      },
+      "explanation": {
+        "en": "A statement tells the listener something. Unlike a yes–no question with 吗, it does not ask for confirmation.",
+        "es": "Una afirmación comunica algo al oyente. A diferencia de la pregunta con 吗, no pide confirmación."
+      },
+      "commonErrors": [
+        {
+          "en": "Keep the predicate complete. A statement need not end in 吗 or an interrogative tag.",
+          "es": "Mantén completo el predicado. Una afirmación no necesita terminar en 吗 ni en una coletilla interrogativa."
+        }
+      ],
+      "patterns": [
+        "subject + predicate + 。"
+      ],
+      "examples": [
+        "g25-1-5.2.1-1-example-1",
+        "g25-1-5.2.1-1-example-2",
+        "g25-1-5.2.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u01-l3",
+        "everyday": "ev25-u01-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "是",
+            "吗",
+            "不"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "是",
+            "吗",
+            "不"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.1-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "我",
+            "是",
+            "吗"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.2.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-5.2.2-1",
       "level": 1,
       "section": "5.2.2",
-      "officialText": "（1）是非问句"
+      "officialText": "（1）是非问句",
+      "title": {
+        "en": "Yes or no with 吗",
+        "es": "Preguntas de sí o no con 吗"
+      },
+      "explanation": {
+        "en": "Add 吗 at the end of a statement to ask whether it is true. Keep the order of the underlying statement.",
+        "es": "Añade 吗 al final de una afirmación para preguntar si es cierta. Conserva el orden de la afirmación."
+      },
+      "commonErrors": [
+        {
+          "en": "Avoid moving the verb before the subject to form a yes–no question in this pattern.",
+          "es": "Evita mover el verbo antes del sujeto para formar la pregunta de sí o no en este patrón."
+        }
+      ],
+      "patterns": [
+        "statement + 吗？"
+      ],
+      "examples": [
+        "g25-1-5.2.2-1-example-1",
+        "g25-1-5.2.2-1-example-2",
+        "g25-1-5.2.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u01-l4",
+        "everyday": "ev25-u01-l4"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.3.1-1",
+        "g25-1-5.2.2-2",
+        "g25-1-5.2.2-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.2-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "吗",
+            "是",
+            "不"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.2-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "吗",
+            "是",
+            "不"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.2-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "吗",
+            "是",
+            "不"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.2.2-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-5.2.2-2",
       "level": 1,
       "section": "5.2.2",
-      "officialText": "（2）特指问句"
+      "officialText": "（2）特指问句",
+      "title": {
+        "en": "Questions that ask for details",
+        "es": "Preguntas que piden un dato"
+      },
+      "explanation": {
+        "en": "A content question uses an interrogative at the position of the requested detail. The answer can replace that position.",
+        "es": "Una pregunta de contenido usa un interrogativo en la posición del dato que solicita. La respuesta puede ocupar ese lugar."
+      },
+      "commonErrors": [
+        {
+          "en": "A question that already has 什么, 谁 or 哪里 usually does not take 吗.",
+          "es": "Una pregunta que ya lleva 什么, 谁 o 哪里 normalmente prescinde de 吗."
+        }
+      ],
+      "patterns": [
+        "subject + verb + question word"
+      ],
+      "examples": [
+        "g25-1-5.2.2-2-example-1",
+        "g25-1-5.2.2-2-example-2",
+        "g25-1-5.2.2-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u03-l4",
+        "everyday": "ev25-u03-l4"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.3.1-1",
+        "g25-1-5.2.2-1",
+        "g25-1-5.2.2-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.2-2-example-1",
+          "blankAt": 2,
+          "options": [
+            "什么",
+            "吗",
+            "呢"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.2-2-example-2",
+          "blankAt": 2,
+          "options": [
+            "什么",
+            "吗",
+            "呢"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.2-2-example-3",
+          "blankAt": 2,
+          "options": [
+            "什么",
+            "吗",
+            "呢"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.2.2-2-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-5.2.2-3",
       "level": 1,
       "section": "5.2.2",
-      "officialText": "（3）正反问句"
+      "officialText": "（3）正反问句",
+      "title": {
+        "en": "Yes–no without 吗",
+        "es": "Preguntas afirmativo-negativas"
+      },
+      "explanation": {
+        "en": "Repeating a verb around 不 asks the listener to pick the positive or negative answer. Use 有没有 when the verb is 有.",
+        "es": "Repetir el verbo alrededor de 不 pide elegir entre la afirmación y la negación. Usa 有没有 con el verbo 有."
+      },
+      "commonErrors": [
+        {
+          "en": "Do not add 吗 to a standard affirmative–negative question. The two halves already form the question.",
+          "es": "Evita añadir 吗 a la pregunta afirmativo-negativa habitual. Las dos mitades ya forman la pregunta."
+        }
+      ],
+      "patterns": [
+        "verb + 不 + verb · 有没有"
+      ],
+      "examples": [
+        "g25-1-5.2.2-3-example-1",
+        "g25-1-5.2.2-3-example-2",
+        "g25-1-5.2.2-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u07-l3",
+        "everyday": "ev25-u07-l3"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.3.1-1",
+        "g25-1-5.2.2-1",
+        "g25-1-5.2.2-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.2-3-example-1",
+          "blankAt": 2,
+          "options": [
+            "不",
+            "吗",
+            "呢"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.2-3-example-2",
+          "blankAt": 2,
+          "options": [
+            "没有",
+            "不",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.2-3-example-3",
+          "blankAt": 2,
+          "options": [
+            "不",
+            "吗",
+            "呢"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.2.2-3-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-5.2.3-1",
       "level": 1,
       "section": "5.2.3",
-      "officialText": "祈使句"
+      "officialText": "祈使句",
+      "title": {
+        "en": "Requests and prohibitions",
+        "es": "Peticiones y prohibiciones"
+      },
+      "explanation": {
+        "en": "Use 请 before an action for a request. 不要 can directly tell someone to avoid an action.",
+        "es": "Usa 请 delante de la acción para pedir algo. 不要 puede indicar directamente que se evite una acción."
+      },
+      "commonErrors": [
+        {
+          "en": "不要喝 means do not drink in an instruction. 不想喝 reports a lack of desire.",
+          "es": "不要喝 significa «no tomes» en una instrucción. 不想喝 indica falta de ganas."
+        }
+      ],
+      "patterns": [
+        "请 + action · 不要 + action"
+      ],
+      "examples": [
+        "g25-1-5.2.3-1-example-1",
+        "g25-1-5.2.3-1-example-2",
+        "g25-1-5.2.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u20-l3",
+        "everyday": "ev25-u20-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.3-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "请",
+            "不要",
+            "不"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.3-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "不要",
+            "请",
+            "不"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.3-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "请",
+            "不要",
+            "不"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.2.3-1-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-5.2.4-1",
       "level": 1,
       "section": "5.2.4",
-      "officialText": "感叹句"
+      "officialText": "感叹句",
+      "title": {
+        "en": "Exclaiming with 太 or 真",
+        "es": "Exclamar con 太 o 真"
+      },
+      "explanation": {
+        "en": "太…了 can react to a strong degree or excess. 真 also highlights the speaker's reaction.",
+        "es": "太…了 puede expresar una reacción ante un grado alto o excesivo. 真 también realza la reacción del hablante."
+      },
+      "commonErrors": [
+        {
+          "en": "In 太…了, final 了 belongs to the exclamation. It does not put the adjective into the past.",
+          "es": "En 太…了, la partícula final 了 pertenece a la exclamación. No pone el adjetivo en pasado."
+        }
+      ],
+      "patterns": [
+        "太 + adjective + 了 · 真 + adjective"
+      ],
+      "examples": [
+        "g25-1-5.2.4-1-example-1",
+        "g25-1-5.2.4-1-example-2",
+        "g25-1-5.2.4-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u17-l2",
+        "everyday": "ev25-u17-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.4-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "太",
+            "真",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.4-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "真",
+            "太",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.2.4-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "了",
+            "太",
+            "真"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.2.4-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-5.3.1-1",
       "level": 1,
       "section": "5.3.1",
-      "officialText": "表示等同或类属"
+      "officialText": "表示等同或类属",
+      "title": {
+        "en": "Identification with 是",
+        "es": "Identificar con 是"
+      },
+      "explanation": {
+        "en": "是 connects a person or thing with an identity or category, for example a name or profession.",
+        "es": "是 une una persona o cosa con una identidad o categoría, por ejemplo un nombre o una profesión."
+      },
+      "commonErrors": [
+        {
+          "en": "Use 是 for identification. Use 有 to say someone possesses something.",
+          "es": "Usa 是 para identificar. Usa 有 para indicar que alguien posee algo."
+        }
+      ],
+      "patterns": [
+        "A + 是 + B"
+      ],
+      "examples": [
+        "g25-1-5.3.1-1-example-1",
+        "g25-1-5.3.1-1-example-2",
+        "g25-1-5.3.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u02-l1",
+        "everyday": "ev25-u02-l1"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-5.3.2-1",
+        "g25-1-5.3.3-1",
+        "g25-1-5.3.3-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "是",
+            "不",
+            "好"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "是",
+            "不",
+            "好"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "是",
+            "不",
+            "好"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.3.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-5.3.2-1",
       "level": 1,
       "section": "5.3.2",
-      "officialText": "表示领有"
+      "officialText": "表示领有",
+      "title": {
+        "en": "Possession with 有",
+        "es": "Posesión con 有"
+      },
+      "explanation": {
+        "en": "Use 有 for possession or what is available to someone. 没有 expresses absence.",
+        "es": "Usa 有 para indicar posesión o aquello con lo que alguien cuenta. 没有 indica ausencia."
+      },
+      "commonErrors": [
+        {
+          "en": "Negate 有 as 没有. Avoid putting 不 directly before it.",
+          "es": "Niega 有 con 没有. Evita colocar 不 directamente delante."
+        }
+      ],
+      "patterns": [
+        "person + 有 / 没有 + thing"
+      ],
+      "examples": [
+        "g25-1-5.3.2-1-example-1",
+        "g25-1-5.3.2-1-example-2",
+        "g25-1-5.3.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u07-l1",
+        "everyday": "ev25-u07-l1"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-5.3.1-1",
+        "g25-1-5.3.3-1",
+        "g25-1-5.3.3-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.2-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "有",
+            "没有",
+            "是"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.2-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "没有",
+            "有",
+            "是"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.2-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "有",
+            "没有",
+            "是"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.3.2-1-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-5.3.3-1",
       "level": 1,
       "section": "5.3.3",
-      "officialText": "（1）所处+是+名词"
+      "officialText": "（1）所处+是+名词",
+      "title": {
+        "en": "Identifying what occupies a place",
+        "es": "Identificar qué ocupa un lugar"
+      },
+      "explanation": {
+        "en": "Start with the location and use 是 to identify something occupying it: what's there as a known landmark or feature.",
+        "es": "Comienza por el lugar y usa 是 para identificar qué lo ocupa, por ejemplo un punto de referencia conocido."
+      },
+      "commonErrors": [
+        {
+          "en": "For an unspecified item use 有. 是 in this pattern identifies the item after the location.",
+          "es": "Para un objeto sin identificar usa 有. 是 en este patrón identifica qué hay en el lugar."
+        }
+      ],
+      "patterns": [
+        "place + 是 + noun"
+      ],
+      "examples": [
+        "g25-1-5.3.3-1-example-1",
+        "g25-1-5.3.3-1-example-2",
+        "g25-1-5.3.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u15-l1",
+        "everyday": "ev25-u15-l3"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-5.3.1-1",
+        "g25-1-5.3.2-1",
+        "g25-1-5.3.3-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.3-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "是",
+            "有",
+            "在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.3-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "是",
+            "有",
+            "在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.3-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "是",
+            "有",
+            "在"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.3.3-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-5.3.3-2",
       "level": 1,
       "section": "5.3.3",
-      "officialText": "（2）处所+有+数量短语+名词"
+      "officialText": "（2）处所+有+数量短语+名词",
+      "title": {
+        "en": "Saying what exists at a location",
+        "es": "Indicar qué hay en un lugar"
+      },
+      "explanation": {
+        "en": "Put the location first and use 有 to introduce something there, often with a quantity.",
+        "es": "Pon primero el lugar y usa 有 para introducir algo que hay ahí, muchas veces indicando la cantidad."
+      },
+      "commonErrors": [
+        {
+          "en": "桌子上有一本书 introduces a book. 书在桌子上 gives the location of a book already identified.",
+          "es": "桌子上有一本书 presenta un libro. 书在桌子上 dice dónde está un libro ya identificado."
+        }
+      ],
+      "patterns": [
+        "place + 有 + quantity + noun"
+      ],
+      "examples": [
+        "g25-1-5.3.3-2-example-1",
+        "g25-1-5.3.3-2-example-2",
+        "g25-1-5.3.3-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u16-l1",
+        "everyday": "ev25-u16-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-5.3.1-1",
+        "g25-1-5.3.2-1",
+        "g25-1-5.3.3-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.3-2-example-1",
+          "blankAt": 2,
+          "options": [
+            "有",
+            "在",
+            "是"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.3-2-example-2",
+          "blankAt": 2,
+          "options": [
+            "有",
+            "在",
+            "是"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.3-2-example-3",
+          "blankAt": 3,
+          "options": [
+            "有",
+            "在",
+            "是"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.3.3-2-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-5.3.4-1",
       "level": 1,
       "section": "5.3.4",
-      "officialText": "（1）前后动作先后发生，后一动作是前一动作的目的"
+      "officialText": "（1）前后动作先后发生，后一动作是前一动作的目的",
+      "title": {
+        "en": "Actions in order with a purpose",
+        "es": "Acciones en secuencia con un propósito"
+      },
+      "explanation": {
+        "en": "The later action can explain the purpose of the first. The actions share their subject.",
+        "es": "La acción posterior puede explicar para qué se hace la primera. Las acciones comparten sujeto."
+      },
+      "commonErrors": [
+        {
+          "en": "去饭店吃饭 puts the trip before its purpose. A separate Spanish-style connector isn't needed.",
+          "es": "去饭店吃饭 pone el desplazamiento antes de su propósito. No hace falta un conector aparte como en español."
+        }
+      ],
+      "patterns": [
+        "go to place + do action"
+      ],
+      "examples": [
+        "g25-1-5.3.4-1-example-1",
+        "g25-1-5.3.4-1-example-2",
+        "g25-1-5.3.4-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u11-l1",
+        "everyday": "ev25-u11-l1"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-5.3.4-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.4-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "饭店",
+            "去",
+            "吃"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.4-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "学校",
+            "去",
+            "吃"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.4-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "去",
+            "吃",
+            "饭店"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.3.4-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-5.3.4-2",
       "level": 1,
       "section": "5.3.4",
-      "officialText": "（2）前一动作是后一动作的方式"
+      "officialText": "（2）前一动作是后一动作的方式",
+      "title": {
+        "en": "The first action tells how",
+        "es": "La primera acción indica cómo"
+      },
+      "explanation": {
+        "en": "A verb phrase before a movement verb can tell how the movement happened. The same person performs both actions.",
+        "es": "Un grupo verbal antes del verbo de movimiento puede decir cómo ocurrió el desplazamiento. La misma persona realiza ambas acciones."
+      },
+      "commonErrors": [
+        {
+          "en": "Say 坐车去 for going by car. Put the means before the motion verb in this pattern.",
+          "es": "Para «ir en auto», di 坐车去. Pon el medio de transporte antes del verbo de movimiento en este patrón."
+        }
+      ],
+      "patterns": [
+        "take transport + go / come / return"
+      ],
+      "examples": [
+        "g25-1-5.3.4-2-example-1",
+        "g25-1-5.3.4-2-example-2",
+        "g25-1-5.3.4-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u14-l4",
+        "everyday": "ev25-u15-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-5.3.4-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.4-2-example-1",
+          "blankAt": 1,
+          "options": [
+            "坐",
+            "去",
+            "在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.4-2-example-2",
+          "blankAt": 3,
+          "options": [
+            "回",
+            "坐",
+            "去"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.4-2-example-3",
+          "blankAt": 1,
+          "options": [
+            "开车",
+            "坐",
+            "去"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.3.4-2-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-5.3.5-1",
       "level": 1,
       "section": "5.3.5",
-      "officialText": "主语+动词+宾语1+宾语2"
+      "officialText": "主语+动词+宾语1+宾语2",
+      "title": {
+        "en": "Giving with two objects",
+        "es": "Dar con dos objetos"
+      },
+      "explanation": {
+        "en": "给 can take the person who receives something and the thing received. The person normally comes first.",
+        "es": "给 puede llevar la persona que recibe y lo que recibe. La persona suele aparecer primero."
+      },
+      "commonErrors": [
+        {
+          "en": "Avoid copying the Spanish order of an object followed by «a alguien». In this basic pattern, say 给他一本书.",
+          "es": "Evita copiar el orden español de objeto seguido por «a alguien». En este patrón básico, di 给他一本书."
+        }
+      ],
+      "patterns": [
+        "subject + 给 + recipient + thing"
+      ],
+      "examples": [
+        "g25-1-5.3.5-1-example-1",
+        "g25-1-5.3.5-1-example-2",
+        "g25-1-5.3.5-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u08-l4",
+        "everyday": "ev25-u08-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.5-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "给",
+            "有",
+            "去"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.5-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "给",
+            "有",
+            "去"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.3.5-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "给",
+            "有",
+            "去"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.3.5-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-5.4.1-1",
       "level": 1,
       "section": "5.4.1",
-      "officialText": "不用关联词语的复句"
+      "officialText": "不用关联词语的复句",
+      "title": {
+        "en": "Two clauses without a connector",
+        "es": "Dos oraciones sin conector"
+      },
+      "explanation": {
+        "en": "Two short related clauses can follow each other with a pause. Shared context makes the connection clear.",
+        "es": "Dos oraciones breves relacionadas pueden ir una tras otra con una pausa. El contexto permite entender la relación."
+      },
+      "commonErrors": [
+        {
+          "en": "Avoid automatically putting 和 between full clauses. In these examples, a pause is enough.",
+          "es": "Evita introducir 和 automáticamente entre dos oraciones completas. En estos ejemplos basta una pausa."
+        }
+      ],
+      "patterns": [
+        "clause + ， + clause"
+      ],
+      "examples": [
+        "g25-1-5.4.1-1-example-1",
+        "g25-1-5.4.1-1-example-2",
+        "g25-1-5.4.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u04-l1",
+        "everyday": "ev25-u04-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.4.1-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "学",
+            "我",
+            "你"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.4.1-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "很",
+            "我",
+            "你"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.4.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "叫",
+            "我",
+            "你"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.4.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-5.4.2-1",
       "level": 1,
       "section": "5.4.2",
-      "officialText": "……，也……"
+      "officialText": "……，也……",
+      "title": {
+        "en": "A second clause with 也",
+        "es": "Una segunda oración con 也"
+      },
+      "explanation": {
+        "en": "A second clause with 也 adds a parallel person or fact. It can repeat the shared predicate or omit repeated details.",
+        "es": "Una segunda oración con 也 añade una persona o un hecho paralelo. Puede repetir el predicado común u omitir detalles repetidos."
+      },
+      "commonErrors": [
+        {
+          "en": "Place 也 in the second clause before the verb or adjective, even when Spanish can put «también» at the end.",
+          "es": "Coloca 也 en la segunda oración antes del verbo o adjetivo, aunque en español «también» pueda ir al final."
+        }
+      ],
+      "patterns": [
+        "clause + ， + subject + 也 + predicate"
+      ],
+      "examples": [
+        "g25-1-5.4.2-1-example-1",
+        "g25-1-5.4.2-1-example-2",
+        "g25-1-5.4.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u07-l4",
+        "everyday": "ev25-u07-l4"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.6.5-1",
+        "g25-1-5.4.2-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.4.2-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "也",
+            "还",
+            "都"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.4.2-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "也",
+            "还",
+            "都"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.4.2-1-example-3",
+          "blankAt": 4,
+          "options": [
+            "也",
+            "还",
+            "都"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.4.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-5.4.2-2",
       "level": 1,
       "section": "5.4.2",
-      "officialText": "……，还……"
+      "officialText": "……，还……",
+      "title": {
+        "en": "One more fact with 还",
+        "es": "Un dato adicional con 还"
+      },
+      "explanation": {
+        "en": "还 in a second clause can add a fact, request or planned action. It comes before the added predicate.",
+        "es": "还 en una segunda oración puede añadir un dato, un pedido o una acción prevista. Va antes del predicado añadido."
+      },
+      "commonErrors": [
+        {
+          "en": "With a new activity for the same person, 还 can mean «además». Do not read it only as «todavía».",
+          "es": "Si se añade una actividad nueva de la misma persona, 还 puede significar «además». No siempre equivale a «todavía»."
+        }
+      ],
+      "patterns": [
+        "clause + ， + subject + 还 + predicate"
+      ],
+      "examples": [
+        "g25-1-5.4.2-2-example-1",
+        "g25-1-5.4.2-2-example-2",
+        "g25-1-5.4.2-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u14-l2",
+        "everyday": "ev25-u11-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.6.5-1",
+        "g25-1-5.4.2-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.4.2-2-example-1",
+          "blankAt": 4,
+          "options": [
+            "还",
+            "都",
+            "是"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.4.2-2-example-2",
+          "blankAt": 3,
+          "options": [
+            "还",
+            "都",
+            "是"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-5.4.2-2-example-3",
+          "blankAt": 3,
+          "options": [
+            "还",
+            "都",
+            "是"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-5.4.2-2-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-6.1.1-1",
       "level": 1,
       "section": "6.1.1",
-      "officialText": "用动态助词“了1”表示"
+      "officialText": "用动态助词“了1”表示",
+      "title": {
+        "en": "Recognizing a completed event",
+        "es": "Reconocer una acción concluida"
+      },
+      "explanation": {
+        "en": "Verbal 了 shows the action as completed or bounded in its context. Another expression can locate the event in time.",
+        "es": "La partícula verbal 了 presenta una acción como concluida o delimitada. Otra expresión puede situarla en el tiempo."
+      },
+      "commonErrors": [
+        {
+          "en": "Do not use verbal 了 merely because the Spanish translation uses a past tense.",
+          "es": "Evita usar la partícula verbal 了 solo porque la traducción española lleve un tiempo pasado."
+        }
+      ],
+      "patterns": [
+        "subject + verb + 了 + object"
+      ],
+      "examples": [
+        "g25-1-6.1.1-1-example-1",
+        "g25-1-6.1.1-1-example-2",
+        "g25-1-6.1.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u18-l4",
+        "everyday": "ev25-u18-l4"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.9.2-1",
+        "g25-1-6.1.2-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.1-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "了",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.1-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "了",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.1-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "了",
+            "的",
+            "吗"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-6.1.1-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-6.1.2-1",
       "level": 1,
       "section": "6.1.2",
-      "officialText": "用动态助词“了2”表示"
+      "officialText": "用动态助词“了2”表示",
+      "title": {
+        "en": "Announcing a change",
+        "es": "Anunciar un cambio"
+      },
+      "explanation": {
+        "en": "Sentence-final 了 signals a new situation, shift or relevant change at the time of speaking.",
+        "es": "La partícula final 了 señala una situación nueva o un cambio relevante en el momento de hablar."
+      },
+      "commonErrors": [
+        {
+          "en": "In 天气冷了 it is now cold or colder. Final 了 does not mark a completed action here.",
+          "es": "En 天气冷了 ahora hace frío o más frío. Aquí la partícula final 了 no marca una acción concluida."
+        }
+      ],
+      "patterns": [
+        "new situation + 了"
+      ],
+      "examples": [
+        "g25-1-6.1.2-1-example-1",
+        "g25-1-6.1.2-1-example-2",
+        "g25-1-6.1.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u17-l3",
+        "everyday": "ev25-u17-l4"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.9.2-1",
+        "g25-1-6.1.1-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.2-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "了",
+            "吗",
+            "的"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.2-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "了",
+            "吗",
+            "的"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.2-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "了",
+            "吗",
+            "的"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-6.1.2-1-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-6.1.3-1",
       "level": 1,
       "section": "6.1.3",
-      "officialText": "（1）……在/正在+动词"
+      "officialText": "（1）……在/正在+动词",
+      "title": {
+        "en": "Showing an action in progress",
+        "es": "Mostrar una acción en curso"
+      },
+      "explanation": {
+        "en": "Put 在 or 正在 before the verb to show the action is happening. 正在 stresses that it is currently underway.",
+        "es": "Pon 在 o 正在 antes del verbo para indicar que la acción está ocurriendo. 正在 recalca que está en curso."
+      },
+      "commonErrors": [
+        {
+          "en": "In 在读书, 在 indicates progress. In 在学校, it introduces a place.",
+          "es": "En 在读书, 在 indica que se está leyendo. En 在学校, introduce un lugar."
+        }
+      ],
+      "patterns": [
+        "在 / 正在 + action"
+      ],
+      "examples": [
+        "g25-1-6.1.3-1-example-1",
+        "g25-1-6.1.3-1-example-2",
+        "g25-1-6.1.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u19-l4",
+        "everyday": "ev25-u19-l4"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.6.3-1",
+        "g25-1-2.7.1-1",
+        "g25-1-6.1.3-2",
+        "g25-1-6.1.3-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.3-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "在",
+            "正在",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.3-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "正在",
+            "在",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.3-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "正在",
+            "在",
+            "也"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-6.1.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-6.1.3-2",
       "level": 1,
       "section": "6.1.3",
-      "officialText": "（2）……在/正在+动词……+呢"
+      "officialText": "（2）……在/正在+动词……+呢",
+      "title": {
+        "en": "A progressive phrase ending in 呢",
+        "es": "Un progresivo que termina en 呢"
+      },
+      "explanation": {
+        "en": "呢 at the end can make an ongoing activity salient. The progressive adverb stays before the verb.",
+        "es": "La partícula final 呢 puede destacar una actividad en curso. El adverbio de progresión va antes del verbo."
+      },
+      "commonErrors": [
+        {
+          "en": "Keep 呢 at the end of the clause. It is different from 吗, which asks for yes or no.",
+          "es": "Deja 呢 al final de la oración. Se distingue de 吗, que pide una respuesta de sí o no."
+        }
+      ],
+      "patterns": [
+        "在 / 正在 + action + 呢"
+      ],
+      "examples": [
+        "g25-1-6.1.3-2-example-1",
+        "g25-1-6.1.3-2-example-2",
+        "g25-1-6.1.3-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u20-l1",
+        "everyday": "ev25-u20-l1"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.6.3-1",
+        "g25-1-2.7.1-1",
+        "g25-1-6.1.3-1",
+        "g25-1-6.1.3-3"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.3-2-example-1",
+          "blankAt": 4,
+          "options": [
+            "呢",
+            "吗",
+            "了"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.3-2-example-2",
+          "blankAt": 3,
+          "options": [
+            "呢",
+            "吗",
+            "了"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.3-2-example-3",
+          "blankAt": 3,
+          "options": [
+            "呢",
+            "吗",
+            "了"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-6.1.3-2-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-6.1.3-3",
       "level": 1,
       "section": "6.1.3",
-      "officialText": "（3）……呢"
+      "officialText": "（3）……呢",
+      "title": {
+        "en": "An ongoing situation with final 呢",
+        "es": "Una situación en curso con 呢 final"
+      },
+      "explanation": {
+        "en": "When context makes the current activity clear, an action can end in 呢 without 在 or 正在.",
+        "es": "Si el contexto aclara la actividad del momento, una acción puede terminar en 呢 sin 在 ni 正在."
+      },
+      "commonErrors": [
+        {
+          "en": "Read 呢 with the whole clause. A phrase followed by 呢 can also turn a question back to a person.",
+          "es": "Interpreta 呢 con toda la oración. También puede devolver una pregunta cuando sigue a una persona o un tema."
+        }
+      ],
+      "patterns": [
+        "action + 呢"
+      ],
+      "examples": [
+        "g25-1-6.1.3-3-example-1",
+        "g25-1-6.1.3-3-example-2",
+        "g25-1-6.1.3-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u16-l4",
+        "everyday": "ev25-u17-l1"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.6.3-1",
+        "g25-1-2.7.1-1",
+        "g25-1-6.1.3-1",
+        "g25-1-6.1.3-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.3-3-example-1",
+          "blankAt": 2,
+          "options": [
+            "呢",
+            "吗",
+            "了"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.3-3-example-2",
+          "blankAt": 2,
+          "options": [
+            "呢",
+            "吗",
+            "了"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-6.1.3-3-example-3",
+          "blankAt": 3,
+          "options": [
+            "呢",
+            "吗",
+            "了"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-6.1.3-3-example-3"
+        }
+      ]
     },
     {
       "id": "g25-1-7.1-1",
       "level": 1,
       "section": "7.1",
-      "officialText": "钱数表示法"
+      "officialText": "钱数表示法",
+      "title": {
+        "en": "Saying prices",
+        "es": "Decir precios"
+      },
+      "explanation": {
+        "en": "元 and colloquial 块 count whole yuan. 角 or colloquial 毛 names a tenth of a yuan. Ask 多少钱 to request a price.",
+        "es": "元 y el coloquial 块 cuentan yuanes enteros. 角 o el coloquial 毛 nombra una décima de yuan. Pregunta 多少钱 para pedir el precio."
+      },
+      "commonErrors": [
+        {
+          "en": "Do not add 个 between the number and 元 or 块.",
+          "es": "Evita añadir 个 entre el número y 元 o 块."
+        }
+      ],
+      "patterns": [
+        "number + 元 / 块 (+ 角 / 毛)"
+      ],
+      "examples": [
+        "g25-1-7.1-1-example-1",
+        "g25-1-7.1-1-example-2",
+        "g25-1-7.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u17-l1",
+        "everyday": "ev25-u17-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.1-1-example-1",
+          "blankAt": 5,
+          "options": [
+            "元",
+            "块",
+            "个"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.1-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "块",
+            "元",
+            "个"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.1-1-example-3",
+          "blankAt": 4,
+          "options": [
+            "元",
+            "块",
+            "个"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-7.1-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-7.1-2",
       "level": 1,
       "section": "7.1",
-      "officialText": "序数表达法1：第+数词"
+      "officialText": "序数表达法1：第+数词",
+      "title": {
+        "en": "Ordinals with 第",
+        "es": "Ordinales con 第"
+      },
+      "explanation": {
+        "en": "Put 第 before the number to indicate a position in a sequence. The measured item or noun follows it.",
+        "es": "Pon 第 antes del número para indicar una posición en una secuencia. Lo que se ordena va después."
+      },
+      "commonErrors": [
+        {
+          "en": "第 goes before the number, as in 第一课. 一课 alone does not mean first lesson.",
+          "es": "第 va antes del número, como en 第一课. 一课 por sí solo no significa «primera lección»."
+        }
+      ],
+      "patterns": [
+        "第 + number (+ noun)"
+      ],
+      "examples": [
+        "g25-1-7.1-2-example-1",
+        "g25-1-7.1-2-example-2",
+        "g25-1-7.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u16-l2",
+        "everyday": "ev25-u16-l3"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-2.4-1",
+        "g25-1-3.1.2-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.1-2-example-1",
+          "blankAt": 2,
+          "options": [
+            "第",
+            "一",
+            "课"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.1-2-example-2",
+          "blankAt": 5,
+          "options": [
+            "第",
+            "一",
+            "课"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.1-2-example-3",
+          "blankAt": 2,
+          "options": [
+            "第",
+            "一",
+            "课"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-7.1-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-1-7.2-1",
       "level": 1,
       "section": "7.2",
-      "officialText": "（1）年、月、日、星期表示法"
+      "officialText": "（1）年、月、日、星期表示法",
+      "title": {
+        "en": "Calendar dates and weekdays",
+        "es": "Fechas y días de la semana"
+      },
+      "explanation": {
+        "en": "The larger unit generally comes first. 日 and 号 can both mark a date. Use 星期 followed by a day number or 日 / 天 for Sunday.",
+        "es": "La unidad mayor suele ir primero. 日 y 号 pueden marcar una fecha. Usa 星期 seguido del número del día o de 日 / 天 para el domingo."
+      },
+      "commonErrors": [
+        {
+          "en": "June 3 is 六月三日 or 六月三号. Keep the month before the day.",
+          "es": "El tres de junio se dice 六月三日 o 六月三号. Pon el mes antes del día."
+        }
+      ],
+      "patterns": [
+        "year + 年 · month + 月 · day + 日 / 号 · 星期 + day"
+      ],
+      "examples": [
+        "g25-1-7.2-1-example-1",
+        "g25-1-7.2-1-example-2",
+        "g25-1-7.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u12-l2",
+        "everyday": "ev25-u12-l2"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-7.2-2"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.2-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "月",
+            "年",
+            "号"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.2-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "号",
+            "月",
+            "年"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.2-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "星期日",
+            "月",
+            "年"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-7.2-1-example-1"
+        }
+      ]
     },
     {
       "id": "g25-1-7.2-2",
       "level": 1,
       "section": "7.2",
-      "officialText": "（2）钟点表示法"
+      "officialText": "（2）钟点表示法",
+      "title": {
+        "en": "Clock time",
+        "es": "La hora del reloj"
+      },
+      "explanation": {
+        "en": "Use 点 after the hour and 分 after minutes. 半 after 点 means thirty minutes past the hour.",
+        "es": "Usa 点 después de la hora y 分 después de los minutos. 半 después de 点 indica treinta minutos pasados de la hora."
+      },
+      "commonErrors": [
+        {
+          "en": "Distinguish 三点, which is three o'clock, from 三小时, which is a three-hour duration.",
+          "es": "Distingue 三点, que son las tres, de 三小时, que indica una duración de tres horas."
+        }
+      ],
+      "patterns": [
+        "hour + 点 + minutes / 半"
+      ],
+      "examples": [
+        "g25-1-7.2-2-example-1",
+        "g25-1-7.2-2-example-2",
+        "g25-1-7.2-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h25-u14-l1",
+        "everyday": "ev25-u15-l1"
+      },
+      "review": "pending",
+      "contrastWith": [
+        "g25-1-7.2-1"
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.2-2-example-1",
+          "blankAt": 3,
+          "options": [
+            "半",
+            "点",
+            "分"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.2-2-example-2",
+          "blankAt": 4,
+          "options": [
+            "分",
+            "点",
+            "半"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-1-7.2-2-example-3",
+          "blankAt": 2,
+          "options": [
+            "点",
+            "分",
+            "半"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-1-7.2-2-example-1"
+        }
+      ]
     },
     {
       "id": "g25-2-1.1-1",

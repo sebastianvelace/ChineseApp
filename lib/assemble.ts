@@ -1,17 +1,17 @@
-import { allRadicals, allUnits, contentTokens, findLesson, firstTone, getDialogue, getLearnable, getSentence, isName, learnableByHanzi, radicalFor, radicalIsMeaningful } from "./content";
+import { allRadicals, courseUnits, contentTokens, findLesson, firstTone, getDialogue, getLearnable, getSentence, isName, learnableByHanzi, radicalFor, radicalIsMeaningful } from "./content";
+import { getGrammarPoint } from "./grammar";
 import { canonicalContentId } from "./content-ids";
 import { firstNumberedTone, markPinyin, toneless, withFirstTone } from "./pinyin";
-import { pickStroke } from "./stroke-pack";
+import { hasStroke, pickStroke } from "./stroke-pack";
 import { shuffle } from "./shuffle";
 import type { ExerciseItem, Lesson, Review, Unit } from "./types";
 
 function introducedIds(lessonId: string): string[] {
-  const units = allUnits();
-  const unit = units.find((item) => item.lessons.some((lesson) => lesson.id === lessonId));
+  const unit = findLesson(lessonId)?.unit;
+  const units = unit ? courseUnits(unit.id) : [];
   if (!unit) return [];
   const ids: string[] = [];
   for (const item of units) {
-    if (item.trackId !== unit.trackId) continue;
     for (const lesson of item.lessons) {
       ids.push(...lesson.targetWordIds, ...lesson.supportTargetIds);
       if (lesson.id === lessonId) return [...new Set(ids)];
@@ -227,10 +227,30 @@ export function assembleLesson(lessonId: string, seenWordIds: readonly string[] 
     const blank = blankItem(blankSentence.id, lesson.sentenceIds, lesson.targetWordIds, `${lesson.id}:blank:${blankSentence.id}`);
     if (blank) items.push(blank);
   }
+  if (lesson.grammarPointId) items.push(...assembleGrammarPoint(lesson.grammarPointId));
   items.push(...radicalItems(lesson.id, targets));
-  const stroke = strokeTarget(targets);
-  if (stroke) items.push({ type: "stroke", char: stroke.char, itemId: stroke.itemId });
+  if (lesson.writing) {
+    for (const char of lesson.writing) {
+      if (!hasStroke(char)) continue;
+      const itemId = pool.find((id) => getLearnable(id)?.hanzi.includes(char));
+      items.push(itemId ? { type: "stroke", char, itemId } : { type: "stroke", char });
+    }
+  } else {
+    const stroke = strokeTarget(targets);
+    if (stroke) items.push({ type: "stroke", char: stroke.char, itemId: stroke.itemId });
+  }
   return items;
+}
+
+export function assembleGrammarPoint(id: string): ExerciseItem[] {
+  return (getGrammarPoint(id)?.exercises ?? []).flatMap((exercise): ExerciseItem[] => {
+    if (exercise.type === "order") {
+      const item = buildItem(exercise.sentenceId, `${id}:order`);
+      return item ? [item] : [];
+    }
+    return [{ type: "blank", sentenceId: exercise.sentenceId, blankAt: exercise.blankAt,
+      options: shuffle(exercise.options, `${id}:${exercise.sentenceId}`) }];
+  });
 }
 
 function toneItems(targets: string[], setLesson: boolean): ExerciseItem[] {

@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { allUnits } from "../../lib/content";
+import { courseUnits } from "../../lib/content";
 import { finishOnboarding } from "./helpers";
 
 test.beforeEach(async ({ page }) => {
@@ -46,7 +46,7 @@ test("a situation is locked until the learner reaches its vocabulary", async ({ 
 });
 
 test("a situation walks through a conversation", async ({ page }) => {
-  const units = allUnits().filter((unit) => unit.trackId === "hsk");
+  const units = courseUnits("hsk1-u11");
   const taxiUnit = units.findIndex((unit) => unit.id === "hsk1-u11");
   const lessonIds = units.slice(0, taxiUnit + 1).flatMap((unit) => unit.lessons.map((lesson) => lesson.id));
   await page.addInitScript((ids) => {

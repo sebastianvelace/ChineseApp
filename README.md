@@ -1,13 +1,13 @@
 # Hanlu 汉路
 
-Mobile-first web app for learning Mandarin Chinese, in Spanish or English. It offers an introductory HSK course based on the earlier 150-word curriculum, plus an Everyday path, spaced repetition, writing practice and graded readings. Progress stays on the device; no account is needed.
+Mobile-first web app for learning Mandarin Chinese, in Spanish or English. It offers a course covering the 300 vocabulary entries in the 2025 HSK 1 syllabus, plus an Everyday path, spaced repetition, writing practice and graded readings. Progress stays on the device; no account is needed.
 
 Live: https://hanlu-alpha.vercel.app
 
 ## Features
 
 **Learn**
-- Two paths: **HSK** (the introductory exam track) and **Everyday** (phrases for real situations first).
+- Two paths: **HSK** (the 2025 HSK 1 track) and **Everyday** (phrases for real situations first).
 - Units shown as cards with their topics and a progress line. Each lesson opens with "what you'll learn" and ends with "what you learned".
 - Exercises: meaning, pinyin, tones (by ear, no tone marks on screen), sentence building with distractor tiles, fill in the blank, matching, radicals, and stroke order with per-stroke feedback.
 - Missed questions come back in a review phase; a failed attempt shows the words you missed and a "review only my mistakes" drill.
@@ -25,7 +25,7 @@ Live: https://hanlu-alpha.vercel.app
 - Situations: short real-life conversations where you pick your reply.
 
 **Read**
-- Ten graded HSK 1 readings, with vocabulary checked against the point where each reading appears.
+- Twenty new graded HSK 1 readings plus the original library, with vocabulary checked at each placement in both tracks.
 - Pinyin above each word, simplified/traditional, word spacing, text size, sentence translation on tap, per-word card with strokes and "add to my review", and read-aloud with the current sentence highlighted (0.5×–1.5×).
 
 **Everywhere**

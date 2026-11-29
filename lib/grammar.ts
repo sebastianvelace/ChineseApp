@@ -31,6 +31,9 @@ export function grammarRound(hub: GrammarHub, seed: string): GrammarExercise[] {
   return shuffle(hub.exercises, `${hub.id}:${seed}`).map((exercise) => ({ ...exercise, options: shuffle(exercise.options, `${hub.id}:${exercise.prompt}:${seed}`) }));
 }
 
+export type PointExercise = { type: "cloze"; sentenceId: string; blankAt: number; options: string[] }
+  | { type: "order"; sentenceId: string };
+
 export type GrammarPoint = {
   id: string;
   level: number;
@@ -42,10 +45,14 @@ export type GrammarPoint = {
   examples?: string[];
   commonErrors?: Localized[];
   contrastWith?: string[];
-  exercises?: { type: string }[];
+  exercises?: PointExercise[];
   taughtIn?: Record<string, string>;
 };
 
 export function allGrammarPoints(): readonly GrammarPoint[] {
-  return pointsJson.points;
+  return pointsJson.points as GrammarPoint[];
+}
+
+export function getGrammarPoint(id: string): GrammarPoint | undefined {
+  return allGrammarPoints().find((point) => point.id === id);
 }

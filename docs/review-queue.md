@@ -2,42 +2,803 @@
 
 Check meaning, idiomatic wording, pinyin and the Spanish and English translations. Distractors may contain deliberate errors.
 
-## hsk1-u02
+## h25-u01
 
+- `h25-intro-1` 你好！
+- `h25-intro-2` 您好！
+- `h25-intro-3` 我是老师。
+- `h25-intro-4` 你是老师吗？
+- `g25-1-2.3.2-1-example-1` 我是老师。
+- `g25-1-2.3.2-1-example-2` 你是老师吗？
+- `g25-1-2.3.2-1-example-3` 老师，您好！
+- `g25-1-5.1.1-4-example-1` 您好！
+- `g25-1-5.1.1-4-example-2` 你好！
+- `g25-1-5.1.1-4-example-3` 好！
+- `g25-1-5.2.1-1-example-1` 我是老师。
+- `g25-1-5.2.1-1-example-2` 你是王老师。
+- `g25-1-5.2.1-1-example-3` 我是李明。
+- `g25-1-5.2.2-1-example-1` 你是老师吗？
+- `g25-1-5.2.2-1-example-2` 我是李明吗？
+- `g25-1-5.2.2-1-example-3` 老师，您好吗？
+- `read25-01-s1` 李明：老师，您好！
+- `read25-01-s2` 王兰：你好！我是王老师。你是李明吗？
+- `read25-01-s3` 李明：是。王老师，对不起！
+- `read25-01-s4` 王兰：没关系，没事。再见！
+- `read25-01-s5` 李明：谢谢老师。再见！
+- `h25-u01-dialogue-1` 您好，您是王老师吗？
+- `h25-u01-dialogue-2` 是。你好，李明！
+- `w-没事-mei2shi4` 没事 (méishì)
+- `w-你好-ni3hao3` 你好 (nǐhǎo)
+- `w-您-nin2` 您 (nín)
+- Grammar `g25-1-2.3.2-1` Personal pronouns (lesson h25-u01-l2)
+- Grammar `g25-1-5.1.1-4` Short complete expressions (lesson h25-u01-l1)
+- Grammar `g25-1-5.2.1-1` Making a statement (lesson h25-u01-l3)
+- Grammar `g25-1-5.2.2-1` Yes or no with 吗 (lesson h25-u01-l4)
+- Culture note `h25-u01-tt`
+- Reading check `read25-01` 王兰是老师吗？ (choices: 是 / 不是 / 再见)
+
+## h25-u02
+
+- `g25-1-2.3.1-1-example-1` 你叫什么名字？
+- `g25-1-2.3.1-1-example-2` 你学什么？
+- `g25-1-2.3.1-1-example-3` 你认识什么人？
+- `g25-1-4.1-1-example-1` 我叫李明。
+- `g25-1-4.1-1-example-2` 王老师很高兴。
+- `g25-1-4.1-1-example-3` 你叫什么名字？
+- `g25-1-5.1.1-2-example-1` 王兰很高兴。
+- `g25-1-5.1.1-2-example-2` 您很好。
+- `g25-1-5.1.1-2-example-3` 我很好。
+- `g25-1-5.3.1-1-example-1` 我是老师。
+- `g25-1-5.3.1-1-example-2` 您是王老师吗？
+- `g25-1-5.3.1-1-example-3` 我是李明。
+- `read25-02-s1` 王兰：你好！请问，你叫什么名字？
+- `read25-02-s2` 李明：我叫李明。你呢？
+- `read25-02-s3` 王兰：我叫王兰。我是中国人。我学汉语，你也学汉语吗？
+- `read25-02-s4` 李明：是，我学中文。很高兴认识你！
+- `read25-02-s5` 王兰：我也很高兴。再见！
+- `h25-u02-dialogue-1` 你叫什么名字？
+- `h25-u02-dialogue-2` 我叫王兰。很高兴认识你。
+- `w-对-dui4` 对 (duì)
+- `w-请问-qing3wen4` 请问 (qǐngwèn)
+- `w-中文-zhong1wen2` 中文 (zhōngwén)
 - `meet` turn 2, intentional distractor: 我是不中国人。
+- Grammar `g25-1-2.3.1-1` Question words inside a clause (lesson h25-u02-l4)
+- Grammar `g25-1-4.1-1` What the sentence is about (lesson h25-u02-l3)
+- Grammar `g25-1-5.1.1-2` An adjectival sentence (lesson h25-u02-l2)
+- Grammar `g25-1-5.3.1-1` Identification with 是 (lesson h25-u02-l1)
+- Culture note `h25-u02-tt`
+- Reading check `read25-02` 王兰学什么？ (choices: 老师 / 汉语 / 名字)
 
-## hsk1-u06
+## h25-u03
 
+- `g25-1-3.1.1-4-example-1` 王兰学汉语。
+- `g25-1-3.1.1-4-example-2` 我很高兴。
+- `g25-1-3.1.1-4-example-3` 李明认识老师。
+- `g25-1-4.3-1-example-1` 我学汉语。
+- `g25-1-4.3-1-example-2` 我认识你。
+- `g25-1-4.3-1-example-3` 你认识老师吗？
+- `g25-1-5.1.1-1-example-1` 王兰学汉语。
+- `g25-1-5.1.1-1-example-2` 我叫李明。
+- `g25-1-5.1.1-1-example-3` 你叫什么名字？
+- `g25-1-5.2.2-2-example-1` 你叫什么名字？
+- `g25-1-5.2.2-2-example-2` 您叫什么？
+- `g25-1-5.2.2-2-example-3` 你学什么？
+- `read25-03-s1` 大家好！我叫王兰，是学生。
+- `read25-03-s2` 李明是我的同学，也是我的朋友。
+- `read25-03-s3` 我们学汉语。她们也学汉语。
+- `read25-03-s4` 王先生是我们的老师。他是中国人。
+- `read25-03-s5` 我们很高兴认识他。
+- `h25-u03-dialogue-1` 他是你的老师吗？
+- `h25-u03-dialogue-2` 不是。他是我的同学。
+- `w-大家-da4jia1` 大家 (dàjiā)
+- `w-给-gei3` 给 (gěi)
+- `w-好看-hao3kan4` 好看 (hǎokàn)
+- `w-她们-ta1men5` 她们 (tāmen)
+- `w-问-wen4` 问 (wèn)
+- Grammar `g25-1-3.1.1-4` Subject and predicate as a phrase (lesson h25-u03-l1)
+- Grammar `g25-1-4.3-1` What receives an action (lesson h25-u03-l2)
+- Grammar `g25-1-5.1.1-1` A verbal sentence (lesson h25-u03-l3)
+- Grammar `g25-1-5.2.2-2` Questions that ask for details (lesson h25-u03-l4)
+- Culture note `h25-u03-tt`
+- Reading check `read25-03` 王先生是老师吗？ (choices: 是学生 / 是朋友 / 是老师)
+
+## h25-u04
+
+- `g25-1-2.9.1-1-example-1` 您是我的老师吗？
+- `g25-1-2.9.1-1-example-2` 王兰是我的老师。
+- `g25-1-2.9.1-1-example-3` 李明是你的老师吗？
+- `g25-1-2.9.2-1-example-1` 我学了汉语。
+- `g25-1-2.9.2-1-example-2` 我见了老师。
+- `g25-1-2.9.2-1-example-3` 我问了老师。
+- `g25-1-3.1.1-2-example-1` 我的老师是王老师。
+- `g25-1-3.1.1-2-example-2` 李明的老师很好。
+- `g25-1-3.1.1-2-example-3` 你的老师叫王兰。
+- `g25-1-5.4.1-1-example-1` 我叫李明，我学汉语。
+- `g25-1-5.4.1-1-example-2` 王老师很高兴，我很好。
+- `g25-1-5.4.1-1-example-3` 我叫王兰，你叫什么名字？
+- `read25-04-s1` 王老师：我们有多少个学生？
+- `read25-04-s2` 李明：我们有十个学生。您问王兰。
+- `read25-04-s3` 王兰：对，十个学生，两个老师。
+- `read25-04-s4` 王老师：你们学生有几个人学汉语？
+- `read25-04-s5` 王兰：有九个人学汉语。
+- `h25-u04-dialogue-1` 你们有几个老师？
+- `h25-u04-dialogue-2` 两个。
+- `w-百-bai3` 百 (bǎi)
+- `w-半-ban4` 半 (bàn)
+- `w-千-qian1` 千 (qiān)
+- Grammar `g25-1-2.9.1-1` Possession and attributes with 的 (lesson h25-u04-l2)
+- Grammar `g25-1-2.9.2-1` The verb particle 了 (lesson h25-u04-l4)
+- Grammar `g25-1-3.1.1-2` The noun comes after its modifier (lesson h25-u04-l3)
+- Grammar `g25-1-5.4.1-1` Two clauses without a connector (lesson h25-u04-l1)
+- Culture note `h25-u04-tt`
+- Reading check `read25-04` 有几个老师？ (choices: 两个 / 十个 / 九个)
+
+## h25-u05
+
+- `g25-1-2.4-1-example-1` 我们有两个老师。
+- `g25-1-2.4-1-example-2` 我们有二十个学生。
+- `g25-1-2.4-1-example-3` 我们有一百零五个学生。
+- `g25-1-2.7.2-1-example-1` 我和王兰去。
+- `g25-1-2.7.2-1-example-2` 他对我很好。
+- `g25-1-2.7.2-1-example-3` 我和朋友学汉语。
+- `g25-1-3.1.1-1-example-1` 老师和学生学汉语。
+- `g25-1-3.1.1-1-example-2` 我和王兰是同学。
+- `g25-1-3.1.1-1-example-3` 爸爸和妈妈很高兴。
+- `g25-1-3.1.2-1-example-1` 我有三个朋友。
+- `g25-1-3.1.2-1-example-2` 你们有几个老师？
+- `g25-1-3.1.2-1-example-3` 我们有两个学生。
+- `read25-05-s1` 我叫李明，我家有五口人。
+- `read25-05-s2` 我家有爸爸、妈妈、姐姐、弟弟和我。
+- `read25-05-s3` 姐姐是老师，弟弟是学生。
+- `read25-05-s4` 我没有哥哥。王兰有一个哥哥。
+- `read25-05-s5` 我们很高兴认识王兰的家人。
+- `h25-u05-dialogue-1` 你家有几口人？
+- `h25-u05-dialogue-2` 三口人：妈妈、爸爸和我。
+- `w-弟弟-di4di5` 弟弟 (dìdi)
+- `w-哥哥-ge1ge5` 哥哥 (gēge)
+- `w-家人-jia1ren2` 家人 (jiārén)
+- `w-姐姐-jie3jie5` 姐姐 (jiějie)
+- `w-口-kou3` 口 (kǒu)
+- `w-它们-ta1men5` 它们 (tāmen)
+- `w-早上-zao3shang5` 早上 (zǎoshang)
+- Grammar `g25-1-2.4-1` Numbers and two forms of two (lesson h25-u05-l1)
+- Grammar `g25-1-2.7.2-1` Company and attitude (lesson h25-u05-l4)
+- Grammar `g25-1-3.1.1-1` Coordinated phrases (lesson h25-u05-l3)
+- Grammar `g25-1-3.1.2-1` Number and measure phrases (lesson h25-u05-l2)
+- Culture note `h25-u05-tt`
+- Reading check `read25-05` 李明家有几口人？ (choices: 四口人 / 五口人 / 三口人)
+
+## h25-u06
+
+- `g25-1-2.6.1-1-example-1` 她很高兴。
+- `g25-1-2.6.1-1-example-2` 爸爸有点儿忙。
+- `g25-1-2.6.1-1-example-3` 她今天很忙。
+- `g25-1-2.6.2-1-example-1` 我们都是学生。
+- `g25-1-2.6.2-1-example-2` 她们都很忙。
+- `g25-1-2.6.2-1-example-3` 我们都学汉语。
+- `g25-1-4.2-2-example-1` 我学习汉语。
+- `g25-1-4.2-2-example-2` 爸爸很忙。
+- `g25-1-4.2-2-example-3` 我们都很高兴。
+- `g25-1-4.4-1-example-1` 我是一个学生。
+- `g25-1-4.4-1-example-2` 她是我的老师。
+- `g25-1-4.4-1-example-3` 我有两个朋友。
+- `read25-06-s1` 我妹妹七岁。她是个很好的孩子。
+- `read25-06-s2` 她的朋友也七岁。她们都是学生。
+- `read25-06-s3` 爸爸今天有点儿忙，妈妈不忙。
+- `read25-06-s4` 妈妈认识妹妹的朋友，她很高兴。
+- `h25-u06-dialogue-1` 你弟弟多大了？
+- `h25-u06-dialogue-2` 他六岁。
+- `w-孩子-hai2zi5` 孩子 (háizi)
+- `w-忙-mang2` 忙 (máng)
+- `w-妹妹-mei4mei5` 妹妹 (mèimei)
+- `w-女士-nv3shi4` 女士 (nǚshì)
+- `w-它-ta1` 它 (tā)
+- `w-小朋友-xiao3peng2you5` 小朋友 (xiǎopéngyou)
+- `w-有点儿-you3dian3r` 有点儿 (yǒudiǎnr)
+- Grammar `g25-1-2.6.1-1` Degrees of description (lesson h25-u06-l3)
+- Grammar `g25-1-2.6.2-1` All of them with 都 (lesson h25-u06-l1)
+- Grammar `g25-1-4.2-2` Actions and descriptions as predicates (lesson h25-u06-l2)
+- Grammar `g25-1-4.4-1` What modifies a noun (lesson h25-u06-l4)
+- Culture note `h25-u06-tt`
+- Reading check `read25-06` 妹妹几岁？ (choices: 六岁 / 八岁 / 七岁)
+
+## h25-u07
+
+- `g25-1-2.6.5-1-example-1` 我学汉语，他也学汉语。
+- `g25-1-2.6.5-1-example-2` 她还想喝茶。
+- `g25-1-2.6.5-1-example-3` 我也想喝茶。
+- `g25-1-5.2.2-3-example-1` 你喝不喝茶？
+- `g25-1-5.2.2-3-example-2` 你有没有茶？
+- `g25-1-5.2.2-3-example-3` 你是不是学生？
+- `g25-1-5.3.2-1-example-1` 我有一个哥哥。
+- `g25-1-5.3.2-1-example-2` 她没有弟弟。
+- `g25-1-5.3.2-1-example-3` 我家有五口人。
+- `g25-1-5.4.2-1-example-1` 我学汉语，她也学。
+- `g25-1-5.4.2-1-example-2` 妈妈喝茶，我也喝茶。
+- `g25-1-5.4.2-1-example-3` 老师很高兴，我也很高兴。
+- `read25-07-s1` 早上，我想吃面包，也想喝牛奶。
+- `read25-07-s2` 爸爸不喝牛奶，他想喝茶。
+- `read25-07-s3` 妈妈想吃包子。我妹妹要两个鸡蛋。
+- `read25-07-s4` 我给妹妹一个鸡蛋，她说谢谢。
+- `h25-u07-dialogue-1` 你想吃什么？
+- `h25-u07-dialogue-2` 我想吃一个包子，也想喝茶。
+- `w-包子-bao1zi5` 包子 (bāozi)
+- `w-鸡蛋-ji1dan4` 鸡蛋 (jīdàn)
+- `w-面包-mian4bao1` 面包 (miànbāo)
+- `w-男-nan2` 男 (nán)
+- `w-男朋友-nan2peng2you5` 男朋友 (nánpéngyou)
+- `w-牛奶-niu2nai3` 牛奶 (niúnǎi)
+- `w-女-nv3` 女 (nǚ)
+- `w-女朋友-nv3peng2you5` 女朋友 (nǚpéngyou)
+- `w-要-yao4` 要 (yào)
+- Grammar `g25-1-2.6.5-1` Adding with 也 and 还 (lesson h25-u07-l2)
+- Grammar `g25-1-5.2.2-3` Yes–no without 吗 (lesson h25-u07-l3)
+- Grammar `g25-1-5.3.2-1` Possession with 有 (lesson h25-u07-l1)
+- Grammar `g25-1-5.4.2-1` A second clause with 也 (lesson h25-u07-l4)
+- Culture note `h25-u07-tt`
+- Reading check `read25-07` 爸爸想喝什么？ (choices: 茶 / 牛奶 / 两个鸡蛋)
+
+## h25-u08
+
+- `g25-1-2.2.1-2-example-1` 我想喝茶。
+- `g25-1-2.2.1-2-example-2` 我要两个包子。
+- `g25-1-2.2.1-2-example-3` 我不想去。
+- `g25-1-2.5.1-2-example-1` 我要一杯茶。
+- `g25-1-2.5.1-2-example-2` 我喝两杯茶。
+- `g25-1-2.5.1-2-example-3` 她想喝三杯牛奶。
+- `g25-1-3.1.1-3-example-1` 我学汉语。
+- `g25-1-3.1.1-3-example-2` 她喝茶。
+- `g25-1-3.1.1-3-example-3` 我吃包子。
+- `g25-1-5.3.5-1-example-1` 我给妹妹一个鸡蛋。
+- `g25-1-5.3.5-1-example-2` 他给我一杯茶。
+- `g25-1-5.3.5-1-example-3` 老师给我一个包子。
+- `hsk1-u08-l2-s03` 你中午吃什么？ (accepted variants: 中午你吃什么？)
+- `read25-08-s1` 中午我和王兰去饭店吃午饭。
+- `read25-08-s2` 王兰要一杯茶，也要一些水果。
+- `read25-08-s3` 我想吃饺子。饭店的饺子很好吃。
+- `read25-08-s4` 王兰想吃一个苹果，我也想吃一个。
+- `h25-u08-dialogue-1` 你喝不喝茶？
+- `h25-u08-dialogue-2` 喝。我要一杯茶。
+- `w-饺子-jiao3zi5` 饺子 (jiǎozi)
+- `w-面条儿-mian4tiao2r` 面条儿 (miàntiáor)
+- `w-午饭-wu3fan4` 午饭 (wǔfàn)
+- `w-新-xin1` 新 (xīn)
+- `w-一些-yi1xie1` 一些 (yīxiē)
+- Grammar `g25-1-2.2.1-2` Wanting and intending (lesson h25-u08-l2)
+- Grammar `g25-1-2.5.1-2` A cup of something (lesson h25-u08-l3)
+- Grammar `g25-1-3.1.1-3` Verb followed by its object (lesson h25-u08-l1)
+- Grammar `g25-1-5.3.5-1` Giving with two objects (lesson h25-u08-l4)
+- Culture note `h25-u08-tt`
+- Reading check `read25-08` 王兰想吃什么？ (choices: 鸡蛋 / 苹果 / 饺子)
+
+## h25-u09
+
+- `g25-1-2.2.1-3-example-1` 我可以去吗？
+- `g25-1-2.2.1-3-example-2` 你可以问老师。
+- `g25-1-2.2.1-3-example-3` 明天见，可以吗？
+- `g25-1-2.6.6-1-example-1` 我不是老师。
+- `g25-1-2.6.6-1-example-2` 我没有哥哥。
+- `g25-1-2.6.6-1-example-3` 我昨天没去。
 - `hsk1-u06-l1-s02` 你喝水吗？
+- `hsk1-u07-l1-s04` 昨天我很好。 (accepted variants: 我昨天很好。)
+- `read25-09-s1` 今天是星期日，昨天是星期六。
+- `read25-09-s2` 我昨天见了王兰，她今天很忙。
+- `read25-09-s3` 明天是星期一，我们可以见。
+- `read25-09-s4` 今年十二月，我们还想见老师。
+- `h25-u09-dialogue-1` 今天星期几？
+- `h25-u09-dialogue-2` 今天星期日。
+- `w-不要-bu4yao4` 不要 (bùyào)
+- `w-饭-fan4` 饭 (fàn)
+- `w-可以-ke3yi3` 可以 (kěyǐ)
+- `w-星期日-xing1qi1ri4` 星期日 (xīngqīrì)
+- `w-一半-yi1ban4` 一半 (yībàn)
+- `w-做饭-zuo4fan4` 做饭 (zuòfàn)
+- Grammar `g25-1-2.2.1-3` Permission with 可以 (lesson h25-u09-l2)
+- Grammar `g25-1-2.6.6-1` Negating actions and existence (lesson h25-u09-l1)
+- Culture note `h25-u09-tt`
+- Reading check `read25-09` 今天星期几？ (choices: 星期六 / 星期一 / 星期日)
+
+## h25-u10
+
+- `g25-1-2.5.2-1-example-1` 我弟弟五岁。
+- `g25-1-2.5.2-1-example-2` 我六点起床。
+- `g25-1-2.5.2-1-example-3` 今天三月五日。
+- `g25-1-4.6.1-1-example-1` 你问一下老师。
+- `g25-1-4.6.1-1-example-2` 你说一下。
+- `g25-1-4.6.1-1-example-3` 你说一下名字。
+- `hsk1-u08-l1-s05` 我上午去。 (accepted variants: 上午我去。)
+- `read25-10-s1` 我早上六点半起床。妈妈七点上班。
+- `read25-10-s2` 上午我喝一杯水。中午我吃午饭。
+- `read25-10-s3` 爸爸下午五点下班。晚上我们吃晚饭。
+- `read25-10-s4` 我晚上十点睡觉。
+- `h25-u10-dialogue-1` 你早上几点起床？
+- `h25-u10-dialogue-2` 六点半。
+- `w-后-hou4` 后 (hòu)
+- `w-明年-ming2nian2` 明年 (míngnián)
+- `w-起床-qi3chuang2` 起床 (qǐchuáng)
+- `w-去年-qu4nian2` 去年 (qùnián)
+- `w-上班-shang4ban1` 上班 (shàngbān)
+- `w-晚饭-wan3fan4` 晚饭 (wǎnfàn)
+- `w-晚上-wan3shang5` 晚上 (wǎnshang)
+- `w-下班-xia4ban1` 下班 (xiàbān)
+- `w-一下-yi1xia4` 一下 (yīxià)
+- `w-早饭-zao3fan4` 早饭 (zǎofàn)
+- Grammar `g25-1-2.5.2-1` Units for time (lesson h25-u10-l3)
+- Grammar `g25-1-4.6.1-1` Counting or briefly doing an action (lesson h25-u10-l4)
+- Culture note `h25-u10-tt`
+- Reading check `read25-10` 我几点睡觉？ (choices: 十点 / 五点 / 七点)
+
+## h25-u11
+
+- `g25-1-4.2-1-example-1` 她七岁。
+- `g25-1-4.2-1-example-2` 今天三月五号。
+- `g25-1-4.2-1-example-3` 我们十个人。
+- `g25-1-5.3.4-1-example-1` 我去饭店吃午饭。
+- `g25-1-5.3.4-1-example-2` 我去学校学汉语。
+- `g25-1-5.3.4-1-example-3` 你去饭店喝茶。
+- `read25-11-s1` 今天是我上汉语课的第一天。
+- `read25-11-s2` 上午八点，我和同学去学校上课。
+- `read25-11-s3` 我们和王老师读书、写汉字。
+- `read25-11-s4` 十点下课，我和王兰吃早饭。
+- `h25-u11-dialogue-1` 你今天上什么课？
+- `h25-u11-dialogue-2` 我上汉语课。
+- `w-第-di4` 第 (dì)
+- `w-读书-du2shu1` 读书 (dúshū)
+- `w-课-ke4` 课 (kè)
+- `w-上课-shang4ke4` 上课 (shàngkè)
+- `w-晚-wan3` 晚 (wǎn)
+- `w-下课-xia4ke4` 下课 (xiàkè)
+- `w-小时-xiao3shi2` 小时 (xiǎoshí)
+- `w-星期天-xing1qi1tian1` 星期天 (xīngqītiān)
+- `w-早-zao3` 早 (zǎo)
+- Grammar `g25-1-4.2-1` A noun phrase can be the predicate (lesson h25-u11-l4)
+- Grammar `g25-1-5.3.4-1` Actions in order with a purpose (lesson h25-u11-l1)
+- Culture note `h25-u11-tt`
+- Reading check `read25-11` 我们几点去学校？ (choices: 九点 / 八点 / 十点)
+
+## h25-u12
+
+- `g25-1-2.8.1-1-example-1` 李明和王兰学汉语。
+- `g25-1-2.8.1-1-example-2` 爸爸和妈妈在家。
+- `g25-1-2.8.1-1-example-3` 我和你都是学生。
+- `g25-1-3.1.2-2-example-1` 我在家喝茶。
+- `g25-1-3.1.2-2-example-2` 他对妈妈很好。
+- `g25-1-3.1.2-2-example-3` 我和同学上课。
+- `g25-1-5.1.1-3-example-1` 今天星期日。
+- `g25-1-5.1.1-3-example-2` 小朋友六岁。
+- `g25-1-5.1.1-3-example-3` 今天五月二号。
+- `g25-1-7.2-1-example-1` 今天六月三日。
+- `g25-1-7.2-1-example-2` 明天五月二号。
+- `g25-1-7.2-1-example-3` 今天星期日。
+- `hsk1-u07-l3-s04` 我们现在去。 (accepted variants: 现在我们去。)
+- `read25-12-s1` 王兰：请问，学校在哪儿？
+- `read25-12-s2` 李明：学校在这边，饭店在那边。
+- `read25-12-s3` 王兰：饭店外边有两个人。他们是老师吗？
+- `read25-12-s4` 李明：是。他们是我们学校的老师。
+- `h25-u12-dialogue-1` 请问，学校在哪里？
+- `h25-u12-dialogue-2` 在这里，饭店后面。
+- `w-分-fen1` 分 (fēn)
+- `w-那边-na4bian5` 那边 (nàbian)
+- `w-哪里-na3li3` 哪里 (nǎlǐ)
+- `w-睡-shui4` 睡 (shuì)
+- `w-外边-wai4bian5` 外边 (wàibian)
+- `w-小学-xiao3xue2` 小学 (xiǎoxué)
+- `w-小学生-xiao3xue2sheng1` 小学生 (xiǎoxuéshēng)
+- `w-这边-zhe4bian1` 这边 (zhèbiān)
+- `w-中学-zhong1xue2` 中学 (zhōngxué)
+- `w-中学生-zhong1xue2sheng1` 中学生 (zhōngxuéshēng)
+- Grammar `g25-1-2.8.1-1` Joining words with 和 (lesson h25-u12-l3)
+- Grammar `g25-1-3.1.2-2` Preposition and its object (lesson h25-u12-l4)
+- Grammar `g25-1-5.1.1-3` A nominal sentence (lesson h25-u12-l1)
+- Grammar `g25-1-7.2-1` Calendar dates and weekdays (lesson h25-u12-l2)
+- Culture note `h25-u12-tt`
+- Reading check `read25-12` 饭店外边有几个人？ (choices: 三个人 / 九个人 / 两个人)
+
+## h25-u13
+
+- `g25-1-1.1-1-example-1` 我是小学生。
+- `g25-1-1.1-1-example-2` 今天是第一天。
+- `g25-1-1.1-1-example-3` 我弟弟上小学。
+- `g25-1-1.2-1-example-1` 老师们都在这边。
+- `g25-1-1.2-1-example-2` 他在那边。
+- `g25-1-1.2-1-example-3` 我们去学校。
+- `g25-1-2.7.1-1-example-1` 我在学校学汉语。
+- `g25-1-2.7.1-1-example-2` 她在家睡觉。
+- `g25-1-2.7.1-1-example-3` 学校在那边。
+- `g25-1-4.5-1-example-1` 我今天学汉语。
+- `g25-1-4.5-1-example-2` 她在家喝茶。
+- `g25-1-4.5-1-example-3` 我昨天在学校上课。
+- `read25-13-s1` 今天我和姐姐去商店买衣服。
+- `read25-13-s2` 我问一件衣服多少钱。这件衣服一百元。
+- `read25-13-s3` 姐姐说太贵了。她买了一件便宜的。
+- `read25-13-s4` 新衣服很好看。我也想买一件。
+- `h25-u13-dialogue-1` 请问，这件衣服多少钱？
+- `h25-u13-dialogue-2` 八十元。
+- `w-大学-da4xue2` 大学 (dàxué)
+- `w-大学生-da4xue2sheng1` 大学生 (dàxuéshēng)
+- `w-贵-gui4` 贵 (guì)
+- `w-件-jian4` 件 (jiàn)
+- `w-便宜-pian2yi5` 便宜 (piányi)
+- `w-上学-shang4xue2` 上学 (shàngxué)
+- `w-外-wai4` 外 (wài)
+- `w-元-yuan2` 元 (yuán)
+- `w-这儿-zhe4r` 这儿 (zhèr)
+- Grammar `g25-1-1.1-1` Prefixes 小 and 第 (lesson h25-u13-l4)
+- Grammar `g25-1-1.2-1` Suffixes 们 and 边 (lesson h25-u13-l2)
+- Grammar `g25-1-2.7.1-1` Locations with 在 (lesson h25-u13-l3)
+- Grammar `g25-1-4.5-1` Time and place around the predicate (lesson h25-u13-l1)
+- Culture note `h25-u13-tt`
+- Reading check `read25-13` 这件衣服多少元？ (choices: 一百元 / 八十元 / 九十元)
+
+## h25-u14
+
+- `g25-1-2.5.1-1-example-1` 我家有五口人。
+- `g25-1-2.5.1-1-example-2` 我买了两件衣服。
+- `g25-1-2.5.1-1-example-3` 我们有三个朋友。
+- `g25-1-5.3.4-2-example-1` 我坐出租车去学校。
+- `g25-1-5.3.4-2-example-2` 她坐火车回家。
+- `g25-1-5.3.4-2-example-3` 爸爸开车去饭店。
+- `g25-1-5.4.2-2-example-1` 我想喝茶，还想吃包子。
+- `g25-1-5.4.2-2-example-2` 他去学校，还去商店。
+- `g25-1-5.4.2-2-example-3` 她是学生，还上班。
+- `g25-1-7.2-2-example-1` 我六点半起床。
+- `g25-1-7.2-2-example-2` 现在七点十分。
+- `g25-1-7.2-2-example-3` 下午两点见。
+- `hsk1-u07-l3-s02` 你明天来吗？ (accepted variants: 明天你来吗？)
+- `read25-14-s1` 上午九点，我和妈妈坐火车到北京。
+- `read25-14-s2` 爸爸在火车站外边。他开车来。
+- `read25-14-s3` 我们坐爸爸的车去学校。
+- `read25-14-s4` 下午爸爸开车回家，我坐出租车去饭店。
+- `h25-u14-dialogue-1` 你怎么回家？
+- `h25-u14-dialogue-2` 我坐出租车回家。
+- `w-边-bian1` 边 (biān)
+- `w-到-dao4` 到 (dào)
+- `w-火车-huo3che1` 火车 (huǒchē)
+- `w-那里-na4li3` 那里 (nàlǐ)
+- `w-那儿-na4r` 那儿 (nàr)
+- `taxi` turn 2, correct option: 我是中国人。
+- `taxi` turn 3, prompt: 我们在饭店前面。
+- Grammar `g25-1-2.5.1-1` Classifiers with nouns (lesson h25-u14-l3)
+- Grammar `g25-1-5.3.4-2` The first action tells how (lesson h25-u14-l4)
+- Grammar `g25-1-5.4.2-2` One more fact with 还 (lesson h25-u14-l2)
+- Grammar `g25-1-7.2-2` Clock time (lesson h25-u14-l1)
+- Culture note `h25-u14-tt`
+- Reading check `read25-14` 我下午怎么去饭店？ (choices: 开车 / 坐出租车 / 坐火车)
+
+## h25-u15
+
+- `g25-1-2.3.3-1-example-1` 老师在这里。
+- `g25-1-2.3.3-1-example-2` 饭店在那边。
+- `g25-1-2.3.3-1-example-3` 这些是学生。
+- `g25-1-2.10-1-example-1` 喂，你是王兰吗？
+- `g25-1-2.10-1-example-2` 喂，我是李明。
+- `g25-1-2.10-1-example-3` 喂，你听见了吗？
+- `g25-1-5.3.3-1-example-1` 学校前面是饭店。
+- `g25-1-5.3.3-1-example-2` 饭店后面是学校。
+- `g25-1-5.3.3-1-example-3` 商店那边是火车站。
+- `read25-15-s1` 李明：喂，王兰，你在哪儿？
+- `read25-15-s2` 王兰：我在学校外边。我没听见，你说什么？
+- `read25-15-s3` 李明：王老师在学校吗？我想给她打电话。
+- `read25-15-s4` 王兰：我不知道。她的手机在家。
+- `h25-u15-dialogue-1` 喂，你是王兰吗？
+- `h25-u15-dialogue-2` 是。你是李明吗？
+- `w-卖-mai4` 卖 (mài)
+- `w-那个-na4ge5` 那个 (nàge)
+- `w-哪个-na3ge5` 哪个 (nǎge)
+- `w-那些-na4xie1` 那些 (nàxiē)
+- `w-哪些-na3xie1` 哪些 (nǎxiē)
+- `w-手机-shou3ji1` 手机 (shǒujī)
+- `w-书店-shu1dian4` 书店 (shūdiàn)
+- `w-听见-ting1jian4` 听见 (tīngjiàn)
+- `w-这个-zhe4ge5` 这个 (zhège)
+- `w-这些-zhe4xie1` 这些 (zhèxiē)
+- `w-知道-zhi1dao4` 知道 (zhīdào)
+- `w-选-xuan3` 选 (xuǎn)
+- Grammar `g25-1-2.3.3-1` Demonstratives and groups (lesson h25-u15-l4)
+- Grammar `g25-1-2.10-1` Answering a call with 喂 (lesson h25-u15-l2)
+- Grammar `g25-1-5.3.3-1` Identifying what occupies a place (lesson h25-u15-l1)
+- Culture note `h25-u15-tt`
+- Reading check `read25-15` 王兰在哪儿？ (choices: 学校里 / 在家 / 学校外边)
+
+## h25-u16
+
+- `g25-1-2.6.4-1-example-1` 我想再看电影。
+- `g25-1-2.6.4-1-example-2` 明天我们再去。
+- `g25-1-2.6.4-1-example-3` 你再说一下。
+- `g25-1-5.3.3-2-example-1` 学校外边有两个人。
+- `g25-1-5.3.3-2-example-2` 饭店外边有三个学生。
+- `g25-1-5.3.3-2-example-3` 我家里有一个老师。
+- `g25-1-6.1.3-3-example-1` 他睡觉呢。
+- `g25-1-6.1.3-3-example-2` 妈妈做饭呢。
+- `g25-1-6.1.3-3-example-3` 我听歌呢。
+- `g25-1-7.1-2-example-1` 今天上第一课。
+- `g25-1-7.1-2-example-2` 这是我上课的第一天。
+- `g25-1-7.1-2-example-3` 我看第二课。
+- `read25-16-s1` 星期天我和弟弟去电影院看电影。
+- `read25-16-s2` 下午两点去，四点回家。
+- `read25-16-s3` 电影很好看，电影里的歌也好听。
+- `read25-16-s4` 晚上弟弟想在家看电视，我想再听一下电影里的歌。
+- `h25-u16-dialogue-1` 电影好看吗？
+- `h25-u16-dialogue-2` 很好看。我想再看。
+- `w-穿-chuan1` 穿 (chuān)
+- `w-店-dian4` 店 (diàn)
+- `w-电影院-dian4ying3yuan4` 电影院 (diànyǐngyuàn)
+- `w-歌-ge1` 歌 (gē)
+- `w-好听-hao3ting1` 好听 (hǎotīng)
+- `w-再-zai4` 再 (zài)
+- `w-走-zou3` 走 (zǒu)
+- `cafe` turn 3, prompt: 好的。二十块。
+- `shop` turn 1, intentional distractor: 我想喝杯子。
+- Grammar `g25-1-2.6.4-1` Doing it again with 再 (lesson h25-u16-l3)
+- Grammar `g25-1-5.3.3-2` Saying what exists at a location (lesson h25-u16-l1)
+- Grammar `g25-1-6.1.3-3` An ongoing situation with final 呢 (lesson h25-u16-l4)
+- Grammar `g25-1-7.1-2` Ordinals with 第 (lesson h25-u16-l2)
+- Culture note `h25-u16-tt`
+- Reading check `read25-16` 星期天，我和弟弟去哪儿？ (choices: 电影院 / 饭店 / 学校)
+
+## h25-u17
+
+- `g25-1-2.9.3-1-example-1` 你是学生吗？
+- `g25-1-2.9.3-1-example-2` 我叫王兰，你呢？
+- `g25-1-2.9.3-1-example-3` 我们明天见吧。
+- `g25-1-5.2.4-1-example-1` 太贵了！
+- `g25-1-5.2.4-1-example-2` 她真好！
+- `g25-1-5.2.4-1-example-3` 太热了！
+- `g25-1-6.1.2-1-example-1` 今天下雨了。
+- `g25-1-6.1.2-1-example-2` 天气冷了。
+- `g25-1-6.1.2-1-example-3` 我不去了。
+- `g25-1-7.1-1-example-1` 这件衣服八十元。
+- `g25-1-7.1-1-example-2` 一杯茶三块钱。
+- `g25-1-7.1-1-example-3` 一个包子一元。
+- `read25-17-s1` 昨天的天气非常热，今天很冷。
+- `read25-17-s2` 早上外边下雨了，我和妹妹在家。
+- `read25-17-s3` 妹妹想去学校，我说今天是星期天。
+- `read25-17-s4` 下雨了，我们就在家读书吧。
+- `h25-u17-dialogue-1` 今天外边冷吗？
+- `h25-u17-dialogue-2` 很冷。下雨了。
+- `w-唱-chang4` 唱 (chàng)
+- `w-电话-dian4hua4` 电话 (diànhuà)
+- `w-好玩儿-hao3wan2r` 好玩儿 (hǎowánr)
+- `w-玩-wan2` 玩 (wán)
+- Grammar `g25-1-2.9.3-1` Particles at the end (lesson h25-u17-l4)
+- Grammar `g25-1-5.2.4-1` Exclaiming with 太 or 真 (lesson h25-u17-l2)
+- Grammar `g25-1-6.1.2-1` Announcing a change (lesson h25-u17-l3)
+- Grammar `g25-1-7.1-1` Saying prices (lesson h25-u17-l1)
+- Culture note `h25-u17-tt`
+- Reading check `read25-17` 今天外边冷吗？ (choices: 不冷 / 很冷 / 很热)
+
+## h25-u18
+
+- `g25-1-2.2.2-1-example-1` 我们上汉语课。
+- `g25-1-2.2.2-1-example-2` 她上午上了课。
+- `g25-1-2.2.2-1-example-3` 我昨天生病了。
+- `g25-1-6.1.1-1-example-1` 我昨天买了一本书。
+- `g25-1-6.1.1-1-example-2` 爸爸喝了两杯茶。
+- `g25-1-6.1.1-1-example-3` 她写了三个字。
+- `read25-18-s1` 妈妈今天生病了。上午我和她去医院。
+- `read25-18-s2` 医生说她可以回家休息。
+- `read25-18-s3` 中午我给妈妈一杯水。她喝了水就睡觉。
+- `read25-18-s4` 下午她说没事了。我们都很高兴。
+- `h25-u18-dialogue-1` 你今天去医院吗？
+- `h25-u18-dialogue-2` 不去了。我想在家休息。
+- `w-白天-bai2tian1` 白天 (báitiān)
+- `w-病-bing4` 病 (bìng)
+- `w-狗-gou3` 狗 (gǒu)
+- `w-看病-kan4bing4` 看病 (kànbìng)
+- `w-猫-mao1` 猫 (māo)
+- `w-生病-sheng1bing4` 生病 (shēngbìng)
+- `w-雪-xue3` 雪 (xuě)
+- `w-只-zhi1` 只 (zhī)
+- Grammar `g25-1-2.2.2-1` Separable verbs (lesson h25-u18-l1)
+- Grammar `g25-1-6.1.1-1` Recognizing a completed event (lesson h25-u18-l4)
+- Culture note `h25-u18-tt`
+- Reading check `read25-18` 妈妈去哪儿休息？ (choices: 去学校上课 / 去医院 / 回家休息)
+
+## h25-u19
+
+- `g25-1-2.1.1-1-example-1` 书在桌子上。
+- `g25-1-2.1.1-1-example-2` 我在房间里。
+- `g25-1-2.1.1-1-example-3` 老师在学校外边。
+- `g25-1-2.6.3-1-example-1` 我正在找手机。
+- `g25-1-2.6.3-1-example-2` 他在做饭。
+- `g25-1-2.6.3-1-example-3` 我们正在写字。
+- `g25-1-3.1.2-3-example-1` 杯子在桌子上。
+- `g25-1-3.1.2-3-example-2` 我在学校外边。
+- `g25-1-3.1.2-3-example-3` 她在饭店后面。
+- `g25-1-6.1.3-1-example-1` 她在读书。
+- `g25-1-6.1.3-1-example-2` 大家正在喝茶。
+- `g25-1-6.1.3-1-example-3` 我正在找手机。
+- `read25-19-s1` 王兰正在房间里找手机。
+- `read25-19-s2` 桌子上有一本书，椅子下有一杯水。
+- `read25-19-s3` 她问李明：你看见我的手机了吗？
+- `read25-19-s4` 李明说：你的手机在桌子上，书下面。
+- `h25-u19-dialogue-1` 你在做什么呢？
+- `h25-u19-dialogue-2` 我在找我的手机。
+- `w-房间-fang2jian1` 房间 (fángjiān)
+- `w-公司-gong1si1` 公司 (gōngsī)
+- `w-事-shi4` 事 (shì)
+- `w-时间-shi2jian1` 时间 (shíjiān)
+- `w-问题-wen4ti2` 问题 (wèntí)
+- `w-找-zhao3` 找 (zhǎo)
+- `w-正在-zheng4zai4` 正在 (zhèngzài)
+- `w-等-deng3` 等 (děng)
+- Grammar `g25-1-2.1.1-1` Words for relative position (lesson h25-u19-l1)
+- Grammar `g25-1-2.6.3-1` An activity underway (lesson h25-u19-l3)
+- Grammar `g25-1-3.1.2-3` Phrases that locate things (lesson h25-u19-l2)
+- Grammar `g25-1-6.1.3-1` Showing an action in progress (lesson h25-u19-l4)
+- Culture note `h25-u19-tt`
+- Reading check `read25-19` 谁正在找手机？ (choices: 王兰 / 李明 / 王老师)
+
+## h25-u20
+
+- `g25-1-2.2.1-1-example-1` 我会说汉语。
+- `g25-1-2.2.1-1-example-2` 我今天很忙，不能去。
+- `g25-1-2.2.1-1-example-3` 她会做饭。
+- `g25-1-5.2.3-1-example-1` 请喝茶。
+- `g25-1-5.2.3-1-example-2` 不要喝。
+- `g25-1-5.2.3-1-example-3` 请在这里等。
+- `g25-1-6.1.3-2-example-1` 她在写字呢。
+- `g25-1-6.1.3-2-example-2` 我正在做饭呢。
+- `g25-1-6.1.3-2-example-3` 他在打电话呢。
+- `read25-20-s1` 今天下午我和王兰在饭店吃饭。
+- `read25-20-s2` 我觉得这里的面条儿很好吃，王兰也喜欢。
+- `read25-20-s3` 她说星期天还想来。我们星期天中午见吧。
+- `read25-20-s4` 有的朋友想吃面条儿，有的想吃饺子。
+- `h25-u20-dialogue-1` 星期日我们去吃饺子，怎么样？
+- `h25-u20-dialogue-2` 好！我们中午见吧。
+- `w-觉得-jue2de5` 觉得 (juéde)
+- `w-有的-you3de5` 有的 (yǒude)
+- `w-有些-you3xie1` 有些 (yǒuxiē)
+- `w-次-ci4` 次 (cì)
+- `w-角-jiao3` 角 (jiǎo)
+- `w-毛-mao2` 毛 (máo)
+- `w-地-di4` 地 (dì)
+- `w-比-bi3` 比 (bǐ)
+- `w-过-guo4` 过 (guò)
+- `w-为-wei4` 为 (wèi)
+- `w-长-chang2` 长 (cháng)
+- Grammar `g25-1-2.2.1-1` Ability and possibility (lesson h25-u20-l2)
+- Grammar `g25-1-5.2.3-1` Requests and prohibitions (lesson h25-u20-l3)
+- Grammar `g25-1-6.1.3-2` A progressive phrase ending in 呢 (lesson h25-u20-l1)
+- Culture note `h25-u20-tt`
+- Reading check `read25-20` 我们星期天什么时候见？ (choices: 晚上 / 中午 / 上午)
+
+## ev25-u01
+
+- `ev25-u01-dialogue-1` 您好，您是王老师吗？
+- `ev25-u01-dialogue-2` 是。你好，李明！
+- Culture note `ev25-u01-tt`
+
+## ev25-u02
+
+- `ev25-u02-dialogue-1` 你叫什么名字？
+- `ev25-u02-dialogue-2` 我叫王兰。很高兴认识你。
+- Culture note `ev25-u02-tt`
+
+## ev25-u03
+
+- `ev25-u03-dialogue-1` 他是你的老师吗？
+- `ev25-u03-dialogue-2` 不是。他是我的同学。
+- Culture note `ev25-u03-tt`
+
+## ev25-u04
+
+- `ev25-u04-dialogue-1` 你们有几个老师？
+- `ev25-u04-dialogue-2` 两个。
+- Culture note `ev25-u04-tt`
+
+## ev25-u05
+
+- `ev25-u05-dialogue-1` 你家有几口人？
+- `ev25-u05-dialogue-2` 三口人：妈妈、爸爸和我。
+- Culture note `ev25-u05-tt`
+
+## ev25-u06
+
+- `ev25-u06-dialogue-1` 你弟弟多大了？
+- `ev25-u06-dialogue-2` 他六岁。
+- Culture note `ev25-u06-tt`
+
+## ev25-u07
+
+- `ev25-u07-dialogue-1` 你想吃什么？
+- `ev25-u07-dialogue-2` 我想吃一个包子，也想喝茶。
+- Culture note `ev25-u07-tt`
+
+## ev25-u08
+
+- `ev25-u08-dialogue-1` 你喝不喝茶？
+- `ev25-u08-dialogue-2` 喝。我要一杯茶。
+- Culture note `ev25-u08-tt`
+
+## ev25-u13
+
+- `ev25-u13-dialogue-1` 请问，这件衣服多少钱？
+- `ev25-u13-dialogue-2` 八十元。
+- Culture note `ev25-u13-tt`
+
+## ev25-u09
+
+- `ev25-u09-dialogue-1` 今天星期几？
+- `ev25-u09-dialogue-2` 今天星期日。
+- Culture note `ev25-u09-tt`
+
+## ev25-u10
+
+- `ev25-u10-dialogue-1` 你早上几点起床？
+- `ev25-u10-dialogue-2` 六点半。
+- Culture note `ev25-u10-tt`
+
+## ev25-u11
+
+- `ev25-u11-dialogue-1` 你今天上什么课？
+- `ev25-u11-dialogue-2` 我上汉语课。
+- Culture note `ev25-u11-tt`
+
+## ev25-u12
+
+- `ev25-u12-dialogue-1` 请问，学校在哪里？
+- `ev25-u12-dialogue-2` 在这里，饭店后面。
+- Culture note `ev25-u12-tt`
+
+## ev25-u14
+
+- `ev25-u14-dialogue-1` 你怎么回家？
+- `ev25-u14-dialogue-2` 我坐出租车回家。
+- Culture note `ev25-u14-tt`
+
+## ev25-u15
+
+- `ev25-u15-dialogue-1` 喂，你是王兰吗？
+- `ev25-u15-dialogue-2` 是。你是李明吗？
+- Culture note `ev25-u15-tt`
+
+## ev25-u16
+
+- `ev25-u16-dialogue-1` 电影好看吗？
+- `ev25-u16-dialogue-2` 很好看。我想再看。
+- Culture note `ev25-u16-tt`
+
+## ev25-u17
+
+- `ev25-u17-dialogue-1` 今天外边冷吗？
+- `ev25-u17-dialogue-2` 很冷。下雨了。
+- Culture note `ev25-u17-tt`
+
+## ev25-u18
+
+- `ev25-u18-dialogue-1` 你今天去医院吗？
+- `ev25-u18-dialogue-2` 不去了。我想在家休息。
+- Culture note `ev25-u18-tt`
+
+## ev25-u19
+
+- `ev25-u19-dialogue-1` 你在做什么呢？
+- `ev25-u19-dialogue-2` 我在找我的手机。
+- Culture note `ev25-u19-tt`
+
+## ev25-u20
+
+- `ev25-u20-dialogue-1` 星期日我们去吃饺子，怎么样？
+- `ev25-u20-dialogue-2` 好！我们中午见吧。
+- Culture note `ev25-u20-tt`
 
 ## hsk1-u07
 
 - `hsk1-u07-l1-s01` 今天我很高兴。 (accepted variants: 我今天很高兴。)
 - `hsk1-u07-l1-s03` 今天你想吃什么？ (accepted variants: 你今天想吃什么？)
-- `hsk1-u07-l1-s04` 昨天我很好。 (accepted variants: 我昨天很好。)
-- `hsk1-u07-l3-s02` 你明天来吗？ (accepted variants: 明天你来吗？)
-- `hsk1-u07-l3-s04` 我们现在去。 (accepted variants: 现在我们去。)
-- `hsk1-u07-d01-l05` 你明天去朋友家吗？ (accepted variants: 明天你去朋友家吗？)
 - `read-dates-s03` 昨天是星期日。
+- `hsk1-u07-d01-l05` 你明天去朋友家吗？ (accepted variants: 明天你去朋友家吗？)
 
 ## hsk1-u08
 
-- `hsk1-u08-l1-s05` 我上午去。 (accepted variants: 上午我去。)
 - `hsk1-u08-l2-s02` 我们下午去。 (accepted variants: 下午我们去。)
-- `hsk1-u08-l2-s03` 你中午吃什么？ (accepted variants: 中午你吃什么？)
 - `hsk1-u08-l3-s04` 他下午五点回家。 (accepted variants: 下午他五点回家。)
 - `hsk1-u08-d01-l03` 你下午几点回家？ (accepted variants: 下午你几点回家？)
 
 ## hsk1-u11
 
 - `read-beijing-s05` 我们去饭店吃中国菜。
-- `taxi` turn 2, correct option: 我是中国人。
-- `taxi` turn 3, prompt: 我们在饭店前面。
-
-## hsk1-u12
-
-- `cafe` turn 3, prompt: 好的。二十块。
-- `shop` turn 1, intentional distractor: 我想喝杯子。
 
 ## ev-u05
 
@@ -45,136 +806,3 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `ev-u05-l1-s04` 明天我吃米饭。 (accepted variants: 我明天吃米饭。)
 - `ev-u05-l3-s03` 昨天我没在家。 (accepted variants: 我昨天没在家。)
 - `ev-u05-d01-l06` 昨天我没去。明天我去。 (accepted variants: 我昨天没去。明天我去。)
-
-## Unassigned
-
-- `w-百-bai3` 百 (bǎi)
-- `w-白天-bai2tian1` 白天 (báitiān)
-- `w-半-ban4` 半 (bàn)
-- `w-包子-bao1zi5` 包子 (bāozi)
-- `w-边-bian1` 边 (biān)
-- `w-病-bing4` 病 (bìng)
-- `w-不要-bu4yao4` 不要 (bùyào)
-- `w-唱-chang4` 唱 (chàng)
-- `w-穿-chuan1` 穿 (chuān)
-- `w-大家-da4jia1` 大家 (dàjiā)
-- `w-到-dao4` 到 (dào)
-- `w-大学-da4xue2` 大学 (dàxué)
-- `w-大学生-da4xue2sheng1` 大学生 (dàxuéshēng)
-- `w-第-di4` 第 (dì)
-- `w-店-dian4` 店 (diàn)
-- `w-电话-dian4hua4` 电话 (diànhuà)
-- `w-电影院-dian4ying3yuan4` 电影院 (diànyǐngyuàn)
-- `w-弟弟-di4di5` 弟弟 (dìdi)
-- `w-对-dui4` 对 (duì)
-- `w-读书-du2shu1` 读书 (dúshū)
-- `w-饭-fan4` 饭 (fàn)
-- `w-房间-fang2jian1` 房间 (fángjiān)
-- `w-分-fen1` 分 (fēn)
-- `w-歌-ge1` 歌 (gē)
-- `w-哥哥-ge1ge5` 哥哥 (gēge)
-- `w-给-gei3` 给 (gěi)
-- `w-公司-gong1si1` 公司 (gōngsī)
-- `w-狗-gou3` 狗 (gǒu)
-- `w-贵-gui4` 贵 (guì)
-- `w-孩子-hai2zi5` 孩子 (háizi)
-- `w-好看-hao3kan4` 好看 (hǎokàn)
-- `w-好听-hao3ting1` 好听 (hǎotīng)
-- `w-好玩儿-hao3wan2r` 好玩儿 (hǎowánr)
-- `w-后-hou4` 后 (hòu)
-- `w-火车-huo3che1` 火车 (huǒchē)
-- `w-件-jian4` 件 (jiàn)
-- `w-饺子-jiao3zi5` 饺子 (jiǎozi)
-- `w-家人-jia1ren2` 家人 (jiārén)
-- `w-鸡蛋-ji1dan4` 鸡蛋 (jīdàn)
-- `w-姐姐-jie3jie5` 姐姐 (jiějie)
-- `w-觉得-jue2de5` 觉得 (juéde)
-- `w-看病-kan4bing4` 看病 (kànbìng)
-- `w-课-ke4` 课 (kè)
-- `w-可以-ke3yi3` 可以 (kěyǐ)
-- `w-口-kou3` 口 (kǒu)
-- `w-卖-mai4` 卖 (mài)
-- `w-忙-mang2` 忙 (máng)
-- `w-猫-mao1` 猫 (māo)
-- `w-妹妹-mei4mei5` 妹妹 (mèimei)
-- `w-没事-mei2shi4` 没事 (méishì)
-- `w-面包-mian4bao1` 面包 (miànbāo)
-- `w-面条儿-mian4tiao2r` 面条儿 (miàntiáor)
-- `w-明年-ming2nian2` 明年 (míngnián)
-- `w-那边-na4bian5` 那边 (nàbian)
-- `w-那个-na4ge5` 那个 (nàge)
-- `w-哪个-na3ge5` 哪个 (nǎge)
-- `w-那里-na4li3` 那里 (nàlǐ)
-- `w-哪里-na3li3` 哪里 (nǎlǐ)
-- `w-男-nan2` 男 (nán)
-- `w-男朋友-nan2peng2you5` 男朋友 (nánpéngyou)
-- `w-那儿-na4r` 那儿 (nàr)
-- `w-那些-na4xie1` 那些 (nàxiē)
-- `w-哪些-na3xie1` 哪些 (nǎxiē)
-- `w-你好-ni3hao3` 你好 (nǐhǎo)
-- `w-您-nin2` 您 (nín)
-- `w-牛奶-niu2nai3` 牛奶 (niúnǎi)
-- `w-女-nv3` 女 (nǚ)
-- `w-女朋友-nv3peng2you5` 女朋友 (nǚpéngyou)
-- `w-女士-nv3shi4` 女士 (nǚshì)
-- `w-便宜-pian2yi5` 便宜 (piányi)
-- `w-千-qian1` 千 (qiān)
-- `w-起床-qi3chuang2` 起床 (qǐchuáng)
-- `w-请问-qing3wen4` 请问 (qǐngwèn)
-- `w-去年-qu4nian2` 去年 (qùnián)
-- `w-上班-shang4ban1` 上班 (shàngbān)
-- `w-上课-shang4ke4` 上课 (shàngkè)
-- `w-上学-shang4xue2` 上学 (shàngxué)
-- `w-生病-sheng1bing4` 生病 (shēngbìng)
-- `w-事-shi4` 事 (shì)
-- `w-时间-shi2jian1` 时间 (shíjiān)
-- `w-手机-shou3ji1` 手机 (shǒujī)
-- `w-书店-shu1dian4` 书店 (shūdiàn)
-- `w-睡-shui4` 睡 (shuì)
-- `w-它-ta1` 它 (tā)
-- `w-它们-ta1men5` 它们 (tāmen)
-- `w-她们-ta1men5` 她们 (tāmen)
-- `w-听见-ting1jian4` 听见 (tīngjiàn)
-- `w-外-wai4` 外 (wài)
-- `w-外边-wai4bian5` 外边 (wàibian)
-- `w-玩-wan2` 玩 (wán)
-- `w-晚-wan3` 晚 (wǎn)
-- `w-晚饭-wan3fan4` 晚饭 (wǎnfàn)
-- `w-晚上-wan3shang5` 晚上 (wǎnshang)
-- `w-问-wen4` 问 (wèn)
-- `w-问题-wen4ti2` 问题 (wèntí)
-- `w-午饭-wu3fan4` 午饭 (wǔfàn)
-- `w-下班-xia4ban1` 下班 (xiàbān)
-- `w-下课-xia4ke4` 下课 (xiàkè)
-- `w-小朋友-xiao3peng2you5` 小朋友 (xiǎopéngyou)
-- `w-小时-xiao3shi2` 小时 (xiǎoshí)
-- `w-小学-xiao3xue2` 小学 (xiǎoxué)
-- `w-小学生-xiao3xue2sheng1` 小学生 (xiǎoxuéshēng)
-- `w-新-xin1` 新 (xīn)
-- `w-星期日-xing1qi1ri4` 星期日 (xīngqīrì)
-- `w-星期天-xing1qi1tian1` 星期天 (xīngqītiān)
-- `w-雪-xue3` 雪 (xuě)
-- `w-要-yao4` 要 (yào)
-- `w-一半-yi1ban4` 一半 (yībàn)
-- `w-一下-yi1xia4` 一下 (yīxià)
-- `w-一些-yi1xie1` 一些 (yīxiē)
-- `w-有的-you3de5` 有的 (yǒude)
-- `w-有些-you3xie1` 有些 (yǒuxiē)
-- `w-有点儿-you3dian3r` 有点儿 (yǒudiǎnr)
-- `w-元-yuan2` 元 (yuán)
-- `w-再-zai4` 再 (zài)
-- `w-早-zao3` 早 (zǎo)
-- `w-早饭-zao3fan4` 早饭 (zǎofàn)
-- `w-早上-zao3shang5` 早上 (zǎoshang)
-- `w-找-zhao3` 找 (zhǎo)
-- `w-这边-zhe4bian1` 这边 (zhèbiān)
-- `w-这个-zhe4ge5` 这个 (zhège)
-- `w-正在-zheng4zai4` 正在 (zhèngzài)
-- `w-这儿-zhe4r` 这儿 (zhèr)
-- `w-这些-zhe4xie1` 这些 (zhèxiē)
-- `w-知道-zhi1dao4` 知道 (zhīdào)
-- `w-中文-zhong1wen2` 中文 (zhōngwén)
-- `w-中学-zhong1xue2` 中学 (zhōngxué)
-- `w-中学生-zhong1xue2sheng1` 中学生 (zhōngxuéshēng)
-- `w-做饭-zuo4fan4` 做饭 (zuòfàn)
-- `w-只-zhi1` 只 (zhī)

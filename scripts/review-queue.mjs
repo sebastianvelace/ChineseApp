@@ -5,11 +5,16 @@ import { contentDirectory, loadContent } from "./content-model.mjs";
 
 const model = loadContent(resolve(fileURLToPath(contentDirectory)));
 const units = model.curriculum.tracks.flatMap((track) => track.levels.flatMap((level) => level.units));
-const unitOfSentence = new Map();
+const unitOfLesson = new Map(units.flatMap((unit) => unit.lessons.map(({ id }) => [id, unit.id])));
+const unitOfSentence = new Map(model.readings.flatMap((reading) => reading.sentences.map(({ id }) => [id, reading.unitIds[0]])));
 for (const unit of units) {
   for (const id of [...unit.lessons.flatMap((lesson) => lesson.sentenceIds), ...unit.review.sentenceIds]) {
     if (!unitOfSentence.has(id)) unitOfSentence.set(id, unit.id);
   }
+}
+for (const point of model.points) {
+  const unit = unitOfLesson.get(point.taughtIn?.hsk);
+  if (unit) for (const id of point.examples ?? []) unitOfSentence.set(id, unit);
 }
 const queue = new Map();
 function enqueue(unit, note) {
@@ -26,9 +31,6 @@ for (const row of model.sentences) {
 for (const dialogue of model.dialogues) {
   for (const row of dialogue.lines) if (row.review === "pending") enqueue(dialogue.unitId, sentenceNote(row));
 }
-for (const reading of model.readings) {
-  for (const row of reading.sentences) if (row.review === "pending") enqueue(reading.unitIds[0] ?? "Unassigned", sentenceNote(row));
-}
 for (const word of model.words) {
   if (word.review !== "pending") continue;
   const unit = units.find((row) => row.lessons.some((lesson) => [...lesson.targetWordIds, ...lesson.supportTargetIds].includes(word.id)));
@@ -44,11 +46,35 @@ for (const scene of model.situations) {
     }
   }
 }
+for (const point of model.points) {
+  if (point.review === "pending") enqueue(unitOfLesson.get(point.taughtIn?.hsk) ?? "Unassigned",
+    `- Grammar \`${point.id}\` ${point.title.en} (lesson ${point.taughtIn?.hsk})`);
+}
+for (const unit of units) {
+  if (unit.teacherTalk.review === "pending") enqueue(unit.id, `- Culture note \`${unit.teacherTalk.id}\``);
+}
+for (const reading of model.readings) {
+  if (reading.question?.review !== "pending") continue;
+  const { prompt, choices } = reading.question;
+  enqueue(reading.unitIds[0], `- Reading check \`${reading.id}\` ${prompt.hanzi} (choices: ${choices.map(({ hanzi }) => hanzi).join(" / ")})`);
+}
 const out = [
   "# Native speaker review queue", "",
   "Check meaning, idiomatic wording, pinyin and the Spanish and English translations. Distractors may contain deliberate errors.", "",
 ];
 for (const unit of [...units.map(({ id }) => id), "Unassigned"]) {
   if (queue.has(unit)) out.push(`## ${unit}`, "", ...queue.get(unit), "");
+}
+for (const exam of model.files["exams/hsk1-mocks.json"]?.exams ?? []) {
+  out.push(`## ${exam.id}`, "");
+  for (const [section, block] of exam.sections.entries()) {
+    for (const [index, item] of block.items.entries()) {
+      if (item.review !== "pending") continue;
+      const cue = item.transcript ?? item.prompt;
+      const answer = (item.choices ?? block.pool)[item.answer];
+      out.push(`- ${section * 5 + index + 1}. ${cue.hanzi}${item.question ? ` ${item.question.hanzi}` : ""} (answer: ${answer.hanzi ?? answer.label.en})`);
+    }
+  }
+  out.push("");
 }
 writeFileSync(new URL("../docs/review-queue.md", import.meta.url), out.join("\n"));

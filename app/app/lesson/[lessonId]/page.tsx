@@ -7,7 +7,7 @@ import { Player } from "@/components/Player";
 import { OfflineLesson } from "@/components/OfflineLesson";
 import { assembleLesson, assembleReview, lessonTargets, unitTargets } from "@/lib/assemble";
 import { completionXp } from "@/lib/xp";
-import { allUnits, findLesson, findReview, getLearnable } from "@/lib/content";
+import { findLesson, findReview, getLearnable, nextCourseUnit } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { canOpenOffline, useSavedHere } from "@/lib/saved-here";
@@ -86,7 +86,7 @@ export default function LessonPage() {
 }
 
 function nextUnitHref(unitId: string): string | null {
-  const next = allUnits().find((unit) => unit.requiresUnitId === unitId);
+  const next = nextCourseUnit(unitId);
   return next ? `/app/unit/${next.id}` : null;
 }
 

@@ -1,7 +1,7 @@
 import { levels } from "@/content/levels";
 import characters from "@/content/lexicon/characters.json";
-import { allUnits, isName } from "./content";
-import type { Localized } from "./types";
+import { courseUnits, isName } from "./content";
+import type { Localized, MandarinText } from "./types";
 
 export type ReadingToken = { kind: "word" | "support" | "punct"; text: string; pinyin?: string; wordId?: string; supportId?: string };
 export type ReadingSentence = { id: string; hanzi: string; tokens: ReadingToken[]; translation: Localized };
@@ -10,6 +10,7 @@ export type Reading = {
   id: string;
   level: string;
   glosses?: Record<string, Localized>;
+  question?: { prompt: MandarinText; choices: MandarinText[]; answer: number };
   topic: ReadingTopic;
   unitIds: string[];
   emoji: string;
@@ -52,12 +53,8 @@ export function sentenceText(sentence: ReadingSentence): string {
 
 /** Word ids taught up to and including a unit, in its own track. */
 export function knownThrough(unitId: string): Set<string> {
-  const units = allUnits();
-  const unit = units.find((row) => row.id === unitId);
   const ids = new Set<string>();
-  if (!unit) return ids;
-  for (const row of units) {
-    if (row.trackId !== unit.trackId) continue;
+  for (const row of courseUnits(unitId)) {
     for (const lesson of row.lessons) for (const id of [...lesson.targetWordIds, ...lesson.supportTargetIds]) ids.add(id);
     if (row.id === unitId) break;
   }

@@ -2,6 +2,13 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Phase 2 (HSK 1, 2025)
+
+- **Curriculum.** Two routes share a lexicon, 70 syllabus points and 20 graded readings. Each has 20 units with four lessons. Everyday brings the shopping unit forward once its vocabulary prerequisites are met. The previous routes are archived in the course catalog. Their IDs and URLs still resolve. Earlier unit passes restore known vocabulary. All-known, unlocked lessons can be tested out through a dedicated lesson check.
+- **Official categories.** The syllabus entry 只 is the classifier zhī. The archived adverb zhǐ keeps its ID. 没有 provides the single introductory entry for 没（有）; the alternate form 没 retains its ID and is practiced separately in the negation lesson. Some older words remain useful support vocabulary. Phase 2 requires strict coverage for both tracks.
+- **Handwriting.** Lessons explicitly list glyphs to practice. The offline pack uses the Arphic Public License and pins hanzi-writer-data at `68d10a4`. It includes the complete shared list of 100 for HSK 1–2 and the 150 additional characters for HSK 3.
+- **Review.** New writing and translations remain pending native speaker review. Existing grammar hubs stay available, while the syllabus registry links each point to its three examples and four exercises. The browser Mandarin voice supplies speech for examples, readings and mocks.
+
 ## Phase 1 (multilevel content)
 
 - **Identity.** Lexicon IDs use the simplified spelling and numbered dictionary pinyin at creation. IDs are stable even if spelling or pronunciation is corrected later. Existing word and support IDs are aliases. Lesson, unit, reading, dialogue, sentence, and XP event IDs are kept because published URLs and saved progress use them.

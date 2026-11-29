@@ -162,6 +162,8 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
         ))}
       </article>
 
+      {reading.question ? <ReadingCheck key={reading.id} question={reading.question} showPinyin={reader.pinyin} /> : null}
+
       <div className="mt-8 flex flex-col gap-3">
         {done ? (
           <p className="flex items-center gap-2 font-semibold text-success">
@@ -314,5 +316,33 @@ function WordSheet({ token, gloss, traditional, inReview, onAdd, onClose }: { to
         ) : null}
       </div>
     </Sheet>
+  );
+}
+
+function ReadingCheck({ question, showPinyin }: { question: NonNullable<Reading["question"]>; showPinyin: boolean }) {
+  const t = useT();
+  const [choice, setChoice] = useState<number>();
+  const [checked, setChecked] = useState(false);
+  return (
+    <section className="mt-6 rounded-xl bg-surface p-4 shadow-card">
+      <h2 className="font-semibold">{t("exam.read-question")}</h2>
+      <p className="mt-2 text-xl" lang="zh-CN">{question.prompt.hanzi}</p>
+      {showPinyin ? <p className="text-sm text-muted">{question.prompt.pinyin}</p> : null}
+      <div className="mt-3 grid gap-2 sm:grid-cols-3" role="group" aria-label={t("exam.choices")}>
+        {question.choices.map((option, index) => (
+          <button key={option.hanzi} type="button"
+            aria-pressed={choice === index}
+            className="min-h-11 rounded-xl border border-line p-2 text-lg aria-pressed:border-secondary aria-pressed:bg-secondary-soft"
+            onClick={() => { setChoice(index); setChecked(false); }}>
+            <span lang="zh-CN">{option.hanzi}</span>
+            {showPinyin ? <span className="block text-xs text-muted">{option.pinyin}</span> : null}
+          </button>
+        ))}
+      </div>
+      <button type="button" className="btn-primary mt-3" disabled={choice === undefined} onClick={() => setChecked(true)}>{t("lesson.check")}</button>
+      {checked ? <p role="status" className="mt-2">
+        {t(choice === question.answer ? "lesson.correct" : "lesson.wrong")} · <span lang="zh-CN">{question.choices[question.answer].hanzi}</span>
+      </p> : null}
+    </section>
   );
 }

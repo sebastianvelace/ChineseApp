@@ -21,8 +21,9 @@ function hanziShown(item: ExerciseItem): string[] {
     case "pinyin":
     case "tone":
     case "radical":
-    case "stroke":
       return [of(item.itemId)];
+    case "stroke":
+      return item.itemId ? [of(item.itemId)] : [];
     case "match":
       return item.itemIds.map(of);
     case "build":

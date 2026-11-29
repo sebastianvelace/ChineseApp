@@ -1,3 +1,11 @@
+import hsk25Curriculum from "./hsk1-2025/curriculum.json";
+import hsk25Dialogues from "./hsk1-2025/dialogues.json";
+import hsk25Readings from "./hsk1-2025/readings.json";
+import hsk25Sentences from "./hsk1-2025/sentences.json";
+import ever25Curriculum from "./everyday-2025/curriculum.json";
+import ever25Dialogues from "./everyday-2025/dialogues.json";
+import ever25Readings from "./everyday-2025/readings.json";
+import ever25Sentences from "./everyday-2025/sentences.json";
 import everydayCurriculum from "./everyday-1/curriculum.json";
 import everydayDialogues from "./everyday-1/dialogues.json";
 import everydayReadings from "./everyday-1/readings.json";
@@ -8,6 +16,8 @@ import hsk1Readings from "./hsk1/readings.json";
 import hsk1Sentences from "./hsk1/sentences.json";
 
 export const levels = [
+  { curriculum: hsk25Curriculum, ...hsk25Dialogues, ...hsk25Readings, ...hsk25Sentences },
+  { curriculum: ever25Curriculum, ...ever25Dialogues, ...ever25Readings, ...ever25Sentences },
   { curriculum: hsk1Curriculum, ...hsk1Dialogues, ...hsk1Readings, ...hsk1Sentences },
   { curriculum: everydayCurriculum, ...everydayDialogues, ...everydayReadings, ...everydaySentences },
 ];

@@ -888,7 +888,7 @@ function Confetti() {
 
 /** Words an exercise shows, to decide whether its pinyin is still needed. */
 function itemIdsOf(item: ExerciseItem): string[] {
-  if ("itemId" in item) return [item.itemId];
+  if ("itemId" in item && item.itemId) return [item.itemId];
   if ("itemIds" in item) return item.itemIds;
   if ("sentenceId" in item) {
     const sentence = getSentence(item.sentenceId);

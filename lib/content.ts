@@ -19,16 +19,21 @@ export type Radical = {
 };
 
 const levelsById = new Map(levels.map(({ curriculum }) => [curriculum.id, curriculum as Track["levels"][number]]));
-const tracks: Track[] = tracksJson.tracks.map(({ levelIds, ...track }) => ({
-  ...track,
-  levels: levelIds.map((id) => {
-    const level = levelsById.get(id);
-    if (!level) throw new Error(`Missing curriculum for ${id}`);
-    return level;
-  }),
-}));
+const trackMetadata = tracksJson.tracks as (Omit<Track, "levels"> & { levelIds: string[]; archivedLevelIds?: string[] })[];
+function levelById(id: string): Track["levels"][number] {
+  const level = levelsById.get(id);
+  if (!level) throw new Error(`Missing curriculum for ${id}`);
+  return level;
+}
+const tracks: Track[] = trackMetadata.map(({ levelIds, archivedLevelIds, ...track }) => {
+  void archivedLevelIds;
+  return { ...track, levels: levelIds.map(levelById) };
+});
+const archivedCourses = trackMetadata.map(({ archivedLevelIds }) => archivedLevelIds?.flatMap((id) => levelById(id).units) ?? []);
+const archived = archivedCourses.flat();
 const words = wordsJson.words as LexiconItem[];
 const sentences: Sentence[] = levels.flatMap((level) => level.sentences as Sentence[]);
+const readingSentences = levels.flatMap((level) => level.readings.flatMap((reading) => reading.sentences as Sentence[]));
 const dialogues = levels.flatMap((level) => level.dialogues as { id: string; unitId: string; lines: Sentence[] }[]);
 
 const radicals = (radicalsJson as { radicals: Radical[] }).radicals;
@@ -36,15 +41,32 @@ const radicalById = new Map(radicals.map((r) => [r.id, r]));
 const radicalIdByChar = new Map(charactersJson.characters.map((row) => [row.hanzi, row.radicalId]));
 
 const wordById = new Map(words.map((word) => [word.id, word]));
-const sentenceById = new Map(sentences.map((s) => [s.id, s]));
+const sentenceById = new Map([...sentences, ...readingSentences].map((sentence) => [sentence.id, sentence]));
 for (const dialogue of dialogues) {
   for (const line of dialogue.lines) sentenceById.set(line.id, line);
 }
 const units = tracks.flatMap((track) => track.levels.flatMap((level) => level.units));
-const unitById = new Map(units.map((unit) => [unit.id, unit]));
+const allPublishedUnits = [...units, ...archived];
+const unitById = new Map(allPublishedUnits.map((unit) => [unit.id, unit]));
+const coursesByUnit = new Map<string, Unit[]>();
+for (const course of [...tracks.map((track) => track.levels.flatMap((level) => level.units)), ...archivedCourses]) {
+  for (const unit of course) coursesByUnit.set(unit.id, course);
+}
+
+export function courseUnits(unitId: string): readonly Unit[] {
+  return coursesByUnit.get(unitId) ?? [];
+}
+
+export function archivedUnits(): readonly Unit[] {
+  return archived;
+}
+
+export function nextCourseUnit(unitId: string): Unit | undefined {
+  return courseUnits(unitId).find((unit) => unit.requiresUnitId === unitId);
+}
 
 const taughtInById = new Map<string, Record<string, string>>();
-for (const unit of units) {
+for (const unit of allPublishedUnits) {
   for (const lesson of unit.lessons) {
     for (const id of [...lesson.targetWordIds, ...lesson.supportTargetIds]) {
       const taughtIn = taughtInById.get(id) ?? {};
@@ -125,7 +147,7 @@ export function allLearnableIds(): string[] {
 }
 
 export function findLesson(id: string): { unit: Unit; lesson: Lesson } | undefined {
-  for (const unit of units) {
+  for (const unit of allPublishedUnits) {
     const lesson = unit.lessons.find((l) => l.id === id);
     if (lesson) return { unit, lesson };
   }
@@ -133,14 +155,14 @@ export function findLesson(id: string): { unit: Unit; lesson: Lesson } | undefin
 }
 
 export function findReview(id: string): { unit: Unit; review: Review } | undefined {
-  for (const unit of units) {
+  for (const unit of allPublishedUnits) {
     if (unit.review.id === id) return { unit, review: unit.review };
   }
   return undefined;
 }
 
 export function findTalk(id: string): { unit: Unit; talk: Talk } | undefined {
-  for (const unit of units) {
+  for (const unit of allPublishedUnits) {
     if (unit.teacherTalk.id === id) return { unit, talk: unit.teacherTalk };
   }
   return undefined;
@@ -183,7 +205,12 @@ export function exampleSentence(item: Learnable): Sentence | undefined {
     if (taught) return taught;
   }
   const matches = sentences.filter((sentence) => sentence.tokens.some((token) => token.wordId === item.id || token.supportId === item.id));
-  const lessonId = wordById.get(item.id)?.legacyIds.some((id) => id.startsWith("sup-")) ? teachingLocations(item.id).everyday : undefined;
+  const originatedAsSupport = wordById.get(item.id)?.legacyIds.some((id) => id.startsWith("sup-"));
+  const oldLesson = originatedAsSupport
+    ? archived.find((unit) => unit.trackId === "everyday" && unit.lessons.some((lesson) => lesson.supportTargetIds.includes(item.id)))?.lessons
+      .find((lesson) => lesson.supportTargetIds.includes(item.id))
+    : undefined;
+  const lessonId = oldLesson?.id ?? (originatedAsSupport ? teachingLocations(item.id).everyday : undefined);
   if (lessonId) {
     const own = matches.find((sentence) => sentence.id.startsWith(`${lessonId}-`) || sentence.id === lessonId);
     if (own) return own;

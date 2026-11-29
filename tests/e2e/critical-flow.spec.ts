@@ -18,8 +18,8 @@ test.beforeEach(async ({ page }) => {
 test("onboarding reaches the first lesson", async ({ page }) => {
   await openStable(page);
   await finishOnboarding(page);
-  await page.locator('a[href="/app/unit/hsk1-u01"]').click();
-  await page.locator('a[href="/app/lesson/hsk1-u01-l1"]').click();
+  await page.locator('a[href="/app/unit/h25-u01"]').click();
+  await page.locator('a[href="/app/lesson/h25-u01-l1"]').click();
   await expect(page.getByText("Lesson 1")).toBeVisible();
 });
 

@@ -10,6 +10,8 @@ export type Token = {
   variantOf?: string;
 };
 
+export type MandarinText = { hanzi: string; pinyin: string; tokens?: Token[] };
+
 export type Sentence = {
   id: string;
   hanzi: string;
@@ -57,7 +59,7 @@ export type LexiconItem = {
   srs?: boolean;
   teachSentenceId?: string | null;
   measureWords: unknown[];
-  tags: { hsk2025Level?: number; hsk2025Index?: number; hsk20Level?: number; gf2021Level?: number };
+  tags: { hsk2025Level?: number; hsk2025Index?: number; hsk20Level?: number; gf2021Level?: number; hsk2025VariantOf?: string };
   audio?: AudioRef | null;
   review?: "ok" | "pending";
 };
@@ -73,6 +75,8 @@ export type Lesson = {
   grammar: { id: string; pattern: string; title: Localized; body: Localized };
   sentenceIds: string[];
   estimatedMinutes: number;
+  writing?: string[];
+  grammarPointId?: string;
 };
 
 export type Talk = {
@@ -136,7 +140,7 @@ export type BlankItem = { type: "blank"; sentenceId: string; blankAt: number; op
 export type LineItem = { type: "line"; sentenceId: string };
 export type ToneItem = { type: "tone"; itemId: string; tone: number };
 export type RadicalItem = { type: "radical"; char: string; radicalId: string; itemId: string; options: string[] };
-export type StrokeItem = { type: "stroke"; char: string; itemId: string };
+export type StrokeItem = { type: "stroke"; char: string; itemId?: string };
 export type MatchItem = { type: "match"; itemIds: string[] };
 
 export type ExerciseItem =
