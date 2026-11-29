@@ -42,3 +42,8 @@ export function firstNumberedTone(numbered: string): number | null {
   const match = numbered.match(/[a-z]+([1-5])/);
   return match ? Number(match[1]) : null;
 }
+
+/** "ni3hao3" → "ni hao": the syllables without any tone information. */
+export function toneless(numbered: string): string {
+  return numbered.replace(/[1-5]/g, " ").replace(/\s+/g, " ").trim().replaceAll("v", "ü");
+}

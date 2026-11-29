@@ -6,7 +6,7 @@ import { Suspense, useEffect, useState } from "react";
 import { Rating, type Grade } from "ts-fsrs";
 import { withHanzi } from "@/components/Hanzi";
 import { Sheet } from "@/components/Sheet";
-import { SpeechButton } from "@/components/SpeechButton";
+import { SpeechButton, VoiceNotice } from "@/components/SpeechButton";
 import { StrokePad } from "@/components/StrokePad";
 import { checkMeaning, checkPinyin } from "@/lib/answer-check";
 import { pinyinChoices } from "@/lib/assemble";
@@ -174,6 +174,7 @@ function Deck() {
         </div>
         <p className="text-sm font-semibold tabular-nums text-muted">{done}/{total}</p>
       </div>
+      <VoiceNotice />
       <p className="text-center text-sm font-semibold uppercase tracking-wide text-muted">{t(`card.${card.cardType}`)}</p>
       <Prompt card={card} pinyin={pinyin} locale={locale} />
 

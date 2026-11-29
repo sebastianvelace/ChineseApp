@@ -4,7 +4,7 @@ import { Flame, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { withHanzi } from "@/components/Hanzi";
 import { Sheet } from "@/components/Sheet";
-import { SpeechButton } from "@/components/SpeechButton";
+import { SpeechButton, VoiceNotice } from "@/components/SpeechButton";
 import { StrokePad } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
 import { buildMatches, lessonPassed, sentenceWordIds } from "@/lib/lesson-score";
@@ -12,6 +12,7 @@ import { gradedItemIds, lessonRatings } from "@/lib/srs";
 import { allRadicals, contentTokens, getLearnable, getSentence, keepsCards, radicalFor } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
+import { toneless } from "@/lib/pinyin";
 import { shuffle } from "@/lib/shuffle";
 import type { ExerciseItem, Lesson, Locale } from "@/lib/types";
 import { isGraded } from "@/lib/types";
@@ -236,6 +237,7 @@ export function Player({
         </div>
         <p className="text-sm font-semibold tabular-nums text-muted">{reviewing ? `${reviewDone}/${reviewTotal}` : `${gradedSoFar}/${planned}`}</p>
       </div>
+      <VoiceNotice />
       <p className="mb-4 text-sm text-muted">{reviewing ? <span className="font-semibold text-ink"><span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-gold align-middle" aria-hidden />{t("lesson.reviewPhase")} · </span> : null}{title}</p>
       <div className="flex-1">
         <Card
@@ -406,7 +408,9 @@ function Card({
     const row = getLearnable(item.itemId);
     return (
       <div>
-        <div className="flex items-center justify-center gap-2">
+        <p className="text-center text-base font-semibold">{t(item.type === "meaning" ? "prompt.meaning" : "prompt.pinyin")}</p>
+        {item.type === "pinyin" ? <p className="mt-1 text-center text-sm text-muted">{t("prompt.pinyinListen")}</p> : null}
+        <div className="mt-2 flex items-center justify-center gap-2">
           <p className="text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium">{row?.hanzi}</p>
           {row?.hanzi ? <SpeechButton text={row.hanzi} /> : null}
         </div>
@@ -429,7 +433,8 @@ function Card({
     const tokens = sentence ? contentTokens(sentence) : [];
     return (
       <div>
-        <p className="text-lg">{sentence?.translation[locale]}</p>
+        <p className="text-base font-semibold">{t("prompt.blank")}</p>
+        <p className="mt-1 text-lg">{sentence?.translation[locale]}</p>
         <div className="mt-4">
           <TokenLine tokens={sentence?.tokens ?? []} size="sentence" blankAt={item.blankAt} blankRevealed={!!checked} />
         </div>
@@ -446,12 +451,13 @@ function Card({
     const row = getLearnable(item.itemId);
     return (
       <div>
-        <p className="text-center text-base text-muted">{t("tone.prompt")}</p>
-        <div className="mt-2 flex items-center justify-center gap-2">
-          <p className="text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium">{row?.hanzi}</p>
-          {row?.hanzi ? <SpeechButton text={row.hanzi} /> : null}
+        <p className="text-center text-base font-semibold">{t("tone.listen")}</p>
+        <div className="mt-3 flex flex-col items-center gap-3">
+          {row?.hanzi ? <SpeechButton text={row.hanzi} large /> : null}
+          <p className="text-center font-[family-name:var(--font-hanzi)] text-[56px] font-medium leading-none">{row?.hanzi}</p>
         </div>
-        <p className="mt-2 text-center text-lg text-muted">{row?.pinyin}</p>
+        {/* Syllables without tone marks, so the answer is not on screen. */}
+        <p className="mt-2 text-center text-lg text-muted">{toneless(row?.pinyinNumbered ?? "")}</p>
         <div className="choice-grid">
           {[1, 2, 3, 4, 5].map((tone) => (
             <Choice key={tone} label={t(`tone.${tone}`)} selected={selected === String(tone)} verdict={verdict(checked, selected, String(tone), String(item.tone))} disabled={!!checked} onClick={() => onSelect(String(tone))} />
