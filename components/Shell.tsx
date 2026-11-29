@@ -6,7 +6,7 @@ import { useEffect, useMemo } from "react";
 import { SideRail } from "@/components/SideRail";
 import { queueOptions } from "@/lib/practice-options";
 import { practiceQueue } from "@/lib/practice-queue";
-import { GraduationCap, Layers, User, type LucideIcon } from "lucide-react";
+import { BookOpen, GraduationCap, Layers, User, type LucideIcon } from "lucide-react";
 import { useT } from "@/lib/i18n";
 import { useOnline } from "@/lib/online";
 import { useProgress } from "@/lib/progress";
@@ -30,8 +30,8 @@ export function Shell({ children }: { children: React.ReactNode }) {
     void warmAppShell(`${window.location.pathname}${window.location.search}`);
   }, [path]);
   const hide = HIDE.some((re) => re.test(path));
-  const wide = path === "/learn" || path === "/practice" || path === "/me" || path.startsWith("/unit") || path.startsWith("/word");
-  const rail = wide && !hide && !path.startsWith("/me");
+  const wide = path === "/learn" || path === "/practice" || path === "/me" || path.startsWith("/unit") || path.startsWith("/word") || path.startsWith("/read");
+  const rail = wide && !hide && !path.startsWith("/me") && !/^\/read\/.+/.test(path);
   return (
     <div className="min-h-full bg-paper text-ink">
       {/* Desktop: nav on the left, a readable centre column, progress on the right (xl). */}
@@ -49,6 +49,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
             <p className="hidden px-3 pt-2 pb-4 font-[family-name:var(--font-hanzi)] text-3xl font-bold text-primary lg:block" aria-hidden>汉路</p>
             <NavLink href="/learn" label={t("nav.learn")} icon={GraduationCap} active={path.startsWith("/learn") || path.startsWith("/unit")} />
             <NavLink href="/practice" label={t("nav.practice")} icon={Layers} active={path.startsWith("/practice") || path.startsWith("/word")} badge={due} badgeLabel={t("nav.dueBadge", { count: due })} />
+            <NavLink href="/read" label={t("nav.read")} icon={BookOpen} active={path.startsWith("/read")} />
             <NavLink href="/me" label={t("nav.me")} icon={User} active={path.startsWith("/me")} />
           </div>
         </nav>

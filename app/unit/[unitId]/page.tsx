@@ -11,6 +11,7 @@ import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { canOpenOffline } from "@/lib/saved-here";
 import { openOffline } from "@/lib/warm-shell";
+import { readingsForUnit } from "@/lib/readings";
 import { extraStatus, lessonStatus, unitState } from "@/lib/unlock";
 
 /** Units share the secondary blue; the tint keeps the page light enough to read. */
@@ -19,7 +20,7 @@ const UNIT_TINT = "color-mix(in srgb, var(--color-secondary) 12%, transparent)";
 export default function UnitPage() {
   const params = useParams<{ unitId: string }>();
   const unit = getUnit(params.unitId);
-  const { ready, locale, passed } = useProgress();
+  const { ready, locale, passed, readings } = useProgress();
   const t = useT();
   const [blocked, setBlocked] = useState(false);
   function guard(event: { preventDefault: () => void; defaultPrevented?: boolean }, id: string, href: string) {
@@ -64,6 +65,16 @@ export default function UnitPage() {
       <ul className="mt-3 flex flex-col gap-3">
         <Row href={extraStatus(unit, unit.teacherTalk.id, passed) === "locked" ? undefined : `/talk/${unit.teacherTalk.id}`} title={t("unit.talk")} subtitle={unit.teacherTalk.title[locale]} status={extraStatus(unit, unit.teacherTalk.id, passed)} onNavigate={(event) => guard(event, unit.teacherTalk.id, `/talk/${unit.teacherTalk.id}`)} />
         <Row href={extraStatus(unit, unit.review.id, passed) === "locked" ? undefined : `/lesson/${unit.review.id}`} title={t("unit.review")} subtitle={unit.review.title[locale]} status={extraStatus(unit, unit.review.id, passed)} onNavigate={(event) => guard(event, unit.review.id, `/lesson/${unit.review.id}`)} />
+        {readingsForUnit(unit.id).map((reading) => (
+          <Row
+            key={reading.id}
+            href={extraStatus(unit, unit.review.id, passed) === "locked" ? undefined : `/read/${reading.id}`}
+            title={`${t("unit.reading")} · ${reading.title.zh}`}
+            subtitle={reading.title[locale]}
+            status={readings[reading.id] ? "passed" : extraStatus(unit, unit.review.id, passed) === "locked" ? "locked" : "available"}
+            onNavigate={(event) => openOffline(event, `/read/${reading.id}`)}
+          />
+        ))}
       </ul>
     </main>
   );

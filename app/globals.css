@@ -296,6 +296,28 @@ body {
   }
 }
 
+/* Reader: pinyin above each word with room to breathe (no cramped ruby lines). */
+.reader-ruby {
+  line-height: 2.5;
+}
+
+.reader-ruby ruby {
+  ruby-position: over;
+  ruby-align: center;
+}
+
+.reader-ruby rt {
+  font-family: var(--font-nunito), Nunito, sans-serif;
+  font-size: 0.42em;
+  line-height: 1.2;
+  color: var(--color-muted);
+  letter-spacing: 0.01em;
+}
+
+.reader-word {
+  padding: 0 0.04em;
+}
+
 .tile {
   min-height: 44px;
   border-radius: 12px;

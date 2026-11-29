@@ -1,6 +1,6 @@
 import { allUnits } from "./content";
 
-const PAGES = ["/learn", "/practice", "/practice/session", "/me"];
+const PAGES = ["/learn", "/practice", "/practice/session", "/me", "/read"];
 
 export function shellPages(): string[] {
   return [...PAGES, ...allUnits().map((unit) => `/unit/${unit.id}`)];
