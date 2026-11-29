@@ -3,11 +3,21 @@
 import { useEffect, useRef, useState } from "react";
 import { useT } from "@/lib/i18n";
 
+type StrokeInfo = { strokeNum: number; strokesRemaining: number; totalMistakes: number };
+type QuizOptions = {
+  onComplete?: (summary: { totalMistakes: number }) => void;
+  onCorrectStroke?: (data: StrokeInfo) => void;
+  onMistake?: (data: StrokeInfo) => void;
+  showHintAfterMisses?: number | false;
+};
 type Writer = {
-  quiz: (opts: { onComplete?: (summary: { totalMistakes: number }) => void; showHintAfterMisses?: number | false }) => void;
+  quiz: (opts: QuizOptions) => void;
   cancelQuiz: () => void;
   animateCharacter: (opts?: { onComplete?: () => void }) => void;
 };
+
+/** Visible ink: the learner's stroke draws in blue and thick enough to see on a phone. */
+const INK = { drawingColor: "#2F54D1", drawingWidth: 9, strokeColor: "#1C1917", outlineColor: "#E7E0D6", highlightColor: "#C48A16" };
 
 function loadStrokeData(glyph: string, onLoad: (data: never) => void, onErr: (err?: unknown) => void) {
   fetch(`/strokes/${encodeURIComponent(glyph)}.json`)
@@ -46,6 +56,10 @@ function StrokePadInner({
   const writer = useRef<Writer | null>(null);
   const onResultRef = useRef(onResult);
   const [state, setState] = useState<"loading" | "ready" | "missing">("loading");
+  const [total, setTotal] = useState(0);
+  const [done, setDone] = useState(0);
+  const [status, setStatus] = useState<"idle" | "good" | "miss" | "watching">("idle");
+  const startQuiz = useRef<() => void>(() => undefined);
 
   useEffect(() => {
     onResultRef.current = onResult;
@@ -58,25 +72,43 @@ function StrokePadInner({
       const HanziWriter = mod.default;
       if (dead || !host.current) return;
       host.current.innerHTML = "";
+      const size = Math.min(300, host.current.parentElement?.clientWidth ?? 300);
       const created = HanziWriter.create(host.current, char, {
-        width: 260,
-        height: 260,
-        padding: 12,
+        width: size,
+        height: size,
+        padding: 14,
         showOutline: mode === "trace",
         showCharacter: false,
+        ...INK,
         charDataLoader: (glyph, onLoad, onErr) => {
           loadStrokeData(glyph, onLoad, onErr);
+        },
+        onLoadCharDataSuccess: (data) => {
+          if (!dead) setTotal(data.strokes.length);
         },
       }) as Writer;
       if (dead) return;
       writer.current = created;
       setState("ready");
-      created.quiz({
-        showHintAfterMisses: mode === "recall" ? 2 : 3,
-        onComplete: (summary) => {
-          if (!dead) onResultRef.current(true, summary?.totalMistakes ?? 0);
-        },
-      });
+      startQuiz.current = () => {
+        setDone(0);
+        setStatus("idle");
+        created.quiz({
+          showHintAfterMisses: mode === "recall" ? 2 : 3,
+          onCorrectStroke: (data) => {
+            if (dead) return;
+            setDone(data.strokeNum + 1);
+            setStatus("good");
+          },
+          onMistake: () => {
+            if (!dead) setStatus("miss");
+          },
+          onComplete: (summary) => {
+            if (!dead) onResultRef.current(true, summary?.totalMistakes ?? 0);
+          },
+        });
+      };
+      startQuiz.current();
     })().catch(() => {
       if (!dead) setState("missing");
     });
@@ -85,30 +117,62 @@ function StrokePadInner({
     };
   }, [char, mode]);
 
+  const feedback =
+    status === "miss" ? t("stroke.miss") : status === "watching" ? t("stroke.watching") : total ? t("stroke.count", { done, total }) : "";
+
   return (
     <div className="flex flex-col items-center">
-      {mode === "recall" ? null : <p className="mb-3 text-center font-[family-name:var(--font-hanzi)] text-[22px] font-medium text-ink">{char}</p>}
-      <div ref={host} className="rounded-2xl bg-white" />
-      {state === "loading" ? <p className="mt-3 text-base text-muted">{t("stroke.loading")}</p> : null}
-      {state === "missing" ? <p className="mt-3 text-base text-muted">{t("stroke.missing")}</p> : null}
+      <p className="text-center text-base font-semibold">{t(mode === "recall" ? "stroke.recallPrompt" : "stroke.prompt")}</p>
+      <p className="mt-1 text-center text-sm text-muted">{t("stroke.how")}</p>
+      {mode === "recall" ? null : <p className="mt-2 text-center font-[family-name:var(--font-hanzi)] text-[22px] font-medium text-ink">{char}</p>}
+      {/* touch-action: none keeps a finger drawing on the grid instead of scrolling the page. */}
+      <div
+        ref={host}
+        className="stroke-grid mt-3 touch-none select-none rounded-2xl border-2 border-line bg-white"
+        aria-label={t("stroke.gridLabel", { char: mode === "recall" ? "" : char })}
+        role="img"
+      />
+      <p className={`mt-3 min-h-6 text-center text-base font-semibold ${status === "miss" ? "text-danger" : status === "good" ? "text-success" : "text-muted"}`} aria-live="polite">
+        {state === "ready" ? feedback : null}
+      </p>
+      {state === "loading" ? <p className="mt-1 text-base text-muted">{t("stroke.loading")}</p> : null}
+      {state === "missing" ? <p className="mt-1 text-base text-muted">{t("stroke.missing")}</p> : null}
       {state === "ready" && !disabled ? (
-        <button
-          className="btn-ghost mt-4"
-          onClick={() => {
-            const pad = writer.current;
-            pad?.cancelQuiz();
-            let settled = false;
-            const finish = () => {
-              if (settled) return;
-              settled = true;
-              onResultRef.current(false, 0);
-            };
-            pad?.animateCharacter({ onComplete: finish });
-            window.setTimeout(finish, 5000);
-          }}
-        >
-          {t("stroke.giveUp")}
-        </button>
+        <div className="mt-3 grid w-full grid-cols-2 gap-2">
+          {mode === "trace" ? (
+            <button
+              type="button"
+              className="btn-ghost"
+              onClick={() => {
+                const pad = writer.current;
+                if (!pad) return;
+                pad.cancelQuiz();
+                setStatus("watching");
+                pad.animateCharacter({ onComplete: () => startQuiz.current() });
+              }}
+            >
+              {t("stroke.watch")}
+            </button>
+          ) : null}
+          <button
+            type="button"
+            className={`btn-ghost ${mode === "trace" ? "" : "col-span-2"}`}
+            onClick={() => {
+              const pad = writer.current;
+              pad?.cancelQuiz();
+              let settled = false;
+              const finish = () => {
+                if (settled) return;
+                settled = true;
+                onResultRef.current(false, 0);
+              };
+              pad?.animateCharacter({ onComplete: finish });
+              window.setTimeout(finish, 5000);
+            }}
+          >
+            {t("stroke.giveUp")}
+          </button>
+        </div>
       ) : null}
       {state === "missing" && !disabled ? (
         <button className="btn-ghost mt-4" onClick={() => onResultRef.current(false, 0)}>
