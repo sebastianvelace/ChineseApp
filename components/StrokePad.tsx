@@ -16,8 +16,22 @@ type Writer = {
   animateCharacter: (opts?: { onComplete?: () => void }) => void;
 };
 
-/** Visible ink: the learner's stroke draws in blue and thick enough to see on a phone. */
-const INK = { drawingColor: "#2F54D1", drawingWidth: 9, strokeColor: "#1C1917", outlineColor: "#E7E0D6", highlightColor: "#C48A16" };
+/**
+ * Visible ink: the learner's stroke draws in blue and thick enough to see on a phone.
+ * hanzi-writer needs concrete colours, so read the theme tokens when the grid is created.
+ */
+function ink() {
+  const css = getComputedStyle(document.documentElement);
+  const token = (name: string, fallback: string) => css.getPropertyValue(name).trim() || fallback;
+  return {
+    drawingColor: token("--color-secondary", "#2f54d1"),
+    drawingWidth: 9,
+    strokeColor: token("--color-ink", "#1c1917"),
+    outlineColor: token("--color-line", "#e7e0d6"),
+    highlightColor: token("--color-gold", "#a0700f"),
+    radicalColor: null,
+  };
+}
 
 function loadStrokeData(glyph: string, onLoad: (data: never) => void, onErr: (err?: unknown) => void) {
   fetch(`/strokes/${encodeURIComponent(glyph)}.json`)
@@ -79,7 +93,7 @@ function StrokePadInner({
         padding: 14,
         showOutline: mode === "trace",
         showCharacter: false,
-        ...INK,
+        ...ink(),
         charDataLoader: (glyph, onLoad, onErr) => {
           loadStrokeData(glyph, onLoad, onErr);
         },
@@ -201,6 +215,7 @@ export function StrokeReplay({ char }: { char: string }) {
         padding: 12,
         showOutline: true,
         showCharacter: true,
+        ...ink(),
         charDataLoader: (glyph, onLoad, onErr) => {
           loadStrokeData(glyph, onLoad, onErr);
         },
