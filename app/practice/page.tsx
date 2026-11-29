@@ -45,7 +45,7 @@ export default function PracticePage() {
           <Link href="/practice/session" onClick={(event) => openOffline(event, "/practice/session")} className="btn-primary mt-3 inline-flex items-center justify-center">{t("practice.review")}</Link>
         </>
       ) : words.length === 0 ? (
-        <section className="mt-6 rounded-3xl bg-white p-6 text-center" aria-labelledby="practice-empty">
+        <section className="mt-6 rounded-3xl bg-surface p-6 text-center" aria-labelledby="practice-empty">
           <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-secondary-soft text-secondary" aria-hidden>
             <Layers size={30} />
           </span>
@@ -67,12 +67,12 @@ export default function PracticePage() {
         </div>
       )}
       {words.length ? <h2 className="mt-8 font-semibold">{t("practice.words")} · {words.length}</h2> : null}
-      {words.length ? <input className="mt-3 w-full rounded-xl border border-line bg-white px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => setQuery(e.target.value)} /> : null}
+      {words.length ? <input className="mt-3 w-full rounded-xl border border-line bg-surface px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => setQuery(e.target.value)} /> : null}
       {query.trim() && filtered.length === 0 ? <p className="mt-3 text-base text-muted">{t("practice.noMatch")}</p> : null}
       <ul className="mt-3 flex flex-col gap-2">
         {filtered.map((item) => (
           <li key={item.id}>
-            <Link href={`/word/${item.id}`} onClick={(event) => openOffline(event, `/word/${item.id}`)} className="flex items-baseline justify-between gap-3 rounded-2xl bg-white px-4 py-3">
+            <Link href={`/word/${item.id}`} onClick={(event) => openOffline(event, `/word/${item.id}`)} className="flex items-baseline justify-between gap-3 rounded-2xl bg-surface px-4 py-3">
               <span className="font-[family-name:var(--font-hanzi)] text-[22px] font-medium">{item.hanzi}</span>
               <span className="text-base">
                 {pinyin ? <span className="mr-2 text-lg text-muted">{item.pinyin}</span> : null}

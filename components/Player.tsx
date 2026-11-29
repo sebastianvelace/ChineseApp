@@ -302,7 +302,7 @@ export function Player({
       </div>
       <div className="mt-auto bg-paper py-4">
         {checked ? (
-          <div className="animate-feedback mb-3 rounded-2xl bg-white px-4 py-3" role="status" aria-live="polite">
+          <div className="animate-feedback mb-3 rounded-2xl bg-surface px-4 py-3" role="status" aria-live="polite">
             <p className={checked.ok ? "font-semibold text-success" : "font-semibold text-danger"}>
               {checked.ok ? t("lesson.correct") : t("lesson.wrong")}
             </p>
@@ -372,7 +372,7 @@ function Card({
     return (
       <div>
         {item.showGrammar && grammar ? (
-          <div className="mb-4 rounded-2xl bg-white p-4">
+          <div className="mb-4 rounded-2xl bg-surface p-4">
             <p className="font-[family-name:var(--font-hanzi)] text-xl">{grammar.pattern}</p>
             <p className="mt-2 text-base leading-6 text-muted">{grammar.body[locale]}</p>
           </div>
@@ -382,7 +382,7 @@ function Card({
             const row = getLearnable(id);
             if (!row) return null;
             return (
-              <article key={id} className="rounded-2xl bg-white px-2 py-4 text-center">
+              <article key={id} className="rounded-2xl bg-surface px-2 py-4 text-center">
                 <p className="font-[family-name:var(--font-hanzi)] text-[64px] font-medium leading-none">{row.hanzi}</p>
                 <SpeechButton text={row.hanzi} />
                 {showPinyin ? <p className="mt-2 text-lg text-muted">{row.pinyin}</p> : null}
@@ -403,7 +403,7 @@ function Card({
     return (
       <div>
         {item.showGrammar && grammar ? (
-          <p className="mb-4 inline-block rounded-full bg-white px-4 py-2 font-[family-name:var(--font-hanzi)] text-base">{grammar.pattern}</p>
+          <p className="mb-4 inline-block rounded-full bg-surface px-4 py-2 font-[family-name:var(--font-hanzi)] text-base">{grammar.pattern}</p>
         ) : null}
         <div className="flex flex-col gap-3">
           {ids.map((id) => {
@@ -412,7 +412,7 @@ function Card({
             const example = exampleId ? getSentence(exampleId) : undefined;
             if (!row) return null;
             return (
-              <article key={id} className="rounded-2xl bg-white p-5 text-center shadow-[0_8px_24px_rgb(28_25_23/6%)]">
+              <article key={id} className="rounded-2xl bg-surface p-5 text-center shadow-card">
                 <p className="font-[family-name:var(--font-hanzi)] text-[64px] font-medium leading-none">{row.hanzi}</p>
                 <SpeechButton text={row.hanzi} />
                 {showPinyin ? <p className="mt-2 text-lg text-muted">{row.pinyin}</p> : (
@@ -438,7 +438,7 @@ function Card({
     const sentence = getSentence(item.sentenceId);
     if (!sentence) return null;
     return (
-      <article className="rounded-2xl bg-white p-5">
+      <article className="rounded-2xl bg-surface p-5">
         {sentence.speaker ? <p className="text-base font-semibold text-muted">{sentence.speaker}</p> : null}
         <div className="mt-3 flex items-center justify-center gap-2">
           <TokenLine tokens={sentence.tokens} size="card" />
@@ -549,7 +549,7 @@ function Card({
       <p className="text-base font-semibold">{t("prompt.build")}</p>
       <p className="mt-1 text-lg">{sentence?.translation[locale]}</p>
       {item.extras.length ? <p className="mt-1 text-sm text-muted">{t("prompt.buildExtras", { count: item.extras.length })}</p> : null}
-      <div className="mt-4 flex min-h-16 flex-wrap gap-2 rounded-2xl bg-white p-3">
+      <div className="mt-4 flex min-h-16 flex-wrap gap-2 rounded-2xl bg-surface p-3">
         {placed.map((key) => (
           <button type="button" key={key} className="tile" disabled={!!checked} onClick={() => onPlace(placed.filter((k) => k !== key))}>
             {byKey.get(key)?.text}
@@ -620,7 +620,7 @@ function MatchBoard({ itemIds, locale, disabled, onDone }: { itemIds: string[]; 
     const selected = picked?.side === side && picked.id === id;
     const border = selected ? "border-secondary" : "border-line";
     const shaking = side === "hanzi" ? shake?.hanzi === id : shake?.gloss === id;
-    return `select-ease min-h-12 rounded-xl border-2 bg-white px-2 ${border} ${matched.includes(id) ? "opacity-40" : ""} ${shaking ? "shake" : ""}`;
+    return `select-ease min-h-12 rounded-xl border-2 bg-surface px-2 ${border} ${matched.includes(id) ? "opacity-40" : ""} ${shaking ? "shake" : ""}`;
   }
 
   return (
@@ -671,7 +671,7 @@ function Choice({
     <button
       type="button"
       aria-pressed={selected}
-      className={`select-ease min-h-12 rounded-xl border-2 bg-white px-4 py-3 text-left text-base font-semibold ${border}`}
+      className={`select-ease min-h-12 rounded-xl border-2 bg-surface px-4 py-3 text-left text-base font-semibold ${border}`}
       disabled={disabled}
       onClick={onClick}
     >
@@ -724,7 +724,7 @@ function FailScreen({
           <h2 id="missed-title" className="text-sm font-semibold uppercase tracking-wide text-muted">{t("fail.missed")}</h2>
           <ul className="mt-2 flex flex-col gap-2">
             {words.map((row) => (
-              <li key={row.id} className="flex items-center justify-between gap-3 rounded-2xl bg-white px-4 py-3">
+              <li key={row.id} className="flex items-center justify-between gap-3 rounded-2xl bg-surface px-4 py-3">
                 <span className="flex items-baseline gap-3">
                   <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium">{row.hanzi}</span>
                   <span className="text-muted">{row.pinyin}</span>

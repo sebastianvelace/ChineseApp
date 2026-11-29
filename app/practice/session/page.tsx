@@ -188,7 +188,7 @@ function Deck() {
             const mark = !feedback ? null : option.value === correctValue ? "correct" : selected === option.value ? "wrong" : null;
             const border = mark === "correct" ? "border-success" : mark === "wrong" ? "border-danger" : selected === option.value ? "border-secondary" : "border-line";
             return (
-              <button type="button" key={option.value} aria-pressed={selected === option.value} disabled={!!feedback} className={`select-ease min-h-12 rounded-xl border-2 bg-white px-4 text-left text-base font-semibold ${border}`} onClick={() => setSelected(option.value)}>
+              <button type="button" key={option.value} aria-pressed={selected === option.value} disabled={!!feedback} className={`select-ease min-h-12 rounded-xl border-2 bg-surface px-4 text-left text-base font-semibold ${border}`} onClick={() => setSelected(option.value)}>
                 {withHanzi(option.label)}
               </button>
             );
@@ -209,7 +209,7 @@ function Deck() {
           <input
             key={`${card.itemId}:${card.cardType}:${index}`}
             id="typed-answer"
-            className={`mt-2 w-full rounded-xl border-2 bg-white px-4 py-3 text-lg font-semibold outline-none ${feedback ? (feedback.ok ? "border-success" : "border-danger") : "border-line focus:border-secondary"}`}
+            className={`mt-2 w-full rounded-xl border-2 bg-surface px-4 py-3 text-lg font-semibold outline-none ${feedback ? (feedback.ok ? "border-success" : "border-danger") : "border-line focus:border-secondary"}`}
             value={typed}
             onChange={(event) => setTyped(event.target.value)}
             readOnly={!!feedback}
@@ -227,7 +227,7 @@ function Deck() {
       ) : null}
 
       {classic && revealed ? (
-        <div className="mt-6 rounded-2xl bg-white p-4 text-center">
+        <div className="mt-6 rounded-2xl bg-surface p-4 text-center">
           <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-tight">{item?.hanzi}</p>
           <p className="mt-1 text-lg text-muted">{item?.pinyin}</p>
           <p className="mt-1 text-lg">{item?.gloss[locale]}</p>
@@ -252,7 +252,7 @@ function Deck() {
           <button type="button" className="btn-primary w-full" onClick={() => setRevealed(true)}>{t("card.reveal")}</button>
         ) : typing ? (
           <div className="grid grid-cols-[auto_1fr] gap-2">
-            <button type="button" className="min-h-12 rounded-xl border-2 border-line bg-white px-4 font-semibold text-muted" onClick={() => checkTyped(true)}>{t("type.dontKnow")}</button>
+            <button type="button" className="min-h-12 rounded-xl border-2 border-line bg-surface px-4 font-semibold text-muted" onClick={() => checkTyped(true)}>{t("type.dontKnow")}</button>
             <button type="button" className="btn-primary" disabled={!typed.trim()} onClick={() => checkTyped()}>{t("lesson.check")}</button>
           </div>
         ) : card.cardType === "write" ? null : (
@@ -340,7 +340,7 @@ function GradeButtons({ choices, suggested, label, onPick, continueLabel }: { ch
         <button
           type="button"
           key={grade}
-          className={`min-h-12 rounded-xl px-2 text-base font-semibold ${grade === suggested ? "bg-secondary text-white" : "border-2 border-line bg-white"}`}
+          className={`min-h-12 rounded-xl px-2 text-base font-semibold ${grade === suggested ? "bg-secondary text-on-accent" : "border-2 border-line bg-surface"}`}
           onClick={() => onPick(grade)}
         >
           {label(grade)}

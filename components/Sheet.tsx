@@ -123,7 +123,7 @@ export function Sheet({
 
   return (
     <div className="fixed inset-0 z-40 flex items-end justify-center lg:items-center">
-      <div ref={scrim} className="sheet-scrim absolute inset-0 bg-ink/40" onClick={() => requestClose()} aria-hidden />
+      <div ref={scrim} className="sheet-scrim absolute inset-0 bg-black/45" onClick={() => requestClose()} aria-hidden />
       <div
         ref={panel}
         role="dialog"

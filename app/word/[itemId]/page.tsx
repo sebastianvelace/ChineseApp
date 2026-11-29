@@ -44,7 +44,7 @@ export default function WordPage() {
       {radicals.length ? (
         <ul className="mx-auto mt-4 flex max-w-sm flex-col gap-2">
           {radicals.map((radical) => (
-            <li key={radical.id} className="rounded-2xl bg-white px-4 py-3 text-base leading-6 text-muted">
+            <li key={radical.id} className="rounded-2xl bg-surface px-4 py-3 text-base leading-6 text-muted">
               <span className="font-[family-name:var(--font-hanzi)] text-[22px] text-ink">{radical.variant}</span> · {radical.gloss[locale]}. {radical.hint[locale]}
             </li>
           ))}
@@ -60,7 +60,7 @@ export default function WordPage() {
         ))}
       </div>
       {example ? (
-        <article className="mt-6 rounded-2xl bg-white p-4">
+        <article className="mt-6 rounded-2xl bg-surface p-4">
           <TokenLine tokens={example.tokens} />
           {pinyin ? <p className="text-lg text-muted">{example.pinyin}</p> : null}
           <p className="mt-2">{example.translation[locale]}</p>

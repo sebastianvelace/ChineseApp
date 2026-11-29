@@ -93,7 +93,7 @@ export default function TalkPage() {
           const wrong = picked === option && !talkAnswerMatches(option, check.answer);
           const border = correct ? "border-success" : wrong ? "border-danger" : "border-line";
           return (
-            <button type="button" key={option} aria-pressed={picked === option} disabled={picked !== null} className={`select-ease min-h-12 rounded-xl border-2 bg-white px-4 text-left text-base font-semibold ${border}`} onClick={() => setPicked(option)}>
+            <button type="button" key={option} aria-pressed={picked === option} disabled={picked !== null} className={`select-ease min-h-12 rounded-xl border-2 bg-surface px-4 text-left text-base font-semibold ${border}`} onClick={() => setPicked(option)}>
               {withHanzi(option)}
             </button>
           );

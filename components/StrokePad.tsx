@@ -128,7 +128,7 @@ function StrokePadInner({
       {/* touch-action: none keeps a finger drawing on the grid instead of scrolling the page. */}
       <div
         ref={host}
-        className="stroke-grid mt-3 touch-none select-none rounded-2xl border-2 border-line bg-white"
+        className="stroke-grid mt-3 touch-none select-none rounded-2xl border-2 border-line bg-surface"
         aria-label={t("stroke.gridLabel", { char: mode === "recall" ? "" : char })}
         role="img"
       />
@@ -220,7 +220,7 @@ export function StrokeReplay({ char }: { char: string }) {
   if (state === "missing") return null;
   return (
     <figure className="flex flex-col items-center">
-      <div ref={host} className="rounded-2xl bg-white" />
+      <div ref={host} className="rounded-2xl bg-surface" />
       {state === "ready" ? (
         <button type="button" className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-secondary" onClick={() => writer.current?.animateCharacter()}>
           {t("word.again")}

@@ -59,7 +59,7 @@ function Row({ href, title, subtitle, status, onNavigate, hanzi = false }: { hre
   const t = useT();
   const statusLabel = status === "passed" ? t("unit.done") : status === "locked" ? t("unit.locked") : "";
   const body = (
-    <span className="flex items-center justify-between gap-3 rounded-2xl bg-white px-4 py-4">
+    <span className="flex items-center justify-between gap-3 rounded-2xl bg-surface px-4 py-4">
       <span>
         <span className="block font-semibold">{title}</span>
         <span className={`mt-1 block text-muted ${hanzi ? "font-[family-name:var(--font-hanzi)] text-[22px]" : "text-sm"}`}>{subtitle}</span>

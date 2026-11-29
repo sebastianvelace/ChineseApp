@@ -1,34 +1,73 @@
 @import "tailwindcss";
 
 /*
- * Design tokens. Primary (vermilion) drives the path and main actions.
- * Secondary (royal blue) marks selection, focus, audio and other "your choice" states.
- * Success and danger stay green and red: they carry meaning, not brand.
+ * Design tokens (see docs/design-system.md).
+ * Secondary (royal blue) is the interactive colour: buttons, selection, focus, audio, progress.
+ * Primary (vermilion) is the warm brand accent: streak and the brand mark, never errors.
+ * Success and danger carry meaning only. Every value has a dark-mode counterpart below.
  */
 @theme {
   --color-paper: #f7f3ec;
   --color-paper-sunken: #f3efe8;
+  --color-surface: #ffffff;
+  --color-hero: #1c1917;
   --color-ink: #1c1917;
   --color-muted: #57534e;
   --color-line: #e7e0d6;
+  --color-line-strong: #d6d3d1;
   --color-primary: #e25b45;
   --color-primary-strong: #c84f3c;
   --color-primary-deep: #b13d2d;
   --color-secondary: #2f54d1;
   --color-secondary-strong: #2443b3;
   --color-secondary-soft: #e8edfc;
+  --color-on-accent: #ffffff;
   --color-success: #1f8a70;
   --color-danger: #9f1239;
-  --color-gold: #c48a16;
+  --color-gold: #a0700f;
+  --color-clay: #9f5b27;
+
+  --radius-card: 1.5rem;
+  --radius-control: 0.875rem;
+  --shadow-card: 0 8px 24px rgb(28 25 23 / 6%);
+  --shadow-raised: 0 12px 32px rgb(28 25 23 / 14%);
 
   /* Critically damped spring approximation (no overshoot), Apple "response" ≈ 0.35s. */
   --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
 }
 
+/* Dark palette: warm near-black paper, lifted surfaces, lighter accents that keep AA contrast. */
+@layer theme {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --color-paper: #161311;
+    --color-paper-sunken: #1c1916;
+    --color-surface: #221e1b;
+    --color-hero: #2a2521;
+    --color-ink: #f2ece3;
+    --color-muted: #b4aa9f;
+    --color-line: #38322d;
+    --color-line-strong: #4a433c;
+    --color-primary: #f2826d;
+    --color-primary-strong: #e8705a;
+    --color-primary-deep: #f2826d;
+    --color-secondary: #8da4f7;
+    --color-secondary-strong: #b5c4fa;
+    --color-secondary-soft: #1f2a4d;
+    --color-on-accent: #0b1538;
+    --color-success: #4fc4a3;
+    --color-danger: #f2879a;
+    --color-gold: #e2b04f;
+    --color-clay: #e1a374;
+    --shadow-card: 0 8px 24px rgb(0 0 0 / 30%);
+    --shadow-raised: 0 12px 32px rgb(0 0 0 / 45%);
+  }
+}
+
 :root {
   --paper: var(--color-paper);
   --ink: var(--color-ink);
-  --font-hanzi: "Noto Sans SC", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-hanzi: var(--font-noto-sc), "Noto Sans SC", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
 body {
@@ -85,14 +124,14 @@ body {
 @layer components {
   /* Materials: translucent layers that let content scroll underneath. */
   .material-bar {
-    background: rgb(255 255 255 / 72%);
+    background: color-mix(in srgb, var(--color-surface) 72%, transparent);
     backdrop-filter: blur(20px) saturate(180%);
     -webkit-backdrop-filter: blur(20px) saturate(180%);
-    box-shadow: inset 0 1px 0 rgb(255 255 255 / 60%), 0 -1px 0 rgb(28 25 23 / 6%);
+    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--color-surface) 60%, transparent), 0 -1px 0 var(--color-line);
   }
 
   .material-thick {
-    background: rgb(247 243 236 / 97%);
+    background: color-mix(in srgb, var(--color-paper) 97%, transparent);
     backdrop-filter: blur(30px) saturate(160%);
     -webkit-backdrop-filter: blur(30px) saturate(160%);
     box-shadow: 0 -12px 40px rgb(28 25 23 / 16%);
@@ -108,14 +147,14 @@ body {
   width: 100%;
   border-radius: 14px;
   background: var(--color-secondary);
-  color: white;
+  color: var(--color-on-accent);
   font-weight: 700;
   transition: transform 240ms var(--ease-spring), background-color 160ms ease, box-shadow 160ms ease;
 }
 
 .btn-primary:hover {
   background: var(--color-secondary-strong);
-  box-shadow: 0 8px 20px rgb(47 84 209 / 22%);
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--color-secondary) 25%, transparent);
 }
 
 .btn-primary:disabled {
@@ -126,7 +165,7 @@ body {
   min-height: 48px;
   width: 100%;
   border-radius: 14px;
-  background: white;
+  background: var(--color-surface);
   color: var(--color-secondary);
   font-weight: 700;
 }
@@ -223,7 +262,7 @@ body {
 .tile {
   min-height: 44px;
   border-radius: 12px;
-  background: white;
+  background: var(--color-surface);
   padding: 0 14px;
   font-family: var(--font-hanzi);
   font-size: 22px;
@@ -236,7 +275,7 @@ body {
 
 @media (prefers-reduced-transparency: reduce) {
   .material-bar {
-    background: white;
+    background: var(--color-surface);
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
@@ -251,7 +290,7 @@ body {
 @media (prefers-contrast: more) {
   .material-bar,
   .material-thick {
-    background: white;
+    background: var(--color-surface);
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
     box-shadow: none;

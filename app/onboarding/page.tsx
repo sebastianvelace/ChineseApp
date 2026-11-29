@@ -43,7 +43,7 @@ export default function Onboarding() {
 
 function Pick({ on, label, onClick }: { on: boolean; label: string; onClick: () => void }) {
   return (
-    <button className={`min-h-12 rounded-xl border font-semibold ${on ? "border-secondary bg-secondary-soft text-secondary-strong" : "border-line bg-white/60"}`} onClick={onClick}>
+    <button className={`min-h-12 rounded-xl border font-semibold ${on ? "border-secondary bg-secondary-soft text-secondary-strong" : "border-line bg-surface/60"}`} onClick={onClick}>
       {label}
     </button>
   );

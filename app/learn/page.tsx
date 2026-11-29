@@ -40,12 +40,12 @@ export default function LearnPage() {
         <div className="progress-fill h-full rounded-full bg-secondary" style={{ width: `${Math.min(100, dailyGoal ? (xpToday / dailyGoal) * 100 : 0)}%` }} />
       </div>
       {freezeNotice ? (
-        <button type="button" className="mt-3 w-full rounded-2xl bg-white px-4 py-3 text-left text-sm font-semibold" onClick={dismissFreezeNotice}>
+        <button type="button" className="mt-3 w-full rounded-2xl bg-surface px-4 py-3 text-left text-sm font-semibold" onClick={dismissFreezeNotice}>
           {t("streak.freezeUsed")}
         </button>
       ) : null}
       {banner ? (
-        <div className="mt-3 flex items-start gap-3 rounded-2xl bg-white px-4 py-3 text-sm text-muted">
+        <div className="mt-3 flex items-start gap-3 rounded-2xl bg-surface px-4 py-3 text-sm text-muted">
           <p className="flex-1">{t("local.banner")}</p>
           <button
             type="button"
@@ -61,22 +61,22 @@ export default function LearnPage() {
         </div>
       ) : null}
       <div className="mt-4 grid grid-cols-2 gap-2">
-        <button type="button" className={`min-h-11 rounded-full font-semibold ${track === "hsk" ? "bg-secondary text-white" : "bg-white"}`} onClick={() => setTrack("hsk")}>
+        <button type="button" className={`min-h-11 rounded-full font-semibold ${track === "hsk" ? "bg-secondary text-on-accent" : "bg-surface"}`} onClick={() => setTrack("hsk")}>
           {t("track.hsk")}
         </button>
-        <button type="button" className={`min-h-11 rounded-full font-semibold ${track === "everyday" ? "bg-secondary text-white" : "bg-white"}`} onClick={() => setTrack("everyday")}>
+        <button type="button" className={`min-h-11 rounded-full font-semibold ${track === "everyday" ? "bg-secondary text-on-accent" : "bg-surface"}`} onClick={() => setTrack("everyday")}>
           {t("track.everyday")}
         </button>
       </div>
-      <section className="animate-enter mt-4 rounded-3xl bg-ink p-5 text-white shadow-[0_12px_32px_rgb(28_25_23/14%)]" aria-labelledby="today-title">
+      <section className="animate-enter mt-4 rounded-3xl bg-hero p-5 text-white shadow-raised" aria-labelledby="today-title">
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A9BBF5]">{t(firstTime ? "today.startKicker" : "today.kicker")}</p>
         <h2 id="today-title" className="mt-2 text-2xl font-bold">{t(firstTime ? "today.startTitle" : "today.title")}</h2>
-        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-line">
+        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-white/75">
           <span>{t("today.goal", { done: xpToday, goal: dailyGoal })}</span>
           <span>{t("today.words", { count: seen.size })}</span>
         </div>
         {due.length ? (
-          <Link href="/practice/session" onClick={(event) => openOffline(event, "/practice/session")} className="mt-4 flex min-h-12 items-center justify-between pressable rounded-2xl bg-secondary px-4 py-3 font-bold text-white">
+          <Link href="/practice/session" onClick={(event) => openOffline(event, "/practice/session")} className="mt-4 flex min-h-12 items-center justify-between pressable rounded-2xl bg-secondary px-4 py-3 font-bold text-on-accent">
             <span>{t("today.review")}</span>
             <span className="text-sm">{t("today.reviewCount", { count: due.length })}</span>
           </Link>
@@ -101,7 +101,7 @@ export default function LearnPage() {
         ) : null}
       </section>
       <section className="animate-enter mt-4 rounded-3xl border border-line bg-paper-sunken p-5" aria-labelledby="culture-title">
-        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#9F5B27]">{t("culture.kicker")}</p>
+        <p className="text-xs font-bold uppercase tracking-[0.16em] text-clay">{t("culture.kicker")}</p>
         <h2 id="culture-title" className="mt-2 font-[family-name:var(--font-hanzi)] text-3xl text-ink">{cultureFact.hanzi}</h2>
         <p className="mt-1 text-lg font-bold">{cultureFact.title[locale]}</p>
         <p className="mt-2 leading-6 text-muted">{cultureFact.body[locale]}</p>
@@ -114,13 +114,13 @@ export default function LearnPage() {
           const size = state === "current" ? 96 : 80;
           const node = (
             <span
-              className="flex items-center justify-center rounded-full text-3xl shadow-[0_8px_24px_rgb(28_25_23/6%)]"
+              className="flex items-center justify-center rounded-full text-3xl shadow-card"
               style={{
                 width: size,
                 height: size,
                 background: locked ? "var(--color-line)" : "var(--color-secondary)",
-                color: locked ? "var(--color-muted)" : "#fff",
-                outline: state === "current" ? "4px solid #fff" : undefined,
+                color: locked ? "var(--color-muted)" : "var(--color-on-accent)",
+                outline: state === "current" ? "4px solid var(--color-paper)" : undefined,
                 boxShadow: state === "current" ? "0 0 0 6px var(--color-secondary)" : undefined,
               }}
             >
@@ -129,7 +129,7 @@ export default function LearnPage() {
           );
           return (
             <li key={unit.id} className="flex w-full flex-col items-center">
-              {index > 0 ? <span className="my-1 h-8 w-px bg-[#D6D3D1]" /> : null}
+              {index > 0 ? <span className="my-1 h-8 w-px bg-line-strong" /> : null}
               {locked ? <div aria-label={t("unit.locked")}>{node}</div> : <Link href={`/unit/${unit.id}`} onClick={(event) => openOffline(event, `/unit/${unit.id}`)}>{node}</Link>}
               <p className="mt-2 text-center text-sm font-semibold">{unit.title[locale]}</p>
               <p className="text-center text-xs text-muted">

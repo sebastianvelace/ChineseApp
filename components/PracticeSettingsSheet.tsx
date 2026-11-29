@@ -40,7 +40,7 @@ export function PracticeSettingsSheet({ value, onChange, onClose }: { value: Pra
           <legend className="font-semibold">{t("settings.types")}</legend>
           <div className="mt-2 flex flex-col gap-2">
             {ALL_CARD_TYPES.map((type) => (
-              <label key={type} className="flex min-h-12 items-center justify-between rounded-xl bg-white px-4">
+              <label key={type} className="flex min-h-12 items-center justify-between rounded-xl bg-surface px-4">
                 <span>{t(`cardType.${type}`)}</span>
                 <input type="checkbox" className="h-5 w-5 accent-secondary" checked={value.cardTypes[type]} onChange={() => toggle(type)} />
               </label>
@@ -81,7 +81,7 @@ function Row({ label, hint, children }: { label: string; hint?: string; children
 
 function Choice({ pressed, onClick, children }: { pressed: boolean; onClick: () => void; children: React.ReactNode }) {
   return (
-    <button type="button" aria-pressed={pressed} className={`min-h-12 flex-1 rounded-xl px-2 font-semibold ${pressed ? "bg-secondary text-white" : "bg-white"}`} onClick={onClick}>
+    <button type="button" aria-pressed={pressed} className={`min-h-12 flex-1 rounded-xl px-2 font-semibold ${pressed ? "bg-secondary text-on-accent" : "bg-surface"}`} onClick={onClick}>
       {children}
     </button>
   );

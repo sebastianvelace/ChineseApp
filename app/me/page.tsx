@@ -5,11 +5,13 @@ import { useRef, useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
 import { Sheet } from "@/components/Sheet";
 import { levelFor, useT } from "@/lib/i18n";
+import { setTheme, useTheme } from "@/lib/theme";
 import { useProgress, type Locale } from "@/lib/progress";
 
-type SheetId = "goal" | "language" | "pinyin" | "account";
+type SheetId = "goal" | "language" | "pinyin" | "theme" | "account";
 
 export default function MePage() {
+  const theme = useTheme();
   const { ready, xp, xpToday, streak, freezes, dailyGoal, setGoal, locale, setLocale, pinyin, setPinyin, seen, activeDays, weekDates, exportProgress, importProgress, resetProgress } = useProgress();
   const t = useT();
   const [open, setOpen] = useState<SheetId | null>(null);
@@ -45,6 +47,7 @@ export default function MePage() {
         <Row label={t("me.goal")} value={t("lesson.xp", { count: dailyGoal })} onClick={() => setOpen("goal")} />
         <Row label={t("me.language")} value={languageName} onClick={() => setOpen("language")} />
         <Row label={t("me.pinyin")} value={pinyinName} onClick={() => setOpen("pinyin")} />
+        <Row label={t("me.theme")} value={t(`theme.${theme}`)} onClick={() => setOpen("theme")} />
         <Row label={t("me.account")} value={t("me.guest")} onClick={() => setOpen("account")} />
       </div>
       {open === "goal" ? (
@@ -82,11 +85,22 @@ export default function MePage() {
           </div>
         </Sheet>
       ) : null}
+      {open === "theme" ? (
+        <Sheet title={t("me.theme")} closeLabel={t("sheet.close")} onClose={() => setOpen(null)}>
+          <div className="grid grid-cols-3 gap-2">
+            {(["system", "light", "dark"] as const).map((choice) => (
+              <Choice key={choice} pressed={theme === choice} onClick={() => setTheme(choice)}>
+                {t(`theme.${choice}`)}
+              </Choice>
+            ))}
+          </div>
+        </Sheet>
+      ) : null}
       {open === "account" ? (
         <Sheet title={t("me.account")} closeLabel={t("sheet.close")} onClose={() => setOpen(null)}>
           <p className="text-base text-muted">{t("local.banner")}</p>
           <div className="mt-5 grid gap-2">
-            <button type="button" className="min-h-12 rounded-xl bg-ink px-4 font-semibold text-white" onClick={() => downloadProgress(exportProgress())}>
+            <button type="button" className="min-h-12 rounded-xl bg-hero px-4 font-semibold text-white" onClick={() => downloadProgress(exportProgress())}>
               {t("me.export")}
             </button>
             <button type="button" className="min-h-12 rounded-xl bg-line px-4 font-semibold" onClick={() => fileInput.current?.click()}>
@@ -147,7 +161,7 @@ function Row({ label, value, onClick }: { label: string; value: string; onClick:
 
 function Choice({ pressed, onClick, children }: { pressed: boolean; onClick: () => void; children: React.ReactNode }) {
   return (
-    <button type="button" aria-pressed={pressed} className={`min-h-12 rounded-xl font-semibold ${pressed ? "bg-secondary text-white" : "bg-white"}`} onClick={onClick}>
+    <button type="button" aria-pressed={pressed} className={`min-h-12 rounded-xl font-semibold ${pressed ? "bg-secondary text-on-accent" : "bg-surface"}`} onClick={onClick}>
       {children}
     </button>
   );
