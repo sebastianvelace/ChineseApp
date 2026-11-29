@@ -4,7 +4,9 @@ import { ChevronRight } from "lucide-react";
 import { useRef, useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
 import { Sheet } from "@/components/Sheet";
+import { AccountPanel } from "@/components/AccountPanel";
 import { AchievementGrid } from "@/components/Goals";
+import { useAccount } from "@/lib/account";
 import { StreakCard } from "@/components/SideRail";
 import { Card, GoalRing, ProgressBar } from "@/components/ui";
 import { levelFor, levelSpan, useT } from "@/lib/i18n";
@@ -15,6 +17,7 @@ type SheetId = "goal" | "language" | "pinyin" | "theme" | "account";
 
 export default function MePage() {
   const theme = useTheme();
+  const account = useAccount();
   const { ready, xp, xpToday, streak, freezes, dailyGoal, setGoal, locale, setLocale, pinyinMode, setPinyinMode, seen, activeDays, weekDates, exportProgress, importProgress, resetProgress } = useProgress();
   const t = useT();
   const [open, setOpen] = useState<SheetId | null>(null);
@@ -68,7 +71,7 @@ export default function MePage() {
         <Row label={t("me.language")} value={languageName} onClick={() => setOpen("language")} />
         <Row label={t("me.pinyin")} value={pinyinName} onClick={() => setOpen("pinyin")} />
         <Row label={t("me.theme")} value={t(`theme.${theme}`)} onClick={() => setOpen("theme")} />
-        <Row label={t("me.account")} value={t("me.guest")} onClick={() => setOpen("account")} />
+        <Row label={t("me.account")} value={account.email ?? t("me.guest")} onClick={() => setOpen("account")} />
       </div>
       {open === "goal" ? (
         <Sheet title={t("me.goal")} closeLabel={t("sheet.close")} onClose={() => setOpen(null)}>
@@ -118,8 +121,10 @@ export default function MePage() {
       ) : null}
       {open === "account" ? (
         <Sheet title={t("me.account")} closeLabel={t("sheet.close")} onClose={() => setOpen(null)}>
-          <p className="text-base text-muted">{t("local.banner")}</p>
-          <div className="mt-5 grid gap-2">
+          <div className="max-h-[70vh] overflow-y-auto pb-2">
+          <AccountPanel />
+          <p className="mt-4 text-sm font-semibold text-muted">{t("account.device")}</p>
+          <div className="mt-2 grid gap-2">
             <button type="button" className="min-h-12 rounded-xl bg-hero px-4 font-semibold text-white" onClick={() => downloadProgress(exportProgress())}>
               {t("me.export")}
             </button>
@@ -150,6 +155,7 @@ export default function MePage() {
               }}
             />
             {accountMessage ? <p role="status" className="text-sm text-muted">{t(`me.${accountMessage}`)}</p> : null}
+          </div>
           </div>
         </Sheet>
       ) : null}

@@ -3,6 +3,7 @@ import { Noto_Sans_SC, Nunito } from "next/font/google";
 import { LocaleLang } from "@/components/LocaleLang";
 import { RegisterSW } from "@/components/RegisterSW";
 import { Shell } from "@/components/Shell";
+import { AccountProvider } from "@/lib/account";
 import { ProgressProvider } from "@/lib/progress";
 import { THEME_BOOT } from "@/lib/theme";
 import "./globals.css";
@@ -24,9 +25,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="min-h-full">
         <ProgressProvider>
-          <LocaleLang />
-          <RegisterSW />
-          <Shell>{children}</Shell>
+          <AccountProvider>
+            <LocaleLang />
+            <RegisterSW />
+            <Shell>{children}</Shell>
+          </AccountProvider>
         </ProgressProvider>
       </body>
     </html>

@@ -79,6 +79,8 @@ type ProgressApi = {
   /** The whole saved state, for derived views like achievements and quests. */
   state: ProgressState;
   markAchievementsSeen: (ids: string[]) => void;
+  /** Replace progress wholesale, e.g. after merging with the cloud copy. */
+  replaceState: (next: ProgressState) => void;
   answerCard: (card: SavedCard, rating: Grade, review: { id: string; sessionId: string }) => void;
   exportProgress: () => string;
   importProgress: (raw: string) => ImportProgressResult;
@@ -184,6 +186,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       setReader: (reader) => setData((prev) => ({ ...normalizeProgress(prev), reader })),
       addToReview: (itemId, source) => setData((prev) => addWordToReview(normalizeProgress(prev), itemId, source, new Date())),
       state: current,
+      replaceState: (next) => setData(normalizeProgress(next)),
       markAchievementsSeen: (ids) => setData((prev) => {
         const base = normalizeProgress(prev);
         return { ...base, achievementsSeen: [...new Set([...base.achievementsSeen, ...ids])] };
