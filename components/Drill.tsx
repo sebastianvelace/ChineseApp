@@ -105,7 +105,7 @@ export function Drill({ title, questions, onExit, onFinish, onAgain }: { title: 
           {question.options.map((option) => {
             const mark = !result ? (picked === option.value ? "border-secondary" : "border-line") : option.value === question.answer ? "border-success" : picked === option.value ? "border-danger" : "border-line";
             return (
-              <button key={option.value} type="button" aria-pressed={picked === option.value} disabled={!!result} className={`select-ease min-h-12 rounded-xl border-2 bg-surface px-4 py-3 text-left text-base font-semibold ${mark}`} onClick={() => setPicked(option.value)}>
+              <button key={option.value} type="button" aria-pressed={picked === option.value} disabled={!!result} className={`select-ease min-h-12 rounded-xl border-2 bg-surface px-4 py-3 text-left text-base font-semibold ${mark} ${result && picked === option.value && option.value !== question.answer ? "shake" : ""}`} onClick={() => setPicked(option.value)}>
                 {withHanzi(option.label)}
               </button>
             );
@@ -189,7 +189,7 @@ export function Drill({ title, questions, onExit, onFinish, onAgain }: { title: 
 /** Section card used on hub pages. */
 export function HubCard({ title, body, tag, href, onClick, done }: { title: string; body: string; tag?: string; href: string; onClick?: (event: React.MouseEvent) => void; done?: boolean }) {
   return (
-    <Link href={href} onClick={onClick} className="pressable flex h-full flex-col rounded-[var(--radius-card)] bg-surface p-4 shadow-card">
+    <Link href={href} onClick={onClick} className="pressable lift flex h-full flex-col rounded-[var(--radius-card)] bg-surface p-4 shadow-card">
       <span className="flex items-center gap-2">
         {tag ? <Chip tone="accent">{tag}</Chip> : null}
         {done ? <Check size={16} className="text-success" aria-hidden /> : null}

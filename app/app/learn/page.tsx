@@ -145,7 +145,7 @@ export default function LearnPage() {
                 href={`/app/unit/${unit.id}`}
                 aria-label={`${t("path.unit", { order: index + 1 })}: ${unit.title[locale]}. ${status}`}
                 onClick={(event) => openOffline(event, `/app/unit/${unit.id}`)}
-                className={`pressable flex items-center gap-4 rounded-[var(--radius-card)] border-2 bg-surface p-4 shadow-card ${state === "current" ? "border-secondary" : "border-transparent"} ${locked ? "opacity-80" : ""}`}
+                className={`pressable lift flex items-center gap-4 rounded-[var(--radius-card)] border-2 bg-surface p-4 shadow-card ${state === "current" ? "border-secondary" : "border-transparent"} ${locked ? "opacity-80" : ""}`}
               >
                 <span
                   className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-2xl ${state === "done" ? "bg-success text-on-accent" : state === "current" ? "bg-secondary text-on-accent" : "bg-paper-sunken text-muted"}`}
@@ -165,7 +165,7 @@ export default function LearnPage() {
                   </span>
                 </span>
                 <span className="shrink-0 text-muted" aria-hidden>
-                  {locked ? <Lock size={18} /> : <ChevronRight size={20} />}
+                  {locked ? <Lock size={18} /> : <ChevronRight size={20} className="nudge" />}
                 </span>
               </Link>
             </li>

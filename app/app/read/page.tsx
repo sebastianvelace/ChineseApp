@@ -74,7 +74,7 @@ export default function ReadLibrary() {
         <ul className="mt-5 grid gap-3 sm:grid-cols-2">
           {list.slice(0, limit).map((reading) => (
             <li key={reading.id}>
-              <Link href={`/app/read/${reading.id}`} onClick={(event) => openOffline(event, `/app/read/${reading.id}`)} className="pressable flex h-full gap-4 rounded-[var(--radius-card)] bg-surface p-4 shadow-card">
+              <Link href={`/app/read/${reading.id}`} onClick={(event) => openOffline(event, `/app/read/${reading.id}`)} className="pressable lift flex h-full gap-4 rounded-[var(--radius-card)] bg-surface p-4 shadow-card">
                 <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-secondary-soft text-3xl" aria-hidden>
                   {reading.emoji}
                 </span>

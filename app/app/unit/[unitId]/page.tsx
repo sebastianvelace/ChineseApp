@@ -90,7 +90,7 @@ function Row({ href, title, subtitle, status, onNavigate, hanzi = false }: { hre
         <span className={`mt-1 block text-muted ${hanzi ? "font-[family-name:var(--font-hanzi)] text-[22px]" : "text-sm"}`}>{subtitle}</span>
       </span>
       <span className="text-muted">
-        {status === "passed" ? <Check size={20} aria-hidden /> : status === "locked" ? <Lock size={20} aria-hidden /> : <ChevronRight size={20} aria-hidden />}
+        {status === "passed" ? <Check size={20} aria-hidden /> : status === "locked" ? <Lock size={20} aria-hidden /> : <ChevronRight size={20} className="nudge" aria-hidden />}
         {statusLabel ? <span className="sr-only">{statusLabel}</span> : null}
       </span>
     </span>

@@ -188,7 +188,7 @@ function Deck() {
             const mark = !feedback ? null : option.value === correctValue ? "correct" : selected === option.value ? "wrong" : null;
             const border = mark === "correct" ? "border-success" : mark === "wrong" ? "border-danger" : selected === option.value ? "border-secondary" : "border-line";
             return (
-              <button type="button" key={option.value} aria-pressed={selected === option.value} disabled={!!feedback} className={`select-ease min-h-12 rounded-xl border-2 bg-surface px-4 text-left text-base font-semibold ${border}`} onClick={() => setSelected(option.value)}>
+              <button type="button" key={option.value} aria-pressed={selected === option.value} disabled={!!feedback} className={`select-ease min-h-12 rounded-xl border-2 bg-surface px-4 text-left text-base font-semibold ${border} ${mark === "wrong" ? "shake" : ""}`} onClick={() => setSelected(option.value)}>
                 {withHanzi(option.label)}
               </button>
             );

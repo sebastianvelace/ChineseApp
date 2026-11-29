@@ -161,6 +161,82 @@ body {
   opacity: 0.45;
 }
 
+/*
+ * Button life (pointer devices only): a 1px lift and a softer shadow on hover,
+ * released on a spring. Press always wins: it lands on pointer-down at 80ms.
+ */
+.lift {
+  transition: transform 260ms var(--ease-spring), box-shadow 260ms var(--ease-spring), background-color 160ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-primary:hover:not(:disabled),
+  .btn-ghost:hover,
+  .lift:hover {
+    transform: translateY(-1px);
+  }
+
+  .btn-ghost:hover,
+  .lift:hover {
+    box-shadow: 0 6px 18px rgb(28 25 23 / 10%);
+  }
+
+  .select-ease:hover:not(:disabled) {
+    border-color: color-mix(in srgb, var(--color-secondary) 45%, var(--color-line));
+  }
+
+  /* Arrows and chevrons lean the way the link goes. */
+  a:hover .nudge,
+  button:hover .nudge {
+    transform: translateX(3px);
+  }
+}
+
+.nudge {
+  transition: transform 260ms var(--ease-spring);
+}
+
+.btn-primary:active:not(:disabled),
+.btn-ghost:active,
+.lift:active,
+.pressable:active {
+  transform: scale(0.97);
+  transition-duration: 80ms;
+}
+
+.btn-ghost {
+  transition: transform 260ms var(--ease-spring), box-shadow 260ms var(--ease-spring);
+}
+
+/* A choice confirms the tap with a small settle, so selection feels physical. */
+.select-ease[aria-pressed="true"] {
+  animation: hanlu-select 280ms var(--ease-spring);
+}
+
+@keyframes hanlu-select {
+  0% { transform: scale(0.97); }
+  100% { transform: scale(1); }
+}
+
+/* Public pages: sections rise into place once as they scroll into view. */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 600ms var(--ease-spring), transform 700ms var(--ease-spring);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Translucent header that lets the page scroll underneath. */
+.site-header {
+  background: color-mix(in srgb, var(--color-paper) 78%, transparent);
+  backdrop-filter: blur(18px) saturate(170%);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+}
+
 .btn-ghost {
   min-height: 48px;
   width: 100%;
@@ -276,6 +352,30 @@ body {
     animation: none;
   }
 
+  .lift,
+  .nudge,
+  .btn-ghost,
+  .select-ease[aria-pressed="true"] {
+    transition: none;
+    animation: none;
+  }
+
+  .btn-primary:hover:not(:disabled),
+  .btn-ghost:hover,
+  .lift:hover,
+  .btn-primary:active:not(:disabled),
+  .btn-ghost:active,
+  .lift:active,
+  .pressable:active {
+    transform: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
   .confetti {
     display: none;
   }
@@ -333,6 +433,12 @@ body {
 }
 
 @media (prefers-reduced-transparency: reduce) {
+  .site-header {
+    background: var(--color-paper);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
   .material-bar {
     background: var(--color-surface);
     backdrop-filter: none;

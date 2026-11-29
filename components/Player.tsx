@@ -700,7 +700,7 @@ function Choice({
     <button
       type="button"
       aria-pressed={selected}
-      className={`select-ease min-h-12 rounded-xl border-2 bg-surface px-4 py-3 text-left text-base font-semibold ${border}`}
+      className={`select-ease min-h-12 rounded-xl border-2 bg-surface px-4 py-3 text-left text-base font-semibold ${border} ${mark === "wrong" ? "shake" : ""}`}
       disabled={disabled}
       onClick={onClick}
     >

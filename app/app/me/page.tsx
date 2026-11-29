@@ -179,7 +179,7 @@ function Row({ label, value, onClick }: { label: string; value: string; onClick:
       <span className="font-semibold">{label}</span>
       <span className="inline-flex items-center gap-1 text-muted">
         {value}
-        <ChevronRight size={18} aria-hidden />
+        <ChevronRight size={18} className="nudge" aria-hidden />
       </span>
     </button>
   );
