@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useT } from "@/lib/i18n";
 
 type Writer = {
-  quiz: (opts: { onComplete?: () => void }) => void;
+  quiz: (opts: { onComplete?: (summary: { totalMistakes: number }) => void; showHintAfterMisses?: number | false }) => void;
   cancelQuiz: () => void;
   animateCharacter: (opts?: { onComplete?: () => void }) => void;
 };
@@ -25,17 +25,21 @@ function loadStrokeData(glyph: string, onLoad: (data: never) => void, onErr: (er
 type StrokePadProps = {
   char: string;
   disabled: boolean;
-  onResult: (ok: boolean) => void;
+  /** Mistakes counts wrong strokes. Gave-up results report ok=false. */
+  onResult: (ok: boolean, mistakes: number) => void;
+  /** recall hides the outline so the learner writes from memory. */
+  mode?: "trace" | "recall";
 };
 
 export function StrokePad(props: StrokePadProps) {
-  return <StrokePadInner key={props.char} {...props} />;
+  return <StrokePadInner key={`${props.char}:${props.mode ?? "trace"}`} {...props} />;
 }
 
 function StrokePadInner({
   char,
   disabled,
   onResult,
+  mode = "trace",
 }: StrokePadProps) {
   const t = useT();
   const host = useRef<HTMLDivElement>(null);
@@ -58,7 +62,7 @@ function StrokePadInner({
         width: 260,
         height: 260,
         padding: 12,
-        showOutline: true,
+        showOutline: mode === "trace",
         showCharacter: false,
         charDataLoader: (glyph, onLoad, onErr) => {
           loadStrokeData(glyph, onLoad, onErr);
@@ -68,8 +72,9 @@ function StrokePadInner({
       writer.current = created;
       setState("ready");
       created.quiz({
-        onComplete: () => {
-          if (!dead) onResultRef.current(true);
+        showHintAfterMisses: mode === "recall" ? 2 : 3,
+        onComplete: (summary) => {
+          if (!dead) onResultRef.current(true, summary?.totalMistakes ?? 0);
         },
       });
     })().catch(() => {
@@ -78,11 +83,11 @@ function StrokePadInner({
     return () => {
       dead = true;
     };
-  }, [char]);
+  }, [char, mode]);
 
   return (
     <div className="flex flex-col items-center">
-      <p className="mb-3 text-center font-[family-name:var(--font-hanzi)] text-[22px] font-medium text-[#1C1917]">{char}</p>
+      {mode === "recall" ? null : <p className="mb-3 text-center font-[family-name:var(--font-hanzi)] text-[22px] font-medium text-[#1C1917]">{char}</p>}
       <div ref={host} className="rounded-2xl bg-white" />
       {state === "loading" ? <p className="mt-3 text-base text-[#57534E]">{t("stroke.loading")}</p> : null}
       {state === "missing" ? <p className="mt-3 text-base text-[#57534E]">{t("stroke.missing")}</p> : null}
@@ -96,7 +101,7 @@ function StrokePadInner({
             const finish = () => {
               if (settled) return;
               settled = true;
-              onResultRef.current(false);
+              onResultRef.current(false, 0);
             };
             pad?.animateCharacter({ onComplete: finish });
             window.setTimeout(finish, 5000);
@@ -106,7 +111,7 @@ function StrokePadInner({
         </button>
       ) : null}
       {state === "missing" && !disabled ? (
-        <button className="btn-ghost mt-4" onClick={() => onResultRef.current(false)}>
+        <button className="btn-ghost mt-4" onClick={() => onResultRef.current(false, 0)}>
           {t("stroke.giveUp")}
         </button>
       ) : null}

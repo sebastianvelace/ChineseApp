@@ -1,10 +1,11 @@
 import { keepsCards } from "./content";
 import { deferExtraNewCards } from "./practice-queue";
+import { defaultPracticeSettings, type PracticeSettings } from "./practice-settings";
 import { applyLessonRatings, cardKey, freshCard, rateCard, type CardType, type LessonRating, type SavedCard } from "./srs";
 import type { Grade } from "ts-fsrs";
 
 export type Locale = "en" | "es";
-export const PROGRESS_SCHEMA_VERSION = 1;
+export const PROGRESS_SCHEMA_VERSION = 2;
 export type XpEvent = { id: string; amount: number; at: string };
 export type Passed = { ratio: number | null; at: string };
 export type ReviewRow = { id: string; itemId: string; cardType: CardType; rating: number; at: string; source: "lesson" | "review" | "practice" };
@@ -17,6 +18,7 @@ export type ProgressState = {
   pinyin: boolean;
   dailyGoal: 10 | 20 | 50;
   track: "hsk" | "everyday";
+  practice: PracticeSettings;
   seen: { id: string; at: string; nodeId: string }[];
   passed: Record<string, Passed>;
   xpEvents: XpEvent[];
@@ -55,6 +57,7 @@ export function emptyProgress(): ProgressState {
     pinyin: true,
     dailyGoal: 10,
     track: "hsk",
+    practice: defaultPracticeSettings(),
     seen: [],
     passed: {},
     xpEvents: [],
@@ -170,16 +173,16 @@ export function passNode(
     const rated = new Set(cards.map((card) => card.itemId));
     const ratings = (info.ratings ?? []).filter((row) => rated.has(row.itemId));
     if (!already && ratings.length) {
-      cards = applyLessonRatings(cards, ratings);
+      cards = applyLessonRatings(cards, ratings, state.practice.retention);
       reviews = [...reviews, ...lessonReviewRows(nodeId, ratings, now.toISOString(), reviews)];
     }
-    cards = deferExtraNewCards(cards, seen, dayNow);
+    cards = deferExtraNewCards(cards, seen, dayNow, state.practice.newPerDay);
   }
   if (kind === "review" && info && !already) {
     const rated = new Set(cards.map((card) => card.itemId));
     const ratings = (info.ratings ?? []).filter((row) => rated.has(row.itemId));
     if (ratings.length) {
-      cards = applyLessonRatings(cards, ratings);
+      cards = applyLessonRatings(cards, ratings, state.practice.retention);
       reviews = [...reviews, ...lessonReviewRows(nodeId, ratings, now.toISOString(), reviews, "review")];
     }
   }
@@ -197,8 +200,12 @@ export function answerCard(
 ): ProgressState {
   if (state.reviews.some((row) => row.id === review.id)) return state;
   const dayNow = localDay(now);
-  const nextCard = rateCard(card, rating, now);
-  const cards = state.cards.map((saved) => (cardKey(saved) === cardKey(card) ? nextCard : saved));
+  const nextCard = rateCard(card, rating, now, state.practice.retention);
+  const key = cardKey(card);
+  // Listen and write cards are created on first answer, so they may not be stored yet.
+  const cards = state.cards.some((saved) => cardKey(saved) === key)
+    ? state.cards.map((saved) => (cardKey(saved) === key ? nextCard : saved))
+    : [...state.cards, nextCard];
   const sessionCount = state.xpEvents.filter((event) => event.id.startsWith(`practice:${review.sessionId}:`)).length;
   const xpEvents =
     sessionCount >= 20 ? state.xpEvents : [...state.xpEvents, { id: `practice:${review.sessionId}:${review.id}`, amount: 1, at: now.toISOString() }];
@@ -210,6 +217,10 @@ export function answerCard(
     streak,
     reviews: [...state.reviews, { id: review.id, itemId: card.itemId, cardType: card.cardType, rating, at: now.toISOString(), source: "practice" }],
   };
+}
+
+export function setPracticeSettings(state: ProgressState, practice: PracticeSettings): ProgressState {
+  return { ...state, practice };
 }
 
 export function dismissFreezeNotice(state: ProgressState): ProgressState {

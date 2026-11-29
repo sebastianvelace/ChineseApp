@@ -1,4 +1,5 @@
 import { emptyProgress, PROGRESS_SCHEMA_VERSION, type ProgressState } from "./progress-rules";
+import { normalizePracticeSettings } from "./practice-settings";
 import { type CardType, type SavedCard } from "./srs";
 
 const FORMAT = "hanlu-progress";
@@ -23,7 +24,7 @@ function normalizeCards(value: unknown): SavedCard[] {
   if (!Array.isArray(value)) return [];
   return value.filter(isRecord).flatMap((card) => {
     const cardType = card.cardType;
-    if (typeof card.itemId !== "string" || !["meaning", "pinyin", "hanzi"].includes(String(cardType))) return [];
+    if (typeof card.itemId !== "string" || !["meaning", "pinyin", "hanzi", "listen", "write"].includes(String(cardType))) return [];
     return [{
       itemId: card.itemId,
       cardType: cardType as CardType,
@@ -74,6 +75,7 @@ export function normalizeProgress(value: unknown): ProgressState {
     pinyin: value.pinyin !== false,
     dailyGoal,
     track,
+    practice: normalizePracticeSettings(value.practice),
     seen,
     passed,
     xpEvents,
@@ -100,7 +102,8 @@ export function parseProgressExport(raw: string): ImportProgressResult {
   try {
     const parsed: unknown = JSON.parse(raw);
     if (!isRecord(parsed) || parsed.format !== FORMAT || !("progress" in parsed)) return { ok: false, reason: "invalid" };
-    if (parsed.version !== PROGRESS_SCHEMA_VERSION) return { ok: false, reason: typeof parsed.version === "number" && parsed.version > PROGRESS_SCHEMA_VERSION ? "future-version" : "invalid" };
+    if (typeof parsed.version !== "number" || !Number.isInteger(parsed.version) || parsed.version < 1) return { ok: false, reason: "invalid" };
+    if (parsed.version > PROGRESS_SCHEMA_VERSION) return { ok: false, reason: "future-version" };
     return { ok: true, data: normalizeProgress(parsed.progress) };
   } catch (error) {
     return { ok: false, reason: error instanceof Error && error.message.includes("Unsupported") ? "future-version" : "invalid" };

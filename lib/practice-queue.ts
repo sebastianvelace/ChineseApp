@@ -1,9 +1,10 @@
-import { cardKey, isDue, type CardType, type SavedCard } from "./srs";
+import { cardKey, freshCard, isDue, type CardType, type SavedCard } from "./srs";
 
 export const NEW_CARD_CAP = 10;
 export const SESSION_CAP = 20;
 
-const TYPE_ORDER: CardType[] = ["meaning", "pinyin", "hanzi"];
+const TYPE_ORDER: CardType[] = ["meaning", "pinyin", "hanzi", "listen", "write"];
+const BASE_TYPES: CardType[] = ["meaning", "pinyin", "hanzi"];
 
 export type SeenStamp = { id: string; at: string };
 
@@ -44,29 +45,69 @@ export function rankNewCards(cards: SavedCard[], seen: SeenStamp[]): SavedCard[]
  * (by first-seen time, then meaning → pinyin → hanzi) and park the rest at
  * 00:05 tomorrow so Practice does not meet an 11th new card today.
  */
-export function deferExtraNewCards(cards: SavedCard[], seen: SeenStamp[], day: string): SavedCard[] {
+export function deferExtraNewCards(cards: SavedCard[], seen: SeenStamp[], day: string, cap = NEW_CARD_CAP): SavedCard[] {
   const ranked = rankNewCards(cards.filter((card) => card.introducedOn === day), seen);
-  const wait = new Set(ranked.slice(NEW_CARD_CAP).map(cardKey));
+  const wait = new Set(ranked.slice(cap).map(cardKey));
   if (wait.size === 0) return cards;
   const due = nextMorning(day);
   return cards.map((card) => (wait.has(cardKey(card)) ? { ...card, due } : card));
 }
 
-/** One word's three cards, meaning then pinyin then hanzi, even when none are due. */
-export function wordSession(cards: SavedCard[], itemId: string): SavedCard[] {
-  return cards
-    .filter((card) => card.itemId === itemId)
-    .sort((a, b) => TYPE_ORDER.indexOf(a.cardType) - TYPE_ORDER.indexOf(b.cardType));
+export type QueueOptions = {
+  /** Card types to include. Defaults to meaning, pinyin, hanzi. */
+  types?: CardType[];
+  newPerDay?: number;
+  sessionSize?: number;
+  /** Items that may get cards on first answer (listen, write) when none is stored yet. */
+  eligible?: (itemId: string, type: CardType) => boolean;
+};
+
+/**
+ * Unsaved cards for enabled types a seen word has no card for yet.
+ * They count as new today and are saved when first answered.
+ */
+export function virtualCards(cards: SavedCard[], seen: SeenStamp[], options: QueueOptions, now: Date): SavedCard[] {
+  const types = (options.types ?? BASE_TYPES).filter((type) => !BASE_TYPES.includes(type));
+  if (!types.length || !options.eligible) return [];
+  const have = new Set(cards.map(cardKey));
+  const day = localDay(now);
+  const out: SavedCard[] = [];
+  for (const row of seen) {
+    for (const type of types) {
+      if (have.has(`${row.id}:${type}`) || !options.eligible(row.id, type)) continue;
+      if (!cards.some((card) => card.itemId === row.id)) continue;
+      out.push(freshCard(row.id, type, day, now));
+    }
+  }
+  return out;
 }
 
-export function practiceQueue(cards: SavedCard[], seen: SeenStamp[], now = new Date()): SavedCard[] {
+function byType(types: CardType[]) {
+  return (a: SavedCard, b: SavedCard) => types.indexOf(a.cardType) - types.indexOf(b.cardType);
+}
+
+/** One word's cards in type order, even when none are due. */
+export function wordSession(cards: SavedCard[], itemId: string, options: QueueOptions = {}, now = new Date()): SavedCard[] {
+  const types = options.types ?? BASE_TYPES;
+  const stored = cards.filter((card) => card.itemId === itemId && types.includes(card.cardType));
+  const extra = virtualCards(cards, [{ id: itemId, at: now.toISOString() }], options, now);
+  return [...stored, ...extra].sort(byType(TYPE_ORDER));
+}
+
+export function practiceQueue(cards: SavedCard[], seen: SeenStamp[], now = new Date(), options: QueueOptions = {}): SavedCard[] {
+  const types = options.types ?? BASE_TYPES;
+  const newCap = options.newPerDay ?? NEW_CARD_CAP;
+  const size = options.sessionSize ?? SESSION_CAP;
   const day = localDay(now);
   const seenIds = new Set(seen.map((row) => row.id));
-  const due = cards.filter((card) => seenIds.has(card.itemId) && isDue(card, now));
+  const due = cards.filter((card) => types.includes(card.cardType) && seenIds.has(card.itemId) && isDue(card, now));
   const introduced = due.filter((card) => card.introducedOn === day);
   const reviews = due.filter((card) => card.introducedOn !== day);
-  const allowed = new Set(rankNewCards(introduced, seen).slice(0, NEW_CARD_CAP).map(cardKey));
-  return [...reviews, ...introduced.filter((card) => allowed.has(cardKey(card)))]
+  const allowed = new Set(rankNewCards(introduced, seen).slice(0, newCap).map(cardKey));
+  const storedToday = cards.filter((card) => types.includes(card.cardType) && card.introducedOn === day).length;
+  const room = Math.max(0, newCap - storedToday);
+  const extra = rankNewCards(virtualCards(cards, seen, options, now), seen).slice(0, room);
+  return [...reviews, ...introduced.filter((card) => allowed.has(cardKey(card))), ...extra]
     .sort((a, b) => new Date(a.due).getTime() - new Date(b.due).getTime() || TYPE_ORDER.indexOf(a.cardType) - TYPE_ORDER.indexOf(b.cardType))
-    .slice(0, SESSION_CAP);
+    .slice(0, size);
 }

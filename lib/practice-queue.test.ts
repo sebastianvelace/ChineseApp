@@ -115,3 +115,38 @@ test("practice this word is meaning, pinyin, then hanzi, even when nothing is du
   );
   assert.equal(practiceQueue(cards, [{ id: "ni", at: now.toISOString() }, { id: "ta", at: now.toISOString() }], now).length, 0);
 });
+
+test("settings change the new-card cap, session size and card types", () => {
+  const ids = ["w1", "w2", "w3", "w4", "w5"];
+  const seen = ids.map((id, index) => ({ id, at: `2026-10-09T10:00:0${index}.000Z` }));
+  const cards = pack(ids, day);
+  assert.equal(practiceQueue(cards, seen, now, { newPerDay: 5 }).length, 5);
+  assert.equal(practiceQueue(cards, seen, now, { newPerDay: 30, sessionSize: 12 }).length, 12);
+  const onlyMeaning = practiceQueue(cards, seen, now, { types: ["meaning"], newPerDay: 30 });
+  assert.deepEqual([...new Set(onlyMeaning.map((row) => row.cardType))], ["meaning"]);
+});
+
+test("listen and write cards appear for known words before they are stored", () => {
+  const seen = [{ id: "o1", at: "2026-10-01T10:00:00.000Z" }, { id: "o2", at: "2026-10-01T10:00:01.000Z" }];
+  const later = new Date(now.getTime() + 86_400_000).toISOString();
+  const cards = [card("o1", "meaning", "2026-10-01", later), card("o2", "meaning", "2026-10-01", later)];
+  const queue = practiceQueue(cards, seen, now, { types: ["meaning", "listen", "write"], eligible: (id, type) => type === "listen" || id === "o1" });
+  assert.deepEqual(queue.map((row) => `${row.itemId}:${row.cardType}`), ["o1:listen", "o2:listen", "o1:write"]);
+  assert.ok(queue.every((row) => row.introducedOn === day && row.reps === 0));
+});
+
+test("unsaved cards respect the room left in today's new-card cap", () => {
+  const seen = [{ id: "o1", at: "2026-10-01T10:00:00.000Z" }, ...["w1", "w2", "w3"].map((id, index) => ({ id, at: `2026-10-09T10:00:0${index}.000Z` }))];
+  const later = new Date(now.getTime() + 86_400_000).toISOString();
+  const cards = [card("o1", "meaning", "2026-10-01", later), ...pack(["w1", "w2", "w3"], day)];
+  const queue = practiceQueue(cards, seen, now, { types: ["meaning", "pinyin", "hanzi", "listen"], newPerDay: 10, eligible: () => true });
+  assert.equal(queue.filter((row) => row.cardType === "listen").length, 1);
+});
+
+test("word session adds unsaved enabled types", () => {
+  const cards = [card("ni", "meaning", day), card("ni", "pinyin", day)];
+  assert.deepEqual(
+    wordSession(cards, "ni", { types: ["meaning", "write"], eligible: () => true }, now).map((row) => row.cardType),
+    ["meaning", "write"],
+  );
+});

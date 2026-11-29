@@ -11,6 +11,7 @@ import {
   emptyProgress,
   localDay,
   passNode as recordPass,
+  setPracticeSettings,
   daysThatCount,
   xpOnDay,
   type Locale,
@@ -18,6 +19,7 @@ import {
   type Passed,
   type ProgressState,
 } from "./progress-rules";
+import { type PracticeSettings } from "./practice-settings";
 import { type LessonRating, type SavedCard } from "./srs";
 import { type Grade } from "ts-fsrs";
 
@@ -30,6 +32,8 @@ type ProgressApi = {
   pinyin: boolean;
   dailyGoal: 10 | 20 | 50;
   track: "hsk" | "everyday";
+  practice: PracticeSettings;
+  setPractice: (practice: PracticeSettings) => void;
   seen: Set<string>;
   seenItems: SeenStamp[];
   passed: Record<string, Passed>;
@@ -121,6 +125,8 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       pinyin: current.pinyin,
       dailyGoal: current.dailyGoal,
       track: current.track,
+      practice: current.practice,
+      setPractice: (practice) => setData((prev) => setPracticeSettings(normalizeProgress(prev), practice)),
       seen,
       seenItems: current.seen.map((row) => ({ id: row.id, at: row.at })),
       passed: current.passed,

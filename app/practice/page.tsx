@@ -1,20 +1,24 @@
 "use client";
 
+import { SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
+import { PracticeSettingsSheet } from "@/components/PracticeSettingsSheet";
 import { getLearnable, trackById } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
+import { queueOptions } from "@/lib/practice-options";
 import { practiceQueue } from "@/lib/practice-queue";
 import { resumeHref } from "@/lib/unlock";
 import { openOffline } from "@/lib/warm-shell";
 
 export default function PracticePage() {
-  const { ready, cards, seen, seenItems, locale, pinyin, track, passed } = useProgress();
+  const { ready, cards, seen, seenItems, locale, pinyin, track, passed, practice, setPractice } = useProgress();
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const t = useT();
   const [query, setQuery] = useState("");
-  const due = useMemo(() => practiceQueue(cards, seenItems), [cards, seenItems]);
+  const due = useMemo(() => (ready ? practiceQueue(cards, seenItems, new Date(), queueOptions(practice)) : []), [ready, cards, seenItems, practice]);
   if (!ready) return <LoadingRows />;
   const words = [...seen].map((id) => getLearnable(id)).filter((item) => !!item);
   const filtered = words.filter((item) => {
@@ -25,7 +29,12 @@ export default function PracticePage() {
   });
   return (
     <main className="px-5 py-6">
-      <h1 className="text-3xl font-bold">{t("nav.practice")}</h1>
+      <div className="flex items-center justify-between gap-3">
+        <h1 className="text-3xl font-bold">{t("nav.practice")}</h1>
+        <button type="button" className="flex h-11 w-11 items-center justify-center rounded-full text-[#57534E]" aria-label={t("practice.settings")} title={t("practice.settings")} onClick={() => setSettingsOpen(true)}>
+          <SlidersHorizontal size={22} aria-hidden />
+        </button>
+      </div>
       {due.length ? (
         <>
           <p className="mt-6 text-lg font-semibold">{t("practice.due", { count: due.length })}</p>
@@ -58,6 +67,7 @@ export default function PracticePage() {
           </li>
         ))}
       </ul>
+      {settingsOpen ? <PracticeSettingsSheet value={practice} onChange={setPractice} onClose={() => setSettingsOpen(false)} /> : null}
     </main>
   );
 }

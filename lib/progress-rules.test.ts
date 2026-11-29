@@ -169,3 +169,12 @@ test("one practice point does not fill the week", () => {
   const passed = lesson(emptyProgress(), "hsk1-u01-l1", now);
   assert.ok(daysThatCount(passed).includes(localDay(now)));
 });
+
+test("answering an unsaved write card stores it", () => {
+  const now = new Date(2026, 9, 9, 12, 0, 0);
+  const card = freshCard("hsk1-w072", "write", localDay(now), now);
+  const state = answerCard(emptyProgress(), card, Rating.Good, { id: "w-1", sessionId: "s" }, now);
+  assert.equal(state.cards.length, 1);
+  assert.equal(state.cards[0]?.cardType, "write");
+  assert.equal(state.cards[0]?.reps, 1);
+});

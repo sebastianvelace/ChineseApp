@@ -8,6 +8,7 @@ import { OfflineLesson } from "@/components/OfflineLesson";
 import { trackById } from "@/lib/content";
 import { dailyCultureFact } from "@/lib/culture";
 import { useT } from "@/lib/i18n";
+import { queueOptions } from "@/lib/practice-options";
 import { practiceQueue } from "@/lib/practice-queue";
 import { useProgress } from "@/lib/progress";
 import { canOpenOffline } from "@/lib/saved-here";
@@ -15,7 +16,7 @@ import { openOffline } from "@/lib/warm-shell";
 import { resumeTarget, unitState } from "@/lib/unlock";
 
 export default function LearnPage() {
-  const { ready, track, setTrack, streak, xpToday, dailyGoal, locale, passed, freezeNotice, dismissFreezeNotice, cards, seen, seenItems } = useProgress();
+  const { ready, track, setTrack, streak, xpToday, dailyGoal, locale, passed, freezeNotice, dismissFreezeNotice, cards, seen, seenItems, practice } = useProgress();
   const t = useT();
   const [blocked, setBlocked] = useState(false);
   const banner = useSyncExternalStore(subscribeBanner, getBannerSnapshot, getBannerServerSnapshot);
@@ -23,7 +24,7 @@ export default function LearnPage() {
   if (blocked) return <OfflineLesson onBack={() => setBlocked(false)} />;
   const units = trackById(track)?.levels[0]?.units ?? [];
   const next = resumeTarget(units, passed);
-  const due = practiceQueue(cards, seenItems);
+  const due = practiceQueue(cards, seenItems, new Date(), queueOptions(practice));
   const cultureFact = dailyCultureFact();
   const nextLabel = next ? next.kind === "lesson" ? t("unit.lesson", { order: next.order ?? 1 }) : next.kind === "talk" ? t("unit.talk") : t("unit.review") : "";
   return (

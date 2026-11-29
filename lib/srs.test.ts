@@ -1,15 +1,31 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { freshCard, gradedItemIds, lessonRatings, practiceRating, rateCard } from "./srs";
+import { freshCard, gradedItemIds, lessonRatings, practiceRating, rateCard, writingRating } from "./srs";
 import { Rating } from "ts-fsrs";
 
-test("practice auto-rates by the clock", () => {
-  assert.equal(practiceRating(false, 1, 5), Rating.Again);
-  assert.equal(practiceRating(true, 9, 5), Rating.Hard);
-  assert.equal(practiceRating(true, 8, 5), Rating.Hard);
-  assert.equal(practiceRating(true, 5, 0), Rating.Good);
-  assert.equal(practiceRating(true, 3, 1), Rating.Good);
-  assert.equal(practiceRating(true, 3, 2), Rating.Easy);
+test("practice grades by correctness, not by the clock", () => {
+  assert.equal(practiceRating(false), Rating.Again);
+  assert.equal(practiceRating(true), Rating.Good);
+});
+
+test("writing grades by stroke mistakes", () => {
+  assert.equal(writingRating(0, false), Rating.Good);
+  assert.equal(writingRating(2, false), Rating.Hard);
+  assert.equal(writingRating(4, false), Rating.Again);
+  assert.equal(writingRating(0, true), Rating.Again);
+});
+
+test("a higher target retention schedules sooner", () => {
+  const now = new Date("2026-10-09T12:00:00Z");
+  let low = freshCard("hsk1-w072", "meaning", "2026-10-09", now);
+  let high = low;
+  let at = now;
+  for (let i = 0; i < 3; i += 1) {
+    low = rateCard(low, Rating.Good, at, 0.8);
+    high = rateCard(high, Rating.Good, at, 0.95);
+    at = new Date(Math.max(new Date(low.due).getTime(), new Date(high.due).getTime()));
+  }
+  assert.ok(new Date(high.due).getTime() - new Date(high.last_review ?? 0).getTime() < new Date(low.due).getTime() - new Date(low.last_review ?? 0).getTime());
 });
 
 test("Good schedules later than Again, and two Goods match", () => {

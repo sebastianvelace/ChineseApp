@@ -1,6 +1,6 @@
 import { createEmptyCard, fsrs, Rating, type Card, type Grade } from "ts-fsrs";
 
-export type CardType = "meaning" | "pinyin" | "hanzi";
+export type CardType = "meaning" | "pinyin" | "hanzi" | "listen" | "write";
 
 export type SavedCard = {
   itemId: string;
@@ -18,7 +18,17 @@ export type SavedCard = {
   last_review: string | null;
 };
 
-const scheduler = fsrs({ request_retention: 0.9, enable_fuzz: false });
+export const DEFAULT_RETENTION = 0.9;
+const schedulers = new Map<number, ReturnType<typeof fsrs>>();
+
+function schedulerFor(retention: number) {
+  let scheduler = schedulers.get(retention);
+  if (!scheduler) {
+    scheduler = fsrs({ request_retention: retention, enable_fuzz: false });
+    schedulers.set(retention, scheduler);
+  }
+  return scheduler;
+}
 
 export function cardKey(card: Pick<SavedCard, "itemId" | "cardType">): string {
   return `${card.itemId}:${card.cardType}`;
@@ -61,15 +71,20 @@ export function freshCard(itemId: string, cardType: CardType, introducedOn: stri
   return fromCard({ itemId, cardType, introducedOn, due: due.toISOString(), stability: 0, difficulty: 0, elapsed_days: 0, scheduled_days: 0, learning_steps: 0, reps: 0, lapses: 0, state: 0, last_review: null }, card);
 }
 
-export function practiceRating(ok: boolean, seconds: number, reps: number): Grade {
-  if (!ok) return Rating.Again;
-  if (seconds < 4 && reps >= 2) return Rating.Easy;
-  if (seconds < 8) return Rating.Good;
-  return Rating.Hard;
+/** Default grade for an auto-checked answer. The learner can still move a right answer to Hard or Easy. */
+export function practiceRating(ok: boolean): Grade {
+  return ok ? Rating.Good : Rating.Again;
 }
 
-export function rateCard(saved: SavedCard, rating: Grade, now = new Date()): SavedCard {
-  const next = scheduler.next(toCard(saved), now, rating);
+/** Stroke quiz grade: clean → Good, a few slips → Hard, many slips or gave up → Again. */
+export function writingRating(mistakes: number, gaveUp: boolean): Grade {
+  if (gaveUp || mistakes > 3) return Rating.Again;
+  if (mistakes > 0) return Rating.Hard;
+  return Rating.Good;
+}
+
+export function rateCard(saved: SavedCard, rating: Grade, now = new Date(), retention = DEFAULT_RETENTION): SavedCard {
+  const next = schedulerFor(retention).next(toCard(saved), now, rating);
   return fromCard(saved, next.card);
 }
 
@@ -89,11 +104,11 @@ export function lessonRatings(outcomes: { itemId: string; ok: boolean }[]): Less
   }));
 }
 
-export function applyLessonRatings(cards: SavedCard[], ratings: LessonRating[]): SavedCard[] {
+export function applyLessonRatings(cards: SavedCard[], ratings: LessonRating[], retention = DEFAULT_RETENTION): SavedCard[] {
   let next = cards;
   for (const row of ratings) {
     const grade = row.rating === 1 ? 1 : row.rating === 2 ? 2 : 3;
-    next = next.map((card) => (card.itemId === row.itemId ? rateCard(card, grade as Grade) : card));
+    next = next.map((card) => (card.itemId === row.itemId ? rateCard(card, grade as Grade, new Date(), retention) : card));
   }
   return next;
 }
