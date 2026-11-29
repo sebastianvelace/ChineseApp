@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Flame, X } from "lucide-react";
+import { Check, Flame, GraduationCap, X } from "lucide-react";
 import Link from "next/link";
 import { useState, useSyncExternalStore } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -69,6 +69,15 @@ export default function LearnPage() {
         </button>
       </div>
       {trackById(track)?.description ? <p className="mt-2 px-1 text-sm text-muted">{trackById(track)?.description?.[locale]}</p> : null}
+      {firstTime ? (
+        <Link href="/placement" onClick={(event) => openOffline(event, "/placement")} className="pressable mt-3 flex items-center gap-3 rounded-2xl border-2 border-dashed border-secondary/40 bg-surface px-4 py-3">
+          <GraduationCap size={22} className="shrink-0 text-secondary" aria-hidden />
+          <span className="flex-1">
+            <span className="block font-semibold text-secondary-strong">{t("placement.cta")}</span>
+            <span className="block text-sm text-muted">{t("placement.ctaBody")}</span>
+          </span>
+        </Link>
+      ) : null}
       <section className="animate-enter mt-4 rounded-3xl bg-hero p-5 text-white shadow-raised" aria-labelledby="today-title">
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A9BBF5]">{t(firstTime ? "today.startKicker" : "today.kicker")}</p>
         <h2 id="today-title" className="mt-2 text-2xl font-bold">{t(firstTime ? "today.startTitle" : "today.title")}</h2>

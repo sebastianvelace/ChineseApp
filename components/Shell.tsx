@@ -12,7 +12,7 @@ import { useOnline } from "@/lib/online";
 import { useProgress } from "@/lib/progress";
 import { openOffline, warmAppShell } from "@/lib/warm-shell";
 
-const HIDE = [/^\/lesson\//, /^\/talk\//, /^\/onboarding$/, /^\/practice\/session/];
+const HIDE = [/^\/lesson\//, /^\/talk\//, /^\/onboarding$/, /^\/practice\/session/, /^\/placement$/, /^\/test\//];
 
 export function Shell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
