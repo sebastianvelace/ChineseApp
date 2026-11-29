@@ -2888,8 +2888,8 @@
       "hanzi": "你喝水吗？",
       "pinyin": "nǐ hē shuǐ ma?",
       "translation": {
-        "en": "Would you like some water?",
-        "es": "¿Quieres agua?"
+        "en": "Do you drink water?",
+        "es": "¿Tomas agua?"
       },
       "tokens": [
         {
@@ -2921,7 +2921,8 @@
           "text": "？"
         }
       ],
-      "audio": null
+      "audio": null,
+      "review": "pending"
     },
     {
       "id": "hsk1-u06-l1-s03",
@@ -3401,7 +3402,11 @@
           "text": "。"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "我今天很高兴。"
+      ],
+      "review": "pending"
     },
     {
       "id": "hsk1-u07-l1-s02",
@@ -3475,7 +3480,11 @@
           "text": "？"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "你今天想吃什么？"
+      ],
+      "review": "pending"
     },
     {
       "id": "hsk1-u07-l1-s04",
@@ -3515,7 +3524,11 @@
           "text": "。"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "我昨天很好。"
+      ],
+      "review": "pending"
     },
     {
       "id": "hsk1-u07-l2-s01",
@@ -3785,7 +3798,11 @@
           "text": "？"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "明天你来吗？"
+      ],
+      "review": "pending"
     },
     {
       "id": "hsk1-u07-l3-s03",
@@ -3853,7 +3870,11 @@
           "text": "。"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "现在我们去。"
+      ],
+      "review": "pending"
     },
     {
       "id": "hsk1-u07-l3-s05",
@@ -4049,7 +4070,11 @@
           "text": "。"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "上午我去。"
+      ],
+      "review": "pending"
     },
     {
       "id": "hsk1-u08-l2-s01",
@@ -4119,7 +4144,11 @@
           "text": "。"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "下午我们去。"
+      ],
+      "review": "pending"
     },
     {
       "id": "hsk1-u08-l2-s03",
@@ -4159,7 +4188,11 @@
           "text": "？"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "中午你吃什么？"
+      ],
+      "review": "pending"
     },
     {
       "id": "hsk1-u08-l2-s04",
@@ -4395,7 +4428,11 @@
           "text": "。"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "下午他五点回家。"
+      ],
+      "review": "pending"
     },
     {
       "id": "hsk1-u08-l3-s05",
@@ -10438,7 +10475,11 @@
           "text": "。"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "我今天喝茶。"
+      ],
+      "review": "pending"
     },
     {
       "id": "ev-u05-l1-s04",
@@ -10478,7 +10519,11 @@
           "text": "。"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "我明天吃米饭。"
+      ],
+      "review": "pending"
     },
     {
       "id": "ev-u05-l2-s01",
@@ -10786,7 +10831,11 @@
           "text": "。"
         }
       ],
-      "audio": null
+      "audio": null,
+      "acceptedAnswers": [
+        "我昨天没在家。"
+      ],
+      "review": "pending"
     },
     {
       "id": "ev-u05-l3-s04",
@@ -13207,7 +13256,11 @@
             }
           ],
           "audio": null,
-          "speaker": "A"
+          "speaker": "A",
+          "acceptedAnswers": [
+            "明天你去朋友家吗？"
+          ],
+          "review": "pending"
         },
         {
           "id": "hsk1-u07-d01-l06",
@@ -13387,7 +13440,11 @@
             }
           ],
           "audio": null,
-          "speaker": "A"
+          "speaker": "A",
+          "acceptedAnswers": [
+            "下午你几点回家？"
+          ],
+          "review": "pending"
         },
         {
           "id": "hsk1-u08-d01-l04",
@@ -16246,7 +16303,11 @@
             }
           ],
           "audio": null,
-          "speaker": "B"
+          "speaker": "B",
+          "acceptedAnswers": [
+            "我昨天没去。明天我去。"
+          ],
+          "review": "pending"
         }
       ]
     },
