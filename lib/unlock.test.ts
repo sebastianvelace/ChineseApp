@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { getUnit, trackById } from "./content";
-import { nextLessonStep, resumeTarget } from "./unlock";
+import { lessonLockOrder, nextLessonStep, resumeTarget, unitLockReason } from "./unlock";
 
 const units = trackById("hsk")?.levels[0]?.units ?? [];
 
@@ -34,4 +34,23 @@ test("the culture note is next only after the track lessons are done", () => {
   const passed: Record<string, unknown> = {};
   for (const unit of units) for (const lesson of unit.lessons) passed[lesson.id] = { at: "t" };
   assert.equal(resumeTarget(units, passed)?.href, "/app/talk/h25-u01-tt");
+});
+
+test("a closed unit says which unit to finish, and offers its exam once that unit is open", () => {
+  const second = getUnit("h25-u02")!;
+  const third = getUnit("h25-u03")!;
+  const closed = unitLockReason(third, {})!;
+  assert.equal(closed.previous.id, "h25-u02");
+  assert.equal(closed.open, false);
+  const afterFirst = Object.fromEntries(getUnit("h25-u01")!.lessons.map((lesson) => [lesson.id, true]));
+  const open = unitLockReason(third, afterFirst)!;
+  assert.equal(open.open, true);
+  assert.equal(unitLockReason(second, afterFirst), null);
+});
+
+test("a locked lesson names the lesson to finish first", () => {
+  const unit = getUnit("h25-u01")!;
+  assert.equal(lessonLockOrder(unit, unit.lessons[0]!, {}), null);
+  assert.equal(lessonLockOrder(unit, unit.lessons[2]!, { [unit.lessons[0]!.id]: true }), 2);
+  assert.equal(lessonLockOrder(unit, unit.lessons[1]!, { [unit.lessons[0]!.id]: true }), null);
 });

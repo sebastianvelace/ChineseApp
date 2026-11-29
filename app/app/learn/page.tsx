@@ -17,7 +17,7 @@ import { practiceQueue } from "@/lib/practice-queue";
 import { useProgress } from "@/lib/progress";
 import { canOpenOffline } from "@/lib/saved-here";
 import { openOffline } from "@/lib/warm-shell";
-import { resumeTarget, unitState } from "@/lib/unlock";
+import { resumeTarget, unitLockReason, unitState } from "@/lib/unlock";
 
 export default function LearnPage() {
   const account = useAccount();
@@ -144,7 +144,9 @@ export default function LearnPage() {
           const done = unit.lessons.filter((lesson) => passed[lesson.id]).length;
           const total = unit.lessons.length;
           const topics = unit.lessons.map((lesson) => lesson.title[locale]).join(" · ");
-          const status = state === "done" ? t("unit.done") : locked ? t("unit.locked") : t("unit.progress", { done, total });
+          const lock = locked ? unitLockReason(unit, passed) : null;
+          const lockText = lock ? t("unit.lockFinish", { order: lock.previous.order }) : null;
+          const status = state === "done" ? t("unit.done") : locked ? `${t("unit.locked")}${lockText ? `: ${lockText}` : ""}` : t("unit.progress", { done, total });
           return (
             <li key={unit.id} className="flex flex-col">
               {index > 0 ? <span className={`ml-[2.4rem] h-4 w-0.5 ${state === "locked" ? "bg-line" : "bg-secondary"}`} aria-hidden /> : null}
@@ -164,6 +166,7 @@ export default function LearnPage() {
                   <span className="block text-xs font-semibold uppercase tracking-wide text-muted">{t("path.unit", { order: index + 1 })}</span>
                   <span className="block text-lg leading-tight font-bold">{unit.title[locale]}</span>
                   <span className="mt-1 line-clamp-2 block text-sm text-muted">{topics}</span>
+                  {lockText ? <span className="mt-2 block text-sm font-semibold text-secondary-strong" data-lock-reason>{lockText}</span> : null}
                   <span className="mt-3 flex items-center gap-3">
                     <ProgressBar value={done} max={total} size="sm" label={status} />
                     <span className="shrink-0 text-xs font-semibold tabular-nums text-muted">

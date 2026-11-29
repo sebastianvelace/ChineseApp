@@ -15,6 +15,20 @@ export function unitUnlocked(unit: Unit, passed: Record<string, unknown>): boole
   return previous.lessons.every((lesson) => passed[lesson.id]);
 }
 
+/** Why a unit is closed: the unit before it is not finished. `open` says that unit can be entered, so its exam is an option. */
+export function unitLockReason(unit: Unit, passed: Record<string, unknown>): { previous: Unit; open: boolean } | null {
+  if (unitUnlocked(unit, passed) || !unit.requiresUnitId) return null;
+  const previous = getUnit(unit.requiresUnitId);
+  return previous ? { previous, open: unitUnlocked(previous, passed) } : null;
+}
+
+/** The lesson to finish first to open this one, or null if it is not locked by a lesson. */
+export function lessonLockOrder(unit: Unit, lesson: Lesson, passed: Record<string, unknown>): number | null {
+  if (passed[lesson.id] || !unitUnlocked(unit, passed) || lesson.order === 1) return null;
+  const previous = unit.lessons.find((item) => item.order === lesson.order - 1);
+  return previous && !passed[previous.id] ? previous.order : null;
+}
+
 export function lessonStatus(unit: Unit, lesson: Lesson, passed: Record<string, unknown>): "locked" | "available" | "passed" {
   if (passed[lesson.id]) return "passed";
   if (!unitUnlocked(unit, passed)) return "locked";
