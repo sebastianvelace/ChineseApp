@@ -119,7 +119,11 @@ export function Player({
   }
 
   const gradedSoFar = queue.slice(0, index).filter((row) => !row.recycle && isGraded(row.item)).length;
-  const bar = planned === 0 ? 1 : gradedSoFar / planned;
+  // Missed questions come back at the end as a separate "Review" phase with its own count.
+  const reviewing = current.recycle;
+  const reviewTotal = queue.filter((row) => row.recycle).length;
+  const reviewDone = queue.slice(0, index).filter((row) => row.recycle).length;
+  const bar = reviewing ? (reviewTotal ? reviewDone / reviewTotal : 1) : planned === 0 ? 1 : gradedSoFar / planned;
 
   function finish(ok: boolean, answer: string, glossText = "", itemIds?: string[]) {
     if (answeredLock.current) return;
@@ -220,12 +224,19 @@ export function Player({
         >
           <X size={22} aria-hidden />
         </button>
-        <div className="h-1 flex-1 overflow-hidden rounded-full bg-line">
-          <div className="h-full bg-primary" style={{ width: `${Math.min(100, bar * 100)}%` }} />
+        <div
+          className="h-2 flex-1 overflow-hidden rounded-full bg-line"
+          role="progressbar"
+          aria-valuemin={0}
+          aria-valuemax={reviewing ? reviewTotal : planned}
+          aria-valuenow={reviewing ? reviewDone : gradedSoFar}
+          aria-label={reviewing ? t("lesson.reviewPhase") : t("lesson.progress")}
+        >
+          <div className={`progress-fill h-full rounded-full ${reviewing ? "bg-gold" : "bg-secondary"}`} style={{ width: `${Math.min(100, bar * 100)}%` }} />
         </div>
-        <p className="text-sm font-semibold tabular-nums text-muted">{gradedSoFar}/{planned}</p>
+        <p className="text-sm font-semibold tabular-nums text-muted">{reviewing ? `${reviewDone}/${reviewTotal}` : `${gradedSoFar}/${planned}`}</p>
       </div>
-      <p className="mb-4 text-sm text-muted">{title}</p>
+      <p className="mb-4 text-sm text-muted">{reviewing ? <span className="font-semibold text-ink"><span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-gold align-middle" aria-hidden />{t("lesson.reviewPhase")} · </span> : null}{title}</p>
       <div className="flex-1">
         <Card
           item={current.item}

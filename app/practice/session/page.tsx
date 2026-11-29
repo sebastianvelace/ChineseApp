@@ -170,7 +170,7 @@ function Deck() {
           <X size={22} aria-hidden />
         </button>
         <div className="h-1 flex-1 overflow-hidden rounded-full bg-line">
-          <div className="h-full bg-primary" style={{ width: `${total ? Math.min(100, (done / total) * 100) : 0}%` }} />
+          <div className="progress-fill h-full rounded-full bg-secondary" style={{ width: `${total ? Math.min(100, (done / total) * 100) : 0}%` }} />
         </div>
         <p className="text-sm font-semibold tabular-nums text-muted">{done}/{total}</p>
       </div>

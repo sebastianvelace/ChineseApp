@@ -36,7 +36,7 @@ export default function LearnPage() {
         </p>
       </header>
       <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-line">
-        <div className="progress-fill h-full rounded-full bg-primary-strong" style={{ width: `${Math.min(100, dailyGoal ? (xpToday / dailyGoal) * 100 : 0)}%` }} />
+        <div className="progress-fill h-full rounded-full bg-secondary" style={{ width: `${Math.min(100, dailyGoal ? (xpToday / dailyGoal) * 100 : 0)}%` }} />
       </div>
       {freezeNotice ? (
         <button type="button" className="mt-3 w-full rounded-2xl bg-white px-4 py-3 text-left text-sm font-semibold" onClick={dismissFreezeNotice}>
