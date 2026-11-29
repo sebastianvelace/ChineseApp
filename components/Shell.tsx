@@ -36,8 +36,8 @@ export function Shell({ children }: { children: React.ReactNode }) {
   const hide = HIDE.some((re) => re.test(path));
   const wide = path === "/app/learn" || path === "/app/practice" || path === "/app/me" || ["/app/unit", "/app/word", "/app/read", "/app/pinyin", "/app/grammar", "/app/situations"].some((prefix) => path.startsWith(prefix));
   const rail = wide && !hide && !path.startsWith("/app/me") && !/^\/app\/read\/.+/.test(path);
-  // The landing page has its own full-width layout.
-  if (path === "/") return <>{children}</>;
+  // Public pages (landing, privacy, terms) have their own full-width layout.
+  if (path === "/" || path === "/privacy" || path === "/terms") return <>{children}</>;
   return (
     <div className="min-h-full bg-paper text-ink">
       {/* Desktop: nav on the left, a readable centre column, progress on the right (xl). */}

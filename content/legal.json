@@ -1,0 +1,282 @@
+{
+  "effective": "2026-11-29",
+  "contact": "https://github.com/sebastianvelace/ChineseApp/issues",
+  "privacy": [
+    {
+      "title": {
+        "es": "Quién es el responsable",
+        "en": "Who is responsible"
+      },
+      "body": {
+        "es": [
+          "Hanlu es un proyecto gratuito y de código abierto mantenido por su autor, que actúa como responsable del tratamiento de tus datos personales.",
+          "Para cualquier consulta, solicitud o reclamo sobre tus datos, escríbenos por el canal de contacto que aparece al final de esta página."
+        ],
+        "en": [
+          "Hanlu is a free, open-source project maintained by its author, who acts as the controller of your personal data.",
+          "For any question, request or complaint about your data, use the contact channel at the end of this page."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Qué datos tratamos",
+        "en": "What data we handle"
+      },
+      "body": {
+        "es": [
+          "Sin cuenta: tu progreso (lecciones, palabras, repasos, ajustes) se guarda solo en tu dispositivo, en el almacenamiento del navegador. No sale de tu dispositivo.",
+          "Con cuenta: tu correo electrónico, un identificador de usuario y tu progreso de estudio, que se guardan en la nube para sincronizarlo entre dispositivos. Si entras con Google, Google nos comparte además tu nombre y tu foto de perfil.",
+          "Datos técnicos: al visitar el sitio, nuestros proveedores de alojamiento registran datos como la dirección IP, el navegador y la hora de acceso, para operar el servicio y protegerlo de abusos."
+        ],
+        "en": [
+          "Without an account: your progress (lessons, words, reviews, settings) is stored only on your device, in browser storage. It never leaves your device.",
+          "With an account: your email address, a user identifier and your study progress, stored in the cloud to sync it across devices. If you sign in with Google, Google also shares your name and profile picture.",
+          "Technical data: when you visit the site, our hosting providers log data such as IP address, browser and time of access to run the service and protect it from abuse."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Lo que no hacemos",
+        "en": "What we don't do"
+      },
+      "body": {
+        "es": [
+          "No mostramos publicidad, no usamos herramientas de analítica ni cookies de rastreo de terceros, y no vendemos ni compartimos tus datos con fines comerciales."
+        ],
+        "en": [
+          "We don't show ads, we don't use third-party analytics or tracking cookies, and we don't sell or share your data for commercial purposes."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Para qué usamos tus datos",
+        "en": "Why we use your data"
+      },
+      "body": {
+        "es": [
+          "Para iniciar tu sesión, guardar y sincronizar tu progreso entre dispositivos, mantener la seguridad del servicio y responder tus solicitudes. No usamos tus datos para ningún otro fin."
+        ],
+        "en": [
+          "To sign you in, save and sync your progress across devices, keep the service secure and answer your requests. We don't use your data for anything else."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Tu autorización",
+        "en": "Your consent"
+      },
+      "body": {
+        "es": [
+          "Al crear una cuenta autorizas el tratamiento de tus datos para las finalidades descritas. Puedes usar Hanlu sin cuenta, y puedes retirar tu autorización en cualquier momento eliminando tu cuenta."
+        ],
+        "en": [
+          "By creating an account you consent to the processing of your data for the purposes above. You can use Hanlu without an account, and you can withdraw consent at any time by deleting your account."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Proveedores y transferencias internacionales",
+        "en": "Providers and international transfers"
+      },
+      "body": {
+        "es": [
+          "Usamos proveedores que tratan datos por nuestra cuenta: Supabase (base de datos y autenticación), Vercel (alojamiento del sitio) y Google (solo si eliges entrar con Google). Sus servidores pueden estar fuera de tu país, incluido Estados Unidos. Al crear tu cuenta autorizas esta transferencia, que se hace con proveedores que aplican medidas de seguridad adecuadas."
+        ],
+        "en": [
+          "We use providers that process data on our behalf: Supabase (database and sign-in), Vercel (site hosting) and Google (only if you choose to sign in with Google). Their servers may be outside your country, including the United States. By creating an account you consent to this transfer, made with providers that apply appropriate security measures."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Cuánto tiempo los guardamos",
+        "en": "How long we keep it"
+      },
+      "body": {
+        "es": [
+          "Mientras tengas una cuenta. Si la eliminas, tus datos se borran de inmediato de nuestra base de datos; las copias de seguridad de los proveedores se eliminan en sus ciclos normales. Los datos guardados en tu dispositivo permanecen hasta que los borres desde Yo → Cuenta → Reiniciar progreso."
+        ],
+        "en": [
+          "As long as you have an account. If you delete it, your data is erased from our database right away; providers' backups are removed in their normal cycles. Data stored on your device stays until you erase it from Me → Account → Reset progress."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Tus derechos",
+        "en": "Your rights"
+      },
+      "body": {
+        "es": [
+          "Puedes conocer, actualizar, rectificar y suprimir tus datos, revocar tu autorización y pedir prueba de ella. Puedes descargar tu progreso desde Yo → Cuenta → Exportar progreso y eliminar tu cuenta y tus datos de la nube desde Yo → Cuenta → Eliminar mi cuenta.",
+          "Respondemos consultas en un máximo de 10 días hábiles y reclamos en un máximo de 15 días hábiles. Si estás en Colombia, también puedes acudir a la Superintendencia de Industria y Comercio (SIC). Si estás en otro país, tienes los derechos que te reconozca tu legislación de protección de datos."
+        ],
+        "en": [
+          "You can access, update, correct and delete your data, withdraw consent and ask for proof of it. You can download your progress from Me → Account → Export progress and delete your account and cloud data from Me → Account → Delete my account.",
+          "We answer requests within 10 business days and complaints within 15 business days. If you are in Colombia you can also go to the Superintendence of Industry and Commerce (SIC). Elsewhere, you have the rights your data protection law grants you."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Menores de edad",
+        "en": "Children"
+      },
+      "body": {
+        "es": [
+          "Si eres menor de edad, puedes usar Hanlu sin cuenta. Para crear una cuenta necesitas la autorización de tu madre, padre o representante legal."
+        ],
+        "en": [
+          "If you are a minor, you can use Hanlu without an account. To create an account you need permission from a parent or legal guardian."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Seguridad",
+        "en": "Security"
+      },
+      "body": {
+        "es": [
+          "Todo el tráfico va cifrado (HTTPS). En la base de datos, cada usuario solo puede leer y modificar su propio progreso. Ningún sistema es totalmente infalible, así que te avisaremos si ocurre un incidente que afecte tus datos."
+        ],
+        "en": [
+          "All traffic is encrypted (HTTPS). In the database, each user can only read and change their own progress. No system is perfect, so we'll tell you if an incident affects your data."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Cambios a esta política",
+        "en": "Changes to this policy"
+      },
+      "body": {
+        "es": [
+          "Si cambiamos esta política, actualizaremos la fecha de vigencia y, si el cambio es importante, te lo avisaremos en la app."
+        ],
+        "en": [
+          "If we change this policy we'll update the effective date and, if the change is significant, tell you in the app."
+        ]
+      }
+    }
+  ],
+  "terms": [
+    {
+      "title": {
+        "es": "Qué es Hanlu",
+        "en": "What Hanlu is"
+      },
+      "body": {
+        "es": [
+          "Hanlu es una app gratuita para aprender chino mandarín. Puedes usarla sin cuenta, o crear una cuenta opcional para sincronizar tu progreso."
+        ],
+        "en": [
+          "Hanlu is a free app for learning Mandarin Chinese. You can use it without an account, or create an optional account to sync your progress."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Uso aceptable",
+        "en": "Acceptable use"
+      },
+      "body": {
+        "es": [
+          "Úsala para aprender. No intentes acceder a datos de otras personas, interrumpir el servicio ni usarlo para fines ilegales."
+        ],
+        "en": [
+          "Use it to learn. Don't try to access other people's data, disrupt the service or use it for anything illegal."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Tu cuenta",
+        "en": "Your account"
+      },
+      "body": {
+        "es": [
+          "Eres responsable de la seguridad de tu correo y de tu cuenta de Google. Puedes eliminar tu cuenta cuando quieras desde Yo → Cuenta."
+        ],
+        "en": [
+          "You're responsible for keeping your email and Google account secure. You can delete your account at any time from Me → Account."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Contenido educativo",
+        "en": "Educational content"
+      },
+      "body": {
+        "es": [
+          "Ponemos cuidado en el contenido, pero puede tener errores. No reemplaza a un profesor ni garantiza aprobar ningún examen, incluido el HSK."
+        ],
+        "en": [
+          "We take care with the content, but it may contain mistakes. It doesn't replace a teacher or guarantee passing any exam, including the HSK."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Sin garantías",
+        "en": "No warranty"
+      },
+      "body": {
+        "es": [
+          "El servicio se ofrece «tal cual», sin garantías de disponibilidad continua. Puede cambiar o interrumpirse. Te recomendamos exportar tu progreso de vez en cuando."
+        ],
+        "en": [
+          "The service is provided \"as is\", with no guarantee of continuous availability. It may change or stop. We recommend exporting your progress now and then."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Responsabilidad",
+        "en": "Liability"
+      },
+      "body": {
+        "es": [
+          "En la medida que lo permita la ley, no respondemos por daños indirectos derivados del uso de la app, como la pérdida de progreso guardado solo en tu dispositivo."
+        ],
+        "en": [
+          "To the extent the law allows, we're not liable for indirect damages from using the app, such as losing progress stored only on your device."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Código abierto",
+        "en": "Open source"
+      },
+      "body": {
+        "es": [
+          "El código de Hanlu se publica con licencia MIT. Los datos de orden de trazos conservan su propia licencia (Arphic Public License)."
+        ],
+        "en": [
+          "Hanlu's code is published under the MIT license. Stroke-order data keeps its own license (Arphic Public License)."
+        ]
+      }
+    },
+    {
+      "title": {
+        "es": "Ley aplicable y cambios",
+        "en": "Governing law and changes"
+      },
+      "body": {
+        "es": [
+          "Estos términos se rigen por las leyes de Colombia, sin perjuicio de los derechos que te reconozca la ley de tu país. Si los cambiamos, actualizaremos la fecha de vigencia."
+        ],
+        "en": [
+          "These terms are governed by the laws of Colombia, without prejudice to rights your own country's law grants you. If we change them, we'll update the effective date."
+        ]
+      }
+    }
+  ]
+}

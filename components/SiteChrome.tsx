@@ -1,0 +1,111 @@
+"use client";
+
+import Link from "next/link";
+import { useState, useSyncExternalStore } from "react";
+import { useAccount } from "@/lib/account";
+import { translate } from "@/lib/i18n";
+import { useProgress, type Locale } from "@/lib/progress";
+
+export const REPO_URL = "https://github.com/sebastianvelace/ChineseApp";
+const PICKED = "hanlu-landing-lang";
+const noop = () => () => undefined;
+
+/** Language picked on a public page earlier, else the browser's; Spanish on the server, so hydration matches. */
+function useVisitorLocale(): Locale {
+  return useSyncExternalStore(
+    noop,
+    () => {
+      const picked = localStorage.getItem(PICKED);
+      if (picked === "es" || picked === "en") return picked;
+      return navigator.language.toLowerCase().startsWith("es") ? "es" : "en";
+    },
+    () => "es",
+  );
+}
+
+/** Locale, translator and "returning learner" state for public pages (landing, legal). */
+export function useSiteLocale() {
+  const { ready, onboarded, locale: saved, setLocale } = useProgress();
+  const visitor = useVisitorLocale();
+  const [picked, setPicked] = useState<Locale | null>(null);
+  const locale: Locale = picked ?? (ready && onboarded ? saved : visitor);
+  const choose = (next: Locale) => {
+    setPicked(next);
+    setLocale(next);
+    try {
+      localStorage.setItem(PICKED, next);
+    } catch {
+      // Private mode: the choice lasts for this visit.
+    }
+  };
+  const t = (key: string, vars?: Record<string, string | number>) => translate(locale, key, vars);
+  return { locale, choose, t, returning: ready && onboarded };
+}
+
+export function GitHubMark({ size = 20 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden>
+      <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+    </svg>
+  );
+}
+
+/** Header for public pages: brand, language, GitHub, sign in and start. */
+export function SiteHeader({ locale, choose, t, returning }: ReturnType<typeof useSiteLocale>) {
+  const { email } = useAccount();
+  const startHref = returning ? "/app/learn" : "/app/onboarding";
+  return (
+    <header className="site-header sticky top-0 z-30">
+      <div className="mx-auto flex w-full max-w-5xl items-center justify-between gap-2 px-5 py-3">
+        <Link href="/" className="pressable flex items-baseline gap-2" aria-label="Hanlu">
+          <span className="font-[family-name:var(--font-hanzi)] text-3xl font-bold text-primary">汉路</span>
+          <span className="hidden text-lg font-bold sm:inline">Hanlu</span>
+        </Link>
+        <nav className="flex items-center gap-1.5 sm:gap-2" aria-label={t("landing.nav")}>
+          <div className="inline-flex rounded-full bg-surface p-1" role="group" aria-label={t("onboarding.language")}>
+            {(["es", "en"] as const).map((value) => (
+              <button key={value} type="button" aria-pressed={locale === value} className={`min-h-9 rounded-full px-2.5 text-sm font-semibold ${locale === value ? "bg-secondary-soft text-secondary-strong" : "text-muted"}`} onClick={() => choose(value)}>
+                {value.toUpperCase()}
+              </button>
+            ))}
+          </div>
+          <a href={REPO_URL} className="lift inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface text-ink" aria-label={t("landing.github")} title={t("landing.github")} rel="noopener">
+            <GitHubMark />
+          </a>
+          {email ? null : (
+            <Link href="/app/login" className="lift hidden min-h-10 items-center rounded-full px-3 font-semibold text-secondary sm:inline-flex">
+              {t("login.cta")}
+            </Link>
+          )}
+          <Link href={startHref} className="lift inline-flex min-h-10 items-center rounded-full bg-secondary px-4 font-semibold text-on-accent">
+            {t(returning ? "landing.continue" : "landing.startShort")}
+          </Link>
+        </nav>
+      </div>
+    </header>
+  );
+}
+
+export function SiteFooter({ t }: { t: (key: string) => string }) {
+  return (
+    <footer className="border-t border-line px-5 py-10 text-sm text-muted">
+      <div className="mx-auto flex w-full max-w-5xl flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
+        <div>
+          <p className="font-[family-name:var(--font-hanzi)] text-2xl font-bold text-primary">汉路</p>
+          <p className="mt-1 max-w-xs">{t("landing.footer")}</p>
+        </div>
+        <nav className="grid grid-cols-2 gap-x-10 gap-y-2" aria-label={t("footer.label")}>
+          <Link href="/app" className="hover:text-ink">{t("footer.app")}</Link>
+          <Link href="/privacy" className="hover:text-ink">{t("footer.privacy")}</Link>
+          <Link href="/app/login" className="hover:text-ink">{t("login.cta")}</Link>
+          <Link href="/terms" className="hover:text-ink">{t("footer.terms")}</Link>
+          <a href={REPO_URL} className="inline-flex items-center gap-1.5 hover:text-ink" rel="noopener">
+            <GitHubMark size={14} /> GitHub
+          </a>
+          <a href={`${REPO_URL}/issues`} className="hover:text-ink" rel="noopener">{t("footer.contact")}</a>
+        </nav>
+      </div>
+      <p className="mx-auto mt-8 w-full max-w-5xl text-xs">© 2026 Hanlu · MIT</p>
+    </footer>
+  );
+}

@@ -17,6 +17,8 @@ type AccountApi = {
   sendEmailLink: (email: string) => Promise<{ ok: boolean; error?: string }>;
   signInWithGoogle: () => Promise<{ ok: boolean; error?: string }>;
   signOut: () => Promise<void>;
+  /** Delete the account and its cloud progress; this device keeps its progress. */
+  deleteAccount: () => Promise<boolean>;
   syncNow: () => Promise<void>;
 };
 
@@ -135,6 +137,15 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
       signOut: async () => {
         await supabase()?.auth.signOut();
         setLastSynced(null);
+      },
+      deleteAccount: async () => {
+        const client = supabase();
+        if (!client) return false;
+        const { error } = await client.rpc("delete_my_account");
+        if (error) return false;
+        await client.auth.signOut();
+        setLastSynced(null);
+        return true;
       },
     }),
     [status, session, lastSynced, syncNow],
