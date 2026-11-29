@@ -47,7 +47,7 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Build application
         run: npm run build
-      - name: Run production E2E tests
+      - name: Run production E2E tests in desktop and mobile Chromium
         run: npm run test:e2e
         env:
           E2E_PRODUCTION: "1"
