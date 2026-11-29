@@ -59,8 +59,8 @@ test("production shell reopens the learning page offline", async ({ page, contex
   await expect(page).toHaveURL(/\/learn$/);
   await page.waitForFunction(async () => {
     const names = await caches.keys();
-    if (!names.includes("hanlu-v8")) return false;
-    return Boolean(await (await caches.open("hanlu-v8")).match("/app/learn"));
+    if (!names.includes("hanlu-v9")) return false;
+    return Boolean(await (await caches.open("hanlu-v9")).match("/app/learn"));
   });
 
   await context.setOffline(true);

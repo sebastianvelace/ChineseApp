@@ -20,3 +20,10 @@ test("a stroke quiz uses a character that has data, or nothing", () => {
   assert.deepEqual(pickStroke([{ id: "word", hanzi: "你好" }], has), { char: "好", itemId: "word" });
   assert.equal(pickStroke([{ id: "word", hanzi: "你好" }], () => false), null);
 });
+
+test("the offline pack includes every official HSK 1–3 handwriting glyph", () => {
+  const files = ["handwriting-L1-2.txt", "handwriting-L3.txt"];
+  const required = new Set(files.flatMap((file) => readFileSync(`data/official/hsk2025/${file}`, "utf8").trim().split(/\s+/u)));
+  assert.equal(required.size, 250);
+  for (const char of required) assert.ok(hasStroke(char), `missing stroke data for ${char}`);
+});
