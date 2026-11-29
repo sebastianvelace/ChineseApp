@@ -308,7 +308,11 @@ export function Player({
 
   const canCheck =
     current.item.type === "build"
-      ? placed.length === (getSentence(current.item.sentenceId) ? contentTokens(getSentence(current.item.sentenceId)!).length : 0)
+      ? (() => {
+          const row = getSentence(current.item.sentenceId);
+          // An accepted answer can use a different number of tiles (你好 / 您好, 吗 / 是不是).
+          return row ? (row.acceptedAnswers?.length ? placed.length >= 2 : placed.length === contentTokens(row).length) : false;
+        })()
       : current.item.type === "line" ||
           current.item.type === "teach" ||
           current.item.type === "teach-set" ||
@@ -615,7 +619,7 @@ function Card({
     <div>
       <p className="text-base font-semibold">{t("prompt.build")}</p>
       <p className="mt-1 text-lg">{sentence?.translation[locale]}</p>
-      {item.extras.length ? <p className="mt-1 text-sm text-muted">{t("prompt.buildExtras", { count: item.extras.length })}</p> : null}
+      {item.extras.length && !sentence?.acceptedAnswers?.length ? <p className="mt-1 text-sm text-muted">{t("prompt.buildExtras", { count: item.extras.length })}</p> : null}
       <div className="mt-4 flex min-h-16 flex-wrap gap-2 rounded-2xl bg-surface p-3">
         {placed.map((key) => (
           <button type="button" key={key} className="tile" disabled={!!checked} onClick={() => onPlace(placed.filter((k) => k !== key))}>

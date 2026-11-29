@@ -110,3 +110,11 @@ export function checkMeaning(input: string, glosses: string[]): CheckResult {
   if (variants.some((variant) => editDistance(got, variant) <= typoAllowance(variant.length))) return { ok: true, kind: "typo" };
   return { ok: false, kind: "wrong" };
 }
+
+/** A typed sentence in Chinese: the written answer or any accepted answer, ignoring punctuation and spaces. */
+export function checkSentence(input: string, sentence: { hanzi: string; acceptedAnswers?: readonly string[] }): CheckResult {
+  const plain = (text: string) => text.replace(/[\p{P}\s]/gu, "");
+  if (!plain(input)) return { ok: false, kind: "empty" };
+  const right = [sentence.hanzi, ...(sentence.acceptedAnswers ?? [])].some((answer) => plain(answer) === plain(input));
+  return right ? { ok: true, kind: "exact" } : { ok: false, kind: "wrong" };
+}

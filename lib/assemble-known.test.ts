@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { assembleLesson, assembleReview, assembleUnitTest } from "./assemble";
+import { assembleLesson, assembleReview, assembleUnitTest, distractorTiles } from "./assemble";
 import { allTracks, contentTokens, getLearnable, getSentence, isName } from "./content";
 import { placementQuestions } from "./placement";
 import type { ExerciseItem } from "./types";
@@ -65,7 +65,8 @@ test("no distractor tile can be part of a correct answer", () => {
       for (const item of items) {
         if (item.type !== "build") continue;
         const sentence = getSentence(item.sentenceId)!;
-        for (const extra of item.extras) {
+        const mainTexts = contentTokens(sentence).map((token) => token.text);
+        for (const extra of distractorTiles(item.extras, mainTexts, sentence.acceptedAnswers ?? [])) {
           // A look-alike inside a main-answer tile (你 next to 你们) is fine: it can't stand in for it.
           assert.ok(!sentence.tokens.some((token) => token.text === extra), `${sentence.id}: distractor ${extra} is a tile`);
           for (const answer of sentence.acceptedAnswers ?? []) {

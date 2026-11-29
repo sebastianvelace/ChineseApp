@@ -121,12 +121,62 @@ export function buildDistractors(sentenceTexts: string[], pool: string[], seed: 
     .map((row) => row.text);
 }
 
+const PUNCTUATION = /[\p{P}\s]/gu;
+
+function countTexts(texts: readonly string[]): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const text of texts) counts.set(text, (counts.get(text) ?? 0) + 1);
+  return counts;
+}
+
+/** Cut an answer into tiles, longest known tile first, one character at a time when nothing matches. */
+export function segmentIntoTiles(answer: string, tiles: readonly string[]): string[] {
+  const chars = [...answer.replace(PUNCTUATION, "")];
+  const dictionary = [...new Set(tiles)].sort((a, b) => [...b].length - [...a].length);
+  const out: string[] = [];
+  for (let at = 0; at < chars.length; ) {
+    const hit = dictionary.find((tile) => tile && chars.slice(at, at + [...tile].length).join("") === tile);
+    const size = hit ? [...hit].length : 1;
+    out.push(hit ?? chars[at]!);
+    at += size;
+  }
+  return out;
+}
+
+/**
+ * Tiles an accepted answer needs on top of the main answer's (the 你 in 您好 / 你好, or the extra
+ * 是 and 不 of 是不是). They sit in the bank beside the distractors, so every accepted answer can be built.
+ */
+export function alternativeTiles(mainTexts: readonly string[], accepted: readonly string[], known: readonly string[]): string[] {
+  const have = countTexts(mainTexts);
+  const need = new Map<string, number>();
+  for (const answer of accepted) {
+    for (const [text, count] of countTexts(segmentIntoTiles(answer, [...mainTexts, ...known]))) {
+      need.set(text, Math.max(need.get(text) ?? 0, count));
+    }
+  }
+  return [...need].flatMap(([text, count]) => Array<string>(Math.max(0, count - (have.get(text) ?? 0))).fill(text));
+}
+
+/** The extra tiles that are only there to mislead: everything in `extras` except what an accepted answer needs. */
+export function distractorTiles(extras: readonly string[], mainTexts: readonly string[], accepted: readonly string[]): string[] {
+  const alternatives = alternativeTiles(mainTexts, accepted, extras);
+  const left = [...extras];
+  for (const text of alternatives) {
+    const at = left.indexOf(text);
+    if (at >= 0) left.splice(at, 1);
+  }
+  return left;
+}
+
 function buildItem(sentenceId: string, seed: string, pool: string[] = []): ExerciseItem | null {
   const sentence = getSentence(sentenceId);
   if (!sentence) return null;
   const texts = contentTokens(sentence).map((token) => token.text);
   if (texts.length === 0) return null;
-  const extras = buildDistractors(texts, pool, seed, sentence.acceptedAnswers ?? []);
+  const accepted = sentence.acceptedAnswers ?? [];
+  const alternatives = alternativeTiles(texts, accepted, pool.map((id) => getLearnable(id)?.hanzi ?? ""));
+  const extras = [...alternatives, ...buildDistractors(texts, pool, seed, accepted).filter((text) => !alternatives.includes(text))];
   const indexes = [...texts, ...extras].map((_, i) => i);
   return { type: "build", sentenceId, order: shuffle(indexes, seed), extras };
 }
