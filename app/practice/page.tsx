@@ -3,6 +3,7 @@
 import { Layers, SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { HubCard } from "@/components/Drill";
 import { LoadingRows } from "@/components/LoadingRows";
 import { PracticeSettingsSheet } from "@/components/PracticeSettingsSheet";
 import { getLearnable, trackById } from "@/lib/content";
@@ -12,6 +13,12 @@ import { queueOptions } from "@/lib/practice-options";
 import { practiceQueue } from "@/lib/practice-queue";
 import { resumeHref } from "@/lib/unlock";
 import { openOffline } from "@/lib/warm-shell";
+
+const TRAINERS = [
+  { href: "/pinyin", icon: "🎧", title: "pinyin.title", body: "practice.pinyinBody" },
+  { href: "/grammar", icon: "🧩", title: "grammar.title", body: "practice.grammarBody" },
+  { href: "/situations", icon: "💬", title: "situation.title", body: "practice.situationsBody" },
+];
 
 export default function PracticePage() {
   const { ready, cards, seen, seenItems, locale, pinyinFor, track, passed, practice, setPractice } = useProgress();
@@ -66,6 +73,16 @@ export default function PracticePage() {
           ) : null}
         </div>
       )}
+      <section className="mt-8" aria-labelledby="trainers-title">
+        <h2 id="trainers-title" className="font-semibold">{t("practice.trainers")}</h2>
+        <ul className="mt-3 grid gap-3 sm:grid-cols-3">
+          {TRAINERS.map((row) => (
+            <li key={row.href}>
+              <HubCard href={row.href} onClick={(event) => openOffline(event, row.href)} title={`${row.icon} ${t(row.title)}`} body={t(row.body)} />
+            </li>
+          ))}
+        </ul>
+      </section>
       {words.length ? <h2 className="mt-8 font-semibold">{t("practice.words")} · {words.length}</h2> : null}
       {words.length ? <input className="mt-3 w-full rounded-xl border border-line bg-surface px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => setQuery(e.target.value)} /> : null}
       {query.trim() && filtered.length === 0 ? <p className="mt-3 text-base text-muted">{t("practice.noMatch")}</p> : null}

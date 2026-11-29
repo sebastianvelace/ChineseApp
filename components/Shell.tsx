@@ -30,7 +30,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
     void warmAppShell(`${window.location.pathname}${window.location.search}`);
   }, [path]);
   const hide = HIDE.some((re) => re.test(path));
-  const wide = path === "/learn" || path === "/practice" || path === "/me" || path.startsWith("/unit") || path.startsWith("/word") || path.startsWith("/read");
+  const wide = path === "/learn" || path === "/practice" || path === "/me" || ["/unit", "/word", "/read", "/pinyin", "/grammar", "/situations"].some((prefix) => path.startsWith(prefix));
   const rail = wide && !hide && !path.startsWith("/me") && !/^\/read\/.+/.test(path);
   return (
     <div className="min-h-full bg-paper text-ink">
@@ -48,7 +48,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <div className="mx-auto flex max-w-[480px] lg:max-w-none lg:flex-col lg:gap-2 lg:p-4">
             <p className="hidden px-3 pt-2 pb-4 font-[family-name:var(--font-hanzi)] text-3xl font-bold text-primary lg:block" aria-hidden>汉路</p>
             <NavLink href="/learn" label={t("nav.learn")} icon={GraduationCap} active={path.startsWith("/learn") || path.startsWith("/unit")} />
-            <NavLink href="/practice" label={t("nav.practice")} icon={Layers} active={path.startsWith("/practice") || path.startsWith("/word")} badge={due} badgeLabel={t("nav.dueBadge", { count: due })} />
+            <NavLink href="/practice" label={t("nav.practice")} icon={Layers} active={["/practice", "/word", "/pinyin", "/grammar", "/situations"].some((prefix) => path.startsWith(prefix))} badge={due} badgeLabel={t("nav.dueBadge", { count: due })} />
             <NavLink href="/read" label={t("nav.read")} icon={BookOpen} active={path.startsWith("/read")} />
             <NavLink href="/me" label={t("nav.me")} icon={User} active={path.startsWith("/me")} />
           </div>
