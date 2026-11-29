@@ -2,15 +2,13 @@
 
 import { Layers, SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { HubCard } from "@/components/Drill";
 import { LoadingRows } from "@/components/LoadingRows";
 import { PracticeSettingsSheet } from "@/components/PracticeSettingsSheet";
 import { getLearnable, trackById } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
-import { queueOptions } from "@/lib/practice-options";
-import { nextReviewAt, practiceQueue } from "@/lib/practice-queue";
 import { ReviewCard } from "@/components/ReviewCard";
 import { resumeHref } from "@/lib/unlock";
 import { openOffline } from "@/lib/warm-shell";
@@ -22,15 +20,12 @@ const TRAINERS = [
 ];
 
 export default function PracticePage() {
-  const { ready, cards, seen, seenItems, locale, pinyinFor, track, passed, practice, setPractice } = useProgress();
+  const { ready, seen, locale, pinyinFor, track, passed, practice, setPractice, reviewSchedule: { due } } = useProgress();
   const [settingsOpen, setSettingsOpen] = useState(false);
   const t = useT();
   const [query, setQuery] = useState("");
-  const [now] = useState(() => Date.now());
-  const due = useMemo(() => (ready ? practiceQueue(cards, seenItems, new Date(), queueOptions(practice)) : []), [ready, cards, seenItems, practice]);
   if (!ready) return <LoadingRows />;
   const resume = resumeHref(trackById(track)?.levels[0]?.units ?? [], passed);
-  const nextAt = nextReviewAt(cards, seenItems, new Date(now), queueOptions(practice));
   const words = [...seen].map((id) => getLearnable(id)).filter((item) => !!item);
   const filtered = words.filter((item) => {
     const q = query.trim().toLowerCase();
@@ -46,7 +41,7 @@ export default function PracticePage() {
           <SlidersHorizontal size={22} aria-hidden />
         </button>
       </div>
-      {words.length === 0 && !due.length ? (
+      {words.length === 0 && !due ? (
         <section className="mt-6 rounded-3xl bg-surface p-6 text-center" aria-labelledby="practice-empty">
           <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-secondary-soft text-secondary" aria-hidden>
             <Layers size={30} />
@@ -60,8 +55,8 @@ export default function PracticePage() {
       ) : (
         <div className="mt-6">
           {/* The desktop side rail carries the same card, so show this one below xl only. */}
-          <div className="xl:hidden"><ReviewCard due={due.length} nextAt={nextAt} now={now} hasWords={words.length > 0} /></div>
-          {!due.length && resume ? (
+          <div className="xl:hidden"><ReviewCard /></div>
+          {!due && resume ? (
             <Link href={resume} onClick={(event) => openOffline(event, resume)} className="btn-primary pressable mt-3 inline-flex items-center justify-center">
               {t("practice.continue")}
             </Link>

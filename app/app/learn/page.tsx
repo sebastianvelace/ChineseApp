@@ -12,8 +12,6 @@ import { mockExams } from "@/lib/exam";
 import { trackById } from "@/lib/content";
 import { dailyCultureFact } from "@/lib/culture";
 import { useT } from "@/lib/i18n";
-import { queueOptions } from "@/lib/practice-options";
-import { practiceQueue } from "@/lib/practice-queue";
 import { useProgress } from "@/lib/progress";
 import { canOpenOffline } from "@/lib/saved-here";
 import { openOffline } from "@/lib/warm-shell";
@@ -23,7 +21,7 @@ import { GoalLine } from "@/components/GoalCard";
 
 export default function LearnPage() {
   const account = useAccount();
-  const { ready, track, setTrack, streak, xpToday, dailyGoal, locale, passed, freezeNotice, dismissFreezeNotice, cards, seenItems, practice } = useProgress();
+  const { ready, track, setTrack, streak, xpToday, dailyGoal, locale, passed, freezeNotice, dismissFreezeNotice, seenItems, reviewSchedule: { due } } = useProgress();
   const t = useT();
   const [blocked, setBlocked] = useState(false);
   const banner = useSyncExternalStore(subscribeBanner, getBannerSnapshot, getBannerServerSnapshot);
@@ -32,7 +30,6 @@ export default function LearnPage() {
   const units = trackById(track)?.levels[0]?.units ?? [];
   const next = resumeTarget(units, passed);
   const firstTime = Object.keys(passed).length === 0;
-  const due = practiceQueue(cards, seenItems, new Date(), queueOptions(practice));
   const cultureFact = dailyCultureFact();
   const counts = wordCounts({ seen: seenItems, passed }, units);
   const nextLabel = next ? next.kind === "lesson" ? t("unit.lesson", { order: next.order ?? 1 }) : next.kind === "talk" ? t("unit.talk") : t("unit.review") : "";
@@ -112,10 +109,10 @@ export default function LearnPage() {
           <span><GoalLine /></span>
           <span>{t("today.words", { count: counts.seen })}</span>
         </div>
-        {due.length ? (
+        {due ? (
           <Link href="/app/practice/session" onClick={(event) => openOffline(event, "/app/practice/session")} className="mt-4 flex min-h-12 items-center justify-between pressable rounded-2xl bg-secondary px-4 py-3 font-bold text-on-accent">
             <span>{t("today.review")}</span>
-            <span className="text-sm">{t("today.reviewCount", { count: due.length })}</span>
+            <span className="text-sm">{t("today.reviewCount", { count: due })}</span>
           </Link>
         ) : next ? (
           <Link

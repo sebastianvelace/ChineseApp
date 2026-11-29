@@ -8,7 +8,7 @@ import { levelFor, levelSpan, useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 
 /** Desktop right column: today's goal, streak, reviews waiting and level. Hidden below xl. */
-export function SideRail({ due, nextAt, now, hasWords }: { due: number; nextAt: number | null; now: number; hasWords: boolean }) {
+export function SideRail() {
   const t = useT();
   const { xp, streak, freezes, weekDates, activeDays, locale } = useProgress();
   const level = levelFor(xp, locale);
@@ -19,7 +19,7 @@ export function SideRail({ due, nextAt, now, hasWords }: { due: number; nextAt: 
 
       <StreakCard streak={streak} freezes={freezes} weekDates={weekDates} activeDays={activeDays} locale={locale} />
 
-      <ReviewCard due={due} nextAt={nextAt} now={now} hasWords={hasWords} />
+      <ReviewCard />
 
       <Card>
         <div className="flex items-center gap-2">

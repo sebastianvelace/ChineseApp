@@ -1,9 +1,10 @@
 "use client";
 
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { clearDeviceProgress, loadDeviceProgress, saveDeviceProgress } from "./device-store";
 import { normalizeProgress, parseProgressExport, serializeProgress, type ImportProgressResult } from "./progress-schema";
-import { type SeenStamp } from "./practice-queue";
+import { queueOptions } from "./practice-options";
+import { nextReviewAt, practiceQueue, type SeenStamp } from "./practice-queue";
 import {
   addDays,
   answerCard as recordAnswer,
@@ -60,6 +61,7 @@ type ProgressApi = {
   freezeNotice: boolean;
   streakBurst: number | null;
   cards: SavedCard[];
+  reviewSchedule: { due: number; nextAt: number | null; now: number };
   activeDays: string[];
   weekDates: string[];
   completeOnboarding: (setup: { locale: Locale; track: "hsk" | "everyday"; dailyGoal: DailyGoal; profile: Profile }) => void;
@@ -94,15 +96,16 @@ const ProgressContext = createContext<ProgressApi | null>(null);
 
 export function ProgressProvider({ children }: { children: React.ReactNode }) {
   const [data, setData] = useState<ProgressState | null>(null);
-  const [day, setDay] = useState("1970-01-01");
+  const [now, setNow] = useState(0);
   const [persist, setPersist] = useState(false);
   const [saveError, setSaveError] = useState(false);
+  const replaceState = useCallback((next: ProgressState) => setData(normalizeProgress(next)), []);
 
   useEffect(() => {
-    const syncDay = () => setDay(localDay(new Date()));
-    syncDay();
-    document.addEventListener("visibilitychange", syncDay);
-    const timer = window.setInterval(syncDay, 60_000);
+    const syncClock = () => setNow(Date.now());
+    syncClock();
+    document.addEventListener("visibilitychange", syncClock);
+    const timer = window.setInterval(syncClock, 60_000);
     let cancelled = false;
     loadDeviceProgress<ProgressState>()
       .then((loaded) => {
@@ -131,7 +134,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       });
     return () => {
       cancelled = true;
-      document.removeEventListener("visibilitychange", syncDay);
+      document.removeEventListener("visibilitychange", syncClock);
       window.clearInterval(timer);
     };
   }, []);
@@ -143,7 +146,16 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
 
   const api = useMemo<ProgressApi>(() => {
     const current = data ?? emptyProgress();
-    const seen = new Set(current.seen.map((row) => row.id));
+    const at = new Date(now);
+    const day = now ? localDay(at) : "1970-01-01";
+    const seenItems = current.seen.map(({ id, at }) => ({ id, at }));
+    const seen = new Set(seenItems.map(({ id }) => id));
+    const options = queueOptions(current.practice);
+    const reviewSchedule = {
+      due: data ? practiceQueue(current.cards, seenItems, at, { ...options, sessionSize: Infinity }).length : 0,
+      nextAt: data ? nextReviewAt(current.cards, seenItems, at, options) : null,
+      now,
+    };
     const xp = current.xpEvents.reduce((sum, event) => sum + event.amount, 0);
     const xpToday = dailyGoalProgress(current, day).done;
     const activeDays = daysThatCount(current);
@@ -162,7 +174,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       practice: current.practice,
       setPractice: (practice) => setData((prev) => setPracticeSettings(normalizeProgress(prev), practice)),
       seen,
-      seenItems: current.seen.map((row) => ({ id: row.id, at: row.at })),
+      seenItems,
       passed: current.passed,
       xp,
       xpToday,
@@ -173,6 +185,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       streakBurst: current.streakBurst,
       saveError,
       cards: current.cards,
+      reviewSchedule,
       activeDays,
       weekDates,
       completeOnboarding: (setup) => setData((prev) => ({ ...normalizeProgress(prev), onboarded: true, ...setup })),
@@ -190,7 +203,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       setReader: (reader) => setData((prev) => ({ ...normalizeProgress(prev), reader })),
       addToReview: (itemId, source) => setData((prev) => addWordToReview(normalizeProgress(prev), itemId, source, new Date())),
       state: current,
-      replaceState: (next) => setData(normalizeProgress(next)),
+      replaceState,
       markAchievementsSeen: (ids) => setData((prev) => {
         const base = normalizeProgress(prev);
         return { ...base, achievementsSeen: [...new Set([...base.achievementsSeen, ...ids])] };
@@ -218,7 +231,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
         return true;
       },
     };
-  }, [data, day, saveError]);
+  }, [data, now, replaceState, saveError]);
 
   return <ProgressContext.Provider value={api}>{children}</ProgressContext.Provider>;
 }

@@ -8,6 +8,7 @@ Choices made where the plan left room. Newest phase first.
 - **Daily goal.** `lib/goal.ts` holds the options (10, 20, 50), one default (20) and `goalState`. The guest state, a save without a goal, an invalid value and the onboarding default all use it; a saved 10 stays 10. Before, a new guest had 10 and onboarding preselected 20.
 - **Goal display.** `GoalCard` (Me and the desktop side rail) and `GoalLine` (Learn) are the only places that show it. Under the goal they read done/goal. At or past it they say "Goal reached!" with "+N XP extra", never "175/10", and the ring stays at 100%. The goal quest also stops at the goal. A notice shows the first time each day; it is marked as shown when it appears, so a reload does not repeat it.
 - **Reviews card.** `ReviewCard` is on Practice (below xl) and in the side rail. Due: "N reviews due" and a Review button to the session. None due: "Up to date", "Next review in 3 h", and a quieter "Practice anyway" that opens `/app/practice/session?extra=1` with the cards that come due soonest.
+- **Review timing and count.** Learn, Practice, the side rail and navigation share the same review summary. It refreshes every minute and when the app returns to view. It counts all eligible pending cards, while each session keeps its configured limit. The extra practice link appears when an enabled card is scheduled for later.
 
 ## Phase 2.5, section 4 (unit exam)
 

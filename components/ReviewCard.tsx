@@ -5,14 +5,17 @@ import Link from "next/link";
 import { Card } from "@/components/ui";
 import { useT } from "@/lib/i18n";
 import { untilText } from "@/lib/practice-queue";
+import { useProgress } from "@/lib/progress";
 import { openOffline } from "@/lib/warm-shell";
 
 /**
  * Reviews at a glance. With cards due: how many, and a button to start. With none: "up to date",
  * when the next one arrives, and a quieter way to practise anyway.
  */
-export function ReviewCard({ due, nextAt, now, hasWords }: { due: number; nextAt: number | null; now: number; hasWords: boolean }) {
+export function ReviewCard() {
   const t = useT();
+  const { reviewSchedule: { due, nextAt, now }, seen } = useProgress();
+  const hasWords = seen.size > 0;
   const go = (event: React.MouseEvent, href: string) => openOffline(event, href);
   return (
     <Card data-review-card>
@@ -31,7 +34,7 @@ export function ReviewCard({ due, nextAt, now, hasWords }: { due: number; nextAt
         <Link href="/app/practice/session" onClick={(event) => go(event, "/app/practice/session")} className="btn-primary pressable mt-4 inline-flex items-center justify-center">
           {t("practice.review")}
         </Link>
-      ) : hasWords ? (
+      ) : nextAt !== null ? (
         <Link href="/app/practice/session?extra=1" onClick={(event) => go(event, "/app/practice/session?extra=1")} className="btn-ghost pressable mt-4 inline-flex items-center justify-center">
           {t("review.anyway")}
         </Link>
