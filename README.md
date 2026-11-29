@@ -45,7 +45,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:4317.
+Open http://localhost:4317 for the landing page, or http://localhost:4317/app for the app.
 
 Offline mode needs a production server:
 
@@ -81,7 +81,7 @@ If Playwright's own Chromium is not installed, point it at a local Chrome with `
 
 | Path | What it holds |
 |---|---|
-| `app/` | Routes: learn, unit, lesson, test, placement, practice, read, word, me, onboarding |
+| `app/` | `/` landing; the app under `/app`: learn, unit, lesson, test, placement, practice, pinyin, grammar, situations, read, word, me, login, onboarding (old paths redirect) |
 | `components/` | Player (lessons), Reader, StrokePad, Sheet, SideRail and UI primitives |
 | `lib/` | Pure logic with tests: lesson assembly, FSRS scheduling and queue, progress rules and migrations, answer checking, placement, readings, springs, i18n |
 | `content/` | Curriculum, words, sentences, radicals, character notes, readings |
