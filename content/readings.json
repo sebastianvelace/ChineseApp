@@ -222,8 +222,7 @@
       "level": "hsk1",
       "topic": "daily",
       "unitIds": [
-        "hsk1-u02",
-        "ev-u02"
+        "hsk1-u02"
       ],
       "emoji": "🤝",
       "title": {
@@ -761,7 +760,7 @@
       "level": "hsk1",
       "topic": "daily",
       "unitIds": [
-        "hsk1-u05"
+        "hsk1-u11"
       ],
       "emoji": "👨‍👩‍👧",
       "title": {
@@ -1334,8 +1333,7 @@
       "level": "hsk1",
       "topic": "daily",
       "unitIds": [
-        "hsk1-u07",
-        "ev-u05"
+        "hsk1-u07"
       ],
       "emoji": "📅",
       "title": {
@@ -1466,7 +1464,7 @@
         },
         {
           "id": "read-dates-s03",
-          "hanzi": "昨天是星期天。",
+          "hanzi": "昨天是星期日。",
           "tokens": [
             {
               "kind": "word",
@@ -1488,9 +1486,9 @@
             },
             {
               "kind": "support",
-              "text": "天",
-              "pinyin": "tiān",
-              "supportId": "sup-tian1"
+              "text": "日",
+              "pinyin": "rì",
+              "supportId": "sup-ri4"
             },
             {
               "kind": "punct",
@@ -1500,7 +1498,8 @@
           "translation": {
             "en": "Yesterday was Sunday.",
             "es": "Ayer fue domingo."
-          }
+          },
+          "review": "pending"
         },
         {
           "id": "read-dates-s04",
@@ -1585,8 +1584,7 @@
       "level": "hsk1",
       "topic": "travel",
       "unitIds": [
-        "hsk1-u09",
-        "ev-u06"
+        "hsk1-u09"
       ],
       "emoji": "🛍️",
       "title": {
@@ -1836,8 +1834,7 @@
       "level": "hsk1",
       "topic": "travel",
       "unitIds": [
-        "hsk1-u11",
-        "ev-u06"
+        "hsk1-u11"
       ],
       "emoji": "✈️",
       "title": {
@@ -2002,7 +1999,7 @@
         },
         {
           "id": "read-beijing-s05",
-          "hanzi": "我们去饭店吃饭。",
+          "hanzi": "我们去饭店吃中国菜。",
           "tokens": [
             {
               "kind": "word",
@@ -2023,10 +2020,22 @@
               "wordId": "hsk1-w028"
             },
             {
-              "kind": "support",
-              "text": "吃饭",
-              "pinyin": "chīfàn",
-              "supportId": "sup-chi1fan4"
+              "kind": "word",
+              "text": "吃",
+              "pinyin": "chī",
+              "wordId": "hsk1-w011"
+            },
+            {
+              "kind": "word",
+              "text": "中国",
+              "pinyin": "Zhōngguó",
+              "wordId": "hsk1-w143"
+            },
+            {
+              "kind": "word",
+              "text": "菜",
+              "pinyin": "cài",
+              "wordId": "hsk1-w009"
             },
             {
               "kind": "punct",
@@ -2034,9 +2043,10 @@
             }
           ],
           "translation": {
-            "en": "We go to a restaurant to eat.",
-            "es": "Vamos a comer a un restaurante."
-          }
+            "en": "We go to a restaurant to eat Chinese food.",
+            "es": "Vamos a un restaurante a comer comida china."
+          },
+          "review": "pending"
         },
         {
           "id": "read-beijing-s06",

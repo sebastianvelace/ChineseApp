@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { knownWordViolations } from "./validate/known-words.mjs";
 
 const dir = process.argv[2] ?? join(process.cwd(), "content");
 const errors = [];
@@ -35,6 +36,8 @@ const curriculum = load("curriculum.json");
 const sentencesFile = load("hsk1-sentences.json");
 const radicalsFile = load("radicals.json");
 const indexFile = load("id-index.json");
+const readingsFile = load("readings.json");
+const namesFile = load("names.json");
 
 if (wordsFile && curriculum && sentencesFile && radicalsFile && indexFile) {
   const words = wordsFile.words ?? [];
@@ -142,6 +145,18 @@ if (wordsFile && curriculum && sentencesFile && radicalsFile && indexFile) {
   for (const sentence of sentences) claim(sentence.id, "sentences");
   for (const dialogue of dialogues) for (const line of dialogue.lines ?? []) claim(line.id, "sentences");
   for (const radical of radicals) claim(radical.id, "radicals");
+
+  // i+1: sentences in lessons, reviews, unit tests and readings use only words taught by then in their track.
+  if (readingsFile && namesFile) {
+    const violations = knownWordViolations({
+      curriculum,
+      sentences,
+      dialogues,
+      readings: readingsFile.readings ?? [],
+      names: namesFile.names ?? [],
+    });
+    for (const row of violations) errors.push(`${row.where} uses ${row.text} (${row.id}) before it is taught in this track`);
+  }
 }
 
 if (errors.length) {

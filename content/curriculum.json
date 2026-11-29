@@ -277,7 +277,9 @@
                     "hsk1-w084",
                     "hsk1-w034"
                   ],
-                  "supportTargetIds": [],
+                  "supportTargetIds": [
+                    "sup-xue2"
+                  ],
                   "grammar": {
                     "id": "g-hsk1-u02-l2",
                     "pattern": "中国人 / 汉语",
@@ -312,7 +314,9 @@
                     "hsk1-w039",
                     "hsk1-w031"
                   ],
-                  "supportTargetIds": [],
+                  "supportTargetIds": [
+                    "sup-ye"
+                  ],
                   "grammar": {
                     "id": "g-hsk1-u02-l3",
                     "pattern": "认识你很高兴",
@@ -680,7 +684,11 @@
                     "hsk1-w043",
                     "hsk1-w032"
                   ],
-                  "supportTargetIds": [],
+                  "supportTargetIds": [
+                    "sup-ni3men5",
+                    "sup-ta1men5",
+                    "sup-liang"
+                  ],
                   "grammar": {
                     "id": "g-hsk1-u04-l3",
                     "pattern": "几 + 个",
@@ -1011,7 +1019,9 @@
                     "hsk1-w077",
                     "hsk1-w098"
                   ],
-                  "supportTargetIds": [],
+                  "supportTargetIds": [
+                    "sup-haochi"
+                  ],
                   "grammar": {
                     "id": "g-hsk1-u06-l2",
                     "pattern": "米饭 / 菜 / 水果",
@@ -1155,7 +1165,9 @@
                     "hsk1-w065",
                     "hsk1-w148"
                   ],
-                  "supportTargetIds": [],
+                  "supportTargetIds": [
+                    "sup-jian4"
+                  ],
                   "grammar": {
                     "id": "g-hsk1-u07-l1",
                     "pattern": "今天 / 明天 / 昨天",
@@ -1191,7 +1203,9 @@
                     "hsk1-w036",
                     "hsk1-w126"
                   ],
-                  "supportTargetIds": [],
+                  "supportTargetIds": [
+                    "sup-ri4"
+                  ],
                   "grammar": {
                     "id": "g-hsk1-u07-l2",
                     "pattern": "年 月 号 / 星期",
@@ -1739,7 +1753,9 @@
                     "hsk1-w068",
                     "hsk1-w067"
                   ],
-                  "supportTargetIds": [],
+                  "supportTargetIds": [
+                    "sup-guo"
+                  ],
                   "grammar": {
                     "id": "g-hsk1-u10-l2",
                     "pattern": "哪儿 / 哪个",
@@ -1776,7 +1792,9 @@
                     "hsk1-w145",
                     "hsk1-w115"
                   ],
-                  "supportTargetIds": [],
+                  "supportTargetIds": [
+                    "sup-xia4mian4"
+                  ],
                   "grammar": {
                     "id": "g-hsk1-u10-l3",
                     "pattern": "桌子 / 椅子 / 住",
@@ -2072,7 +2090,9 @@
                     "hsk1-w100",
                     "hsk1-w101"
                   ],
-                  "supportTargetIds": [],
+                  "supportTargetIds": [
+                    "sup-ba"
+                  ],
                   "grammar": {
                     "id": "g-hsk1-u12-l1",
                     "pattern": "喂 / 打电话",
@@ -2144,7 +2164,9 @@
                     "hsk1-w071",
                     "hsk1-w042"
                   ],
-                  "supportTargetIds": [],
+                  "supportTargetIds": [
+                    "sup-kai1che1"
+                  ],
                   "grammar": {
                     "id": "g-hsk1-u12-l3",
                     "pattern": "会 / 能",
