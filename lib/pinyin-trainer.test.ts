@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { allUnits } from "./content";
+import { allUnits, getLearnable } from "./content";
 import { buildRound, SECTIONS, toneOf } from "./pinyin-trainer";
 
 const words = allUnits().flatMap((unit) => unit.lessons.flatMap((lesson) => lesson.targetWordIds));
@@ -34,4 +34,14 @@ test("sandhi explains 不 before a fourth tone", () => {
   const round = buildRound("sandhi", [], "y");
   const bushi = round.find((question) => question.kind === "choose" && question.prompt === "不是");
   assert.ok(bushi && bushi.kind === "choose" && bushi.answer === "bú");
+});
+
+test("dictation feedback shows the characters and their marked pinyin", () => {
+  const round = buildRound("dictation", ["hsk1-w072", "hsk1-w035"], "seed");
+  for (const question of round) {
+    assert.equal(question.kind, "type");
+    if (question.kind !== "type") continue;
+    const row = getLearnable(question.itemId)!;
+    assert.equal(question.reveal, `${row.hanzi} · ${row.pinyin}`);
+  }
 });

@@ -147,6 +147,7 @@ export function Drill({ title, questions, onExit, onFinish, onAgain }: { title: 
             {result.ok ? <Check size={18} aria-hidden /> : null}
             {result.ok ? t("lesson.correct") : t("lesson.wrong")}
             {question.reveal ? <span className="font-[family-name:var(--font-hanzi)] text-ink"> · {question.reveal}</span> : null}
+            {question.speak ? <SpeechButton key={`${question.key}:again`} text={question.speak} /> : null}
           </p>
           {!result.ok && chosen?.why ? <p className="mt-1 text-base text-muted">{withHanzi(chosen.why)}</p> : null}
           {result.note ? <p className="mt-1 text-base text-muted">{result.note}</p> : null}

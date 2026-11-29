@@ -90,7 +90,7 @@ function toDrill(question: TrainerQuestion, index: number, t: (key: string, vars
     speak: question.speak,
     autoplay: true,
     answer: question.answer,
-    reveal: question.speak,
+    reveal: question.reveal,
     check: (typed) => {
       const result = checkPinyin(typed, question.answer);
       if (result.kind === "empty") return { ok: false, empty: true };
