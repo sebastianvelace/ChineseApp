@@ -30,6 +30,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "nav.learn": "Learn",
     "nav.practice": "Practice",
     "nav.me": "Me",
+    "nav.dueBadge": "{count} to review",
     "onboarding.start": "Start",
     "notFound.title": "This page isn't on the path",
     "notFound.body": "The link may be old or mistyped. Your progress is safe.",
@@ -173,8 +174,26 @@ const STR: Record<Locale, Record<string, string>> = {
     "sheet.close": "Close",
     "me.level": "Level {level} · {title}",
     "me.words": "{count} words",
+    "me.stats": "{xp} XP · {words} words",
+    "me.firstXp": "Each lesson earns XP. Your first one gets you most of the way to level 2.",
     "streak.freezes": "{count} streak freezes",
     "streak.freezeUsed": "A freeze covered yesterday.",
+    "streak.days": "{count}-day streak",
+    "streak.keep": "Study today to keep it going.",
+    "streak.startTitle": "Your streak starts today",
+    "streak.startBody": "Finish one lesson or reach your daily goal to light day 1.",
+    "streak.freezeHow": "Reach 7 days in a row to earn a streak freeze: it saves your streak if you miss a day.",
+    "streak.dayOn": "studied",
+    "streak.dayOff": "not studied",
+    "rail.label": "Your progress",
+    "rail.goal": "Today's goal",
+    "rail.goalLeft": "{left} XP to go",
+    "rail.goalDone": "Goal reached. Nice work!",
+    "rail.due": "{count} words to review",
+    "rail.dueBody": "A few minutes now keeps them from fading.",
+    "rail.noDue": "Reviews are up to date",
+    "rail.noDueBody": "Words come back here right before you'd forget them.",
+    "rail.levelNext": "{left} XP to the next level",
     "error.save": "Couldn't sync. Your answers are still on this phone.",
     "local.banner": "Progress stays on this phone.",
     "offline.banner": "You're offline. Saved lessons still open.",
@@ -213,6 +232,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "nav.learn": "Aprender",
     "nav.practice": "Practicar",
     "nav.me": "Yo",
+    "nav.dueBadge": "{count} por repasar",
     "onboarding.start": "Empezar",
     "notFound.title": "Esta página no está en el camino",
     "notFound.body": "Puede que el enlace sea viejo o tenga un error. Tu progreso está a salvo.",
@@ -356,8 +376,26 @@ const STR: Record<Locale, Record<string, string>> = {
     "sheet.close": "Cerrar",
     "me.level": "Nivel {level} · {title}",
     "me.words": "{count} palabras",
+    "me.stats": "{xp} XP · {words} palabras",
+    "me.firstXp": "Cada lección suma XP. La primera te deja muy cerca del nivel 2.",
     "streak.freezes": "{count} protecciones de racha",
     "streak.freezeUsed": "Una protección cubrió ayer.",
+    "streak.days": "Racha de {count} días",
+    "streak.keep": "Estudia hoy para mantenerla.",
+    "streak.startTitle": "Tu racha empieza hoy",
+    "streak.startBody": "Termina una lección o llega a tu meta diaria para encender el día 1.",
+    "streak.freezeHow": "Llega a 7 días seguidos para ganar una protección: salva tu racha si faltas un día.",
+    "streak.dayOn": "estudiaste",
+    "streak.dayOff": "sin estudio",
+    "rail.label": "Tu progreso",
+    "rail.goal": "Meta de hoy",
+    "rail.goalLeft": "Te faltan {left} XP",
+    "rail.goalDone": "¡Meta cumplida! Buen trabajo.",
+    "rail.due": "{count} palabras por repasar",
+    "rail.dueBody": "Unos minutos ahora evitan que se te olviden.",
+    "rail.noDue": "Repasos al día",
+    "rail.noDueBody": "Las palabras vuelven aquí justo antes de que las olvides.",
+    "rail.levelNext": "Te faltan {left} XP para el siguiente nivel",
     "error.save": "No se pudo sincronizar. Tus respuestas siguen en este teléfono.",
     "local.banner": "El progreso se queda en este teléfono.",
     "offline.banner": "Sin conexión. Las lecciones que ya abriste siguen disponibles.",
@@ -390,6 +428,20 @@ export function levelFor(xp: number, locale: Locale): { level: number; title: st
   });
   if (xp >= 800) level = 5 + Math.floor((xp - 800) / 400);
   return { level, title };
+}
+
+/** XP where the current level starts and where the next one begins. */
+export function levelSpan(xp: number): { floor: number; next: number } {
+  const last = LEVELS[LEVELS.length - 1]?.xp ?? 800;
+  if (xp >= last) {
+    const steps = Math.floor((xp - last) / 400);
+    return { floor: last + steps * 400, next: last + (steps + 1) * 400 };
+  }
+  let index = 0;
+  LEVELS.forEach((row, i) => {
+    if (xp >= row.xp) index = i;
+  });
+  return { floor: LEVELS[index]?.xp ?? 0, next: LEVELS[index + 1]?.xp ?? last };
 }
 
 /** Translate for an explicit locale, for screens that show a language before it is saved. */

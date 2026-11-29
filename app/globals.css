@@ -204,6 +204,10 @@ body {
   transition: width 500ms var(--ease-spring);
 }
 
+.progress-ring {
+  transition: stroke-dashoffset 600ms var(--ease-spring);
+}
+
 @media (min-width: 768px) {
   .choice-grid {
     grid-template-columns: 1fr 1fr;
@@ -253,7 +257,8 @@ body {
   .audio-button,
   .animate-enter,
   .animate-feedback,
-  .progress-fill {
+  .progress-fill,
+  .progress-ring {
     transition: none;
     animation: none;
   }
