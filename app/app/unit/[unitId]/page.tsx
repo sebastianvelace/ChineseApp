@@ -60,7 +60,7 @@ export default function UnitPage() {
           const hanzi = [...lesson.targetWordIds, ...lesson.supportTargetIds].map((id) => getLearnable(id)?.hanzi).filter(Boolean).join("、");
           const skip = canTestLesson(unit, lesson, passed, seen);
           const href = skip ? `/app/test/${lesson.id}` : `/app/lesson/${lesson.id}`;
-          return <Row key={lesson.id} href={status === "locked" ? undefined : href} title={t("unit.lesson", { order: lesson.order })}
+          return <Row key={lesson.id} href={status === "locked" ? undefined : href} title={`${t("unit.lesson", { order: lesson.order })} · ${lesson.title[locale]}`}
             subtitle={skip ? t("test.skipLesson") : hanzi} hanzi={!skip} status={status}
             onNavigate={(event) => skip ? openOffline(event, href) : guard(event, lesson.id, href)} />;
         })}

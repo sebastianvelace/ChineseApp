@@ -28,8 +28,8 @@
         "g25-1-1.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u13-l4",
-        "everyday": "ev25-u14-l4"
+        "hsk": "h25-u12-l5",
+        "everyday": "ev25-u12-l3"
       },
       "review": "pending",
       "contrastWith": [],
@@ -98,8 +98,8 @@
         "g25-1-1.2-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u13-l2",
-        "everyday": "ev25-u14-l2"
+        "hsk": "h25-u12-l3",
+        "everyday": "ev25-u12-l2"
       },
       "review": "pending",
       "contrastWith": [],
@@ -110,8 +110,8 @@
           "blankAt": 1,
           "options": [
             "们",
-            "前",
-            "后"
+            "您",
+            "也"
           ]
         },
         {
@@ -121,7 +121,7 @@
           "options": [
             "那边",
             "们",
-            "前"
+            "学"
           ]
         },
         {
@@ -131,7 +131,7 @@
           "options": [
             "我们",
             "们",
-            "前"
+            "对"
           ]
         },
         {
@@ -168,8 +168,8 @@
         "g25-1-2.1.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u19-l1",
-        "everyday": "ev25-u19-l1"
+        "hsk": "h25-u18-l4",
+        "everyday": "ev25-u18-l4"
       },
       "review": "pending",
       "contrastWith": [],
@@ -238,8 +238,8 @@
         "g25-1-2.2.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u20-l2",
-        "everyday": "ev25-u20-l2"
+        "hsk": "h25-u11-l2",
+        "everyday": "ev25-u13-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -311,8 +311,8 @@
         "g25-1-2.2.1-2-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u08-l2",
-        "everyday": "ev25-u08-l2"
+        "hsk": "h25-u08-l4",
+        "everyday": "ev25-u08-l4"
       },
       "review": "pending",
       "contrastWith": [
@@ -384,8 +384,8 @@
         "g25-1-2.2.1-3-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u09-l2",
-        "everyday": "ev25-u09-l2"
+        "hsk": "h25-u09-l4",
+        "everyday": "ev25-u09-l4"
       },
       "review": "pending",
       "contrastWith": [
@@ -457,7 +457,7 @@
         "g25-1-2.2.2-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u18-l1",
+        "hsk": "h25-u18-l2",
         "everyday": "ev25-u18-l2"
       },
       "review": "pending",
@@ -527,8 +527,8 @@
         "g25-1-2.3.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u02-l4",
-        "everyday": "ev25-u02-l4"
+        "hsk": "h25-u03-l1",
+        "everyday": "ev25-u03-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -671,8 +671,8 @@
         "g25-1-2.3.3-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u15-l4",
-        "everyday": "ev25-u16-l1"
+        "hsk": "h25-u14-l1",
+        "everyday": "ev25-u12-l5"
       },
       "review": "pending",
       "contrastWith": [],
@@ -741,8 +741,8 @@
         "g25-1-2.4-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u05-l1",
-        "everyday": "ev25-u05-l1"
+        "hsk": "h25-u13-l5",
+        "everyday": "ev25-u13-l5"
       },
       "review": "pending",
       "contrastWith": [
@@ -814,8 +814,8 @@
         "g25-1-2.5.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u14-l3",
-        "everyday": "ev25-u13-l2"
+        "hsk": "h25-u13-l3",
+        "everyday": "ev25-u13-l3"
       },
       "review": "pending",
       "contrastWith": [
@@ -887,8 +887,8 @@
         "g25-1-2.5.1-2-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u08-l3",
-        "everyday": "ev25-u08-l3"
+        "hsk": "h25-u08-l1",
+        "everyday": "ev25-u08-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -1033,8 +1033,8 @@
         "g25-1-2.6.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u06-l3",
-        "everyday": "ev25-u06-l3"
+        "hsk": "h25-u07-l1",
+        "everyday": "ev25-u07-l1"
       },
       "review": "pending",
       "contrastWith": [],
@@ -1045,7 +1045,7 @@
           "blankAt": 1,
           "options": [
             "很",
-            "太",
+            "五",
             "有点儿"
           ]
         },
@@ -1056,7 +1056,7 @@
           "options": [
             "有点儿",
             "很",
-            "太"
+            "个"
           ]
         },
         {
@@ -1065,7 +1065,7 @@
           "blankAt": 2,
           "options": [
             "很",
-            "太",
+            "口",
             "有点儿"
           ]
         },
@@ -1103,8 +1103,8 @@
         "g25-1-2.6.2-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u06-l1",
-        "everyday": "ev25-u06-l1"
+        "hsk": "h25-u06-l4",
+        "everyday": "ev25-u06-l4"
       },
       "review": "pending",
       "contrastWith": [],
@@ -1173,8 +1173,8 @@
         "g25-1-2.6.3-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u19-l3",
-        "everyday": "ev25-u19-l3"
+        "hsk": "h25-u15-l4",
+        "everyday": "ev25-u15-l4"
       },
       "review": "pending",
       "contrastWith": [
@@ -1248,8 +1248,8 @@
         "g25-1-2.6.4-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u16-l3",
-        "everyday": "ev25-u16-l4"
+        "hsk": "h25-u16-l2",
+        "everyday": "ev25-u16-l2"
       },
       "review": "pending",
       "contrastWith": [],
@@ -1318,8 +1318,8 @@
         "g25-1-2.6.5-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u07-l2",
-        "everyday": "ev25-u07-l2"
+        "hsk": "h25-u09-l3",
+        "everyday": "ev25-u09-l3"
       },
       "review": "pending",
       "contrastWith": [
@@ -1391,8 +1391,8 @@
         "g25-1-2.6.6-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u09-l1",
-        "everyday": "ev25-u09-l1"
+        "hsk": "h25-u15-l3",
+        "everyday": "ev25-u15-l3"
       },
       "review": "pending",
       "contrastWith": [],
@@ -1461,8 +1461,8 @@
         "g25-1-2.7.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u13-l3",
-        "everyday": "ev25-u14-l3"
+        "hsk": "h25-u12-l4",
+        "everyday": "ev25-u12-l4"
       },
       "review": "pending",
       "contrastWith": [
@@ -1536,8 +1536,8 @@
         "g25-1-2.7.2-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u05-l4",
-        "everyday": "ev25-u05-l4"
+        "hsk": "h25-u08-l3",
+        "everyday": "ev25-u08-l3"
       },
       "review": "pending",
       "contrastWith": [
@@ -1609,8 +1609,8 @@
         "g25-1-2.8.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u12-l3",
-        "everyday": "ev25-u12-l3"
+        "hsk": "h25-u11-l3",
+        "everyday": "ev25-u13-l2"
       },
       "review": "pending",
       "contrastWith": [
@@ -1755,8 +1755,8 @@
         "g25-1-2.9.2-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u04-l4",
-        "everyday": "ev25-u04-l4"
+        "hsk": "h25-u09-l2",
+        "everyday": "ev25-u09-l2"
       },
       "review": "pending",
       "contrastWith": [
@@ -1829,7 +1829,7 @@
       ],
       "taughtIn": {
         "hsk": "h25-u17-l4",
-        "everyday": "ev25-u18-l1"
+        "everyday": "ev25-u17-l4"
       },
       "review": "pending",
       "contrastWith": [],
@@ -1899,7 +1899,7 @@
       ],
       "taughtIn": {
         "hsk": "h25-u15-l2",
-        "everyday": "ev25-u15-l4"
+        "everyday": "ev25-u15-l2"
       },
       "review": "pending",
       "contrastWith": [],
@@ -2114,8 +2114,8 @@
         "g25-1-3.1.1-3-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u08-l1",
-        "everyday": "ev25-u08-l1"
+        "hsk": "h25-u07-l4",
+        "everyday": "ev25-u07-l4"
       },
       "review": "pending",
       "contrastWith": [],
@@ -2184,8 +2184,8 @@
         "g25-1-3.1.1-4-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u03-l1",
-        "everyday": "ev25-u03-l1"
+        "hsk": "h25-u02-l4",
+        "everyday": "ev25-u02-l4"
       },
       "review": "pending",
       "contrastWith": [],
@@ -2254,8 +2254,8 @@
         "g25-1-3.1.2-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u05-l2",
-        "everyday": "ev25-u05-l2"
+        "hsk": "h25-u05-l1",
+        "everyday": "ev25-u05-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -2327,8 +2327,8 @@
         "g25-1-3.1.2-2-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u12-l4",
-        "everyday": "ev25-u12-l4"
+        "hsk": "h25-u12-l1",
+        "everyday": "ev25-u11-l3"
       },
       "review": "pending",
       "contrastWith": [],
@@ -2397,8 +2397,8 @@
         "g25-1-3.1.2-3-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u19-l2",
-        "everyday": "ev25-u19-l2"
+        "hsk": "h25-u18-l3",
+        "everyday": "ev25-u18-l3"
       },
       "review": "pending",
       "contrastWith": [],
@@ -2537,8 +2537,8 @@
         "g25-1-4.2-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u11-l4",
-        "everyday": "ev25-u11-l4"
+        "hsk": "h25-u09-l1",
+        "everyday": "ev25-u09-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -2612,8 +2612,8 @@
         "g25-1-4.2-2-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u06-l2",
-        "everyday": "ev25-u06-l2"
+        "hsk": "h25-u11-l4",
+        "everyday": "ev25-u12-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -2687,8 +2687,8 @@
         "g25-1-4.3-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u03-l2",
-        "everyday": "ev25-u03-l2"
+        "hsk": "h25-u03-l3",
+        "everyday": "ev25-u03-l3"
       },
       "review": "pending",
       "contrastWith": [],
@@ -2757,8 +2757,8 @@
         "g25-1-4.4-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u06-l4",
-        "everyday": "ev25-u06-l4"
+        "hsk": "h25-u06-l2",
+        "everyday": "ev25-u06-l2"
       },
       "review": "pending",
       "contrastWith": [
@@ -2830,8 +2830,8 @@
         "g25-1-4.5-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u13-l1",
-        "everyday": "ev25-u14-l1"
+        "hsk": "h25-u12-l2",
+        "everyday": "ev25-u11-l4"
       },
       "review": "pending",
       "contrastWith": [],
@@ -2900,8 +2900,8 @@
         "g25-1-4.6.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u10-l4",
-        "everyday": "ev25-u10-l4"
+        "hsk": "h25-u14-l4",
+        "everyday": "ev25-u14-l4"
       },
       "review": "pending",
       "contrastWith": [],
@@ -2970,8 +2970,8 @@
         "g25-1-5.1.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u03-l3",
-        "everyday": "ev25-u03-l3"
+        "hsk": "h25-u03-l2",
+        "everyday": "ev25-u03-l2"
       },
       "review": "pending",
       "contrastWith": [
@@ -3120,8 +3120,8 @@
         "g25-1-5.1.1-3-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u12-l1",
-        "everyday": "ev25-u12-l1"
+        "hsk": "h25-u10-l1",
+        "everyday": "ev25-u10-l2"
       },
       "review": "pending",
       "contrastWith": [
@@ -3409,8 +3409,8 @@
         "g25-1-5.2.2-2-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u03-l4",
-        "everyday": "ev25-u03-l4"
+        "hsk": "h25-u04-l1",
+        "everyday": "ev25-u04-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -3557,8 +3557,8 @@
         "g25-1-5.2.3-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u20-l3",
-        "everyday": "ev25-u20-l3"
+        "hsk": "h25-u15-l1",
+        "everyday": "ev25-u15-l1"
       },
       "review": "pending",
       "contrastWith": [],
@@ -3627,8 +3627,8 @@
         "g25-1-5.2.4-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u17-l2",
-        "everyday": "ev25-u17-l3"
+        "hsk": "h25-u17-l1",
+        "everyday": "ev25-u17-l1"
       },
       "review": "pending",
       "contrastWith": [],
@@ -3771,8 +3771,8 @@
         "g25-1-5.3.2-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u07-l1",
-        "everyday": "ev25-u07-l1"
+        "hsk": "h25-u06-l3",
+        "everyday": "ev25-u06-l3"
       },
       "review": "pending",
       "contrastWith": [
@@ -3845,8 +3845,8 @@
         "g25-1-5.3.3-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u15-l1",
-        "everyday": "ev25-u15-l3"
+        "hsk": "h25-u14-l3",
+        "everyday": "ev25-u14-l3"
       },
       "review": "pending",
       "contrastWith": [
@@ -3919,8 +3919,8 @@
         "g25-1-5.3.3-2-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u16-l1",
-        "everyday": "ev25-u16-l2"
+        "hsk": "h25-u13-l2",
+        "everyday": "ev25-u14-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -3994,7 +3994,7 @@
       ],
       "taughtIn": {
         "hsk": "h25-u11-l1",
-        "everyday": "ev25-u11-l1"
+        "everyday": "ev25-u11-l2"
       },
       "review": "pending",
       "contrastWith": [
@@ -4065,8 +4065,8 @@
         "g25-1-5.3.4-2-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u14-l4",
-        "everyday": "ev25-u15-l2"
+        "hsk": "h25-u14-l2",
+        "everyday": "ev25-u14-l2"
       },
       "review": "pending",
       "contrastWith": [
@@ -4137,8 +4137,8 @@
         "g25-1-5.3.5-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u08-l4",
-        "everyday": "ev25-u08-l4"
+        "hsk": "h25-u08-l2",
+        "everyday": "ev25-u08-l2"
       },
       "review": "pending",
       "contrastWith": [],
@@ -4207,8 +4207,8 @@
         "g25-1-5.4.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u04-l1",
-        "everyday": "ev25-u04-l1"
+        "hsk": "h25-u03-l4",
+        "everyday": "ev25-u03-l4"
       },
       "review": "pending",
       "contrastWith": [],
@@ -4277,8 +4277,8 @@
         "g25-1-5.4.2-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u07-l4",
-        "everyday": "ev25-u07-l4"
+        "hsk": "h25-u07-l2",
+        "everyday": "ev25-u07-l2"
       },
       "review": "pending",
       "contrastWith": [
@@ -4292,7 +4292,7 @@
           "blankAt": 4,
           "options": [
             "也",
-            "还",
+            "它",
             "都"
           ]
         },
@@ -4302,7 +4302,7 @@
           "blankAt": 4,
           "options": [
             "也",
-            "还",
+            "男",
             "都"
           ]
         },
@@ -4312,7 +4312,7 @@
           "blankAt": 4,
           "options": [
             "也",
-            "还",
+            "水",
             "都"
           ]
         },
@@ -4350,8 +4350,8 @@
         "g25-1-5.4.2-2-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u14-l2",
-        "everyday": "ev25-u11-l2"
+        "hsk": "h25-u13-l1",
+        "everyday": "ev25-u11-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -4423,8 +4423,8 @@
         "g25-1-6.1.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u18-l4",
-        "everyday": "ev25-u18-l4"
+        "hsk": "h25-u16-l4",
+        "everyday": "ev25-u16-l4"
       },
       "review": "pending",
       "contrastWith": [
@@ -4496,8 +4496,8 @@
         "g25-1-6.1.2-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u17-l3",
-        "everyday": "ev25-u17-l4"
+        "hsk": "h25-u17-l2",
+        "everyday": "ev25-u17-l2"
       },
       "review": "pending",
       "contrastWith": [
@@ -4569,8 +4569,8 @@
         "g25-1-6.1.3-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u19-l4",
-        "everyday": "ev25-u19-l4"
+        "hsk": "h25-u17-l3",
+        "everyday": "ev25-u17-l3"
       },
       "review": "pending",
       "contrastWith": [
@@ -4644,8 +4644,8 @@
         "g25-1-6.1.3-2-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u20-l1",
-        "everyday": "ev25-u20-l1"
+        "hsk": "h25-u18-l1",
+        "everyday": "ev25-u18-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -4719,8 +4719,8 @@
         "g25-1-6.1.3-3-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u16-l4",
-        "everyday": "ev25-u17-l1"
+        "hsk": "h25-u16-l3",
+        "everyday": "ev25-u16-l3"
       },
       "review": "pending",
       "contrastWith": [
@@ -4794,8 +4794,8 @@
         "g25-1-7.1-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u17-l1",
-        "everyday": "ev25-u17-l2"
+        "hsk": "h25-u13-l4",
+        "everyday": "ev25-u13-l4"
       },
       "review": "pending",
       "contrastWith": [],
@@ -4864,8 +4864,8 @@
         "g25-1-7.1-2-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u16-l2",
-        "everyday": "ev25-u16-l3"
+        "hsk": "h25-u16-l1",
+        "everyday": "ev25-u16-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -4937,8 +4937,8 @@
         "g25-1-7.2-1-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u12-l2",
-        "everyday": "ev25-u12-l2"
+        "hsk": "h25-u10-l2",
+        "everyday": "ev25-u10-l1"
       },
       "review": "pending",
       "contrastWith": [
@@ -5009,8 +5009,8 @@
         "g25-1-7.2-2-example-3"
       ],
       "taughtIn": {
-        "hsk": "h25-u14-l1",
-        "everyday": "ev25-u15-l1"
+        "hsk": "h25-u10-l4",
+        "everyday": "ev25-u10-l4"
       },
       "review": "pending",
       "contrastWith": [

@@ -28,7 +28,7 @@ test("a learner who knows some words goes from onboarding to the placement test"
   await page.getByRole("button", { name: "Hacer la prueba de nivel" }).click();
 
   await expect(page).toHaveURL(/\/placement$/);
-  await expect(page.getByText("Unidad 1 de 20")).toBeVisible();
+  await expect(page.getByText("Unidad 1 de 18")).toBeVisible();
   await page.getByRole("button", { name: "No lo sé" }).click();
   await page.getByRole("button", { name: "No lo sé" }).click();
   await expect(page.getByRole("heading", { name: "Tu punto de partida" })).toBeVisible();

@@ -1747,13 +1747,7 @@
           "id": "h25-u17-dialogue-2",
           "level": "hsk1-2025",
           "speaker": "B"
-        }
-      ]
-    },
-    {
-      "id": "h25-u18-dialogue",
-      "unitId": "h25-u18",
-      "lines": [
+        },
         {
           "hanzi": "你今天去医院吗？",
           "pinyin": "nǐ jīntiān qù yīyuàn ma?",
@@ -1875,8 +1869,8 @@
       ]
     },
     {
-      "id": "h25-u19-dialogue",
-      "unitId": "h25-u19",
+      "id": "h25-u18-dialogue",
+      "unitId": "h25-u18",
       "lines": [
         {
           "hanzi": "你在做什么呢？",
@@ -1979,13 +1973,7 @@
           "id": "h25-u19-dialogue-2",
           "level": "hsk1-2025",
           "speaker": "B"
-        }
-      ]
-    },
-    {
-      "id": "h25-u20-dialogue",
-      "unitId": "h25-u20",
-      "lines": [
+        },
         {
           "hanzi": "星期日我们去吃饺子，怎么样？",
           "pinyin": "xīngqīrì wǒmen qù chī jiǎozi, zěnmeyàng?",

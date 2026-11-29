@@ -153,7 +153,8 @@
       },
       "trad": "愛",
       "measureWords": [],
-      "pinyinSpoken": "ài"
+      "pinyinSpoken": "ài",
+      "theme": "feelings"
     },
     {
       "id": "w-八-ba1",
@@ -258,7 +259,8 @@
       },
       "trad": "八",
       "measureWords": [],
-      "pinyinSpoken": "bā"
+      "pinyinSpoken": "bā",
+      "theme": "numbers"
     },
     {
       "id": "w-爸爸-ba4ba5",
@@ -360,7 +362,8 @@
         "个",
         "位"
       ],
-      "pinyinSpoken": "bàba"
+      "pinyinSpoken": "bàba",
+      "theme": "family"
     },
     {
       "id": "w-杯子-bei1zi5",
@@ -463,7 +466,8 @@
         "个",
         "只"
       ],
-      "pinyinSpoken": "bēizi"
+      "pinyinSpoken": "bēizi",
+      "theme": "home"
     },
     {
       "id": "w-北京-bei3jing1",
@@ -561,7 +565,8 @@
       },
       "trad": "北京",
       "measureWords": [],
-      "pinyinSpoken": "Běijīng"
+      "pinyinSpoken": "Běijīng",
+      "theme": "transport"
     },
     {
       "id": "w-本-ben3",
@@ -666,7 +671,8 @@
       },
       "trad": "本",
       "measureWords": [],
-      "pinyinSpoken": "běn"
+      "pinyinSpoken": "běn",
+      "theme": "home"
     },
     {
       "id": "w-不客气-bu4ke4qi5",
@@ -776,7 +782,8 @@
       },
       "trad": "不客氣",
       "measureWords": [],
-      "pinyinSpoken": "búkèqi"
+      "pinyinSpoken": "búkèqi",
+      "theme": "greetings"
     },
     {
       "id": "w-不-bu4",
@@ -869,7 +876,8 @@
       },
       "trad": "不",
       "measureWords": [],
-      "pinyinSpoken": "bù"
+      "pinyinSpoken": "bù",
+      "theme": "general"
     },
     {
       "id": "w-菜-cai4",
@@ -1053,7 +1061,8 @@
         "盘",
         "道"
       ],
-      "pinyinSpoken": "cài"
+      "pinyinSpoken": "cài",
+      "theme": "food"
     },
     {
       "id": "w-茶-cha2",
@@ -1155,7 +1164,8 @@
         "杯",
         "壶"
       ],
-      "pinyinSpoken": "chá"
+      "pinyinSpoken": "chá",
+      "theme": "food"
     },
     {
       "id": "w-吃-chi1",
@@ -1248,7 +1258,8 @@
       },
       "trad": "吃",
       "measureWords": [],
-      "pinyinSpoken": "chī"
+      "pinyinSpoken": "chī",
+      "theme": "food"
     },
     {
       "id": "w-出租车-chu1zu1che1",
@@ -1361,7 +1372,8 @@
       },
       "trad": "出租車",
       "measureWords": [],
-      "pinyinSpoken": "chūzūchē"
+      "pinyinSpoken": "chūzūchē",
+      "theme": "transport"
     },
     {
       "id": "w-打电话-da3dian4hua4",
@@ -1468,7 +1480,8 @@
       },
       "trad": "打電話",
       "measureWords": [],
-      "pinyinSpoken": "dǎ diànhuà"
+      "pinyinSpoken": "dǎ diànhuà",
+      "theme": "phone"
     },
     {
       "id": "w-大-da4",
@@ -1567,7 +1580,8 @@
       },
       "trad": "大",
       "measureWords": [],
-      "pinyinSpoken": "dà"
+      "pinyinSpoken": "dà",
+      "theme": "age"
     },
     {
       "id": "w-的-de5",
@@ -1742,7 +1756,8 @@
       },
       "trad": "的",
       "measureWords": [],
-      "pinyinSpoken": "de"
+      "pinyinSpoken": "de",
+      "theme": "general"
     },
     {
       "id": "w-点-dian3",
@@ -1845,7 +1860,8 @@
       },
       "trad": "點",
       "measureWords": [],
-      "pinyinSpoken": "diǎn"
+      "pinyinSpoken": "diǎn",
+      "theme": "time"
     },
     {
       "id": "w-电脑-dian4nao3",
@@ -1953,7 +1969,8 @@
       "measureWords": [
         "台"
       ],
-      "pinyinSpoken": "diànnǎo"
+      "pinyinSpoken": "diànnǎo",
+      "theme": "leisure"
     },
     {
       "id": "w-电视-dian4shi4",
@@ -2056,7 +2073,8 @@
         "台",
         "个"
       ],
-      "pinyinSpoken": "diànshì"
+      "pinyinSpoken": "diànshì",
+      "theme": "leisure"
     },
     {
       "id": "w-电影-dian4ying3",
@@ -2161,7 +2179,8 @@
         "幕",
         "场"
       ],
-      "pinyinSpoken": "diànyǐng"
+      "pinyinSpoken": "diànyǐng",
+      "theme": "leisure"
     },
     {
       "id": "w-东西-dong1xi5",
@@ -2288,7 +2307,8 @@
         "个",
         "件"
       ],
-      "pinyinSpoken": "dōngxi"
+      "pinyinSpoken": "dōngxi",
+      "theme": "now"
     },
     {
       "id": "w-都-dou1",
@@ -2381,7 +2401,8 @@
       },
       "trad": "都",
       "measureWords": [],
-      "pinyinSpoken": "dōu"
+      "pinyinSpoken": "dōu",
+      "theme": "general"
     },
     {
       "id": "w-读-du2",
@@ -2492,7 +2513,8 @@
       },
       "trad": "讀",
       "measureWords": [],
-      "pinyinSpoken": "dú"
+      "pinyinSpoken": "dú",
+      "theme": "school"
     },
     {
       "id": "w-对不起-dui4bu5qi3",
@@ -2596,7 +2618,8 @@
       },
       "trad": "對不起",
       "measureWords": [],
-      "pinyinSpoken": "duìbuqǐ"
+      "pinyinSpoken": "duìbuqǐ",
+      "theme": "greetings"
     },
     {
       "id": "w-多-duo1",
@@ -2760,7 +2783,8 @@
       },
       "trad": "多",
       "measureWords": [],
-      "pinyinSpoken": "duō"
+      "pinyinSpoken": "duō",
+      "theme": "age"
     },
     {
       "id": "w-多少-duo1shao5",
@@ -2866,7 +2890,8 @@
       },
       "trad": "多少",
       "measureWords": [],
-      "pinyinSpoken": "duōshao"
+      "pinyinSpoken": "duōshao",
+      "theme": "numbers"
     },
     {
       "id": "w-儿子-er2zi5",
@@ -2972,7 +2997,8 @@
       },
       "trad": "兒子",
       "measureWords": [],
-      "pinyinSpoken": "érzi"
+      "pinyinSpoken": "érzi",
+      "theme": "family"
     },
     {
       "id": "w-二-er4",
@@ -3071,7 +3097,8 @@
       },
       "trad": "二",
       "measureWords": [],
-      "pinyinSpoken": "èr"
+      "pinyinSpoken": "èr",
+      "theme": "numbers"
     },
     {
       "id": "w-饭店-fan4dian4",
@@ -3185,7 +3212,8 @@
         "家",
         "个"
       ],
-      "pinyinSpoken": "fàndiàn"
+      "pinyinSpoken": "fàndiàn",
+      "theme": "food"
     },
     {
       "id": "w-飞机-fei1ji1",
@@ -3293,7 +3321,8 @@
       "measureWords": [
         "架"
       ],
-      "pinyinSpoken": "fēijī"
+      "pinyinSpoken": "fēijī",
+      "theme": "transport"
     },
     {
       "id": "w-分钟-fen1zhong1",
@@ -3399,7 +3428,8 @@
       },
       "trad": "分鐘",
       "measureWords": [],
-      "pinyinSpoken": "fēnzhōng"
+      "pinyinSpoken": "fēnzhōng",
+      "theme": "time"
     },
     {
       "id": "w-高兴-gao1xing4",
@@ -3499,7 +3529,8 @@
       },
       "trad": "高興",
       "measureWords": [],
-      "pinyinSpoken": "gāoxìng"
+      "pinyinSpoken": "gāoxìng",
+      "theme": "feelings"
     },
     {
       "id": "w-个-ge4",
@@ -3598,7 +3629,8 @@
       },
       "trad": "個",
       "measureWords": [],
-      "pinyinSpoken": "gè"
+      "pinyinSpoken": "gè",
+      "theme": "general"
     },
     {
       "id": "w-工作-gong1zuo4",
@@ -3773,7 +3805,8 @@
         "份",
         "项"
       ],
-      "pinyinSpoken": "gōngzuò"
+      "pinyinSpoken": "gōngzuò",
+      "theme": "people"
     },
     {
       "id": "w-汉语-han4yu3",
@@ -3875,7 +3908,8 @@
       "measureWords": [
         "门"
       ],
-      "pinyinSpoken": "Hànyǔ"
+      "pinyinSpoken": "Hànyǔ",
+      "theme": "identity"
     },
     {
       "id": "w-好-hao3",
@@ -4042,7 +4076,8 @@
       },
       "trad": "好",
       "measureWords": [],
-      "pinyinSpoken": "hǎo"
+      "pinyinSpoken": "hǎo",
+      "theme": "greetings"
     },
     {
       "id": "w-号-hao4",
@@ -4156,7 +4191,8 @@
       },
       "trad": "號",
       "measureWords": [],
-      "pinyinSpoken": "hào"
+      "pinyinSpoken": "hào",
+      "theme": "dates"
     },
     {
       "id": "w-喝-he1",
@@ -4249,7 +4285,8 @@
       },
       "trad": "喝",
       "measureWords": [],
-      "pinyinSpoken": "hē"
+      "pinyinSpoken": "hē",
+      "theme": "food"
     },
     {
       "id": "w-和-he2",
@@ -4425,7 +4462,8 @@
       },
       "trad": "咊",
       "measureWords": [],
-      "pinyinSpoken": "hé"
+      "pinyinSpoken": "hé",
+      "theme": "general"
     },
     {
       "id": "w-很-hen3",
@@ -4518,7 +4556,8 @@
       },
       "trad": "很",
       "measureWords": [],
-      "pinyinSpoken": "hěn"
+      "pinyinSpoken": "hěn",
+      "theme": "general"
     },
     {
       "id": "w-后面-hou4mian4",
@@ -4618,7 +4657,8 @@
       },
       "trad": "後面",
       "measureWords": [],
-      "pinyinSpoken": "hòumiàn"
+      "pinyinSpoken": "hòumiàn",
+      "theme": "places"
     },
     {
       "id": "w-回-hui2",
@@ -4717,7 +4757,8 @@
       },
       "trad": "回",
       "measureWords": [],
-      "pinyinSpoken": "huí"
+      "pinyinSpoken": "huí",
+      "theme": "transport"
     },
     {
       "id": "w-会-hui4",
@@ -4804,7 +4845,8 @@
       },
       "trad": "會",
       "measureWords": [],
-      "pinyinSpoken": "huì"
+      "pinyinSpoken": "huì",
+      "theme": "general"
     },
     {
       "id": "w-几-ji3",
@@ -4903,7 +4945,8 @@
       },
       "trad": "幾",
       "measureWords": [],
-      "pinyinSpoken": "jǐ"
+      "pinyinSpoken": "jǐ",
+      "theme": "numbers"
     },
     {
       "id": "w-家-jia1",
@@ -4996,7 +5039,8 @@
       },
       "trad": "傢",
       "measureWords": [],
-      "pinyinSpoken": "jiā"
+      "pinyinSpoken": "jiā",
+      "theme": "family"
     },
     {
       "id": "w-叫-jiao4",
@@ -5095,7 +5139,8 @@
       },
       "trad": "叫",
       "measureWords": [],
-      "pinyinSpoken": "jiào"
+      "pinyinSpoken": "jiào",
+      "theme": "identity"
     },
     {
       "id": "w-今天-jin1tian1",
@@ -5195,7 +5240,8 @@
       },
       "trad": "今天",
       "measureWords": [],
-      "pinyinSpoken": "jīntiān"
+      "pinyinSpoken": "jīntiān",
+      "theme": "age"
     },
     {
       "id": "w-九-jiu3",
@@ -5300,7 +5346,8 @@
       },
       "trad": "九",
       "measureWords": [],
-      "pinyinSpoken": "jiǔ"
+      "pinyinSpoken": "jiǔ",
+      "theme": "numbers"
     },
     {
       "id": "w-开-kai1",
@@ -5411,7 +5458,8 @@
       },
       "trad": "開",
       "measureWords": [],
-      "pinyinSpoken": "kāi"
+      "pinyinSpoken": "kāi",
+      "theme": "leisure"
     },
     {
       "id": "w-看-kan4",
@@ -5602,7 +5650,8 @@
       },
       "trad": "看",
       "measureWords": [],
-      "pinyinSpoken": "kàn"
+      "pinyinSpoken": "kàn",
+      "theme": "leisure"
     },
     {
       "id": "w-看见-kan4jian4",
@@ -5702,7 +5751,8 @@
       },
       "trad": "看見",
       "measureWords": [],
-      "pinyinSpoken": "kànjiàn"
+      "pinyinSpoken": "kànjiàn",
+      "theme": "phone"
     },
     {
       "id": "w-块-kuai4",
@@ -5813,7 +5863,8 @@
       },
       "trad": "塊",
       "measureWords": [],
-      "pinyinSpoken": "kuài"
+      "pinyinSpoken": "kuài",
+      "theme": "shopping"
     },
     {
       "id": "w-来-lai2",
@@ -5919,7 +5970,8 @@
       },
       "trad": "來",
       "measureWords": [],
-      "pinyinSpoken": "lái"
+      "pinyinSpoken": "lái",
+      "theme": "transport"
     },
     {
       "id": "w-老师-lao3shi1",
@@ -6040,7 +6092,8 @@
         "个",
         "位"
       ],
-      "pinyinSpoken": "lǎoshī"
+      "pinyinSpoken": "lǎoshī",
+      "theme": "greetings"
     },
     {
       "id": "w-了-le5",
@@ -6127,7 +6180,8 @@
       },
       "trad": "了",
       "measureWords": [],
-      "pinyinSpoken": "le"
+      "pinyinSpoken": "le",
+      "theme": "general"
     },
     {
       "id": "w-冷-leng3",
@@ -6220,7 +6274,8 @@
       },
       "trad": "冷",
       "measureWords": [],
-      "pinyinSpoken": "lěng"
+      "pinyinSpoken": "lěng",
+      "theme": "weather"
     },
     {
       "id": "w-里-li3",
@@ -6319,7 +6374,8 @@
       },
       "trad": "裏",
       "measureWords": [],
-      "pinyinSpoken": "lǐ"
+      "pinyinSpoken": "lǐ",
+      "theme": "places"
     },
     {
       "id": "w-零-ling2",
@@ -6429,7 +6485,8 @@
       },
       "trad": "零",
       "measureWords": [],
-      "pinyinSpoken": "líng"
+      "pinyinSpoken": "líng",
+      "theme": "general"
     },
     {
       "id": "w-六-liu4",
@@ -6534,7 +6591,8 @@
       },
       "trad": "六",
       "measureWords": [],
-      "pinyinSpoken": "liù"
+      "pinyinSpoken": "liù",
+      "theme": "numbers"
     },
     {
       "id": "w-妈妈-ma1ma5",
@@ -6642,7 +6700,8 @@
         "个",
         "位"
       ],
-      "pinyinSpoken": "māma"
+      "pinyinSpoken": "māma",
+      "theme": "family"
     },
     {
       "id": "w-吗-ma5",
@@ -6741,7 +6800,8 @@
       },
       "trad": "嗎",
       "measureWords": [],
-      "pinyinSpoken": "ma"
+      "pinyinSpoken": "ma",
+      "theme": "general"
     },
     {
       "id": "w-买-mai3",
@@ -6846,7 +6906,8 @@
       },
       "trad": "買",
       "measureWords": [],
-      "pinyinSpoken": "mǎi"
+      "pinyinSpoken": "mǎi",
+      "theme": "shopping"
     },
     {
       "id": "w-没关系-mei2guan1xi5",
@@ -6950,7 +7011,8 @@
       },
       "trad": "沒關係",
       "measureWords": [],
-      "pinyinSpoken": "méi guānxi"
+      "pinyinSpoken": "méi guānxi",
+      "theme": "greetings"
     },
     {
       "id": "w-没有-mei2you3",
@@ -7113,7 +7175,8 @@
       },
       "trad": "沒有",
       "measureWords": [],
-      "pinyinSpoken": "méiyǒu"
+      "pinyinSpoken": "méiyǒu",
+      "theme": "family"
     },
     {
       "id": "w-米饭-mi3fan4",
@@ -7213,7 +7276,8 @@
       },
       "trad": "米飯",
       "measureWords": [],
-      "pinyinSpoken": "mǐfàn"
+      "pinyinSpoken": "mǐfàn",
+      "theme": "food"
     },
     {
       "id": "w-明天-ming2tian1",
@@ -7335,7 +7399,8 @@
       },
       "trad": "明天",
       "measureWords": [],
-      "pinyinSpoken": "míngtiān"
+      "pinyinSpoken": "míngtiān",
+      "theme": "dates"
     },
     {
       "id": "w-名字-ming2zi5",
@@ -7443,7 +7508,8 @@
       "measureWords": [
         "个"
       ],
-      "pinyinSpoken": "míngzi"
+      "pinyinSpoken": "míngzi",
+      "theme": "identity"
     },
     {
       "id": "w-哪-na3",
@@ -7548,7 +7614,8 @@
       },
       "trad": "哪",
       "measureWords": [],
-      "pinyinSpoken": "nǎ"
+      "pinyinSpoken": "nǎ",
+      "theme": "pets"
     },
     {
       "id": "w-哪儿-na3r",
@@ -7640,7 +7707,8 @@
       },
       "trad": "哪兒",
       "measureWords": [],
-      "pinyinSpoken": "nǎr"
+      "pinyinSpoken": "nǎr",
+      "theme": "places"
     },
     {
       "id": "w-那-na4",
@@ -7813,7 +7881,8 @@
       "pinyinSpoken": "nà",
       "variants": {
         "那儿": "na4r"
-      }
+      },
+      "theme": "people"
     },
     {
       "id": "w-呢-ne5",
@@ -7982,7 +8051,8 @@
       },
       "trad": "呢",
       "measureWords": [],
-      "pinyinSpoken": "ne"
+      "pinyinSpoken": "ne",
+      "theme": "general"
     },
     {
       "id": "w-能-neng2",
@@ -8088,7 +8158,8 @@
       },
       "trad": "能",
       "measureWords": [],
-      "pinyinSpoken": "néng"
+      "pinyinSpoken": "néng",
+      "theme": "general"
     },
     {
       "id": "w-你-ni3",
@@ -8193,7 +8264,8 @@
       },
       "trad": "你",
       "measureWords": [],
-      "pinyinSpoken": "nǐ"
+      "pinyinSpoken": "nǐ",
+      "theme": "greetings"
     },
     {
       "id": "w-年-nian2",
@@ -8306,7 +8378,8 @@
       "measureWords": [
         "个"
       ],
-      "pinyinSpoken": "nián"
+      "pinyinSpoken": "nián",
+      "theme": "dates"
     },
     {
       "id": "w-女儿-nv3er2",
@@ -8412,7 +8485,8 @@
       },
       "trad": "女兒",
       "measureWords": [],
-      "pinyinSpoken": "nǚ'ér"
+      "pinyinSpoken": "nǚ'ér",
+      "theme": "family"
     },
     {
       "id": "w-朋友-peng2you5",
@@ -8527,7 +8601,8 @@
         "个",
         "位"
       ],
-      "pinyinSpoken": "péngyou"
+      "pinyinSpoken": "péngyou",
+      "theme": "people"
     },
     {
       "id": "w-漂亮-piao4liang5",
@@ -8633,7 +8708,8 @@
       },
       "trad": "漂亮",
       "measureWords": [],
-      "pinyinSpoken": "piàoliang"
+      "pinyinSpoken": "piàoliang",
+      "theme": "shopping"
     },
     {
       "id": "w-苹果-ping2guo3",
@@ -8754,7 +8830,8 @@
         "个",
         "颗"
       ],
-      "pinyinSpoken": "píngguǒ"
+      "pinyinSpoken": "píngguǒ",
+      "theme": "food"
     },
     {
       "id": "w-七-qi1",
@@ -8859,7 +8936,8 @@
       },
       "trad": "七",
       "measureWords": [],
-      "pinyinSpoken": "qī"
+      "pinyinSpoken": "qī",
+      "theme": "numbers"
     },
     {
       "id": "w-钱-qian2",
@@ -8966,7 +9044,8 @@
       "measureWords": [
         "笔"
       ],
-      "pinyinSpoken": "qián"
+      "pinyinSpoken": "qián",
+      "theme": "shopping"
     },
     {
       "id": "w-前面-qian2mian4",
@@ -9090,7 +9169,8 @@
       },
       "trad": "前面",
       "measureWords": [],
-      "pinyinSpoken": "qiánmiàn"
+      "pinyinSpoken": "qiánmiàn",
+      "theme": "places"
     },
     {
       "id": "w-请-qing3",
@@ -9189,7 +9269,8 @@
       },
       "trad": "請",
       "measureWords": [],
-      "pinyinSpoken": "qǐng"
+      "pinyinSpoken": "qǐng",
+      "theme": "general"
     },
     {
       "id": "w-去-qu4",
@@ -9288,7 +9369,8 @@
       },
       "trad": "去",
       "measureWords": [],
-      "pinyinSpoken": "qù"
+      "pinyinSpoken": "qù",
+      "theme": "food"
     },
     {
       "id": "w-热-re4",
@@ -9375,7 +9457,8 @@
       },
       "trad": "熱",
       "measureWords": [],
-      "pinyinSpoken": "rè"
+      "pinyinSpoken": "rè",
+      "theme": "weather"
     },
     {
       "id": "w-人-ren2",
@@ -9483,7 +9566,8 @@
         "个",
         "位"
       ],
-      "pinyinSpoken": "rén"
+      "pinyinSpoken": "rén",
+      "theme": "identity"
     },
     {
       "id": "w-认识-ren4shi5",
@@ -9583,7 +9667,8 @@
       },
       "trad": "認識",
       "measureWords": [],
-      "pinyinSpoken": "rènshi"
+      "pinyinSpoken": "rènshi",
+      "theme": "feelings"
     },
     {
       "id": "w-三-san1",
@@ -9682,7 +9767,8 @@
       },
       "trad": "三",
       "measureWords": [],
-      "pinyinSpoken": "sān"
+      "pinyinSpoken": "sān",
+      "theme": "numbers"
     },
     {
       "id": "w-商店-shang1dian4",
@@ -9797,7 +9883,8 @@
         "家",
         "个"
       ],
-      "pinyinSpoken": "shāngdiàn"
+      "pinyinSpoken": "shāngdiàn",
+      "theme": "shopping"
     },
     {
       "id": "w-上-shang4",
@@ -9890,7 +9977,8 @@
       },
       "trad": "上",
       "measureWords": [],
-      "pinyinSpoken": "shàng"
+      "pinyinSpoken": "shàng",
+      "theme": "school"
     },
     {
       "id": "w-上午-shang4wu3",
@@ -9997,7 +10085,8 @@
       "measureWords": [
         "个"
       ],
-      "pinyinSpoken": "shàngwǔ"
+      "pinyinSpoken": "shàngwǔ",
+      "theme": "time"
     },
     {
       "id": "w-少-shao3",
@@ -10102,7 +10191,8 @@
       },
       "trad": "少",
       "measureWords": [],
-      "pinyinSpoken": "shǎo"
+      "pinyinSpoken": "shǎo",
+      "theme": "general"
     },
     {
       "id": "w-谁-shei2",
@@ -10201,7 +10291,8 @@
       },
       "trad": "誰",
       "measureWords": [],
-      "pinyinSpoken": "shéi"
+      "pinyinSpoken": "shéi",
+      "theme": "pets"
     },
     {
       "id": "w-什么-shen2me5",
@@ -10301,7 +10392,8 @@
       },
       "trad": "什麼",
       "measureWords": [],
-      "pinyinSpoken": "shénme"
+      "pinyinSpoken": "shénme",
+      "theme": "identity"
     },
     {
       "id": "w-十-shi2",
@@ -10394,7 +10486,8 @@
       },
       "trad": "十",
       "measureWords": [],
-      "pinyinSpoken": "shí"
+      "pinyinSpoken": "shí",
+      "theme": "numbers"
     },
     {
       "id": "w-时候-shi2hou5",
@@ -10522,7 +10615,8 @@
       },
       "trad": "時候",
       "measureWords": [],
-      "pinyinSpoken": "shíhou"
+      "pinyinSpoken": "shíhou",
+      "theme": "dates"
     },
     {
       "id": "w-是-shi4",
@@ -10722,7 +10816,8 @@
       },
       "trad": "是",
       "measureWords": [],
-      "pinyinSpoken": "shì"
+      "pinyinSpoken": "shì",
+      "theme": "general"
     },
     {
       "id": "w-书-shu1",
@@ -10819,7 +10914,8 @@
         "册",
         "部"
       ],
-      "pinyinSpoken": "shū"
+      "pinyinSpoken": "shū",
+      "theme": "home"
     },
     {
       "id": "w-水-shui3",
@@ -10924,7 +11020,8 @@
       },
       "trad": "水",
       "measureWords": [],
-      "pinyinSpoken": "shuǐ"
+      "pinyinSpoken": "shuǐ",
+      "theme": "food"
     },
     {
       "id": "w-水果-shui3guo3",
@@ -11038,7 +11135,8 @@
       "measureWords": [
         "个"
       ],
-      "pinyinSpoken": "shuǐguǒ"
+      "pinyinSpoken": "shuǐguǒ",
+      "theme": "food"
     },
     {
       "id": "w-睡觉-shui4jiao4",
@@ -11138,7 +11236,8 @@
       },
       "trad": "睡覺",
       "measureWords": [],
-      "pinyinSpoken": "shuìjiào"
+      "pinyinSpoken": "shuìjiào",
+      "theme": "time"
     },
     {
       "id": "w-说-shuo1",
@@ -11230,7 +11329,8 @@
       },
       "trad": "說",
       "measureWords": [],
-      "pinyinSpoken": "shuō"
+      "pinyinSpoken": "shuō",
+      "theme": "identity"
     },
     {
       "id": "w-说话-shuo1hua4",
@@ -11324,7 +11424,8 @@
       },
       "trad": "說話",
       "measureWords": [],
-      "pinyinSpoken": "shuōhuà"
+      "pinyinSpoken": "shuōhuà",
+      "theme": "phone"
     },
     {
       "id": "w-四-si4",
@@ -11435,7 +11536,8 @@
       },
       "trad": "四",
       "measureWords": [],
-      "pinyinSpoken": "sì"
+      "pinyinSpoken": "sì",
+      "theme": "numbers"
     },
     {
       "id": "w-岁-sui4",
@@ -11533,7 +11635,8 @@
       },
       "trad": "嵗",
       "measureWords": [],
-      "pinyinSpoken": "suì"
+      "pinyinSpoken": "suì",
+      "theme": "age"
     },
     {
       "id": "w-他-ta1",
@@ -11632,7 +11735,8 @@
       },
       "trad": "他",
       "measureWords": [],
-      "pinyinSpoken": "tā"
+      "pinyinSpoken": "tā",
+      "theme": "people"
     },
     {
       "id": "w-她-ta1",
@@ -11731,7 +11835,8 @@
       },
       "trad": "她",
       "measureWords": [],
-      "pinyinSpoken": "tā"
+      "pinyinSpoken": "tā",
+      "theme": "people"
     },
     {
       "id": "w-太-tai4",
@@ -11836,7 +11941,8 @@
       },
       "trad": "太",
       "measureWords": [],
-      "pinyinSpoken": "tài"
+      "pinyinSpoken": "tài",
+      "theme": "general"
     },
     {
       "id": "w-天气-tian1qi4",
@@ -11942,7 +12048,8 @@
       },
       "trad": "天氣",
       "measureWords": [],
-      "pinyinSpoken": "tiānqì"
+      "pinyinSpoken": "tiānqì",
+      "theme": "weather"
     },
     {
       "id": "w-听-ting1",
@@ -12045,7 +12152,8 @@
       },
       "trad": "聽",
       "measureWords": [],
-      "pinyinSpoken": "tīng"
+      "pinyinSpoken": "tīng",
+      "theme": "phone"
     },
     {
       "id": "w-同学-tong2xue2",
@@ -12152,7 +12260,8 @@
         "位",
         "个"
       ],
-      "pinyinSpoken": "tóngxué"
+      "pinyinSpoken": "tóngxué",
+      "theme": "people"
     },
     {
       "id": "w-喂-wei4",
@@ -12255,7 +12364,8 @@
       },
       "trad": "喂",
       "measureWords": [],
-      "pinyinSpoken": "wèi"
+      "pinyinSpoken": "wèi",
+      "theme": "phone"
     },
     {
       "id": "w-我-wo3",
@@ -12354,7 +12464,8 @@
       },
       "trad": "我",
       "measureWords": [],
-      "pinyinSpoken": "wǒ"
+      "pinyinSpoken": "wǒ",
+      "theme": "greetings"
     },
     {
       "id": "w-我们-wo3men5",
@@ -12454,7 +12565,8 @@
       },
       "trad": "我們",
       "measureWords": [],
-      "pinyinSpoken": "wǒmen"
+      "pinyinSpoken": "wǒmen",
+      "theme": "people"
     },
     {
       "id": "w-五-wu3",
@@ -12541,7 +12653,8 @@
       },
       "trad": "五",
       "measureWords": [],
-      "pinyinSpoken": "wǔ"
+      "pinyinSpoken": "wǔ",
+      "theme": "numbers"
     },
     {
       "id": "w-喜欢-xi3huan5",
@@ -12641,7 +12754,8 @@
       },
       "trad": "喜歡",
       "measureWords": [],
-      "pinyinSpoken": "xǐhuan"
+      "pinyinSpoken": "xǐhuan",
+      "theme": "feelings"
     },
     {
       "id": "w-下-xia4",
@@ -12857,7 +12971,8 @@
       },
       "trad": "下",
       "measureWords": [],
-      "pinyinSpoken": "xià"
+      "pinyinSpoken": "xià",
+      "theme": "now"
     },
     {
       "id": "w-下午-xia4wu3",
@@ -12977,7 +13092,8 @@
       "measureWords": [
         "个"
       ],
-      "pinyinSpoken": "xiàwǔ"
+      "pinyinSpoken": "xiàwǔ",
+      "theme": "time"
     },
     {
       "id": "w-下雨-xia4yu3",
@@ -13071,7 +13187,8 @@
       },
       "trad": "下雨",
       "measureWords": [],
-      "pinyinSpoken": "xiàyǔ"
+      "pinyinSpoken": "xiàyǔ",
+      "theme": "weather"
     },
     {
       "id": "w-先生-xian1sheng5",
@@ -13179,7 +13296,8 @@
       "measureWords": [
         "位"
       ],
-      "pinyinSpoken": "xiānsheng"
+      "pinyinSpoken": "xiānsheng",
+      "theme": "people"
     },
     {
       "id": "w-现在-xian4zai4",
@@ -13278,7 +13396,8 @@
       },
       "trad": "現在",
       "measureWords": [],
-      "pinyinSpoken": "xiànzài"
+      "pinyinSpoken": "xiànzài",
+      "theme": "dates"
     },
     {
       "id": "w-想-xiang3",
@@ -13458,7 +13577,8 @@
       },
       "trad": "想",
       "measureWords": [],
-      "pinyinSpoken": "xiǎng"
+      "pinyinSpoken": "xiǎng",
+      "theme": "food"
     },
     {
       "id": "w-小-xiao3",
@@ -13563,7 +13683,8 @@
       },
       "trad": "小",
       "measureWords": [],
-      "pinyinSpoken": "xiǎo"
+      "pinyinSpoken": "xiǎo",
+      "theme": "age"
     },
     {
       "id": "w-小姐-xiao3jie3",
@@ -13671,7 +13792,8 @@
       },
       "trad": "小姐",
       "measureWords": [],
-      "pinyinSpoken": "xiǎojiě"
+      "pinyinSpoken": "xiǎojiě",
+      "theme": "people"
     },
     {
       "id": "w-些-xie1",
@@ -13769,7 +13891,8 @@
       },
       "trad": "些",
       "measureWords": [],
-      "pinyinSpoken": "xiē"
+      "pinyinSpoken": "xiē",
+      "theme": "general"
     },
     {
       "id": "w-写-xie3",
@@ -13874,7 +13997,8 @@
       },
       "trad": "寫",
       "measureWords": [],
-      "pinyinSpoken": "xiě"
+      "pinyinSpoken": "xiě",
+      "theme": "school"
     },
     {
       "id": "w-谢谢-xie4xie5",
@@ -13977,7 +14101,8 @@
       },
       "trad": "謝謝",
       "measureWords": [],
-      "pinyinSpoken": "xièxie"
+      "pinyinSpoken": "xièxie",
+      "theme": "greetings"
     },
     {
       "id": "w-星期-xing1qi1",
@@ -14091,7 +14216,8 @@
       "measureWords": [
         "个"
       ],
-      "pinyinSpoken": "xīngqī"
+      "pinyinSpoken": "xīngqī",
+      "theme": "dates"
     },
     {
       "id": "w-学生-xue2sheng5",
@@ -14209,7 +14335,8 @@
       },
       "trad": "學生",
       "measureWords": [],
-      "pinyinSpoken": "xuésheng"
+      "pinyinSpoken": "xuésheng",
+      "theme": "people"
     },
     {
       "id": "w-学习-xue2xi2",
@@ -14315,7 +14442,8 @@
       },
       "trad": "學習",
       "measureWords": [],
-      "pinyinSpoken": "xuéxí"
+      "pinyinSpoken": "xuéxí",
+      "theme": "school"
     },
     {
       "id": "w-学校-xue2xiao4",
@@ -14417,7 +14545,8 @@
       "measureWords": [
         "所"
       ],
-      "pinyinSpoken": "xuéxiào"
+      "pinyinSpoken": "xuéxiào",
+      "theme": "school"
     },
     {
       "id": "w-一-yi1",
@@ -14523,7 +14652,8 @@
       },
       "trad": "一",
       "measureWords": [],
-      "pinyinSpoken": "yī"
+      "pinyinSpoken": "yī",
+      "theme": "numbers"
     },
     {
       "id": "w-一点儿-yi1dian3r",
@@ -14628,7 +14758,8 @@
       },
       "trad": "一點兒",
       "measureWords": [],
-      "pinyinSpoken": "yìdiǎnr"
+      "pinyinSpoken": "yìdiǎnr",
+      "theme": "general"
     },
     {
       "id": "w-衣服-yi1fu5",
@@ -14755,7 +14886,8 @@
         "件",
         "套"
       ],
-      "pinyinSpoken": "yīfu"
+      "pinyinSpoken": "yīfu",
+      "theme": "shopping"
     },
     {
       "id": "w-医生-yi1sheng1",
@@ -14883,7 +15015,8 @@
         "位",
         "名"
       ],
-      "pinyinSpoken": "yīshēng"
+      "pinyinSpoken": "yīshēng",
+      "theme": "health"
     },
     {
       "id": "w-医院-yi1yuan4",
@@ -14999,7 +15132,8 @@
         "家",
         "座"
       ],
-      "pinyinSpoken": "yīyuàn"
+      "pinyinSpoken": "yīyuàn",
+      "theme": "health"
     },
     {
       "id": "w-椅子-yi3zi5",
@@ -15108,7 +15242,8 @@
         "把",
         "套"
       ],
-      "pinyinSpoken": "yǐzi"
+      "pinyinSpoken": "yǐzi",
+      "theme": "home"
     },
     {
       "id": "w-有-you3",
@@ -15271,7 +15406,8 @@
       },
       "trad": "有",
       "measureWords": [],
-      "pinyinSpoken": "yǒu"
+      "pinyinSpoken": "yǒu",
+      "theme": "general"
     },
     {
       "id": "w-月-yue4",
@@ -15378,7 +15514,8 @@
         "个",
         "轮"
       ],
-      "pinyinSpoken": "yuè"
+      "pinyinSpoken": "yuè",
+      "theme": "dates"
     },
     {
       "id": "w-再见-zai4jian4",
@@ -15498,7 +15635,8 @@
       },
       "trad": "再見",
       "measureWords": [],
-      "pinyinSpoken": "zàijiàn"
+      "pinyinSpoken": "zàijiàn",
+      "theme": "greetings"
     },
     {
       "id": "w-在-zai4",
@@ -15650,7 +15788,8 @@
       },
       "trad": "在",
       "measureWords": [],
-      "pinyinSpoken": "zài"
+      "pinyinSpoken": "zài",
+      "theme": "family"
     },
     {
       "id": "w-怎么-zen3me5",
@@ -15750,7 +15889,8 @@
       },
       "trad": "怎麼",
       "measureWords": [],
-      "pinyinSpoken": "zěnme"
+      "pinyinSpoken": "zěnme",
+      "theme": "transport"
     },
     {
       "id": "w-怎么样-zen3me5yang4",
@@ -15867,7 +16007,8 @@
       },
       "trad": "怎麼樣",
       "measureWords": [],
-      "pinyinSpoken": "zěnmeyàng"
+      "pinyinSpoken": "zěnmeyàng",
+      "theme": "opinion"
     },
     {
       "id": "w-这-zhe4",
@@ -16052,7 +16193,8 @@
       "pinyinSpoken": "zhè",
       "variants": {
         "这儿": "zhe4r"
-      }
+      },
+      "theme": "people"
     },
     {
       "id": "w-中国-zhong1guo2",
@@ -16158,7 +16300,8 @@
       },
       "trad": "中國",
       "measureWords": [],
-      "pinyinSpoken": "Zhōngguó"
+      "pinyinSpoken": "Zhōngguó",
+      "theme": "identity"
     },
     {
       "id": "w-中午-zhong1wu3",
@@ -16266,7 +16409,8 @@
       "measureWords": [
         "个"
       ],
-      "pinyinSpoken": "zhōngwǔ"
+      "pinyinSpoken": "zhōngwǔ",
+      "theme": "food"
     },
     {
       "id": "w-住-zhu4",
@@ -16383,7 +16527,8 @@
       },
       "trad": "住",
       "measureWords": [],
-      "pinyinSpoken": "zhù"
+      "pinyinSpoken": "zhù",
+      "theme": "family"
     },
     {
       "id": "w-桌子-zhuo1zi5",
@@ -16486,7 +16631,8 @@
         "张",
         "套"
       ],
-      "pinyinSpoken": "zhuōzi"
+      "pinyinSpoken": "zhuōzi",
+      "theme": "home"
     },
     {
       "id": "w-字-zi4",
@@ -16593,7 +16739,8 @@
       "measureWords": [
         "个"
       ],
-      "pinyinSpoken": "zì"
+      "pinyinSpoken": "zì",
+      "theme": "school"
     },
     {
       "id": "w-昨天-zuo2tian1",
@@ -16699,7 +16846,8 @@
       },
       "trad": "昨天",
       "measureWords": [],
-      "pinyinSpoken": "zuótiān"
+      "pinyinSpoken": "zuótiān",
+      "theme": "dates"
     },
     {
       "id": "w-坐-zuo4",
@@ -16886,7 +17034,8 @@
       },
       "trad": "坐",
       "measureWords": [],
-      "pinyinSpoken": "zuò"
+      "pinyinSpoken": "zuò",
+      "theme": "transport"
     },
     {
       "id": "w-做-zuo4",
@@ -17067,7 +17216,8 @@
       },
       "trad": "做",
       "measureWords": [],
-      "pinyinSpoken": "zuò"
+      "pinyinSpoken": "zuò",
+      "theme": "now"
     },
     {
       "id": "w-们-men5",
@@ -17109,7 +17259,8 @@
             "es": "(sufijo plural para personas)"
           }
         }
-      ]
+      ],
+      "theme": "people"
     },
     {
       "id": "w-他们-ta1men5",
@@ -17159,7 +17310,8 @@
             "es": "ellos"
           }
         }
-      ]
+      ],
+      "theme": "people"
     },
     {
       "id": "w-你们-ni3men5",
@@ -17209,7 +17361,8 @@
             "es": "ustedes"
           }
         }
-      ]
+      ],
+      "theme": "people"
     },
     {
       "id": "w-李-li3",
@@ -17357,7 +17510,8 @@
             "es": "coche; vehículo"
           }
         }
-      ]
+      ],
+      "theme": "transport"
     },
     {
       "id": "w-开车-kai1che1",
@@ -17407,7 +17561,8 @@
             "es": "conducir"
           }
         }
-      ]
+      ],
+      "theme": "transport"
     },
     {
       "id": "w-今年-jin1nian2",
@@ -17457,7 +17612,8 @@
             "es": "este año"
           }
         }
-      ]
+      ],
+      "theme": "dates"
     },
     {
       "id": "w-吧-ba5",
@@ -17501,7 +17657,8 @@
             "es": "(partícula de sugerencia)"
           }
         }
-      ]
+      ],
+      "theme": "general"
     },
     {
       "id": "w-火车站-huo3che1zhan4",
@@ -17549,7 +17706,8 @@
       },
       "trad": "火車站",
       "measureWords": [],
-      "pinyinSpoken": "huǒchēzhàn"
+      "pinyinSpoken": "huǒchēzhàn",
+      "theme": "transport"
     },
     {
       "id": "w-日-ri4",
@@ -17593,7 +17751,8 @@
             "es": "día; domingo (en 星期日)"
           }
         }
-      ]
+      ],
+      "theme": "dates"
     },
     {
       "id": "w-没-mei2",
@@ -17636,7 +17795,8 @@
             "es": "no (para acciones pasadas)"
           }
         }
-      ]
+      ],
+      "theme": "general"
     },
     {
       "id": "w-天-tian1",
@@ -17679,7 +17839,8 @@
             "es": "día"
           }
         }
-      ]
+      ],
+      "theme": "dates"
     },
     {
       "id": "w-学-xue2",
@@ -17722,7 +17883,8 @@
             "es": "aprender"
           }
         }
-      ]
+      ],
+      "theme": "identity"
     },
     {
       "id": "w-下面-xia4mian4",
@@ -17765,7 +17927,8 @@
       },
       "trad": "下面",
       "measureWords": [],
-      "pinyinSpoken": "xiàmiàn"
+      "pinyinSpoken": "xiàmiàn",
+      "theme": "home"
     },
     {
       "id": "w-超市-chao1shi4",
@@ -17818,7 +17981,8 @@
             "es": "supermercado"
           }
         }
-      ]
+      ],
+      "theme": "shopping"
     },
     {
       "id": "w-杯-bei1",
@@ -17852,7 +18016,8 @@
       },
       "trad": "杯",
       "measureWords": [],
-      "pinyinSpoken": "bēi"
+      "pinyinSpoken": "bēi",
+      "theme": "food"
     },
     {
       "id": "w-汉字-han4zi4",
@@ -17904,7 +18069,8 @@
             "es": "carácter chino"
           }
         }
-      ]
+      ],
+      "theme": "school"
     },
     {
       "id": "w-休息-xiu1xi5",
@@ -17955,7 +18121,8 @@
             "es": "descansar"
           }
         }
-      ]
+      ],
+      "theme": "health"
     },
     {
       "id": "w-就-jiu4",
@@ -17992,7 +18159,8 @@
       },
       "trad": "就",
       "measureWords": [],
-      "pinyinSpoken": "jiù"
+      "pinyinSpoken": "jiù",
+      "theme": "general"
     },
     {
       "id": "w-高-gao1",
@@ -18029,7 +18197,8 @@
       },
       "trad": "高",
       "measureWords": [],
-      "pinyinSpoken": "gāo"
+      "pinyinSpoken": "gāo",
+      "theme": "age"
     },
     {
       "id": "w-两-liang3",
@@ -18073,7 +18242,8 @@
             "es": "dos (antes de clasificadores)"
           }
         }
-      ]
+      ],
+      "theme": "general"
     },
     {
       "id": "w-真-zhen1",
@@ -18117,7 +18287,8 @@
             "es": "realmente; muy"
           }
         }
-      ]
+      ],
+      "theme": "general"
     },
     {
       "id": "w-还-hai2",
@@ -18161,7 +18332,8 @@
             "es": "todavía; aún"
           }
         }
-      ]
+      ],
+      "theme": "general"
     },
     {
       "id": "w-非常-fei1chang2",
@@ -18212,7 +18384,8 @@
             "es": "muchísimo; muy"
           }
         }
-      ]
+      ],
+      "theme": "general"
     },
     {
       "id": "w-小猫-xiao3mao1",
@@ -18251,7 +18424,8 @@
       "tags": {},
       "trad": "小猫",
       "measureWords": [],
-      "pinyinSpoken": "xiǎo māo"
+      "pinyinSpoken": "xiǎo māo",
+      "theme": "pets"
     },
     {
       "id": "w-小狗-xiao3gou3",
@@ -18290,7 +18464,8 @@
       "tags": {},
       "trad": "小狗",
       "measureWords": [],
-      "pinyinSpoken": "xiǎo gǒu"
+      "pinyinSpoken": "xiǎo gǒu",
+      "theme": "pets"
     },
     {
       "id": "w-也-ye3",
@@ -18334,7 +18509,8 @@
             "es": "también"
           }
         }
-      ]
+      ],
+      "theme": "general"
     },
     {
       "id": "w-只-zhi3",
@@ -18410,7 +18586,8 @@
       },
       "trad": "吃飯",
       "measureWords": [],
-      "pinyinSpoken": "chīfàn"
+      "pinyinSpoken": "chīfàn",
+      "theme": "food"
     },
     {
       "id": "w-前-qian2",
@@ -18453,7 +18630,8 @@
             "es": "delante; antes"
           }
         }
-      ]
+      ],
+      "theme": "places"
     },
     {
       "id": "w-点儿-dian3r",
@@ -18485,7 +18663,8 @@
       "tags": {},
       "trad": "点儿",
       "measureWords": [],
-      "pinyinSpoken": "diǎnr"
+      "pinyinSpoken": "diǎnr",
+      "theme": "general"
     },
     {
       "id": "w-这里-zhe4li3",
@@ -18535,7 +18714,8 @@
             "es": "aquí"
           }
         }
-      ]
+      ],
+      "theme": "places"
     },
     {
       "id": "w-雨-yu3",
@@ -18581,7 +18761,8 @@
             "es": "lluvia"
           }
         }
-      ]
+      ],
+      "theme": "weather"
     },
     {
       "id": "w-王兰-wang2lan2",
@@ -18671,7 +18852,8 @@
             "es": "rico; sabroso"
           }
         }
-      ]
+      ],
+      "theme": "food"
     },
     {
       "id": "w-见-jian4",
@@ -18714,7 +18896,8 @@
             "es": "ver; encontrarse (明天见 = hasta mañana)"
           }
         }
-      ]
+      ],
+      "theme": "dates"
     },
     {
       "id": "w-国-guo2",
@@ -18759,7 +18942,8 @@
             "es": "país"
           }
         }
-      ]
+      ],
+      "theme": "identity"
     },
     {
       "id": "w-百-bai3",
@@ -18802,7 +18986,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-白天-bai2tian1",
@@ -18851,7 +19036,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "time"
     },
     {
       "id": "w-半-ban4",
@@ -18894,7 +19080,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-包子-bao1zi5",
@@ -18943,7 +19130,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-边-bian1",
@@ -18985,7 +19173,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-病-bing4",
@@ -19027,7 +19216,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "health"
     },
     {
       "id": "w-不要-bu4yao4",
@@ -19076,7 +19266,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-唱-chang4",
@@ -19118,7 +19309,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "leisure"
     },
     {
       "id": "w-穿-chuan1",
@@ -19161,7 +19353,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "weather"
     },
     {
       "id": "w-大家-da4jia1",
@@ -19211,7 +19404,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "people"
     },
     {
       "id": "w-到-dao4",
@@ -19254,7 +19448,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "transport"
     },
     {
       "id": "w-大学-da4xue2",
@@ -19303,7 +19498,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "school"
     },
     {
       "id": "w-大学生-da4xue2sheng1",
@@ -19359,7 +19555,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "school"
     },
     {
       "id": "w-第-di4",
@@ -19400,7 +19597,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-店-dian4",
@@ -19442,7 +19640,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-电话-dian4hua4",
@@ -19491,7 +19690,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "phone"
     },
     {
       "id": "w-电影院-dian4ying3yuan4",
@@ -19547,7 +19747,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "leisure"
     },
     {
       "id": "w-弟弟-di4di5",
@@ -19596,7 +19797,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-对-dui4",
@@ -19638,7 +19840,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-读书-du2shu1",
@@ -19687,7 +19890,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "school"
     },
     {
       "id": "w-饭-fan4",
@@ -19729,7 +19933,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-房间-fang2jian1",
@@ -19779,7 +19984,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "home"
     },
     {
       "id": "w-分-fen1",
@@ -19822,7 +20028,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "time"
     },
     {
       "id": "w-歌-ge1",
@@ -19864,7 +20071,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "leisure"
     },
     {
       "id": "w-哥哥-ge1ge5",
@@ -19913,7 +20121,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-给-gei3",
@@ -19956,7 +20165,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-公司-gong1si1",
@@ -20006,7 +20216,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "work"
     },
     {
       "id": "w-狗-gou3",
@@ -20049,7 +20260,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "pets"
     },
     {
       "id": "w-贵-gui4",
@@ -20092,7 +20304,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-孩子-hai2zi5",
@@ -20142,7 +20355,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-好看-hao3kan4",
@@ -20191,7 +20405,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-好听-hao3ting1",
@@ -20240,7 +20455,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "leisure"
     },
     {
       "id": "w-好玩儿-hao3wan2r",
@@ -20289,7 +20505,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "leisure"
     },
     {
       "id": "w-后-hou4",
@@ -20331,7 +20548,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-火车-huo3che1",
@@ -20380,7 +20598,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "transport"
     },
     {
       "id": "w-件-jian4",
@@ -20423,7 +20642,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-饺子-jiao3zi5",
@@ -20472,7 +20692,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-家人-jia1ren2",
@@ -20521,7 +20742,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-鸡蛋-ji1dan4",
@@ -20571,7 +20793,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-姐姐-jie3jie5",
@@ -20620,7 +20843,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-觉得-jue2de5",
@@ -20670,7 +20894,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "opinion"
     },
     {
       "id": "w-看病-kan4bing4",
@@ -20719,7 +20944,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "health"
     },
     {
       "id": "w-课-ke4",
@@ -20762,7 +20988,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "school"
     },
     {
       "id": "w-可以-ke3yi3",
@@ -20812,7 +21039,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-口-kou3",
@@ -20855,7 +21083,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-卖-mai4",
@@ -20898,7 +21127,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-忙-mang2",
@@ -20941,7 +21171,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "age"
     },
     {
       "id": "w-猫-mao1",
@@ -20984,7 +21215,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "pets"
     },
     {
       "id": "w-妹妹-mei4mei5",
@@ -21033,7 +21265,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-没事-mei2shi4",
@@ -21081,7 +21314,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "greetings"
     },
     {
       "id": "w-面包-mian4bao1",
@@ -21131,7 +21365,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-面条儿-mian4tiao2r",
@@ -21180,7 +21415,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-明年-ming2nian2",
@@ -21229,7 +21465,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "dates"
     },
     {
       "id": "w-那边-na4bian5",
@@ -21278,7 +21515,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-那个-na4ge5",
@@ -21326,7 +21564,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "people"
     },
     {
       "id": "w-哪个-na3ge5",
@@ -21374,7 +21613,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-那里-na4li3",
@@ -21423,7 +21663,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-哪里-na3li3",
@@ -21472,7 +21713,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-男-nan2",
@@ -21514,7 +21756,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-男朋友-nan2peng2you5",
@@ -21570,7 +21813,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-那儿-na4r",
@@ -21612,7 +21856,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-那些-na4xie1",
@@ -21661,7 +21906,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-哪些-na3xie1",
@@ -21710,7 +21956,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-你好-ni3hao3",
@@ -21758,7 +22005,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "greetings"
     },
     {
       "id": "w-您-nin2",
@@ -21801,7 +22049,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "greetings"
     },
     {
       "id": "w-牛奶-niu2nai3",
@@ -21851,7 +22100,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-女-nv3",
@@ -21893,7 +22143,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-女朋友-nv3peng2you5",
@@ -21949,7 +22200,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-女士-nv3shi4",
@@ -21997,7 +22249,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "people"
     },
     {
       "id": "w-便宜-pian2yi5",
@@ -22047,7 +22300,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-千-qian1",
@@ -22090,7 +22344,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-起床-qi3chuang2",
@@ -22140,7 +22395,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "time"
     },
     {
       "id": "w-请问-qing3wen4",
@@ -22189,7 +22445,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "identity"
     },
     {
       "id": "w-去年-qu4nian2",
@@ -22239,7 +22496,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "dates"
     },
     {
       "id": "w-上班-shang4ban1",
@@ -22289,7 +22547,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "work"
     },
     {
       "id": "w-上课-shang4ke4",
@@ -22338,7 +22597,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "school"
     },
     {
       "id": "w-上学-shang4xue2",
@@ -22387,7 +22647,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "school"
     },
     {
       "id": "w-生病-sheng1bing4",
@@ -22437,7 +22698,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "health"
     },
     {
       "id": "w-事-shi4",
@@ -22479,7 +22741,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "work"
     },
     {
       "id": "w-时间-shi2jian1",
@@ -22529,7 +22792,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "people"
     },
     {
       "id": "w-手机-shou3ji1",
@@ -22579,7 +22843,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "phone"
     },
     {
       "id": "w-书店-shu1dian4",
@@ -22628,7 +22893,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-睡-shui4",
@@ -22670,7 +22936,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "time"
     },
     {
       "id": "w-它-ta1",
@@ -22713,7 +22980,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "pets"
     },
     {
       "id": "w-它们-ta1men5",
@@ -22762,7 +23030,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "pets"
     },
     {
       "id": "w-她们-ta1men5",
@@ -22811,7 +23080,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "people"
     },
     {
       "id": "w-听见-ting1jian4",
@@ -22860,7 +23130,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "phone"
     },
     {
       "id": "w-外-wai4",
@@ -22903,7 +23174,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-外边-wai4bian5",
@@ -22952,7 +23224,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-玩-wan2",
@@ -22994,7 +23267,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "leisure"
     },
     {
       "id": "w-晚-wan3",
@@ -23036,7 +23310,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "time"
     },
     {
       "id": "w-晚饭-wan3fan4",
@@ -23085,7 +23360,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-晚上-wan3shang5",
@@ -23135,7 +23411,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "time"
     },
     {
       "id": "w-问-wen4",
@@ -23178,7 +23455,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "identity"
     },
     {
       "id": "w-问题-wen4ti2",
@@ -23228,7 +23506,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "people"
     },
     {
       "id": "w-午饭-wu3fan4",
@@ -23277,7 +23556,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-下班-xia4ban1",
@@ -23326,7 +23606,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "work"
     },
     {
       "id": "w-下课-xia4ke4",
@@ -23375,7 +23656,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "school"
     },
     {
       "id": "w-小朋友-xiao3peng2you5",
@@ -23431,7 +23713,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "family"
     },
     {
       "id": "w-小时-xiao3shi2",
@@ -23481,7 +23764,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "time"
     },
     {
       "id": "w-小学-xiao3xue2",
@@ -23530,7 +23814,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "school"
     },
     {
       "id": "w-小学生-xiao3xue2sheng1",
@@ -23586,7 +23871,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "school"
     },
     {
       "id": "w-新-xin1",
@@ -23629,7 +23915,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-星期日-xing1qi1ri4",
@@ -23685,7 +23972,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "dates"
     },
     {
       "id": "w-星期天-xing1qi1tian1",
@@ -23741,7 +24029,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "dates"
     },
     {
       "id": "w-雪-xue3",
@@ -23784,7 +24073,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "weather"
     },
     {
       "id": "w-要-yao4",
@@ -23827,7 +24117,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-一半-yi1ban4",
@@ -23876,7 +24167,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-一下-yi1xia4",
@@ -23924,7 +24216,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-一些-yi1xie1",
@@ -23973,7 +24266,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-有的-you3de5",
@@ -24022,7 +24316,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-有些-you3xie1",
@@ -24070,7 +24365,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-有点儿-you3dian3r",
@@ -24118,7 +24414,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "age"
     },
     {
       "id": "w-元-yuan2",
@@ -24161,7 +24458,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-再-zai4",
@@ -24204,7 +24502,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-早-zao3",
@@ -24246,7 +24545,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "time"
     },
     {
       "id": "w-早饭-zao3fan4",
@@ -24295,7 +24595,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-早上-zao3shang5",
@@ -24345,7 +24646,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-找-zhao3",
@@ -24388,7 +24690,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "phone"
     },
     {
       "id": "w-这边-zhe4bian1",
@@ -24437,7 +24740,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-这个-zhe4ge5",
@@ -24485,7 +24789,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "people"
     },
     {
       "id": "w-正在-zheng4zai4",
@@ -24535,7 +24840,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "phone"
     },
     {
       "id": "w-这儿-zhe4r",
@@ -24577,7 +24883,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-这些-zhe4xie1",
@@ -24626,7 +24933,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "places"
     },
     {
       "id": "w-知道-zhi1dao4",
@@ -24676,7 +24984,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "phone"
     },
     {
       "id": "w-中文-zhong1wen2",
@@ -24725,7 +25034,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "identity"
     },
     {
       "id": "w-中学-zhong1xue2",
@@ -24774,7 +25084,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "school"
     },
     {
       "id": "w-中学生-zhong1xue2sheng1",
@@ -24830,7 +25141,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "school"
     },
     {
       "id": "w-做饭-zuo4fan4",
@@ -24879,7 +25191,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "food"
     },
     {
       "id": "w-只-zhi1",
@@ -24922,7 +25235,8 @@
       "measureWords": [],
       "teachSentenceId": null,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "home"
     },
     {
       "id": "w-选-xuan3",
@@ -24953,7 +25267,8 @@
       "measureWords": [],
       "srs": true,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "now"
     },
     {
       "id": "w-走-zou3",
@@ -24984,7 +25299,8 @@
       "measureWords": [],
       "srs": true,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "transport"
     },
     {
       "id": "w-等-deng3",
@@ -25015,7 +25331,8 @@
       "measureWords": [],
       "srs": true,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-次-ci4",
@@ -25046,7 +25363,8 @@
       "measureWords": [],
       "srs": true,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-角-jiao3",
@@ -25077,7 +25395,8 @@
       "measureWords": [],
       "srs": true,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-毛-mao2",
@@ -25108,7 +25427,8 @@
       "measureWords": [],
       "srs": true,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "shopping"
     },
     {
       "id": "w-地-di4",
@@ -25139,7 +25459,8 @@
       "measureWords": [],
       "srs": true,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-比-bi3",
@@ -25170,7 +25491,8 @@
       "measureWords": [],
       "srs": true,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-过-guo4",
@@ -25201,7 +25523,8 @@
       "measureWords": [],
       "srs": true,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-为-wei4",
@@ -25232,7 +25555,8 @@
       "measureWords": [],
       "srs": true,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "general"
     },
     {
       "id": "w-长-chang2",
@@ -25263,7 +25587,8 @@
       "measureWords": [],
       "srs": true,
       "audio": null,
-      "review": "pending"
+      "review": "pending",
+      "theme": "age"
     }
   ]
 }

@@ -15,7 +15,7 @@ test("both 2025 tracks teach every syllabus entry once with reading and writing 
   const points = allGrammarPoints().filter(({ level }) => level === 1);
   for (const track of allTracks()) {
     const units = track.levels[0].units;
-    assert.equal(units.length, 20);
+    assert.equal(units.length, 18);
     const active = units.flatMap((unit) => unit.lessons);
     const entries = active.flatMap(lessonTargets).flatMap((id) => {
       const tags = words.get(id)?.tags;
@@ -63,4 +63,26 @@ test("an old unit pass restores vocabulary without rewriting XP and only fully k
   const first = current.lessons[0];
   assert.equal(canTestLesson(current, first, {}, restored), false);
   assert.equal(canTestLesson(current, first, {}, new Set(lessonTargets(first))), true);
+});
+
+const CORE_EARLY = ["这", "那", "喜欢", "爱", "吃饭", "水", "会", "能", "工作", "住", "想", "要", "在", "有"];
+
+test("everyday-critical words are introduced before unit 8 in both routes", () => {
+  const byHanzi = new Map(lexicon.words.map((word) => [word.hanzi, word.id]));
+  for (const track of allTracks()) {
+    const units = track.levels[0].units;
+    const cutoff = units.findIndex((unit) => unit.order === 8);
+    const early = new Set(units.slice(0, cutoff).flatMap((unit) => unit.lessons.flatMap(lessonTargets)));
+    for (const hanzi of CORE_EARLY) assert.ok(early.has(byHanzi.get(hanzi)!), `${track.id}: ${hanzi} comes too late`);
+  }
+});
+
+test("each lesson has its own title, never the unit's", () => {
+  for (const track of allTracks()) {
+    for (const unit of track.levels[0].units) {
+      const titles = unit.lessons.map((lesson) => lesson.title.es);
+      assert.equal(new Set(titles).size, titles.length, unit.id);
+      for (const lesson of unit.lessons) assert.notEqual(lesson.title.es, unit.title.es, lesson.id);
+    }
+  }
 });

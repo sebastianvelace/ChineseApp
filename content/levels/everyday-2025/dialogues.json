@@ -895,106 +895,6 @@
       ]
     },
     {
-      "id": "ev25-u13-dialogue",
-      "unitId": "ev25-u13",
-      "lines": [
-        {
-          "hanzi": "请问，这件衣服多少钱？",
-          "pinyin": "qǐngwèn, zhè jiàn yīfu duōshao qián?",
-          "tokens": [
-            {
-              "kind": "word",
-              "text": "请问",
-              "wordId": "w-请问-qing3wen4",
-              "pinyin": "qǐngwèn"
-            },
-            {
-              "kind": "punct",
-              "text": "，"
-            },
-            {
-              "kind": "word",
-              "text": "这",
-              "wordId": "w-这-zhe4",
-              "pinyin": "zhè"
-            },
-            {
-              "kind": "word",
-              "text": "件",
-              "wordId": "w-件-jian4",
-              "pinyin": "jiàn"
-            },
-            {
-              "kind": "word",
-              "text": "衣服",
-              "wordId": "w-衣服-yi1fu5",
-              "pinyin": "yīfu"
-            },
-            {
-              "kind": "word",
-              "text": "多少",
-              "wordId": "w-多少-duo1shao5",
-              "pinyin": "duōshao"
-            },
-            {
-              "kind": "word",
-              "text": "钱",
-              "wordId": "w-钱-qian2",
-              "pinyin": "qián"
-            },
-            {
-              "kind": "punct",
-              "text": "？"
-            }
-          ],
-          "translation": {
-            "en": "Excuse me, how much is this garment?",
-            "es": "Disculpa, ¿cuánto cuesta esta prenda?"
-          },
-          "review": "pending",
-          "id": "ev25-u13-dialogue-1",
-          "level": "everyday-2025",
-          "speaker": "A"
-        },
-        {
-          "hanzi": "八十元。",
-          "pinyin": "bā shí yuán.",
-          "tokens": [
-            {
-              "kind": "word",
-              "text": "八",
-              "wordId": "w-八-ba1",
-              "pinyin": "bā"
-            },
-            {
-              "kind": "word",
-              "text": "十",
-              "wordId": "w-十-shi2",
-              "pinyin": "shí"
-            },
-            {
-              "kind": "word",
-              "text": "元",
-              "wordId": "w-元-yuan2",
-              "pinyin": "yuán"
-            },
-            {
-              "kind": "punct",
-              "text": "。"
-            }
-          ],
-          "translation": {
-            "en": "Eighty yuan.",
-            "es": "Ochenta yuanes."
-          },
-          "review": "pending",
-          "id": "ev25-u13-dialogue-2",
-          "level": "everyday-2025",
-          "speaker": "B"
-        }
-      ]
-    },
-    {
       "id": "ev25-u09-dialogue",
       "unitId": "ev25-u09",
       "lines": [
@@ -1345,6 +1245,106 @@
           },
           "review": "pending",
           "id": "ev25-u12-dialogue-2",
+          "level": "everyday-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "ev25-u13-dialogue",
+      "unitId": "ev25-u13",
+      "lines": [
+        {
+          "hanzi": "请问，这件衣服多少钱？",
+          "pinyin": "qǐngwèn, zhè jiàn yīfu duōshao qián?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "请问",
+              "wordId": "w-请问-qing3wen4",
+              "pinyin": "qǐngwèn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "这",
+              "wordId": "w-这-zhe4",
+              "pinyin": "zhè"
+            },
+            {
+              "kind": "word",
+              "text": "件",
+              "wordId": "w-件-jian4",
+              "pinyin": "jiàn"
+            },
+            {
+              "kind": "word",
+              "text": "衣服",
+              "wordId": "w-衣服-yi1fu5",
+              "pinyin": "yīfu"
+            },
+            {
+              "kind": "word",
+              "text": "多少",
+              "wordId": "w-多少-duo1shao5",
+              "pinyin": "duōshao"
+            },
+            {
+              "kind": "word",
+              "text": "钱",
+              "wordId": "w-钱-qian2",
+              "pinyin": "qián"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Excuse me, how much is this garment?",
+            "es": "Disculpa, ¿cuánto cuesta esta prenda?"
+          },
+          "review": "pending",
+          "id": "ev25-u13-dialogue-1",
+          "level": "everyday-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "八十元。",
+          "pinyin": "bā shí yuán.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "八",
+              "wordId": "w-八-ba1",
+              "pinyin": "bā"
+            },
+            {
+              "kind": "word",
+              "text": "十",
+              "wordId": "w-十-shi2",
+              "pinyin": "shí"
+            },
+            {
+              "kind": "word",
+              "text": "元",
+              "wordId": "w-元-yuan2",
+              "pinyin": "yuán"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Eighty yuan.",
+            "es": "Ochenta yuanes."
+          },
+          "review": "pending",
+          "id": "ev25-u13-dialogue-2",
           "level": "everyday-2025",
           "speaker": "B"
         }
@@ -1747,13 +1747,7 @@
           "id": "ev25-u17-dialogue-2",
           "level": "everyday-2025",
           "speaker": "B"
-        }
-      ]
-    },
-    {
-      "id": "ev25-u18-dialogue",
-      "unitId": "ev25-u18",
-      "lines": [
+        },
         {
           "hanzi": "你今天去医院吗？",
           "pinyin": "nǐ jīntiān qù yīyuàn ma?",
@@ -1875,8 +1869,8 @@
       ]
     },
     {
-      "id": "ev25-u19-dialogue",
-      "unitId": "ev25-u19",
+      "id": "ev25-u18-dialogue",
+      "unitId": "ev25-u18",
       "lines": [
         {
           "hanzi": "你在做什么呢？",
@@ -1979,13 +1973,7 @@
           "id": "ev25-u19-dialogue-2",
           "level": "everyday-2025",
           "speaker": "B"
-        }
-      ]
-    },
-    {
-      "id": "ev25-u20-dialogue",
-      "unitId": "ev25-u20",
-      "lines": [
+        },
         {
           "hanzi": "星期日我们去吃饺子，怎么样？",
           "pinyin": "xīngqīrì wǒmen qù chī jiǎozi, zěnmeyàng?",

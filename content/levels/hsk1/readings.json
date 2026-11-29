@@ -507,8 +507,8 @@
       "topic": "daily",
       "unitIds": [
         "hsk1-u03",
-        "h25-u14",
-        "ev25-u14"
+        "h25-u05",
+        "ev25-u05"
       ],
       "emoji": "🏫",
       "title": {
@@ -767,8 +767,8 @@
       "topic": "daily",
       "unitIds": [
         "hsk1-u11",
-        "h25-u20",
-        "ev25-u20"
+        "h25-u17",
+        "ev25-u17"
       ],
       "emoji": "👨‍👩‍👧",
       "title": {
@@ -1090,8 +1090,8 @@
       "unitIds": [
         "hsk1-u06",
         "ev-u04",
-        "h25-u20",
-        "ev25-u20"
+        "h25-u08",
+        "ev25-u08"
       ],
       "emoji": "🍚",
       "title": {
@@ -1344,8 +1344,8 @@
       "topic": "daily",
       "unitIds": [
         "hsk1-u07",
-        "h25-u11",
-        "ev25-u11"
+        "h25-u09",
+        "ev25-u09"
       ],
       "emoji": "📅",
       "title": {
@@ -1597,8 +1597,8 @@
       "topic": "travel",
       "unitIds": [
         "hsk1-u09",
-        "h25-u16",
-        "ev25-u16"
+        "h25-u18",
+        "ev25-u18"
       ],
       "emoji": "🛍️",
       "title": {
@@ -1849,8 +1849,8 @@
       "topic": "travel",
       "unitIds": [
         "hsk1-u11",
-        "h25-u17",
-        "ev25-u17"
+        "h25-u14",
+        "ev25-u14"
       ],
       "emoji": "✈️",
       "title": {
@@ -2120,8 +2120,8 @@
       "topic": "daily",
       "unitIds": [
         "hsk1-u13",
-        "h25-u20",
-        "ev25-u20"
+        "h25-u16",
+        "ev25-u16"
       ],
       "emoji": "🎬",
       "title": {
@@ -2378,8 +2378,8 @@
       "topic": "culture",
       "unitIds": [
         "hsk1-u14",
-        "h25-u20",
-        "ev25-u20"
+        "h25-u17",
+        "ev25-u17"
       ],
       "emoji": "🍵",
       "title": {
