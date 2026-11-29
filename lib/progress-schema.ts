@@ -1,5 +1,5 @@
 import { migrateContentIds } from "./progress-identity";
-import { defaultReaderPrefs, emptyProgress, PROGRESS_SCHEMA_VERSION, READER_SIZES, READER_SPEEDS, type ProgressState } from "./progress-rules";
+import { CURRICULUM_REVISION, defaultReaderPrefs, emptyProgress, PROGRESS_SCHEMA_VERSION, READER_SIZES, READER_SPEEDS, type ProgressState } from "./progress-rules";
 import { normalizePinyinMode } from "./pinyin-fade";
 import { normalizePracticeSettings } from "./practice-settings";
 import { type CardType, type SavedCard } from "./srs";
@@ -93,6 +93,8 @@ export function normalizeProgress(value: unknown): ProgressState {
   return migrateContentIds({
     ...base,
     schemaVersion: PROGRESS_SCHEMA_VERSION,
+    // Saves from before the thematic reorder carry no revision: they restore their vocabulary once.
+    curriculumRev: typeof value.curriculumRev === "number" ? Math.min(CURRICULUM_REVISION, Math.max(1, Math.floor(value.curriculumRev))) : 1,
     onboarded: value.onboarded === true,
     locale,
     pinyin: normalizePinyinMode(value.pinyinMode, value.pinyin) !== "never",

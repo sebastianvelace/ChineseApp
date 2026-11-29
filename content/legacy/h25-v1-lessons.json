@@ -1,0 +1,490 @@
+{
+  "note": "Word ids taught by each 2025 lesson before the thematic reorder (curriculum revision 1). Used to restore vocabulary from old passes.",
+  "lessons": {
+    "h25-u01-l1": [
+      "w-你好-ni3hao3",
+      "w-您-nin2",
+      "w-你-ni3",
+      "w-好-hao3"
+    ],
+    "h25-u01-l2": [
+      "w-我-wo3",
+      "w-老师-lao3shi1",
+      "w-是-shi4",
+      "w-吗-ma5"
+    ],
+    "h25-u01-l3": [
+      "w-不客气-bu4ke4qi5",
+      "w-不-bu4",
+      "w-对不起-dui4bu5qi3",
+      "w-没关系-mei2guan1xi5"
+    ],
+    "h25-u01-l4": [
+      "w-谢谢-xie4xie5",
+      "w-再见-zai4jian4",
+      "w-也-ye3",
+      "w-没事-mei2shi4"
+    ],
+    "h25-u02-l1": [
+      "w-高兴-gao1xing4",
+      "w-汉语-han4yu3",
+      "w-很-hen3",
+      "w-叫-jiao4",
+      "w-名字-ming2zi5"
+    ],
+    "h25-u02-l2": [
+      "w-呢-ne5",
+      "w-人-ren2",
+      "w-认识-ren4shi5",
+      "w-什么-shen2me5"
+    ],
+    "h25-u02-l3": [
+      "w-中国-zhong1guo2",
+      "w-学-xue2",
+      "w-请问-qing3wen4",
+      "w-中文-zhong1wen2"
+    ],
+    "h25-u02-l4": [
+      "w-太-tai4",
+      "w-对-dui4",
+      "w-还-hai2",
+      "w-的-de5"
+    ],
+    "h25-u03-l1": [
+      "w-朋友-peng2you5",
+      "w-他-ta1",
+      "w-同学-tong2xue2",
+      "w-我们-wo3men5"
+    ],
+    "h25-u03-l2": [
+      "w-先生-xian1sheng5",
+      "w-学生-xue2sheng5",
+      "w-大家-da4jia1",
+      "w-她们-ta1men5"
+    ],
+    "h25-u03-l3": [
+      "w-你们-ni3men5",
+      "w-问-wen4",
+      "w-有-you3",
+      "w-说-shuo1"
+    ],
+    "h25-u03-l4": [
+      "w-给-gei3",
+      "w-见-jian4",
+      "w-好看-hao3kan4",
+      "w-了-le5"
+    ],
+    "h25-u04-l1": [
+      "w-八-ba1",
+      "w-多少-duo1shao5",
+      "w-二-er4",
+      "w-个-ge4",
+      "w-几-ji3"
+    ],
+    "h25-u04-l2": [
+      "w-九-jiu3",
+      "w-零-ling2",
+      "w-六-liu4",
+      "w-七-qi1",
+      "w-三-san1"
+    ],
+    "h25-u04-l3": [
+      "w-十-shi2",
+      "w-四-si4",
+      "w-五-wu3",
+      "w-一-yi1"
+    ],
+    "h25-u04-l4": [
+      "w-两-liang3",
+      "w-百-bai3",
+      "w-半-ban4",
+      "w-千-qian1"
+    ],
+    "h25-u05-l1": [
+      "w-爸爸-ba4ba5",
+      "w-家-jia1",
+      "w-妈妈-ma1ma5",
+      "w-没有-mei2you3",
+      "w-弟弟-di4di5"
+    ],
+    "h25-u05-l2": [
+      "w-哥哥-ge1ge5",
+      "w-家人-jia1ren2",
+      "w-姐姐-jie3jie5",
+      "w-口-kou3"
+    ],
+    "h25-u05-l3": [
+      "w-它们-ta1men5",
+      "w-和-he2",
+      "w-哪-na3",
+      "w-谁-shei2"
+    ],
+    "h25-u05-l4": [
+      "w-学习-xue2xi2",
+      "w-国-guo2",
+      "w-早上-zao3shang5",
+      "w-去-qu4"
+    ],
+    "h25-u06-l1": [
+      "w-大-da4",
+      "w-都-dou1",
+      "w-多-duo1",
+      "w-岁-sui4",
+      "w-忙-mang2"
+    ],
+    "h25-u06-l2": [
+      "w-有点儿-you3dian3r",
+      "w-孩子-hai2zi5",
+      "w-妹妹-mei4mei5",
+      "w-女儿-nv3er2"
+    ],
+    "h25-u06-l3": [
+      "w-小朋友-xiao3peng2you5",
+      "w-今天-jin1tian1",
+      "w-她-ta1",
+      "w-他们-ta1men5"
+    ],
+    "h25-u06-l4": [
+      "w-小姐-xiao3jie3",
+      "w-们-men5",
+      "w-女士-nv3shi4",
+      "w-它-ta1"
+    ],
+    "h25-u07-l1": [
+      "w-茶-cha2",
+      "w-吃-chi1",
+      "w-喝-he1",
+      "w-想-xiang3"
+    ],
+    "h25-u07-l2": [
+      "w-包子-bao1zi5",
+      "w-鸡蛋-ji1dan4",
+      "w-面包-mian4bao1",
+      "w-牛奶-niu2nai3"
+    ],
+    "h25-u07-l3": [
+      "w-要-yao4",
+      "w-真-zhen1",
+      "w-男-nan2",
+      "w-男朋友-nan2peng2you5"
+    ],
+    "h25-u07-l4": [
+      "w-女-nv3",
+      "w-女朋友-nv3peng2you5",
+      "w-没-mei2",
+      "w-儿子-er2zi5"
+    ],
+    "h25-u08-l1": [
+      "w-饭店-fan4dian4",
+      "w-苹果-ping2guo3",
+      "w-水果-shui3guo3",
+      "w-杯-bei1"
+    ],
+    "h25-u08-l2": [
+      "w-好吃-hao3chi1",
+      "w-午饭-wu3fan4",
+      "w-一些-yi1xie1",
+      "w-饺子-jiao3zi5"
+    ],
+    "h25-u08-l3": [
+      "w-面条儿-mian4tiao2r",
+      "w-中午-zhong1wu3",
+      "w-新-xin1",
+      "w-漂亮-piao4liang5"
+    ],
+    "h25-u08-l4": [
+      "w-少-shao3",
+      "w-小-xiao3",
+      "w-一点儿-yi1dian3r",
+      "w-高-gao1"
+    ],
+    "h25-u09-l1": [
+      "w-明天-ming2tian1",
+      "w-星期-xing1qi1",
+      "w-月-yue4",
+      "w-昨天-zuo2tian1"
+    ],
+    "h25-u09-l2": [
+      "w-今年-jin1nian2",
+      "w-星期日-xing1qi1ri4",
+      "w-可以-ke3yi3",
+      "w-杯子-bei1zi5"
+    ],
+    "h25-u09-l3": [
+      "w-菜-cai4",
+      "w-一半-yi1ban4",
+      "w-做饭-zuo4fan4",
+      "w-水-shui3"
+    ],
+    "h25-u09-l4": [
+      "w-米饭-mi3fan4",
+      "w-些-xie1",
+      "w-不要-bu4yao4",
+      "w-饭-fan4"
+    ],
+    "h25-u10-l1": [
+      "w-点-dian3",
+      "w-上午-shang4wu3",
+      "w-睡觉-shui4jiao4",
+      "w-下午-xia4wu3"
+    ],
+    "h25-u10-l2": [
+      "w-起床-qi3chuang2",
+      "w-上班-shang4ban1",
+      "w-晚上-wan3shang5",
+      "w-下班-xia4ban1"
+    ],
+    "h25-u10-l3": [
+      "w-日-ri4",
+      "w-前-qian2",
+      "w-后-hou4",
+      "w-明年-ming2nian2"
+    ],
+    "h25-u10-l4": [
+      "w-去年-qu4nian2",
+      "w-晚饭-wan3fan4",
+      "w-早饭-zao3fan4",
+      "w-一下-yi1xia4"
+    ],
+    "h25-u11-l1": [
+      "w-写-xie3",
+      "w-学校-xue2xiao4",
+      "w-汉字-han4zi4",
+      "w-第-di4"
+    ],
+    "h25-u11-l2": [
+      "w-读书-du2shu1",
+      "w-课-ke4",
+      "w-上课-shang4ke4",
+      "w-下课-xia4ke4"
+    ],
+    "h25-u11-l3": [
+      "w-上-shang4",
+      "w-晚-wan3",
+      "w-小时-xiao3shi2",
+      "w-早-zao3"
+    ],
+    "h25-u11-l4": [
+      "w-天-tian1",
+      "w-星期天-xing1qi1tian1",
+      "w-号-hao4",
+      "w-年-nian2"
+    ],
+    "h25-u12-l1": [
+      "w-后面-hou4mian4",
+      "w-哪儿-na3r",
+      "w-在-zai4",
+      "w-这里-zhe4li3"
+    ],
+    "h25-u12-l2": [
+      "w-那边-na4bian5",
+      "w-哪里-na3li3",
+      "w-外边-wai4bian5",
+      "w-这边-zhe4bian1"
+    ],
+    "h25-u12-l3": [
+      "w-小学-xiao3xue2",
+      "w-小学生-xiao3xue2sheng1",
+      "w-中学-zhong1xue2",
+      "w-中学生-zhong1xue2sheng1"
+    ],
+    "h25-u12-l4": [
+      "w-分钟-fen1zhong1",
+      "w-现在-xian4zai4",
+      "w-分-fen1",
+      "w-睡-shui4"
+    ],
+    "h25-u13-l1": [
+      "w-买-mai3",
+      "w-钱-qian2",
+      "w-商店-shang1dian4",
+      "w-衣服-yi1fu5"
+    ],
+    "h25-u13-l2": [
+      "w-贵-gui4",
+      "w-件-jian4",
+      "w-便宜-pian2yi5",
+      "w-元-yuan2"
+    ],
+    "h25-u13-l3": [
+      "w-这-zhe4",
+      "w-外-wai4",
+      "w-这儿-zhe4r",
+      "w-读-du2"
+    ],
+    "h25-u13-l4": [
+      "w-字-zi4",
+      "w-大学-da4xue2",
+      "w-大学生-da4xue2sheng1",
+      "w-上学-shang4xue2"
+    ],
+    "h25-u14-l1": [
+      "w-北京-bei3jing1",
+      "w-出租车-chu1zu1che1",
+      "w-回-hui2",
+      "w-来-lai2"
+    ],
+    "h25-u14-l2": [
+      "w-怎么-zen3me5",
+      "w-坐-zuo4",
+      "w-车-che1",
+      "w-开车-kai1che1"
+    ],
+    "h25-u14-l3": [
+      "w-到-dao4",
+      "w-火车-huo3che1",
+      "w-那-na4",
+      "w-火车站-huo3che1zhan4"
+    ],
+    "h25-u14-l4": [
+      "w-前面-qian2mian4",
+      "w-边-bian1",
+      "w-那里-na4li3",
+      "w-那儿-na4r"
+    ],
+    "h25-u15-l1": [
+      "w-打电话-da3dian4hua4",
+      "w-喂-wei4",
+      "w-手机-shou3ji1",
+      "w-听见-ting1jian4"
+    ],
+    "h25-u15-l2": [
+      "w-知道-zhi1dao4",
+      "w-卖-mai4",
+      "w-那个-na4ge5",
+      "w-哪个-na3ge5"
+    ],
+    "h25-u15-l3": [
+      "w-那些-na4xie1",
+      "w-哪些-na3xie1",
+      "w-书店-shu1dian4",
+      "w-这个-zhe4ge5"
+    ],
+    "h25-u15-l4": [
+      "w-这些-zhe4xie1",
+      "w-里-li3",
+      "w-下-xia4",
+      "w-选-xuan3"
+    ],
+    "h25-u16-l1": [
+      "w-电视-dian4shi4",
+      "w-电影-dian4ying3",
+      "w-看-kan4",
+      "w-电影院-dian4ying3yuan4"
+    ],
+    "h25-u16-l2": [
+      "w-歌-ge1",
+      "w-好听-hao3ting1",
+      "w-再-zai4",
+      "w-听-ting1"
+    ],
+    "h25-u16-l3": [
+      "w-开-kai1",
+      "w-怎么样-zen3me5yang4",
+      "w-东西-dong1xi5",
+      "w-走-zou3"
+    ],
+    "h25-u16-l4": [
+      "w-块-kuai4",
+      "w-超市-chao1shi4",
+      "w-穿-chuan1",
+      "w-店-dian4"
+    ],
+    "h25-u17-l1": [
+      "w-冷-leng3",
+      "w-热-re4",
+      "w-天气-tian1qi4",
+      "w-下雨-xia4yu3"
+    ],
+    "h25-u17-l2": [
+      "w-非常-fei1chang2",
+      "w-书-shu1",
+      "w-电脑-dian4nao3",
+      "w-唱-chang4"
+    ],
+    "h25-u17-l3": [
+      "w-好玩儿-hao3wan2r",
+      "w-玩-wan2",
+      "w-请-qing3",
+      "w-说话-shuo1hua4"
+    ],
+    "h25-u17-l4": [
+      "w-电话-dian4hua4",
+      "w-吧-ba5",
+      "w-飞机-fei1ji1",
+      "w-就-jiu4"
+    ],
+    "h25-u18-l1": [
+      "w-医生-yi1sheng1",
+      "w-医院-yi1yuan4",
+      "w-休息-xiu1xi5",
+      "w-生病-sheng1bing4"
+    ],
+    "h25-u18-l2": [
+      "w-病-bing4",
+      "w-狗-gou3",
+      "w-看病-kan4bing4",
+      "w-小狗-xiao3gou3"
+    ],
+    "h25-u18-l3": [
+      "w-猫-mao1",
+      "w-只-zhi1",
+      "w-雨-yu3",
+      "w-下面-xia4mian4"
+    ],
+    "h25-u18-l4": [
+      "w-白天-bai2tian1",
+      "w-雪-xue3",
+      "w-本-ben3",
+      "w-看见-kan4jian4"
+    ],
+    "h25-u19-l1": [
+      "w-椅子-yi3zi5",
+      "w-桌子-zhuo1zi5",
+      "w-做-zuo4",
+      "w-房间-fang2jian1"
+    ],
+    "h25-u19-l2": [
+      "w-找-zhao3",
+      "w-正在-zheng4zai4",
+      "w-工作-gong1zuo4",
+      "w-住-zhu4"
+    ],
+    "h25-u19-l3": [
+      "w-公司-gong1si1",
+      "w-事-shi4",
+      "w-时间-shi2jian1",
+      "w-问题-wen4ti2"
+    ],
+    "h25-u19-l4": [
+      "w-会-hui4",
+      "w-能-neng2",
+      "w-等-deng3",
+      "w-小猫-xiao3mao1"
+    ],
+    "h25-u20-l1": [
+      "w-爱-ai4",
+      "w-时候-shi2hou5",
+      "w-喜欢-xi3huan5",
+      "w-吃饭-chi1fan4"
+    ],
+    "h25-u20-l2": [
+      "w-觉得-jue2de5",
+      "w-有的-you3de5",
+      "w-有些-you3xie1",
+      "w-点儿-dian3r"
+    ],
+    "h25-u20-l3": [
+      "w-次-ci4",
+      "w-角-jiao3",
+      "w-毛-mao2",
+      "w-地-di4"
+    ],
+    "h25-u20-l4": [
+      "w-比-bi3",
+      "w-过-guo4",
+      "w-为-wei4",
+      "w-长-chang2"
+    ]
+  }
+}
