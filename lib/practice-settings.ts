@@ -1,6 +1,6 @@
 import type { CardType } from "./srs";
 
-export type AnswerMode = "quiz" | "classic";
+export type AnswerMode = "quiz" | "type" | "classic";
 
 export type PracticeSettings = {
   /** FSRS target probability of recall at the due date. */
@@ -10,7 +10,7 @@ export type PracticeSettings = {
   /** Cards shown in one session. */
   sessionSize: number;
   cardTypes: Record<CardType, boolean>;
-  /** quiz: pick or write the answer. classic: reveal, then grade yourself. */
+  /** quiz: pick from choices. type: type the pinyin or meaning. classic: reveal, then grade yourself. */
   answerMode: AnswerMode;
 };
 
@@ -47,7 +47,7 @@ export function normalizePracticeSettings(value: unknown): PracticeSettings {
     newPerDay: pick(row.newPerDay, NEW_PER_DAY_CHOICES, 10),
     sessionSize: pick(row.sessionSize, SESSION_SIZE_CHOICES, 20),
     cardTypes,
-    answerMode: row.answerMode === "classic" ? "classic" : "quiz",
+    answerMode: row.answerMode === "classic" || row.answerMode === "type" ? row.answerMode : "quiz",
   };
 }
 

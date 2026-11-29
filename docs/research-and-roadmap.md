@@ -120,6 +120,45 @@ Order chosen by impact on learning per hour of work, and because steps 1–2 cha
 ### Later
 Graded stories, shadowing with recording, component families, confusable distractors, account sync, HSK 2 (after choosing HSK 2.0 vs 3.0).
 
+Status 2026-11-28: Step 1 (flashcard engine v2) and the writing card from Step 2 shipped.
+
+## 5. Ideas from open-source Duolingo-style apps
+
+Reviewed on GitHub (2026-11-28). Ideas only: the GPL/AGPL projects must not be copied into Hanlu, and nothing uses Duolingo's name, mascot or art.
+
+| Project | Stars | License | Stack | What is worth looking at |
+|---|---|---|---|---|
+| [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | ~3.9k | AGPL-3.0 | Next.js 15, Zustand, Motion | 4 answer modes, Blitz and Gauntlet modes, 80+ achievements, Anki converter, themes |
+| [baturyilmaz/wordpecker-app](https://github.com/baturyilmaz/wordpecker-app) | ~2.3k | MIT | React, MongoDB, OpenAI | Personal word lists, know/don't-know triage, generated reading with your words, voice tutor |
+| [sanidhyy/duolingo-clone](https://github.com/sanidhyy/duolingo-clone) ("Lingo") | ~730 | MIT | Next.js, Drizzle, Stripe | Hearts, quests, shop, leaderboard, lesson finish screen, sound effects |
+| [bodius1/weijinxue](https://github.com/bodius1/weijinxue) | small | GPL-3.0 | React, Firebase, hanzi-writer | Pinyin IME typing game, CC-CEDICT search, AI conversation partner |
+| [adrianhajdin/react-native-lingua](https://github.com/adrianhajdin/react-native-lingua) | ~160 | none stated | Expo, Stream | Real-time AI voice teacher |
+
+### Adopt (ranked by learning value per effort)
+
+1. **Typed answers ("Input" and "Reverse input", KanaDojo).** Type the pinyin with tone numbers or marks (`ni3 hao3` = `nǐ hǎo`), or type the meaning. This is free recall, which the research ranks above multiple choice. It fits as an answer mode for the pinyin and meaning cards.
+2. **Pinyin IME typing (Weijinxue).** Type pinyin and pick the right character from candidates, the way Chinese is actually typed. It trains recognition among homophones (是/事/市), a real-world skill no other card covers.
+3. **Daily quests tied to learning actions (Lingo).** Lingo's quests are only XP totals. Better: "review 20 cards", "write 3 characters from memory", "finish 1 listening card". Three per day, rotating, shown on Learn.
+4. **Achievements with a short celebration (KanaDojo).** Start with ~20 milestones: words learned (10/50/150), characters written, correct-answer streaks, days studied, first unit done. Keep the celebration brief and skippable.
+5. **Blitz: 60-second rush over known words (KanaDojo).** Builds speed and automaticity. Keep it out of FSRS grading so a rushed miss does not reset a card's schedule.
+6. **Personal lists and triage (WordPecker).** "Add to my deck" from any tapped word in a sentence, plus a quick know/don't-know pass to skip words the learner already knows.
+7. **Reading built from your own words (WordPecker).** Short passages that use only known words plus a few new ones, which is the 98% rule from section 1.
+8. **Sound and haptic feedback on correct/wrong (Lingo).** Same frame as the visual, with a mute switch, only on check and on finishing a lesson.
+9. **Anki import/export (KanaDojo).** Lets serious learners bring decks in and take their progress out.
+
+### Later (need a backend or have running costs)
+- AI conversation partner, voice or text (Weijinxue, Lingua, WordPecker). Needs an API key on a server and a cost cap.
+- Leaderboards and friends (Lingo). Needs accounts and sync first.
+
+### Skip
+- **Hearts that end a lesson after mistakes (Lingo).** They punish the errors that retrieval practice needs and push learners to guess safely. If wanted, offer it only as an opt-in challenge (KanaDojo's Gauntlet), never in the main path.
+- **Gems shop and subscription paywall (Lingo).** No learning value, and nothing in Hanlu is paid.
+
+### Suggested next three
+1. Typed answers for pinyin and meaning cards (adds an answer mode to the practice engine).
+2. Daily quests + first achievements (one small rules module, reuses the review log).
+3. Blitz mode over known words.
+
 ## Sources
 - [Dunlosky et al. 2013, PubMed](https://www.pubmed.gov/26173288/) · [AFT summary](https://www.aft.org/ae/fall2013/dunlosky)
 - [Hou & Jiang 2022 — radical markings and stroke animations interfere](https://pmc.ncbi.nlm.nih.gov/articles/PMC9403612)

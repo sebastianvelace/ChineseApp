@@ -8,6 +8,7 @@ import { withHanzi } from "@/components/Hanzi";
 import { Sheet } from "@/components/Sheet";
 import { SpeechButton } from "@/components/SpeechButton";
 import { StrokePad } from "@/components/StrokePad";
+import { checkMeaning, checkPinyin } from "@/lib/answer-check";
 import { pinyinChoices } from "@/lib/assemble";
 import { getLearnable } from "@/lib/content";
 import { useT } from "@/lib/i18n";
@@ -59,6 +60,7 @@ function Deck() {
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
   const [revealed, setRevealed] = useState(false);
+  const [typed, setTyped] = useState("");
   const [renderedAt] = useState(() => Date.now());
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -106,7 +108,10 @@ function Deck() {
 
   const item = getLearnable(card.itemId);
   const classic = practice.answerMode === "classic" && card.cardType !== "write";
-  const choices = classic || card.cardType === "write" ? [] : optionsFor(card, locale, seen);
+  // Typing covers pinyin and meanings. Choosing characters needs an IME, so it stays multiple choice.
+  const typing = practice.answerMode === "type" && (card.cardType === "meaning" || card.cardType === "pinyin" || card.cardType === "listen");
+  const typeField: "meaning" | "pinyin" = card.cardType === "meaning" ? "meaning" : "pinyin";
+  const choices = classic || typing || card.cardType === "write" ? [] : optionsFor(card, locale, seen);
   const correctValue = card.cardType === "pinyin" ? item?.pinyin ?? "" : card.itemId;
   const answer = item ? `${item.hanzi} · ${item.pinyin} · ${item.gloss[locale]}` : "";
 
@@ -119,6 +124,19 @@ function Deck() {
     const ok = selected === correctValue;
     const suggested = practiceRating(ok);
     settle({ ok, suggested, choices: ok ? [Rating.Hard, Rating.Good, Rating.Easy] : [Rating.Again] });
+  }
+
+  function checkTyped(giveUp = false) {
+    if (!item) return;
+    const result = giveUp
+      ? { ok: false as const, kind: "wrong" as const }
+      : typeField === "meaning"
+        ? checkMeaning(typed, item.senses.map((sense) => sense.gloss[locale]))
+        : checkPinyin(typed, item.pinyinNumbered || item.pinyin);
+    if (result.kind === "empty") return;
+    const yours = !giveUp && typed.trim() ? t("type.yours", { answer: typed.trim() }) : undefined;
+    const note = result.kind === "typo" ? t("type.typo") : result.kind === "tones" ? `${t("type.tones")} ${yours ?? ""}`.trim() : result.ok ? undefined : yours;
+    settle({ ok: result.ok, suggested: practiceRating(result.ok), choices: result.ok ? [Rating.Hard, Rating.Good, Rating.Easy] : [Rating.Again], note });
   }
 
   function wrote(ok: boolean, mistakes: number) {
@@ -139,6 +157,7 @@ function Deck() {
     setFeedback(null);
     setSelected(null);
     setRevealed(false);
+    setTyped("");
     setIndex((n) => n + 1);
   }
 
@@ -176,6 +195,36 @@ function Deck() {
         </div>
       ) : null}
 
+      {typing ? (
+        <form
+          className="mt-6"
+          onSubmit={(event) => {
+            event.preventDefault();
+            if (feedback) commit(feedback.suggested);
+            else checkTyped();
+          }}
+        >
+          <label htmlFor="typed-answer" className="text-sm font-semibold text-muted">{t(typeField === "meaning" ? "type.meaningLabel" : "type.pinyinLabel")}</label>
+          <input
+            key={`${card.itemId}:${card.cardType}:${index}`}
+            id="typed-answer"
+            className={`mt-2 w-full rounded-xl border-2 bg-white px-4 py-3 text-lg font-semibold outline-none ${feedback ? (feedback.ok ? "border-success" : "border-danger") : "border-line focus:border-secondary"}`}
+            value={typed}
+            onChange={(event) => setTyped(event.target.value)}
+            readOnly={!!feedback}
+            autoFocus
+            autoComplete="off"
+            autoCorrect="off"
+            autoCapitalize="none"
+            spellCheck={false}
+            enterKeyHint="done"
+            lang={typeField === "meaning" ? locale : "zh-Latn"}
+          />
+          <p className="mt-2 text-sm text-muted">{t(typeField === "meaning" ? "type.meaningHint" : "type.pinyinHint")}</p>
+          <button type="submit" className="sr-only" tabIndex={-1}>{t("lesson.check")}</button>
+        </form>
+      ) : null}
+
       {classic && revealed ? (
         <div className="mt-6 rounded-2xl bg-white p-4 text-center">
           <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-tight">{item?.hanzi}</p>
@@ -200,6 +249,11 @@ function Deck() {
           <GradeButtons choices={[Rating.Again, Rating.Hard, Rating.Good, Rating.Easy]} label={(grade) => t(GRADE_KEY[grade])} onPick={commit} continueLabel={t("lesson.continue")} />
         ) : classic ? (
           <button type="button" className="btn-primary w-full" onClick={() => setRevealed(true)}>{t("card.reveal")}</button>
+        ) : typing ? (
+          <div className="grid grid-cols-[auto_1fr] gap-2">
+            <button type="button" className="min-h-12 rounded-xl border-2 border-line bg-white px-4 font-semibold text-muted" onClick={() => checkTyped(true)}>{t("type.dontKnow")}</button>
+            <button type="button" className="btn-primary" disabled={!typed.trim()} onClick={() => checkTyped()}>{t("lesson.check")}</button>
+          </div>
         ) : card.cardType === "write" ? null : (
           <button type="button" className="btn-primary w-full" disabled={!selected} onClick={check}>{t("lesson.check")}</button>
         )}

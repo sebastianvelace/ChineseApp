@@ -43,3 +43,10 @@ test("listen and write cards survive a save", () => {
   progress.cards = [{ itemId: "a", cardType: "write", introducedOn: "2026-10-09", due: "2026-10-10T00:00:00.000Z", stability: 1, difficulty: 5, elapsed_days: 0, scheduled_days: 1, learning_steps: 0, reps: 1, lapses: 0, state: 2, last_review: null }];
   assert.equal(normalizeProgress(progress).cards[0]?.cardType, "write");
 });
+
+test("the type answer mode survives a save", () => {
+  const progress = emptyProgress();
+  progress.practice = { ...progress.practice, answerMode: "type" };
+  assert.equal(normalizeProgress(progress).practice.answerMode, "type");
+  assert.equal(normalizeProgress({ ...progress, practice: { answerMode: "nope" } }).practice.answerMode, "quiz");
+});

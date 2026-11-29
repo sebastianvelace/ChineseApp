@@ -28,11 +28,12 @@ export function PracticeSettingsSheet({ value, onChange, onClose }: { value: Pra
       <div className="flex max-h-[70vh] flex-col gap-6 overflow-y-auto pb-2">
         <fieldset>
           <legend className="font-semibold">{t("settings.mode")}</legend>
-          <div className="mt-2 grid grid-cols-2 gap-2">
+          <div className="mt-2 grid grid-cols-3 gap-2">
             <Choice pressed={value.answerMode === "quiz"} onClick={() => update({ answerMode: "quiz" })}>{t("settings.quiz")}</Choice>
+            <Choice pressed={value.answerMode === "type"} onClick={() => update({ answerMode: "type" })}>{t("settings.type")}</Choice>
             <Choice pressed={value.answerMode === "classic"} onClick={() => update({ answerMode: "classic" })}>{t("settings.classic")}</Choice>
           </div>
-          <p className="mt-2 text-sm text-muted">{t(value.answerMode === "quiz" ? "settings.quizHint" : "settings.classicHint")}</p>
+          <p className="mt-2 text-sm text-muted">{t(`settings.${value.answerMode}Hint`)}</p>
         </fieldset>
 
         <fieldset>
