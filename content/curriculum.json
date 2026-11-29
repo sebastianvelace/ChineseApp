@@ -19,8 +19,8 @@
         "es": "HSK"
       },
       "description": {
-        "en": "Vocabulary in HSK order. HSK 1 is complete. HSK 2–5 reuse this shape.",
-        "es": "Vocabulario en orden HSK. HSK 1 está completo. HSK 2–5 reutilizan esta forma."
+        "en": "The official HSK 1 word list in exam order: every word, with grammar as it comes up. Best if you want the certificate or a complete base.",
+        "es": "La lista oficial de HSK 1 en el orden del examen: todas las palabras, con la gramática a medida que aparece. Ideal si quieres el certificado o una base completa."
       },
       "levels": [
         {
@@ -2605,8 +2605,8 @@
         "es": "Día a día"
       },
       "description": {
-        "en": "Sentence patterns and grammar with a subset of HSK 1 words. Not a second copy of all 150 words.",
-        "es": "Patrones de frase y gramática con una parte de las palabras HSK 1. No es una segunda copia de las 150."
+        "en": "Phrases for real situations first: greeting, thanking, ordering, paying and getting around. It uses part of HSK 1 so you can speak sooner.",
+        "es": "Primero, frases para situaciones reales: saludar, agradecer, pedir comida, pagar y moverte. Usa una parte de HSK 1 para que hables antes."
       },
       "levels": [
         {
@@ -2637,33 +2637,35 @@
                   "order": 1,
                   "presentation": "standard",
                   "title": {
-                    "en": "To be",
-                    "es": "El verbo ser"
+                    "en": "Hello, thanks, goodbye",
+                    "es": "Hola, gracias, adiós"
                   },
                   "targetWordIds": [
                     "hsk1-w072",
                     "hsk1-w035",
-                    "hsk1-w111",
-                    "hsk1-w095"
+                    "hsk1-w125",
+                    "hsk1-w007",
+                    "hsk1-w138"
                   ],
                   "supportTargetIds": [],
                   "grammar": {
                     "id": "g-ev-u01-l1",
-                    "pattern": "A 是 B",
+                    "pattern": "你好！ · 谢谢！ · 再见！",
                     "title": {
-                      "en": "To be",
-                      "es": "El verbo ser"
+                      "en": "Say them as wholes",
+                      "es": "Dilas enteras"
                     },
                     "body": {
-                      "en": "是 links who you are to a name or a role: 我是李明. 你好 is a chunk — learn it as one greeting, even though it is two characters.",
-                      "es": "是 une quién eres con un nombre o un rol: 我是李明. 你好 es un bloque: apréndelo como un saludo, aunque sean dos caracteres."
+                      "en": "你好, 谢谢, 不客气 and 再见 are set phrases. Learn each one as a single block, the way you learned 'hello' as a child. 谢谢你 just adds 'you'.",
+                      "es": "你好, 谢谢, 不客气 y 再见 son frases hechas. Aprende cada una como un solo bloque, como aprendiste 'hola' de niño. 谢谢你 solo añade 'tú'."
                     }
                   },
                   "sentenceIds": [
                     "ev-u01-l1-s01",
-                    "ev-u01-l1-s02",
-                    "ev-u01-l1-s03",
-                    "ev-u01-l1-s04"
+                    "ev-u01-l3-s01",
+                    "ev-u01-l3-s02",
+                    "ev-u01-l3-s03",
+                    "ev-u01-l3-s04"
                   ],
                   "estimatedMinutes": 5
                 },
@@ -2671,6 +2673,39 @@
                   "id": "ev-u01-l2",
                   "kind": "lesson",
                   "order": 2,
+                  "presentation": "standard",
+                  "title": {
+                    "en": "Introduce yourself",
+                    "es": "Preséntate"
+                  },
+                  "targetWordIds": [
+                    "hsk1-w111",
+                    "hsk1-w095"
+                  ],
+                  "supportTargetIds": [],
+                  "grammar": {
+                    "id": "g-ev-u01-l2",
+                    "pattern": "A 是 B",
+                    "title": {
+                      "en": "To be",
+                      "es": "El verbo ser"
+                    },
+                    "body": {
+                      "en": "是 links who you are to a name or a role: 我是李明. It never changes: 我是, 你是, 他是.",
+                      "es": "是 une quién eres con un nombre o un rol: 我是李明. Nunca cambia: 我是, 你是, 他是."
+                    }
+                  },
+                  "sentenceIds": [
+                    "ev-u01-l1-s02",
+                    "ev-u01-l1-s03",
+                    "ev-u01-l1-s04"
+                  ],
+                  "estimatedMinutes": 5
+                },
+                {
+                  "id": "ev-u01-l3",
+                  "kind": "lesson",
+                  "order": 3,
                   "presentation": "standard",
                   "title": {
                     "en": "Asking and saying no",
@@ -2684,15 +2719,15 @@
                   ],
                   "supportTargetIds": [],
                   "grammar": {
-                    "id": "g-ev-u01-l2",
+                    "id": "g-ev-u01-l3",
                     "pattern": "…吗？ / 不是",
                     "title": {
                       "en": "Asking and saying no",
                       "es": "Preguntar y negar"
                     },
                     "body": {
-                      "en": "吗 makes a yes/no question without moving any word. Negate 是 by putting 不 directly in front of it: 不是. 他 and 她 sound the same.",
-                      "es": "吗 hace una pregunta de sí o no sin mover ninguna palabra. No se dice 不是: 不 va pegado delante de 是, y queda 不是. 他 y 她 suenan igual."
+                      "en": "吗 at the end makes a yes/no question without moving any word. To say no to 是, put 不 right in front: 不是. 他 (he) and 她 (she) sound the same.",
+                      "es": "吗 al final convierte la frase en pregunta de sí o no, sin mover ninguna palabra. Para negar 是, pon 不 justo delante: 不是. 他 (él) y 她 (ella) suenan igual."
                     }
                   },
                   "sentenceIds": [
@@ -2700,41 +2735,6 @@
                     "ev-u01-l2-s02",
                     "ev-u01-l2-s03",
                     "ev-u01-l2-s04"
-                  ],
-                  "estimatedMinutes": 5
-                },
-                {
-                  "id": "ev-u01-l3",
-                  "kind": "lesson",
-                  "order": 3,
-                  "presentation": "standard",
-                  "title": {
-                    "en": "Fixed polite phrases",
-                    "es": "Frases de cortesía"
-                  },
-                  "targetWordIds": [
-                    "hsk1-w125",
-                    "hsk1-w007",
-                    "hsk1-w138"
-                  ],
-                  "supportTargetIds": [],
-                  "grammar": {
-                    "id": "g-ev-u01-l3",
-                    "pattern": "谢谢 / 再见",
-                    "title": {
-                      "en": "Fixed polite phrases",
-                      "es": "Frases de cortesía"
-                    },
-                    "body": {
-                      "en": "谢谢, 不客气, and 再见 are chunks. Do not take them apart in conversation. 谢谢你 adds 'you'.",
-                      "es": "谢谢, 不客气 y 再见 son bloques. No los separes en la conversación. 谢谢你 añade 'tú'."
-                    }
-                  },
-                  "sentenceIds": [
-                    "ev-u01-l3-s01",
-                    "ev-u01-l3-s02",
-                    "ev-u01-l3-s03",
-                    "ev-u01-l3-s04"
                   ],
                   "estimatedMinutes": 5
                 }

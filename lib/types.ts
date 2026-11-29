@@ -96,6 +96,7 @@ export type Unit = {
 export type Track = {
   id: string;
   title: Localized;
+  description?: Localized;
   levels: { id: string; title: Localized; units: Unit[] }[];
 };
 

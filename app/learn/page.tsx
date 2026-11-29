@@ -60,14 +60,15 @@ export default function LearnPage() {
           </button>
         </div>
       ) : null}
-      <div className="mt-4 grid grid-cols-2 gap-2">
-        <button type="button" className={`min-h-11 rounded-full font-semibold ${track === "hsk" ? "bg-secondary text-on-accent" : "bg-surface"}`} onClick={() => setTrack("hsk")}>
+      <div className="mt-4 grid grid-cols-2 gap-2" role="group" aria-label={t("track.choose")}>
+        <button type="button" aria-pressed={track === "hsk"} className={`min-h-11 rounded-full font-semibold ${track === "hsk" ? "bg-secondary text-on-accent" : "bg-surface"}`} onClick={() => setTrack("hsk")}>
           {t("track.hsk")}
         </button>
-        <button type="button" className={`min-h-11 rounded-full font-semibold ${track === "everyday" ? "bg-secondary text-on-accent" : "bg-surface"}`} onClick={() => setTrack("everyday")}>
+        <button type="button" aria-pressed={track === "everyday"} className={`min-h-11 rounded-full font-semibold ${track === "everyday" ? "bg-secondary text-on-accent" : "bg-surface"}`} onClick={() => setTrack("everyday")}>
           {t("track.everyday")}
         </button>
       </div>
+      {trackById(track)?.description ? <p className="mt-2 px-1 text-sm text-muted">{trackById(track)?.description?.[locale]}</p> : null}
       <section className="animate-enter mt-4 rounded-3xl bg-hero p-5 text-white shadow-raised" aria-labelledby="today-title">
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A9BBF5]">{t(firstTime ? "today.startKicker" : "today.kicker")}</p>
         <h2 id="today-title" className="mt-2 text-2xl font-bold">{t(firstTime ? "today.startTitle" : "today.title")}</h2>
