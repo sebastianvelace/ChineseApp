@@ -57,7 +57,7 @@ export default function Onboarding() {
   }
 
   return (
-    <main className="flex min-h-full flex-col px-6 py-8">
+    <main className="flex min-h-dvh flex-col px-6 py-8">
       {step !== "language" ? (
         <div className="mb-6 flex items-center gap-3">
           <button type="button" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-muted" aria-label={t("lesson.back")} onClick={back}>
