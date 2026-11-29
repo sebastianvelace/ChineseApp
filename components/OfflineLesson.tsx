@@ -16,8 +16,8 @@ export function OfflineLesson({ onBack }: { onBack?: () => void }) {
           onBack();
           return;
         }
-        if (assignIfOffline("/learn")) return;
-        router.push("/learn");
+        if (assignIfOffline("/app/learn")) return;
+        router.push("/app/learn");
       }}>
         {t("lesson.back")}
       </button>

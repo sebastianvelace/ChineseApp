@@ -42,7 +42,7 @@ export function SideRail({ due }: { due: number }) {
           </div>
         </div>
         {due ? (
-          <Link href="/practice/session" onClick={(event) => openOffline(event, "/practice/session")} className="btn-primary pressable mt-4 inline-flex items-center justify-center">
+          <Link href="/app/practice/session" onClick={(event) => openOffline(event, "/app/practice/session")} className="btn-primary pressable mt-4 inline-flex items-center justify-center">
             {t("practice.review")}
           </Link>
         ) : null}

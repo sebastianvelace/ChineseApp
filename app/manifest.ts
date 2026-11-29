@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Hanlu",
     short_name: "Hanlu",
     description: "Learn Chinese, one step at a time.",
-    start_url: "/",
+    start_url: "/app",
     display: "standalone",
     orientation: "portrait",
     background_color: "#F7F3EC",

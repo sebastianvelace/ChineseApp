@@ -22,10 +22,10 @@ test.beforeEach(async ({ page }) => {
 
 test("passing lesson 1 shows the intro, then what you learned", async ({ page }) => {
   test.setTimeout(90_000);
-  await page.goto("/");
+  await page.goto("/app");
   await page.waitForLoadState("networkidle");
   await finishOnboarding(page);
-  await page.goto("/lesson/hsk1-u01-l1");
+  await page.goto("/app/lesson/hsk1-u01-l1");
 
   await expect(page.getByRole("heading", { name: "In this lesson you'll learn" })).toBeVisible();
   await expect(async () => {

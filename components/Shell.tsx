@@ -4,17 +4,20 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo } from "react";
 import { SideRail } from "@/components/SideRail";
+import { useAccount } from "@/lib/account";
 import { queueOptions } from "@/lib/practice-options";
 import { practiceQueue } from "@/lib/practice-queue";
-import { BookOpen, GraduationCap, Layers, User, type LucideIcon } from "lucide-react";
+import { BookOpen, GraduationCap, Layers, LogIn, User, type LucideIcon } from "lucide-react";
 import { useT } from "@/lib/i18n";
 import { useOnline } from "@/lib/online";
 import { useProgress } from "@/lib/progress";
 import { openOffline, warmAppShell } from "@/lib/warm-shell";
 
-const HIDE = [/^\/lesson\//, /^\/talk\//, /^\/onboarding$/, /^\/practice\/session/, /^\/placement$/, /^\/test\//];
+/** Full-screen pages without the tab bar: the landing, sign-in, onboarding and anything with its own exit. */
+const HIDE = [/^\/$/, /^\/app\/login$/, /^\/app\/lesson\//, /^\/app\/talk\//, /^\/app\/onboarding$/, /^\/app\/practice\/session/, /^\/app\/placement$/, /^\/app\/test\//];
 
 export function Shell({ children }: { children: React.ReactNode }) {
+  const account = useAccount();
   const path = usePathname();
   const router = useRouter();
   const { ready, onboarded, saveError, cards, seenItems, practice } = useProgress();
@@ -23,15 +26,18 @@ export function Shell({ children }: { children: React.ReactNode }) {
   const t = useT();
   useEffect(() => {
     if (!ready) return;
-    if (!onboarded && path !== "/onboarding" && path !== "/") router.replace("/onboarding");
+    // Inside the app, new learners start with onboarding. The landing and sign-in stay open to everyone.
+    if (!onboarded && path.startsWith("/app") && path !== "/app/onboarding" && path !== "/app/login") router.replace("/app/onboarding");
   }, [ready, onboarded, path, router]);
   useEffect(() => {
     if (process.env.NODE_ENV !== "production" || !navigator.onLine) return;
     void warmAppShell(`${window.location.pathname}${window.location.search}`);
   }, [path]);
   const hide = HIDE.some((re) => re.test(path));
-  const wide = path === "/learn" || path === "/practice" || path === "/me" || ["/unit", "/word", "/read", "/pinyin", "/grammar", "/situations"].some((prefix) => path.startsWith(prefix));
-  const rail = wide && !hide && !path.startsWith("/me") && !/^\/read\/.+/.test(path);
+  const wide = path === "/app/learn" || path === "/app/practice" || path === "/app/me" || ["/app/unit", "/app/word", "/app/read", "/app/pinyin", "/app/grammar", "/app/situations"].some((prefix) => path.startsWith(prefix));
+  const rail = wide && !hide && !path.startsWith("/app/me") && !/^\/app\/read\/.+/.test(path);
+  // The landing page has its own full-width layout.
+  if (path === "/") return <>{children}</>;
   return (
     <div className="min-h-full bg-paper text-ink">
       {/* Desktop: nav on the left, a readable centre column, progress on the right (xl). */}
@@ -47,10 +53,15 @@ export function Shell({ children }: { children: React.ReactNode }) {
         <nav className="material-bar fixed inset-x-0 bottom-0 z-20 pb-[env(safe-area-inset-bottom)] lg:inset-y-0 lg:right-auto lg:w-56 lg:pb-0">
           <div className="mx-auto flex max-w-[480px] lg:max-w-none lg:flex-col lg:gap-2 lg:p-4">
             <p className="hidden px-3 pt-2 pb-4 font-[family-name:var(--font-hanzi)] text-3xl font-bold text-primary lg:block" aria-hidden>汉路</p>
-            <NavLink href="/learn" label={t("nav.learn")} icon={GraduationCap} active={path.startsWith("/learn") || path.startsWith("/unit")} />
-            <NavLink href="/practice" label={t("nav.practice")} icon={Layers} active={["/practice", "/word", "/pinyin", "/grammar", "/situations"].some((prefix) => path.startsWith(prefix))} badge={due} badgeLabel={t("nav.dueBadge", { count: due })} />
-            <NavLink href="/read" label={t("nav.read")} icon={BookOpen} active={path.startsWith("/read")} />
-            <NavLink href="/me" label={t("nav.me")} icon={User} active={path.startsWith("/me")} />
+            <NavLink href="/app/learn" label={t("nav.learn")} icon={GraduationCap} active={path.startsWith("/app/learn") || path.startsWith("/app/unit")} />
+            <NavLink href="/app/practice" label={t("nav.practice")} icon={Layers} active={["/app/practice", "/app/word", "/app/pinyin", "/app/grammar", "/app/situations"].some((prefix) => path.startsWith(prefix))} badge={due} badgeLabel={t("nav.dueBadge", { count: due })} />
+            <NavLink href="/app/read" label={t("nav.read")} icon={BookOpen} active={path.startsWith("/app/read")} />
+            <NavLink href="/app/me" label={t("nav.me")} icon={User} active={path.startsWith("/app/me")} />
+            {account.status === "guest" ? (
+              <Link href="/app/login" className="pressable mt-4 hidden min-h-12 items-center justify-center gap-2 rounded-xl bg-secondary px-3 text-sm font-semibold text-on-accent lg:flex">
+                <LogIn size={18} aria-hidden /> {t("login.cta")}
+              </Link>
+            ) : null}
           </div>
         </nav>
       )}

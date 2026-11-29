@@ -16,7 +16,7 @@ export function NotFoundView() {
       </p>
       <h1 className="mt-6 text-3xl font-bold">{t("notFound.title")}</h1>
       <p className="mt-3 max-w-sm text-base text-muted">{t("notFound.body")}</p>
-      <Link href="/learn" className="btn-primary pressable mt-8 inline-flex max-w-xs items-center justify-center">
+      <Link href="/app/learn" className="btn-primary pressable mt-8 inline-flex max-w-xs items-center justify-center">
         {t("notFound.home")}
       </Link>
     </main>

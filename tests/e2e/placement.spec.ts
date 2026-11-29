@@ -10,7 +10,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test("a learner who knows some words goes from onboarding to the placement test", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/app");
   await page.waitForLoadState("networkidle");
   await expect(async () => {
     await page.getByRole("button", { name: "Español" }).click();

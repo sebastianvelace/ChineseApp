@@ -61,7 +61,7 @@ export function AchievementBanner() {
         <p className="font-bold">{t(`achievement.${first.id}`)}</p>
         {fresh.length > 1 ? <p className="text-sm text-muted">{t("achievements.more", { count: fresh.length - 1 })}</p> : null}
       </div>
-      <Link href="/me#achievements" className="text-sm font-semibold text-secondary" onClick={() => markAchievementsSeen(fresh.map((row) => row.id))}>
+      <Link href="/app/me#achievements" className="text-sm font-semibold text-secondary" onClick={() => markAchievementsSeen(fresh.map((row) => row.id))}>
         {t("achievements.see")}
       </Link>
       <button type="button" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-muted" aria-label={t("sheet.close")} onClick={() => markAchievementsSeen(fresh.map((row) => row.id))}>

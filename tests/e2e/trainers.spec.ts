@@ -11,7 +11,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test("grammar practice explains why a wrong option is wrong", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/app");
   await page.waitForLoadState("networkidle");
   await finishOnboarding(page);
   await expect(page.getByRole("heading", { name: "Today's quests" })).toBeVisible();
@@ -36,10 +36,10 @@ test("grammar practice explains why a wrong option is wrong", async ({ page }) =
 });
 
 test("a situation walks through a conversation", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/app");
   await page.waitForLoadState("networkidle");
   await finishOnboarding(page);
-  await page.goto("/situations/taxi");
+  await page.goto("/app/situations/taxi");
   await expect(page.getByText("你好，去哪儿？")).toBeVisible();
   await page.getByRole("button", { name: "我在北京饭店。", exact: true }).click();
   await page.getByRole("button", { name: "Check" }).click();

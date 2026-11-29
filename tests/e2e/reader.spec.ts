@@ -11,7 +11,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test("read a text: toggle pinyin, add a word to review, mark it read", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/app");
   await page.waitForLoadState("networkidle");
   await finishOnboarding(page);
   await page.getByRole("link", { name: "Read", exact: true }).click();

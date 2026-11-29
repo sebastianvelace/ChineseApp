@@ -79,7 +79,7 @@ async function networkFirstDocument(request) {
     const cached = await cache.match(key);
     if (cached) return cached;
     const path = new URL(request.url).pathname;
-    if (path.startsWith("/lesson/") || path.startsWith("/talk/")) {
+    if (path.startsWith("/app/lesson/") || path.startsWith("/app/talk/")) {
       return (await cache.match("/offline-lesson.html")) || (await cache.match("/offline.html"));
     }
     return (await cache.match("/offline.html"));

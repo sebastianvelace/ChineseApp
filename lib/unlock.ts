@@ -27,14 +27,14 @@ export function nextLessonStep(unit: Unit, lessonId: string, passed: Record<stri
   const lesson = unit.lessons.find((item) => item.id === lessonId);
   if (!lesson) return null;
   const following = unit.lessons.find((item) => item.order === lesson.order + 1);
-  if (following) return { href: `/lesson/${following.id}`, kind: "lesson" };
+  if (following) return { href: `/app/lesson/${following.id}`, kind: "lesson" };
   const withThis = { ...passed, [lesson.id]: passed[lesson.id] ?? true };
   const nextUnit = allUnits().find((item) => item.requiresUnitId === unit.id);
   const first = nextUnit?.lessons[0];
   if (nextUnit && first && lessonStatus(nextUnit, first, withThis) === "available") {
-    return { href: `/lesson/${first.id}`, kind: "lesson" };
+    return { href: `/app/lesson/${first.id}`, kind: "lesson" };
   }
-  return { href: `/talk/${unit.teacherTalk.id}`, kind: "talk" };
+  return { href: `/app/talk/${unit.teacherTalk.id}`, kind: "talk" };
 }
 
 export function extraStatus(unit: Unit, nodeId: string, passed: Record<string, unknown>): "locked" | "available" | "passed" {
@@ -49,7 +49,7 @@ function hanziList(ids: string[]): string {
 
 function lessonResume(unit: Unit, lesson: Lesson): Resume {
   return {
-    href: `/lesson/${lesson.id}`,
+    href: `/app/lesson/${lesson.id}`,
     kind: "lesson",
     order: lesson.order,
     hanzi: hanziList([...lesson.targetWordIds, ...lesson.supportTargetIds]),
@@ -67,10 +67,10 @@ export function resumeTarget(units: Unit[], passed: Record<string, unknown>): Re
   }
   for (const unit of open) {
     if (extraStatus(unit, unit.teacherTalk.id, passed) === "available") {
-      return { href: `/talk/${unit.teacherTalk.id}`, kind: "talk", hanzi: "" };
+      return { href: `/app/talk/${unit.teacherTalk.id}`, kind: "talk", hanzi: "" };
     }
     if (extraStatus(unit, unit.review.id, passed) === "available") {
-      return { href: `/lesson/${unit.review.id}`, kind: "review", hanzi: "" };
+      return { href: `/app/lesson/${unit.review.id}`, kind: "review", hanzi: "" };
     }
   }
   return null;

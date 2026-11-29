@@ -5,6 +5,14 @@ const nextConfig: NextConfig = {
   cacheComponents: false,
   partialPrefetching: false,
   allowedDevOrigins: ["127.0.0.1", "localhost"],
+  // The app moved under /app when the landing page took over "/". Old links and bookmarks keep working.
+  async redirects() {
+    return ["learn", "lesson", "me", "onboarding", "practice", "read", "talk", "test", "unit", "word", "placement", "pinyin", "grammar", "situations"].map((route) => ({
+      source: `/${route}/:path*`,
+      destination: `/app/${route}/:path*`,
+      permanent: true,
+    }));
+  },
   turbopack: {
     rules: {
       "*.css": {

@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test";
 import { finishOnboarding } from "./helpers";
 
 async function openStable(page: Page) {
-  await page.goto("/");
+  await page.goto("/app");
   await page.waitForLoadState("networkidle");
 }
 
@@ -18,8 +18,8 @@ test.beforeEach(async ({ page }) => {
 test("onboarding reaches the first lesson", async ({ page }) => {
   await openStable(page);
   await finishOnboarding(page);
-  await page.locator('a[href="/unit/hsk1-u01"]').click();
-  await page.locator('a[href="/lesson/hsk1-u01-l1"]').click();
+  await page.locator('a[href="/app/unit/hsk1-u01"]').click();
+  await page.locator('a[href="/app/lesson/hsk1-u01-l1"]').click();
   await expect(page.getByText("Lesson 1")).toBeVisible();
 });
 
@@ -57,11 +57,11 @@ test("production shell reopens the learning page offline", async ({ page, contex
   await page.waitForFunction(async () => {
     const names = await caches.keys();
     if (!names.includes("hanlu-v7")) return false;
-    return Boolean(await (await caches.open("hanlu-v7")).match("/learn"));
+    return Boolean(await (await caches.open("hanlu-v7")).match("/app/learn"));
   });
 
   await context.setOffline(true);
-  await page.goto("/learn");
+  await page.goto("/app/learn");
   await expect(page).toHaveURL(/\/learn$/);
   await expect(page.getByText("汉路", { exact: true }).first()).toBeVisible();
 });

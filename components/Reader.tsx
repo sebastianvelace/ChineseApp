@@ -73,7 +73,7 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
   return (
     <main className="px-5 py-6">
       <div className="flex items-center gap-2">
-        <Link href="/read" aria-label={t("reader.library")} onClick={(event) => openOffline(event, "/read")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
+        <Link href="/app/read" aria-label={t("reader.library")} onClick={(event) => openOffline(event, "/app/read")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
           <ChevronLeft size={22} aria-hidden />
         </Link>
         <Chip tone="accent">HSK 1</Chip>
@@ -171,7 +171,7 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
           </button>
         )}
         {next ? (
-          <Link href={`/read/${next.id}`} onClick={(event) => openOffline(event, `/read/${next.id}`)} className="btn-ghost pressable inline-flex items-center justify-center">
+          <Link href={`/app/read/${next.id}`} onClick={(event) => openOffline(event, `/app/read/${next.id}`)} className="btn-ghost pressable inline-flex items-center justify-center">
             {t("reader.next", { title: next.title[locale] })}
           </Link>
         ) : null}
