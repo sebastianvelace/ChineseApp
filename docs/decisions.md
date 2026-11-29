@@ -2,6 +2,13 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Phase 2.5, section 5 (progress and UI coherence)
+
+- **Seen, learned, passed.** `seen` is the one count of words met (Practice and Learn both show "words seen"). It includes words restored from older versions of the course and words added from a reading. `passed` is lessons of the active course. `wordCounts` (`lib/word-counts.ts`) splits seen into `inPath` (their lesson here is passed) and `elsewhere`, and counts the lessons whose words are all seen, which the lesson check can skip. Learn shows a note when there are such lessons, instead of a path that reads 0/4 beside 163 seen words.
+- **Daily goal.** `lib/goal.ts` holds the options (10, 20, 50), one default (20) and `goalState`. The guest state, a save without a goal, an invalid value and the onboarding default all use it; a saved 10 stays 10. Before, a new guest had 10 and onboarding preselected 20.
+- **Goal display.** `GoalCard` (Me and the desktop side rail) and `GoalLine` (Learn) are the only places that show it. Under the goal they read done/goal. At or past it they say "Goal reached!" with "+N XP extra", never "175/10", and the ring stays at 100%. The goal quest also stops at the goal. A notice shows the first time each day; it is marked as shown when it appears, so a reload does not repeat it.
+- **Reviews card.** `ReviewCard` is on Practice (below xl) and in the side rail. Due: "N reviews due" and a Review button to the session. None due: "Up to date", "Next review in 3 h", and a quieter "Practice anyway" that opens `/app/practice/session?extra=1` with the cards that come due soonest.
+
 ## Phase 2.5, section 4 (unit exam)
 
 - **Listening options.** In a unit exam they are the sentence's meaning in the learner's language. The hanzi and pinyin appear only in the review. Mock exams keep their own formats (pictures, or text with pinyin as in the real HSK 1).

@@ -42,8 +42,8 @@ test("singular and plural pick the right form", () => {
   assert.equal(translate("es", "streak.days", { count: 1 }), "Racha de 1 día");
   assert.equal(translate("es", "streak.days", { count: 2 }), "Racha de 2 días");
   assert.equal(translate("es", "streak.days", { count: 0 }), "Racha de 0 días");
-  assert.equal(translate("en", "today.words", { count: 1 }), "1 word learned");
-  assert.equal(translate("en", "today.words", { count: 3 }), "3 words learned");
+  assert.equal(translate("en", "today.words", { count: 1 }), "1 word seen");
+  assert.equal(translate("en", "today.words", { count: 3 }), "3 words seen");
   assert.equal(plural("es", 1, { one: "día", other: "días" }), "día");
   assert.equal(plural("en", 0, { one: "day", other: "days" }), "days");
 });

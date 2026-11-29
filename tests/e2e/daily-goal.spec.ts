@@ -1,8 +1,8 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
 
-/** 14 XP today, 300 yesterday, goal 10: every view must read 14/10, never the total. */
-test.beforeEach(async ({ page }) => {
-  await page.addInitScript(() => {
+/** Seed 14 XP today and 300 yesterday, with the given goal. */
+async function seed(page: Page, goal: number) {
+  await page.addInitScript((dailyGoal) => {
     if (sessionStorage.getItem("hanlu-goal-seeded") === "1") return;
     sessionStorage.setItem("hanlu-goal-seeded", "1");
     indexedDB.deleteDatabase("hanlu");
@@ -12,10 +12,11 @@ test.beforeEach(async ({ page }) => {
     localStorage.setItem(
       "hanlu-progress-v1",
       JSON.stringify({
-        schemaVersion: 2,
+        schemaVersion: 3,
+        curriculumRev: 2,
         onboarded: true,
         locale: "en",
-        dailyGoal: 10,
+        dailyGoal,
         track: "hsk",
         passed: {},
         seen: [],
@@ -28,19 +29,40 @@ test.beforeEach(async ({ page }) => {
         streak: { current: 2, longest: 2, lastActive: day(now), freezes: 0, granted: [], freezeNotice: null, activeDays: [day(yesterday), day(now)] },
       }),
     );
-  });
-});
+  }, goal);
+}
 
-test("today's goal reads the same on Learn, Me, the quests and the desktop side rail", async ({ page }) => {
+test("below the goal, every view reads the same done/goal and the ring is partial", async ({ page }) => {
+  await seed(page, 20);
   await page.setViewportSize({ width: 1400, height: 900 });
   await page.goto("/app/learn");
-  await expect(page.getByText("14/10 XP today").first()).toBeVisible();
-  await expect(page.getByText("14/10", { exact: true }).first()).toBeVisible();
-  // The side rail ring and the Learn summary carry the same label.
-  await expect(page.getByRole("img", { name: "14/10 XP today" }).first()).toBeVisible();
-  const text = await page.locator("body").innerText();
-  expect(text).not.toMatch(/\b31\d\/10\b|\b300\/10\b/);
+  await expect(page.getByText("14/20 XP today").first()).toBeVisible();
+  await expect(page.getByRole("img", { name: "14/20 XP today" }).first()).toBeVisible();
+  await expect(page.locator("[data-goal-celebration]")).toHaveCount(0);
+  await page.goto("/app/me");
+  await expect(page.getByRole("img", { name: "14/20 XP today" }).first()).toBeVisible();
+  expect(await page.locator("body").innerText()).not.toMatch(/\b31\d\/20\b|\b300\/20\b/);
+});
+
+test("past the goal, views say it was reached with the extra XP, never 14/10, and the ring stays full", async ({ page }) => {
+  await seed(page, 10);
+  await page.setViewportSize({ width: 1400, height: 900 });
+  await page.goto("/app/learn");
+  await expect(page.locator("[data-goal-line]").first()).toHaveText("Goal reached");
+  await expect(page.locator("[data-goal-card]")).toContainText("Goal reached!");
+  await expect(page.locator("[data-goal-card]")).toContainText("+4 XP extra");
+  expect(await page.locator("body").innerText()).not.toMatch(/14\/10/);
+  const ring = page.locator("[data-goal-card] circle.progress-ring");
+  const circumference = Number(await ring.getAttribute("stroke-dasharray"));
+  expect(Number(await ring.getAttribute("stroke-dashoffset"))).toBeCloseTo(0, 5);
+  expect(circumference).toBeGreaterThan(0);
+
+  // A notice shows once, and not again after a reload on the same day.
+  await expect(page.locator("[data-goal-celebration]")).toContainText("+4 XP extra");
+  await page.reload();
+  await expect(page.locator("[data-goal-line]").first()).toHaveText("Goal reached");
+  await expect(page.locator("[data-goal-celebration]")).toHaveCount(0);
 
   await page.goto("/app/me");
-  await expect(page.getByRole("img", { name: "14/10 XP today" }).first()).toBeVisible();
+  await expect(page.locator("[data-goal-card]")).toContainText("+4 XP extra");
 });
