@@ -9,8 +9,9 @@ import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 
 export function GrammarPoint({ point }: { point: Point }) {
-  const { locale, pinyinMode } = useProgress();
+  const { locale, pinyinMode, track } = useProgress();
   const t = useT();
+  const lesson = point.taughtIn?.[track] ?? point.taughtIn?.hsk;
   return (
     <main className="px-5 py-6">
       <Link href="/app/grammar" className="btn-ghost inline-flex">{t("lesson.back")}</Link>
@@ -32,12 +33,33 @@ export function GrammarPoint({ point }: { point: Point }) {
         })}
       </ul>
       {point.commonErrors?.map((error) => <p key={error.en} className="mt-5 rounded-xl bg-surface p-4">{error[locale]}</p>)}
+      {point.aspectPairs?.length ? (
+        <section aria-labelledby="aspect-pairs" className="mt-6">
+          <h2 id="aspect-pairs" className="text-lg font-semibold">{t("grammar.aspectPairs")}</h2>
+          <p className="mt-2 text-sm text-muted">{t("grammar.aspectPairsNote")}</p>
+          <ol className="mt-3 grid gap-3">
+            {point.aspectPairs.map(({ completed, change }) => (
+              <li key={completed} className="grid gap-3 rounded-xl bg-surface p-3 sm:grid-cols-2">
+                {([['grammar.completed', completed], ['grammar.change', change]] as const).map(([label, id]) => {
+                  const sentence = getSentence(id);
+                  return sentence ? <div key={id}>
+                    <p className="text-sm font-semibold text-muted">{t(label)}</p>
+                    <div className="flex items-center gap-2"><TokenLine tokens={sentence.tokens} /><SpeechButton text={sentence.hanzi} /></div>
+                    {pinyinMode !== "never" ? <p className="text-sm text-muted">{sentence.pinyin}</p> : null}
+                    <p className="mt-1 text-sm">{sentence.translation[locale]}</p>
+                  </div> : null;
+                })}
+              </li>
+            ))}
+          </ol>
+        </section>
+      ) : null}
       <ul className="mt-4 flex flex-wrap gap-2">
         {point.contrastWith?.map((id) => <li key={id}>
           <Link className="btn-ghost inline-flex" href={`/app/grammar/${id}`}>{getGrammarPoint(id)?.title?.[locale]}</Link>
         </li>)}
       </ul>
-      {point.taughtIn?.hsk ? <Link href={`/app/lesson/${point.taughtIn.hsk}`} className="btn-primary mt-5 inline-flex">{t("grammar.practice", { count: point.exercises?.length ?? 0 })}</Link> : null}
+      {lesson ? <Link href={`/app/lesson/${lesson}`} className="btn-primary mt-5 inline-flex">{t("grammar.practice", { count: point.exercises?.length ?? 0 })}</Link> : null}
     </main>
   );
 }

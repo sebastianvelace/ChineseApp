@@ -32,7 +32,8 @@ export function grammarRound(hub: GrammarHub, seed: string): GrammarExercise[] {
 }
 
 export type PointExercise = { type: "cloze"; sentenceId: string; blankAt: number; options: string[] }
-  | { type: "order"; sentenceId: string };
+  | { type: "order"; sentenceId: string }
+  | { type: "choose"; sentenceId: string; wrongOrders: number[][] };
 
 export type GrammarPoint = {
   id: string;
@@ -45,6 +46,7 @@ export type GrammarPoint = {
   examples?: string[];
   commonErrors?: Localized[];
   contrastWith?: string[];
+  aspectPairs?: { completed: string; change: string }[];
   exercises?: PointExercise[];
   taughtIn?: Record<string, string>;
 };

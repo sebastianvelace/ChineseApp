@@ -36,6 +36,18 @@ test("grammar practice explains why a wrong option is wrong", async ({ page }) =
   await expect(page.getByText("0 of 4 correct")).toBeVisible();
 });
 
+test("the grammar point shows six minimal pairs with one label for each use of 了", async ({ page }) => {
+  await page.addInitScript(() => {
+    sessionStorage.setItem("hanlu-e2e-reset", "1");
+    localStorage.setItem("hanlu-progress-v1", JSON.stringify({ onboarded: true, locale: "es" }));
+  });
+  await page.goto("/app/grammar/g25-1-6.1.2-1");
+  const chapter = page.getByRole("region", { name: "Seis contrastes entre 了 verbal y 了 final" });
+  await expect(chapter.getByRole("listitem")).toHaveCount(6);
+  await expect(chapter.getByText("了 verbal · acción concluida", { exact: true })).toHaveCount(6);
+  await expect(chapter.getByText("了 final · situación nueva", { exact: true })).toHaveCount(6);
+});
+
 test("a situation is locked until the learner reaches its vocabulary", async ({ page }) => {
   await page.goto("/app");
   await page.waitForLoadState("networkidle");

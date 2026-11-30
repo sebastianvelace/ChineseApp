@@ -9892,6 +9892,492 @@
         "en": "See you at two in the afternoon.",
         "es": "Nos vemos a las dos de la tarde."
       }
+    },
+    {
+      "id": "aspect-pair-1-completed",
+      "hanzi": "我吃了早饭。",
+      "pinyin": "wǒ chī le zǎofàn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "吃",
+          "wordId": "w-吃-chi1",
+          "pinyin": "chī"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "早饭",
+          "wordId": "w-早饭-zao3fan4",
+          "pinyin": "zǎofàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "I ate breakfast.",
+        "es": "Desayuné."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "aspect-pair-1-change",
+      "hanzi": "我吃早饭了。",
+      "pinyin": "wǒ chī zǎofàn le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "吃",
+          "wordId": "w-吃-chi1",
+          "pinyin": "chī"
+        },
+        {
+          "kind": "word",
+          "text": "早饭",
+          "wordId": "w-早饭-zao3fan4",
+          "pinyin": "zǎofàn"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "I'm having breakfast now.",
+        "es": "Ahora voy a desayunar."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "aspect-pair-2-completed",
+      "hanzi": "爸爸喝了茶。",
+      "pinyin": "bàba hē le chá.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "爸爸",
+          "wordId": "w-爸爸-ba4ba5",
+          "pinyin": "bàba"
+        },
+        {
+          "kind": "word",
+          "text": "喝",
+          "wordId": "w-喝-he1",
+          "pinyin": "hē"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "茶",
+          "wordId": "w-茶-cha2",
+          "pinyin": "chá"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "Dad drank tea.",
+        "es": "Papá tomó té."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "aspect-pair-2-change",
+      "hanzi": "爸爸喝茶了。",
+      "pinyin": "bàba hē chá le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "爸爸",
+          "wordId": "w-爸爸-ba4ba5",
+          "pinyin": "bàba"
+        },
+        {
+          "kind": "word",
+          "text": "喝",
+          "wordId": "w-喝-he1",
+          "pinyin": "hē"
+        },
+        {
+          "kind": "word",
+          "text": "茶",
+          "wordId": "w-茶-cha2",
+          "pinyin": "chá"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "Dad has started drinking tea now.",
+        "es": "Papá ya empezó a tomar té."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "aspect-pair-3-completed",
+      "hanzi": "姐姐买了书。",
+      "pinyin": "jiějie mǎi le shū.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "姐姐",
+          "wordId": "w-姐姐-jie3jie5",
+          "pinyin": "jiějie"
+        },
+        {
+          "kind": "word",
+          "text": "买",
+          "wordId": "w-买-mai3",
+          "pinyin": "mǎi"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "书",
+          "wordId": "w-书-shu1",
+          "pinyin": "shū"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "My older sister bought books.",
+        "es": "Mi hermana mayor compró libros."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "aspect-pair-3-change",
+      "hanzi": "姐姐买书了。",
+      "pinyin": "jiějie mǎi shū le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "姐姐",
+          "wordId": "w-姐姐-jie3jie5",
+          "pinyin": "jiějie"
+        },
+        {
+          "kind": "word",
+          "text": "买",
+          "wordId": "w-买-mai3",
+          "pinyin": "mǎi"
+        },
+        {
+          "kind": "word",
+          "text": "书",
+          "wordId": "w-书-shu1",
+          "pinyin": "shū"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "My older sister is buying books now.",
+        "es": "Mi hermana mayor ya está comprando libros."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "aspect-pair-4-completed",
+      "hanzi": "弟弟看了电影。",
+      "pinyin": "dìdi kàn le diànyǐng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "弟弟",
+          "wordId": "w-弟弟-di4di5",
+          "pinyin": "dìdi"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "wordId": "w-看-kan4",
+          "pinyin": "kàn"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "电影",
+          "wordId": "w-电影-dian4ying3",
+          "pinyin": "diànyǐng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "My younger brother watched a movie.",
+        "es": "Mi hermano menor vio una película."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "aspect-pair-4-change",
+      "hanzi": "弟弟看电影了。",
+      "pinyin": "dìdi kàn diànyǐng le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "弟弟",
+          "wordId": "w-弟弟-di4di5",
+          "pinyin": "dìdi"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "wordId": "w-看-kan4",
+          "pinyin": "kàn"
+        },
+        {
+          "kind": "word",
+          "text": "电影",
+          "wordId": "w-电影-dian4ying3",
+          "pinyin": "diànyǐng"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "My younger brother has started watching the movie.",
+        "es": "Mi hermano menor ya empezó a ver la película."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "aspect-pair-5-completed",
+      "hanzi": "妹妹读了书。",
+      "pinyin": "mèimei dú le shū.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "妹妹",
+          "wordId": "w-妹妹-mei4mei5",
+          "pinyin": "mèimei"
+        },
+        {
+          "kind": "word",
+          "text": "读",
+          "wordId": "w-读-du2",
+          "pinyin": "dú"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "书",
+          "wordId": "w-书-shu1",
+          "pinyin": "shū"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "My younger sister read a book.",
+        "es": "Mi hermana menor leyó un libro."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "aspect-pair-5-change",
+      "hanzi": "妹妹读书了。",
+      "pinyin": "mèimei dúshū le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "妹妹",
+          "wordId": "w-妹妹-mei4mei5",
+          "pinyin": "mèimei"
+        },
+        {
+          "kind": "word",
+          "text": "读书",
+          "wordId": "w-读书-du2shu1",
+          "pinyin": "dúshū"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "My younger sister is reading now.",
+        "es": "Mi hermana menor se puso a leer."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "aspect-pair-6-completed",
+      "hanzi": "他写了汉字。",
+      "pinyin": "tā xiě le Hànzì.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "写",
+          "wordId": "w-写-xie3",
+          "pinyin": "xiě"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "汉字",
+          "wordId": "w-汉字-han4zi4",
+          "pinyin": "Hànzì"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "He wrote Chinese characters.",
+        "es": "Él escribió caracteres chinos."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "aspect-pair-6-change",
+      "hanzi": "他写汉字了。",
+      "pinyin": "tā xiě Hànzì le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "写",
+          "wordId": "w-写-xie3",
+          "pinyin": "xiě"
+        },
+        {
+          "kind": "word",
+          "text": "汉字",
+          "wordId": "w-汉字-han4zi4",
+          "pinyin": "Hànzì"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk1-2025",
+      "translation": {
+        "en": "He has started writing Chinese characters.",
+        "es": "Él ya empezó a escribir caracteres chinos."
+      },
+      "review": "pending"
     }
   ]
 }

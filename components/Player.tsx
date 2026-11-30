@@ -244,6 +244,11 @@ export function Player({
       finish(selected === answer, answer, tokenId ? gloss(tokenId, locale) : "", tokenId && keepsCards(tokenId) ? [tokenId] : []);
       return;
     }
+    if (item.type === "choose-sentence") {
+      const sentence = getSentence(item.sentenceId);
+      if (sentence) finish(selected === sentence.hanzi, sentence.hanzi, sentence.translation[locale]);
+      return;
+    }
     if (item.type === "build") {
       const sentence = getSentence(item.sentenceId);
       const tokens = sentence ? contentTokens(sentence) : [];
@@ -559,6 +564,20 @@ function Card({
           {item.options.map((option) => (
             <Choice key={option} label={option} selected={selected === option} verdict={verdict(checked, selected, option, tokens[item.blankAt]?.text ?? "")} disabled={!!checked} onClick={() => onSelect(option)} />
           ))}
+        </div>
+      </div>
+    );
+  }
+
+  if (item.type === "choose-sentence") {
+    const sentence = getSentence(item.sentenceId);
+    return (
+      <div>
+        <p className="text-base font-semibold">{t("prompt.chooseSentence")}</p>
+        <p className="mt-1 text-lg">{sentence?.translation[locale]}</p>
+        <div className="choice-grid">
+          {item.options.map((option) => <Choice key={option} label={option} selected={selected === option}
+            verdict={verdict(checked, selected, option, sentence?.hanzi ?? "")} disabled={!!checked} onClick={() => onSelect(option)} />)}
         </div>
       </div>
     );

@@ -298,6 +298,14 @@ export function assembleGrammarPoint(id: string): ExerciseItem[] {
       const item = buildItem(exercise.sentenceId, `${id}:order`);
       return item ? [item] : [];
     }
+    if (exercise.type === "choose") {
+      const sentence = getSentence(exercise.sentenceId);
+      if (!sentence) return [];
+      const tokens = contentTokens(sentence);
+      const punctuation = sentence.hanzi.match(/\p{P}+$/u)?.[0] ?? "";
+      const alternatives = exercise.wrongOrders.map((order) => order.map((index) => tokens[index]?.text ?? "").join("") + punctuation);
+      return [{ type: "choose-sentence", sentenceId: sentence.id, options: shuffle([sentence.hanzi, ...alternatives], `${id}:${sentence.id}:choose`) }];
+    }
     return [{ type: "blank", sentenceId: exercise.sentenceId, blankAt: exercise.blankAt,
       options: shuffle(exercise.options, `${id}:${exercise.sentenceId}`) }];
   });

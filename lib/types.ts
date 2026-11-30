@@ -137,6 +137,7 @@ export type PinyinItem = { type: "pinyin"; itemId: string; options: string[] };
 /** order shuffles tile indexes; indexes past the sentence length are the `extras` distractors. */
 export type BuildItem = { type: "build"; sentenceId: string; order: number[]; extras: string[] };
 export type BlankItem = { type: "blank"; sentenceId: string; blankAt: number; options: string[] };
+export type SentenceChoiceItem = { type: "choose-sentence"; sentenceId: string; options: string[] };
 export type LineItem = { type: "line"; sentenceId: string };
 export type ToneItem = { type: "tone"; itemId: string; tone: number };
 export type RadicalItem = { type: "radical"; char: string; radicalId: string; itemId: string; options: string[] };
@@ -150,6 +151,7 @@ export type ExerciseItem =
   | PinyinItem
   | BuildItem
   | BlankItem
+  | SentenceChoiceItem
   | LineItem
   | ToneItem
   | RadicalItem
@@ -162,6 +164,7 @@ export function isGraded(item: ExerciseItem): boolean {
     item.type === "pinyin" ||
     item.type === "build" ||
     item.type === "blank" ||
+    item.type === "choose-sentence" ||
     item.type === "tone" ||
     item.type === "radical" ||
     item.type === "stroke" ||

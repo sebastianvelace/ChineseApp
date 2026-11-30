@@ -1080,8 +1080,114 @@
             "en": "I really like my home.",
             "es": "Me gusta mucho mi casa."
           }
+        },
+        {
+          "id": "read-family-extended-1",
+          "hanzi": "我爸爸喜欢我们的家，我妈妈也很喜欢我们的家。",
+          "pinyin": "wǒ bàba xǐhuan wǒmen de jiā, wǒ māma yě hěn xǐhuan wǒmen de jiā.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "爸爸",
+              "wordId": "w-爸爸-ba4ba5",
+              "pinyin": "bàba"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "wordId": "w-妈妈-ma1ma5",
+              "pinyin": "māma"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1",
+          "translation": {
+            "en": "Dad likes our home, and Mom likes it very much too.",
+            "es": "A papá le gusta nuestra casa y a mamá también le gusta mucho."
+          },
+          "review": "pending"
         }
-      ]
+      ],
+      "review": "pending"
     },
     {
       "id": "read-food",
@@ -1840,8 +1946,229 @@
             "en": "This shop is big and has lots of things.",
             "es": "Esta tienda es grande y tiene muchas cosas."
           }
+        },
+        {
+          "id": "read-shop-extended-1",
+          "hanzi": "我很喜欢这个商店。朋友也想买杯子。她想买一个，我想买两个杯子。",
+          "pinyin": "wǒ hěn xǐhuan zhè gè shāngdiàn. péngyou yě xiǎng mǎi bēizi. tā xiǎng mǎi yí gè, wǒ xiǎng mǎi liǎng gè bēizi.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "这",
+              "wordId": "w-这-zhe4",
+              "pinyin": "zhè"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "商店",
+              "wordId": "w-商店-shang1dian4",
+              "pinyin": "shāngdiàn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "wordId": "w-买-mai3",
+              "pinyin": "mǎi"
+            },
+            {
+              "kind": "word",
+              "text": "杯子",
+              "wordId": "w-杯子-bei1zi5",
+              "pinyin": "bēizi"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            },
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "wordId": "w-买-mai3",
+              "pinyin": "mǎi"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "wordId": "w-买-mai3",
+              "pinyin": "mǎi"
+            },
+            {
+              "kind": "word",
+              "text": "两",
+              "wordId": "w-两-liang3",
+              "pinyin": "liǎng"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "杯子",
+              "wordId": "w-杯子-bei1zi5",
+              "pinyin": "bēizi"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1",
+          "translation": {
+            "en": "I like this shop a lot. My friend wants to buy cups too. She wants one, and I want two cups.",
+            "es": "Me gusta mucho esta tienda. Mi amiga también quiere comprar tazas. Ella quiere una y yo quiero dos."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read-shop-extended-2",
+          "hanzi": "我们很喜欢这两个杯子。",
+          "pinyin": "wǒmen hěn xǐhuan zhè liǎng gè bēizi.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "这",
+              "wordId": "w-这-zhe4",
+              "pinyin": "zhè"
+            },
+            {
+              "kind": "word",
+              "text": "两",
+              "wordId": "w-两-liang3",
+              "pinyin": "liǎng"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "杯子",
+              "wordId": "w-杯子-bei1zi5",
+              "pinyin": "bēizi"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1",
+          "translation": {
+            "en": "We like these two cups very much.",
+            "es": "Nos gustan mucho estas dos tazas."
+          },
+          "review": "pending"
         }
-      ]
+      ],
+      "review": "pending"
     },
     {
       "id": "read-beijing",
@@ -2111,8 +2438,148 @@
             "en": "Beijing is big and beautiful!",
             "es": "¡Pekín es muy grande y muy bonita!"
           }
+        },
+        {
+          "id": "read-beijing-extended-1",
+          "hanzi": "我和朋友都想去北京。我们想在北京见朋友，也想去饭店吃菜。",
+          "pinyin": "wǒ hé péngyou dōu xiǎng qù Běijīng. wǒmen xiǎng zài Běijīng jiàn péngyou, yě xiǎng qù fàndiàn chī cài.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "北京",
+              "wordId": "w-北京-bei3jing1",
+              "pinyin": "Běijīng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "北京",
+              "wordId": "w-北京-bei3jing1",
+              "pinyin": "Běijīng"
+            },
+            {
+              "kind": "word",
+              "text": "见",
+              "wordId": "w-见-jian4",
+              "pinyin": "jiàn"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "饭店",
+              "wordId": "w-饭店-fan4dian4",
+              "pinyin": "fàndiàn"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "wordId": "w-吃-chi1",
+              "pinyin": "chī"
+            },
+            {
+              "kind": "word",
+              "text": "菜",
+              "wordId": "w-菜-cai4",
+              "pinyin": "cài"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1",
+          "translation": {
+            "en": "My friend and I both want to go to Beijing. We want to see friends there and eat at a restaurant.",
+            "es": "Mi amigo y yo queremos ir a Pekín. Queremos ver a unos amigos allí y comer en un restaurante."
+          },
+          "review": "pending"
         }
-      ]
+      ],
+      "review": "pending"
     },
     {
       "id": "read-weekend",
@@ -2369,8 +2836,161 @@
             "en": "Do you like watching TV?",
             "es": "¿Te gusta ver la tele?"
           }
+        },
+        {
+          "id": "read-weekend-extended-1",
+          "hanzi": "朋友也喜欢看电影。我们明天想去朋友家看电视。",
+          "pinyin": "péngyou yě xǐhuan kàn diànyǐng. wǒmen míngtiān xiǎng qù péngyou jiā kàn diànshì.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "wordId": "w-看-kan4",
+              "pinyin": "kàn"
+            },
+            {
+              "kind": "word",
+              "text": "电影",
+              "wordId": "w-电影-dian4ying3",
+              "pinyin": "diànyǐng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "明天",
+              "wordId": "w-明天-ming2tian1",
+              "pinyin": "míngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "wordId": "w-看-kan4",
+              "pinyin": "kàn"
+            },
+            {
+              "kind": "word",
+              "text": "电视",
+              "wordId": "w-电视-dian4shi4",
+              "pinyin": "diànshì"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1",
+          "translation": {
+            "en": "My friend also likes watching movies. Tomorrow we want to watch TV at my friend's place.",
+            "es": "A mi amigo también le gusta ver películas. Mañana queremos ver televisión en su casa."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read-weekend-extended-2",
+          "hanzi": "我们都很喜欢看电视。",
+          "pinyin": "wǒmen dōu hěn xǐhuan kàn diànshì.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "wordId": "w-看-kan4",
+              "pinyin": "kàn"
+            },
+            {
+              "kind": "word",
+              "text": "电视",
+              "wordId": "w-电视-dian4shi4",
+              "pinyin": "diànshì"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1",
+          "translation": {
+            "en": "We both like watching TV.",
+            "es": "A los dos nos gusta mucho ver televisión."
+          },
+          "review": "pending"
         }
-      ]
+      ],
+      "review": "pending"
     },
     {
       "id": "read-tea",
@@ -2683,8 +3303,114 @@
             "en": "Do you like tea?",
             "es": "¿Te gusta el té?"
           }
+        },
+        {
+          "id": "read-tea-extended-1",
+          "hanzi": "我的朋友喜欢喝茶，我也很喜欢和朋友喝茶。",
+          "pinyin": "wǒ de péngyou xǐhuan hē chá, wǒ yě hěn xǐhuan hé péngyou hē chá.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "wordId": "w-喝-he1",
+              "pinyin": "hē"
+            },
+            {
+              "kind": "word",
+              "text": "茶",
+              "wordId": "w-茶-cha2",
+              "pinyin": "chá"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "wordId": "w-喝-he1",
+              "pinyin": "hē"
+            },
+            {
+              "kind": "word",
+              "text": "茶",
+              "wordId": "w-茶-cha2",
+              "pinyin": "chá"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1",
+          "translation": {
+            "en": "My friends like drinking tea. I also really enjoy having tea with them.",
+            "es": "A mis amigos les gusta tomar té. A mí también me gusta mucho tomarlo con ellos."
+          },
+          "review": "pending"
         }
-      ]
+      ],
+      "review": "pending"
     }
   ]
 }

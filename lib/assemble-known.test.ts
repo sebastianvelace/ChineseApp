@@ -30,6 +30,8 @@ function hanziShown(item: ExerciseItem): string[] {
       return [...sentence(item.sentenceId), ...item.extras];
     case "blank":
       return [...sentence(item.sentenceId), ...item.options];
+    case "choose-sentence":
+      return sentence(item.sentenceId); // Distractors only permute this sentence's original tokens.
     case "line":
       return sentence(item.sentenceId);
   }

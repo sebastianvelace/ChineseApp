@@ -85,8 +85,12 @@
       },
       "commonErrors": [
         {
-          "en": "Do not add 们 after an explicit number and classifier.",
-          "es": "Evita 们 después de un número y un clasificador explícitos."
+          "en": "✗ 三个学生们 → 三个学生. An explicit count and classifier already express plurality.",
+          "es": "✗ 三个学生们 → 三个学生. La cantidad y el clasificador ya indican el plural."
+        },
+        {
+          "en": "✗ 书们 → 书. 们 usually marks people and personal pronouns, so it does not make a plural of objects.",
+          "es": "✗ 书们 → 书. 们 se usa normalmente con personas o pronombres y no para formar el plural de objetos."
         }
       ],
       "patterns": [
@@ -137,6 +141,19 @@
         {
           "type": "order",
           "sentenceId": "g25-1-1.2-1-example-1"
+        },
+        {
+          "type": "choose",
+          "sentenceId": "g25-1-1.2-1-example-1",
+          "wrongOrders": [
+            [
+              1,
+              0,
+              2,
+              3,
+              4
+            ]
+          ]
         }
       ]
     },
@@ -1020,8 +1037,12 @@
       },
       "commonErrors": [
         {
-          "en": "有点儿忙 means a bit busy. A modifier after an adjective has a different role, as in 贵一点儿.",
-          "es": "有点儿忙 significa «un poco ocupado». Un modificador después del adjetivo cumple otra función, como en 贵一点儿."
+          "en": "✗ 爸爸忙有点儿 → 爸爸有点儿忙. Put 有点儿 before an adjective to describe a slight drawback.",
+          "es": "✗ 爸爸忙有点儿 → 爸爸有点儿忙. Pon 有点儿 antes del adjetivo para indicar un pequeño inconveniente."
+        },
+        {
+          "en": "✗ 她高兴很 → 她很高兴. Place 很 before the adjective.",
+          "es": "✗ 她高兴很 → 她很高兴. Coloca 很 antes del adjetivo."
         }
       ],
       "patterns": [
@@ -1072,6 +1093,17 @@
         {
           "type": "order",
           "sentenceId": "g25-1-2.6.1-1-example-3"
+        },
+        {
+          "type": "choose",
+          "sentenceId": "g25-1-2.6.1-1-example-1",
+          "wrongOrders": [
+            [
+              0,
+              2,
+              1
+            ]
+          ]
         }
       ]
     },
@@ -1378,8 +1410,12 @@
       },
       "commonErrors": [
         {
-          "en": "有 takes 没 rather than 不 for negation.",
-          "es": "Para negar 有 usa 没."
+          "en": "✗ 我不吃了饭 → 我没吃饭 for a meal that did not happen. Use 没 and omit verbal 了.",
+          "es": "✗ 我不吃了饭 → 我没吃饭 para una comida que no ocurrió. Usa 没 y omite 了 verbal."
+        },
+        {
+          "en": "✗ 我不有哥哥 → 我没有哥哥. Negate possession with 没有.",
+          "es": "✗ 我不有哥哥 → 我没有哥哥. Niega la posesión con 没有."
         }
       ],
       "patterns": [
@@ -1430,6 +1466,18 @@
         {
           "type": "order",
           "sentenceId": "g25-1-2.6.6-1-example-1"
+        },
+        {
+          "type": "choose",
+          "sentenceId": "g25-1-2.6.6-1-example-1",
+          "wrongOrders": [
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ]
         }
       ]
     },
@@ -1742,8 +1790,12 @@
       },
       "commonErrors": [
         {
-          "en": "For a past event that did not happen, use 没 and leave out this verbal 了.",
-          "es": "Para una acción pasada que no ocurrió, usa 没 y omite esta partícula verbal 了."
+          "en": "✗ 我昨天没去了 → 我昨天没去 for a trip that didn't happen yesterday. The combination changes the intended meaning.",
+          "es": "✗ 我昨天没去了 → 我昨天没去 si el viaje no ocurrió ayer. La combinación altera el sentido que quieres expresar."
+        },
+        {
+          "en": "✗ 我了学汉语 → 我学了汉语 for the completed event. Verbal 了 follows the verb.",
+          "es": "✗ 我了学汉语 → 我学了汉语 para una acción concluida. 了 verbal va después del verbo."
         }
       ],
       "patterns": [
@@ -1797,6 +1849,44 @@
         {
           "type": "order",
           "sentenceId": "g25-1-2.9.2-1-example-1"
+        },
+        {
+          "type": "choose",
+          "sentenceId": "g25-1-2.9.2-1-example-1",
+          "wrongOrders": [
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ]
+        }
+      ],
+      "aspectPairs": [
+        {
+          "completed": "aspect-pair-1-completed",
+          "change": "aspect-pair-1-change"
+        },
+        {
+          "completed": "aspect-pair-2-completed",
+          "change": "aspect-pair-2-change"
+        },
+        {
+          "completed": "aspect-pair-3-completed",
+          "change": "aspect-pair-3-change"
+        },
+        {
+          "completed": "aspect-pair-4-completed",
+          "change": "aspect-pair-4-change"
+        },
+        {
+          "completed": "aspect-pair-5-completed",
+          "change": "aspect-pair-5-change"
+        },
+        {
+          "completed": "aspect-pair-6-completed",
+          "change": "aspect-pair-6-change"
         }
       ]
     },
@@ -1815,8 +1905,12 @@
       },
       "commonErrors": [
         {
-          "en": "Pick the particle by what you are doing with the sentence, rather than adding 吗 to every question.",
-          "es": "Elige la partícula según lo que quieras expresar. Evita añadir 吗 a todas las preguntas."
+          "en": "✗ 你吗是学生 → 你是学生吗. The yes–no particle comes at the end.",
+          "es": "✗ 你吗是学生 → 你是学生吗. La partícula de pregunta va al final."
+        },
+        {
+          "en": "✗ 你叫什么吗 → 你叫什么. The question word already asks for missing information.",
+          "es": "✗ 你叫什么吗 → 你叫什么. El interrogativo ya pide la información que falta."
         }
       ],
       "patterns": [
@@ -1867,6 +1961,44 @@
         {
           "type": "order",
           "sentenceId": "g25-1-2.9.3-1-example-2"
+        },
+        {
+          "type": "choose",
+          "sentenceId": "g25-1-2.9.3-1-example-1",
+          "wrongOrders": [
+            [
+              0,
+              3,
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "aspectPairs": [
+        {
+          "completed": "aspect-pair-1-completed",
+          "change": "aspect-pair-1-change"
+        },
+        {
+          "completed": "aspect-pair-2-completed",
+          "change": "aspect-pair-2-change"
+        },
+        {
+          "completed": "aspect-pair-3-completed",
+          "change": "aspect-pair-3-change"
+        },
+        {
+          "completed": "aspect-pair-4-completed",
+          "change": "aspect-pair-4-change"
+        },
+        {
+          "completed": "aspect-pair-5-completed",
+          "change": "aspect-pair-5-change"
+        },
+        {
+          "completed": "aspect-pair-6-completed",
+          "change": "aspect-pair-6-change"
         }
       ]
     },
@@ -3027,13 +3159,17 @@
         "es": "Oración con predicado adjetival"
       },
       "explanation": {
-        "en": "An adjective can be the predicate. 很 is common in a neutral description and does not always mean «very».",
-        "es": "Un adjetivo puede ser el predicado. 很 es habitual en una descripción neutra y no siempre significa «muy»."
+        "en": "In a simple neutral adjective predicate, include 很 or another appropriate degree adverb. 很 often just makes the description neutral. A bare adjective can work in an explicit contrast or answer.",
+        "es": "En una oración descriptiva neutra con adjetivo predicativo, usa 很 u otro adverbio de grado adecuado. Aquí 很 suele cumplir una función neutra, sin intensificar. El adjetivo solo puede aparecer en un contraste o una respuesta con contexto."
       },
       "commonErrors": [
         {
-          "en": "Use 王兰很高兴 for a neutral description. Do not translate «está» as 是 here.",
-          "es": "Usa 王兰很高兴 en una descripción neutra. Aquí «está» no se traduce como 是."
+          "en": "✗ 我高兴 → 我很高兴 for a neutral description. Without 很 or another degree marker, the bare adjective often sounds contrastive and needs context.",
+          "es": "✗ 我高兴 → 我很高兴 en una descripción neutra. Sin 很 u otro marcador de grado, el adjetivo suele sonar contrastivo y necesita contexto."
+        },
+        {
+          "en": "✗ 我是很忙 → 我很忙 for a simple statement. Spanish estar does not require 是 here.",
+          "es": "✗ 我是很忙 → 我很忙 para una afirmación sencilla. El verbo «estar» del español no se traduce con 是 en este caso."
         }
       ],
       "patterns": [
@@ -3089,6 +3225,17 @@
         {
           "type": "order",
           "sentenceId": "g25-1-5.1.1-2-example-1"
+        },
+        {
+          "type": "choose",
+          "sentenceId": "g25-1-5.1.1-2-example-1",
+          "wrongOrders": [
+            [
+              0,
+              2,
+              1
+            ]
+          ]
         }
       ]
     },
@@ -4410,8 +4557,12 @@
       },
       "commonErrors": [
         {
-          "en": "Do not use verbal 了 merely because the Spanish translation uses a past tense.",
-          "es": "Evita usar la partícula verbal 了 solo porque la traducción española lleve un tiempo pasado."
+          "en": "✗ 爸爸了喝两杯茶 → 爸爸喝了两杯茶. Put the completed-event particle after 喝 and before the amount.",
+          "es": "✗ 爸爸了喝两杯茶 → 爸爸喝了两杯茶. Coloca la partícula después de 喝 y antes de la cantidad."
+        },
+        {
+          "en": "✗ 我昨天没买了一本书 → 我昨天没买书 for a purchase that didn't happen. Use 没 without verbal 了.",
+          "es": "✗ 我昨天没买了一本书 → 我昨天没买书 si la compra no ocurrió. Usa 没 sin 了 verbal."
         }
       ],
       "patterns": [
@@ -4465,6 +4616,47 @@
         {
           "type": "order",
           "sentenceId": "g25-1-6.1.1-1-example-1"
+        },
+        {
+          "type": "choose",
+          "sentenceId": "g25-1-6.1.1-1-example-1",
+          "wrongOrders": [
+            [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5,
+              6
+            ]
+          ]
+        }
+      ],
+      "aspectPairs": [
+        {
+          "completed": "aspect-pair-1-completed",
+          "change": "aspect-pair-1-change"
+        },
+        {
+          "completed": "aspect-pair-2-completed",
+          "change": "aspect-pair-2-change"
+        },
+        {
+          "completed": "aspect-pair-3-completed",
+          "change": "aspect-pair-3-change"
+        },
+        {
+          "completed": "aspect-pair-4-completed",
+          "change": "aspect-pair-4-change"
+        },
+        {
+          "completed": "aspect-pair-5-completed",
+          "change": "aspect-pair-5-change"
+        },
+        {
+          "completed": "aspect-pair-6-completed",
+          "change": "aspect-pair-6-change"
         }
       ]
     },
@@ -4483,8 +4675,12 @@
       },
       "commonErrors": [
         {
-          "en": "In 天气冷了 it is now cold or colder. Final 了 does not mark a completed action here.",
-          "es": "En 天气冷了 ahora hace frío o más frío. Aquí la partícula final 了 no marca una acción concluida."
+          "en": "✗ 天气了冷 → 天气冷了. Here the new situation is expressed by 了 at the end.",
+          "es": "✗ 天气了冷 → 天气冷了. Aquí 了 va al final e indica que la situación cambió."
+        },
+        {
+          "en": "Moving 了 away from the end can change the meaning. 我不去了 means «I’m not going anymore»; 我没去 simply says you did not go.",
+          "es": "Cambiar la posición de 了 puede cambiar el sentido. 我不去了 significa «ya no voy». 我没去 indica que no fuiste."
         }
       ],
       "patterns": [
@@ -4538,6 +4734,43 @@
         {
           "type": "order",
           "sentenceId": "g25-1-6.1.2-1-example-3"
+        },
+        {
+          "type": "choose",
+          "sentenceId": "g25-1-6.1.2-1-example-1",
+          "wrongOrders": [
+            [
+              0,
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "aspectPairs": [
+        {
+          "completed": "aspect-pair-1-completed",
+          "change": "aspect-pair-1-change"
+        },
+        {
+          "completed": "aspect-pair-2-completed",
+          "change": "aspect-pair-2-change"
+        },
+        {
+          "completed": "aspect-pair-3-completed",
+          "change": "aspect-pair-3-change"
+        },
+        {
+          "completed": "aspect-pair-4-completed",
+          "change": "aspect-pair-4-change"
+        },
+        {
+          "completed": "aspect-pair-5-completed",
+          "change": "aspect-pair-5-change"
+        },
+        {
+          "completed": "aspect-pair-6-completed",
+          "change": "aspect-pair-6-change"
         }
       ]
     },

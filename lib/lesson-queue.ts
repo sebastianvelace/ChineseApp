@@ -27,6 +27,7 @@ export function itemKey(item: ExerciseItem): string {
       return `${item.type}:${item.itemIds.join(",")}`;
     case "build":
     case "blank":
+    case "choose-sentence":
     case "line":
       return `${item.type}:${item.sentenceId}`;
   }

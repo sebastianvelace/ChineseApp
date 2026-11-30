@@ -73,6 +73,10 @@ export function referenceProblems({ files, curriculum, words, characters, points
   for (const point of points) {
     for (const id of point.examples ?? []) requireRef(sentenceById, id, point.id);
     for (const id of point.contrastWith ?? []) requireRef(pointById, id, point.id);
+    for (const pair of point.aspectPairs ?? []) {
+      requireRef(sentenceById, pair.completed, point.id);
+      requireRef(sentenceById, pair.change, point.id);
+    }
     for (const id of Object.values(point.taughtIn ?? {})) {
       if (lessonById.get(id)?.grammarPointId !== point.id) errors.push(`${point.id} is not assigned in ${id}`);
     }
@@ -84,6 +88,17 @@ export function referenceProblems({ files, curriculum, words, characters, points
         const token = sentence.tokens.filter(({ kind }) => kind !== "punct")[exercise.blankAt];
         if (!token || !exercise.options.includes(token.text) || new Set(exercise.options).size !== exercise.options.length) {
           errors.push(`${point.id} has an invalid cloze exercise for ${sentence.id}`);
+        }
+      } else if (exercise.type === "choose") {
+        const tokens = sentence.tokens.filter(({ kind }) => kind !== "punct");
+        const choices = new Set([tokens.map(({ text }) => text).join("")]);
+        if (!exercise.wrongOrders?.length) errors.push(`${point.id} requires a sentence distractor`);
+        for (const order of exercise.wrongOrders ?? []) {
+          const text = order.map((index) => tokens[index]?.text).join("");
+          if (order.length !== tokens.length || new Set(order).size !== tokens.length || order.some((index) => !Number.isInteger(index) || !tokens[index]) || choices.has(text)) {
+            errors.push(`${point.id} has an invalid sentence distractor for ${sentence.id}`);
+          }
+          choices.add(text);
         }
       } else if (exercise.type !== "order" || sentence.tokens.filter(({ kind }) => kind !== "punct").length < 2) {
         errors.push(`${point.id} requires at least two tiles for the order exercise`);

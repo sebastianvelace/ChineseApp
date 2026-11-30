@@ -4653,6 +4653,99 @@
             "es": "La clase termina a las diez. Wang Lan y yo desayunamos juntos."
           },
           "review": "pending"
+        },
+        {
+          "id": "read25-11-extended-1",
+          "hanzi": "今天的汉语课很好，我还想和同学读书。",
+          "pinyin": "jīntiān de Hànyǔ kè hěn hǎo, wǒ hái xiǎng hé tóngxué dúshū.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "wordId": "w-今天-jin1tian1",
+              "pinyin": "jīntiān"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "汉语",
+              "wordId": "w-汉语-han4yu3",
+              "pinyin": "Hànyǔ"
+            },
+            {
+              "kind": "word",
+              "text": "课",
+              "wordId": "w-课-ke4",
+              "pinyin": "kè"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "还",
+              "wordId": "w-还-hai2",
+              "pinyin": "hái"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "同学",
+              "wordId": "w-同学-tong2xue2",
+              "pinyin": "tóngxué"
+            },
+            {
+              "kind": "word",
+              "text": "读书",
+              "wordId": "w-读书-du2shu1",
+              "pinyin": "dúshū"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1-2025",
+          "translation": {
+            "en": "Today's Chinese class was good. I'd like to read more with my classmates.",
+            "es": "La clase de chino de hoy estuvo bien. Quiero seguir leyendo con mis compañeros."
+          },
+          "review": "pending"
         }
       ],
       "review": "pending",
@@ -5059,6 +5152,103 @@
           "translation": {
             "en": "Li Ming: Yes. They are teachers at our school.",
             "es": "Li Ming: Sí. Son profesores de nuestra escuela."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-12-extended-1",
+          "hanzi": "李明：我和他们在学校学汉语。我们现在去学校。",
+          "pinyin": "Lǐ Míng: wǒ hé tāmen zài xuéxiào xué Hànyǔ. wǒmen xiànzài qù xuéxiào.",
+          "tokens": [
+            {
+              "kind": "support",
+              "text": "李明",
+              "supportId": "w-李明-li3ming2",
+              "pinyin": "Lǐ Míng"
+            },
+            {
+              "kind": "punct",
+              "text": "："
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "他们",
+              "wordId": "w-他们-ta1men5",
+              "pinyin": "tāmen"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "word",
+              "text": "学",
+              "wordId": "w-学-xue2",
+              "pinyin": "xué"
+            },
+            {
+              "kind": "word",
+              "text": "汉语",
+              "wordId": "w-汉语-han4yu3",
+              "pinyin": "Hànyǔ"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "现在",
+              "wordId": "w-现在-xian4zai4",
+              "pinyin": "xiànzài"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1-2025",
+          "translation": {
+            "en": "Li Ming: I study Chinese with them at the school. We're going there now.",
+            "es": "Li Ming: Estudio chino con ellos en la escuela. Ahora vamos para allá."
           },
           "review": "pending"
         }
@@ -5548,6 +5738,77 @@
             "es": "La ropa nueva se ve bonita. Yo también quiero comprar una prenda."
           },
           "review": "pending"
+        },
+        {
+          "id": "read25-13-extended-1",
+          "hanzi": "姐姐说这家商店的衣服很好看。",
+          "pinyin": "jiějie shuō zhè jiā shāngdiàn de yīfu hěn hǎokàn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "姐姐",
+              "wordId": "w-姐姐-jie3jie5",
+              "pinyin": "jiějie"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "wordId": "w-说-shuo1",
+              "pinyin": "shuō"
+            },
+            {
+              "kind": "word",
+              "text": "这",
+              "wordId": "w-这-zhe4",
+              "pinyin": "zhè"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "word",
+              "text": "商店",
+              "wordId": "w-商店-shang1dian4",
+              "pinyin": "shāngdiàn"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "衣服",
+              "wordId": "w-衣服-yi1fu5",
+              "pinyin": "yīfu"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "好看",
+              "wordId": "w-好看-hao3kan4",
+              "pinyin": "hǎokàn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1-2025",
+          "translation": {
+            "en": "My older sister says the clothes at this shop look nice.",
+            "es": "Mi hermana mayor dice que la ropa de esta tienda es bonita."
+          },
+          "review": "pending"
         }
       ],
       "review": "pending",
@@ -5975,6 +6236,59 @@
           "acceptedAnswers": [
             "爸爸下午开车回家，我坐出租车去饭店。"
           ]
+        },
+        {
+          "id": "read25-14-extended-1",
+          "hanzi": "妈妈明天坐火车回家。",
+          "pinyin": "māma míngtiān zuò huǒchē huí jiā.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "wordId": "w-妈妈-ma1ma5",
+              "pinyin": "māma"
+            },
+            {
+              "kind": "word",
+              "text": "明天",
+              "wordId": "w-明天-ming2tian1",
+              "pinyin": "míngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "坐",
+              "wordId": "w-坐-zuo4",
+              "pinyin": "zuò"
+            },
+            {
+              "kind": "word",
+              "text": "火车",
+              "wordId": "w-火车-huo3che1",
+              "pinyin": "huǒchē"
+            },
+            {
+              "kind": "word",
+              "text": "回",
+              "wordId": "w-回-hui2",
+              "pinyin": "huí"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1-2025",
+          "translation": {
+            "en": "Tomorrow Mom will take the train home.",
+            "es": "Mañana mamá volverá a casa en tren."
+          },
+          "review": "pending"
         }
       ],
       "review": "pending",
@@ -6421,6 +6735,69 @@
             "es": "Wang Lan: No sé. Su celular está en casa."
           },
           "review": "pending"
+        },
+        {
+          "id": "read25-15-extended-1",
+          "hanzi": "李明：我现在给王老师打电话。",
+          "pinyin": "Lǐ Míng: wǒ xiànzài gěi Wáng lǎoshī dǎ diànhuà.",
+          "tokens": [
+            {
+              "kind": "support",
+              "text": "李明",
+              "supportId": "w-李明-li3ming2",
+              "pinyin": "Lǐ Míng"
+            },
+            {
+              "kind": "punct",
+              "text": "："
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "现在",
+              "wordId": "w-现在-xian4zai4",
+              "pinyin": "xiànzài"
+            },
+            {
+              "kind": "word",
+              "text": "给",
+              "wordId": "w-给-gei3",
+              "pinyin": "gěi"
+            },
+            {
+              "kind": "support",
+              "text": "王",
+              "supportId": "w-王-wang2",
+              "pinyin": "Wáng"
+            },
+            {
+              "kind": "word",
+              "text": "老师",
+              "wordId": "w-老师-lao3shi1",
+              "pinyin": "lǎoshī"
+            },
+            {
+              "kind": "word",
+              "text": "打电话",
+              "wordId": "w-打电话-da3dian4hua4",
+              "pinyin": "dǎ diànhuà"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1-2025",
+          "translation": {
+            "en": "Li Ming: I'm calling Teacher Wang now.",
+            "es": "Li Ming: Ahora voy a llamar a la profesora Wang."
+          },
+          "review": "pending"
         }
       ],
       "review": "pending",
@@ -6860,6 +7237,65 @@
           "acceptedAnswers": [
             "弟弟晚上想在家看电视，我想再听一下电影里的歌。"
           ]
+        },
+        {
+          "id": "read25-16-extended-1",
+          "hanzi": "我也想和弟弟唱歌。",
+          "pinyin": "wǒ yě xiǎng hé dìdi chàng gē.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "弟弟",
+              "wordId": "w-弟弟-di4di5",
+              "pinyin": "dìdi"
+            },
+            {
+              "kind": "word",
+              "text": "唱",
+              "wordId": "w-唱-chang4",
+              "pinyin": "chàng"
+            },
+            {
+              "kind": "word",
+              "text": "歌",
+              "wordId": "w-歌-ge1",
+              "pinyin": "gē"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1-2025",
+          "translation": {
+            "en": "I also want to sing with my younger brother.",
+            "es": "También quiero cantar con mi hermano menor."
+          },
+          "review": "pending"
         }
       ],
       "review": "pending",
@@ -7260,6 +7696,81 @@
           "translation": {
             "en": "It's raining. Let's read at home.",
             "es": "Está lloviendo. Leamos en casa."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-17-extended-1",
+          "hanzi": "妹妹不想读书，想在家看电影。",
+          "pinyin": "mèimei bù xiǎng dúshū, xiǎng zài jiā kàn diànyǐng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "妹妹",
+              "wordId": "w-妹妹-mei4mei5",
+              "pinyin": "mèimei"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "读书",
+              "wordId": "w-读书-du2shu1",
+              "pinyin": "dúshū"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "wordId": "w-看-kan4",
+              "pinyin": "kàn"
+            },
+            {
+              "kind": "word",
+              "text": "电影",
+              "wordId": "w-电影-dian4ying3",
+              "pinyin": "diànyǐng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1-2025",
+          "translation": {
+            "en": "My younger sister doesn't want to read. She wants to watch a movie at home.",
+            "es": "Mi hermana menor no quiere leer. Quiere ver una película en casa."
           },
           "review": "pending"
         }
@@ -7690,6 +8201,65 @@
           "translation": {
             "en": "In the afternoon she says she feels fine. We are all happy.",
             "es": "Por la tarde dice que ya está bien. Todos nos alegramos."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-18-extended-1",
+          "hanzi": "我和爸爸在家吃晚饭。",
+          "pinyin": "wǒ hé bàba zài jiā chī wǎnfàn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "爸爸",
+              "wordId": "w-爸爸-ba4ba5",
+              "pinyin": "bàba"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "wordId": "w-吃-chi1",
+              "pinyin": "chī"
+            },
+            {
+              "kind": "word",
+              "text": "晚饭",
+              "wordId": "w-晚饭-wan3fan4",
+              "pinyin": "wǎnfàn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1-2025",
+          "translation": {
+            "en": "Dad and I have dinner at home.",
+            "es": "Papá y yo cenamos en casa."
           },
           "review": "pending"
         }
@@ -8130,6 +8700,91 @@
           "translation": {
             "en": "Li Ming says: Your phone is on the table, under the book.",
             "es": "Li Ming responde: Tu celular está en la mesa, debajo del libro."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-19-extended-1",
+          "hanzi": "王兰说：谢谢！我现在可以给妈妈打电话了。",
+          "pinyin": "Wáng Lán shuō: xièxie! wǒ xiànzài kěyǐ gěi māma dǎ diànhuà le.",
+          "tokens": [
+            {
+              "kind": "support",
+              "text": "王兰",
+              "supportId": "w-王兰-wang2lan2",
+              "pinyin": "Wáng Lán"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "wordId": "w-说-shuo1",
+              "pinyin": "shuō"
+            },
+            {
+              "kind": "punct",
+              "text": "："
+            },
+            {
+              "kind": "word",
+              "text": "谢谢",
+              "wordId": "w-谢谢-xie4xie5",
+              "pinyin": "xièxie"
+            },
+            {
+              "kind": "punct",
+              "text": "！"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "现在",
+              "wordId": "w-现在-xian4zai4",
+              "pinyin": "xiànzài"
+            },
+            {
+              "kind": "word",
+              "text": "可以",
+              "wordId": "w-可以-ke3yi3",
+              "pinyin": "kěyǐ"
+            },
+            {
+              "kind": "word",
+              "text": "给",
+              "wordId": "w-给-gei3",
+              "pinyin": "gěi"
+            },
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "wordId": "w-妈妈-ma1ma5",
+              "pinyin": "māma"
+            },
+            {
+              "kind": "word",
+              "text": "打电话",
+              "wordId": "w-打电话-da3dian4hua4",
+              "pinyin": "dǎ diànhuà"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk1-2025",
+          "translation": {
+            "en": "Wang Lan says: Thanks! I can call Mom now.",
+            "es": "Wang Lan dice: ¡Gracias! Ahora ya puedo llamar a mamá."
           },
           "review": "pending"
         }

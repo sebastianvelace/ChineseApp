@@ -15,6 +15,10 @@ for (const unit of units) {
 for (const point of model.points) {
   const unit = unitOfLesson.get(point.taughtIn?.hsk);
   if (unit) for (const id of point.examples ?? []) unitOfSentence.set(id, unit);
+  if (unit) for (const pair of point.aspectPairs ?? []) {
+    unitOfSentence.set(pair.completed, unit);
+    unitOfSentence.set(pair.change, unit);
+  }
 }
 const queue = new Map();
 function enqueue(unit, note) {

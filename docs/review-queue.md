@@ -365,6 +365,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read25-11-s2` 上午八点，我和同学去学校上课。
 - `read25-11-s3` 我们和王老师读书、写汉字。
 - `read25-11-s4` 十点下课，我和王兰吃早饭。
+- `read25-11-extended-1` 今天的汉语课很好，我还想和同学读书。
 - `h25-u11-dialogue-1` 你今天上什么课？ (accepted variants: 今天你上什么课？)
 - `h25-u11-dialogue-2` 我上汉语课。
 - `w-大学-da4xue2` 大学 (dàxué)
@@ -406,6 +407,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read25-12-s2` 李明：学校在这边，饭店在那边。
 - `read25-12-s3` 王兰：饭店外边有两个人。他们是老师吗？
 - `read25-12-s4` 李明：是。他们是我们学校的老师。
+- `read25-12-extended-1` 李明：我和他们在学校学汉语。我们现在去学校。
 - `h25-u12-dialogue-1` 请问，学校在哪里？
 - `h25-u12-dialogue-2` 在这里，饭店后面。
 - `w-边-bian1` 边 (biān)
@@ -451,6 +453,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read25-13-s2` 我问一件衣服多少钱。这件衣服一百元。
 - `read25-13-s3` 姐姐说太贵了。她买了一件便宜的。
 - `read25-13-s4` 新衣服很好看。我也想买一件。
+- `read25-13-extended-1` 姐姐说这家商店的衣服很好看。
 - `h25-u13-dialogue-1` 请问，这件衣服多少钱？
 - `h25-u13-dialogue-2` 八十元。
 - `w-百-bai3` 百 (bǎi)
@@ -493,6 +496,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read25-14-s2` 爸爸在火车站外边。他开车来。
 - `read25-14-s3` 我们坐爸爸的车去学校。
 - `read25-14-s4` 下午爸爸开车回家，我坐出租车去饭店。 (accepted variants: 爸爸下午开车回家，我坐出租车去饭店。)
+- `read25-14-extended-1` 妈妈明天坐火车回家。
 - `h25-u14-dialogue-1` 你怎么回家？
 - `h25-u14-dialogue-2` 我坐出租车回家。
 - `w-到-dao4` 到 (dào)
@@ -528,6 +532,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read25-15-s2` 王兰：我在学校外边。我没听见，你说什么？
 - `read25-15-s3` 李明：王老师在学校吗？我想给她打电话。
 - `read25-15-s4` 王兰：我不知道。她的手机在家。
+- `read25-15-extended-1` 李明：我现在给王老师打电话。
 - `h25-u15-dialogue-1` 喂，你是王兰吗？
 - `h25-u15-dialogue-2` 是。你是李明吗？
 - `w-电话-dian4hua4` 电话 (diànhuà)
@@ -566,6 +571,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read25-16-s2` 下午两点去，四点回家。
 - `read25-16-s3` 电影很好看，电影里的歌也好听。
 - `read25-16-s4` 晚上弟弟想在家看电视，我想再听一下电影里的歌。 (accepted variants: 弟弟晚上想在家看电视，我想再听一下电影里的歌。)
+- `read25-16-extended-1` 我也想和弟弟唱歌。
 - `h25-u16-dialogue-1` 电影好看吗？
 - `h25-u16-dialogue-2` 很好看。我想再看。
 - `w-唱-chang4` 唱 (chàng)
@@ -598,15 +604,29 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-1-6.1.3-1-example-1` 她在读书。
 - `g25-1-6.1.3-1-example-2` 大家正在喝茶。
 - `g25-1-6.1.3-1-example-3` 我正在找手机。
+- `aspect-pair-1-completed` 我吃了早饭。
+- `aspect-pair-1-change` 我吃早饭了。
+- `aspect-pair-2-completed` 爸爸喝了茶。
+- `aspect-pair-2-change` 爸爸喝茶了。
+- `aspect-pair-3-completed` 姐姐买了书。
+- `aspect-pair-3-change` 姐姐买书了。
+- `aspect-pair-4-completed` 弟弟看了电影。
+- `aspect-pair-4-change` 弟弟看电影了。
+- `aspect-pair-5-completed` 妹妹读了书。
+- `aspect-pair-5-change` 妹妹读书了。
+- `aspect-pair-6-completed` 他写了汉字。
+- `aspect-pair-6-change` 他写汉字了。
 - `hsk1-u03-l3-s05` 你是医生吗？ (accepted variants: 你是不是医生？)
 - `read25-17-s1` 昨天的天气非常热，今天很冷。
 - `read25-17-s2` 早上外边下雨了，我和妹妹在家。
 - `read25-17-s3` 妹妹想去学校，我说今天是星期天。
 - `read25-17-s4` 下雨了，我们就在家读书吧。
+- `read25-17-extended-1` 妹妹不想读书，想在家看电影。
 - `read25-18-s1` 妈妈今天生病了。上午我和她去医院。
 - `read25-18-s2` 医生说她可以回家休息。
 - `read25-18-s3` 中午我给妈妈一杯水。她喝了水就睡觉。
 - `read25-18-s4` 下午她说没事了。我们都很高兴。
+- `read25-18-extended-1` 我和爸爸在家吃晚饭。
 - `h25-u17-dialogue-1` 今天外边冷吗？
 - `h25-u17-dialogue-2` 很冷。下雨了。
 - `h25-u18-dialogue-1` 你今天去医院吗？ (accepted variants: 今天你去医院吗？)
@@ -642,6 +662,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read25-19-s2` 桌子上有一本书，椅子下有一杯水。
 - `read25-19-s3` 她问李明：你看见我的手机了吗？
 - `read25-19-s4` 李明说：你的手机在桌子上，书下面。
+- `read25-19-extended-1` 王兰说：谢谢！我现在可以给妈妈打电话了。
 - `read25-20-s1` 今天下午我和王兰在饭店吃饭。
 - `read25-20-s2` 我觉得这里的面条儿很好吃，王兰也喜欢。
 - `read25-20-s3` 她说星期天还想来。我们星期天中午见吧。
@@ -818,9 +839,16 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `hsk1-u08-l3-s04` 他下午五点回家。 (accepted variants: 下午他五点回家。)
 - `hsk1-u08-d01-l03` 你下午几点回家？ (accepted variants: 下午你几点回家？)
 
+## hsk1-u09
+
+- `read-shop-extended-1` 我很喜欢这个商店。朋友也想买杯子。她想买一个，我想买两个杯子。
+- `read-shop-extended-2` 我们很喜欢这两个杯子。
+
 ## hsk1-u11
 
+- `read-family-extended-1` 我爸爸喜欢我们的家，我妈妈也很喜欢我们的家。
 - `read-beijing-s05` 我们去饭店吃中国菜。
+- `read-beijing-extended-1` 我和朋友都想去北京。我们想在北京见朋友，也想去饭店吃菜。
 
 ## hsk1-u12
 
@@ -829,8 +857,14 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 ## hsk1-u13
 
+- `read-weekend-extended-1` 朋友也喜欢看电影。我们明天想去朋友家看电视。
+- `read-weekend-extended-2` 我们都很喜欢看电视。
 - `hsk1-u13-d01-l05` 我们去看电影，好吗？
 - `hsk1-u13-d01-l06` 好！
+
+## hsk1-u14
+
+- `read-tea-extended-1` 我的朋友喜欢喝茶，我也很喜欢和朋友喝茶。
 
 ## ev-u01
 
