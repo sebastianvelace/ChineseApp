@@ -68,7 +68,8 @@ test("an old unit pass restores vocabulary without rewriting XP and only fully k
 const CORE_EARLY = ["这", "那", "喜欢", "爱", "吃饭", "水", "会", "能", "工作", "住", "想", "要", "在", "有"];
 
 test("everyday-critical words are introduced before unit 8 in both routes", () => {
-  const byHanzi = new Map(lexicon.words.map((word) => [word.hanzi, word.id]));
+  const byHanzi = new Map<string, string>();
+  for (const word of lexicon.words) if (!byHanzi.has(word.hanzi)) byHanzi.set(word.hanzi, word.id);
   for (const track of allTracks()) {
     const units = track.levels[0].units;
     const cutoff = units.findIndex((unit) => unit.order === 8);

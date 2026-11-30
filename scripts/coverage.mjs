@@ -79,7 +79,10 @@ export function computeCoverage(model, { practiced, hasStroke }, trackId = "hsk"
       const index = offset + 1;
       if (canonicalIds.length) present.add(index);
       const entries = canonicalIds.flatMap((id) => introductions.get(id) ?? []);
-      if (entries.length === 1 && entries[0].level === level) taught.add(index);
+      // Taught once in its own level, or earlier (an HSK 1 support word the syllabus lists in HSK 2).
+      const own = entries.filter((row) => row.level === level);
+      const earlier = entries.filter((row) => row.level < level);
+      if ((own.length === 1 && !earlier.length) || (!own.length && earlier.length)) taught.add(index);
       else if (entries.length > 1 && !duplicates.some(([id]) => id === official)) {
         duplicates.push([official, entries]);
       }

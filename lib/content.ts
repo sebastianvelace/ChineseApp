@@ -126,7 +126,8 @@ export function getLearnable(id: string): Learnable | undefined {
 
 const learnableIdByHanzi = new Map<string, string>();
 for (const word of words) {
-  if (word.kind === "hsk" || !learnableIdByHanzi.has(word.hanzi)) learnableIdByHanzi.set(word.hanzi, word.id);
+  // The first entry with this spelling is the one taught first. A later one (an HSK 2 sense of 多 or 那) must not replace it.
+  if (!learnableIdByHanzi.has(word.hanzi)) learnableIdByHanzi.set(word.hanzi, word.id);
 }
 
 /** The word (or support item) written this way, if the course has one. */
