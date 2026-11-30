@@ -73,7 +73,14 @@ export default function PracticePage() {
           ))}
         </ul>
       </section>
-      {words.length ? <h2 className="mt-8 font-semibold">{t("practice.words")} · {words.length}</h2> : null}
+      {words.length ? (
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-x-3">
+          <h2 className="font-semibold">{t("practice.words")} · {words.length}</h2>
+          <Link href="/app/practice/characters" onClick={(event) => openOffline(event, "/app/practice/characters")} className="pressable inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-secondary-strong hover:bg-secondary-soft">
+            {t("characters.title")}
+          </Link>
+        </div>
+      ) : null}
       {words.length ? <input className="mt-3 w-full rounded-xl border border-line bg-surface px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => setQuery(e.target.value)} /> : null}
       {query.trim() && filtered.length === 0 ? <p className="mt-3 text-base text-muted">{t("practice.noMatch")}</p> : null}
       <ul className="mt-3 flex flex-col gap-2">

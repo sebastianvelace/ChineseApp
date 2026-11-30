@@ -1,7 +1,7 @@
 import { allUnits } from "./content";
 import { publishedHskLevels } from "./hsk-progress";
 
-const PAGES = ["/app/learn", "/app/practice", "/app/practice/session", "/app/me", "/app/read", "/app/pinyin", "/app/grammar", "/app/situations"];
+const PAGES = ["/app/learn", "/app/practice", "/app/practice/session", "/app/practice/characters", "/app/me", "/app/read", "/app/pinyin", "/app/grammar", "/app/situations"];
 
 export function shellPages(): string[] {
   return [...PAGES, ...publishedHskLevels.map((level) => `/app/progress/${level}`), ...allUnits().map((unit) => `/app/unit/${unit.id}`)];

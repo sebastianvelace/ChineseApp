@@ -135,6 +135,21 @@ export function learnableByHanzi(hanzi: string): Learnable | undefined {
   return id ? getLearnable(id) : undefined;
 }
 
+export type CharacterCue = { char: string; pinyin: string; gloss: Localized; context?: string };
+
+/** Prefer the lesson word's reading, and label compound meanings as context. */
+export function characterCue(char: string, itemId?: string): CharacterCue | undefined {
+  const source = itemId ? wordById.get(canonicalContentId(itemId)) : undefined;
+  const syllable = source?.syllables.find(({ hanzi }) => hanzi === char);
+  const exact = source?.hanzi === char ? getLearnable(source.id) : learnableByHanzi(char);
+  if (exact && (!syllable || exact.pinyinNumbered === syllable.numbered)) {
+    return { char, pinyin: exact.pinyin, gloss: exact.gloss };
+  }
+  const word = source && getLearnable(source.id);
+  if (!word || !syllable) return undefined;
+  return { char, pinyin: syllable.pinyin, gloss: word.gloss, context: word.hanzi };
+}
+
 const names = new Set((namesJson as { names: string[] }).names);
 
 /** Proper names (李明, 王兰…): glossed where they appear, never vocabulary to learn first. */

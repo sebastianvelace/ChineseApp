@@ -17,6 +17,8 @@ export type DrillQuestion = {
   body?: React.ReactNode;
   /** Mandarin text to play; plays once on show when autoplay is set. */
   speak?: string;
+  /** Optional pronunciation withheld until the learner answers. */
+  answerSpeak?: string;
   autoplay?: boolean;
   /** Multiple choice. Omit and give `check` for a typed answer. */
   options?: DrillOption[];
@@ -79,6 +81,7 @@ export function Drill({ title, questions, onExit, onFinish, onAgain }: { title: 
   }
 
   const chosen = question.options?.find((option) => option.value === picked);
+  const answerSpeech = question.answerSpeak ?? question.speak;
   return (
     <main className="flex min-h-full flex-col px-5 py-4">
       <div className="mb-3 flex items-center gap-3">
@@ -147,7 +150,7 @@ export function Drill({ title, questions, onExit, onFinish, onAgain }: { title: 
             {result.ok ? <Check size={18} aria-hidden /> : null}
             {result.ok ? t("lesson.correct") : t("lesson.wrong")}
             {question.reveal ? <span className="font-[family-name:var(--font-hanzi)] text-ink"> · {question.reveal}</span> : null}
-            {question.speak ? <SpeechButton key={`${question.key}:again`} text={question.speak} /> : null}
+            {answerSpeech ? <SpeechButton key={`${question.key}:again`} text={answerSpeech} /> : null}
           </p>
           {!result.ok && chosen?.why ? <p className="mt-1 text-base text-muted">{withHanzi(chosen.why)}</p> : null}
           {result.note ? <p className="mt-1 text-base text-muted">{result.note}</p> : null}

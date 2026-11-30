@@ -13,7 +13,7 @@ import { useProgress } from "@/lib/progress";
 import { openOffline, warmAppShell } from "@/lib/warm-shell";
 
 /** Full-screen pages without the tab bar: the landing, sign-in, onboarding and anything with its own exit. */
-const HIDE = [/^\/$/, /^\/app\/login$/, /^\/app\/lesson\//, /^\/app\/talk\//, /^\/app\/onboarding$/, /^\/app\/practice\/session/, /^\/app\/placement$/, /^\/app\/test\//, /^\/app\/exam\//];
+const HIDE = [/^\/$/, /^\/app\/login$/, /^\/app\/lesson\//, /^\/app\/talk\//, /^\/app\/onboarding$/, /^\/app\/practice\/(session|characters)/, /^\/app\/placement$/, /^\/app\/test\//, /^\/app\/exam\//];
 
 export function Shell({ children }: { children: React.ReactNode }) {
   const account = useAccount();

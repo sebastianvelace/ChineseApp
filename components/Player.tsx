@@ -601,7 +601,7 @@ function Card({
   }
 
   if (item.type === "stroke") {
-    return <StrokePad char={item.char} disabled={!!checked} onResult={(ok, _mistakes, how) => onResolved(ok, item.char, how === "clean" ? undefined : how)} />;
+    return <StrokePad char={item.char} itemId={item.itemId} disabled={!!checked} onResult={(ok, _mistakes, how) => onResolved(ok, item.char, how === "clean" ? undefined : how)} />;
   }
 
   if (item.type === "match") {

@@ -1,7 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { SpeechButton } from "@/components/SpeechButton";
+import { characterCue } from "@/lib/content";
 import { useT } from "@/lib/i18n";
+import { useProgress } from "@/lib/progress";
 
 type StrokeInfo = { strokeNum: number; strokesRemaining: number; totalMistakes: number };
 type QuizOptions = {
@@ -54,6 +57,7 @@ function loadStrokeData(glyph: string, onLoad: (data: never) => void, onErr: (er
 
 type StrokePadProps = {
   char: string;
+  itemId?: string;
   disabled: boolean;
   /** Mistakes counts wrong strokes. A skip reports ok=false; "assisted" means it was drawn after "Show me". */
   onResult: (ok: boolean, mistakes: number, how: StrokeHow) => void;
@@ -73,11 +77,14 @@ function gridSize(host: HTMLElement | null): number {
 
 function StrokePadInner({
   char,
+  itemId,
   disabled,
   onResult,
   mode = "trace",
 }: StrokePadProps) {
   const t = useT();
+  const { locale } = useProgress();
+  const cue = mode === "trace" ? characterCue(char, itemId) : undefined;
   const host = useRef<HTMLDivElement>(null);
   const writer = useRef<Writer | null>(null);
   const onResultRef = useRef(onResult);
@@ -224,7 +231,16 @@ function StrokePadInner({
     <div className="flex flex-col items-center">
       <p className="text-center text-base font-semibold">{t(mode === "recall" ? "stroke.recallPrompt" : "stroke.prompt")}</p>
       <p className="mt-1 text-center text-sm text-muted">{t("stroke.how")}</p>
-      {mode === "recall" ? null : <p className="mt-2 text-center font-[family-name:var(--font-hanzi)] text-[22px] font-medium text-ink">{char}</p>}
+      {mode === "trace" ? (
+        <div className="mt-2 text-center" data-character-cue>
+          <div className="flex items-center justify-center gap-2">
+            <span lang="zh-CN" className="font-[family-name:var(--font-hanzi)] text-3xl font-medium text-ink">{char}</span>
+            {cue ? <span className="text-lg font-semibold text-ink">{cue.pinyin}</span> : null}
+            <SpeechButton text={cue?.context ?? char} />
+          </div>
+          {cue ? <p className="text-sm text-muted">{cue.context ? t("stroke.context", { word: cue.context, meaning: cue.gloss[locale] }) : cue.gloss[locale]}</p> : null}
+        </div>
+      ) : null}
       {/* touch-action: none keeps a finger drawing on the grid instead of scrolling the page. */}
       <div
         ref={host}

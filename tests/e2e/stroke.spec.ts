@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { finishOnboarding, withChineseVoice } from "./helpers";
 import { assembleLesson } from "@/lib/assemble";
-import { allRadicals, contentTokens, getLearnable, getSentence } from "@/lib/content";
+import { allRadicals, characterCue, contentTokens, getLearnable, getSentence } from "@/lib/content";
 
 const TONES = ["", "1 · high", "2 · rising", "3 · low", "4 · falling", "5 · neutral"];
 const LESSON = "h25-u01-l1";
@@ -63,6 +63,11 @@ test("Show me and Skip on strokes do not fail or repeat the lesson, and the coun
       const status = page.locator("[data-stroke-status]");
       await expect(status).toContainText(/Stroke 0 of \d+/);
       if (strokes === 1) {
+        const cue = characterCue(item.char, item.itemId)!;
+        const prompt = page.locator("[data-character-cue]");
+        await expect(prompt).toContainText(cue.pinyin);
+        await expect(prompt).toContainText(cue.gloss.en);
+        await expect(prompt.getByRole("button", { name: "Play pronunciation" })).toBeVisible();
         await page.getByRole("button", { name: "Show me" }).click();
         // The counter follows the drawing instead of staying at 0.
         await expect(status).toContainText(/Stroke [1-9]\d* of \d+/, { timeout: 15_000 });
