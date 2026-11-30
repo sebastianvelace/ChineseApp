@@ -11,7 +11,8 @@
         "en": "Study all 300 entries in the 2025 HSK 1 syllabus with reading, grammar, and writing practice."
       },
       "levelIds": [
-        "hsk1-2025"
+        "hsk1-2025",
+        "hsk2-2025"
       ],
       "archivedLevelIds": [
         "hsk1"

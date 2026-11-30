@@ -1,0 +1,912 @@
+{
+  "dialogues": [
+    {
+      "id": "h2-u01-dialogue",
+      "unitId": "h2-u01",
+      "lines": [
+        {
+          "hanzi": "你怎么了？",
+          "pinyin": "nǐ zěnme le?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "怎么",
+              "wordId": "w-怎么-zen3me5",
+              "pinyin": "zěnme"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "What's wrong?",
+            "es": "¿Qué te pasa?"
+          },
+          "review": "pending",
+          "id": "h2-u01-dialogue-1",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我头疼，身体不舒服。",
+          "pinyin": "wǒ tóu téng, shēntǐ bù shūfu.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "头",
+              "wordId": "w-头-tou2",
+              "pinyin": "tóu"
+            },
+            {
+              "kind": "word",
+              "text": "疼",
+              "wordId": "w-疼-teng2",
+              "pinyin": "téng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "身体",
+              "wordId": "w-身体-shen1ti3",
+              "pinyin": "shēntǐ"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "舒服",
+              "wordId": "w-舒服-shu1fu5",
+              "pinyin": "shūfu"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "My head hurts and I don't feel well.",
+            "es": "Me duele la cabeza y no me siento bien."
+          },
+          "review": "pending",
+          "id": "h2-u01-dialogue-2",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "你去医院了吗？",
+          "pinyin": "nǐ qù yīyuàn le ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "医院",
+              "wordId": "w-医院-yi1yuan4",
+              "pinyin": "yīyuàn"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Did you go to the hospital?",
+            "es": "¿Fuiste al hospital?"
+          },
+          "review": "pending",
+          "id": "h2-u01-dialogue-3",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "没有，我想睡一会儿。",
+          "pinyin": "méiyǒu, wǒ xiǎng shuì yíhuìr.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "没有",
+              "wordId": "w-没有-mei2you3",
+              "pinyin": "méiyǒu"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "睡",
+              "wordId": "w-睡-shui4",
+              "pinyin": "shuì"
+            },
+            {
+              "kind": "word",
+              "text": "一会儿",
+              "wordId": "w-一会儿-yi1hui4r",
+              "pinyin": "yíhuìr"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "No, I want to sleep for a while.",
+            "es": "No, quiero dormir un rato."
+          },
+          "review": "pending",
+          "id": "h2-u01-dialogue-4",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "好，别动，我给你买药。",
+          "pinyin": "hǎo, bié dòng, wǒ gěi nǐ mǎi yào.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "别",
+              "wordId": "w-别-bie2",
+              "pinyin": "bié"
+            },
+            {
+              "kind": "word",
+              "text": "动",
+              "wordId": "w-动-dong4",
+              "pinyin": "dòng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "给",
+              "wordId": "w-给-gei3",
+              "pinyin": "gěi"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "wordId": "w-买-mai3",
+              "pinyin": "mǎi"
+            },
+            {
+              "kind": "word",
+              "text": "药",
+              "wordId": "w-药-yao4",
+              "pinyin": "yào"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "OK, don't move; I'll buy you medicine.",
+            "es": "Bien, no te muevas; te compro medicina."
+          },
+          "review": "pending",
+          "id": "h2-u01-dialogue-5",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        }
+      ]
+    },
+    {
+      "id": "h2-u02-dialogue",
+      "unitId": "h2-u02",
+      "lines": [
+        {
+          "hanzi": "你有什么爱好？",
+          "pinyin": "nǐ yǒu shénme àihào?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "wordId": "w-什么-shen2me5",
+              "pinyin": "shénme"
+            },
+            {
+              "kind": "word",
+              "text": "爱好",
+              "wordId": "w-爱好-ai4hao4",
+              "pinyin": "àihào"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "What hobbies do you have?",
+            "es": "¿Qué aficiones tienes?"
+          },
+          "review": "pending",
+          "id": "h2-u02-dialogue-1",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我喜欢运动，我经常踢足球。",
+          "pinyin": "wǒ xǐhuan yùndòng, wǒ jīngcháng tī zúqiú.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "运动",
+              "wordId": "w-运动-yun4dong4",
+              "pinyin": "yùndòng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "经常",
+              "wordId": "w-经常-jing1chang2",
+              "pinyin": "jīngcháng"
+            },
+            {
+              "kind": "word",
+              "text": "踢",
+              "wordId": "w-踢-ti1",
+              "pinyin": "tī"
+            },
+            {
+              "kind": "word",
+              "text": "足球",
+              "wordId": "w-足球-zu2qiu2",
+              "pinyin": "zúqiú"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I like sports and often play football.",
+            "es": "Me gusta el deporte y juego al fútbol con frecuencia."
+          },
+          "review": "pending",
+          "id": "h2-u02-dialogue-2",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "你踢得好吗？",
+          "pinyin": "nǐ tī dé hǎo ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "踢",
+              "wordId": "w-踢-ti1",
+              "pinyin": "tī"
+            },
+            {
+              "kind": "word",
+              "text": "得",
+              "wordId": "w-得-de2",
+              "pinyin": "dé"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Do you play well?",
+            "es": "¿Juegas bien?"
+          },
+          "review": "pending",
+          "id": "h2-u02-dialogue-3",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "踢得不太好，很有意思。",
+          "pinyin": "tī dé bú tài hǎo, hěn yǒuyìsi.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "踢",
+              "wordId": "w-踢-ti1",
+              "pinyin": "tī"
+            },
+            {
+              "kind": "word",
+              "text": "得",
+              "wordId": "w-得-de2",
+              "pinyin": "dé"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bú"
+            },
+            {
+              "kind": "word",
+              "text": "太",
+              "wordId": "w-太-tai4",
+              "pinyin": "tài"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "有意思",
+              "wordId": "w-有意思-you3yi4si5",
+              "pinyin": "yǒuyìsi"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I don't play very well, but it's fun.",
+            "es": "No juego muy bien, pero es muy divertido."
+          },
+          "review": "pending",
+          "id": "h2-u02-dialogue-4",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h2-u03-dialogue",
+      "unitId": "h2-u03",
+      "lines": [
+        {
+          "hanzi": "请问，医院在哪儿？",
+          "pinyin": "qǐngwèn, yīyuàn zài nǎr?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "请问",
+              "wordId": "w-请问-qing3wen4",
+              "pinyin": "qǐngwèn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "医院",
+              "wordId": "w-医院-yi1yuan4",
+              "pinyin": "yīyuàn"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "哪儿",
+              "wordId": "w-哪儿-na3r",
+              "pinyin": "nǎr"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Excuse me, where is the hospital?",
+            "es": "Disculpa, ¿dónde está el hospital?"
+          },
+          "review": "pending",
+          "id": "h2-u03-dialogue-1",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "往左走，就在商店旁边。",
+          "pinyin": "wǎng zuǒ zǒu, jiù zài shāngdiàn pángbiān.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "往",
+              "wordId": "w-往-wang3",
+              "pinyin": "wǎng"
+            },
+            {
+              "kind": "word",
+              "text": "左",
+              "wordId": "w-左-zuo3",
+              "pinyin": "zuǒ"
+            },
+            {
+              "kind": "support",
+              "text": "走",
+              "supportId": "w-走-zou3",
+              "pinyin": "zǒu"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "support",
+              "text": "就",
+              "supportId": "w-就-jiu4",
+              "pinyin": "jiù"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "商店",
+              "wordId": "w-商店-shang1dian4",
+              "pinyin": "shāngdiàn"
+            },
+            {
+              "kind": "word",
+              "text": "旁边",
+              "wordId": "w-旁边-pang2bian1",
+              "pinyin": "pángbiān"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Go left; it is right next to the shop.",
+            "es": "Gira a la izquierda; está justo al lado de la tienda."
+          },
+          "review": "pending",
+          "id": "h2-u03-dialogue-2",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "离这里远吗？",
+          "pinyin": "lí zhèlǐ yuǎn ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "离",
+              "wordId": "w-离-li2",
+              "pinyin": "lí"
+            },
+            {
+              "kind": "word",
+              "text": "这里",
+              "wordId": "w-这里-zhe4li3",
+              "pinyin": "zhèlǐ"
+            },
+            {
+              "kind": "word",
+              "text": "远",
+              "wordId": "w-远-yuan3",
+              "pinyin": "yuǎn"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Is it far from here?",
+            "es": "¿Está lejos de aquí?"
+          },
+          "review": "pending",
+          "id": "h2-u03-dialogue-3",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "不远，很近。",
+          "pinyin": "bù yuǎn, hěn jìn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "远",
+              "wordId": "w-远-yuan3",
+              "pinyin": "yuǎn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "近",
+              "wordId": "w-近-jin4",
+              "pinyin": "jìn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Not far, very close.",
+            "es": "No, está muy cerca."
+          },
+          "review": "pending",
+          "id": "h2-u03-dialogue-4",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h2-u04-dialogue",
+      "unitId": "h2-u04",
+      "lines": [
+        {
+          "hanzi": "你坐什么去机场？",
+          "pinyin": "nǐ zuò shénme qù jīchǎng?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "坐",
+              "wordId": "w-坐-zuo4",
+              "pinyin": "zuò"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "wordId": "w-什么-shen2me5",
+              "pinyin": "shénme"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "机场",
+              "wordId": "w-机场-ji1chang3",
+              "pinyin": "jīchǎng"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "How are you getting to the airport?",
+            "es": "¿En qué vas al aeropuerto?"
+          },
+          "review": "pending",
+          "id": "h2-u04-dialogue-1",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我打车去，你呢？",
+          "pinyin": "wǒ dǎchē qù, nǐ ne?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "打车",
+              "wordId": "w-打车-da3che1",
+              "pinyin": "dǎchē"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "呢",
+              "wordId": "w-呢-ne5",
+              "pinyin": "ne"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "I'm taking a taxi, and you?",
+            "es": "Voy en taxi, ¿y tú?"
+          },
+          "review": "pending",
+          "id": "h2-u04-dialogue-2",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "我坐地铁。你什么时候出门？",
+          "pinyin": "wǒ zuò dìtiě. nǐ shénme shíhou chūmén?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "坐",
+              "wordId": "w-坐-zuo4",
+              "pinyin": "zuò"
+            },
+            {
+              "kind": "word",
+              "text": "地铁",
+              "wordId": "w-地铁-di4tie3",
+              "pinyin": "dìtiě"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "wordId": "w-什么-shen2me5",
+              "pinyin": "shénme"
+            },
+            {
+              "kind": "word",
+              "text": "时候",
+              "wordId": "w-时候-shi2hou5",
+              "pinyin": "shíhou"
+            },
+            {
+              "kind": "word",
+              "text": "出门",
+              "wordId": "w-出门-chu1men2",
+              "pinyin": "chūmén"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "I'm taking the subway. When do you leave?",
+            "es": "Yo voy en metro. ¿A qué hora sales?"
+          },
+          "review": "pending",
+          "id": "h2-u04-dialogue-3",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "下午两点。",
+          "pinyin": "xiàwǔ liǎng diǎn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "下午",
+              "wordId": "w-下午-xia4wu3",
+              "pinyin": "xiàwǔ"
+            },
+            {
+              "kind": "word",
+              "text": "两",
+              "wordId": "w-两-liang3",
+              "pinyin": "liǎng"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "wordId": "w-点-dian3",
+              "pinyin": "diǎn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "At two in the afternoon.",
+            "es": "A las dos de la tarde."
+          },
+          "review": "pending",
+          "id": "h2-u04-dialogue-4",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        }
+      ]
+    }
+  ]
+}

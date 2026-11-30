@@ -1,0 +1,845 @@
+{
+  "id": "hsk2-2025",
+  "trackId": "hsk",
+  "hskLevel": 2,
+  "title": {
+    "en": "HSK 2 · 2025",
+    "es": "HSK 2 · 2025"
+  },
+  "wordCount": 204,
+  "units": [
+    {
+      "id": "h2-u01",
+      "slug": "topic-19",
+      "trackId": "hsk",
+      "levelId": "hsk2-2025",
+      "order": 19,
+      "title": {
+        "es": "El cuerpo y la salud",
+        "en": "The body and health"
+      },
+      "icon": "💪",
+      "color": "blue",
+      "themes": [
+        "body",
+        "home",
+        "city",
+        "general"
+      ],
+      "requiresUnitId": "h25-u18",
+      "teacherTalk": {
+        "id": "h2-u01-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "En chino se dice 头疼 (la cabeza duele) y 我累了 (estoy cansado) sin verbo 'tener'. Para pedir que alguien pare, 别 + verbo es lo más natural.",
+          "en": "Chinese says 头疼 (the head hurts) and 我累了 (I am tired) with no verb for 'have'. To ask someone to stop, 别 + verb is the natural way."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h2-u01-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read2-01-s1",
+          "read2-01-s2",
+          "read2-01-s3",
+          "read2-01-s4",
+          "read2-01-s5",
+          "read2-01-s6",
+          "read2-01-s7",
+          "read2-01-s8"
+        ],
+        "dialogueId": "h2-u01-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h2-u01-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Partes del cuerpo",
+            "en": "Parts of the body"
+          },
+          "targetWordIds": [
+            "w-身体-shen1ti3",
+            "w-手-shou3",
+            "w-头-tou2",
+            "w-眼睛-yan3jing5",
+            "w-最-zui4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u01-l1-use",
+            "title": {
+              "es": "Adverbios de grado: 最",
+              "en": "Degree adverbs: 最"
+            },
+            "body": {
+              "es": "最 va delante de un adjetivo o un verbo de gusto y marca el grado más alto: 最冷 es el más frío, 最爱 es lo que más amas. No lleva 很 delante.",
+              "en": "最 goes before an adjective or a verb of liking and marks the highest degree: 最冷 is the coldest, 最爱 is what you love most. Do not add 很 before it."
+            },
+            "pattern": "最 + adjective / verb"
+          },
+          "sentenceIds": [
+            "h2-u01-l1-s1",
+            "h2-u01-l1-s2"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.7.1-1"
+        },
+        {
+          "id": "h2-u01-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Cuando algo duele",
+            "en": "When something hurts"
+          },
+          "targetWordIds": [
+            "w-疼-teng2",
+            "w-药-yao4",
+            "w-药店-yao4dian4",
+            "w-舒服-shu1fu5",
+            "w-别-bie2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u01-l2-use",
+            "title": {
+              "es": "别: no hagas algo",
+              "en": "别: don't do something"
+            },
+            "body": {
+              "es": "别 + verbo pide que alguien no haga algo, o que deje de hacerlo. Es más suave que 不要 y muy habitual al hablar.",
+              "en": "别 + verb asks someone not to do something, or to stop. It is softer than 不要 and very common in speech."
+            },
+            "pattern": "别 + verb"
+          },
+          "sentenceIds": [
+            "h2-u01-l2-s1",
+            "h2-u01-l2-s2",
+            "h2-u01-l2-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.7.5-1"
+        },
+        {
+          "id": "h2-u01-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Cansancio y limpieza",
+            "en": "Tiredness and washing"
+          },
+          "targetWordIds": [
+            "w-累-lei4",
+            "w-坏-huai4",
+            "w-洗-xi3",
+            "w-洗手间-xi3shou3jian1",
+            "w-经常-jing1chang2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u01-l3-use",
+            "title": {
+              "es": "经常: con frecuencia",
+              "en": "经常: often"
+            },
+            "body": {
+              "es": "经常 va delante del verbo e indica que algo ocurre a menudo. El orden es sujeto + 经常 + verbo.",
+              "en": "经常 goes before the verb and says something happens often. The order is subject + 经常 + verb."
+            },
+            "pattern": "subject + 经常 + verb"
+          },
+          "sentenceIds": [
+            "h2-u01-l3-s1",
+            "h2-u01-l3-s2",
+            "h2-u01-l3-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.7.4-1"
+        },
+        {
+          "id": "h2-u01-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Descansar",
+            "en": "Resting"
+          },
+          "targetWordIds": [
+            "w-床-chuang2",
+            "w-笑-xiao4",
+            "w-个子-ge4zi5",
+            "w-动-dong4",
+            "w-一会儿-yi1hui4r"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u01-l4-use",
+            "title": {
+              "es": "一会儿: un ratito",
+              "en": "一会儿: a little while"
+            },
+            "body": {
+              "es": "一会儿 va detrás del verbo y dice que la acción dura poco: 睡一会儿 es dormir un rato.",
+              "en": "一会儿 goes after the verb and says the action lasts a short time: 睡一会儿 is sleep for a while."
+            },
+            "pattern": "verb + 一会儿"
+          },
+          "sentenceIds": [
+            "h2-u01-l4-s1",
+            "h2-u01-l4-s2",
+            "h2-u01-l4-s3",
+            "h2-u01-l4-s4",
+            "h2-u01-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "h2-u02",
+      "slug": "topic-20",
+      "trackId": "hsk",
+      "levelId": "hsk2-2025",
+      "order": 20,
+      "title": {
+        "es": "Deporte y aficiones",
+        "en": "Sports and hobbies"
+      },
+      "icon": "⚽",
+      "color": "blue",
+      "themes": [
+        "sport",
+        "emotion",
+        "general"
+      ],
+      "requiresUnitId": "h2-u01",
+      "teacherTalk": {
+        "id": "h2-u02-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "跳舞 y 游泳 son verbo + objeto: por eso se dice 我写字写得不好. 打 sirve para deportes de pelota (打篮球) y 踢 para fútbol (踢足球).",
+          "en": "跳舞 and 游泳 are verb + object, which is why we say 我写字写得不好. 打 is for ball sports (打篮球) and 踢 for football (踢足球)."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h2-u02-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read2-02-s1",
+          "read2-02-s2",
+          "read2-02-s3",
+          "read2-02-s4",
+          "read2-02-s5",
+          "read2-02-s6",
+          "read2-02-s7",
+          "read2-02-s8"
+        ],
+        "dialogueId": "h2-u02-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h2-u02-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Hacer ejercicio",
+            "en": "Exercising"
+          },
+          "targetWordIds": [
+            "w-运动-yun4dong4",
+            "w-爱好-ai4hao4",
+            "w-跑步-pao3bu4",
+            "w-跑-pao3",
+            "w-一起-yi1qi3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u02-l1-use",
+            "title": {
+              "es": "一起: juntos",
+              "en": "一起: together"
+            },
+            "body": {
+              "es": "一起 va delante del verbo y significa que varias personas hacen algo juntas: 我们一起运动.",
+              "en": "一起 goes before the verb and means several people do something together: 我们一起运动."
+            },
+            "pattern": "subject + 一起 + verb"
+          },
+          "sentenceIds": [
+            "h2-u02-l1-s1",
+            "h2-u02-l1-s2"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.7.2-1"
+        },
+        {
+          "id": "h2-u02-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Deportes de pelota",
+            "en": "Ball sports"
+          },
+          "targetWordIds": [
+            "w-球-qiu2",
+            "w-篮球-lan2qiu2",
+            "w-足球-zu2qiu2",
+            "w-踢-ti1",
+            "w-打-da3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u02-l2-use",
+            "title": {
+              "es": "Comparar con 比",
+              "en": "Comparing with 比"
+            },
+            "body": {
+              "es": "A比B + adjetivo compara dos cosas: A es más… que B. No se pone 很 delante del adjetivo: 他比我高, no 他比我很高.",
+              "en": "A比B + adjective compares two things: A is more … than B. Do not put 很 before the adjective: 他比我高, not 他比我很高."
+            },
+            "pattern": "A + 比 + B + adjective"
+          },
+          "sentenceIds": [
+            "h2-u02-l2-s1",
+            "h2-u02-l2-s2",
+            "h2-u02-l2-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-6.3.4-1"
+        },
+        {
+          "id": "h2-u02-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Nadar, bailar y dibujar",
+            "en": "Swimming, dancing and drawing"
+          },
+          "targetWordIds": [
+            "w-游泳-you2yong3",
+            "w-游-you2",
+            "w-跳舞-tiao4wu3",
+            "w-画-hua4",
+            "w-得-de2",
+            "w-快-kuai4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u02-l3-use",
+            "title": {
+              "es": "Complemento de estado con 得",
+              "en": "State complement with 得"
+            },
+            "body": {
+              "es": "Verbo + 得 + adjetivo dice cómo se hace la acción: 他游得很快 significa «nada muy rápido». Si el verbo lleva objeto, se repite el verbo: 我写字写得不好.",
+              "en": "Verb + 得 + adjective says how the action is done: 他游得很快 means he swims fast. If the verb has an object, the verb repeats: 我写字写得不好."
+            },
+            "pattern": "verb + 得 + adjective"
+          },
+          "sentenceIds": [
+            "h2-u02-l3-s1",
+            "h2-u02-l3-s2",
+            "h2-u02-l3-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-5.4.3-1"
+        },
+        {
+          "id": "h2-u02-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Divertirse",
+            "en": "Having fun"
+          },
+          "targetWordIds": [
+            "w-快乐-kuai4le4",
+            "w-有意思-you3yi4si5",
+            "w-没意思-mei2yi4si5",
+            "w-慢-man4",
+            "w-过-guo5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u02-l4-use",
+            "title": {
+              "es": "Experiencia con 过",
+              "en": "Experience with 过"
+            },
+            "body": {
+              "es": "Verbo + 过 dice que ya has hecho algo alguna vez. La negación es 没 + verbo + 过: 我没学过游泳.",
+              "en": "Verb + 过 says you have done something at least once. The negative is 没 + verb + 过: 我没学过游泳."
+            },
+            "pattern": "verb + 过"
+          },
+          "sentenceIds": [
+            "h2-u02-l4-s1",
+            "h2-u02-l4-s2",
+            "h2-u02-l4-s3",
+            "h2-u02-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-7.1.2-1"
+        }
+      ]
+    },
+    {
+      "id": "h2-u03",
+      "slug": "topic-21",
+      "trackId": "hsk",
+      "levelId": "hsk2-2025",
+      "order": 21,
+      "title": {
+        "es": "La ciudad y las direcciones",
+        "en": "The city and directions"
+      },
+      "icon": "🏙️",
+      "color": "blue",
+      "themes": [
+        "city",
+        "general"
+      ],
+      "requiresUnitId": "h2-u02",
+      "teacherTalk": {
+        "id": "h2-u03-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para indicar el camino se combinan 往 + dirección + 走 y los lugares con 在. 离 mide la distancia entre dos sitios: 学校离我家很近.",
+          "en": "To give directions combine 往 + direction + 走 with 在 for places. 离 measures the distance between two places: 学校离我家很近."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h2-u03-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read2-03-s1",
+          "read2-03-s2",
+          "read2-03-s3",
+          "read2-03-s4",
+          "read2-03-s5",
+          "read2-03-s6",
+          "read2-03-s7",
+          "read2-03-s8"
+        ],
+        "dialogueId": "h2-u03-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h2-u03-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "El camino y la puerta",
+            "en": "The road and the door"
+          },
+          "targetWordIds": [
+            "w-路-lu4",
+            "w-路上-lu4shang5",
+            "w-门-men2",
+            "w-门口-men2kou3",
+            "w-从-cong2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u03-l1-use",
+            "title": {
+              "es": "从: desde",
+              "en": "从: from"
+            },
+            "body": {
+              "es": "从 + lugar o tiempo marca el punto de partida: 我从学校回家. Va delante del verbo.",
+              "en": "从 + place or time marks the starting point: 我从学校回家. It goes before the verb."
+            },
+            "pattern": "从 + place / time + verb"
+          },
+          "sentenceIds": [
+            "h2-u03-l1-s1",
+            "h2-u03-l1-s2",
+            "h2-u03-l1-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.8.1-1"
+        },
+        {
+          "id": "h2-u03-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Izquierda y derecha",
+            "en": "Left and right"
+          },
+          "targetWordIds": [
+            "w-左-zuo3",
+            "w-右-you4",
+            "w-左边-zuo3bian5",
+            "w-右边-you4bian5",
+            "w-往-wang3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u03-l2-use",
+            "title": {
+              "es": "往: hacia",
+              "en": "往: toward"
+            },
+            "body": {
+              "es": "往 + dirección + verbo indica hacia dónde se va: 往左走. Se usa mucho para dar indicaciones.",
+              "en": "往 + direction + verb says where you go toward: 往左走. It is common in directions."
+            },
+            "pattern": "往 + direction + verb"
+          },
+          "sentenceIds": [
+            "h2-u03-l2-s1",
+            "h2-u03-l2-s2",
+            "h2-u03-l2-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.8.2-1"
+        },
+        {
+          "id": "h2-u03-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Dentro y fuera",
+            "en": "Inside and outside"
+          },
+          "targetWordIds": [
+            "w-旁边-pang2bian1",
+            "w-里面-li3mian4",
+            "w-外面-wai4mian4",
+            "w-上面-shang4mian4",
+            "w-进来-jin4lai2",
+            "w-出去-chu1qu4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u03-l3-use",
+            "title": {
+              "es": "Verbo + 来 / 去",
+              "en": "Verb + 来 / 去"
+            },
+            "body": {
+              "es": "来 y 去 detrás de un verbo dicen la dirección del movimiento: 来 hacia quien habla, 去 alejándose. 进来 es entrar hacia aquí, 出去 es salir hacia allá.",
+              "en": "来 and 去 after a verb give the direction of movement: 来 toward the speaker, 去 away. 进来 is come in, 出去 is go out."
+            },
+            "pattern": "verb + 来"
+          },
+          "sentenceIds": [
+            "h2-u03-l3-s1",
+            "h2-u03-l3-s2",
+            "h2-u03-l3-s3",
+            "h2-u03-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-5.4.2-1"
+        },
+        {
+          "id": "h2-u03-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Cerca y lejos",
+            "en": "Near and far"
+          },
+          "targetWordIds": [
+            "w-楼-lou2",
+            "w-离-li2",
+            "w-近-jin4",
+            "w-远-yuan3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u03-l4-use",
+            "title": {
+              "es": "从……到……",
+              "en": "从 … 到 …"
+            },
+            "body": {
+              "es": "从 A 到 B marca el principio y el final: 从我家到学校 es desde mi casa hasta la escuela. Sirve para lugares y para tiempos.",
+              "en": "从 A 到 B marks a start and an end: 从我家到学校 is from my home to school. It works for places and for times."
+            },
+            "pattern": "从 + A + 到 + B"
+          },
+          "sentenceIds": [
+            "h2-u03-l4-s1",
+            "h2-u03-l4-s2"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.8.2-2"
+        }
+      ]
+    },
+    {
+      "id": "h2-u04",
+      "slug": "topic-22",
+      "trackId": "hsk",
+      "levelId": "hsk2-2025",
+      "order": 22,
+      "title": {
+        "es": "Viajes y transporte",
+        "en": "Travel and transport"
+      },
+      "icon": "✈️",
+      "color": "blue",
+      "themes": [
+        "travel",
+        "city",
+        "plans",
+        "general"
+      ],
+      "requiresUnitId": "h2-u03",
+      "teacherTalk": {
+        "id": "h2-u04-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para elegir entre dos medios se usa 还是: 坐地铁还是打车？ Con 已经 se habla de lo ya hecho y con 快要 … 了 de lo que está por pasar.",
+          "en": "To choose between two means use 还是: 坐地铁还是打车？ 已经 speaks of what is done and 快要 … 了 of what is about to happen."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h2-u04-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read2-04-s1",
+          "read2-04-s2",
+          "read2-04-s3",
+          "read2-04-s4",
+          "read2-04-s5",
+          "read2-04-s6",
+          "read2-04-s7"
+        ],
+        "dialogueId": "h2-u04-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h2-u04-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Estaciones y aeropuertos",
+            "en": "Stations and airports"
+          },
+          "targetWordIds": [
+            "w-车站-che1zhan4",
+            "w-地铁-di4tie3",
+            "w-公交车-gong1jiao1che1",
+            "w-机场-ji1chang3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u04-l1-use",
+            "title": {
+              "es": "一……就……",
+              "en": "一 … 就 …"
+            },
+            "body": {
+              "es": "一 + verbo, 就 + verbo dice que una acción sigue a otra enseguida: 一到车站就给你打电话 es llamo apenas llego.",
+              "en": "一 + verb, 就 + verb says one action follows another at once: 一到车站就给你打电话 is I call as soon as I arrive."
+            },
+            "pattern": "一 + verb 1, 就 + verb 2"
+          },
+          "sentenceIds": [
+            "h2-u04-l1-s1",
+            "h2-u04-l1-s2",
+            "h2-u04-l1-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-6.4.4-1"
+        },
+        {
+          "id": "h2-u04-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Billetes y hoteles",
+            "en": "Tickets and hotels"
+          },
+          "targetWordIds": [
+            "w-机票-ji1piao4",
+            "w-飞-fei1",
+            "w-酒店-jiu3dian4",
+            "w-旅游-lv3you2",
+            "w-快要-kuai4yao4",
+            "w-已经-yi3jing1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u04-l2-use",
+            "title": {
+              "es": "已经 y 快要",
+              "en": "已经 and 快要"
+            },
+            "body": {
+              "es": "已经 va delante del verbo y dice que algo ya pasó. 快要 … 了 dice que algo está a punto de pasar.",
+              "en": "已经 goes before the verb and says something has already happened. 快要 … 了 says something is about to happen."
+            },
+            "pattern": "已经 + verb (+ 了)"
+          },
+          "sentenceIds": [
+            "h2-u04-l2-s1",
+            "h2-u04-l2-s2",
+            "h2-u04-l2-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.7.3-1"
+        },
+        {
+          "id": "h2-u04-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Entradas y el extranjero",
+            "en": "Tickets and going abroad"
+          },
+          "targetWordIds": [
+            "w-票-piao4",
+            "w-门票-men2piao4",
+            "w-出国-chu1guo2",
+            "w-外国-wai4guo2",
+            "w-还是-hai2shi5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u04-l3-use",
+            "title": {
+              "es": "(是)……还是……",
+              "en": "(是) … 还是 …"
+            },
+            "body": {
+              "es": "还是 une dos opciones en una pregunta: 你坐火车还是坐飞机？ Se responde con una de las dos, sin 吗.",
+              "en": "还是 joins two options in a question: 你坐火车还是坐飞机？ You answer with one of them, with no 吗."
+            },
+            "pattern": "A 还是 B?"
+          },
+          "sentenceIds": [
+            "h2-u04-l3-s1",
+            "h2-u04-l3-s2",
+            "h2-u04-l3-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-6.4.1-1"
+        },
+        {
+          "id": "h2-u04-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Moverse por la ciudad",
+            "en": "Getting around town"
+          },
+          "targetWordIds": [
+            "w-打车-da3che1",
+            "w-走路-zou3lu4",
+            "w-站-zhan4",
+            "w-出门-chu1men2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u04-l4-use",
+            "title": {
+              "es": "Medios de transporte",
+              "en": "Means of transport"
+            },
+            "body": {
+              "es": "打车 (tomar un taxi) y 走路 (caminar) ya incluyen el verbo: no añadas otro. Con 坐 se nombra el vehículo: 坐地铁.",
+              "en": "打车 (take a taxi) and 走路 (walk) already contain the verb: do not add another. With 坐 you name the vehicle: 坐地铁."
+            },
+            "pattern": "打车 / 走路 / 坐 + vehicle"
+          },
+          "sentenceIds": [
+            "h2-u04-l4-s1",
+            "h2-u04-l4-s2",
+            "h2-u04-l4-s3",
+            "h2-u04-l4-s4",
+            "h2-u04-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
+    }
+  ]
+}

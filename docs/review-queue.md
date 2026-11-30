@@ -688,6 +688,257 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Reading check `read25-19` 谁正在找手机？ (choices: 王兰 / 李明 / 王老师)
 - Reading check `read25-20` 我们星期天什么时候见？ (choices: 晚上 / 中午 / 上午)
 
+## h2-u01
+
+- `h2-u01-l1-s1` 我的身体很好。
+- `h2-u01-l1-s2` 他的眼睛很大。
+- `g25-2-2.7.1-1-example-1` 我的手最冷。
+- `g25-2-2.7.1-1-example-2` 她的眼睛最漂亮。
+- `g25-2-2.7.1-1-example-3` 我最爱喝茶。
+- `h2-u01-l2-s1` 我头疼，想吃药。
+- `h2-u01-l2-s2` 药店在医院前面。
+- `h2-u01-l2-s3` 这里很舒服。
+- `g25-2-2.7.5-1-example-1` 别喝冷水。
+- `g25-2-2.7.5-1-example-2` 别忙了，休息一下。
+- `g25-2-2.7.5-1-example-3` 孩子别说话。
+- `h2-u01-l3-s1` 我今天很累。
+- `h2-u01-l3-s2` 洗手间在哪儿？
+- `h2-u01-l3-s3` 我的手机坏了。
+- `g25-2-2.7.4-1-example-1` 我经常十点睡觉。
+- `g25-2-2.7.4-1-example-2` 他经常去医院。
+- `g25-2-2.7.4-1-example-3` 妈妈经常给我做饭。
+- `h2-u01-l4-s1` 我的床很大。
+- `h2-u01-l4-s2` 他笑了。
+- `h2-u01-l4-s3` 弟弟的个子很高。
+- `h2-u01-l4-s4` 别动，等一会儿。
+- `h2-u01-l4-s5` 我睡了一会儿。
+- `read2-01-s1` 我叫李明，今天我很累。
+- `read2-01-s2` 我的头很疼，眼睛也不舒服。
+- `read2-01-s3` 妈妈说：别动，你睡一会儿。
+- `read2-01-s4` 我在床上睡了一会儿。
+- `read2-01-s5` 妈妈去药店给我买药。
+- `read2-01-s6` 我吃了药，身体舒服多了。
+- `read2-01-s7` 我笑了，妈妈也笑了。
+- `read2-01-s8` 她说：别太累，你要经常洗手。
+- `h2-u01-dialogue-1` 你怎么了？
+- `h2-u01-dialogue-2` 我头疼，身体不舒服。
+- `h2-u01-dialogue-3` 你去医院了吗？
+- `h2-u01-dialogue-4` 没有，我想睡一会儿。
+- `h2-u01-dialogue-5` 好，别动，我给你买药。
+- `w-别-bie2` 别 (bié)
+- `w-床-chuang2` 床 (chuáng)
+- `w-动-dong4` 动 (dòng)
+- `w-个子-ge4zi5` 个子 (gèzi)
+- `w-坏-huai4` 坏 (huài)
+- `w-经常-jing1chang2` 经常 (jīngcháng)
+- `w-累-lei4` 累 (lèi)
+- `w-身体-shen1ti3` 身体 (shēntǐ)
+- `w-手-shou3` 手 (shǒu)
+- `w-舒服-shu1fu5` 舒服 (shūfu)
+- `w-疼-teng2` 疼 (téng)
+- `w-头-tou2` 头 (tóu)
+- `w-洗-xi3` 洗 (xǐ)
+- `w-笑-xiao4` 笑 (xiào)
+- `w-洗手间-xi3shou3jian1` 洗手间 (xǐshǒujiān)
+- `w-眼睛-yan3jing5` 眼睛 (yǎnjing)
+- `w-药-yao4` 药 (yào)
+- `w-药店-yao4dian4` 药店 (yàodiàn)
+- `w-一会儿-yi1hui4r` 一会儿 (yīhuìr)
+- `w-最-zui4` 最 (zuì)
+- Grammar `g25-2-2.7.1-1` Degree adverbs: 最 (lesson h2-u01-l1)
+- Grammar `g25-2-2.7.4-1` 经常: often (lesson h2-u01-l3)
+- Grammar `g25-2-2.7.5-1` 别: don't do something (lesson h2-u01-l2)
+- Culture note `h2-u01-tt`
+
+## h2-u02
+
+- `h2-u02-l1-s1` 我的爱好是运动。
+- `h2-u02-l1-s2` 他在跑步。
+- `g25-2-2.7.2-1-example-1` 我们一起运动。
+- `g25-2-2.7.2-1-example-2` 我和朋友一起跑步。
+- `g25-2-2.7.2-1-example-3` 你们一起去吗？
+- `h2-u02-l2-s1` 我爱踢足球。
+- `h2-u02-l2-s2` 他们在打篮球。
+- `h2-u02-l2-s3` 弟弟有一个球。
+- `g25-2-6.3.4-1-example-1` 我的个子比他高。
+- `g25-2-6.3.4-1-example-2` 足球比篮球便宜。
+- `g25-2-6.3.4-1-example-3` 今天比昨天冷。
+- `h2-u02-l3-s1` 我会游泳。
+- `h2-u02-l3-s2` 妈妈喜欢跳舞。
+- `h2-u02-l3-s3` 他在画画。
+- `g25-2-5.4.3-1-example-1` 他游得很快。
+- `g25-2-5.4.3-1-example-2` 她画得很好。
+- `g25-2-5.4.3-1-example-3` 我写字写得不好。
+- `h2-u02-l4-s1` 这个电影很有意思。
+- `h2-u02-l4-s2` 那本书没意思。
+- `h2-u02-l4-s3` 他走得很慢。
+- `h2-u02-l4-s4` 我们很快乐。
+- `g25-2-7.1.2-1-example-1` 我去过北京。
+- `g25-2-7.1.2-1-example-2` 你吃过饺子吗？
+- `g25-2-7.1.2-1-example-3` 我没学过游泳。
+- `read2-02-s1` 我叫王兰，我的爱好是运动。
+- `read2-02-s2` 我喜欢游泳，也喜欢跑步。
+- `read2-02-s3` 我游得很快，也画得很好。
+- `read2-02-s4` 我哥哥爱踢足球，他踢得很好。
+- `read2-02-s5` 他的个子比我高，跑得也比我快。
+- `read2-02-s6` 我们经常一起打篮球。
+- `read2-02-s7` 打球的时候，我们都很快乐。
+- `read2-02-s8` 运动很有意思，我爱运动。
+- `h2-u02-dialogue-1` 你有什么爱好？
+- `h2-u02-dialogue-2` 我喜欢运动，我经常踢足球。
+- `h2-u02-dialogue-3` 你踢得好吗？
+- `h2-u02-dialogue-4` 踢得不太好，很有意思。
+- `w-爱好-ai4hao4` 爱好 (àihào)
+- `w-打-da3` 打 (dǎ)
+- `w-得-de2` 得 (dé)
+- `w-过-guo5` 过 (guo)
+- `w-画-hua4` 画 (huà)
+- `w-快-kuai4` 快 (kuài)
+- `w-快乐-kuai4le4` 快乐 (kuàilè)
+- `w-篮球-lan2qiu2` 篮球 (lánqiú)
+- `w-慢-man4` 慢 (màn)
+- `w-没意思-mei2yi4si5` 没意思 (méiyìsi)
+- `w-跑-pao3` 跑 (pǎo)
+- `w-跑步-pao3bu4` 跑步 (pǎobù)
+- `w-球-qiu2` 球 (qiú)
+- `w-踢-ti1` 踢 (tī)
+- `w-跳舞-tiao4wu3` 跳舞 (tiàowǔ)
+- `w-一起-yi1qi3` 一起 (yīqǐ)
+- `w-游-you2` 游 (yóu)
+- `w-有意思-you3yi4si5` 有意思 (yǒuyìsi)
+- `w-游泳-you2yong3` 游泳 (yóuyǒng)
+- `w-运动-yun4dong4` 运动 (yùndòng)
+- `w-足球-zu2qiu2` 足球 (zúqiú)
+- Grammar `g25-2-2.7.2-1` 一起: together (lesson h2-u02-l1)
+- Grammar `g25-2-5.4.3-1` State complement with 得 (lesson h2-u02-l3)
+- Grammar `g25-2-6.3.4-1` Comparing with 比 (lesson h2-u02-l2)
+- Grammar `g25-2-7.1.2-1` Experience with 过 (lesson h2-u02-l4)
+- Culture note `h2-u02-tt`
+
+## h2-u03
+
+- `h2-u03-l1-s1` 路上很冷。
+- `h2-u03-l1-s2` 门口有一个人。
+- `h2-u03-l1-s3` 我在路上看见了老师。
+- `g25-2-2.8.1-1-example-1` 我从学校回家。
+- `g25-2-2.8.1-1-example-2` 她从中国来。
+- `g25-2-2.8.1-1-example-3` 我们从早上八点上课。
+- `h2-u03-l2-s1` 我的左手很疼。
+- `h2-u03-l2-s2` 门在左边。
+- `h2-u03-l2-s3` 医院在右边。
+- `g25-2-2.8.2-1-example-1` 往左走，学校在右边。
+- `g25-2-2.8.2-1-example-2` 往前走，商店在前面。
+- `g25-2-2.8.2-1-example-3` 请往这边坐。
+- `h2-u03-l3-s1` 商店在饭店旁边。
+- `h2-u03-l3-s2` 房间里面有一个人。
+- `h2-u03-l3-s3` 外面很冷，请进来。
+- `h2-u03-l3-s4` 书在桌子上面。
+- `g25-2-5.4.2-1-example-1` 老师进来了。
+- `g25-2-5.4.2-1-example-2` 我们出去吧。
+- `g25-2-5.4.2-1-example-3` 朋友进来了，我出去了。
+- `h2-u03-l4-s1` 我家在五楼。
+- `h2-u03-l4-s2` 学校离我家很近。
+- `g25-2-2.8.2-2-example-1` 从我家到学校很近。
+- `g25-2-2.8.2-2-example-2` 从这儿到火车站很远。
+- `g25-2-2.8.2-2-example-3` 从星期一到星期五我上班。
+- `read2-03-s1` 我家在学校旁边。
+- `read2-03-s2` 从我家到学校很近。
+- `read2-03-s3` 从我家往左走，就是学校。
+- `read2-03-s4` 学校的门口有一个商店。
+- `read2-03-s5` 商店在门口的右边。
+- `read2-03-s6` 学校里面有很多学生。
+- `read2-03-s7` 我经常在路上看见老师。
+- `read2-03-s8` 老师说：进来吧，外面很冷。
+- `h2-u03-dialogue-1` 请问，医院在哪儿？
+- `h2-u03-dialogue-2` 往左走，就在商店旁边。
+- `h2-u03-dialogue-3` 离这里远吗？
+- `h2-u03-dialogue-4` 不远，很近。
+- `w-出去-chu1qu4` 出去 (chūqù)
+- `w-从-cong2` 从 (cóng)
+- `w-近-jin4` 近 (jìn)
+- `w-进来-jin4lai2` 进来 (jìnlái)
+- `w-离-li2` 离 (lí)
+- `w-里面-li3mian4` 里面 (lǐmiàn)
+- `w-楼-lou2` 楼 (lóu)
+- `w-路-lu4` 路 (lù)
+- `w-路上-lu4shang5` 路上 (lùshang)
+- `w-门-men2` 门 (mén)
+- `w-门口-men2kou3` 门口 (ménkǒu)
+- `w-旁边-pang2bian1` 旁边 (pángbiān)
+- `w-上面-shang4mian4` 上面 (shàngmiàn)
+- `w-外面-wai4mian4` 外面 (wàimiàn)
+- `w-往-wang3` 往 (wǎng)
+- `w-右-you4` 右 (yòu)
+- `w-右边-you4bian5` 右边 (yòubian)
+- `w-远-yuan3` 远 (yuǎn)
+- `w-左-zuo3` 左 (zuǒ)
+- `w-左边-zuo3bian5` 左边 (zuǒbian)
+- Grammar `g25-2-2.8.1-1` 从: from (lesson h2-u03-l1)
+- Grammar `g25-2-2.8.2-1` 往: toward (lesson h2-u03-l2)
+- Grammar `g25-2-2.8.2-2` 从 … 到 … (lesson h2-u03-l4)
+- Grammar `g25-2-5.4.2-1` Verb + 来 / 去 (lesson h2-u03-l3)
+- Culture note `h2-u03-tt`
+
+## h2-u04
+
+- `h2-u04-l1-s1` 我坐公交车去学校。
+- `h2-u04-l1-s2` 地铁很快。
+- `h2-u04-l1-s3` 机场离这儿很远。
+- `g25-2-6.4.4-1-example-1` 我一到车站就给你打电话。
+- `g25-2-6.4.4-1-example-2` 他一下课就回家。
+- `g25-2-6.4.4-1-example-3` 我一起床就喝水。
+- `h2-u04-l2-s1` 飞机飞得很快。
+- `h2-u04-l2-s2` 我想去北京旅游。
+- `h2-u04-l2-s3` 酒店在机场旁边。
+- `g25-2-2.7.3-1-example-1` 我已经买了机票。
+- `g25-2-2.7.3-1-example-2` 我们快要到酒店了。
+- `g25-2-2.7.3-1-example-3` 他已经去旅游了。
+- `h2-u04-l3-s1` 我想买票。
+- `h2-u04-l3-s2` 这里的门票很贵。
+- `h2-u04-l3-s3` 他想出国。
+- `g25-2-6.4.1-1-example-1` 你坐火车还是坐飞机？
+- `g25-2-6.4.1-1-example-2` 你去中国还是去外国？
+- `g25-2-6.4.1-1-example-3` 你要门票还是要机票？
+- `h2-u04-l4-s1` 我们打车去机场吧。
+- `h2-u04-l4-s2` 我经常走路去学校。
+- `h2-u04-l4-s3` 他站在门口。
+- `h2-u04-l4-s4` 我早上七点出门。
+- `h2-u04-l4-s5` 地铁站离这儿很近。
+- `read2-04-s1` 我想去北京旅游。
+- `read2-04-s2` 我已经买了机票。
+- `read2-04-s3` 我家离机场很远，我想打车去。
+- `read2-04-s4` 下午两点我出门，坐地铁去机场。
+- `read2-04-s5` 我想在北京看朋友，也想去商店买东西。
+- `read2-04-s6` 那儿的门票不太贵。
+- `read2-04-s7` 我很快乐，我想快点儿去北京。
+- `h2-u04-dialogue-1` 你坐什么去机场？
+- `h2-u04-dialogue-2` 我打车去，你呢？
+- `h2-u04-dialogue-3` 我坐地铁。你什么时候出门？
+- `h2-u04-dialogue-4` 下午两点。
+- `w-车站-che1zhan4` 车站 (chēzhàn)
+- `w-出国-chu1guo2` 出国 (chūguó)
+- `w-出门-chu1men2` 出门 (chūmén)
+- `w-打车-da3che1` 打车 (dǎchē)
+- `w-地铁-di4tie3` 地铁 (dìtiě)
+- `w-飞-fei1` 飞 (fēi)
+- `w-公交车-gong1jiao1che1` 公交车 (gōngjiāochē)
+- `w-还是-hai2shi5` 还是 (háishi)
+- `w-机场-ji1chang3` 机场 (jīchǎng)
+- `w-机票-ji1piao4` 机票 (jīpiào)
+- `w-酒店-jiu3dian4` 酒店 (jiǔdiàn)
+- `w-快要-kuai4yao4` 快要 (kuàiyào)
+- `w-旅游-lv3you2` 旅游 (lǚyóu)
+- `w-门票-men2piao4` 门票 (ménpiào)
+- `w-票-piao4` 票 (piào)
+- `w-外国-wai4guo2` 外国 (wàiguó)
+- `w-已经-yi3jing1` 已经 (yǐjīng)
+- `w-站-zhan4` 站 (zhàn)
+- `w-走路-zou3lu4` 走路 (zǒulù)
+- Grammar `g25-2-2.7.3-1` 已经 and 快要 (lesson h2-u04-l2)
+- Grammar `g25-2-6.4.1-1` (是) … 还是 … (lesson h2-u04-l3)
+- Grammar `g25-2-6.4.4-1` 一 … 就 … (lesson h2-u04-l1)
+- Culture note `h2-u04-tt`
+
 ## ev3-u01
 
 - `ev3-u01-practice-1` 您好。您是老师吗？
@@ -1131,7 +1382,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-好-hao3-2` 好 (hǎo)
 - `w-那-na4-2` 那 (nà)
 - `w-啊-a5` 啊 (a)
-- `w-爱好-ai4hao4` 爱好 (àihào)
 - `w-白色-bai2se4` 白色 (báisè)
 - `w-班-ban1` 班 (bān)
 - `w-帮-bang1` 帮 (bāng)
@@ -1139,91 +1389,50 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-包-bao1` 包 (bāo)
 - `w-本子-ben3zi5` 本子 (běnzi)
 - `w-笔-bi3` 笔 (bǐ)
-- `w-别-bie2` 别 (bié)
 - `w-不好意思-bu4hao3yi4si5` 不好意思 (bùhǎoyìsi)
 - `w-不错-bu4cuo4` 不错 (bùcuò)
-- `w-车站-che1zhan4` 车站 (chēzhàn)
 - `w-出-chu1` 出 (chū)
-- `w-床-chuang2` 床 (chuáng)
-- `w-出国-chu1guo2` 出国 (chūguó)
 - `w-出来-chu1lai2` 出来 (chūlái)
-- `w-出门-chu1men2` 出门 (chūmén)
-- `w-出去-chu1qu4` 出去 (chūqù)
 - `w-词-ci2` 词 (cí)
-- `w-从-cong2` 从 (cóng)
 - `w-从小-cong2xiao3` 从小 (cóngxiǎo)
 - `w-错-cuo4` 错 (cuò)
-- `w-打-da3` 打 (dǎ)
-- `w-打车-da3che1` 打车 (dǎchē)
 - `w-打开-da3kai1` 打开 (dǎkāi)
 - `w-但-dan4` 但 (dàn)
 - `w-但是-dan4shi4` 但是 (dànshì)
-- `w-得-de2` 得 (dé)
 - `w-地-de5` 地 (de)
 - `w-点-dian3-2` 点 (diǎn)
-- `w-地铁-di4tie3` 地铁 (dìtiě)
-- `w-动-dong4` 动 (dòng)
 - `w-懂-dong3` 懂 (dǒng)
 - `w-饭馆-fan4guan3` 饭馆 (fànguǎn)
-- `w-飞-fei1` 飞 (fēi)
 - `w-告诉-gao4su5` 告诉 (gàosu)
 - `w-高中-gao1zhong1` 高中 (gāozhōng)
 - `w-跟-gen1` 跟 (gēn)
-- `w-个子-ge4zi5` 个子 (gèzi)
-- `w-公交车-gong1jiao1che1` 公交车 (gōngjiāochē)
-- `w-过-guo5` 过 (guo)
 - `w-过来-guo4lai2` 过来 (guòlái)
 - `w-过年-guo4nian2` 过年 (guònián)
 - `w-过去-guo4qu4` 过去 (guòqù)
-- `w-还是-hai2shi5` 还是 (háishi)
 - `w-黑色-hei1se4` 黑色 (hēisè)
 - `w-红茶-hong2cha2` 红茶 (hóngchá)
 - `w-红色-hong2se4` 红色 (hóngsè)
-- `w-画-hua4` 画 (huà)
 - `w-花-hua1` 花 (huā)
 - `w-花-hua1-2` 花 (huā)
-- `w-坏-huai4` 坏 (huài)
 - `w-回来-hui2lai5` 回来 (huílai)
 - `w-回去-hui2qu5` 回去 (huíqu)
 - `w-间-jian1` 间 (jiān)
 - `w-教-jiao1` 教 (jiāo)
 - `w-教室-jiao4shi4` 教室 (jiàoshì)
-- `w-机场-ji1chang3` 机场 (jīchǎng)
 - `w-记得-ji4de5` 记得 (jìde)
 - `w-介绍-jie4shao4` 介绍 (jièshào)
 - `w-进-jin4` 进 (jìn)
-- `w-近-jin4` 近 (jìn)
-- `w-经常-jing1chang2` 经常 (jīngcháng)
-- `w-进来-jin4lai2` 进来 (jìnlái)
 - `w-进去-jin4qu4` 进去 (jìnqù)
-- `w-机票-ji1piao4` 机票 (jīpiào)
-- `w-酒店-jiu3dian4` 酒店 (jiǔdiàn)
 - `w-咖啡-ka1fei1` 咖啡 (kāfēi)
 - `w-开始-kai1shi3` 开始 (kāishǐ)
 - `w-开学-kai1xue2` 开学 (kāixué)
 - `w-考-kao3` 考 (kǎo)
 - `w-考试-kao3shi4` 考试 (kǎoshì)
 - `w-可能-ke3neng2` 可能 (kěnéng)
-- `w-快-kuai4` 快 (kuài)
-- `w-快乐-kuai4le4` 快乐 (kuàilè)
-- `w-快要-kuai4yao4` 快要 (kuàiyào)
 - `w-裤子-ku4zi5` 裤子 (kùzi)
-- `w-篮球-lan2qiu2` 篮球 (lánqiú)
-- `w-累-lei4` 累 (lèi)
-- `w-离-li2` 离 (lí)
-- `w-里面-li3mian4` 里面 (lǐmiàn)
-- `w-楼-lou2` 楼 (lóu)
-- `w-路-lu4` 路 (lù)
 - `w-绿茶-lv4cha2` 绿茶 (lǜchá)
 - `w-绿色-lv4se4` 绿色 (lǜsè)
-- `w-路上-lu4shang5` 路上 (lùshang)
-- `w-旅游-lv3you2` 旅游 (lǚyóu)
-- `w-慢-man4` 慢 (màn)
 - `w-每-mei3` 每 (měi)
-- `w-没意思-mei2yi4si5` 没意思 (méiyìsi)
-- `w-门-men2` 门 (mén)
-- `w-门口-men2kou3` 门口 (ménkǒu)
-- `w-门票-men2piao4` 门票 (ménpiào)
 - `w-面-mian4` 面 (miàn)
 - `w-名-ming2` 名 (míng)
 - `w-拿-na2` 拿 (ná)
@@ -1234,78 +1443,45 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-那样-na4yang4` 那样 (nàyàng)
 - `w-鸟-niao3` 鸟 (niǎo)
 - `w-女孩儿-nv3hai2r` 女孩儿 (nǚháir)
-- `w-旁边-pang2bian1` 旁边 (pángbiān)
-- `w-跑-pao3` 跑 (pǎo)
-- `w-跑步-pao3bu4` 跑步 (pǎobù)
-- `w-票-piao4` 票 (piào)
 - `w-起来-qi3lai5` 起来 (qǐlai)
 - `w-晴-qing2` 晴 (qíng)
-- `w-球-qiu2` 球 (qiú)
 - `w-妻子-qi1zi5` 妻子 (qīzi)
 - `w-让-ang4` 让 (àng)
 - `w-肉-ou4` 肉 (òu)
 - `w-商场-shang1chang3` 商场 (shāngchǎng)
 - `w-上来-shang4lai2` 上来 (shànglái)
-- `w-上面-shang4mian4` 上面 (shàngmiàn)
 - `w-上去-shang4qu4` 上去 (shàngqù)
 - `w-上网-shang4wang3` 上网 (shàngwǎng)
 - `w-生日-sheng1i4` 生日 (shēngì)
-- `w-身体-shen1ti3` 身体 (shēntǐ)
 - `w-时-shi2` 时 (shí)
 - `w-事情-shi4qing5` 事情 (shìqing)
-- `w-手-shou3` 手 (shǒu)
 - `w-手表-shou3biao3` 手表 (shǒubiǎo)
 - `w-书包-shu1bao1` 书包 (shūbāo)
-- `w-舒服-shu1fu5` 舒服 (shūfu)
 - `w-送-song4` 送 (sòng)
 - `w-虽然-sui1an2` 虽然 (suīán)
 - `w-所以-suo3yi3` 所以 (suǒyǐ)
-- `w-疼-teng2` 疼 (téng)
 - `w-题-ti2` 题 (tí)
-- `w-踢-ti1` 踢 (tī)
 - `w-条-tiao2` 条 (tiáo)
-- `w-跳舞-tiao4wu3` 跳舞 (tiàowǔ)
-- `w-头-tou2` 头 (tóu)
-- `w-外国-wai4guo2` 外国 (wàiguó)
-- `w-外面-wai4mian4` 外面 (wàimiàn)
 - `w-完-wan2` 完 (wán)
 - `w-万-wan4` 万 (wàn)
 - `w-忘-wang4` 忘 (wàng)
-- `w-往-wang3` 往 (wǎng)
 - `w-网上-wang3shang4` 网上 (wǎngshàng)
 - `w-位-wei4` 位 (wèi)
 - `w-为什么-wei4shen2me5` 为什么 (wèishénme)
-- `w-洗-xi3` 洗 (xǐ)
 - `w-下来-xia4lai5` 下来 (xiàlai)
-- `w-笑-xiao4` 笑 (xiào)
 - `w-小孩儿-xiao3hai2r` 小孩儿 (xiǎoháir)
 - `w-小时候-xiao3shi2hou5` 小时候 (xiǎoshíhou)
 - `w-下去-xia4qu4` 下去 (xiàqù)
 - `w-姓-xing4` 姓 (xìng)
 - `w-姓名-xing4ming2` 姓名 (xìngmíng)
-- `w-洗手间-xi3shou3jian1` 洗手间 (xǐshǒujiān)
 - `w-希望-xi1wang4` 希望 (xīwàng)
-- `w-眼睛-yan3jing5` 眼睛 (yǎnjing)
 - `w-颜色-yan2se4` 颜色 (yánsè)
-- `w-药-yao4` 药 (yào)
-- `w-药店-yao4dian4` 药店 (yàodiàn)
 - `w-爷爷-ye2ye5` 爷爷 (yéye)
-- `w-一会儿-yi1hui4r` 一会儿 (yīhuìr)
-- `w-已经-yi3jing1` 已经 (yǐjīng)
 - `w-阴-yin1` 阴 (yīn)
 - `w-因为-yin1wei4` 因为 (yīnwèi)
-- `w-一起-yi1qi3` 一起 (yīqǐ)
 - `w-意思-yi4si5` 意思 (yìsi)
-- `w-游-you2` 游 (yóu)
-- `w-右-you4` 右 (yòu)
-- `w-有意思-you3yi4si5` 有意思 (yǒuyìsi)
-- `w-右边-you4bian5` 右边 (yòubian)
 - `w-有时候-you3shi2hou5` 有时候 (yǒushíhou)
-- `w-游泳-you2yong3` 游泳 (yóuyǒng)
 - `w-鱼-yu2` 鱼 (yú)
-- `w-远-yuan3` 远 (yuǎn)
-- `w-运动-yun4dong4` 运动 (yùndòng)
-- `w-站-zhan4` 站 (zhàn)
 - `w-丈夫-zhang4fu5` 丈夫 (zhàngfu)
 - `w-着-zhe5` 着 (zhe)
 - `w-这么-zhe4me5` 这么 (zhème)
@@ -1314,11 +1490,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-周-zhou1` 周 (zhōu)
 - `w-准备-zhun3bei4` 准备 (zhǔnbèi)
 - `w-自己-zi4ji3` 自己 (zìjǐ)
-- `w-走路-zou3lu4` 走路 (zǒulù)
-- `w-最-zui4` 最 (zuì)
-- `w-左-zuo3` 左 (zuǒ)
-- `w-左边-zuo3bian5` 左边 (zuǒbian)
-- `w-足球-zu2qiu2` 足球 (zúqiú)
 
 ## hsk1-mock-01
 
