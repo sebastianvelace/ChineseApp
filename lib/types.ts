@@ -77,6 +77,8 @@ export type Lesson = {
   estimatedMinutes: number;
   writing?: string[];
   grammarPointId?: string;
+  /** Further points taught in the same lesson, after the main one. */
+  extraGrammarPointIds?: string[];
 };
 
 export type Talk = {

@@ -73,12 +73,14 @@ export function knownWordViolations({
       for (const lesson of unit.lessons) {
         const known = afterLesson.get(lesson.id);
         for (const id of lesson.sentenceIds) check(sentenceById.get(id), known, `${path}/sentences.json ${lesson.id} sentence ${id}`, track);
-        const point = pointById.get(lesson.grammarPointId);
-        for (const id of point?.examples ?? []) check(sentenceById.get(id), known, `grammar/points.json ${point.id} in ${lesson.id} example ${id}`, track);
-        for (const exercise of point?.exercises ?? []) {
-          for (const option of exercise.options ?? []) {
-            if (!dict.bySpelling.get(option)?.some(({ id }) => known.has(id))) {
-              report(`grammar/points.json ${point.id} in ${lesson.id} option`, dict.bySpelling.get(option)?.[0]?.id, option, track);
+        for (const pointId of [lesson.grammarPointId, ...(lesson.extraGrammarPointIds ?? [])]) {
+          const point = pointById.get(pointId);
+          for (const id of point?.examples ?? []) check(sentenceById.get(id), known, `grammar/points.json ${point.id} in ${lesson.id} example ${id}`, track);
+          for (const exercise of point?.exercises ?? []) {
+            for (const option of exercise.options ?? []) {
+              if (!dict.bySpelling.get(option)?.some(({ id }) => known.has(id))) {
+                report(`grammar/points.json ${point.id} in ${lesson.id} option`, dict.bySpelling.get(option)?.[0]?.id, option, track);
+              }
             }
           }
         }

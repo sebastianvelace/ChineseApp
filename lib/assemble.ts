@@ -277,7 +277,7 @@ export function assembleLesson(lessonId: string, seenWordIds: readonly string[] 
     const blank = blankItem(blankSentence.id, lesson.sentenceIds, lesson.targetWordIds, `${lesson.id}:blank:${blankSentence.id}`);
     if (blank) items.push(blank);
   }
-  if (lesson.grammarPointId) items.push(...assembleGrammarPoint(lesson.grammarPointId));
+  for (const id of [lesson.grammarPointId, ...(lesson.extraGrammarPointIds ?? [])]) if (id) items.push(...assembleGrammarPoint(id));
   items.push(...radicalItems(lesson.id, targets));
   if (lesson.writing) {
     for (const char of lesson.writing) {

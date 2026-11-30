@@ -52,7 +52,7 @@ export function referenceProblems({ files, curriculum, words, characters, points
       const ids = [...lesson.targetWordIds, ...lesson.supportTargetIds];
       if (new Set(ids).size !== ids.length) errors.push(`${lesson.id} introduces duplicate words`);
       for (const id of ids) requireRef(wordById, id, lesson.id);
-      if (lesson.grammarPointId) requireRef(pointById, lesson.grammarPointId, lesson.id);
+      for (const id of [lesson.grammarPointId, ...(lesson.extraGrammarPointIds ?? [])]) if (id) requireRef(pointById, id, lesson.id);
       for (const id of lesson.sentenceIds) requireRef(sentenceById, id, lesson.id);
       if (new Set(lesson.writing ?? []).size !== (lesson.writing ?? []).length) errors.push(`${lesson.id} repeats a writing glyph`);
       for (const char of lesson.writing ?? []) {
@@ -78,7 +78,8 @@ export function referenceProblems({ files, curriculum, words, characters, points
       requireRef(sentenceById, pair.change, point.id);
     }
     for (const id of Object.values(point.taughtIn ?? {})) {
-      if (lessonById.get(id)?.grammarPointId !== point.id) errors.push(`${point.id} is not assigned in ${id}`);
+      const taught = lessonById.get(id);
+      if (taught?.grammarPointId !== point.id && !taught?.extraGrammarPointIds?.includes(point.id)) errors.push(`${point.id} is not assigned in ${id}`);
     }
     for (const exercise of point.exercises ?? []) {
       const sentence = sentenceById.get(exercise.sentenceId);
