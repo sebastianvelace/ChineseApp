@@ -3,6 +3,7 @@ import { createRequire } from "node:module";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { contentDirectory, loadContent } from "./content-model.mjs";
+import { resolveSyllabusRows } from "../lib/hsk-syllabus.ts";
 
 const root = new URL("../", import.meta.url);
 const reference = (path) => readFileSync(new URL(`data/official/${path}`, root), "utf8").trim().split(/\r?\n/);
@@ -70,30 +71,17 @@ export function computeCoverage(model, { practiced, hasStroke }, trackId = "hsk"
   const levels = [];
   const reading = [];
   for (const level of [1, 2, 3]) {
-    const lexicon = model.words.filter((word) => word.tags.hsk2025Level === level);
     const wordRows = reference(`hsk2025/words-L${level}.txt`);
+    const rows = resolveSyllabusRows(wordRows, model.words, level);
     const present = new Set();
-    for (const word of lexicon) {
-      const index = word.tags.hsk2025Index;
-      const official = wordRows[index - 1]?.replace(/\d+$/, "");
-      const optional = { "没（有）": ["没", "没有"], "有（一）点儿": ["有点儿", "有一点儿"], "有时（候）": ["有时", "有时候"] };
-      if (!official || ![official, ...(optional[official] ?? [])].includes(word.hanzi)) {
-        throw new Error(`${word.id} does not match syllabus HSK ${level} word ${index}`);
-      }
-      present.add(index);
-    }
-    const canonicalByRow = new Map();
-    for (const word of lexicon) {
-      const entries = introductions.get(word.id);
-      if (!entries?.length) continue;
-      const index = word.tags.hsk2025Index;
-      canonicalByRow.set(index, [...(canonicalByRow.get(index) ?? []), ...entries]);
-    }
     const taught = new Set();
-    for (const [index, entries] of canonicalByRow) {
+    for (const [offset, { canonicalIds, official }] of rows.entries()) {
+      const index = offset + 1;
+      if (canonicalIds.length) present.add(index);
+      const entries = canonicalIds.flatMap((id) => introductions.get(id) ?? []);
       if (entries.length === 1 && entries[0].level === level) taught.add(index);
-      else if (entries.length > 1 && !duplicates.some(([id]) => id === wordRows[index - 1])) {
-        duplicates.push([wordRows[index - 1], entries]);
+      else if (entries.length > 1 && !duplicates.some(([id]) => id === official)) {
+        duplicates.push([official, entries]);
       }
     }
     for (const word of model.words) {
@@ -206,6 +194,8 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     results.everyday = reportFor("everyday");
   }
   writeFileSync(new URL("docs/coverage.md", root), render(results));
+  const wordLists = results.levels.map(({ level, wordRows }) => `  "${level}": ${JSON.stringify(wordRows)}`);
+  writeFileSync(new URL("data/official/hsk2025/word-rows.json", root), `{\n${wordLists.join(",\n")}\n}\n`);
   const through = Number(process.env.COVERAGE_LEVEL ?? 1);
   if (![1, 2, 3].includes(through)) throw new Error("COVERAGE_LEVEL must be 1, 2 or 3");
   if (!coverageComplete(results, through)) {
