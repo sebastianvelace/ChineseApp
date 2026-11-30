@@ -9,7 +9,7 @@ test.beforeEach(async ({ page }) => {
   });
 });
 
-test("the landing explains Hanlu and leads to the app and to sign-in", async ({ page }) => {
+test("the landing explains Hanlu and leads to the app and to sign-in", async ({ page }, testInfo) => {
   await page.goto("/");
   await page.waitForLoadState("networkidle");
   await page.getByRole("button", { name: "ES", exact: true }).click();
@@ -18,7 +18,13 @@ test("the landing explains Hanlu and leads to the app and to sign-in", async ({ 
   await page.getByRole("link", { name: "Ya tengo cuenta" }).click();
   await expect(page).toHaveURL(/\/app\/login$/);
   await expect(page.getByRole("heading", { name: "Inicia sesión" })).toBeVisible();
-  await expect(page.getByRole("button", { name: "Continuar con Google" })).toBeVisible();
+  const google = page.getByRole("button", { name: "Continuar con Google" });
+  if (testInfo.config.metadata.accountsConfigured) {
+    await expect(google).toBeVisible();
+  } else {
+    await expect(google).toHaveCount(0);
+  }
+  await expect(page.getByRole("link", { name: "Seguir sin cuenta" })).toHaveAttribute("href", "/app/onboarding");
 
   await page.goto("/");
   await page.waitForLoadState("networkidle");

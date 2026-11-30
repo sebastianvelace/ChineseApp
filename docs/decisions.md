@@ -2,6 +2,10 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Phase 2.5, section 7 (CI sign-in check)
+
+- **Optional accounts in E2E.** Playwright uses Next's environment loader to match the app's mode and passes only a boolean to the sign-in test. With both public Supabase values configured, the test requires the Google button. Without them, it checks that the button is absent. Both modes require the guest link to onboarding. The CI workflow keeps running without Supabase keys.
+
 ## Phase 2.5, section 6 (HSK progress)
 
 - **Syllabus denominator.** Coverage and the mastery ring share the resolver for numbered syllabus rows and optional spellings. Coverage generates a compact browser copy of `words-L*.txt`, checked by a round-trip test. The ring excludes support words and keeps the alternate `没` on the `没（有）` row. Homographs in different levels keep their own syllabus rows.

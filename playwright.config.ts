@@ -1,4 +1,9 @@
+import { loadEnvConfig } from "@next/env";
 import { defineConfig, devices } from "@playwright/test";
+
+const production = process.env.E2E_PRODUCTION === "1";
+const { combinedEnv } = loadEnvConfig(process.cwd(), !production);
+const accountsConfigured = Boolean(combinedEnv.NEXT_PUBLIC_SUPABASE_URL && combinedEnv.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY);
 
 export default defineConfig({
   testDir: "./tests/e2e",
@@ -7,13 +12,14 @@ export default defineConfig({
   forbidOnly: Boolean(process.env.CI),
   retries: process.env.CI ? 2 : 0,
   reporter: process.env.CI ? "github" : "list",
+  metadata: { accountsConfigured },
   use: {
     baseURL: "http://127.0.0.1:4317",
     trace: "retain-on-failure",
     ...(process.env.CHROME_PATH ? { launchOptions: { executablePath: process.env.CHROME_PATH } } : {}),
   },
   webServer: {
-    command: process.env.E2E_PRODUCTION === "1" ? "npm run start" : "npm run dev",
+    command: production ? "npm run start" : "npm run dev",
     url: "http://127.0.0.1:4317",
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
