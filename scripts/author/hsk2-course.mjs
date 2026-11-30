@@ -6,9 +6,10 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import * as first from "./hsk2-units.mjs";
 import * as second from "./hsk2-units-b.mjs";
+import * as third from "./hsk2-units-c.mjs";
 
-const units = [...first.units, ...second.units];
-const points = { ...first.points, ...second.points };
+const units = [...first.units, ...second.units, ...third.units];
+const points = { ...first.points, ...second.points, ...third.points };
 import { vocabulary, segment, tokenPinyin, sentencePinyin } from "../validate/linguistic.mjs";
 
 const LEVEL = "hsk2-2025";
@@ -146,7 +147,7 @@ function exercisesFor(entry, sentenceById) {
     if (at < 0) at = content.findIndex((token) => entry.targetIds.includes(token.wordId ?? token.supportId));
     if (at < 0) { unknown.push(`${id}: no token to blank`); return; }
     const answer = content[at].text;
-    const pool = [...(entry.point.distract ?? []), ...([...answer].length === 1 ? POOL_ONE : POOL_TWO)];
+    const pool = [...new Set([...(entry.point.distract ?? []), ...([...answer].length === 1 ? POOL_ONE : POOL_TWO)])];
     const present = new Set(content.map((token) => token.text));
     const wrong = pool.filter((text) => text !== answer && !present.has(text)).slice(index, index + 2);
     const options = [...wrong]; options.splice(index % 3, 0, answer);

@@ -1567,6 +1567,582 @@
           "speaker": "B"
         }
       ]
+    },
+    {
+      "id": "h2-u07-dialogue",
+      "unitId": "h2-u07",
+      "lines": [
+        {
+          "hanzi": "开学了，你在几班？",
+          "pinyin": "kāixué le, nǐ zài jǐ bān?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "开学",
+              "wordId": "w-开学-kai1xue2",
+              "pinyin": "kāixué"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "几",
+              "wordId": "w-几-ji3",
+              "pinyin": "jǐ"
+            },
+            {
+              "kind": "word",
+              "text": "班",
+              "wordId": "w-班-ban1",
+              "pinyin": "bān"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "School has started, which class are you in?",
+            "es": "Empezó el curso, ¿en qué clase estás?"
+          },
+          "review": "pending",
+          "id": "h2-u07-dialogue-1",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我在三班，教室在二楼。",
+          "pinyin": "wǒ zài sān bān, jiàoshì zài èr lóu.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "三",
+              "wordId": "w-三-san1",
+              "pinyin": "sān"
+            },
+            {
+              "kind": "word",
+              "text": "班",
+              "wordId": "w-班-ban1",
+              "pinyin": "bān"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "教室",
+              "wordId": "w-教室-jiao4shi4",
+              "pinyin": "jiàoshì"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "二",
+              "wordId": "w-二-er4",
+              "pinyin": "èr"
+            },
+            {
+              "kind": "word",
+              "text": "楼",
+              "wordId": "w-楼-lou2",
+              "pinyin": "lóu"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I am in class three and the classroom is on the second floor.",
+            "es": "Estoy en la clase tres y el aula está en el segundo piso."
+          },
+          "review": "pending",
+          "id": "h2-u07-dialogue-2",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "老师是谁？",
+          "pinyin": "lǎoshī shì shéi?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "老师",
+              "wordId": "w-老师-lao3shi1",
+              "pinyin": "lǎoshī"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "谁",
+              "wordId": "w-谁-shei2",
+              "pinyin": "shéi"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Who is the teacher?",
+            "es": "¿Quién es el profesor?"
+          },
+          "review": "pending",
+          "id": "h2-u07-dialogue-3",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "王老师，她教我们汉语。",
+          "pinyin": "Wáng lǎoshī, tā jiāo wǒmen Hànyǔ.",
+          "tokens": [
+            {
+              "kind": "support",
+              "text": "王",
+              "supportId": "w-王-wang2",
+              "pinyin": "Wáng"
+            },
+            {
+              "kind": "word",
+              "text": "老师",
+              "wordId": "w-老师-lao3shi1",
+              "pinyin": "lǎoshī"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "教",
+              "wordId": "w-教-jiao1",
+              "pinyin": "jiāo"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "汉语",
+              "wordId": "w-汉语-han4yu3",
+              "pinyin": "Hànyǔ"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Teacher Wang, she teaches us Chinese.",
+            "es": "La profesora Wang, nos enseña chino."
+          },
+          "review": "pending",
+          "id": "h2-u07-dialogue-4",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "她教得怎么样？",
+          "pinyin": "tā jiāo dé zěnmeyàng?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "教",
+              "wordId": "w-教-jiao1",
+              "pinyin": "jiāo"
+            },
+            {
+              "kind": "word",
+              "text": "得",
+              "wordId": "w-得-de2",
+              "pinyin": "dé"
+            },
+            {
+              "kind": "word",
+              "text": "怎么样",
+              "wordId": "w-怎么样-zen3me5yang4",
+              "pinyin": "zěnmeyàng"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "How well does she teach?",
+            "es": "¿Qué tal enseña?"
+          },
+          "review": "pending",
+          "id": "h2-u07-dialogue-5",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "她教得很好，我们都听懂了。",
+          "pinyin": "tā jiāo dé hěn hǎo, wǒmen dōu tīng dǒng le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "教",
+              "wordId": "w-教-jiao1",
+              "pinyin": "jiāo"
+            },
+            {
+              "kind": "word",
+              "text": "得",
+              "wordId": "w-得-de2",
+              "pinyin": "dé"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "听",
+              "wordId": "w-听-ting1",
+              "pinyin": "tīng"
+            },
+            {
+              "kind": "word",
+              "text": "懂",
+              "wordId": "w-懂-dong3",
+              "pinyin": "dǒng"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "She teaches very well and we all understand.",
+            "es": "Enseña muy bien y todos entendemos."
+          },
+          "review": "pending",
+          "id": "h2-u07-dialogue-6",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h2-u08-dialogue",
+      "unitId": "h2-u08",
+      "lines": [
+        {
+          "hanzi": "明天是你的生日吧？",
+          "pinyin": "míngtiān shì nǐ de shēngì ba?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "明天",
+              "wordId": "w-明天-ming2tian1",
+              "pinyin": "míngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "生日",
+              "wordId": "w-生日-sheng1i4",
+              "pinyin": "shēngì"
+            },
+            {
+              "kind": "word",
+              "text": "吧",
+              "wordId": "w-吧-ba5",
+              "pinyin": "ba"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Tomorrow is your birthday, right?",
+            "es": "Mañana es tu cumpleaños, ¿verdad?"
+          },
+          "review": "pending",
+          "id": "h2-u08-dialogue-1",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "对，我希望朋友们都来。",
+          "pinyin": "duì, wǒ xīwàng péngyou men dōu lái.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "对",
+              "wordId": "w-对-dui4",
+              "pinyin": "duì"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "希望",
+              "wordId": "w-希望-xi1wang4",
+              "pinyin": "xīwàng"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "word",
+              "text": "们",
+              "wordId": "w-们-men5",
+              "pinyin": "men"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "来",
+              "wordId": "w-来-lai2",
+              "pinyin": "lái"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Yes, I hope all my friends come.",
+            "es": "Sí, espero que vengan todos mis amigos."
+          },
+          "review": "pending",
+          "id": "h2-u08-dialogue-2",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "我可能八点到。",
+          "pinyin": "wǒ kěnéng bā diǎn dào.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "可能",
+              "wordId": "w-可能-ke3neng2",
+              "pinyin": "kěnéng"
+            },
+            {
+              "kind": "word",
+              "text": "八",
+              "wordId": "w-八-ba1",
+              "pinyin": "bā"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "wordId": "w-点-dian3-2",
+              "pinyin": "diǎn"
+            },
+            {
+              "kind": "word",
+              "text": "到",
+              "wordId": "w-到-dao4",
+              "pinyin": "dào"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I may arrive at eight.",
+            "es": "Quizá llegue a las ocho."
+          },
+          "review": "pending",
+          "id": "h2-u08-dialogue-3",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "没关系，我正在准备呢。",
+          "pinyin": "méi guānxi, wǒ zhèngzài zhǔnbèi ne.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "没关系",
+              "wordId": "w-没关系-mei2guan1xi5",
+              "pinyin": "méi guānxi"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "正在",
+              "wordId": "w-正在-zheng4zai4",
+              "pinyin": "zhèngzài"
+            },
+            {
+              "kind": "word",
+              "text": "准备",
+              "wordId": "w-准备-zhun3bei4",
+              "pinyin": "zhǔnbèi"
+            },
+            {
+              "kind": "word",
+              "text": "呢",
+              "wordId": "w-呢-ne5",
+              "pinyin": "ne"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "No problem, I am getting everything ready.",
+            "es": "No importa, ahora mismo estoy preparando todo."
+          },
+          "review": "pending",
+          "id": "h2-u08-dialogue-4",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        }
+      ]
     }
   ]
 }

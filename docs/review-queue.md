@@ -1105,6 +1105,171 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-6.3.7-1` Giving: 送给 (lesson h2-u06-l4)
 - Culture note `h2-u06-tt`
 
+## h2-u07
+
+- `h2-u07-l1-s1` 他是我的高中同学。
+- `h2-u07-l1-s2` 开学了，我们去教室。
+- `h2-u07-l1-s3` 老师教我们汉语。
+- `h2-u07-l1-s4` 我们班有二十个学生。
+- `g25-2-2.2.1-1-example-1` 你看看这本书。
+- `g25-2-2.2.1-1-example-2` 我们学习学习。
+- `g25-2-2.2.1-1-example-3` 我想听一听。
+- `g25-2-2.4.1-1-example-1` 他的眼睛大大的。
+- `g25-2-2.4.1-1-example-2` 你慢慢说。
+- `g25-2-2.4.1-1-example-3` 请好好休息。
+- `h2-u07-l2-s1` 我的书包很大。
+- `h2-u07-l2-s2` 这个词怎么读？
+- `h2-u07-l2-s3` 这个题我会做。
+- `h2-u07-l2-s4` 我想写这个词。
+- `g25-2-3.2.1-1-example-1` 我的新本子很好看。
+- `g25-2-3.2.1-1-example-2` 书包和笔都是新的。
+- `g25-2-3.2.1-1-example-3` 这是老师的书。
+- `g25-2-3.2.2-1-example-1` 看书是我的爱好。
+- `g25-2-3.2.2-1-example-2` 学汉语很有意思。
+- `g25-2-3.2.2-1-example-3` 打篮球是他的爱好。
+- `h2-u07-l3-s1` 明天我们考试。
+- `h2-u07-l3-s2` 我想考高中。
+- `h2-u07-l3-s3` 这个字我写错了。
+- `h2-u07-l3-s4` 你懂了吗？
+- `g25-2-5.4.1-1-example-1` 老师说得慢，我听懂了。
+- `g25-2-5.4.1-1-example-2` 这个词你读错了。
+- `g25-2-5.4.1-1-example-3` 我吃完饭了。
+- `g25-2-5.1-1-example-1` 这本书我看完了。
+- `g25-2-5.1-1-example-2` 饭已经做好了。
+- `g25-2-5.1-1-example-3` 衣服买了。
+- `h2-u07-l4-s1` 这个词是什么意思？
+- `h2-u07-l4-s2` 不好意思，我忘了。
+- `h2-u07-l4-s3` 我记得你。
+- `h2-u07-l4-s4` 这里的咖啡不错。
+- `g25-2-3.2.3-1-example-1` 他的汉语很不错。
+- `g25-2-3.2.3-1-example-2` 今天不太冷。
+- `g25-2-3.2.3-1-example-3` 这个手表真好看。
+- `g25-2-6.1.1-1-example-1` 他身体很好。
+- `g25-2-6.1.1-1-example-2` 我头很疼。
+- `g25-2-6.1.1-1-example-3` 奶奶眼睛不好。
+- `read2-07-s1` 今天开学，我去高中。
+- `read2-07-s2` 我在三班，教室在二楼。
+- `read2-07-s3` 我的书包里有本子、笔和一本书。
+- `read2-07-s4` 老师教我们汉语。
+- `read2-07-s5` 她说得很慢，我都听懂了。
+- `read2-07-s6` 有一个词我读错了，老师让我再读一次。
+- `read2-07-s7` 老师说，下个星期考试。
+- `read2-07-s8` 我要好好学习。
+- `h2-u07-dialogue-1` 开学了，你在几班？
+- `h2-u07-dialogue-2` 我在三班，教室在二楼。
+- `h2-u07-dialogue-3` 老师是谁？
+- `h2-u07-dialogue-4` 王老师，她教我们汉语。
+- `h2-u07-dialogue-5` 她教得怎么样？
+- `h2-u07-dialogue-6` 她教得很好，我们都听懂了。
+- `w-班-ban1` 班 (bān)
+- `w-本子-ben3zi5` 本子 (běnzi)
+- `w-笔-bi3` 笔 (bǐ)
+- `w-不好意思-bu4hao3yi4si5` 不好意思 (bùhǎoyìsi)
+- `w-不错-bu4cuo4` 不错 (bùcuò)
+- `w-词-ci2` 词 (cí)
+- `w-错-cuo4` 错 (cuò)
+- `w-懂-dong3` 懂 (dǒng)
+- `w-高中-gao1zhong1` 高中 (gāozhōng)
+- `w-教-jiao1` 教 (jiāo)
+- `w-教室-jiao4shi4` 教室 (jiàoshì)
+- `w-记得-ji4de5` 记得 (jìde)
+- `w-开学-kai1xue2` 开学 (kāixué)
+- `w-考-kao3` 考 (kǎo)
+- `w-考试-kao3shi4` 考试 (kǎoshì)
+- `w-书包-shu1bao1` 书包 (shūbāo)
+- `w-题-ti2` 题 (tí)
+- `w-完-wan2` 完 (wán)
+- `w-忘-wang4` 忘 (wàng)
+- `w-意思-yi4si5` 意思 (yìsi)
+- Grammar `g25-2-2.2.1-1` Repeating the verb: 看看, 学习学习, 听一听 (lesson h2-u07-l1)
+- Grammar `g25-2-2.4.1-1` Doubled adjectives: 大大的 (lesson h2-u07-l1)
+- Grammar `g25-2-3.2.1-1` The noun phrase (lesson h2-u07-l2)
+- Grammar `g25-2-3.2.2-1` The verb phrase (lesson h2-u07-l2)
+- Grammar `g25-2-3.2.3-1` The adjective phrase (lesson h2-u07-l4)
+- Grammar `g25-2-5.1-1` Patient as subject (lesson h2-u07-l3)
+- Grammar `g25-2-5.4.1-1` Result complements: 错, 懂, 好, 完 (lesson h2-u07-l3)
+- Grammar `g25-2-6.1.1-1` Subject-predicate predicate (lesson h2-u07-l4)
+- Culture note `h2-u07-tt`
+
+## h2-u08
+
+- `h2-u08-l1-s1` 今天是我的生日。
+- `h2-u08-l1-s2` 我小时候喜欢吃鱼。
+- `h2-u08-l1-s3` 过年的时候，我们回奶奶家。
+- `h2-u08-l1-s4` 我从小就喜欢运动。
+- `g25-2-6.3.5-1-example-1` 我是昨天来的。
+- `g25-2-6.3.5-1-example-2` 他是坐火车去的。
+- `g25-2-6.3.5-1-example-3` 这本书是我妈妈送的。
+- `g25-2-8.1-2-example-1` 教室里有十几个学生。
+- `g25-2-8.1-2-example-2` 我有几个朋友。
+- `g25-2-8.1-2-example-3` 他二十几岁。
+- `h2-u08-l2-s1` 有时候我早上跑步。
+- `h2-u08-l2-s2` 这周我很忙。
+- `h2-u08-l2-s3` 我准备开学。
+- `h2-u08-l2-s4` 现在开始吧。
+- `g25-2-5.4.4-1-example-1` 我学了两个小时汉语。
+- `g25-2-5.4.4-1-example-2` 他在北京住了三年。
+- `g25-2-5.4.4-1-example-3` 我等了一会儿。
+- `g25-2-5.4.4-2-example-1` 我哥哥大两岁。
+- `g25-2-5.4.4-2-example-2` 这件衣服便宜十块。
+- `g25-2-5.4.4-2-example-3` 这个手表贵一百块。
+- `h2-u08-l3-s1` 我希望你来。
+- `h2-u08-l3-s2` 他正看书呢。
+- `h2-u08-l3-s3` 他笑起来了。
+- `g25-2-2.2.2-1-example-1` 他可能不在家。
+- `g25-2-2.2.2-1-example-2` 明天可能下雨。
+- `g25-2-2.2.2-1-example-3` 我可能八点到。
+- `g25-2-4-2-example-1` 要下雨了。
+- `g25-2-4-2-example-2` 我们就要开学了。
+- `g25-2-4-2-example-3` 他快要三十岁了。
+- `h2-u08-l4-s1` 你姓什么？
+- `h2-u08-l4-s2` 我姓李。
+- `h2-u08-l4-s3` 你的姓名是什么？
+- `h2-u08-l4-s4` 这件事情我不知道。
+- `g25-2-4-3-example-1` 都十点了，你还不睡觉？
+- `g25-2-4-3-example-2` 他都二十岁了。
+- `g25-2-4-3-example-3` 饭都做好了。
+- `g25-2-4-1-example-1` 太冷了，我们还是别出去吧。
+- `g25-2-4-1-example-2` 你还是休息一会儿吧。
+- `g25-2-4-1-example-3` 这件太贵，我们还是买那件吧。
+- `read2-08-s1` 今天是我的生日。
+- `read2-08-s2` 我小时候，每个生日都在奶奶家。
+- `read2-08-s3` 奶奶会做很多菜，有鱼，有肉。
+- `read2-08-s4` 过年的时候，我们也回奶奶家。
+- `read2-08-s5` 现在我在北京工作，有时候很忙。
+- `read2-08-s6` 今天朋友们要来，我正在准备。
+- `read2-08-s7` 我希望他们都喜欢我做的菜。
+- `read2-08-s8` 可能有十几个人来，我很高兴。
+- `h2-u08-dialogue-1` 明天是你的生日吧？
+- `h2-u08-dialogue-2` 对，我希望朋友们都来。
+- `h2-u08-dialogue-3` 我可能八点到。
+- `h2-u08-dialogue-4` 没关系，我正在准备呢。
+- `w-从小-cong2xiao3` 从小 (cóngxiǎo)
+- `w-过年-guo4nian2` 过年 (guònián)
+- `w-开始-kai1shi3` 开始 (kāishǐ)
+- `w-可能-ke3neng2` 可能 (kěnéng)
+- `w-起来-qi3lai5` 起来 (qǐlai)
+- `w-生日-sheng1i4` 生日 (shēngì)
+- `w-时-shi2` 时 (shí)
+- `w-事情-shi4qing5` 事情 (shìqing)
+- `w-小时候-xiao3shi2hou5` 小时候 (xiǎoshíhou)
+- `w-姓-xing4` 姓 (xìng)
+- `w-姓名-xing4ming2` 姓名 (xìngmíng)
+- `w-希望-xi1wang4` 希望 (xīwàng)
+- `w-有时候-you3shi2hou5` 有时候 (yǒushíhou)
+- `w-正-zheng4` 正 (zhèng)
+- `w-周-zhou1` 周 (zhōu)
+- `w-准备-zhun3bei4` 准备 (zhǔnbèi)
+- Grammar `g25-2-2.2.2-1` 可能: maybe (lesson h2-u08-l3)
+- Grammar `g25-2-4-1` 还是 … 吧: had better (lesson h2-u08-l4)
+- Grammar `g25-2-4-2` 要 / 快要 / 就要 … 了 (lesson h2-u08-l3)
+- Grammar `g25-2-4-3` 都 … 了: already (lesson h2-u08-l4)
+- Grammar `g25-2-5.4.4-1` How long an action lasts (lesson h2-u08-l2)
+- Grammar `g25-2-5.4.4-2` Adjective + amount (lesson h2-u08-l2)
+- Grammar `g25-2-6.3.5-1` 是 … 的: stressing a detail (lesson h2-u08-l1)
+- Grammar `g25-2-8.1-2` Approximate amounts with 几 (lesson h2-u08-l1)
+- Culture note `h2-u08-tt`
+
 ## ev3-u01
 
 - `ev3-u01-practice-1` 您好。您是老师吗？
@@ -1548,71 +1713,35 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-好-hao3-2` 好 (hǎo)
 - `w-那-na4-2` 那 (nà)
 - `w-啊-a5` 啊 (a)
-- `w-班-ban1` 班 (bān)
-- `w-本子-ben3zi5` 本子 (běnzi)
-- `w-笔-bi3` 笔 (bǐ)
-- `w-不好意思-bu4hao3yi4si5` 不好意思 (bùhǎoyìsi)
-- `w-不错-bu4cuo4` 不错 (bùcuò)
 - `w-出-chu1` 出 (chū)
 - `w-出来-chu1lai2` 出来 (chūlái)
-- `w-词-ci2` 词 (cí)
-- `w-从小-cong2xiao3` 从小 (cóngxiǎo)
-- `w-错-cuo4` 错 (cuò)
 - `w-但-dan4` 但 (dàn)
 - `w-但是-dan4shi4` 但是 (dànshì)
 - `w-地-de5` 地 (de)
-- `w-懂-dong3` 懂 (dǒng)
 - `w-饭馆-fan4guan3` 饭馆 (fànguǎn)
-- `w-高中-gao1zhong1` 高中 (gāozhōng)
 - `w-跟-gen1` 跟 (gēn)
 - `w-过来-guo4lai2` 过来 (guòlái)
-- `w-过年-guo4nian2` 过年 (guònián)
 - `w-过去-guo4qu4` 过去 (guòqù)
 - `w-花-hua1-2` 花 (huā)
 - `w-回来-hui2lai5` 回来 (huílai)
 - `w-回去-hui2qu5` 回去 (huíqu)
-- `w-教-jiao1` 教 (jiāo)
-- `w-教室-jiao4shi4` 教室 (jiàoshì)
-- `w-记得-ji4de5` 记得 (jìde)
 - `w-进-jin4` 进 (jìn)
 - `w-进去-jin4qu4` 进去 (jìnqù)
-- `w-开始-kai1shi3` 开始 (kāishǐ)
-- `w-开学-kai1xue2` 开学 (kāixué)
-- `w-考-kao3` 考 (kǎo)
-- `w-考试-kao3shi4` 考试 (kǎoshì)
-- `w-可能-ke3neng2` 可能 (kěnéng)
 - `w-面-mian4` 面 (miàn)
 - `w-鸟-niao3` 鸟 (niǎo)
-- `w-起来-qi3lai5` 起来 (qǐlai)
 - `w-晴-qing2` 晴 (qíng)
 - `w-上来-shang4lai2` 上来 (shànglái)
 - `w-上去-shang4qu4` 上去 (shàngqù)
 - `w-上网-shang4wang3` 上网 (shàngwǎng)
-- `w-生日-sheng1i4` 生日 (shēngì)
-- `w-时-shi2` 时 (shí)
-- `w-事情-shi4qing5` 事情 (shìqing)
-- `w-书包-shu1bao1` 书包 (shūbāo)
 - `w-虽然-sui1an2` 虽然 (suīán)
 - `w-所以-suo3yi3` 所以 (suǒyǐ)
-- `w-题-ti2` 题 (tí)
-- `w-完-wan2` 完 (wán)
-- `w-忘-wang4` 忘 (wàng)
 - `w-网上-wang3shang4` 网上 (wǎngshàng)
 - `w-为什么-wei4shen2me5` 为什么 (wèishénme)
 - `w-下来-xia4lai5` 下来 (xiàlai)
-- `w-小时候-xiao3shi2hou5` 小时候 (xiǎoshíhou)
 - `w-下去-xia4qu4` 下去 (xiàqù)
-- `w-姓-xing4` 姓 (xìng)
-- `w-姓名-xing4ming2` 姓名 (xìngmíng)
-- `w-希望-xi1wang4` 希望 (xīwàng)
 - `w-阴-yin1` 阴 (yīn)
 - `w-因为-yin1wei4` 因为 (yīnwèi)
-- `w-意思-yi4si5` 意思 (yìsi)
-- `w-有时候-you3shi2hou5` 有时候 (yǒushíhou)
 - `w-着-zhe5` 着 (zhe)
-- `w-正-zheng4` 正 (zhèng)
-- `w-周-zhou1` 周 (zhōu)
-- `w-准备-zhun3bei4` 准备 (zhǔnbèi)
 
 ## hsk1-mock-01
 

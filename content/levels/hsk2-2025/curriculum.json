@@ -1281,6 +1281,451 @@
           ]
         }
       ]
+    },
+    {
+      "id": "h2-u07",
+      "slug": "topic-25",
+      "trackId": "hsk",
+      "levelId": "hsk2-2025",
+      "order": 25,
+      "title": {
+        "es": "Escuela y estudio",
+        "en": "School and study"
+      },
+      "icon": "🎒",
+      "color": "blue",
+      "themes": [
+        "study",
+        "past",
+        "emotion",
+        "general"
+      ],
+      "requiresUnitId": "h2-u06",
+      "teacherTalk": {
+        "id": "h2-u07-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Cuando preguntas por una clase se dice 几班; 三班 es «la clase tres». 不好意思 es la forma cortés de disculparse por algo pequeño.",
+          "en": "To ask about a class say 几班; 三班 is «class three». 不好意思 is the polite way to excuse yourself for something small."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h2-u07-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read2-07-s1",
+          "read2-07-s2",
+          "read2-07-s3",
+          "read2-07-s4",
+          "read2-07-s5",
+          "read2-07-s6",
+          "read2-07-s7",
+          "read2-07-s8"
+        ],
+        "dialogueId": "h2-u07-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h2-u07-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "El primer día",
+            "en": "The first day"
+          },
+          "targetWordIds": [
+            "w-班-ban1",
+            "w-教室-jiao4shi4",
+            "w-高中-gao1zhong1",
+            "w-开学-kai1xue2",
+            "w-教-jiao1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u07-l1-use",
+            "title": {
+              "es": "Repetir el verbo: 看看, 学习学习, 听一听",
+              "en": "Repeating the verb: 看看, 学习学习, 听一听"
+            },
+            "body": {
+              "es": "Repetir un verbo lo suaviza y dice «un poco» o «probar»: 看看, 听一听. Los verbos de dos sílabas se repiten enteros: 学习学习.",
+              "en": "Repeating a verb softens it and means «a little» or «try»: 看看, 听一听. Two-syllable verbs repeat whole: 学习学习."
+            },
+            "pattern": "V + V"
+          },
+          "sentenceIds": [
+            "h2-u07-l1-s1",
+            "h2-u07-l1-s2",
+            "h2-u07-l1-s3",
+            "h2-u07-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.2.1-1",
+          "extraGrammarPointIds": [
+            "g25-2-2.4.1-1"
+          ]
+        },
+        {
+          "id": "h2-u07-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Útiles escolares",
+            "en": "School things"
+          },
+          "targetWordIds": [
+            "w-书包-shu1bao1",
+            "w-本子-ben3zi5",
+            "w-笔-bi3",
+            "w-词-ci2",
+            "w-题-ti2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u07-l2-use",
+            "title": {
+              "es": "Frase nominal",
+              "en": "The noun phrase"
+            },
+            "body": {
+              "es": "Un nombre puede llevar delante un atributo (我的书包) o ir unido a otro con 和 (书包和笔). Toda la frase funciona como un nombre.",
+              "en": "A noun can take a modifier before it (我的书包) or join another with 和 (书包和笔). The whole phrase works like one noun."
+            },
+            "pattern": "modifier + 的 + noun"
+          },
+          "sentenceIds": [
+            "h2-u07-l2-s1",
+            "h2-u07-l2-s2",
+            "h2-u07-l2-s3",
+            "h2-u07-l2-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-3.2.1-1",
+          "extraGrammarPointIds": [
+            "g25-2-3.2.2-1"
+          ]
+        },
+        {
+          "id": "h2-u07-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Exámenes",
+            "en": "Exams"
+          },
+          "targetWordIds": [
+            "w-考试-kao3shi4",
+            "w-考-kao3",
+            "w-完-wan2",
+            "w-错-cuo4",
+            "w-懂-dong3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u07-l3-use",
+            "title": {
+              "es": "Complementos de resultado: 错, 懂, 好, 完",
+              "en": "Result complements: 错, 懂, 好, 完"
+            },
+            "body": {
+              "es": "Detrás del verbo, 错, 懂, 好 y 完 dicen cómo acabó la acción: 听懂 (entender al oír), 写错 (escribir mal), 做完 (terminar de hacer).",
+              "en": "After a verb, 错, 懂, 好 and 完 tell how the action turned out: 听懂 (understand by hearing), 写错 (write wrongly), 做完 (finish doing)."
+            },
+            "pattern": "verb + 错 / 懂 / 好 / 完"
+          },
+          "sentenceIds": [
+            "h2-u07-l3-s1",
+            "h2-u07-l3-s2",
+            "h2-u07-l3-s3",
+            "h2-u07-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-5.4.1-1",
+          "extraGrammarPointIds": [
+            "g25-2-5.1-1"
+          ]
+        },
+        {
+          "id": "h2-u07-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Lo que recuerdas",
+            "en": "What you remember"
+          },
+          "targetWordIds": [
+            "w-意思-yi4si5",
+            "w-不好意思-bu4hao3yi4si5",
+            "w-不错-bu4cuo4",
+            "w-记得-ji4de5",
+            "w-忘-wang4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u07-l4-use",
+            "title": {
+              "es": "Frase adjetival",
+              "en": "The adjective phrase"
+            },
+            "body": {
+              "es": "Un adjetivo con un adverbio delante (很, 不太, 真) forma una frase que describe: 很不错, 不太冷, 真好看.",
+              "en": "An adjective with an adverb before it (很, 不太, 真) forms a phrase that describes: 很不错, 不太冷, 真好看."
+            },
+            "pattern": "adverb + adjective"
+          },
+          "sentenceIds": [
+            "h2-u07-l4-s1",
+            "h2-u07-l4-s2",
+            "h2-u07-l4-s3",
+            "h2-u07-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-3.2.3-1",
+          "extraGrammarPointIds": [
+            "g25-2-6.1.1-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h2-u08",
+      "slug": "topic-26",
+      "trackId": "hsk",
+      "levelId": "hsk2-2025",
+      "order": 26,
+      "title": {
+        "es": "Fechas y planes",
+        "en": "Dates and plans"
+      },
+      "icon": "🎂",
+      "color": "blue",
+      "themes": [
+        "past",
+        "plans",
+        "work",
+        "general"
+      ],
+      "requiresUnitId": "h2-u07",
+      "teacherTalk": {
+        "id": "h2-u08-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para destacar cuándo o cómo ocurrió algo ya pasado se usa 是……的. Para consejos suaves, 还是……吧 es más amable que una orden.",
+          "en": "To stress when or how something already happened use 是 … 的. For gentle advice, 还是 … 吧 is kinder than a command."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h2-u08-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read2-08-s1",
+          "read2-08-s2",
+          "read2-08-s3",
+          "read2-08-s4",
+          "read2-08-s5",
+          "read2-08-s6",
+          "read2-08-s7",
+          "read2-08-s8"
+        ],
+        "dialogueId": "h2-u08-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h2-u08-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Cumpleaños y fiestas",
+            "en": "Birthdays and holidays"
+          },
+          "targetWordIds": [
+            "w-生日-sheng1i4",
+            "w-过年-guo4nian2",
+            "w-小时候-xiao3shi2hou5",
+            "w-从小-cong2xiao3",
+            "w-时-shi2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u08-l1-use",
+            "title": {
+              "es": "是……的: resaltar un dato",
+              "en": "是 … 的: stressing a detail"
+            },
+            "body": {
+              "es": "Cuando algo ya ocurrió y quieres resaltar cuándo, dónde, cómo o quién, usa 是 antes del dato y 的 al final: 我是昨天来的.",
+              "en": "When something already happened and you want to stress when, where, how or who, put 是 before the detail and 的 at the end: 我是昨天来的."
+            },
+            "pattern": "subject + 是 + time / place / way + verb + 的"
+          },
+          "sentenceIds": [
+            "h2-u08-l1-s1",
+            "h2-u08-l1-s2",
+            "h2-u08-l1-s3",
+            "h2-u08-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-6.3.5-1",
+          "extraGrammarPointIds": [
+            "g25-2-8.1-2"
+          ]
+        },
+        {
+          "id": "h2-u08-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Cuánto tiempo",
+            "en": "How long"
+          },
+          "targetWordIds": [
+            "w-有时候-you3shi2hou5",
+            "w-周-zhou1",
+            "w-开始-kai1shi3",
+            "w-准备-zhun3bei4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u08-l2-use",
+            "title": {
+              "es": "Cuánto dura una acción",
+              "en": "How long an action lasts"
+            },
+            "body": {
+              "es": "La duración va detrás del verbo: 学了两个小时汉语. Si hay objeto, se pone después de la duración.",
+              "en": "The length of time goes after the verb: 学了两个小时汉语. If there is an object, it comes after the duration."
+            },
+            "pattern": "verb + 了 + duration (+ object)"
+          },
+          "sentenceIds": [
+            "h2-u08-l2-s1",
+            "h2-u08-l2-s2",
+            "h2-u08-l2-s3",
+            "h2-u08-l2-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-5.4.4-1",
+          "extraGrammarPointIds": [
+            "g25-2-5.4.4-2"
+          ]
+        },
+        {
+          "id": "h2-u08-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Esperanzas y posibilidades",
+            "en": "Hopes and chances"
+          },
+          "targetWordIds": [
+            "w-可能-ke3neng2",
+            "w-希望-xi1wang4",
+            "w-正-zheng4",
+            "w-起来-qi3lai5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u08-l3-use",
+            "title": {
+              "es": "可能: quizá",
+              "en": "可能: maybe"
+            },
+            "body": {
+              "es": "可能 va delante del verbo y expresa una probabilidad: 他可能不在家. También puede ser adjetivo: 很可能.",
+              "en": "可能 goes before the verb and expresses a probability: 他可能不在家. It can also be an adjective: 很可能."
+            },
+            "pattern": "subject + 可能 + verb"
+          },
+          "sentenceIds": [
+            "h2-u08-l3-s1",
+            "h2-u08-l3-s2",
+            "h2-u08-l3-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.2.2-1",
+          "extraGrammarPointIds": [
+            "g25-2-4-2"
+          ]
+        },
+        {
+          "id": "h2-u08-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Nombres y asuntos",
+            "en": "Names and matters"
+          },
+          "targetWordIds": [
+            "w-事情-shi4qing5",
+            "w-姓-xing4",
+            "w-姓名-xing4ming2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u08-l4-use",
+            "title": {
+              "es": "都……了: ya",
+              "en": "都 … 了: already"
+            },
+            "body": {
+              "es": "都 + hora o edad + 了 expresa sorpresa de que ya sea tanto: 都十点了 («¡ya son las diez!»).",
+              "en": "都 + time or age + 了 shows surprise that it is already so much: 都十点了 («it is already ten!»)."
+            },
+            "pattern": "都 + time / age / result + 了"
+          },
+          "sentenceIds": [
+            "h2-u08-l4-s1",
+            "h2-u08-l4-s2",
+            "h2-u08-l4-s3",
+            "h2-u08-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-4-3",
+          "extraGrammarPointIds": [
+            "g25-2-4-1"
+          ]
+        }
+      ]
     }
   ]
 }

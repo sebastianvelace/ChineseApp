@@ -5302,13 +5302,141 @@
       "id": "g25-2-2.2.1-1",
       "level": 2,
       "section": "2.2.1",
-      "officialText": "AA、A一A、A了A、ABAB"
+      "officialText": "AA、A一A、A了A、ABAB",
+      "title": {
+        "es": "Repetir el verbo: 看看, 学习学习, 听一听",
+        "en": "Repeating the verb: 看看, 学习学习, 听一听"
+      },
+      "explanation": {
+        "es": "Repetir un verbo lo suaviza y dice «un poco» o «probar»: 看看, 听一听. Los verbos de dos sílabas se repiten enteros: 学习学习.",
+        "en": "Repeating a verb softens it and means «a little» or «try»: 看看, 听一听. Two-syllable verbs repeat whole: 学习学习."
+      },
+      "commonErrors": [
+        {
+          "es": "No repitas verbos de estado: 喜欢喜欢 no se dice así.",
+          "en": "Do not repeat state verbs: 喜欢喜欢 is not said this way."
+        }
+      ],
+      "patterns": [
+        "V + V",
+        "V + 一 + V",
+        "VO + VO"
+      ],
+      "examples": [
+        "g25-2-2.2.1-1-example-1",
+        "g25-2-2.2.1-1-example-2",
+        "g25-2-2.2.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u07-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.2.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "看",
+            "很",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.2.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "也",
+            "学习",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.2.1-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "现在",
+            "今天",
+            "一"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-2.2.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-2.2.2-1",
       "level": 2,
       "section": "2.2.2",
-      "officialText": "可能"
+      "officialText": "可能",
+      "title": {
+        "es": "可能: quizá",
+        "en": "可能: maybe"
+      },
+      "explanation": {
+        "es": "可能 va delante del verbo y expresa una probabilidad: 他可能不在家. También puede ser adjetivo: 很可能.",
+        "en": "可能 goes before the verb and expresses a probability: 他可能不在家. It can also be an adjective: 很可能."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo combines con 一定: 可能一定 es contradictorio.",
+          "en": "Do not pair it with 一定: 可能一定 is contradictory."
+        }
+      ],
+      "patterns": [
+        "subject + 可能 + verb"
+      ],
+      "examples": [
+        "g25-2-2.2.2-1-example-1",
+        "g25-2-2.2.2-1-example-2",
+        "g25-2-2.2.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u08-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.2.2-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "可能",
+            "现在",
+            "今天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.2.2-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "今天",
+            "可能",
+            "喜欢"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.2.2-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "明天",
+            "喜欢",
+            "可能"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-2.2.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-2.2.3-1",
@@ -5531,7 +5659,71 @@
       "id": "g25-2-2.4.1-1",
       "level": 2,
       "section": "2.4.1",
-      "officialText": "AA、AABB"
+      "officialText": "AA、AABB",
+      "title": {
+        "es": "Adjetivos repetidos: 大大的",
+        "en": "Doubled adjectives: 大大的"
+      },
+      "explanation": {
+        "es": "Un adjetivo repetido es más vivo: 大大的, 慢慢说. Con 的 describe un nombre; sin 的 va delante del verbo como adverbio.",
+        "en": "A doubled adjective is more vivid: 大大的, 慢慢说. With 的 it describes a noun; without it, it works as an adverb before the verb."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas 很 delante: 很大大的 es incorrecto.",
+          "en": "Do not add 很: 很大大的 is wrong."
+        }
+      ],
+      "patterns": [
+        "A + A + 的",
+        "A + A + verb"
+      ],
+      "examples": [
+        "g25-2-2.4.1-1-example-1",
+        "g25-2-2.4.1-1-example-2",
+        "g25-2-2.4.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u07-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.4.1-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "大",
+            "小",
+            "快"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.4.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "快",
+            "慢",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.4.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "也",
+            "好"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-2.4.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-2.5-1",
@@ -6154,7 +6346,7 @@
           "blankAt": 4,
           "options": [
             "很",
-            "也",
+            "不",
             "就"
           ]
         },
@@ -6591,19 +6783,210 @@
       "id": "g25-2-3.2.1-1",
       "level": 2,
       "section": "3.2.1",
-      "officialText": "名词性短语"
+      "officialText": "名词性短语",
+      "title": {
+        "es": "Frase nominal",
+        "en": "The noun phrase"
+      },
+      "explanation": {
+        "es": "Un nombre puede llevar delante un atributo (我的书包) o ir unido a otro con 和 (书包和笔). Toda la frase funciona como un nombre.",
+        "en": "A noun can take a modifier before it (我的书包) or join another with 和 (书包和笔). The whole phrase works like one noun."
+      },
+      "commonErrors": [
+        {
+          "es": "El atributo va antes del nombre: 书包我的 es incorrecto.",
+          "en": "The modifier goes before the noun: 书包我的 is wrong."
+        }
+      ],
+      "patterns": [
+        "modifier + 的 + noun",
+        "noun + 和 + noun"
+      ],
+      "examples": [
+        "g25-2-3.2.1-1-example-1",
+        "g25-2-3.2.1-1-example-2",
+        "g25-2-3.2.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u07-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.2.1-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "我",
+            "他",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.2.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "也",
+            "和",
+            "学生"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.2.1-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "学生",
+            "现在",
+            "老师"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-3.2.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-3.2.2-1",
       "level": 2,
       "section": "3.2.2",
-      "officialText": "动词性短语"
+      "officialText": "动词性短语",
+      "title": {
+        "es": "Frase verbal",
+        "en": "The verb phrase"
+      },
+      "explanation": {
+        "es": "Un verbo con su objeto o complemento forma una frase que puede ser sujeto: 看书是我的爱好. Es muy común en chino.",
+        "en": "A verb with its object or complement forms a phrase that can be a subject: 看书是我的爱好. It is very common in Chinese."
+      },
+      "commonErrors": [
+        {
+          "es": "No añadas 的 tras el verbo: 看书的是爱好 cambia el sentido.",
+          "en": "Do not add 的 after the verb: 看书的是爱好 changes the meaning."
+        }
+      ],
+      "patterns": [
+        "verb + object + 是 + …",
+        "verb + object + 很 + adjective"
+      ],
+      "examples": [
+        "g25-2-3.2.2-1-example-1",
+        "g25-2-3.2.2-1-example-2",
+        "g25-2-3.2.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u07-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.2.2-1-example-1",
+          "blankAt": 5,
+          "options": [
+            "爱好",
+            "快乐",
+            "运动"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.2.2-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "运动",
+            "有意思",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.2.2-1-example-3",
+          "blankAt": 5,
+          "options": [
+            "现在",
+            "今天",
+            "爱好"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-3.2.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-3.2.3-1",
       "level": 2,
       "section": "3.2.3",
-      "officialText": "形容词性短语"
+      "officialText": "形容词性短语",
+      "title": {
+        "es": "Frase adjetival",
+        "en": "The adjective phrase"
+      },
+      "explanation": {
+        "es": "Un adjetivo con un adverbio delante (很, 不太, 真) forma una frase que describe: 很不错, 不太冷, 真好看.",
+        "en": "An adjective with an adverb before it (很, 不太, 真) forms a phrase that describes: 很不错, 不太冷, 真好看."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas el adverbio detrás: 冷不太 es incorrecto.",
+          "en": "Do not put the adverb after: 冷不太 is wrong."
+        }
+      ],
+      "patterns": [
+        "adverb + adjective"
+      ],
+      "examples": [
+        "g25-2-3.2.3-1-example-1",
+        "g25-2-3.2.3-1-example-2",
+        "g25-2-3.2.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u07-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.2.3-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "不错",
+            "真",
+            "太"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.2.3-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "真",
+            "不",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.2.3-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "也",
+            "都",
+            "真"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-3.2.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-3.3.1-1",
@@ -6678,25 +7061,278 @@
       "id": "g25-2-4-1",
       "level": 2,
       "section": "4",
-      "officialText": "还是……吧"
+      "officialText": "还是……吧",
+      "title": {
+        "es": "还是……吧: mejor",
+        "en": "还是 … 吧: had better"
+      },
+      "explanation": {
+        "es": "还是……吧 propone la mejor opción tras comparar: 你还是别去吧 («mejor no vayas»). Suaviza el consejo.",
+        "en": "还是 … 吧 proposes the better option after weighing things: 你还是别去吧 («you had better not go»). It softens advice."
+      },
+      "commonErrors": [
+        {
+          "es": "Aquí 还是 no es una pregunta: no pongas 吗.",
+          "en": "Here 还是 is not a question: do not add 吗."
+        }
+      ],
+      "patterns": [
+        "还是 + verb phrase + 吧"
+      ],
+      "examples": [
+        "g25-2-4-1-example-1",
+        "g25-2-4-1-example-2",
+        "g25-2-4-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u08-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-4-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "还是",
+            "现在",
+            "今天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-4-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "今天",
+            "还是",
+            "明天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-4-1-example-3",
+          "blankAt": 5,
+          "options": [
+            "明天",
+            "喜欢",
+            "还是"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-4-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-4-2",
       "level": 2,
       "section": "4",
-      "officialText": "要/快要/就要……了"
+      "officialText": "要/快要/就要……了",
+      "title": {
+        "es": "要 / 快要 / 就要……了",
+        "en": "要 / 快要 / 就要 … 了"
+      },
+      "explanation": {
+        "es": "要……了, 快要……了 y 就要……了 dicen que algo está a punto de ocurrir. 就要 es el más cercano en el tiempo.",
+        "en": "要 … 了, 快要 … 了 and 就要 … 了 say something is about to happen. 就要 is the closest in time."
+      },
+      "commonErrors": [
+        {
+          "es": "No olvides 了 al final: 要下雨 es «va a llover» sin más.",
+          "en": "Do not drop 了 at the end: 要下雨 is just «will rain»."
+        }
+      ],
+      "patterns": [
+        "要 / 快要 / 就要 + verb + 了"
+      ],
+      "examples": [
+        "g25-2-4-2-example-1",
+        "g25-2-4-2-example-2",
+        "g25-2-4-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u08-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-4-2-example-1",
+          "blankAt": 0,
+          "options": [
+            "要",
+            "在",
+            "会"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-4-2-example-2",
+          "blankAt": 1,
+          "options": [
+            "会",
+            "就",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-4-2-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "快要"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-4-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-4-3",
       "level": 2,
       "section": "4",
-      "officialText": "都……了"
+      "officialText": "都……了",
+      "title": {
+        "es": "都……了: ya",
+        "en": "都 … 了: already"
+      },
+      "explanation": {
+        "es": "都 + hora o edad + 了 expresa sorpresa de que ya sea tanto: 都十点了 («¡ya son las diez!»).",
+        "en": "都 + time or age + 了 shows surprise that it is already so much: 都十点了 («it is already ten!»)."
+      },
+      "commonErrors": [
+        {
+          "es": "No olvides 了: 都十点 solo es «todos a las diez».",
+          "en": "Do not drop 了: 都十点 alone is «all at ten»."
+        }
+      ],
+      "patterns": [
+        "都 + time / age / result + 了"
+      ],
+      "examples": [
+        "g25-2-4-3-example-1",
+        "g25-2-4-3-example-2",
+        "g25-2-4-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u08-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-4-3-example-1",
+          "blankAt": 0,
+          "options": [
+            "都",
+            "也",
+            "就"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-4-3-example-2",
+          "blankAt": 1,
+          "options": [
+            "就",
+            "都",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-4-3-example-3",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "不",
+            "都"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-4-3-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-5.1-1",
       "level": 2,
       "section": "5.1",
-      "officialText": "受事主语"
+      "officialText": "受事主语",
+      "title": {
+        "es": "Sujeto que recibe la acción",
+        "en": "Patient as subject"
+      },
+      "explanation": {
+        "es": "Se puede poner al principio lo que recibe la acción: 这本书我看完了. Así se dice «ese libro, yo ya lo leí» sin usar 被.",
+        "en": "What receives the action can come first: 这本书我看完了. It says «that book, I have finished it» without 被."
+      },
+      "commonErrors": [
+        {
+          "es": "No hace falta 被: 这本书被我看完了 suena forzado aquí.",
+          "en": "You do not need 被: 这本书被我看完了 sounds forced here."
+        }
+      ],
+      "patterns": [
+        "thing + subject + verb + 了",
+        "thing + verb + 了"
+      ],
+      "examples": [
+        "g25-2-5.1-1-example-1",
+        "g25-2-5.1-1-example-2",
+        "g25-2-5.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u07-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.1-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "看",
+            "写",
+            "做"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "已经",
+            "今天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "也",
+            "买"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-5.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-5.2-1",
@@ -6841,7 +7477,70 @@
       "id": "g25-2-5.4.1-1",
       "level": 2,
       "section": "5.4.1",
-      "officialText": "动词+错/懂/好/会/完"
+      "officialText": "动词+错/懂/好/会/完",
+      "title": {
+        "es": "Complementos de resultado: 错, 懂, 好, 完",
+        "en": "Result complements: 错, 懂, 好, 完"
+      },
+      "explanation": {
+        "es": "Detrás del verbo, 错, 懂, 好 y 完 dicen cómo acabó la acción: 听懂 (entender al oír), 写错 (escribir mal), 做完 (terminar de hacer).",
+        "en": "After a verb, 错, 懂, 好 and 完 tell how the action turned out: 听懂 (understand by hearing), 写错 (write wrongly), 做完 (finish doing)."
+      },
+      "commonErrors": [
+        {
+          "es": "Para negar usa 没: 我没听懂, no 我不听懂.",
+          "en": "Negate with 没: 我没听懂, not 我不听懂."
+        }
+      ],
+      "patterns": [
+        "verb + 错 / 懂 / 好 / 完"
+      ],
+      "examples": [
+        "g25-2-5.4.1-1-example-1",
+        "g25-2-5.4.1-1-example-2",
+        "g25-2-5.4.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u07-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.4.1-1-example-1",
+          "blankAt": 6,
+          "options": [
+            "懂",
+            "好",
+            "会"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.4.1-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "会",
+            "错",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.4.1-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "很",
+            "也",
+            "完"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-5.4.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-5.4.2-1",
@@ -6999,19 +7698,208 @@
       "id": "g25-2-5.4.4-1",
       "level": 2,
       "section": "5.4.4",
-      "officialText": "（1）表示动作持续的时间"
+      "officialText": "（1）表示动作持续的时间",
+      "title": {
+        "es": "Cuánto dura una acción",
+        "en": "How long an action lasts"
+      },
+      "explanation": {
+        "es": "La duración va detrás del verbo: 学了两个小时汉语. Si hay objeto, se pone después de la duración.",
+        "en": "The length of time goes after the verb: 学了两个小时汉语. If there is an object, it comes after the duration."
+      },
+      "commonErrors": [
+        {
+          "es": "No la pongas antes del verbo: 我两个小时学汉语 expresa otra cosa.",
+          "en": "Do not put it before the verb: 我两个小时学汉语 means something else."
+        }
+      ],
+      "patterns": [
+        "verb + 了 + duration (+ object)"
+      ],
+      "examples": [
+        "g25-2-5.4.4-1-example-1",
+        "g25-2-5.4.4-1-example-2",
+        "g25-2-5.4.4-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u08-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.4.4-1-example-1",
+          "blankAt": 5,
+          "options": [
+            "小时",
+            "分钟",
+            "天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.4.4-1-example-2",
+          "blankAt": 5,
+          "options": [
+            "天",
+            "三",
+            "两"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.4.4-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "年",
+            "两",
+            "一会儿"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-5.4.4-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-5.4.4-2",
       "level": 2,
       "section": "5.4.4",
-      "officialText": "（2）形容词+数量补语"
+      "officialText": "（2）形容词+数量补语",
+      "title": {
+        "es": "Adjetivo + cantidad",
+        "en": "Adjective + amount"
+      },
+      "explanation": {
+        "es": "Detrás de un adjetivo, una cantidad dice la diferencia exacta: 大两岁 (dos años mayor), 便宜十块 (diez yuanes más barato).",
+        "en": "After an adjective, an amount gives the exact difference: 大两岁 (two years older), 便宜十块 (ten yuan cheaper)."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas 很: 很大两岁 es incorrecto.",
+          "en": "Do not add 很: 很大两岁 is wrong."
+        }
+      ],
+      "patterns": [
+        "adjective + number + measure word"
+      ],
+      "examples": [
+        "g25-2-5.4.4-2-example-1",
+        "g25-2-5.4.4-2-example-2",
+        "g25-2-5.4.4-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u08-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.4.4-2-example-1",
+          "blankAt": 2,
+          "options": [
+            "大",
+            "小",
+            "长"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.4.4-2-example-2",
+          "blankAt": 3,
+          "options": [
+            "长",
+            "便宜",
+            "高"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.4.4-2-example-3",
+          "blankAt": 2,
+          "options": [
+            "高",
+            "很",
+            "贵"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-5.4.4-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-6.1.1-1",
       "level": 2,
       "section": "6.1.1",
-      "officialText": "主谓句4：主谓谓语句"
+      "officialText": "主谓句4：主谓谓语句",
+      "title": {
+        "es": "Predicado con sujeto y verbo",
+        "en": "Subject-predicate predicate"
+      },
+      "explanation": {
+        "es": "El predicado puede ser otra oración: 我头疼, 他身体很好. El tema va primero y después se comenta una parte.",
+        "en": "The predicate can be a clause of its own: 我头疼, 他身体很好. The topic comes first, then a part of it is commented on."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas 的 entre las dos partes: 他的身体很好 es otro significado.",
+          "en": "Do not add 的 between the parts: 他的身体很好 is a different structure."
+        }
+      ],
+      "patterns": [
+        "topic + subject + predicate"
+      ],
+      "examples": [
+        "g25-2-6.1.1-1-example-1",
+        "g25-2-6.1.1-1-example-2",
+        "g25-2-6.1.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u07-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.1.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "身体",
+            "手",
+            "头"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.1.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "身体",
+            "头",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.1.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "头",
+            "现在",
+            "眼睛"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-6.1.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-6.2.1-1",
@@ -7198,7 +8086,70 @@
       "id": "g25-2-6.3.5-1",
       "level": 2,
       "section": "6.3.5",
-      "officialText": "强调时间、地点、方式、动作者"
+      "officialText": "强调时间、地点、方式、动作者",
+      "title": {
+        "es": "是……的: resaltar un dato",
+        "en": "是 … 的: stressing a detail"
+      },
+      "explanation": {
+        "es": "Cuando algo ya ocurrió y quieres resaltar cuándo, dónde, cómo o quién, usa 是 antes del dato y 的 al final: 我是昨天来的.",
+        "en": "When something already happened and you want to stress when, where, how or who, put 是 before the detail and 的 at the end: 我是昨天来的."
+      },
+      "commonErrors": [
+        {
+          "es": "No uses 了 con este patrón: 我是昨天来了的 es incorrecto.",
+          "en": "Do not add 了 here: 我是昨天来了的 is wrong."
+        }
+      ],
+      "patterns": [
+        "subject + 是 + time / place / way + verb + 的"
+      ],
+      "examples": [
+        "g25-2-6.3.5-1-example-1",
+        "g25-2-6.3.5-1-example-2",
+        "g25-2-6.3.5-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u08-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.5-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "是",
+            "在",
+            "有"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.5-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "有",
+            "是",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.5-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "很",
+            "也",
+            "是"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-6.3.5-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-6.3.6-1",
@@ -7643,7 +8594,71 @@
       "id": "g25-2-8.1-2",
       "level": 2,
       "section": "8.1",
-      "officialText": "概数表达法1：（1）用“几”表示概数"
+      "officialText": "概数表达法1：（1）用“几”表示概数",
+      "title": {
+        "es": "Cantidad aproximada con 几",
+        "en": "Approximate amounts with 几"
+      },
+      "explanation": {
+        "es": "几 + clasificador es «unos pocos»: 几个人. Detrás de 十 o de una decena es «y tantos»: 十几个, 二十几岁.",
+        "en": "几 + measure word is «a few»: 几个人. After 十 or a ten it is «something over»: 十几个, 二十几岁."
+      },
+      "commonErrors": [
+        {
+          "es": "No uses 几 con un número exacto: 三几个 es incorrecto.",
+          "en": "Do not use 几 after an exact number: 三几个 is wrong."
+        }
+      ],
+      "patterns": [
+        "几 + measure word",
+        "十 / 二十 + 几 + measure word"
+      ],
+      "examples": [
+        "g25-2-8.1-2-example-1",
+        "g25-2-8.1-2-example-2",
+        "g25-2-8.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u08-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-8.1-2-example-1",
+          "blankAt": 4,
+          "options": [
+            "几",
+            "些",
+            "都"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-8.1-2-example-2",
+          "blankAt": 2,
+          "options": [
+            "都",
+            "几",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-8.1-2-example-3",
+          "blankAt": 3,
+          "options": [
+            "很",
+            "也",
+            "几"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-8.1-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-8.1-3",

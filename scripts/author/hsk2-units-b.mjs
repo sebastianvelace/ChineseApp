@@ -40,8 +40,8 @@ export const points = {
     },
     patterns: ["topic + subject + predicate"],
     errors: [{ es: "No pongas 的 entre las dos partes: 他的身体很好 es otro significado.", en: "Do not add 的 between the parts: 他的身体很好 is a different structure." }],
-    blank: "身体",
-    distract: ["眼睛", "手"],
+    blank: ["身体", "头", "眼睛"],
+    distract: ["手", "身体", "头"],
     examples: [
       ["他身体很好。", "Él está muy sano.", "He is in good health."],
       ["我头很疼。", "Me duele mucho la cabeza.", "My head hurts a lot."],
