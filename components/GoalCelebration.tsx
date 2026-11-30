@@ -16,8 +16,9 @@ const subscribe = (notify: () => void) => {
   };
 };
 
-// True while the notice is on screen. It lives outside React so a reload cannot show it twice.
-let showing = false;
+// Keep the current notice and a fallback for browsers that reject local storage writes.
+let showing: string | undefined;
+let celebrated: string | undefined;
 
 /** A small notice the first time the goal is met each day. Marked as shown at once, so it never returns that day. */
 export function GoalCelebration() {
@@ -27,10 +28,12 @@ export function GoalCelebration() {
   const phase = useSyncExternalStore(
     subscribe,
     () => {
+      if (showing === key) return "showing";
+      if (celebrated === key) return "done";
       try {
-        return localStorage.getItem(key) === "1" ? (showing ? "showing" : "done") : "new";
+        return localStorage.getItem(key) === "1" ? "done" : "new";
       } catch {
-        return showing ? "showing" : "new";
+        return "new";
       }
     },
     () => "done",
@@ -44,21 +47,22 @@ export function GoalCelebration() {
     } catch {
       // Private mode: it may show again after a reload, which is harmless.
     }
-    showing = true;
+    celebrated = key;
+    showing = key;
     window.dispatchEvent(new Event(EVENT));
   }, [arrived, key]);
   const onScreen = phase === "showing";
   useEffect(() => {
     if (!onScreen) return;
     const timer = window.setTimeout(() => {
-      showing = false;
+      if (showing === key) showing = undefined;
       window.dispatchEvent(new Event(EVENT));
     }, 5000);
     return () => {
       window.clearTimeout(timer);
-      showing = false;
+      if (showing === key) showing = undefined;
     };
-  }, [onScreen]);
+  }, [key, onScreen]);
   if (!(arrived || onScreen)) return null;
   return (
     <div aria-live="polite" className="pop-in fixed inset-x-0 top-3 z-40 mx-auto flex w-fit max-w-[90vw] items-center gap-2 rounded-full bg-hero px-4 py-2 text-sm font-semibold text-white shadow-raised" data-goal-celebration>

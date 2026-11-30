@@ -66,3 +66,20 @@ test("past the goal, views say it was reached with the extra XP, never 14/10, an
   await page.goto("/app/me");
   await expect(page.locator("[data-goal-card]")).toContainText("+4 XP extra");
 });
+
+test("the goal notice dismisses even when its storage write fails", async ({ page }) => {
+  await page.clock.install();
+  await seed(page, 10);
+  await page.addInitScript(() => {
+    const setItem = Storage.prototype.setItem;
+    Storage.prototype.setItem = function (key, value) {
+      if (key.startsWith("hanlu-goal-celebrated-")) throw new DOMException("Storage is full", "QuotaExceededError");
+      setItem.call(this, key, value);
+    };
+  });
+  await page.goto("/app/learn");
+  const notice = page.locator("[data-goal-celebration]");
+  await expect(notice).toContainText("+4 XP extra");
+  await page.clock.fastForward(6_000);
+  await expect(notice).toHaveCount(0);
+});
