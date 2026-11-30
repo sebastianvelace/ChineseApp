@@ -1,6 +1,7 @@
 "use client";
 
 import { GoalCard } from "@/components/GoalCard";
+import { HskRings } from "@/components/HskRing";
 import { DAILY_GOALS } from "@/lib/goal";
 import { ChevronRight } from "lucide-react";
 import { useRef, useState } from "react";
@@ -51,6 +52,7 @@ export default function MePage() {
           <p className="mt-2 text-sm text-muted">{xp === 0 ? t("me.firstXp") : t("rail.levelNext", { left: span.next - xp })}</p>
         </Card>
         <GoalCard />
+        <HskRings className="grid gap-3 lg:col-span-2 lg:grid-cols-2" />
         <div className="lg:col-span-2">
           <StreakCard streak={streak} freezes={freezes} weekDates={weekDates} activeDays={activeDays} locale={locale} />
         </div>

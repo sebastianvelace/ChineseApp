@@ -18,6 +18,7 @@ import { openOffline } from "@/lib/warm-shell";
 import { resumeTarget, unitLockReason, unitState } from "@/lib/unlock";
 import { wordCounts } from "@/lib/word-counts";
 import { GoalLine } from "@/components/GoalCard";
+import { HskRings } from "@/components/HskRing";
 
 export default function LearnPage() {
   const account = useAccount();
@@ -134,6 +135,7 @@ export default function LearnPage() {
           </Link>
         ) : null}
       </section>
+      <HskRings className="mt-4 grid gap-3" />
       <DailyQuests />
       <section className="animate-enter mt-4 rounded-3xl border border-line bg-paper-sunken p-5" aria-labelledby="culture-title">
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-clay">{t("culture.kicker")}</p>

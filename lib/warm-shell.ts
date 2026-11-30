@@ -1,9 +1,10 @@
 import { allUnits } from "./content";
+import { publishedHskLevels } from "./hsk-progress";
 
 const PAGES = ["/app/learn", "/app/practice", "/app/practice/session", "/app/me", "/app/read", "/app/pinyin", "/app/grammar", "/app/situations"];
 
 export function shellPages(): string[] {
-  return [...PAGES, ...allUnits().map((unit) => `/app/unit/${unit.id}`)];
+  return [...PAGES, ...publishedHskLevels.map((level) => `/app/progress/${level}`), ...allUnits().map((unit) => `/app/unit/${unit.id}`)];
 }
 
 /** Offline taps load the saved document instead of a client navigation that the cache skips. */

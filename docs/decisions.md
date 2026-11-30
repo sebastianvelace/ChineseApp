@@ -2,6 +2,13 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Phase 2.5, section 6 (HSK progress)
+
+- **Syllabus denominator.** Coverage and the mastery ring share the resolver for numbered syllabus rows and optional spellings. Coverage generates a compact browser copy of `words-L*.txt`, checked by a round-trip test. The ring excludes support words and keeps the alternate `没` on the `没（有）` row. Homographs in different levels keep their own syllabus rows.
+- **Learned.** A lesson pass in either route, including archived lessons and placements, provides evidence of learning. The thematic reorder reused lesson IDs. Restored vocabulary and word exposures preserve the evidence for a reused ID, so an old pass does not credit vocabulary newly moved into that lesson. Words added from readings enter review without certifying that their introduction was passed.
+- **Mastered.** One FSRS card at 21 days of stability or three consecutive successful reviews, including Hard, Good and Easy, qualifies a syllabus row. Reversing the latest outcome breaks the review streak. Initial lesson grades are excluded. A course review that logged the same attempt for three card types counts once. The ring is mastered / official total. The three supporting figures report learned, unmastered words already seen or learned, and unseen words. The learned count can overlap the in-review count.
+- **Breakdown.** Counts and word actions use the active path's units. The primary syllabus entry decides the unit if a variant is introduced elsewhere. The app reuses the existing lesson and single-word practice routes. New level cards appear when lessons for those levels are published. All numbers are derived from the saved progress. There is no new persisted field.
+
 ## Phase 2.5, section 5 (progress and UI coherence)
 
 - **Seen, learned, passed.** `seen` is the one count of words met (Practice and Learn both show "words seen"). It includes words restored from older versions of the course and words added from a reading. `passed` is lessons of the active course. `wordCounts` (`lib/word-counts.ts`) splits seen into `inPath` (their lesson here is passed) and `elsewhere`, and counts the lessons whose words are all seen, which the lesson check can skip. Learn shows a note when there are such lessons, instead of a path that reads 0/4 beside 163 seen words.

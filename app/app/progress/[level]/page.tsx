@@ -1,0 +1,94 @@
+"use client";
+
+import { ChevronDown, ChevronLeft } from "lucide-react";
+import Link from "next/link";
+import { useParams } from "next/navigation";
+import { useMemo } from "react";
+import { LoadingRows } from "@/components/LoadingRows";
+import { getLearnable, trackById } from "@/lib/content";
+import { hskProgress, publishedHskLevels, type HskWordProgress } from "@/lib/hsk-progress";
+import { useT } from "@/lib/i18n";
+import { useProgress } from "@/lib/progress";
+import { openOffline } from "@/lib/warm-shell";
+
+export default function HskProgressPage() {
+  const { level: param } = useParams<{ level: string }>();
+  const level = Number(param);
+  const { ready, state, track, locale } = useProgress();
+  const t = useT();
+  const progress = useMemo(() => hskProgress(state, level), [state, level]);
+  if (!ready) return <LoadingRows />;
+  const available = publishedHskLevels.includes(level);
+  const trackTitle = trackById(track)?.title[locale];
+  const { mastered, total, learned, inReview, unseen } = progress;
+
+  return (
+    <main className="px-5 py-6">
+      <Link href="/app/learn" onClick={(event) => openOffline(event, "/app/learn")} className="pressable inline-flex min-h-11 items-center gap-1 rounded-xl px-2 text-sm font-semibold text-secondary-strong">
+        <ChevronLeft size={19} aria-hidden /> {t("lesson.back")}
+      </Link>
+      {available ? <>
+        <h1 className="mt-3 text-3xl font-bold">{t("hsk.title", { level })}</h1>
+        <p className="mt-2 font-semibold text-muted">{t("hsk.ring", { level, mastered, total })}</p>
+        <p className="mt-1 text-sm text-muted">{t("hsk.breakdown", { learned, inReview, unseen })}</p>
+        {progress.units.length > 0 ? <section className="mt-6" aria-labelledby="hsk-units">
+          <h2 id="hsk-units" className="text-xl font-bold">{t("hsk.units", { track: trackTitle ?? "" })}</h2>
+          <ul className="mt-3 flex flex-col gap-3">
+            {progress.units.map((unit) => {
+              const label = t("hsk.unitStats", { mastered: unit.mastered, learned: unit.learned, total: unit.total });
+              return (
+                <li key={unit.id}>
+                  <details className="group rounded-2xl bg-surface px-4 shadow-card">
+                    <summary className="flex cursor-pointer list-none items-center gap-3 py-3 [&::-webkit-details-marker]:hidden">
+                      <span className="min-w-0 flex-1">
+                        <span className="block font-semibold">{unit.title[locale]}</span>
+                        <span className="mt-0.5 block text-sm text-muted">{label}</span>
+                      </span>
+                      <ChevronDown size={18} className="shrink-0 text-secondary group-open:rotate-180" aria-hidden />
+                    </summary>
+                    <PendingWords words={unit.words} />
+                  </details>
+                </li>
+              );
+            })}
+          </ul>
+        </section> : null}
+        {progress.unassigned.length > 0 ? <section className="mt-6 rounded-2xl bg-surface px-4 pt-3">
+          <h2 className="font-semibold">{t("hsk.unassigned")}</h2>
+          <PendingWords words={progress.unassigned} />
+        </section> : null}
+      </> : <h1 className="mt-3 text-2xl font-bold">{t("hsk.unavailable")}</h1>}
+    </main>
+  );
+}
+
+function PendingWords({ words }: { words: readonly HskWordProgress[] }) {
+  const t = useT();
+  const { locale, pinyinFor } = useProgress();
+  const pending = words.filter(({ learned, mastered }) => !learned || !mastered);
+  if (!pending.length) return <p className="pb-3 text-sm text-muted">{t("hsk.complete")}</p>;
+  return (
+    <ul className="divide-y divide-line border-t border-line">
+      {pending.map(({ official, wordId, practiceId, lessonId, learned }, index) => {
+        const word = wordId ? getLearnable(wordId) : undefined;
+        const practice = learned ? practiceId : undefined;
+        const href = practice ? `/app/practice/session?item=${encodeURIComponent(practice)}` : lessonId ? `/app/lesson/${lessonId}` : undefined;
+        return (
+          <li key={wordId ?? `${official}-${index}`} className="flex items-center justify-between gap-2 py-2">
+            <div className="min-w-0 flex-1">
+              <p className="font-[family-name:var(--font-hanzi)] text-lg font-semibold">
+                <span lang="zh-CN">{word?.hanzi ?? official}</span>
+                {word && pinyinFor(word.id) ? <span className="ml-2 text-sm font-normal text-muted">{word.pinyin}</span> : null}
+              </p>
+              {word ? <p className="text-sm text-muted">{word.gloss[locale]}</p> : null}
+            </div>
+            {href ? <Link href={href} prefetch={false} onClick={(event) => openOffline(event, href)} className="pressable inline-flex min-h-11 shrink-0 items-center rounded-xl px-3 text-sm font-semibold text-secondary-strong hover:bg-secondary-soft"
+              aria-label={t(practice ? "hsk.practiceWord" : "hsk.openWordLesson", { word: word?.hanzi ?? official })}>
+              {t(practice ? "practice.review" : "hsk.lesson")}
+            </Link> : null}
+          </li>
+        );
+      })}
+    </ul>
+  );
+}

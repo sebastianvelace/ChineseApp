@@ -19,6 +19,7 @@ export type SavedCard = {
 };
 
 export const DEFAULT_RETENTION = 0.9;
+export const MASTERED_STABILITY_DAYS = 21;
 const schedulers = new Map<number, ReturnType<typeof fsrs>>();
 
 function schedulerFor(retention: number) {

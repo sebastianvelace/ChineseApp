@@ -116,7 +116,7 @@ export type Track = {
   id: string;
   title: Localized;
   description?: Localized;
-  levels: { id: string; title: Localized; wordCount?: number; units: Unit[] }[];
+  levels: { id: string; hskLevel: number; title: Localized; wordCount?: number; units: Unit[] }[];
 };
 
 export type Learnable = {

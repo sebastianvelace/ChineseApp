@@ -32,8 +32,9 @@ export function Shell({ children }: { children: React.ReactNode }) {
     void warmAppShell(`${window.location.pathname}${window.location.search}`);
   }, [path]);
   const hide = HIDE.some((re) => re.test(path));
-  const wide = path === "/app/learn" || path === "/app/practice" || path === "/app/me" || ["/app/unit", "/app/word", "/app/read", "/app/pinyin", "/app/grammar", "/app/situations"].some((prefix) => path.startsWith(prefix));
-  const rail = wide && !hide && !path.startsWith("/app/me") && !/^\/app\/read\/.+/.test(path);
+  const progressPage = path.startsWith("/app/progress/");
+  const wide = progressPage || path === "/app/learn" || path === "/app/practice" || path === "/app/me" || ["/app/unit", "/app/word", "/app/read", "/app/pinyin", "/app/grammar", "/app/situations"].some((prefix) => path.startsWith(prefix));
+  const rail = wide && !hide && !progressPage && !path.startsWith("/app/me") && !/^\/app\/read\/.+/.test(path);
   // Public pages (landing, privacy, terms) have their own full-width layout.
   if (path === "/" || path === "/privacy" || path === "/terms") return <>{children}</>;
   return (
@@ -52,7 +53,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
         <nav className="material-bar fixed inset-x-0 bottom-0 z-20 pb-[env(safe-area-inset-bottom)] lg:inset-y-0 lg:right-auto lg:w-56 lg:pb-0">
           <div className="mx-auto flex max-w-[480px] lg:max-w-none lg:flex-col lg:gap-2 lg:p-4">
             <p className="hidden px-3 pt-2 pb-4 font-[family-name:var(--font-hanzi)] text-3xl font-bold text-primary lg:block" aria-hidden>汉路</p>
-            <NavLink href="/app/learn" label={t("nav.learn")} icon={GraduationCap} active={path.startsWith("/app/learn") || path.startsWith("/app/unit")} />
+            <NavLink href="/app/learn" label={t("nav.learn")} icon={GraduationCap} active={progressPage || path.startsWith("/app/learn") || path.startsWith("/app/unit")} />
             <NavLink href="/app/practice" label={t("nav.practice")} icon={Layers} active={["/app/practice", "/app/word", "/app/pinyin", "/app/grammar", "/app/situations"].some((prefix) => path.startsWith(prefix))} badge={due} badgeLabel={t("nav.dueBadge", { count: due })} />
             <NavLink href="/app/read" label={t("nav.read")} icon={BookOpen} active={path.startsWith("/app/read")} />
             <NavLink href="/app/me" label={t("nav.me")} icon={User} active={path.startsWith("/app/me")} />
