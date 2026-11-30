@@ -167,7 +167,7 @@ function render({ levels, duplicates, everyday }) {
       `- Writing gaps: ${row.writing.filter((char) => !row.writingPracticed.includes(char)).join("、") || "none"}`,
       `- Grammar gaps: ${row.grammarMissing.map(({ id }) => id).join(", ") || "none"}`, "");
   }
-  out.push("CI enforces full coverage through `COVERAGE_LEVEL` (default 1) with `COVERAGE_STRICT=1`.", "");
+  out.push("CI enforces full coverage through `COVERAGE_LEVEL` (default 2) with `COVERAGE_STRICT=1`.", "");
   return out.join("\n");
 }
 
@@ -199,7 +199,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   writeFileSync(new URL("docs/coverage.md", root), render(results));
   const wordLists = results.levels.map(({ level, wordRows }) => `  "${level}": ${JSON.stringify(wordRows)}`);
   writeFileSync(new URL("data/official/hsk2025/word-rows.json", root), `{\n${wordLists.join(",\n")}\n}\n`);
-  const through = Number(process.env.COVERAGE_LEVEL ?? 1);
+  const through = Number(process.env.COVERAGE_LEVEL ?? 2);
   if (![1, 2, 3].includes(through)) throw new Error("COVERAGE_LEVEL must be 1, 2 or 3");
   if (!coverageComplete(results, through)) {
     console.log(`Coverage gaps through HSK ${through}. See docs/coverage.md.`);
