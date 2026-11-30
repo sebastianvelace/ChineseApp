@@ -688,6 +688,306 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Reading check `read25-19` 谁正在找手机？ (choices: 王兰 / 李明 / 王老师)
 - Reading check `read25-20` 我们星期天什么时候见？ (choices: 晚上 / 中午 / 上午)
 
+## ev3-u01
+
+- `ev3-u01-practice-1` 您好。您是老师吗？
+- `ev3-u01-practice-2` 我不是老师。你好！
+- `ev3-u01-practice-3` 对不起。谢谢您！
+- `ev3-u01-practice-4` 没关系。再见！
+- `ev3-u01-dialogue-1` 您好。您是老师吗？
+- `ev3-u01-dialogue-2` 我不是老师。你好！
+- `ev3-u01-dialogue-3` 对不起。谢谢您！
+- `ev3-u01-dialogue-4` 没关系。再见！
+- Culture note `ev3-u01-talk`
+
+## ev3-u02
+
+- `ev3-u02-practice-1` 请问，你叫什么名字？
+- `ev3-u02-practice-2` 我叫王兰。你呢？
+- `ev3-u02-practice-3` 我叫李明。我是中国人。
+- `ev3-u02-practice-4` 认识你很高兴。我也喜欢学汉语。
+- `ev3-u02-dialogue-1` 请问，你叫什么名字？
+- `ev3-u02-dialogue-2` 我叫王兰。你呢？
+- `ev3-u02-dialogue-3` 我叫李明。我是中国人。
+- `ev3-u02-dialogue-4` 认识你很高兴。我也喜欢学汉语。
+- Culture note `ev3-u02-talk`
+
+## ev3-u03
+
+- `ev3-u03-practice-1` 这是我的朋友。她是学生。
+- `ev3-u03-practice-2` 你们是同学吗？
+- `ev3-u03-practice-3` 是。她也是我的朋友。
+- `ev3-u03-practice-4` 大家好！很高兴认识你们。
+- `ev3-u03-dialogue-1` 这是我的朋友。她是学生。
+- `ev3-u03-dialogue-2` 你们是同学吗？
+- `ev3-u03-dialogue-3` 是。她也是我的朋友。
+- `ev3-u03-dialogue-4` 大家好！很高兴认识你们。
+- Culture note `ev3-u03-talk`
+
+## ev3-u04
+
+- `ev3-u04-practice-1` 你们有几个人？
+- `ev3-u04-practice-2` 我们有四个人。你们呢？
+- `ev3-u04-practice-3` 我们有两个人。
+- `ev3-u04-practice-4` 你们四个人，我们两个人，有六个人吗？
+- `ev3-u04-dialogue-1` 你们有几个人？
+- `ev3-u04-dialogue-2` 我们有四个人。你们呢？
+- `ev3-u04-dialogue-3` 我们有两个人。
+- `ev3-u04-dialogue-4` 你们四个人，我们两个人，有六个人吗？
+- Culture note `ev3-u04-talk`
+
+## ev3-u05
+
+- `ev3-u05-practice-1` 你和谁住？
+- `ev3-u05-practice-2` 我和爸爸妈妈住。我也有一个姐姐。
+- `ev3-u05-practice-3` 你们家有猫吗？
+- `ev3-u05-practice-4` 我们家没有猫，有小狗。
+- `ev3-u05-dialogue-1` 你和谁住？
+- `ev3-u05-dialogue-2` 我和爸爸妈妈住。我也有一个姐姐。
+- `ev3-u05-dialogue-3` 你们家有猫吗？
+- `ev3-u05-dialogue-4` 我们家没有猫，有小狗。
+- Culture note `ev3-u05-talk`
+
+## ev3-u06
+
+- `ev3-u06-practice-1` 你好，我想喝一杯茶。
+- `ev3-u06-practice-2` 你想吃什么？
+- `ev3-u06-practice-3` 我想吃包子，也想喝水。
+- `ev3-u06-practice-4` 可以。请喝茶。
+- `ev3-u06-dialogue-1` 你好，我想喝一杯茶。
+- `ev3-u06-dialogue-2` 你想吃什么？
+- `ev3-u06-dialogue-3` 我想吃包子，也想喝水。
+- `ev3-u06-dialogue-4` 可以。请喝茶。
+- Culture note `ev3-u06-talk`
+
+## ev3-u07
+
+- `ev3-u07-practice-1` 你今天忙吗？
+- `ev3-u07-practice-2` 我今天有点儿忙。你呢？
+- `ev3-u07-practice-3` 我很好。我的小女儿也很好。
+- `ev3-u07-practice-4` 你的女儿几岁？
+- `ev3-u07-dialogue-1` 你今天忙吗？
+- `ev3-u07-dialogue-2` 我今天有点儿忙。你呢？
+- `ev3-u07-dialogue-3` 我很好。我的小女儿也很好。
+- `ev3-u07-dialogue-4` 你的女儿几岁？
+- Culture note `ev3-u07-talk`
+
+## ev3-u08
+
+- `ev3-u08-practice-1` 我们中午去饭店吃饭吗？
+- `ev3-u08-practice-2` 好，我想吃饺子。你呢？
+- `ev3-u08-practice-3` 我要米饭和菜，不要面条儿。
+- `ev3-u08-practice-4` 我也想要一点儿水。
+- `ev3-u08-dialogue-1` 我们中午去饭店吃饭吗？
+- `ev3-u08-dialogue-2` 好，我想吃饺子。你呢？
+- `ev3-u08-dialogue-3` 我要米饭和菜，不要面条儿。
+- `ev3-u08-dialogue-4` 我也想要一点儿水。
+- Culture note `ev3-u08-talk`
+
+## ev3-u09
+
+- `ev3-u09-practice-1` 请问，这件衣服多少钱？
+- `ev3-u09-practice-2` 这一件一百元，那一件八十元。
+- `ev3-u09-practice-3` 那一件便宜，也很好看。
+- `ev3-u09-practice-4` 好，你要买那一件吗？
+- `ev3-u12-practice-1` 请问，这儿是商店吗？
+- `ev3-u09-dialogue-1` 请问，这件衣服多少钱？
+- `ev3-u09-dialogue-2` 这一件一百元，那一件八十元。
+- `ev3-u09-dialogue-3` 那一件便宜，也很好看。
+- `ev3-u09-dialogue-4` 好，你要买那一件吗？
+- Culture note `ev3-u09-talk`
+
+## ev3-u10
+
+- `ev3-u10-practice-1` 请问，今天星期几？
+- `ev3-u10-practice-2` 今天星期日。你想见老师吗？
+- `ev3-u10-practice-3` 我明天想见老师。你呢？
+- `ev3-u10-practice-4` 我也想明天见他。
+- `ev3-u10-dialogue-1` 请问，今天星期几？
+- `ev3-u10-dialogue-2` 今天星期日。你想见老师吗？
+- `ev3-u10-dialogue-3` 我明天想见老师。你呢？
+- `ev3-u10-dialogue-4` 我也想明天见他。
+- Culture note `ev3-u10-talk`
+
+## ev3-u11
+
+- `ev3-u11-practice-1` 你在这个学校上学吗？
+- `ev3-u11-practice-2` 是，我们今天上汉语课。
+- `ev3-u11-practice-3` 你们在汉语课上学什么？
+- `ev3-u11-practice-4` 我们读书，也学习写汉字。
+- `read25-ev3-u11-s1` 今天我和同学去学校上汉语课。
+- `read25-ev3-u11-s2` 我们在学校读书，也学习写汉字。
+- `read25-ev3-u11-s3` 下课了，我和同学去饭店吃午饭。
+- `read25-ev3-u11-s4` 我喜欢汉语课，也喜欢我的同学。
+- `read25-ev3-u11-s5` 明天我们还去学校上课。
+- `ev3-u11-dialogue-1` 你在这个学校上学吗？
+- `ev3-u11-dialogue-2` 是，我们今天上汉语课。
+- `ev3-u11-dialogue-3` 你们在汉语课上学什么？
+- `ev3-u11-dialogue-4` 我们读书，也学习写汉字。
+- Culture note `ev3-u11-talk`
+- Reading check `read25-ev3-u11` 我和谁去学校上课？ (choices: 妈妈 / 同学 / 姐姐)
+
+## ev3-u12
+
+- `ev3-u12-practice-2` 不是，商店在那边。那儿是饭店。
+- `ev3-u12-practice-3` 商店在饭店前面吗？
+- `ev3-u12-practice-4` 对，商店在饭店前面。
+- `ev3-u12-dialogue-1` 请问，这儿是商店吗？
+- `ev3-u12-dialogue-2` 不是，商店在那边。那儿是饭店。
+- `ev3-u12-dialogue-3` 商店在饭店前面吗？
+- `ev3-u12-dialogue-4` 对，商店在饭店前面。
+- Culture note `ev3-u12-talk`
+
+## ev3-u13
+
+- `ev3-u13-practice-1` 喂，请问，你是王老师吗？
+- `ev3-u13-practice-2` 我不是。您找谁？
+- `ev3-u13-practice-3` 我想找王老师。她在家吗？
+- `ev3-u13-practice-4` 我没看见她。你可以再打电话。
+- `ev3-u13-dialogue-1` 喂，请问，你是王老师吗？
+- `ev3-u13-dialogue-2` 我不是。您找谁？
+- `ev3-u13-dialogue-3` 我想找王老师。她在家吗？
+- `ev3-u13-dialogue-4` 我没看见她。你可以再打电话。
+- Culture note `ev3-u13-talk`
+
+## ev3-u14
+
+- `ev3-u14-practice-1` 你怎么去北京？
+- `ev3-u14-practice-2` 我坐火车去。你呢？
+- `ev3-u14-practice-3` 我坐飞机去。你到火车站了吗？
+- `ev3-u14-practice-4` 还没有，我坐出租车去火车站。
+- `read25-ev3-u14-s1` 今天我和姐姐坐火车去北京。
+- `read25-ev3-u14-s2` 爸爸开车去火车站。
+- `read25-ev3-u14-s3` 我们到了北京，妈妈在火车站外边等我们。
+- `read25-ev3-u14-s4` 妈妈开车，我们坐她的车去饭店。
+- `read25-ev3-u14-s5` 我们在饭店吃米饭和菜。
+- `ev3-u14-dialogue-1` 你怎么去北京？
+- `ev3-u14-dialogue-2` 我坐火车去。你呢？
+- `ev3-u14-dialogue-3` 我坐飞机去。你到火车站了吗？
+- `ev3-u14-dialogue-4` 还没有，我坐出租车去火车站。
+- Culture note `ev3-u14-talk`
+- Reading check `read25-ev3-u14` 谁在火车站外边等我们？ (choices: 爸爸 / 妈妈 / 姐姐)
+
+## ev3-u15
+
+- `ev3-u15-practice-1` 你早上几点起床？
+- `ev3-u15-practice-2` 七点起床，九点上班。
+- `ev3-u15-practice-3` 你下午几点下班？我们想见你。
+- `ev3-u15-practice-4` 我下午五点下班。晚上见！
+- `ev3-u16-practice-4` 好，晚上见！
+- `read25-ev3-u15-s1` 今天早上七点我起床。
+- `read25-ev3-u15-s2` 爸爸九点上班，下午五点下班。
+- `read25-ev3-u15-s3` 中午我给爸爸打电话。我问他晚上想吃什么。
+- `read25-ev3-u15-s4` 他说他想吃米饭和菜。
+- `read25-ev3-u15-s5` 晚上我们在家吃饭，也说了今天的事。
+- `ev3-u15-dialogue-1` 你早上几点起床？
+- `ev3-u15-dialogue-2` 七点起床，九点上班。
+- `ev3-u15-dialogue-3` 你下午几点下班？我们想见你。
+- `ev3-u15-dialogue-4` 我下午五点下班。晚上见！
+- Culture note `ev3-u15-talk`
+- Reading check `read25-ev3-u15` 爸爸几点下班？ (choices: 九点 / 五点 / 七点)
+
+## ev3-u16
+
+- `ev3-u16-practice-1` 你想去电影院看电影吗？
+- `ev3-u16-practice-2` 想。我也想听电影里的歌。
+- `ev3-u16-practice-3` 我们晚上去看电影，好吗？
+- `ev3-u16-dialogue-1` 你想去电影院看电影吗？
+- `ev3-u16-dialogue-2` 想。我也想听电影里的歌。
+- `ev3-u16-dialogue-3` 我们晚上去看电影，好吗？
+- `ev3-u16-dialogue-4` 好，晚上见！
+- Culture note `ev3-u16-talk`
+
+## ev3-u17
+
+- `ev3-u17-practice-1` 你怎么了？你想去医院吗？
+- `ev3-u17-practice-2` 我有点儿冷，想去医院看病。
+- `ev3-u17-practice-3` 今天外边下雨了。我们坐出租车去吧。
+- `ev3-u17-practice-4` 好。我们去医院，下午回家休息。
+- `ev3-u17-dialogue-1` 你怎么了？你想去医院吗？
+- `ev3-u17-dialogue-2` 我有点儿冷，想去医院看病。
+- `ev3-u17-dialogue-3` 今天外边下雨了。我们坐出租车去吧。
+- `ev3-u17-dialogue-4` 好。我们去医院，下午回家休息。
+- Culture note `ev3-u17-talk`
+
+## ev3-u18
+
+- `ev3-u18-practice-1` 你在找什么东西呢？
+- `ev3-u18-practice-2` 我在找手机。我的手机在房间里吗？
+- `ev3-u18-practice-3` 在桌子下面。这里有两个手机。
+- `ev3-u18-practice-4` 这个比那个小。小的是我的。
+- `ev3-u18-dialogue-1` 你在找什么东西呢？
+- `ev3-u18-dialogue-2` 我在找手机。我的手机在房间里吗？
+- `ev3-u18-dialogue-3` 在桌子下面。这里有两个手机。
+- `ev3-u18-dialogue-4` 这个比那个小。小的是我的。
+- Culture note `ev3-u18-talk`
+
+## hsk1-u01
+
+- `hsk1-u01-d01-l03` 你是李明吗？ (accepted variants: 你是不是李明？)
+
+## hsk1-u02
+
+- `hsk1-u02-l2-s02` 你是中国人吗？ (accepted variants: 你是不是中国人？)
+
+## hsk1-u03
+
+- `hsk1-u03-l2-s04` 你是老师吗？ (accepted variants: 你是不是老师？)
+- `hsk1-u03-d01-l03` 他是学生吗？ (accepted variants: 他是不是学生？)
+
+## hsk1-u04
+
+- `hsk1-u04-d01-l01` 你们几个人？
+
+## hsk1-u05
+
+- `hsk1-u05-d01-l05` 你有儿子吗？ (accepted variants: 你有没有儿子？)
+
+## hsk1-u06
+
+- `hsk1-u06-d01-l02` 我想喝茶。
+
+## hsk1-u07
+
+- `hsk1-u07-l1-s01` 今天我很高兴。 (accepted variants: 我今天很高兴。)
+- `hsk1-u07-l1-s03` 今天你想吃什么？ (accepted variants: 你今天想吃什么？)
+- `read-dates-s03` 昨天是星期日。
+- `hsk1-u07-d01-l03` 今天星期几？
+- `hsk1-u07-d01-l05` 你明天去朋友家吗？ (accepted variants: 明天你去朋友家吗？)
+
+## hsk1-u08
+
+- `hsk1-u08-l2-s02` 我们下午去。 (accepted variants: 下午我们去。)
+- `hsk1-u08-l3-s04` 他下午五点回家。 (accepted variants: 下午他五点回家。)
+- `hsk1-u08-d01-l03` 你下午几点回家？ (accepted variants: 下午你几点回家？)
+
+## hsk1-u09
+
+- `read-shop-extended-1` 我很喜欢这个商店。朋友也想买杯子。她想买一个，我想买两个杯子。
+- `read-shop-extended-2` 我们很喜欢这两个杯子。
+
+## hsk1-u11
+
+- `read-family-extended-1` 我爸爸喜欢我们的家，我妈妈也很喜欢我们的家。
+- `read-beijing-s05` 我们去饭店吃中国菜。
+- `read-beijing-extended-1` 我和朋友都想去北京。我们想在北京见朋友，也想去饭店吃菜。
+
+## hsk1-u12
+
+- `hsk1-u12-d01-l01` 喂，你是王老师吗？
+- `hsk1-u12-d01-l03` 你是王老师吗？ (accepted variants: 你是不是王老师？)
+
+## hsk1-u13
+
+- `read-weekend-extended-1` 朋友也喜欢看电影。我们明天想去朋友家看电视。
+- `read-weekend-extended-2` 我们都很喜欢看电视。
+- `hsk1-u13-d01-l05` 我们去看电影，好吗？
+- `hsk1-u13-d01-l06` 好！
+
+## hsk1-u14
+
+- `read-tea-extended-1` 我的朋友喜欢喝茶，我也很喜欢和朋友喝茶。
+
 ## ev25-u01
 
 - `ev25-u01-dialogue-1` 您好，您是王老师吗？
@@ -799,72 +1099,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `ev25-u20-dialogue-1` 星期日我们去吃饺子，怎么样？
 - `ev25-u20-dialogue-2` 好！我们中午见吧。
 - Culture note `ev25-u18-tt`
-
-## hsk1-u01
-
-- `hsk1-u01-d01-l03` 你是李明吗？ (accepted variants: 你是不是李明？)
-
-## hsk1-u02
-
-- `hsk1-u02-l2-s02` 你是中国人吗？ (accepted variants: 你是不是中国人？)
-
-## hsk1-u03
-
-- `hsk1-u03-l2-s04` 你是老师吗？ (accepted variants: 你是不是老师？)
-- `hsk1-u03-d01-l03` 他是学生吗？ (accepted variants: 他是不是学生？)
-
-## hsk1-u04
-
-- `hsk1-u04-d01-l01` 你们几个人？
-
-## hsk1-u05
-
-- `hsk1-u05-d01-l05` 你有儿子吗？ (accepted variants: 你有没有儿子？)
-
-## hsk1-u06
-
-- `hsk1-u06-d01-l02` 我想喝茶。
-
-## hsk1-u07
-
-- `hsk1-u07-l1-s01` 今天我很高兴。 (accepted variants: 我今天很高兴。)
-- `hsk1-u07-l1-s03` 今天你想吃什么？ (accepted variants: 你今天想吃什么？)
-- `read-dates-s03` 昨天是星期日。
-- `hsk1-u07-d01-l03` 今天星期几？
-- `hsk1-u07-d01-l05` 你明天去朋友家吗？ (accepted variants: 明天你去朋友家吗？)
-
-## hsk1-u08
-
-- `hsk1-u08-l2-s02` 我们下午去。 (accepted variants: 下午我们去。)
-- `hsk1-u08-l3-s04` 他下午五点回家。 (accepted variants: 下午他五点回家。)
-- `hsk1-u08-d01-l03` 你下午几点回家？ (accepted variants: 下午你几点回家？)
-
-## hsk1-u09
-
-- `read-shop-extended-1` 我很喜欢这个商店。朋友也想买杯子。她想买一个，我想买两个杯子。
-- `read-shop-extended-2` 我们很喜欢这两个杯子。
-
-## hsk1-u11
-
-- `read-family-extended-1` 我爸爸喜欢我们的家，我妈妈也很喜欢我们的家。
-- `read-beijing-s05` 我们去饭店吃中国菜。
-- `read-beijing-extended-1` 我和朋友都想去北京。我们想在北京见朋友，也想去饭店吃菜。
-
-## hsk1-u12
-
-- `hsk1-u12-d01-l01` 喂，你是王老师吗？
-- `hsk1-u12-d01-l03` 你是王老师吗？ (accepted variants: 你是不是王老师？)
-
-## hsk1-u13
-
-- `read-weekend-extended-1` 朋友也喜欢看电影。我们明天想去朋友家看电视。
-- `read-weekend-extended-2` 我们都很喜欢看电视。
-- `hsk1-u13-d01-l05` 我们去看电影，好吗？
-- `hsk1-u13-d01-l06` 好！
-
-## hsk1-u14
-
-- `read-tea-extended-1` 我的朋友喜欢喝茶，我也很喜欢和朋友喝茶。
 
 ## ev-u01
 

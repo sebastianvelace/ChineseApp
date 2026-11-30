@@ -28,9 +28,10 @@
         "en": "Learn the same beginner vocabulary through everyday situations."
       },
       "levelIds": [
-        "everyday-2025"
+        "everyday-situations-2025"
       ],
       "archivedLevelIds": [
+        "everyday-2025",
         "everyday-1"
       ]
     }

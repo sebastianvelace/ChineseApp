@@ -39,6 +39,7 @@ export function migrateContentIds(state: ProgressState): ProgressState {
     passed.set(id, existing ? combinePass(existing, row) : row);
   }
   for (const unit of archivedUnits()) {
+    if (unit.levelId === "everyday-2025") continue;
     const completedLessons = unit.lessons.every((lesson) => passed.has(lesson.id));
     const unitPass = passed.get(unit.id) ?? passed.get(`unit-test:${unit.id}`) ??
       (completedLessons ? passed.get(unit.lessons.at(-1)?.id ?? "") : undefined);
@@ -50,7 +51,8 @@ export function migrateContentIds(state: ProgressState): ProgressState {
       }
     }
   }
-  if (state.curriculumRev < CURRICULUM_REVISION) restoreFirstRevision(passed, seen);
+  if (state.curriculumRev < 2) restoreFirstRevision(passed, seen);
+  if (state.curriculumRev < 3) restoreEverydayRoute(state.curriculumRev, passed, seen);
   return {
     ...state,
     curriculumRev: CURRICULUM_REVISION,
@@ -87,7 +89,7 @@ function restoreFirstRevision(passed: Map<string, ProgressState["passed"][string
       }
     }
   }
-  for (const unit of allUnits().filter((row) => /^(h25|ev25)-u\d+$/.test(row.id))) {
+  for (const unit of [...allUnits(), ...archivedUnits()].filter((row) => /^(h25|ev25)-u\d+$/.test(row.id))) {
     const [prefix, number] = unit.id.split("-u") as [string, string];
     const merged = MERGED_FROM[number];
     const sources = (merged ?? [number]).map((n) => oldLessonIds(prefix, n.padStart(2, "0")));
@@ -96,5 +98,39 @@ function restoreFirstRevision(passed: Map<string, ProgressState["passed"][string
     if (!done) continue;
     const at = [...sources.flat()].map((id) => evidence.get(id)!.at).sort().at(-1)!;
     for (const lesson of unit.lessons) if (!passed.has(lesson.id)) passed.set(lesson.id, { at, ratio: null });
+  }
+}
+
+/** Credit only new lessons whose entire vocabulary was covered on an earlier Everyday route. */
+function restoreEverydayRoute(revision: number, passed: Map<string, ProgressState["passed"][string]>, seen: Map<string, ProgressState["seen"][number]>) {
+  const known = new Map<string, string>();
+  for (const { id, at, nodeId } of seen.values()) {
+    if (/^ev(?:25)?-u\d+-l\d+$/.test(nodeId)) known.set(id, at);
+  }
+  if (revision >= 2) {
+    for (const unit of archivedUnits().filter((row) => row.levelId === "everyday-2025")) {
+      const unitPass = passed.get(unit.id) ?? passed.get(`unit-test:${unit.id}`);
+      for (const lesson of unit.lessons) {
+        const pass = passed.get(lesson.id) ?? unitPass;
+        if (!pass) continue;
+        const targets = [...lesson.targetWordIds, ...lesson.supportTargetIds];
+        const old = FIRST_REVISION[lesson.id.replace(/^ev25-/, "h25-")] ?? [];
+        const reused = old.some((id) => seen.get(id)?.nodeId === lesson.id && !targets.includes(id));
+        for (const id of targets) {
+          // A previously migrated revision 1 stamp may have the same lesson ID but different words.
+          if (reused && !seen.has(id)) continue;
+          if (!seen.has(id)) seen.set(id, { id, at: pass.at, nodeId: lesson.id });
+          if (!known.has(id)) known.set(id, pass.at);
+        }
+      }
+    }
+  }
+  for (const unit of allUnits().filter((row) => row.levelId === "everyday-situations-2025")) {
+    for (const lesson of unit.lessons) {
+      const stamps = [...lesson.targetWordIds, ...lesson.supportTargetIds].map((id) => known.get(id));
+      if (!passed.has(lesson.id) && stamps.length && stamps.every((at) => at !== undefined)) {
+        passed.set(lesson.id, { at: stamps.sort().at(-1)!, ratio: null });
+      }
+    }
   }
 }

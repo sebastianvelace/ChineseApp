@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import legacy from "@/content/legacy/h25-v1-lessons.json";
 import { getUnit } from "./content";
+import { lessonTargets } from "./assemble";
 import { CURRICULUM_REVISION } from "./progress-rules";
 import { normalizeProgress } from "./progress-schema";
 
@@ -45,4 +46,25 @@ test("a half-finished pair of merged units does not mark the new unit done", () 
   for (const lesson of getUnit("h25-u17")!.lessons) assert.equal(state.passed[lesson.id], undefined, lesson.id);
   const both = normalizeProgress(oldUser([17, 18]).value);
   for (const lesson of getUnit("h25-u17")!.lessons) assert.ok(both.passed[lesson.id], lesson.id);
+});
+
+test("a revision 2 Everyday export preserves old links, saves and only the fully covered new lessons", () => {
+  const old = getUnit("ev25-u01")!;
+  const newUnit = getUnit("ev3-u01")!;
+  const [first, , third] = old.lessons;
+  const oldPasses = { [first.id]: { at, ratio: 1 }, [third.id]: { at, ratio: .9 } };
+  const itemId = first.targetWordIds[0];
+  const cards = [{ itemId, cardType: "meaning", introducedOn: "2026-11-01", due: at, stability: 9, difficulty: 4, elapsed_days: 2, scheduled_days: 9, learning_steps: 0, reps: 3, lapses: 0, state: 2, last_review: at }];
+  const xpEvents = [{ id: `lesson:${first.id}`, amount: 14, at }];
+  const state = normalizeProgress({ schemaVersion: 3, curriculumRev: 2, track: "everyday", passed: oldPasses, cards, xpEvents });
+  const seen = new Set(state.seen.map(({ id }) => id));
+  assert.equal(old.levelId, "everyday-2025");
+  for (const id of [first, third].flatMap(lessonTargets)) assert.ok(seen.has(id));
+  assert.deepEqual(state.passed[first.id], oldPasses[first.id]);
+  assert.deepEqual(state.passed[third.id], oldPasses[third.id]);
+  assert.ok(state.passed[newUnit.lessons[0].id]);
+  assert.equal(state.passed[newUnit.lessons[2].id], undefined);
+  assert.deepEqual(state.cards, cards);
+  assert.deepEqual(state.xpEvents, xpEvents);
+  assert.deepEqual(normalizeProgress(state), state);
 });

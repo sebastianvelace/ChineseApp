@@ -1,0 +1,4322 @@
+{
+  "sentences": [
+    {
+      "id": "ev3-u01-practice-1",
+      "hanzi": "您好。您是老师吗？",
+      "pinyin": "nín hǎo. nín shì lǎoshī ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "您",
+          "wordId": "w-您-nin2",
+          "pinyin": "nín"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "您",
+          "wordId": "w-您-nin2",
+          "pinyin": "nín"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "老师",
+          "wordId": "w-老师-lao3shi1",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Hello. Are you the teacher?",
+        "es": "Hola. ¿Es usted el profesor?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u01-practice-2",
+      "hanzi": "我不是老师。你好！",
+      "pinyin": "wǒ bú shì lǎoshī. nǐhǎo!",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "不",
+          "wordId": "w-不-bu4",
+          "pinyin": "bú"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "老师",
+          "wordId": "w-老师-lao3shi1",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "你好",
+          "wordId": "w-你好-ni3hao3",
+          "pinyin": "nǐhǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "！"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'm not the teacher. Hello!",
+        "es": "No soy el profesor. ¡Hola!"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u01-practice-3",
+      "hanzi": "对不起。谢谢您！",
+      "pinyin": "duìbuqǐ. xièxie nín!",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "对不起",
+          "wordId": "w-对不起-dui4bu5qi3",
+          "pinyin": "duìbuqǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "谢谢",
+          "wordId": "w-谢谢-xie4xie5",
+          "pinyin": "xièxie"
+        },
+        {
+          "kind": "word",
+          "text": "您",
+          "wordId": "w-您-nin2",
+          "pinyin": "nín"
+        },
+        {
+          "kind": "punct",
+          "text": "！"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Sorry. Thank you!",
+        "es": "Perdón. ¡Muchas gracias!"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u01-practice-4",
+      "hanzi": "没关系。再见！",
+      "pinyin": "méi guānxi. zàijiàn!",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "没关系",
+          "wordId": "w-没关系-mei2guan1xi5",
+          "pinyin": "méi guānxi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "再见",
+          "wordId": "w-再见-zai4jian4",
+          "pinyin": "zàijiàn"
+        },
+        {
+          "kind": "punct",
+          "text": "！"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "That's OK. Bye!",
+        "es": "No pasa nada. ¡Adiós!"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u02-practice-1",
+      "hanzi": "请问，你叫什么名字？",
+      "pinyin": "qǐngwèn, nǐ jiào shénme míngzi?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "请问",
+          "wordId": "w-请问-qing3wen4",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "叫",
+          "wordId": "w-叫-jiao4",
+          "pinyin": "jiào"
+        },
+        {
+          "kind": "word",
+          "text": "什么",
+          "wordId": "w-什么-shen2me5",
+          "pinyin": "shénme"
+        },
+        {
+          "kind": "word",
+          "text": "名字",
+          "wordId": "w-名字-ming2zi5",
+          "pinyin": "míngzi"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "May I ask your name?",
+        "es": "Disculpa, ¿cómo te llamas?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u02-practice-2",
+      "hanzi": "我叫王兰。你呢？",
+      "pinyin": "wǒ jiào Wáng Lán. nǐ ne?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "叫",
+          "wordId": "w-叫-jiao4",
+          "pinyin": "jiào"
+        },
+        {
+          "kind": "support",
+          "text": "王兰",
+          "supportId": "w-王兰-wang2lan2",
+          "pinyin": "Wáng Lán"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "呢",
+          "wordId": "w-呢-ne5",
+          "pinyin": "ne"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'm Wang Lan. And you?",
+        "es": "Me llamo Wang Lan. ¿Y tú?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u02-practice-3",
+      "hanzi": "我叫李明。我是中国人。",
+      "pinyin": "wǒ jiào Lǐ Míng. wǒ shì Zhōngguó rén.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "叫",
+          "wordId": "w-叫-jiao4",
+          "pinyin": "jiào"
+        },
+        {
+          "kind": "support",
+          "text": "李明",
+          "supportId": "w-李明-li3ming2",
+          "pinyin": "Lǐ Míng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "中国",
+          "wordId": "w-中国-zhong1guo2",
+          "pinyin": "Zhōngguó"
+        },
+        {
+          "kind": "word",
+          "text": "人",
+          "wordId": "w-人-ren2",
+          "pinyin": "rén"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'm Li Ming. I'm Chinese.",
+        "es": "Me llamo Li Ming. Soy chino."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u02-practice-4",
+      "hanzi": "认识你很高兴。我也喜欢学汉语。",
+      "pinyin": "rènshi nǐ hěn gāoxìng. wǒ yě xǐhuan xué Hànyǔ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "认识",
+          "wordId": "w-认识-ren4shi5",
+          "pinyin": "rènshi"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "高兴",
+          "wordId": "w-高兴-gao1xing4",
+          "pinyin": "gāoxìng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "也",
+          "wordId": "w-也-ye3",
+          "pinyin": "yě"
+        },
+        {
+          "kind": "word",
+          "text": "喜欢",
+          "wordId": "w-喜欢-xi3huan5",
+          "pinyin": "xǐhuan"
+        },
+        {
+          "kind": "word",
+          "text": "学",
+          "wordId": "w-学-xue2",
+          "pinyin": "xué"
+        },
+        {
+          "kind": "word",
+          "text": "汉语",
+          "wordId": "w-汉语-han4yu3",
+          "pinyin": "Hànyǔ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Nice to meet you. I also like learning Chinese.",
+        "es": "Mucho gusto. A mí también me gusta estudiar chino."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u03-practice-1",
+      "hanzi": "这是我的朋友。她是学生。",
+      "pinyin": "zhè shì wǒ de péngyou. tā shì xuésheng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这",
+          "wordId": "w-这-zhe4",
+          "pinyin": "zhè"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "朋友",
+          "wordId": "w-朋友-peng2you5",
+          "pinyin": "péngyou"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "她",
+          "wordId": "w-她-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "学生",
+          "wordId": "w-学生-xue2sheng5",
+          "pinyin": "xuésheng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "This is my friend. She's a student.",
+        "es": "Esta es mi amiga. Es estudiante."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u03-practice-2",
+      "hanzi": "你们是同学吗？",
+      "pinyin": "nǐmen shì tóngxué ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你们",
+          "wordId": "w-你们-ni3men5",
+          "pinyin": "nǐmen"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "同学",
+          "wordId": "w-同学-tong2xue2",
+          "pinyin": "tóngxué"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Are you classmates?",
+        "es": "¿Son compañeros de clase?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u03-practice-3",
+      "hanzi": "是。她也是我的朋友。",
+      "pinyin": "shì. tā yě shì wǒ de péngyou.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "她",
+          "wordId": "w-她-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "也",
+          "wordId": "w-也-ye3",
+          "pinyin": "yě"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "朋友",
+          "wordId": "w-朋友-peng2you5",
+          "pinyin": "péngyou"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Yes. She's also my friend.",
+        "es": "Sí. También es mi amiga."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u03-practice-4",
+      "hanzi": "大家好！很高兴认识你们。",
+      "pinyin": "dàjiā hǎo! hěn gāoxìng rènshi nǐmen.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "大家",
+          "wordId": "w-大家-da4jia1",
+          "pinyin": "dàjiā"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "！"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "高兴",
+          "wordId": "w-高兴-gao1xing4",
+          "pinyin": "gāoxìng"
+        },
+        {
+          "kind": "word",
+          "text": "认识",
+          "wordId": "w-认识-ren4shi5",
+          "pinyin": "rènshi"
+        },
+        {
+          "kind": "word",
+          "text": "你们",
+          "wordId": "w-你们-ni3men5",
+          "pinyin": "nǐmen"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Hello, everyone! Nice to meet you all.",
+        "es": "¡Hola a todos! Mucho gusto."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u04-practice-1",
+      "hanzi": "你们有几个人？",
+      "pinyin": "nǐmen yǒu jǐ gè rén?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你们",
+          "wordId": "w-你们-ni3men5",
+          "pinyin": "nǐmen"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "几",
+          "wordId": "w-几-ji3",
+          "pinyin": "jǐ"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "人",
+          "wordId": "w-人-ren2",
+          "pinyin": "rén"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "How many people are in your group?",
+        "es": "¿Cuántas personas son?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u04-practice-2",
+      "hanzi": "我们有四个人。你们呢？",
+      "pinyin": "wǒmen yǒu sì gè rén. nǐmen ne?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "四",
+          "wordId": "w-四-si4",
+          "pinyin": "sì"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "人",
+          "wordId": "w-人-ren2",
+          "pinyin": "rén"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "你们",
+          "wordId": "w-你们-ni3men5",
+          "pinyin": "nǐmen"
+        },
+        {
+          "kind": "word",
+          "text": "呢",
+          "wordId": "w-呢-ne5",
+          "pinyin": "ne"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "There are four of us. How about your group?",
+        "es": "Somos cuatro. ¿Y ustedes?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u04-practice-3",
+      "hanzi": "我们有两个人。",
+      "pinyin": "wǒmen yǒu liǎng gè rén.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "两",
+          "wordId": "w-两-liang3",
+          "pinyin": "liǎng"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "人",
+          "wordId": "w-人-ren2",
+          "pinyin": "rén"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "There are two of us.",
+        "es": "Somos dos."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u04-practice-4",
+      "hanzi": "你们四个人，我们两个人，有六个人吗？",
+      "pinyin": "nǐmen sì gè rén, wǒmen liǎng gè rén, yǒu liù gè rén ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你们",
+          "wordId": "w-你们-ni3men5",
+          "pinyin": "nǐmen"
+        },
+        {
+          "kind": "word",
+          "text": "四",
+          "wordId": "w-四-si4",
+          "pinyin": "sì"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "人",
+          "wordId": "w-人-ren2",
+          "pinyin": "rén"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "两",
+          "wordId": "w-两-liang3",
+          "pinyin": "liǎng"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "人",
+          "wordId": "w-人-ren2",
+          "pinyin": "rén"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "六",
+          "wordId": "w-六-liu4",
+          "pinyin": "liù"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "人",
+          "wordId": "w-人-ren2",
+          "pinyin": "rén"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Four plus two, so are there six altogether?",
+        "es": "Cuatro más dos, ¿son seis en total?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u05-practice-1",
+      "hanzi": "你和谁住？",
+      "pinyin": "nǐ hé shéi zhù?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "和",
+          "wordId": "w-和-he2",
+          "pinyin": "hé"
+        },
+        {
+          "kind": "word",
+          "text": "谁",
+          "wordId": "w-谁-shei2",
+          "pinyin": "shéi"
+        },
+        {
+          "kind": "word",
+          "text": "住",
+          "wordId": "w-住-zhu4",
+          "pinyin": "zhù"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Who do you live with?",
+        "es": "¿Con quién vives?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u05-practice-2",
+      "hanzi": "我和爸爸妈妈住。我也有一个姐姐。",
+      "pinyin": "wǒ hé bàba māma zhù. wǒ yě yǒu yí gè jiějie.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "和",
+          "wordId": "w-和-he2",
+          "pinyin": "hé"
+        },
+        {
+          "kind": "word",
+          "text": "爸爸",
+          "wordId": "w-爸爸-ba4ba5",
+          "pinyin": "bàba"
+        },
+        {
+          "kind": "word",
+          "text": "妈妈",
+          "wordId": "w-妈妈-ma1ma5",
+          "pinyin": "māma"
+        },
+        {
+          "kind": "word",
+          "text": "住",
+          "wordId": "w-住-zhu4",
+          "pinyin": "zhù"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "也",
+          "wordId": "w-也-ye3",
+          "pinyin": "yě"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "姐姐",
+          "wordId": "w-姐姐-jie3jie5",
+          "pinyin": "jiějie"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I live with my parents. I also have an older sister.",
+        "es": "Vivo con mis papás. También tengo una hermana mayor."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u05-practice-3",
+      "hanzi": "你们家有猫吗？",
+      "pinyin": "nǐmen jiā yǒu māo ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你们",
+          "wordId": "w-你们-ni3men5",
+          "pinyin": "nǐmen"
+        },
+        {
+          "kind": "word",
+          "text": "家",
+          "wordId": "w-家-jia1",
+          "pinyin": "jiā"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "猫",
+          "wordId": "w-猫-mao1",
+          "pinyin": "māo"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Does your family have a cat?",
+        "es": "¿Tienen gato en casa?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u05-practice-4",
+      "hanzi": "我们家没有猫，有小狗。",
+      "pinyin": "wǒmen jiā méiyǒu māo, yǒu xiǎo gǒu.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "家",
+          "wordId": "w-家-jia1",
+          "pinyin": "jiā"
+        },
+        {
+          "kind": "word",
+          "text": "没有",
+          "wordId": "w-没有-mei2you3",
+          "pinyin": "méiyǒu"
+        },
+        {
+          "kind": "word",
+          "text": "猫",
+          "wordId": "w-猫-mao1",
+          "pinyin": "māo"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "support",
+          "text": "小狗",
+          "supportId": "w-小狗-xiao3gou3",
+          "pinyin": "xiǎo gǒu"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "We don't have a cat, but we have a puppy.",
+        "es": "No tenemos gato. Tenemos un perrito."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u06-practice-1",
+      "hanzi": "你好，我想喝一杯茶。",
+      "pinyin": "nǐhǎo, wǒ xiǎng hē yì bēi chá.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你好",
+          "wordId": "w-你好-ni3hao3",
+          "pinyin": "nǐhǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "喝",
+          "wordId": "w-喝-he1",
+          "pinyin": "hē"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yì"
+        },
+        {
+          "kind": "support",
+          "text": "杯",
+          "supportId": "w-杯-bei1",
+          "pinyin": "bēi"
+        },
+        {
+          "kind": "word",
+          "text": "茶",
+          "wordId": "w-茶-cha2",
+          "pinyin": "chá"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Hello, I'd like a cup of tea.",
+        "es": "Hola, quisiera una taza de té."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u06-practice-2",
+      "hanzi": "你想吃什么？",
+      "pinyin": "nǐ xiǎng chī shénme?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "吃",
+          "wordId": "w-吃-chi1",
+          "pinyin": "chī"
+        },
+        {
+          "kind": "word",
+          "text": "什么",
+          "wordId": "w-什么-shen2me5",
+          "pinyin": "shénme"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "What would you like to eat?",
+        "es": "¿Qué quieres comer?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u06-practice-3",
+      "hanzi": "我想吃包子，也想喝水。",
+      "pinyin": "wǒ xiǎng chī bāozi, yě xiǎng hē shuǐ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "吃",
+          "wordId": "w-吃-chi1",
+          "pinyin": "chī"
+        },
+        {
+          "kind": "word",
+          "text": "包子",
+          "wordId": "w-包子-bao1zi5",
+          "pinyin": "bāozi"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "也",
+          "wordId": "w-也-ye3",
+          "pinyin": "yě"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "喝",
+          "wordId": "w-喝-he1",
+          "pinyin": "hē"
+        },
+        {
+          "kind": "word",
+          "text": "水",
+          "wordId": "w-水-shui3",
+          "pinyin": "shuǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'd like to eat a steamed bun and drink water too.",
+        "es": "Quisiera un pan al vapor y también agua."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u06-practice-4",
+      "hanzi": "可以。请喝茶。",
+      "pinyin": "kěyǐ. qǐng hē chá.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "可以",
+          "wordId": "w-可以-ke3yi3",
+          "pinyin": "kěyǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "请",
+          "wordId": "w-请-qing3",
+          "pinyin": "qǐng"
+        },
+        {
+          "kind": "word",
+          "text": "喝",
+          "wordId": "w-喝-he1",
+          "pinyin": "hē"
+        },
+        {
+          "kind": "word",
+          "text": "茶",
+          "wordId": "w-茶-cha2",
+          "pinyin": "chá"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Of course. Here's your tea.",
+        "es": "Claro. Aquí tienes el té."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u07-practice-1",
+      "hanzi": "你今天忙吗？",
+      "pinyin": "nǐ jīntiān máng ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "忙",
+          "wordId": "w-忙-mang2",
+          "pinyin": "máng"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Are you busy today?",
+        "es": "¿Tienes mucho que hacer hoy?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u07-practice-2",
+      "hanzi": "我今天有点儿忙。你呢？",
+      "pinyin": "wǒ jīntiān yǒudiǎnr máng. nǐ ne?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "有点儿",
+          "wordId": "w-有点儿-you3dian3r",
+          "pinyin": "yǒudiǎnr"
+        },
+        {
+          "kind": "word",
+          "text": "忙",
+          "wordId": "w-忙-mang2",
+          "pinyin": "máng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "呢",
+          "wordId": "w-呢-ne5",
+          "pinyin": "ne"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'm a little busy today. And you?",
+        "es": "Hoy tengo un poco de trabajo. ¿Y tú?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u07-practice-3",
+      "hanzi": "我很好。我的小女儿也很好。",
+      "pinyin": "wǒ hěn hǎo. wǒ de xiǎo nǚ'ér yě hěn hǎo.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "小",
+          "wordId": "w-小-xiao3",
+          "pinyin": "xiǎo"
+        },
+        {
+          "kind": "word",
+          "text": "女儿",
+          "wordId": "w-女儿-nv3er2",
+          "pinyin": "nǚ'ér"
+        },
+        {
+          "kind": "word",
+          "text": "也",
+          "wordId": "w-也-ye3",
+          "pinyin": "yě"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'm well. My little daughter is well too.",
+        "es": "Estoy bien. Mi hija pequeña también está bien."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u07-practice-4",
+      "hanzi": "你的女儿几岁？",
+      "pinyin": "nǐ de nǚ'ér jǐ suì?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "女儿",
+          "wordId": "w-女儿-nv3er2",
+          "pinyin": "nǚ'ér"
+        },
+        {
+          "kind": "word",
+          "text": "几",
+          "wordId": "w-几-ji3",
+          "pinyin": "jǐ"
+        },
+        {
+          "kind": "word",
+          "text": "岁",
+          "wordId": "w-岁-sui4",
+          "pinyin": "suì"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "How old is your daughter?",
+        "es": "¿Cuántos años tiene tu hija?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u08-practice-1",
+      "hanzi": "我们中午去饭店吃饭吗？",
+      "pinyin": "wǒmen zhōngwǔ qù fàndiàn chīfàn ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "中午",
+          "wordId": "w-中午-zhong1wu3",
+          "pinyin": "zhōngwǔ"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "饭店",
+          "wordId": "w-饭店-fan4dian4",
+          "pinyin": "fàndiàn"
+        },
+        {
+          "kind": "support",
+          "text": "吃饭",
+          "supportId": "w-吃饭-chi1fan4",
+          "pinyin": "chīfàn"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Shall we go to the restaurant for lunch?",
+        "es": "¿Vamos al restaurante a almorzar?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u08-practice-2",
+      "hanzi": "好，我想吃饺子。你呢？",
+      "pinyin": "hǎo, wǒ xiǎng chī jiǎozi. nǐ ne?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "吃",
+          "wordId": "w-吃-chi1",
+          "pinyin": "chī"
+        },
+        {
+          "kind": "word",
+          "text": "饺子",
+          "wordId": "w-饺子-jiao3zi5",
+          "pinyin": "jiǎozi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "呢",
+          "wordId": "w-呢-ne5",
+          "pinyin": "ne"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Sure, I'd like dumplings. And you?",
+        "es": "Sí, quiero comer empanadillas chinas. ¿Y tú?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u08-practice-3",
+      "hanzi": "我要米饭和菜，不要面条儿。",
+      "pinyin": "wǒ yào mǐfàn hé cài, búyào miàntiáor.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "要",
+          "wordId": "w-要-yao4",
+          "pinyin": "yào"
+        },
+        {
+          "kind": "word",
+          "text": "米饭",
+          "wordId": "w-米饭-mi3fan4",
+          "pinyin": "mǐfàn"
+        },
+        {
+          "kind": "word",
+          "text": "和",
+          "wordId": "w-和-he2",
+          "pinyin": "hé"
+        },
+        {
+          "kind": "word",
+          "text": "菜",
+          "wordId": "w-菜-cai4",
+          "pinyin": "cài"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "不要",
+          "wordId": "w-不要-bu4yao4",
+          "pinyin": "búyào"
+        },
+        {
+          "kind": "word",
+          "text": "面条儿",
+          "wordId": "w-面条儿-mian4tiao2r",
+          "pinyin": "miàntiáor"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'd like rice and a dish, please. No noodles.",
+        "es": "Quiero arroz y un plato más. Fideos, no."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u08-practice-4",
+      "hanzi": "我也想要一点儿水。",
+      "pinyin": "wǒ yě xiǎng yào yìdiǎnr shuǐ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "也",
+          "wordId": "w-也-ye3",
+          "pinyin": "yě"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "要",
+          "wordId": "w-要-yao4",
+          "pinyin": "yào"
+        },
+        {
+          "kind": "word",
+          "text": "一点儿",
+          "wordId": "w-一点儿-yi1dian3r",
+          "pinyin": "yìdiǎnr"
+        },
+        {
+          "kind": "word",
+          "text": "水",
+          "wordId": "w-水-shui3",
+          "pinyin": "shuǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'd also like a little water.",
+        "es": "También quiero un poco de agua."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u09-practice-1",
+      "hanzi": "请问，这件衣服多少钱？",
+      "pinyin": "qǐngwèn, zhè jiàn yīfu duōshao qián?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "请问",
+          "wordId": "w-请问-qing3wen4",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "这",
+          "wordId": "w-这-zhe4",
+          "pinyin": "zhè"
+        },
+        {
+          "kind": "word",
+          "text": "件",
+          "wordId": "w-件-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "word",
+          "text": "衣服",
+          "wordId": "w-衣服-yi1fu5",
+          "pinyin": "yīfu"
+        },
+        {
+          "kind": "word",
+          "text": "多少",
+          "wordId": "w-多少-duo1shao5",
+          "pinyin": "duōshao"
+        },
+        {
+          "kind": "word",
+          "text": "钱",
+          "wordId": "w-钱-qian2",
+          "pinyin": "qián"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Excuse me, how much is this garment?",
+        "es": "Disculpa, ¿cuánto cuesta esta prenda?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u09-practice-2",
+      "hanzi": "这一件一百元，那一件八十元。",
+      "pinyin": "zhè yí jiàn yī bǎi yuán, nà yí jiàn bā shí yuán.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这",
+          "wordId": "w-这-zhe4",
+          "pinyin": "zhè"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "件",
+          "wordId": "w-件-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yī"
+        },
+        {
+          "kind": "word",
+          "text": "百",
+          "wordId": "w-百-bai3",
+          "pinyin": "bǎi"
+        },
+        {
+          "kind": "word",
+          "text": "元",
+          "wordId": "w-元-yuan2",
+          "pinyin": "yuán"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "那",
+          "wordId": "w-那-na4",
+          "pinyin": "nà"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "件",
+          "wordId": "w-件-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "word",
+          "text": "八",
+          "wordId": "w-八-ba1",
+          "pinyin": "bā"
+        },
+        {
+          "kind": "word",
+          "text": "十",
+          "wordId": "w-十-shi2",
+          "pinyin": "shí"
+        },
+        {
+          "kind": "word",
+          "text": "元",
+          "wordId": "w-元-yuan2",
+          "pinyin": "yuán"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "This one is a hundred yuan and that one is eighty.",
+        "es": "Esta cuesta cien yuanes y aquella cuesta ochenta."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u09-practice-3",
+      "hanzi": "那一件便宜，也很好看。",
+      "pinyin": "nà yí jiàn piányi, yě hěn hǎokàn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "那",
+          "wordId": "w-那-na4",
+          "pinyin": "nà"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "件",
+          "wordId": "w-件-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "word",
+          "text": "便宜",
+          "wordId": "w-便宜-pian2yi5",
+          "pinyin": "piányi"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "也",
+          "wordId": "w-也-ye3",
+          "pinyin": "yě"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "好看",
+          "wordId": "w-好看-hao3kan4",
+          "pinyin": "hǎokàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "That one is cheaper and looks nice too.",
+        "es": "Aquella es más barata y también es bonita."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u09-practice-4",
+      "hanzi": "好，你要买那一件吗？",
+      "pinyin": "hǎo, nǐ yào mǎi nà yí jiàn ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "要",
+          "wordId": "w-要-yao4",
+          "pinyin": "yào"
+        },
+        {
+          "kind": "word",
+          "text": "买",
+          "wordId": "w-买-mai3",
+          "pinyin": "mǎi"
+        },
+        {
+          "kind": "word",
+          "text": "那",
+          "wordId": "w-那-na4",
+          "pinyin": "nà"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "件",
+          "wordId": "w-件-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "All right, would you like to buy that one?",
+        "es": "Bien, ¿quieres comprar aquella?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u10-practice-1",
+      "hanzi": "请问，今天星期几？",
+      "pinyin": "qǐngwèn, jīntiān xīngqī jǐ?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "请问",
+          "wordId": "w-请问-qing3wen4",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "星期",
+          "wordId": "w-星期-xing1qi1",
+          "pinyin": "xīngqī"
+        },
+        {
+          "kind": "word",
+          "text": "几",
+          "wordId": "w-几-ji3",
+          "pinyin": "jǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Excuse me, what day is it today?",
+        "es": "Disculpa, ¿qué día de la semana es hoy?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u10-practice-2",
+      "hanzi": "今天星期日。你想见老师吗？",
+      "pinyin": "jīntiān xīngqīrì. nǐ xiǎng jiàn lǎoshī ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "星期日",
+          "wordId": "w-星期日-xing1qi1ri4",
+          "pinyin": "xīngqīrì"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "见",
+          "wordId": "w-见-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "word",
+          "text": "老师",
+          "wordId": "w-老师-lao3shi1",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "It's Sunday. Do you want to see the teacher?",
+        "es": "Hoy es domingo. ¿Quieres ver al profesor?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u10-practice-3",
+      "hanzi": "我明天想见老师。你呢？",
+      "pinyin": "wǒ míngtiān xiǎng jiàn lǎoshī. nǐ ne?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "明天",
+          "wordId": "w-明天-ming2tian1",
+          "pinyin": "míngtiān"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "见",
+          "wordId": "w-见-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "word",
+          "text": "老师",
+          "wordId": "w-老师-lao3shi1",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "呢",
+          "wordId": "w-呢-ne5",
+          "pinyin": "ne"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'd like to see the teacher tomorrow. And you?",
+        "es": "Quiero ver al profesor mañana. ¿Y tú?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u10-practice-4",
+      "hanzi": "我也想明天见他。",
+      "pinyin": "wǒ yě xiǎng míngtiān jiàn tā.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "也",
+          "wordId": "w-也-ye3",
+          "pinyin": "yě"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "明天",
+          "wordId": "w-明天-ming2tian1",
+          "pinyin": "míngtiān"
+        },
+        {
+          "kind": "word",
+          "text": "见",
+          "wordId": "w-见-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I want to see him tomorrow too.",
+        "es": "Yo también quiero verlo mañana."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u11-practice-1",
+      "hanzi": "你在这个学校上学吗？",
+      "pinyin": "nǐ zài zhège xuéxiào shàngxué ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "这个",
+          "wordId": "w-这个-zhe4ge5",
+          "pinyin": "zhège"
+        },
+        {
+          "kind": "word",
+          "text": "学校",
+          "wordId": "w-学校-xue2xiao4",
+          "pinyin": "xuéxiào"
+        },
+        {
+          "kind": "word",
+          "text": "上学",
+          "wordId": "w-上学-shang4xue2",
+          "pinyin": "shàngxué"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Do you go to this school?",
+        "es": "¿Estudias en esta escuela?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u11-practice-2",
+      "hanzi": "是，我们今天上汉语课。",
+      "pinyin": "shì, wǒmen jīntiān shàng Hànyǔ kè.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "上",
+          "wordId": "w-上-shang4",
+          "pinyin": "shàng"
+        },
+        {
+          "kind": "word",
+          "text": "汉语",
+          "wordId": "w-汉语-han4yu3",
+          "pinyin": "Hànyǔ"
+        },
+        {
+          "kind": "word",
+          "text": "课",
+          "wordId": "w-课-ke4",
+          "pinyin": "kè"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Yes, we have Chinese class today.",
+        "es": "Sí, hoy tenemos clase de chino."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u11-practice-3",
+      "hanzi": "你们在汉语课上学什么？",
+      "pinyin": "nǐmen zài Hànyǔ kè shàngxué shénme?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你们",
+          "wordId": "w-你们-ni3men5",
+          "pinyin": "nǐmen"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "汉语",
+          "wordId": "w-汉语-han4yu3",
+          "pinyin": "Hànyǔ"
+        },
+        {
+          "kind": "word",
+          "text": "课",
+          "wordId": "w-课-ke4",
+          "pinyin": "kè"
+        },
+        {
+          "kind": "word",
+          "text": "上学",
+          "wordId": "w-上学-shang4xue2",
+          "pinyin": "shàngxué"
+        },
+        {
+          "kind": "word",
+          "text": "什么",
+          "wordId": "w-什么-shen2me5",
+          "pinyin": "shénme"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "What do you learn in Chinese class?",
+        "es": "¿Qué aprenden en la clase de chino?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u11-practice-4",
+      "hanzi": "我们读书，也学习写汉字。",
+      "pinyin": "wǒmen dúshū, yě xuéxí xiě Hànzì.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "读书",
+          "wordId": "w-读书-du2shu1",
+          "pinyin": "dúshū"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "也",
+          "wordId": "w-也-ye3",
+          "pinyin": "yě"
+        },
+        {
+          "kind": "word",
+          "text": "学习",
+          "wordId": "w-学习-xue2xi2",
+          "pinyin": "xuéxí"
+        },
+        {
+          "kind": "word",
+          "text": "写",
+          "wordId": "w-写-xie3",
+          "pinyin": "xiě"
+        },
+        {
+          "kind": "word",
+          "text": "汉字",
+          "wordId": "w-汉字-han4zi4",
+          "pinyin": "Hànzì"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "We read and also learn to write Chinese characters.",
+        "es": "Leemos y también aprendemos a escribir caracteres chinos."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u12-practice-1",
+      "hanzi": "请问，这儿是商店吗？",
+      "pinyin": "qǐngwèn, zhèr shì shāngdiàn ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "请问",
+          "wordId": "w-请问-qing3wen4",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "这儿",
+          "wordId": "w-这-zhe4",
+          "variantOf": "这",
+          "pinyin": "zhèr"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "商店",
+          "wordId": "w-商店-shang1dian4",
+          "pinyin": "shāngdiàn"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Excuse me, is this the shop?",
+        "es": "Disculpa, ¿esta es la tienda?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u12-practice-2",
+      "hanzi": "不是，商店在那边。那儿是饭店。",
+      "pinyin": "bú shì, shāngdiàn zài nàbian. nàr shì fàndiàn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "不",
+          "wordId": "w-不-bu4",
+          "pinyin": "bú"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "商店",
+          "wordId": "w-商店-shang1dian4",
+          "pinyin": "shāngdiàn"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "那边",
+          "wordId": "w-那边-na4bian5",
+          "pinyin": "nàbian"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "那儿",
+          "wordId": "w-那-na4",
+          "variantOf": "那",
+          "pinyin": "nàr"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "饭店",
+          "wordId": "w-饭店-fan4dian4",
+          "pinyin": "fàndiàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "No, the shop is over there. That's the restaurant.",
+        "es": "No, la tienda queda de ese lado. Allá está el restaurante."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u12-practice-3",
+      "hanzi": "商店在饭店前面吗？",
+      "pinyin": "shāngdiàn zài fàndiàn qiánmiàn ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "商店",
+          "wordId": "w-商店-shang1dian4",
+          "pinyin": "shāngdiàn"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "饭店",
+          "wordId": "w-饭店-fan4dian4",
+          "pinyin": "fàndiàn"
+        },
+        {
+          "kind": "word",
+          "text": "前面",
+          "wordId": "w-前面-qian2mian4",
+          "pinyin": "qiánmiàn"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Is the shop in front of the restaurant?",
+        "es": "¿La tienda queda delante del restaurante?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u12-practice-4",
+      "hanzi": "对，商店在饭店前面。",
+      "pinyin": "duì, shāngdiàn zài fàndiàn qiánmiàn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "对",
+          "wordId": "w-对-dui4",
+          "pinyin": "duì"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "商店",
+          "wordId": "w-商店-shang1dian4",
+          "pinyin": "shāngdiàn"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "饭店",
+          "wordId": "w-饭店-fan4dian4",
+          "pinyin": "fàndiàn"
+        },
+        {
+          "kind": "word",
+          "text": "前面",
+          "wordId": "w-前面-qian2mian4",
+          "pinyin": "qiánmiàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Yes, the shop is in front of it.",
+        "es": "Sí, la tienda queda delante."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u13-practice-1",
+      "hanzi": "喂，请问，你是王老师吗？",
+      "pinyin": "wèi, qǐngwèn, nǐ shì Wáng lǎoshī ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "喂",
+          "wordId": "w-喂-wei4",
+          "pinyin": "wèi"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "请问",
+          "wordId": "w-请问-qing3wen4",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "support",
+          "text": "王",
+          "supportId": "w-王-wang2",
+          "pinyin": "Wáng"
+        },
+        {
+          "kind": "word",
+          "text": "老师",
+          "wordId": "w-老师-lao3shi1",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Hello, is this Teacher Wang?",
+        "es": "Hola, ¿hablo con la profesora Wang?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u13-practice-2",
+      "hanzi": "我不是。您找谁？",
+      "pinyin": "wǒ bú shì. nín zhǎo shéi?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "不",
+          "wordId": "w-不-bu4",
+          "pinyin": "bú"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "您",
+          "wordId": "w-您-nin2",
+          "pinyin": "nín"
+        },
+        {
+          "kind": "word",
+          "text": "找",
+          "wordId": "w-找-zhao3",
+          "pinyin": "zhǎo"
+        },
+        {
+          "kind": "word",
+          "text": "谁",
+          "wordId": "w-谁-shei2",
+          "pinyin": "shéi"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "No. Who are you looking for?",
+        "es": "No. ¿Con quién desea hablar?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u13-practice-3",
+      "hanzi": "我想找王老师。她在家吗？",
+      "pinyin": "wǒ xiǎng zhǎo Wáng lǎoshī. tā zài jiā ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "找",
+          "wordId": "w-找-zhao3",
+          "pinyin": "zhǎo"
+        },
+        {
+          "kind": "support",
+          "text": "王",
+          "supportId": "w-王-wang2",
+          "pinyin": "Wáng"
+        },
+        {
+          "kind": "word",
+          "text": "老师",
+          "wordId": "w-老师-lao3shi1",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "她",
+          "wordId": "w-她-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "家",
+          "wordId": "w-家-jia1",
+          "pinyin": "jiā"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'd like to speak with Teacher Wang. Is she at home?",
+        "es": "Quisiera hablar con la profesora Wang. ¿Está en casa?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u13-practice-4",
+      "hanzi": "我没看见她。你可以再打电话。",
+      "pinyin": "wǒ méi kànjiàn tā. nǐ kěyǐ zài dǎ diànhuà.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "没",
+          "wordId": "w-没-mei2",
+          "pinyin": "méi"
+        },
+        {
+          "kind": "word",
+          "text": "看见",
+          "wordId": "w-看见-kan4jian4",
+          "pinyin": "kànjiàn"
+        },
+        {
+          "kind": "word",
+          "text": "她",
+          "wordId": "w-她-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "可以",
+          "wordId": "w-可以-ke3yi3",
+          "pinyin": "kěyǐ"
+        },
+        {
+          "kind": "word",
+          "text": "再",
+          "wordId": "w-再-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "打电话",
+          "wordId": "w-打电话-da3dian4hua4",
+          "pinyin": "dǎ diànhuà"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I haven't seen her. You can call again.",
+        "es": "No la he visto. Puedes volver a llamar."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u14-practice-1",
+      "hanzi": "你怎么去北京？",
+      "pinyin": "nǐ zěnme qù Běijīng?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "怎么",
+          "wordId": "w-怎么-zen3me5",
+          "pinyin": "zěnme"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "北京",
+          "wordId": "w-北京-bei3jing1",
+          "pinyin": "Běijīng"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "How are you getting to Beijing?",
+        "es": "¿Cómo vas a Pekín?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u14-practice-2",
+      "hanzi": "我坐火车去。你呢？",
+      "pinyin": "wǒ zuò huǒchē qù. nǐ ne?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "坐",
+          "wordId": "w-坐-zuo4",
+          "pinyin": "zuò"
+        },
+        {
+          "kind": "word",
+          "text": "火车",
+          "wordId": "w-火车-huo3che1",
+          "pinyin": "huǒchē"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "呢",
+          "wordId": "w-呢-ne5",
+          "pinyin": "ne"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'm taking the train. And you?",
+        "es": "Voy en tren. ¿Y tú?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u14-practice-3",
+      "hanzi": "我坐飞机去。你到火车站了吗？",
+      "pinyin": "wǒ zuò fēijī qù. nǐ dào huǒchēzhàn le ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "坐",
+          "wordId": "w-坐-zuo4",
+          "pinyin": "zuò"
+        },
+        {
+          "kind": "word",
+          "text": "飞机",
+          "wordId": "w-飞机-fei1ji1",
+          "pinyin": "fēijī"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "到",
+          "wordId": "w-到-dao4",
+          "pinyin": "dào"
+        },
+        {
+          "kind": "support",
+          "text": "火车站",
+          "supportId": "w-火车站-huo3che1zhan4",
+          "pinyin": "huǒchēzhàn"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'm flying. Have you reached the train station yet?",
+        "es": "Voy en avión. ¿Ya llegaste a la estación?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u14-practice-4",
+      "hanzi": "还没有，我坐出租车去火车站。",
+      "pinyin": "hái méiyǒu, wǒ zuò chūzūchē qù huǒchēzhàn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "还",
+          "wordId": "w-还-hai2",
+          "pinyin": "hái"
+        },
+        {
+          "kind": "word",
+          "text": "没有",
+          "wordId": "w-没有-mei2you3",
+          "pinyin": "méiyǒu"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "坐",
+          "wordId": "w-坐-zuo4",
+          "pinyin": "zuò"
+        },
+        {
+          "kind": "word",
+          "text": "出租车",
+          "wordId": "w-出租车-chu1zu1che1",
+          "pinyin": "chūzūchē"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "support",
+          "text": "火车站",
+          "supportId": "w-火车站-huo3che1zhan4",
+          "pinyin": "huǒchēzhàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Not yet. I'm taking a taxi to the station.",
+        "es": "Todavía no. Voy en taxi a la estación."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u15-practice-1",
+      "hanzi": "你早上几点起床？",
+      "pinyin": "nǐ zǎoshang jǐ diǎn qǐchuáng?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "早上",
+          "wordId": "w-早上-zao3shang5",
+          "pinyin": "zǎoshang"
+        },
+        {
+          "kind": "word",
+          "text": "几",
+          "wordId": "w-几-ji3",
+          "pinyin": "jǐ"
+        },
+        {
+          "kind": "word",
+          "text": "点",
+          "wordId": "w-点-dian3",
+          "pinyin": "diǎn"
+        },
+        {
+          "kind": "word",
+          "text": "起床",
+          "wordId": "w-起床-qi3chuang2",
+          "pinyin": "qǐchuáng"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "What time do you get up in the morning?",
+        "es": "¿A qué hora te levantas por la mañana?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u15-practice-2",
+      "hanzi": "七点起床，九点上班。",
+      "pinyin": "qī diǎn qǐchuáng, jiǔ diǎn shàngbān.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "七",
+          "wordId": "w-七-qi1",
+          "pinyin": "qī"
+        },
+        {
+          "kind": "word",
+          "text": "点",
+          "wordId": "w-点-dian3",
+          "pinyin": "diǎn"
+        },
+        {
+          "kind": "word",
+          "text": "起床",
+          "wordId": "w-起床-qi3chuang2",
+          "pinyin": "qǐchuáng"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "九",
+          "wordId": "w-九-jiu3",
+          "pinyin": "jiǔ"
+        },
+        {
+          "kind": "word",
+          "text": "点",
+          "wordId": "w-点-dian3",
+          "pinyin": "diǎn"
+        },
+        {
+          "kind": "word",
+          "text": "上班",
+          "wordId": "w-上班-shang4ban1",
+          "pinyin": "shàngbān"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I get up at seven and start work at nine.",
+        "es": "Me levanto a las siete y entro a trabajar a las nueve."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u15-practice-3",
+      "hanzi": "你下午几点下班？我们想见你。",
+      "pinyin": "nǐ xiàwǔ jǐ diǎn xiàbān? wǒmen xiǎng jiàn nǐ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "下午",
+          "wordId": "w-下午-xia4wu3",
+          "pinyin": "xiàwǔ"
+        },
+        {
+          "kind": "word",
+          "text": "几",
+          "wordId": "w-几-ji3",
+          "pinyin": "jǐ"
+        },
+        {
+          "kind": "word",
+          "text": "点",
+          "wordId": "w-点-dian3",
+          "pinyin": "diǎn"
+        },
+        {
+          "kind": "word",
+          "text": "下班",
+          "wordId": "w-下班-xia4ban1",
+          "pinyin": "xiàbān"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        },
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "见",
+          "wordId": "w-见-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "What time do you finish work? We'd like to meet you.",
+        "es": "¿A qué hora sales de trabajar? Queremos verte."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u15-practice-4",
+      "hanzi": "我下午五点下班。晚上见！",
+      "pinyin": "wǒ xiàwǔ wǔ diǎn xiàbān. wǎnshang jiàn!",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "下午",
+          "wordId": "w-下午-xia4wu3",
+          "pinyin": "xiàwǔ"
+        },
+        {
+          "kind": "word",
+          "text": "五",
+          "wordId": "w-五-wu3",
+          "pinyin": "wǔ"
+        },
+        {
+          "kind": "word",
+          "text": "点",
+          "wordId": "w-点-dian3",
+          "pinyin": "diǎn"
+        },
+        {
+          "kind": "word",
+          "text": "下班",
+          "wordId": "w-下班-xia4ban1",
+          "pinyin": "xiàbān"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "晚上",
+          "wordId": "w-晚上-wan3shang5",
+          "pinyin": "wǎnshang"
+        },
+        {
+          "kind": "word",
+          "text": "见",
+          "wordId": "w-见-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "punct",
+          "text": "！"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I finish work at five. See you tonight!",
+        "es": "Salgo a las cinco. ¡Nos vemos esta noche!"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u16-practice-1",
+      "hanzi": "你想去电影院看电影吗？",
+      "pinyin": "nǐ xiǎng qù diànyǐngyuàn kàn diànyǐng ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "电影院",
+          "wordId": "w-电影院-dian4ying3yuan4",
+          "pinyin": "diànyǐngyuàn"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "wordId": "w-看-kan4",
+          "pinyin": "kàn"
+        },
+        {
+          "kind": "word",
+          "text": "电影",
+          "wordId": "w-电影-dian4ying3",
+          "pinyin": "diànyǐng"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Would you like to go see a movie at the cinema?",
+        "es": "¿Quieres ir al cine a ver una película?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u16-practice-2",
+      "hanzi": "想。我也想听电影里的歌。",
+      "pinyin": "xiǎng. wǒ yě xiǎng tīng diànyǐng lǐ de gē.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "也",
+          "wordId": "w-也-ye3",
+          "pinyin": "yě"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "听",
+          "wordId": "w-听-ting1",
+          "pinyin": "tīng"
+        },
+        {
+          "kind": "word",
+          "text": "电影",
+          "wordId": "w-电影-dian4ying3",
+          "pinyin": "diànyǐng"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "歌",
+          "wordId": "w-歌-ge1",
+          "pinyin": "gē"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Yes. I'd also like to listen to the songs in the movie.",
+        "es": "Sí. También quiero escuchar las canciones de la película."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u16-practice-3",
+      "hanzi": "我们晚上去看电影，好吗？",
+      "pinyin": "wǒmen wǎnshang qù kàn diànyǐng, hǎo ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "晚上",
+          "wordId": "w-晚上-wan3shang5",
+          "pinyin": "wǎnshang"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "wordId": "w-看-kan4",
+          "pinyin": "kàn"
+        },
+        {
+          "kind": "word",
+          "text": "电影",
+          "wordId": "w-电影-dian4ying3",
+          "pinyin": "diànyǐng"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Let's go see the movie tonight!",
+        "es": "¡Vamos a ver la película esta noche!"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u16-practice-4",
+      "hanzi": "好，晚上见！",
+      "pinyin": "hǎo, wǎnshang jiàn!",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "晚上",
+          "wordId": "w-晚上-wan3shang5",
+          "pinyin": "wǎnshang"
+        },
+        {
+          "kind": "word",
+          "text": "见",
+          "wordId": "w-见-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "punct",
+          "text": "！"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Sounds good. See you tonight!",
+        "es": "De acuerdo, ¡nos vemos esta noche!"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u17-practice-1",
+      "hanzi": "你怎么了？你想去医院吗？",
+      "pinyin": "nǐ zěnme le? nǐ xiǎng qù yīyuàn ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "怎么",
+          "wordId": "w-怎么-zen3me5",
+          "pinyin": "zěnme"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "医院",
+          "wordId": "w-医院-yi1yuan4",
+          "pinyin": "yīyuàn"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "What's wrong? Do you want to go to the hospital?",
+        "es": "¿Qué te pasa? ¿Quieres ir al hospital?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u17-practice-2",
+      "hanzi": "我有点儿冷，想去医院看病。",
+      "pinyin": "wǒ yǒudiǎnr lěng, xiǎng qù yīyuàn kànbìng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "有点儿",
+          "wordId": "w-有点儿-you3dian3r",
+          "pinyin": "yǒudiǎnr"
+        },
+        {
+          "kind": "word",
+          "text": "冷",
+          "wordId": "w-冷-leng3",
+          "pinyin": "lěng"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "医院",
+          "wordId": "w-医院-yi1yuan4",
+          "pinyin": "yīyuàn"
+        },
+        {
+          "kind": "word",
+          "text": "看病",
+          "wordId": "w-看病-kan4bing4",
+          "pinyin": "kànbìng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I feel a little cold. I want to go to the hospital to see a doctor.",
+        "es": "Tengo un poco de frío. Quiero ir al hospital a que me vea un médico."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u17-practice-3",
+      "hanzi": "今天外边下雨了。我们坐出租车去吧。",
+      "pinyin": "jīntiān wàibian xiàyǔ le. wǒmen zuò chūzūchē qù ba.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "外边",
+          "wordId": "w-外边-wai4bian5",
+          "pinyin": "wàibian"
+        },
+        {
+          "kind": "word",
+          "text": "下雨",
+          "wordId": "w-下雨-xia4yu3",
+          "pinyin": "xiàyǔ"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "坐",
+          "wordId": "w-坐-zuo4",
+          "pinyin": "zuò"
+        },
+        {
+          "kind": "word",
+          "text": "出租车",
+          "wordId": "w-出租车-chu1zu1che1",
+          "pinyin": "chūzūchē"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "吧",
+          "wordId": "w-吧-ba5",
+          "pinyin": "ba"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "It's started raining. Let's take a taxi.",
+        "es": "Empezó a llover. Vamos en taxi."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u17-practice-4",
+      "hanzi": "好。我们去医院，下午回家休息。",
+      "pinyin": "hǎo. wǒmen qù yīyuàn, xiàwǔ huí jiā xiūxi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "医院",
+          "wordId": "w-医院-yi1yuan4",
+          "pinyin": "yīyuàn"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "下午",
+          "wordId": "w-下午-xia4wu3",
+          "pinyin": "xiàwǔ"
+        },
+        {
+          "kind": "word",
+          "text": "回",
+          "wordId": "w-回-hui2",
+          "pinyin": "huí"
+        },
+        {
+          "kind": "word",
+          "text": "家",
+          "wordId": "w-家-jia1",
+          "pinyin": "jiā"
+        },
+        {
+          "kind": "word",
+          "text": "休息",
+          "wordId": "w-休息-xiu1xi5",
+          "pinyin": "xiūxi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Okay. Let's go to the hospital and go home this afternoon to rest.",
+        "es": "Está bien. Vamos al hospital y esta tarde volvemos a casa a descansar."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u18-practice-1",
+      "hanzi": "你在找什么东西呢？",
+      "pinyin": "nǐ zài zhǎo shénme dōngxi ne?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "找",
+          "wordId": "w-找-zhao3",
+          "pinyin": "zhǎo"
+        },
+        {
+          "kind": "word",
+          "text": "什么",
+          "wordId": "w-什么-shen2me5",
+          "pinyin": "shénme"
+        },
+        {
+          "kind": "word",
+          "text": "东西",
+          "wordId": "w-东西-dong1xi5",
+          "pinyin": "dōngxi"
+        },
+        {
+          "kind": "word",
+          "text": "呢",
+          "wordId": "w-呢-ne5",
+          "pinyin": "ne"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "What are you looking for?",
+        "es": "¿Qué estás buscando?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u18-practice-2",
+      "hanzi": "我在找手机。我的手机在房间里吗？",
+      "pinyin": "wǒ zài zhǎo shǒujī. wǒ de shǒujī zài fángjiān lǐ ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "找",
+          "wordId": "w-找-zhao3",
+          "pinyin": "zhǎo"
+        },
+        {
+          "kind": "word",
+          "text": "手机",
+          "wordId": "w-手机-shou3ji1",
+          "pinyin": "shǒujī"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "手机",
+          "wordId": "w-手机-shou3ji1",
+          "pinyin": "shǒujī"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "房间",
+          "wordId": "w-房间-fang2jian1",
+          "pinyin": "fángjiān"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "I'm looking for my phone. Is it in the room?",
+        "es": "Estoy buscando mi celular. ¿Está en la habitación?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u18-practice-3",
+      "hanzi": "在桌子下面。这里有两个手机。",
+      "pinyin": "zài zhuōzi xiàmiàn. zhèlǐ yǒu liǎng gè shǒujī.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "桌子",
+          "wordId": "w-桌子-zhuo1zi5",
+          "pinyin": "zhuōzi"
+        },
+        {
+          "kind": "support",
+          "text": "下面",
+          "supportId": "w-下面-xia4mian4",
+          "pinyin": "xiàmiàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "这里",
+          "wordId": "w-这里-zhe4li3",
+          "pinyin": "zhèlǐ"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "两",
+          "wordId": "w-两-liang3",
+          "pinyin": "liǎng"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "手机",
+          "wordId": "w-手机-shou3ji1",
+          "pinyin": "shǒujī"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "Under the table. There are two phones here.",
+        "es": "Debajo de la mesa. Aquí hay dos celulares."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "ev3-u18-practice-4",
+      "hanzi": "这个比那个小。小的是我的。",
+      "pinyin": "zhège bǐ nàge xiǎo. xiǎo de shì wǒ de.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这个",
+          "wordId": "w-这个-zhe4ge5",
+          "pinyin": "zhège"
+        },
+        {
+          "kind": "support",
+          "text": "比",
+          "supportId": "w-比-bi3",
+          "pinyin": "bǐ"
+        },
+        {
+          "kind": "word",
+          "text": "那个",
+          "wordId": "w-那个-na4ge5",
+          "pinyin": "nàge"
+        },
+        {
+          "kind": "word",
+          "text": "小",
+          "wordId": "w-小-xiao3",
+          "pinyin": "xiǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        },
+        {
+          "kind": "word",
+          "text": "小",
+          "wordId": "w-小-xiao3",
+          "pinyin": "xiǎo"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "everyday-situations-2025",
+      "translation": {
+        "en": "This one is smaller than that one. The small one is mine.",
+        "es": "Este es más pequeño que aquel. El pequeño es mío."
+      },
+      "review": "pending"
+    }
+  ]
+}

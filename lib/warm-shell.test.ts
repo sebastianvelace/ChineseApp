@@ -12,7 +12,7 @@ test("the offline catalog includes practice and the first unit", () => {
   assert.ok(pages.includes("/app/practice"));
   assert.ok(pages.includes("/app/progress/1"));
   assert.ok(pages.includes("/app/unit/h25-u01"));
-  assert.ok(pages.includes("/app/unit/ev25-u01"));
+  assert.ok(pages.includes("/app/unit/ev3-u01"));
 });
 
 test("encoded ampersands in asset urls are decoded", () => {

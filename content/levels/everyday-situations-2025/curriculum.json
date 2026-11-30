@@ -1,0 +1,3902 @@
+{
+  "id": "everyday-situations-2025",
+  "trackId": "everyday",
+  "hskLevel": 1,
+  "title": {
+    "en": "HSK 1 · 2025",
+    "es": "HSK 1 · 2025"
+  },
+  "wordCount": 300,
+  "units": [
+    {
+      "id": "ev3-u01",
+      "slug": "situation-01",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 1,
+      "title": {
+        "en": "Arrive and greet someone",
+        "es": "Llegar y saludar"
+      },
+      "icon": "🤝",
+      "color": "blue",
+      "themes": [
+        "greetings",
+        "general"
+      ],
+      "requiresUnitId": null,
+      "lessons": [
+        {
+          "id": "ev3-u01-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "First greetings",
+            "es": "El primer saludo"
+          },
+          "targetWordIds": [
+            "w-你好-ni3hao3",
+            "w-您-nin2",
+            "w-你-ni3",
+            "w-好-hao3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u01-l1-note",
+            "title": {
+              "en": "Short complete expressions",
+              "es": "Expresiones breves e independientes"
+            },
+            "body": {
+              "en": "Greetings and short replies can work as complete utterances in context. They can omit an explicit subject and predicate.",
+              "es": "Los saludos y respuestas breves pueden funcionar como mensajes completos en contexto. Pueden omitir un sujeto y un predicado explícitos."
+            },
+            "pattern": "response / greeting / interjection"
+          },
+          "sentenceIds": [
+            "h25-intro-2",
+            "g25-1-5.1.1-4-example-1",
+            "h25-intro-1"
+          ],
+          "writing": [
+            "好",
+            "你"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.1.1-4"
+        },
+        {
+          "id": "ev3-u01-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Check who you’re speaking to",
+            "es": "Confirmar con quién hablas"
+          },
+          "targetWordIds": [
+            "w-我-wo3",
+            "w-老师-lao3shi1",
+            "w-是-shi4",
+            "w-吗-ma5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u01-l2-note",
+            "title": {
+              "en": "Personal pronouns",
+              "es": "Pronombres personales"
+            },
+            "body": {
+              "en": "Use 您 for respectful address and 们 for many plural forms. 他, 她 and 它 share the sound tā but have different meanings in writing.",
+              "es": "Usa 您 para el trato respetuoso y 们 en muchas formas plurales. 他, 她 y 它 suenan tā, pero se distinguen por escrito."
+            },
+            "pattern": "我 · 你 / 您 · 他 / 她 / 它 · …们"
+          },
+          "sentenceIds": [
+            "ev3-u01-practice-1",
+            "h25-intro-3",
+            "h25-intro-4"
+          ],
+          "writing": [
+            "吗",
+            "是",
+            "我"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.3.2-1"
+        },
+        {
+          "id": "ev3-u01-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Say thanks and goodbye",
+            "es": "Dar las gracias y despedirte"
+          },
+          "targetWordIds": [
+            "w-谢谢-xie4xie5",
+            "w-不客气-bu4ke4qi5",
+            "w-再见-zai4jian4",
+            "w-不-bu4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u01-l3-note",
+            "title": {
+              "en": "Making a statement",
+              "es": "Hacer una afirmación"
+            },
+            "body": {
+              "en": "A statement tells the listener something. Unlike a yes–no question with 吗, it does not ask for confirmation.",
+              "es": "Una afirmación comunica algo al oyente. A diferencia de la pregunta con 吗, no pide confirmación."
+            },
+            "pattern": "subject + predicate + 。"
+          },
+          "sentenceIds": [
+            "ev3-u01-practice-2",
+            "g25-1-2.6.6-1-example-1",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [
+            "不"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.2.1-1"
+        },
+        {
+          "id": "ev3-u01-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Handle a small misunderstanding",
+            "es": "Resolver un malentendido"
+          },
+          "targetWordIds": [
+            "w-对不起-dui4bu5qi3",
+            "w-没关系-mei2guan1xi5",
+            "w-没事-mei2shi4",
+            "w-也-ye3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u01-l4-note",
+            "title": {
+              "en": "Yes or no with 吗",
+              "es": "Preguntas de sí o no con 吗"
+            },
+            "body": {
+              "en": "Add 吗 at the end of a statement to ask whether it is true. Keep the order of the underlying statement.",
+              "es": "Añade 吗 al final de una afirmación para preguntar si es cierta. Conserva el orden de la afirmación."
+            },
+            "pattern": "statement + 吗？"
+          },
+          "sentenceIds": [
+            "ev3-u01-practice-3",
+            "ev3-u01-practice-4",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [
+            "对",
+            "没",
+            "也"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.2.2-1"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u01-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "In a classroom you can address a teacher by surname plus 老师. 您 gives a greeting a more respectful tone.",
+          "es": "En clase puedes dirigirte a un docente con su apellido seguido de 老师. 您 le da un tono más respetuoso al saludo."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u01-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u01-practice-1",
+          "ev3-u01-practice-2",
+          "ev3-u01-practice-3",
+          "ev3-u01-practice-4"
+        ],
+        "dialogueId": "ev3-u01-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u02",
+      "slug": "situation-02",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 2,
+      "title": {
+        "en": "Introduce yourself",
+        "es": "Presentarte"
+      },
+      "icon": "🗣️",
+      "color": "blue",
+      "themes": [
+        "identity",
+        "feelings",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u01",
+      "lessons": [
+        {
+          "id": "ev3-u02-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Ask for a name",
+            "es": "Preguntar un nombre"
+          },
+          "targetWordIds": [
+            "w-叫-jiao4",
+            "w-名字-ming2zi5",
+            "w-请问-qing3wen4",
+            "w-呢-ne5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u02-l1-note",
+            "title": {
+              "en": "Identification with 是",
+              "es": "Identificar con 是"
+            },
+            "body": {
+              "en": "是 connects a person or thing with an identity or category, for example a name or profession.",
+              "es": "是 une una persona o cosa con una identidad o categoría, por ejemplo un nombre o una profesión."
+            },
+            "pattern": "A + 是 + B"
+          },
+          "sentenceIds": [
+            "ev3-u02-practice-2",
+            "g25-1-2.9.3-1-example-2",
+            "g25-1-4.1-1-example-1"
+          ],
+          "writing": [
+            "叫",
+            "名"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.3.1-1"
+        },
+        {
+          "id": "ev3-u02-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Meet someone for the first time",
+            "es": "Conocer a alguien por primera vez"
+          },
+          "targetWordIds": [
+            "w-认识-ren4shi5",
+            "w-高兴-gao1xing4",
+            "w-很-hen3",
+            "w-喜欢-xi3huan5",
+            "w-爱-ai4",
+            "w-什么-shen2me5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u02-l2-note",
+            "title": {
+              "en": "An adjectival sentence",
+              "es": "Oración con predicado adjetival"
+            },
+            "body": {
+              "en": "In a simple neutral adjective predicate, include 很 or another appropriate degree adverb. 很 often just makes the description neutral. A bare adjective can work in an explicit contrast or answer.",
+              "es": "En una oración descriptiva neutra con adjetivo predicativo, usa 很 u otro adverbio de grado adecuado. Aquí 很 suele cumplir una función neutra, sin intensificar. El adjetivo solo puede aparecer en un contraste o una respuesta con contexto."
+            },
+            "pattern": "subject + 很 + adjective"
+          },
+          "sentenceIds": [
+            "g25-1-5.4.2-1-example-3",
+            "g25-1-5.4.1-1-example-2",
+            "g25-1-3.1.1-4-example-2"
+          ],
+          "writing": [
+            "爱",
+            "很",
+            "什"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.1.1-2"
+        },
+        {
+          "id": "ev3-u02-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Say where you are from",
+            "es": "Decir de dónde vienes"
+          },
+          "targetWordIds": [
+            "w-中国-zhong1guo2",
+            "w-国-guo2",
+            "w-人-ren2",
+            "w-汉语-han4yu3",
+            "w-说-shuo1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u02-l3-note",
+            "title": {
+              "en": "What the sentence is about",
+              "es": "De quién se habla en la oración"
+            },
+            "body": {
+              "en": "The subject says who or what the predicate is about. It can be a pronoun, a noun or a larger noun phrase.",
+              "es": "El sujeto indica de quién o de qué habla el predicado. Puede ser un pronombre, un sustantivo o un grupo nominal."
+            },
+            "pattern": "noun / pronoun / noun phrase + predicate"
+          },
+          "sentenceIds": [
+            "ev3-u02-practice-3",
+            "g25-1-2.3.1-1-example-3",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [
+            "国",
+            "汉",
+            "人",
+            "语"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-4.1-1"
+        },
+        {
+          "id": "ev3-u02-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Talk about languages you study",
+            "es": "Hablar de los idiomas que estudias"
+          },
+          "targetWordIds": [
+            "w-学-xue2",
+            "w-的-de5",
+            "w-中文-zhong1wen2",
+            "w-问-wen4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u02-l4-note",
+            "title": {
+              "en": "Subject and predicate as a phrase",
+              "es": "Sujeto y predicado como grupo"
+            },
+            "body": {
+              "en": "A subject–predicate group names something and says what it does or what it is like. It can form a sentence or appear within a larger sentence.",
+              "es": "Un grupo de sujeto y predicado nombra algo y dice qué hace o cómo es. Puede formar una oración o integrar otra más larga."
+            },
+            "pattern": "person or thing + action or description"
+          },
+          "sentenceIds": [
+            "ev3-u02-practice-4",
+            "g25-1-2.3.1-1-example-2",
+            "g25-1-2.9.1-1-example-1"
+          ],
+          "writing": [
+            "的",
+            "文"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-3.1.1-4"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u02-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "Chinese surnames normally come first. In 王兰, 王 is the family name. 中文 and 汉语 both name the language.",
+          "es": "El apellido chino suele ir primero. En 王兰, 王 es el apellido. 中文 y 汉语 se usan para nombrar el idioma."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u02-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u02-practice-1",
+          "ev3-u02-practice-2",
+          "ev3-u02-practice-3",
+          "ev3-u02-practice-4"
+        ],
+        "dialogueId": "ev3-u02-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u03",
+      "slug": "situation-03",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 3,
+      "title": {
+        "en": "Meet the group",
+        "es": "Conocer al grupo"
+      },
+      "icon": "👥",
+      "color": "blue",
+      "themes": [
+        "people",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u02",
+      "lessons": [
+        {
+          "id": "ev3-u03-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Introduce a friend",
+            "es": "Presentar a una amistad"
+          },
+          "targetWordIds": [
+            "w-朋友-peng2you5",
+            "w-同学-tong2xue2",
+            "w-大家-da4jia1",
+            "w-她-ta1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u03-l1-note",
+            "title": {
+              "en": "Question words inside a clause",
+              "es": "Interrogativos dentro de la oración"
+            },
+            "body": {
+              "en": "A question word stays where its answer would appear. 什么 asks what, 谁 asks who, and 几 and 多少 ask how many.",
+              "es": "La palabra interrogativa se queda donde aparecería la respuesta. 什么 pregunta qué, 谁 pregunta quién y 几 y 多少 preguntan cuántos."
+            },
+            "pattern": "你叫 + 什么 + 名字？"
+          },
+          "sentenceIds": [
+            "ev3-u03-practice-3",
+            "g25-1-2.6.1-1-example-1",
+            "g25-1-4.4-1-example-2"
+          ],
+          "writing": [
+            "大",
+            "家",
+            "她",
+            "同"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.3.1-1"
+        },
+        {
+          "id": "ev3-u03-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Address the whole group",
+            "es": "Hablar con el grupo"
+          },
+          "targetWordIds": [
+            "w-我们-wo3men5",
+            "w-你们-ni3men5",
+            "w-他们-ta1men5",
+            "w-她们-ta1men5",
+            "w-们-men5",
+            "w-他-ta1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u03-l2-note",
+            "title": {
+              "en": "A verbal sentence",
+              "es": "Oración con predicado verbal"
+            },
+            "body": {
+              "en": "A verbal predicate makes a complete clause and can take an object. Its subject usually comes first.",
+              "es": "Un predicado verbal forma una oración completa y puede llevar un objeto. Su sujeto suele ir primero."
+            },
+            "pattern": "subject + verb (+ object)"
+          },
+          "sentenceIds": [
+            "ev3-u03-practice-2",
+            "ev3-u03-practice-4",
+            "g25-1-2.6.5-1-example-1"
+          ],
+          "writing": [
+            "们",
+            "他"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.1.1-1"
+        },
+        {
+          "id": "ev3-u03-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Say what someone does",
+            "es": "Decir a qué se dedica alguien"
+          },
+          "targetWordIds": [
+            "w-先生-xian1sheng5",
+            "w-学生-xue2sheng5",
+            "w-工作-gong1zuo4",
+            "w-有-you3",
+            "w-这-zhe4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u03-l3-note",
+            "title": {
+              "en": "What receives an action",
+              "es": "Qué recibe una acción"
+            },
+            "body": {
+              "en": "A noun, pronoun or noun phrase can be the object. In a basic clause, it follows the verb.",
+              "es": "Un sustantivo, pronombre o grupo nominal puede ser el objeto. En una oración básica va después del verbo."
+            },
+            "pattern": "subject + verb + noun or pronoun"
+          },
+          "sentenceIds": [
+            "ev3-u03-practice-1",
+            "g25-1-2.9.3-1-example-1",
+            "g25-1-5.2.2-3-example-3"
+          ],
+          "writing": [
+            "工",
+            "生",
+            "作"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-4.3-1"
+        },
+        {
+          "id": "ev3-u03-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Point to someone or something",
+            "es": "Señalar a alguien o algo"
+          },
+          "targetWordIds": [
+            "w-对-dui4",
+            "w-那-na4",
+            "w-这个-zhe4ge5",
+            "w-那个-na4ge5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u03-l4-note",
+            "title": {
+              "en": "Two clauses without a connector",
+              "es": "Dos oraciones sin conector"
+            },
+            "body": {
+              "en": "Two short related clauses can follow each other with a pause. Shared context makes the connection clear.",
+              "es": "Dos oraciones breves relacionadas pueden ir una tras otra con una pausa. El contexto permite entender la relación."
+            },
+            "pattern": "clause + ， + clause"
+          },
+          "sentenceIds": [
+            "g25-1-2.7.2-1-example-2",
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2"
+          ],
+          "writing": [
+            "个",
+            "那"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.4.1-1"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u03-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "Use a person's surname with 先生 or 女士 when a formal form of address is appropriate. 小姐 can sound uncomfortable in some settings, so a surname with 女士 is safer when you know it.",
+          "es": "Usa el apellido con 先生 o 女士 si el contexto pide un trato formal. 小姐 puede sonar incómodo en algunos contextos. Si sabes el apellido, 女士 es una opción más segura."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u03-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u03-practice-1",
+          "ev3-u03-practice-2",
+          "ev3-u03-practice-3",
+          "ev3-u03-practice-4"
+        ],
+        "dialogueId": "ev3-u03-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u04",
+      "slug": "situation-04",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 4,
+      "title": {
+        "en": "Ask for quantities",
+        "es": "Pedir cantidades"
+      },
+      "icon": "🔢",
+      "color": "blue",
+      "themes": [
+        "numbers",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u03",
+      "lessons": [
+        {
+          "id": "ev3-u04-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Count up to four",
+            "es": "Contar hasta cuatro"
+          },
+          "targetWordIds": [
+            "w-一-yi1",
+            "w-二-er4",
+            "w-三-san1",
+            "w-四-si4",
+            "w-个-ge4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u04-l1-note",
+            "title": {
+              "en": "Questions that ask for details",
+              "es": "Preguntas que piden un dato"
+            },
+            "body": {
+              "en": "A content question uses an interrogative at the position of the requested detail. The answer can replace that position.",
+              "es": "Una pregunta de contenido usa un interrogativo en la posición del dato que solicita. La respuesta puede ocupar ese lugar."
+            },
+            "pattern": "subject + verb + question word"
+          },
+          "sentenceIds": [
+            "ev3-u04-practice-2",
+            "g25-1-2.5.1-1-example-3",
+            "g25-1-3.1.2-1-example-1"
+          ],
+          "writing": [
+            "二",
+            "三",
+            "四"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.2.2-2"
+        },
+        {
+          "id": "ev3-u04-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Number five to eight",
+            "es": "Contar de cinco a ocho"
+          },
+          "targetWordIds": [
+            "w-五-wu3",
+            "w-六-liu4",
+            "w-七-qi1",
+            "w-八-ba1",
+            "w-零-ling2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u04-l2-note",
+            "title": {
+              "en": "Possession and attributes with 的",
+              "es": "Posesión y atributos con 的"
+            },
+            "body": {
+              "en": "的 links a possessor or descriptive phrase to the noun that follows. 我的老师 means my teacher.",
+              "es": "的 une un poseedor o una descripción con el sustantivo que le sigue. 我的老师 significa «mi profesor»."
+            },
+            "pattern": "modifier + 的 + noun"
+          },
+          "sentenceIds": [
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2",
+            "ev3-u01-practice-3"
+          ],
+          "writing": [
+            "八",
+            "六",
+            "七",
+            "五"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.9.1-1"
+        },
+        {
+          "id": "ev3-u04-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Count and put things in order",
+            "es": "Contar y ordenar"
+          },
+          "targetWordIds": [
+            "w-九-jiu3",
+            "w-十-shi2",
+            "w-两-liang3",
+            "w-第-di4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u04-l3-note",
+            "title": {
+              "en": "The noun comes after its modifier",
+              "es": "El sustantivo va después del modificador"
+            },
+            "body": {
+              "en": "Words that specify which thing or what it is like come before the noun. The noun is the head of the phrase.",
+              "es": "Las palabras que indican qué cosa es o cómo es van antes del sustantivo. El sustantivo es el núcleo de la frase."
+            },
+            "pattern": "modifier (+ 的) + head noun"
+          },
+          "sentenceIds": [
+            "ev3-u04-practice-3",
+            "ev3-u04-practice-4",
+            "g25-1-2.4-1-example-1"
+          ],
+          "writing": [
+            "九",
+            "两",
+            "十"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-3.1.1-2"
+        },
+        {
+          "id": "ev3-u04-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Ask how many",
+            "es": "Preguntar cuántos"
+          },
+          "targetWordIds": [
+            "w-几-ji3",
+            "w-多少-duo1shao5",
+            "w-半-ban4",
+            "w-一半-yi1ban4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u04-l4-note",
+            "title": {
+              "en": "Ask how many",
+              "es": "Preguntar cuántos"
+            },
+            "body": {
+              "en": "Use 几 when you expect a small number and 多少 when the range is open.",
+              "es": "Usa 几 si esperas una cantidad pequeña y 多少 cuando el rango es abierto."
+            },
+            "pattern": "几 · 多少"
+          },
+          "sentenceIds": [
+            "ev3-u04-practice-1",
+            "g25-1-3.1.2-1-example-2",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [
+            "半",
+            "多",
+            "几"
+          ],
+          "estimatedMinutes": 5
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u04-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "二 gives the number two in counting. 两 usually comes before a classifier, as in 两个人.",
+          "es": "二 sirve para decir el número dos al contar. 两 suele ir antes de un clasificador, como en 两个人."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u04-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u04-practice-1",
+          "ev3-u04-practice-2",
+          "ev3-u04-practice-3",
+          "ev3-u04-practice-4"
+        ],
+        "dialogueId": "ev3-u04-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u05",
+      "slug": "situation-05",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 5,
+      "title": {
+        "en": "Say who lives with you",
+        "es": "Contar con quién vives"
+      },
+      "icon": "🏠",
+      "color": "blue",
+      "themes": [
+        "family",
+        "pets",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u04",
+      "lessons": [
+        {
+          "id": "ev3-u05-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Describe your household",
+            "es": "Describir a tu familia"
+          },
+          "targetWordIds": [
+            "w-爸爸-ba4ba5",
+            "w-妈妈-ma1ma5",
+            "w-家-jia1",
+            "w-家人-jia1ren2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u05-l1-note",
+            "title": {
+              "en": "Number and measure phrases",
+              "es": "Grupos de número y medida"
+            },
+            "body": {
+              "en": "A quantity phrase combines a number with a classifier. The phrase can stand alone when the noun is clear.",
+              "es": "Un grupo de cantidad combina un número con un clasificador. Puede aparecer solo cuando el sustantivo se sobreentiende."
+            },
+            "pattern": "number + classifier"
+          },
+          "sentenceIds": [
+            "g25-1-3.1.2-2-example-2",
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2"
+          ],
+          "writing": [
+            "爸",
+            "妈"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-3.1.2-1"
+        },
+        {
+          "id": "ev3-u05-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Talk about where you live",
+            "es": "Decir dónde vives"
+          },
+          "targetWordIds": [
+            "w-住-zhu4",
+            "w-和-he2",
+            "w-在-zai4",
+            "w-没有-mei2you3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u05-l2-note",
+            "title": {
+              "en": "Talk about where you live",
+              "es": "Decir dónde vives"
+            },
+            "body": {
+              "en": "Put 和 and the people you live with before 住.",
+              "es": "Coloca 和 y las personas con las que vives antes de 住."
+            },
+            "pattern": "和 + … + 住"
+          },
+          "sentenceIds": [
+            "g25-1-2.8.1-1-example-2",
+            "g25-1-2.7.2-1-example-3",
+            "g25-1-2.8.1-1-example-1"
+          ],
+          "writing": [
+            "和",
+            "有"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev3-u05-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Introduce your siblings",
+            "es": "Presentar a tus hermanos"
+          },
+          "targetWordIds": [
+            "w-哥哥-ge1ge5",
+            "w-姐姐-jie3jie5",
+            "w-弟弟-di4di5",
+            "w-妹妹-mei4mei5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u05-l3-note",
+            "title": {
+              "en": "Coordinated phrases",
+              "es": "Frases coordinadas"
+            },
+            "body": {
+              "en": "Two parts can fill the same role. With 和, the two items are parallel rather than one describing the other.",
+              "es": "Dos partes pueden cumplir la misma función. Con 和, los elementos van en paralelo y ninguno describe al otro."
+            },
+            "pattern": "noun + 和 + noun"
+          },
+          "sentenceIds": [
+            "ev3-u05-practice-2",
+            "g25-1-2.6.6-1-example-2",
+            "g25-1-5.3.2-1-example-1"
+          ],
+          "writing": [
+            "哥",
+            "姐"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-3.1.1-1"
+        },
+        {
+          "id": "ev3-u05-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Talk about your pets",
+            "es": "Hablar de tus mascotas"
+          },
+          "targetWordIds": [
+            "w-狗-gou3",
+            "w-猫-mao1",
+            "w-它-ta1"
+          ],
+          "supportTargetIds": [
+            "w-小狗-xiao3gou3",
+            "w-小猫-xiao3mao1"
+          ],
+          "grammar": {
+            "id": "ev3-u05-l4-note",
+            "pattern": "小猫 · 小狗",
+            "title": {
+              "en": "Talk about your pets",
+              "es": "Hablar de tus mascotas"
+            },
+            "body": {
+              "en": "小 can name a small or young animal. Use 它 to refer back to one that is already clear from the conversation.",
+              "es": "小 puede señalar un animal pequeño o joven. Usa 它 para volver a referirte al animal del que ya hablan."
+            }
+          },
+          "sentenceIds": [
+            "ev3-u05-practice-4",
+            "ev3-u05-practice-3",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [
+            "小"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev3-u05-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "en": "Ask who and which",
+            "es": "Preguntar quién o cuál"
+          },
+          "targetWordIds": [
+            "w-口-kou3",
+            "w-谁-shei2",
+            "w-哪-na3",
+            "w-它们-ta1men5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u05-l5-note",
+            "title": {
+              "en": "Ask who and which",
+              "es": "Preguntar quién o cuál"
+            },
+            "body": {
+              "en": "Ask 谁 about a person. Use 哪 plus a classifier to pick from a group.",
+              "es": "Pregunta con 谁 por una persona. Usa 哪 con un clasificador para elegir entre varias opciones."
+            },
+            "pattern": "谁 · 哪 + 个"
+          },
+          "sentenceIds": [
+            "ev3-u05-practice-1",
+            "g25-1-2.5.1-1-example-1",
+            "g25-1-5.3.2-1-example-3"
+          ],
+          "writing": [
+            "口"
+          ],
+          "estimatedMinutes": 5
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u05-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "哥哥 and 弟弟 tell you whether a brother is older or younger. 姐姐 and 妹妹 make the same distinction for sisters.",
+          "es": "哥哥 y 弟弟 distinguen al hermano mayor del menor. 姐姐 y 妹妹 hacen esa misma distinción entre hermanas."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u05-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u05-practice-1",
+          "ev3-u05-practice-2",
+          "ev3-u05-practice-3",
+          "ev3-u05-practice-4"
+        ],
+        "dialogueId": "ev3-u05-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u06",
+      "slug": "situation-06",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 6,
+      "title": {
+        "en": "Order breakfast",
+        "es": "Pedir un desayuno"
+      },
+      "icon": "🥛",
+      "color": "blue",
+      "themes": [
+        "food",
+        "modals",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u05",
+      "lessons": [
+        {
+          "id": "ev3-u06-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Say what you want",
+            "es": "Decir qué quieres"
+          },
+          "targetWordIds": [
+            "w-吃-chi1",
+            "w-喝-he1",
+            "w-想-xiang3",
+            "w-要-yao4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u06-l1-note",
+            "title": {
+              "en": "Say what you want",
+              "es": "Decir qué quieres"
+            },
+            "body": {
+              "en": "Put 想 before the action. 要 can also name the thing you are ordering.",
+              "es": "Coloca 想 antes de la acción. Con 要 también puedes mencionar lo que quieres pedir."
+            },
+            "pattern": "想 + 吃 / 喝"
+          },
+          "sentenceIds": [
+            "ev3-u06-practice-2",
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2"
+          ],
+          "writing": [
+            "要"
+          ],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "ev3-u06-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Ask for a drink",
+            "es": "Pedir algo de beber"
+          },
+          "targetWordIds": [
+            "w-茶-cha2",
+            "w-水-shui3",
+            "w-牛奶-niu2nai3",
+            "w-请-qing3"
+          ],
+          "supportTargetIds": [
+            "w-杯-bei1"
+          ],
+          "grammar": {
+            "id": "ev3-u06-l2-note",
+            "title": {
+              "en": "Possession with 有",
+              "es": "Posesión con 有"
+            },
+            "body": {
+              "en": "Use 有 for possession or what is available to someone. 没有 expresses absence.",
+              "es": "Usa 有 para indicar posesión o aquello con lo que alguien cuenta. 没有 indica ausencia."
+            },
+            "pattern": "person + 有 / 没有 + thing"
+          },
+          "sentenceIds": [
+            "ev3-u06-practice-1",
+            "g25-1-2.5.1-2-example-1",
+            "g25-1-2.5.1-2-example-2"
+          ],
+          "writing": [
+            "茶"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.3.2-1"
+        },
+        {
+          "id": "ev3-u06-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Choose what to eat",
+            "es": "Elegir qué comer"
+          },
+          "targetWordIds": [
+            "w-包子-bao1zi5",
+            "w-鸡蛋-ji1dan4",
+            "w-面包-mian4bao1",
+            "w-好吃-hao3chi1",
+            "w-早上-zao3shang5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u06-l3-note",
+            "title": {
+              "en": "Yes–no without 吗",
+              "es": "Preguntas afirmativo-negativas"
+            },
+            "body": {
+              "en": "Repeating a verb around 不 asks the listener to pick the positive or negative answer. Use 有没有 when the verb is 有.",
+              "es": "Repetir el verbo alrededor de 不 pide elegir entre la afirmación y la negación. Usa 有没有 con el verbo 有."
+            },
+            "pattern": "verb + 不 + verb · 有没有"
+          },
+          "sentenceIds": [
+            "ev3-u06-practice-3",
+            "g25-1-2.2.1-2-example-2",
+            "g25-1-3.1.1-3-example-3"
+          ],
+          "writing": [
+            "上",
+            "子"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.2.2-3"
+        },
+        {
+          "id": "ev3-u06-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Ask politely at the counter",
+            "es": "Pedir algo con cortesía"
+          },
+          "targetWordIds": [
+            "w-给-gei3",
+            "w-可以-ke3yi3",
+            "w-能-neng2",
+            "w-会-hui4",
+            "w-真-zhen1"
+          ],
+          "supportTargetIds": [
+            "w-吃饭-chi1fan4"
+          ],
+          "grammar": {
+            "id": "ev3-u06-l4-note",
+            "title": {
+              "en": "Verb followed by its object",
+              "es": "Verbo seguido de su objeto"
+            },
+            "body": {
+              "en": "In a verb–object phrase the action comes first, then the thing the action affects.",
+              "es": "En un grupo de verbo y objeto, la acción va primero y después aquello sobre lo que recae."
+            },
+            "pattern": "verb + object"
+          },
+          "sentenceIds": [
+            "ev3-u06-practice-4",
+            "g25-1-2.2.1-1-example-1",
+            "g25-1-2.2.1-3-example-2"
+          ],
+          "writing": [
+            "会",
+            "可",
+            "以"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-3.1.1-3"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u06-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "包子 are steamed buns with a filling. 饺子 are dumplings with a wrapper. Their English and Spanish labels are approximate, so listen for the Mandarin names.",
+          "es": "包子 son panecillos con relleno cocidos al vapor. 饺子 son empanadillas de masa fina. Las traducciones son aproximadas, así que acostúmbrate a oír los nombres en mandarín."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u06-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u06-practice-1",
+          "ev3-u06-practice-2",
+          "ev3-u06-practice-3",
+          "ev3-u06-practice-4"
+        ],
+        "dialogueId": "ev3-u06-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u07",
+      "slug": "situation-07",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 7,
+      "title": {
+        "en": "Ask how someone is doing",
+        "es": "Preguntar cómo está alguien"
+      },
+      "icon": "🙂",
+      "color": "blue",
+      "themes": [
+        "age",
+        "family",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u06",
+      "lessons": [
+        {
+          "id": "ev3-u07-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Say how busy you are",
+            "es": "Decir si tienes mucho que hacer"
+          },
+          "targetWordIds": [
+            "w-今天-jin1tian1",
+            "w-忙-mang2",
+            "w-有点儿-you3dian3r",
+            "w-都-dou1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u07-l1-note",
+            "title": {
+              "en": "Degrees of description",
+              "es": "Grados de una descripción"
+            },
+            "body": {
+              "en": "很 often links an adjective predicate to the subject. 非常 intensifies, 太 can mark excess, 真 expresses a reaction, and 有点儿 often suggests a slight drawback.",
+              "es": "很 suele ligar el adjetivo al sujeto. 非常 intensifica, 太 puede indicar exceso, 真 expresa una reacción y 有点儿 suele señalar un leve inconveniente."
+            },
+            "pattern": "很 / 非常 / 太 / 真 / 有点儿 + adjective"
+          },
+          "sentenceIds": [
+            "ev3-u07-practice-2",
+            "ev3-u07-practice-1",
+            "g25-1-2.6.1-1-example-2"
+          ],
+          "writing": [
+            "点",
+            "儿"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.6.1-1"
+        },
+        {
+          "id": "ev3-u07-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Ask someone’s age",
+            "es": "Preguntar la edad"
+          },
+          "targetWordIds": [
+            "w-多-duo1",
+            "w-大-da4",
+            "w-小-xiao3",
+            "w-岁-sui4",
+            "w-了-le5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u07-l2-note",
+            "title": {
+              "en": "What modifies a noun",
+              "es": "Qué modifica a un sustantivo"
+            },
+            "body": {
+              "en": "A modifier specifies whose, which or how many. Mandarin normally puts it before the noun, sometimes with 的.",
+              "es": "Un modificador señala de quién es algo, cuál es o cuántos hay. El mandarín suele ponerlo antes del sustantivo, a veces con 的."
+            },
+            "pattern": "[owner / description / quantity] + noun"
+          },
+          "sentenceIds": [
+            "g25-1-2.5.2-1-example-1",
+            "g25-1-2.9.2-1-example-1",
+            "g25-1-2.9.2-1-example-3"
+          ],
+          "writing": [
+            "了",
+            "岁"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-4.4-1"
+        },
+        {
+          "id": "ev3-u07-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Describe children",
+            "es": "Describir a los niños"
+          },
+          "targetWordIds": [
+            "w-孩子-hai2zi5",
+            "w-小朋友-xiao3peng2you5"
+          ],
+          "supportTargetIds": [
+            "w-高-gao1",
+            "w-长-chang2"
+          ],
+          "grammar": {
+            "id": "ev3-u07-l3-note",
+            "title": {
+              "en": "All of them with 都",
+              "es": "Todos con 都"
+            },
+            "body": {
+              "en": "都 covers the members of a group already named. Put it before the verb or adjectival predicate.",
+              "es": "都 abarca a los miembros de un grupo ya nombrado. Colócalo antes del verbo o del predicado adjetival."
+            },
+            "pattern": "plural subject + 都 + predicate"
+          },
+          "sentenceIds": [
+            "g25-1-5.1.1-3-example-2",
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2"
+          ],
+          "writing": [
+            "长"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.6.2-1"
+        },
+        {
+          "id": "ev3-u07-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Talk about people close to you",
+            "es": "Hablar de personas cercanas"
+          },
+          "targetWordIds": [
+            "w-儿子-er2zi5",
+            "w-女儿-nv3er2",
+            "w-男-nan2",
+            "w-女-nv3",
+            "w-男朋友-nan2peng2you5",
+            "w-女朋友-nv3peng2you5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u07-l4-note",
+            "title": {
+              "en": "A second clause with 也",
+              "es": "Una segunda oración con 也"
+            },
+            "body": {
+              "en": "A second clause with 也 adds a parallel person or fact. It can repeat the shared predicate or omit repeated details.",
+              "es": "Una segunda oración con 也 añade una persona o un hecho paralelo. Puede repetir el predicado común u omitir detalles repetidos."
+            },
+            "pattern": "clause + ， + subject + 也 + predicate"
+          },
+          "sentenceIds": [
+            "ev3-u07-practice-3",
+            "ev3-u07-practice-4",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [
+            "男",
+            "女"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.4.2-1"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u07-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "The age expression puts the number before 岁. You can say 她七岁 without a verb meaning to be.",
+          "es": "Para indicar la edad, el número va antes de 岁. Puedes decir 她七岁 sin un verbo equivalente a «tener»."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u07-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u07-practice-1",
+          "ev3-u07-practice-2",
+          "ev3-u07-practice-3",
+          "ev3-u07-practice-4"
+        ],
+        "dialogueId": "ev3-u07-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u08",
+      "slug": "situation-08",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 8,
+      "title": {
+        "en": "Eat at a restaurant",
+        "es": "Comer en un restaurante"
+      },
+      "icon": "🍜",
+      "color": "blue",
+      "themes": [
+        "food",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u07",
+      "lessons": [
+        {
+          "id": "ev3-u08-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Decide where to eat",
+            "es": "Decidir dónde comer"
+          },
+          "targetWordIds": [
+            "w-去-qu4",
+            "w-饭店-fan4dian4",
+            "w-不要-bu4yao4",
+            "w-一点儿-yi1dian3r"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u08-l1-note",
+            "title": {
+              "en": "A cup of something",
+              "es": "Una taza de algo"
+            },
+            "body": {
+              "en": "The container word 杯 measures the amount of a drink. 杯子 names the object itself.",
+              "es": "La palabra 杯 mide la cantidad de bebida. 杯子 nombra la taza o el vaso como objeto."
+            },
+            "pattern": "number + 杯 + drink"
+          },
+          "sentenceIds": [
+            "g25-1-5.3.4-1-example-3",
+            "ev3-u08-practice-4",
+            "g25-1-2.2.1-1-example-2"
+          ],
+          "writing": [
+            "去",
+            "一"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.5.1-2"
+        },
+        {
+          "id": "ev3-u08-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Pick dishes",
+            "es": "Elegir los platos"
+          },
+          "targetWordIds": [
+            "w-饺子-jiao3zi5",
+            "w-面条儿-mian4tiao2r",
+            "w-米饭-mi3fan4",
+            "w-菜-cai4",
+            "w-饭-fan4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u08-l2-note",
+            "title": {
+              "en": "Giving with two objects",
+              "es": "Dar con dos objetos"
+            },
+            "body": {
+              "en": "给 can take the person who receives something and the thing received. The person normally comes first.",
+              "es": "给 puede llevar la persona que recibe y lo que recibe. La persona suele aparecer primero."
+            },
+            "pattern": "subject + 给 + recipient + thing"
+          },
+          "sentenceIds": [
+            "ev3-u08-practice-3",
+            "ev3-u08-practice-2",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.3.5-1"
+        },
+        {
+          "id": "ev3-u08-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Name the different meals",
+            "es": "Hablar de las comidas del día"
+          },
+          "targetWordIds": [
+            "w-早饭-zao3fan4",
+            "w-午饭-wu3fan4",
+            "w-晚饭-wan3fan4",
+            "w-中午-zhong1wu3",
+            "w-做饭-zuo4fan4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u08-l3-note",
+            "pattern": "和 + person + verb · 对 + person + predicate",
+            "title": {
+              "en": "Company and attitude",
+              "es": "Compañía y actitud"
+            },
+            "body": {
+              "en": "和 before a person can identify company for an action. 对 identifies the person or thing toward whom an attitude is directed.",
+              "es": "和 antes de una persona puede indicar compañía. 对 señala hacia quién o qué se dirige una actitud."
+            }
+          },
+          "sentenceIds": [
+            "ev3-u08-practice-1",
+            "g25-1-2.2.1-1-example-3",
+            "g25-1-2.6.3-1-example-2"
+          ],
+          "writing": [
+            "午",
+            "中"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.7.2-1"
+        },
+        {
+          "id": "ev3-u08-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Ask for a little more",
+            "es": "Pedir un poco más"
+          },
+          "targetWordIds": [
+            "w-水果-shui3guo3",
+            "w-苹果-ping2guo3",
+            "w-一些-yi1xie1",
+            "w-些-xie1"
+          ],
+          "supportTargetIds": [
+            "w-点儿-dian3r"
+          ],
+          "grammar": {
+            "id": "ev3-u08-l4-note",
+            "pattern": "想 / 要 + verb",
+            "title": {
+              "en": "Wanting and intending",
+              "es": "Deseo e intención"
+            },
+            "body": {
+              "en": "想 often expresses a wish. 要 can express an intention or a direct request, and can take a noun.",
+              "es": "想 suele expresar un deseo. 要 puede indicar una intención o un pedido directo y puede llevar un sustantivo."
+            }
+          },
+          "sentenceIds": [
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2",
+            "ev3-u01-practice-3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.2.1-2"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u08-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "In a café you can say 我要一杯茶. 杯 measures what is in a cup. The object itself is 杯子.",
+          "es": "En un café puedes decir 我要一杯茶. 杯 mide el contenido de una taza o vaso. Para el objeto se usa 杯子."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u08-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u08-practice-1",
+          "ev3-u08-practice-2",
+          "ev3-u08-practice-3",
+          "ev3-u08-practice-4"
+        ],
+        "dialogueId": "ev3-u08-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u09",
+      "slug": "situation-09",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 9,
+      "title": {
+        "en": "Compare prices and buy something",
+        "es": "Comparar precios y comprar"
+      },
+      "icon": "🛍️",
+      "color": "blue",
+      "themes": [
+        "shopping",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u08",
+      "lessons": [
+        {
+          "id": "ev3-u09-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Find a shop and pay",
+            "es": "Buscar una tienda y pagar"
+          },
+          "targetWordIds": [
+            "w-买-mai3",
+            "w-卖-mai4",
+            "w-钱-qian2",
+            "w-店-dian4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u09-l1-note",
+            "title": {
+              "en": "Ability and possibility",
+              "es": "Habilidad y posibilidad"
+            },
+            "body": {
+              "en": "会 expresses a learned skill. 能 expresses whether a person can act under the circumstances.",
+              "es": "会 expresa una habilidad aprendida. 能 indica si las circunstancias permiten realizar una acción."
+            },
+            "pattern": "会 / 能 + verb"
+          },
+          "sentenceIds": [
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2",
+            "ev3-u01-practice-3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.2.1-1"
+        },
+        {
+          "id": "ev3-u09-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Choose a place to shop",
+            "es": "Elegir dónde comprar"
+          },
+          "targetWordIds": [
+            "w-书店-shu1dian4",
+            "w-超市-chao1shi4",
+            "w-商店-shang1dian4",
+            "w-千-qian1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u09-l2-note",
+            "title": {
+              "en": "Joining words with 和",
+              "es": "Unir palabras con 和"
+            },
+            "body": {
+              "en": "和 coordinates equivalent words or phrases, often nouns. Joined phrases can fill a single role in the sentence.",
+              "es": "和 coordina palabras o expresiones de la misma función, a menudo sustantivos. El grupo unido puede cumplir una sola función en la oración."
+            },
+            "pattern": "noun + 和 + noun"
+          },
+          "sentenceIds": [
+            "ev3-u12-practice-1",
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2"
+          ],
+          "writing": [
+            "书"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.8.1-1"
+        },
+        {
+          "id": "ev3-u09-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Choose a piece of clothing",
+            "es": "Elegir una prenda"
+          },
+          "targetWordIds": [
+            "w-衣服-yi1fu5",
+            "w-件-jian4",
+            "w-新-xin1",
+            "w-好看-hao3kan4",
+            "w-漂亮-piao4liang5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u09-l3-note",
+            "title": {
+              "en": "Classifiers with nouns",
+              "es": "Clasificadores de sustantivos"
+            },
+            "body": {
+              "en": "Mandarin regularly places a classifier between the number and noun. The noun and context determine the classifier: 人 often takes 个, books take 本, garments take 件 and many animals take 只.",
+              "es": "El mandarín suele colocar un clasificador entre el número y el sustantivo. La elección depende del nombre y del contexto: 个 con personas, 本 con libros, 件 con prendas y 只 con muchos animales."
+            },
+            "pattern": "number + 个 / 本 / 件 / 只 / 口 + noun"
+          },
+          "sentenceIds": [
+            "ev3-u09-practice-1",
+            "g25-1-2.5.1-1-example-2",
+            "ev3-u09-practice-4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.5.1-1"
+        },
+        {
+          "id": "ev3-u09-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Understand a price",
+            "es": "Entender un precio"
+          },
+          "targetWordIds": [
+            "w-块-kuai4",
+            "w-元-yuan2",
+            "w-百-bai3",
+            "w-太-tai4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u09-l4-note",
+            "title": {
+              "en": "Saying prices",
+              "es": "Decir precios"
+            },
+            "body": {
+              "en": "元 and colloquial 块 count whole yuan. 角 or colloquial 毛 names a tenth of a yuan. Ask 多少钱 to request a price.",
+              "es": "元 y el coloquial 块 cuentan yuanes enteros. 角 o el coloquial 毛 nombra una décima de yuan. Pregunta 多少钱 para pedir el precio."
+            },
+            "pattern": "number + 元 / 块 (+ 角 / 毛)"
+          },
+          "sentenceIds": [
+            "ev3-u09-practice-2",
+            "g25-1-2.4-1-example-3",
+            "g25-1-7.1-1-example-1"
+          ],
+          "writing": [
+            "百"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-7.1-1"
+        },
+        {
+          "id": "ev3-u09-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "en": "Say what is too expensive",
+            "es": "Decir qué está muy caro"
+          },
+          "targetWordIds": [
+            "w-便宜-pian2yi5",
+            "w-贵-gui4"
+          ],
+          "supportTargetIds": [
+            "w-角-jiao3",
+            "w-毛-mao2"
+          ],
+          "grammar": {
+            "id": "ev3-u09-l5-note",
+            "title": {
+              "en": "Numbers and two forms of two",
+              "es": "Números y las dos formas de «dos»"
+            },
+            "body": {
+              "en": "二 normally goes in number strings and ordinals. 两 usually goes before a classifier. Put 零 between occupied place values when a value in between is skipped.",
+              "es": "二 suele ir en secuencias numéricas y ordinales. 两 va normalmente antes de un clasificador. Pon 零 cuando se salte una posición entre dos cifras."
+            },
+            "pattern": "二十 · 两个 · 一百零五"
+          },
+          "sentenceIds": [
+            "ev3-u09-practice-3",
+            "g25-1-5.2.4-1-example-1",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.4-1"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u09-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "In everyday pricing, 块 is a colloquial way to say yuan. 元 also appears on written prices.",
+          "es": "Al hablar de precios, 块 es una forma coloquial de decir «yuan». 元 también aparece en precios escritos."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u09-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u09-practice-1",
+          "ev3-u09-practice-2",
+          "ev3-u09-practice-3",
+          "ev3-u09-practice-4"
+        ],
+        "dialogueId": "ev3-u09-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u10",
+      "slug": "situation-10",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 10,
+      "title": {
+        "en": "Make plans for another day",
+        "es": "Acordar un día"
+      },
+      "icon": "📅",
+      "color": "blue",
+      "themes": [
+        "dates",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u09",
+      "lessons": [
+        {
+          "id": "ev3-u10-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Check the date",
+            "es": "Confirmar la fecha"
+          },
+          "targetWordIds": [
+            "w-年-nian2",
+            "w-月-yue4",
+            "w-日-ri4",
+            "w-号-hao4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u10-l1-note",
+            "title": {
+              "en": "A noun phrase can be the predicate",
+              "es": "Un grupo nominal puede ser el predicado"
+            },
+            "body": {
+              "en": "Some predicates identify the date, age or quantity directly. These expressions often need no copula.",
+              "es": "Algunos predicados indican directamente la fecha, edad o cantidad. En estas construcciones suele omitirse la cópula."
+            },
+            "pattern": "subject + name, date or quantity"
+          },
+          "sentenceIds": [
+            "g25-1-2.5.2-1-example-3",
+            "g25-1-4.2-1-example-2",
+            "g25-1-5.1.1-3-example-3"
+          ],
+          "writing": [
+            "年",
+            "日",
+            "月"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-4.2-1"
+        },
+        {
+          "id": "ev3-u10-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Pick a day of the week",
+            "es": "Elegir un día de la semana"
+          },
+          "targetWordIds": [
+            "w-星期-xing1qi1",
+            "w-星期日-xing1qi1ri4",
+            "w-星期天-xing1qi1tian1",
+            "w-天-tian1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u10-l2-note",
+            "title": {
+              "en": "A nominal sentence",
+              "es": "Oración con predicado nominal"
+            },
+            "body": {
+              "en": "Some short descriptions are complete with a nominal predicate. Dates, age and quantities are common examples.",
+              "es": "Algunas descripciones breves se completan con un grupo nominal. Las fechas, la edad y las cantidades son ejemplos comunes."
+            },
+            "pattern": "subject + nominal predicate"
+          },
+          "sentenceIds": [
+            "ev3-u10-practice-1",
+            "g25-1-1.1-1-example-2",
+            "g25-1-5.1.1-3-example-1"
+          ],
+          "writing": [
+            "天"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.1.1-3"
+        },
+        {
+          "id": "ev3-u10-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Say when you will meet",
+            "es": "Decir cuándo se van a ver"
+          },
+          "targetWordIds": [
+            "w-昨天-zuo2tian1",
+            "w-明天-ming2tian1",
+            "w-现在-xian4zai4",
+            "w-见-jian4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u10-l3-note",
+            "title": {
+              "en": "The verb particle 了",
+              "es": "La partícula verbal 了"
+            },
+            "body": {
+              "en": "了 directly after the verb presents an event as completed or bounded in the context.",
+              "es": "Después del verbo, 了 presenta el hecho como concluido o delimitado en el contexto."
+            },
+            "pattern": "verb + 了 + object"
+          },
+          "sentenceIds": [
+            "ev3-u10-practice-3",
+            "ev3-u10-practice-4",
+            "g25-1-2.2.1-3-example-3"
+          ],
+          "writing": [
+            "现",
+            "在"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.9.2-1"
+        },
+        {
+          "id": "ev3-u10-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Talk about another year",
+            "es": "Hablar de otro año"
+          },
+          "targetWordIds": [
+            "w-今年-jin1nian2",
+            "w-去年-qu4nian2",
+            "w-明年-ming2nian2",
+            "w-还-hai2",
+            "w-时候-shi2hou5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u10-l4-note",
+            "title": {
+              "en": "Adding with 也 and 还",
+              "es": "Añadir con 也 y 还"
+            },
+            "body": {
+              "en": "也 adds a person or action that shares what was stated. 还 can add a further fact or show something is still true.",
+              "es": "也 añade una persona o acción que comparte lo anterior. 还 puede sumar otro hecho o señalar que algo sigue siendo cierto."
+            },
+            "pattern": "subject + 也 / 还 + predicate"
+          },
+          "sentenceIds": [
+            "g25-1-2.6.5-1-example-2",
+            "g25-1-5.4.2-2-example-1",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [
+            "还",
+            "今"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.6.5-1"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u10-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "Dates are generally written from the larger unit to the smaller one. Both 星期日 and 星期天 mean Sunday.",
+          "es": "Las fechas suelen escribirse de la unidad mayor a la menor. Tanto 星期日 como 星期天 significan domingo."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u10-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u10-practice-1",
+          "ev3-u10-practice-2",
+          "ev3-u10-practice-3",
+          "ev3-u10-practice-4"
+        ],
+        "dialogueId": "ev3-u10-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u11",
+      "slug": "situation-11",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 11,
+      "title": {
+        "en": "Spend a day at school",
+        "es": "Pasar un día en la escuela"
+      },
+      "icon": "🏫",
+      "color": "blue",
+      "themes": [
+        "school",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u10",
+      "lessons": [
+        {
+          "id": "ev3-u11-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Say what school you attend",
+            "es": "Decir a qué escuela vas"
+          },
+          "targetWordIds": [
+            "w-学校-xue2xiao4",
+            "w-小学-xiao3xue2",
+            "w-中学-zhong1xue2",
+            "w-大学-da4xue2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u11-l1-note",
+            "title": {
+              "en": "Permission with 可以",
+              "es": "Permiso con 可以"
+            },
+            "body": {
+              "en": "可以 asks about or grants permission. It can also say an arrangement works.",
+              "es": "可以 sirve para preguntar si algo está permitido o para dar permiso. También indica que un plan funciona."
+            },
+            "pattern": "可以 + verb"
+          },
+          "sentenceIds": [
+            "g25-1-1.2-1-example-3",
+            "g25-1-2.7.1-1-example-1",
+            "g25-1-5.3.4-1-example-2"
+          ],
+          "writing": [
+            "学"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.2.1-3"
+        },
+        {
+          "id": "ev3-u11-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Talk about what students learn",
+            "es": "Hablar de lo que estudian"
+          },
+          "targetWordIds": [
+            "w-小学生-xiao3xue2sheng1",
+            "w-中学生-zhong1xue2sheng1",
+            "w-大学生-da4xue2sheng1",
+            "w-学习-xue2xi2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u11-l2-note",
+            "title": {
+              "en": "Actions in order with a purpose",
+              "es": "Acciones en secuencia con un propósito"
+            },
+            "body": {
+              "en": "The later action can explain the purpose of the first. The actions share their subject.",
+              "es": "La acción posterior puede explicar para qué se hace la primera. Las acciones comparten sujeto."
+            },
+            "pattern": "go to place + do action"
+          },
+          "sentenceIds": [
+            "g25-1-1.1-1-example-1",
+            "g25-1-4.2-2-example-1",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [
+            "习"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.3.4-1"
+        },
+        {
+          "id": "ev3-u11-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Explain when class begins or ends",
+            "es": "Decir cuándo empieza o termina la clase"
+          },
+          "targetWordIds": [
+            "w-课-ke4",
+            "w-上课-shang4ke4",
+            "w-下课-xia4ke4",
+            "w-上学-shang4xue2",
+            "w-上-shang4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u11-l3-note",
+            "pattern": "在 + place · 对 + person · 和 + person",
+            "title": {
+              "en": "Preposition and its object",
+              "es": "Preposición y su término"
+            },
+            "body": {
+              "en": "A prepositional phrase is built from the preposition and its object. The resulting phrase usually modifies the predicate.",
+              "es": "Un grupo preposicional se construye con la preposición y su término. El grupo resultante suele modificar el predicado."
+            }
+          },
+          "sentenceIds": [
+            "ev3-u11-practice-2",
+            "ev3-u11-practice-3",
+            "g25-1-2.2.2-1-example-1"
+          ],
+          "writing": [
+            "下"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-3.1.2-2"
+        },
+        {
+          "id": "ev3-u11-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Read and write in class",
+            "es": "Leer y escribir en clase"
+          },
+          "targetWordIds": [
+            "w-读-du2",
+            "w-读书-du2shu1",
+            "w-写-xie3",
+            "w-汉字-han4zi4",
+            "w-字-zi4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u11-l4-note",
+            "title": {
+              "en": "Time and place around the predicate",
+              "es": "Tiempo y lugar en el predicado"
+            },
+            "body": {
+              "en": "Time can go before or after the subject. The place introduced by 在 typically goes before the action.",
+              "es": "El tiempo puede ir antes o después del sujeto. El lugar introducido por 在 suele ir antes de la acción."
+            },
+            "pattern": "[time] + subject + [place] + action"
+          },
+          "sentenceIds": [
+            "ev3-u11-practice-4",
+            "g25-1-6.1.1-1-example-3",
+            "g25-1-6.1.3-2-example-1"
+          ],
+          "writing": [
+            "写",
+            "字"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-4.5-1"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u11-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "上课 signals the start of a class or the act of attending it. 下课 is what happens when the class ends.",
+          "es": "上课 indica el inicio de la clase o la acción de asistir a ella. 下课 se usa cuando la clase termina."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u11-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u11-practice-1",
+          "ev3-u11-practice-2",
+          "ev3-u11-practice-3",
+          "ev3-u11-practice-4"
+        ],
+        "dialogueId": "ev3-u11-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u12",
+      "slug": "situation-12",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 12,
+      "title": {
+        "en": "Ask for directions",
+        "es": "Pedir indicaciones"
+      },
+      "icon": "📍",
+      "color": "blue",
+      "themes": [
+        "places",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u11",
+      "lessons": [
+        {
+          "id": "ev3-u12-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Ask where to go",
+            "es": "Preguntar por un lugar"
+          },
+          "targetWordIds": [
+            "w-哪儿-na3r",
+            "w-哪里-na3li3",
+            "w-这儿-zhe4r",
+            "w-那儿-na4r"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u12-l1-note",
+            "title": {
+              "en": "Actions and descriptions as predicates",
+              "es": "Acciones y descripciones como predicado"
+            },
+            "body": {
+              "en": "A predicate can tell what the subject does or what it is like. A verb phrase can already form the predicate without 是.",
+              "es": "El predicado puede indicar qué hace el sujeto o cómo es. Un grupo verbal ya puede ser el predicado sin 是."
+            },
+            "pattern": "subject + verb phrase / adjective phrase"
+          },
+          "sentenceIds": [
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2",
+            "ev3-u01-practice-3"
+          ],
+          "writing": [
+            "这"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-4.2-2"
+        },
+        {
+          "id": "ev3-u12-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Point out the right side",
+            "es": "Indicar de qué lado queda"
+          },
+          "targetWordIds": [
+            "w-这里-zhe4li3",
+            "w-那里-na4li3",
+            "w-这边-zhe4bian1",
+            "w-那边-na4bian5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u12-l2-note",
+            "title": {
+              "en": "Suffixes 们 and 边",
+              "es": "Sufijos 们 y 边"
+            },
+            "body": {
+              "en": "们 marks plural people or pronouns. 边 after a direction or demonstrative identifies a side or nearby area.",
+              "es": "们 marca el plural de personas o pronombres. 边 después de una dirección o un demostrativo indica un lado o una zona cercana."
+            },
+            "pattern": "pronoun + 们 · direction + 边"
+          },
+          "sentenceIds": [
+            "ev3-u12-practice-2",
+            "g25-1-1.2-1-example-1",
+            "g25-1-1.2-1-example-2"
+          ],
+          "writing": [
+            "边"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-1.2-1"
+        },
+        {
+          "id": "ev3-u12-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Find what is in front or behind",
+            "es": "Ubicar algo delante o detrás"
+          },
+          "targetWordIds": [
+            "w-前-qian2",
+            "w-后-hou4",
+            "w-前面-qian2mian4",
+            "w-后面-hou4mian4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u12-l3-note",
+            "title": {
+              "en": "Prefixes 小 and 第",
+              "es": "Prefijos 小 y 第"
+            },
+            "body": {
+              "en": "小 can mark a young person or a small institution. 第 turns a cardinal into an ordinal.",
+              "es": "小 puede indicar una persona joven o una institución pequeña. 第 convierte un número cardinal en ordinal."
+            },
+            "pattern": "小 + noun · 第 + number"
+          },
+          "sentenceIds": [
+            "ev3-u12-practice-3",
+            "ev3-u12-practice-4",
+            "g25-1-3.1.2-3-example-3"
+          ],
+          "writing": [
+            "后"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-1.1-1"
+        },
+        {
+          "id": "ev3-u12-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Say what is inside or outside",
+            "es": "Decir qué está dentro o fuera"
+          },
+          "targetWordIds": [
+            "w-里-li3",
+            "w-外-wai4",
+            "w-外边-wai4bian5",
+            "w-边-bian1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u12-l4-note",
+            "title": {
+              "en": "Calendar dates and weekdays",
+              "es": "Fechas y días de la semana"
+            },
+            "body": {
+              "en": "The larger unit generally comes first. 日 and 号 can both mark a date. Use 星期 followed by a day number or 日 / 天 for Sunday.",
+              "es": "La unidad mayor suele ir primero. 日 y 号 pueden marcar una fecha. Usa 星期 seguido del número del día o de 日 / 天 para el domingo."
+            },
+            "pattern": "year + 年 · month + 月 · day + 日 / 号 · 星期 + day"
+          },
+          "sentenceIds": [
+            "g25-1-2.1.1-1-example-3",
+            "g25-1-3.1.2-3-example-2",
+            "g25-1-5.3.3-2-example-1"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-7.2-1"
+        },
+        {
+          "id": "ev3-u12-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "en": "Check which option someone means",
+            "es": "Confirmar a qué opción se refiere"
+          },
+          "targetWordIds": [
+            "w-这些-zhe4xie1",
+            "w-那些-na4xie1",
+            "w-哪个-na3ge5",
+            "w-哪些-na3xie1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u12-l5-note",
+            "pattern": "这 / 那 + classifier · 这些 / 那些 · 有的 / 有些",
+            "title": {
+              "en": "Demonstratives and groups",
+              "es": "Demostrativos y grupos"
+            },
+            "body": {
+              "en": "Use 这 for something close and 那 for something farther away. These can combine with a classifier or become place and group words.",
+              "es": "Usa 这 para lo cercano y 那 para lo más lejano. Pueden combinarse con un clasificador o formar palabras de lugar y de grupo."
+            }
+          },
+          "sentenceIds": [
+            "g25-1-2.3.3-1-example-3",
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.3.3-1"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u12-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "You will hear 这儿 and 这里 for here. Their use varies by region and speaker.",
+          "es": "Puedes oír 这儿 y 这里 para decir «aquí». Su uso varía según la región y el hablante."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u12-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u12-practice-1",
+          "ev3-u12-practice-2",
+          "ev3-u12-practice-3",
+          "ev3-u12-practice-4"
+        ],
+        "dialogueId": "ev3-u12-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u13",
+      "slug": "situation-13",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 13,
+      "title": {
+        "en": "Handle a phone call",
+        "es": "Resolver una llamada"
+      },
+      "icon": "📞",
+      "color": "blue",
+      "themes": [
+        "phone",
+        "people",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u12",
+      "lessons": [
+        {
+          "id": "ev3-u13-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Answer and listen",
+            "es": "Contestar y escuchar"
+          },
+          "targetWordIds": [
+            "w-打电话-da3dian4hua4",
+            "w-电话-dian4hua4",
+            "w-喂-wei4",
+            "w-听-ting1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u13-l1-note",
+            "title": {
+              "en": "Saying what exists at a location",
+              "es": "Indicar qué hay en un lugar"
+            },
+            "body": {
+              "en": "Put the location first and use 有 to introduce something there, often with a quantity.",
+              "es": "Pon primero el lugar y usa 有 para introducir algo que hay ahí, muchas veces indicando la cantidad."
+            },
+            "pattern": "place + 有 + quantity + noun"
+          },
+          "sentenceIds": [
+            "ev3-u13-practice-1",
+            "g25-1-2.10-1-example-1",
+            "g25-1-2.10-1-example-2"
+          ],
+          "writing": [
+            "打"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.3.3-2"
+        },
+        {
+          "id": "ev3-u13-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Say what you heard or saw",
+            "es": "Decir qué oíste o viste"
+          },
+          "targetWordIds": [
+            "w-手机-shou3ji1",
+            "w-听见-ting1jian4",
+            "w-看见-kan4jian4",
+            "w-说话-shuo1hua4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u13-l2-note",
+            "title": {
+              "en": "Answering a call with 喂",
+              "es": "Contestar una llamada con 喂"
+            },
+            "body": {
+              "en": "喂 is a routine way to open a call or check that the other person can hear.",
+              "es": "喂 es una forma habitual de iniciar una llamada o comprobar que te oyen."
+            },
+            "pattern": "喂 + name or question"
+          },
+          "sentenceIds": [
+            "g25-1-2.10-1-example-3",
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2"
+          ],
+          "writing": [
+            "说"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.10-1"
+        },
+        {
+          "id": "ev3-u13-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Say what you’re doing now",
+            "es": "Contar qué haces ahora"
+          },
+          "targetWordIds": [
+            "w-知道-zhi1dao4",
+            "w-找-zhao3",
+            "w-正在-zheng4zai4",
+            "w-没-mei2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u13-l3-note",
+            "title": {
+              "en": "Negating actions and existence",
+              "es": "Negar acciones y existencia"
+            },
+            "body": {
+              "en": "不 negates a habit, judgment or intention. 没 negates a completed event or possession. 不要 can tell the listener not to do an action.",
+              "es": "不 niega un hábito, un juicio o una intención. 没 niega una acción realizada o la posesión. 不要 puede indicar al oyente que evite una acción."
+            },
+            "pattern": "不 + verb · 没 / 没有 · 不要 + verb"
+          },
+          "sentenceIds": [
+            "g25-1-2.6.3-1-example-1",
+            "g25-1-6.1.3-1-example-3",
+            "ev3-u13-practice-2"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.6.6-1"
+        },
+        {
+          "id": "ev3-u13-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Ask to speak to someone",
+            "es": "Pedir hablar con alguien"
+          },
+          "targetWordIds": [
+            "w-小姐-xiao3jie3",
+            "w-女士-nv3shi4",
+            "w-时间-shi2jian1",
+            "w-问题-wen4ti2",
+            "w-再-zai4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u13-l4-note",
+            "title": {
+              "en": "An activity underway",
+              "es": "Una actividad en curso"
+            },
+            "body": {
+              "en": "在 and 正在 before an action can mark its progress. 正在 emphasizes that it is happening at the reference time.",
+              "es": "在 y 正在 antes de una acción pueden marcar que está en curso. 正在 recalca que ocurre en el momento indicado."
+            },
+            "pattern": "subject + 在 / 正在 + verb"
+          },
+          "sentenceIds": [
+            "ev3-u13-practice-4",
+            "g25-1-2.6.4-1-example-2",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [
+            "间",
+            "时"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.6.3-1"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u13-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "喂 is a common way to answer a phone call. 请问 can soften a question when you need information.",
+          "es": "喂 es una forma habitual de contestar el teléfono. 请问 sirve para introducir una pregunta con cortesía."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u13-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u13-practice-1",
+          "ev3-u13-practice-2",
+          "ev3-u13-practice-3",
+          "ev3-u13-practice-4"
+        ],
+        "dialogueId": "ev3-u13-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u14",
+      "slug": "situation-14",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 14,
+      "title": {
+        "en": "Get to your destination",
+        "es": "Llegar a tu destino"
+      },
+      "icon": "🚆",
+      "color": "blue",
+      "themes": [
+        "transport",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u13",
+      "lessons": [
+        {
+          "id": "ev3-u14-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Say where you’re going",
+            "es": "Decir adónde vas"
+          },
+          "targetWordIds": [
+            "w-来-lai2",
+            "w-回-hui2",
+            "w-到-dao4"
+          ],
+          "supportTargetIds": [
+            "w-走-zou3"
+          ],
+          "grammar": {
+            "id": "ev3-u14-l1-note",
+            "title": {
+              "en": "Showing an action in progress",
+              "es": "Mostrar una acción en curso"
+            },
+            "body": {
+              "en": "Put 在 or 正在 before the verb to show the action is happening. 正在 stresses that it is currently underway.",
+              "es": "Pon 在 o 正在 antes del verbo para indicar que la acción está ocurriendo. 正在 recalca que está en curso."
+            },
+            "pattern": "在 / 正在 + action"
+          },
+          "sentenceIds": [
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2",
+            "ev3-u01-practice-3"
+          ],
+          "writing": [
+            "来"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-6.1.3-1"
+        },
+        {
+          "id": "ev3-u14-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Choose a ride",
+            "es": "Elegir cómo trasladarte"
+          },
+          "targetWordIds": [
+            "w-坐-zuo4",
+            "w-开车-kai1che1",
+            "w-出租车-chu1zu1che1",
+            "w-车-che1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u14-l2-note",
+            "title": {
+              "en": "A progressive phrase ending in 呢",
+              "es": "Un progresivo que termina en 呢"
+            },
+            "body": {
+              "en": "呢 at the end can make an ongoing activity salient. The progressive adverb stays before the verb.",
+              "es": "La partícula final 呢 puede destacar una actividad en curso. El adverbio de progresión va antes del verbo."
+            },
+            "pattern": "在 / 正在 + action + 呢"
+          },
+          "sentenceIds": [
+            "g25-1-5.3.4-2-example-1",
+            "g25-1-5.3.4-2-example-3",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-6.1.3-2"
+        },
+        {
+          "id": "ev3-u14-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Take a train or plane",
+            "es": "Viajar en tren o en avión"
+          },
+          "targetWordIds": [
+            "w-飞机-fei1ji1",
+            "w-火车-huo3che1",
+            "w-北京-bei3jing1"
+          ],
+          "supportTargetIds": [
+            "w-火车站-huo3che1zhan4"
+          ],
+          "grammar": {
+            "id": "ev3-u14-l3-note",
+            "title": {
+              "en": "Identifying what occupies a place",
+              "es": "Identificar qué ocupa un lugar"
+            },
+            "body": {
+              "en": "Start with the location and use 是 to identify something occupying it: what's there as a known landmark or feature.",
+              "es": "Comienza por el lugar y usa 是 para identificar qué lo ocupa, por ejemplo un punto de referencia conocido."
+            },
+            "pattern": "place + 是 + noun"
+          },
+          "sentenceIds": [
+            "ev3-u14-practice-3",
+            "ev3-u14-practice-2",
+            "ev3-u14-practice-4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.3.3-1"
+        },
+        {
+          "id": "ev3-u14-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Ask how to get there",
+            "es": "Preguntar cómo llegar"
+          },
+          "targetWordIds": [
+            "w-怎么-zen3me5",
+            "w-一下-yi1xia4"
+          ],
+          "supportTargetIds": [
+            "w-等-deng3",
+            "w-次-ci4"
+          ],
+          "grammar": {
+            "id": "ev3-u14-l4-note",
+            "title": {
+              "en": "The first action tells how",
+              "es": "La primera acción indica cómo"
+            },
+            "body": {
+              "en": "A verb phrase before a movement verb can tell how the movement happened. The same person performs both actions.",
+              "es": "Un grupo verbal antes del verbo de movimiento puede decir cómo ocurrió el desplazamiento. La misma persona realiza ambas acciones."
+            },
+            "pattern": "take transport + go / come / return"
+          },
+          "sentenceIds": [
+            "ev3-u14-practice-1",
+            "g25-1-2.6.4-1-example-3",
+            "g25-1-4.6.1-1-example-1"
+          ],
+          "writing": [
+            "么"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.3.4-2"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u14-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "A destination can follow 去 and the means of travel can come first. 坐火车去 says you are going by train.",
+          "es": "El destino puede ir después de 去 y el transporte puede ir primero. 坐火车去 indica que vas en tren."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u14-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u14-practice-1",
+          "ev3-u14-practice-2",
+          "ev3-u14-practice-3",
+          "ev3-u14-practice-4"
+        ],
+        "dialogueId": "ev3-u14-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u15",
+      "slug": "situation-15",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 15,
+      "title": {
+        "en": "Meet at a specific time",
+        "es": "Quedar a una hora"
+      },
+      "icon": "⏰",
+      "color": "blue",
+      "themes": [
+        "time",
+        "work",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u14",
+      "lessons": [
+        {
+          "id": "ev3-u15-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Say the time clearly",
+            "es": "Decir la hora con claridad"
+          },
+          "targetWordIds": [
+            "w-点-dian3",
+            "w-分-fen1",
+            "w-上午-shang4wu3",
+            "w-下午-xia4wu3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u15-l1-note",
+            "title": {
+              "en": "Requests and prohibitions",
+              "es": "Peticiones y prohibiciones"
+            },
+            "body": {
+              "en": "Use 请 before an action for a request. 不要 can directly tell someone to avoid an action.",
+              "es": "Usa 请 delante de la acción para pedir algo. 不要 puede indicar directamente que se evite una acción."
+            },
+            "pattern": "请 + action · 不要 + action"
+          },
+          "sentenceIds": [
+            "g25-1-7.2-2-example-2",
+            "g25-1-7.2-2-example-3",
+            "g25-1-2.2.2-1-example-2"
+          ],
+          "writing": [
+            "分"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.2.3-1"
+        },
+        {
+          "id": "ev3-u15-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Choose a time of day",
+            "es": "Elegir un momento del día"
+          },
+          "targetWordIds": [
+            "w-晚上-wan3shang5",
+            "w-早-zao3",
+            "w-晚-wan3",
+            "w-白天-bai2tian1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u15-l2-note",
+            "pattern": "verb + 一下 / number + 次",
+            "title": {
+              "en": "Counting or briefly doing an action",
+              "es": "Contar o hacer brevemente una acción"
+            },
+            "body": {
+              "en": "一下 can indicate a brief action or soften a request. 次 counts occasions rather than objects.",
+              "es": "一下 puede indicar una acción breve o suavizar una petición. 次 cuenta ocasiones en vez de objetos."
+            }
+          },
+          "sentenceIds": [
+            "ev3-u16-practice-4",
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-4.6.1-1"
+        },
+        {
+          "id": "ev3-u15-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Talk about your routine",
+            "es": "Hablar de tu rutina"
+          },
+          "targetWordIds": [
+            "w-起床-qi3chuang2",
+            "w-睡觉-shui4jiao4",
+            "w-睡-shui4",
+            "w-小时-xiao3shi2",
+            "w-分钟-fen1zhong1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u15-l3-note",
+            "pattern": "number + 日 / 号 / 岁 / 点 / 分 / 年 / 天",
+            "title": {
+              "en": "Units for time",
+              "es": "Unidades de tiempo"
+            },
+            "body": {
+              "en": "The unit follows the number. Use 岁 for age, 点 for clock hours, 分 for minutes on a clock, 日 or 号 for calendar dates and 天 for days of duration.",
+              "es": "La unidad va después del número. Usa 岁 para la edad, 点 para la hora del reloj, 分 para los minutos del reloj, 日 o 号 para fechas y 天 para la duración en días."
+            }
+          },
+          "sentenceIds": [
+            "ev3-u15-practice-1",
+            "g25-1-2.5.2-1-example-2",
+            "g25-1-2.7.1-1-example-2"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.5.2-1"
+        },
+        {
+          "id": "ev3-u15-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Schedule around work",
+            "es": "Hacer planes según el trabajo"
+          },
+          "targetWordIds": [
+            "w-上班-shang4ban1",
+            "w-下班-xia4ban1",
+            "w-公司-gong1si1",
+            "w-事-shi4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u15-l4-note",
+            "pattern": "hour + 点 + minutes / 半",
+            "title": {
+              "en": "Clock time",
+              "es": "La hora del reloj"
+            },
+            "body": {
+              "en": "Use 点 after the hour and 分 after minutes. 半 after 点 means thirty minutes past the hour.",
+              "es": "Usa 点 después de la hora y 分 después de los minutos. 半 después de 点 indica treinta minutos pasados de la hora."
+            }
+          },
+          "sentenceIds": [
+            "ev3-u15-practice-2",
+            "ev3-u15-practice-3",
+            "ev3-u15-practice-4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-7.2-2"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u15-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "八点半 means eight thirty, literally eight o’clock and a half. Use 上午 or 下午 when the time of day needs clarification.",
+          "es": "八点半 significa ocho y media. Usa 上午 o 下午 cuando haga falta aclarar si es por la mañana o por la tarde."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u15-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u15-practice-1",
+          "ev3-u15-practice-2",
+          "ev3-u15-practice-3",
+          "ev3-u15-practice-4"
+        ],
+        "dialogueId": "ev3-u15-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u16",
+      "slug": "situation-16",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 16,
+      "title": {
+        "en": "Make plans for your free time",
+        "es": "Hacer planes en tu tiempo libre"
+      },
+      "icon": "🎬",
+      "color": "blue",
+      "themes": [
+        "leisure",
+        "home",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u15",
+      "lessons": [
+        {
+          "id": "ev3-u16-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Pick a movie",
+            "es": "Elegir una película"
+          },
+          "targetWordIds": [
+            "w-电视-dian4shi4",
+            "w-电影-dian4ying3",
+            "w-电影院-dian4ying3yuan4",
+            "w-看-kan4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u16-l1-note",
+            "title": {
+              "en": "Ordinals with 第",
+              "es": "Ordinales con 第"
+            },
+            "body": {
+              "en": "Put 第 before the number to indicate a position in a sequence. The measured item or noun follows it.",
+              "es": "Pon 第 antes del número para indicar una posición en una secuencia. Lo que se ordena va después."
+            },
+            "pattern": "第 + number (+ noun)"
+          },
+          "sentenceIds": [
+            "ev3-u16-practice-1",
+            "ev3-u16-practice-3",
+            "g25-1-2.6.4-1-example-1"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-7.1-2"
+        },
+        {
+          "id": "ev3-u16-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Talk about music",
+            "es": "Hablar de música"
+          },
+          "targetWordIds": [
+            "w-歌-ge1",
+            "w-好听-hao3ting1",
+            "w-唱-chang4",
+            "w-好玩儿-hao3wan2r"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u16-l2-note",
+            "title": {
+              "en": "Doing it again with 再",
+              "es": "Hacerlo otra vez con 再"
+            },
+            "body": {
+              "en": "再 comes before a future repeated action or the next step in a sequence.",
+              "es": "再 va antes de una acción futura que se repite o del paso siguiente en una secuencia."
+            },
+            "pattern": "再 + verb"
+          },
+          "sentenceIds": [
+            "ev3-u16-practice-2",
+            "g25-1-6.1.3-3-example-3",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.6.4-1"
+        },
+        {
+          "id": "ev3-u16-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Describe what you do for fun",
+            "es": "Describir qué haces por diversión"
+          },
+          "targetWordIds": [
+            "w-玩-wan2",
+            "w-开-kai1",
+            "w-电脑-dian4nao3",
+            "w-非常-fei1chang2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u16-l3-note",
+            "title": {
+              "en": "One more fact with 还",
+              "es": "Un dato adicional con 还"
+            },
+            "body": {
+              "en": "还 in a second clause can add a fact, request or planned action. It comes before the added predicate.",
+              "es": "还 en una segunda oración puede añadir un dato, un pedido o una acción prevista. Va antes del predicado añadido."
+            },
+            "pattern": "clause + ， + subject + 还 + predicate"
+          },
+          "sentenceIds": [
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2",
+            "ev3-u01-practice-3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.4.2-2"
+        },
+        {
+          "id": "ev3-u16-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Talk about books and small objects",
+            "es": "Hablar de libros y objetos pequeños"
+          },
+          "targetWordIds": [
+            "w-书-shu1",
+            "w-本-ben3",
+            "w-只-zhi1",
+            "w-杯子-bei1zi5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u16-l4-note",
+            "title": {
+              "en": "Recognizing a completed event",
+              "es": "Reconocer una acción concluida"
+            },
+            "body": {
+              "en": "Verbal 了 shows the action as completed or bounded in its context. Another expression can locate the event in time.",
+              "es": "La partícula verbal 了 presenta una acción como concluida o delimitada. Otra expresión puede situarla en el tiempo."
+            },
+            "pattern": "subject + verb + 了 + object"
+          },
+          "sentenceIds": [
+            "g25-1-6.1.1-1-example-1",
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-6.1.1-1"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u16-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "看电影 means to watch a film. 听歌 means to listen to a song. Pay attention to which sense the verb names.",
+          "es": "看电影 significa ver una película. 听歌 significa escuchar una canción. Fíjate en el sentido que indica cada verbo."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u16-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u16-practice-1",
+          "ev3-u16-practice-2",
+          "ev3-u16-practice-3",
+          "ev3-u16-practice-4"
+        ],
+        "dialogueId": "ev3-u16-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u17",
+      "slug": "situation-17",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 17,
+      "title": {
+        "en": "Change plans for weather or health",
+        "es": "Cambiar de planes por el clima o la salud"
+      },
+      "icon": "☀️",
+      "color": "blue",
+      "themes": [
+        "weather",
+        "health",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u16",
+      "lessons": [
+        {
+          "id": "ev3-u17-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Talk about today’s weather",
+            "es": "Describir el clima de hoy"
+          },
+          "targetWordIds": [
+            "w-冷-leng3",
+            "w-热-re4",
+            "w-天气-tian1qi4",
+            "w-雨-yu3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u17-l1-note",
+            "title": {
+              "en": "Exclaiming with 太 or 真",
+              "es": "Exclamar con 太 o 真"
+            },
+            "body": {
+              "en": "太…了 can react to a strong degree or excess. 真 also highlights the speaker's reaction.",
+              "es": "太…了 puede expresar una reacción ante un grado alto o excesivo. 真 también realza la reacción del hablante."
+            },
+            "pattern": "太 + adjective + 了 · 真 + adjective"
+          },
+          "sentenceIds": [
+            "g25-1-6.1.2-1-example-2",
+            "g25-1-5.2.4-1-example-3",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-5.2.4-1"
+        },
+        {
+          "id": "ev3-u17-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Decide what to wear",
+            "es": "Elegir qué ponerte"
+          },
+          "targetWordIds": [
+            "w-下雨-xia4yu3",
+            "w-雪-xue3",
+            "w-穿-chuan1",
+            "w-吧-ba5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u17-l2-note",
+            "title": {
+              "en": "Locations with 在",
+              "es": "Ubicación con 在"
+            },
+            "body": {
+              "en": "在 introduces the location of an action. The location phrase normally goes before the action verb.",
+              "es": "在 introduce el lugar de la acción. La expresión de lugar suele ir antes del verbo de acción."
+            },
+            "pattern": "subject + 在 + place + action"
+          },
+          "sentenceIds": [
+            "ev3-u17-practice-3",
+            "g25-1-2.9.3-1-example-3",
+            "g25-1-6.1.2-1-example-1"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.7.1-1"
+        },
+        {
+          "id": "ev3-u17-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Tell a doctor what’s wrong",
+            "es": "Explicar qué te pasa al médico"
+          },
+          "targetWordIds": [
+            "w-医生-yi1sheng1",
+            "w-医院-yi1yuan4",
+            "w-看病-kan4bing4",
+            "w-病-bing4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u17-l3-note",
+            "title": {
+              "en": "An ongoing situation with final 呢",
+              "es": "Una situación en curso con 呢 final"
+            },
+            "body": {
+              "en": "When context makes the current activity clear, an action can end in 呢 without 在 or 正在.",
+              "es": "Si el contexto aclara la actividad del momento, una acción puede terminar en 呢 sin 在 ni 正在."
+            },
+            "pattern": "action + 呢"
+          },
+          "sentenceIds": [
+            "ev3-u17-practice-2",
+            "ev3-u17-practice-1",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-6.1.3-3"
+        },
+        {
+          "id": "ev3-u17-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Decide when to rest",
+            "es": "Decidir cuándo descansar"
+          },
+          "targetWordIds": [
+            "w-生病-sheng1bing4",
+            "w-休息-xiu1xi5",
+            "w-少-shao3"
+          ],
+          "supportTargetIds": [
+            "w-就-jiu4"
+          ],
+          "grammar": {
+            "id": "ev3-u17-l4-note",
+            "title": {
+              "en": "Particles at the end",
+              "es": "Partículas al final"
+            },
+            "body": {
+              "en": "吗 asks for yes or no. 呢 can return a question or keep a topic open. 吧 softens a suggestion. Sentence-final 了 signals a new state.",
+              "es": "吗 pide una respuesta de sí o no. 呢 devuelve una pregunta o deja abierto el tema. 吧 suaviza una sugerencia. 了 al final marca un estado nuevo."
+            },
+            "pattern": "…吗 · …呢 · …吧 · …了"
+          },
+          "sentenceIds": [
+            "ev3-u17-practice-4",
+            "g25-1-2.2.2-1-example-3",
+            "ev3-u01-practice-1"
+          ],
+          "writing": [
+            "少"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.9.3-1"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u17-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "下雨了 can announce that it has started raining. The final particle marks a change people can observe.",
+          "es": "下雨了 puede anunciar que empezó a llover. La partícula final señala un cambio que se puede observar."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u17-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u17-practice-1",
+          "ev3-u17-practice-2",
+          "ev3-u17-practice-3",
+          "ev3-u17-practice-4"
+        ],
+        "dialogueId": "ev3-u17-dialogue",
+        "estimatedMinutes": 5
+      }
+    },
+    {
+      "id": "ev3-u18",
+      "slug": "situation-18",
+      "trackId": "everyday",
+      "levelId": "everyday-situations-2025",
+      "order": 18,
+      "title": {
+        "en": "Find things and give an opinion",
+        "es": "Encontrar cosas y dar una opinión"
+      },
+      "icon": "💬",
+      "color": "blue",
+      "themes": [
+        "home",
+        "now",
+        "opinion",
+        "general"
+      ],
+      "requiresUnitId": "ev3-u17",
+      "lessons": [
+        {
+          "id": "ev3-u18-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "en": "Find something in a room",
+            "es": "Encontrar algo en una habitación"
+          },
+          "targetWordIds": [
+            "w-椅子-yi3zi5",
+            "w-桌子-zhuo1zi5",
+            "w-房间-fang2jian1",
+            "w-东西-dong1xi5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "ev3-u18-l1-note",
+            "title": {
+              "en": "Announcing a change",
+              "es": "Anunciar un cambio"
+            },
+            "body": {
+              "en": "Sentence-final 了 signals a new situation, shift or relevant change at the time of speaking.",
+              "es": "La partícula final 了 señala una situación nueva o un cambio relevante en el momento de hablar."
+            },
+            "pattern": "new situation + 了"
+          },
+          "sentenceIds": [
+            "ev3-u18-practice-1",
+            "ev3-u18-practice-2",
+            "g25-1-2.1.1-1-example-1"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-6.1.2-1"
+        },
+        {
+          "id": "ev3-u18-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "en": "Say where something goes",
+            "es": "Decir dónde va algo"
+          },
+          "targetWordIds": [
+            "w-下-xia4",
+            "w-做-zuo4"
+          ],
+          "supportTargetIds": [
+            "w-下面-xia4mian4",
+            "w-地-di4"
+          ],
+          "grammar": {
+            "id": "ev3-u18-l2-note",
+            "title": {
+              "en": "Separable verbs",
+              "es": "Verbos separables"
+            },
+            "body": {
+              "en": "Many verb–object words act like a single expression and can split. A modifier can go inside when it describes the object.",
+              "es": "Muchas palabras formadas por verbo y objeto funcionan como una unidad y pueden separarse. Un modificador puede ir dentro cuando describe el objeto."
+            },
+            "pattern": "说 + 话 · 上 + 课 · 生 + 病"
+          },
+          "sentenceIds": [
+            "ev3-u18-practice-3",
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2"
+          ],
+          "writing": [
+            "地"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.2.2-1"
+        },
+        {
+          "id": "ev3-u18-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "en": "Compare and choose",
+            "es": "Comparar y elegir"
+          },
+          "targetWordIds": [
+            "w-怎么样-zen3me5yang4",
+            "w-觉得-jue2de5"
+          ],
+          "supportTargetIds": [
+            "w-比-bi3",
+            "w-选-xuan3"
+          ],
+          "grammar": {
+            "id": "ev3-u18-l3-note",
+            "title": {
+              "en": "Phrases that locate things",
+              "es": "Grupos de lugar"
+            },
+            "body": {
+              "en": "A position phrase uses a reference object followed by a word such as 上, 下, 里 or 外.",
+              "es": "Un grupo de posición lleva un objeto de referencia seguido por una palabra como 上, 下, 里 o 外."
+            },
+            "pattern": "reference noun + position"
+          },
+          "sentenceIds": [
+            "ev3-u18-practice-4",
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2"
+          ],
+          "writing": [
+            "比"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-3.1.2-3"
+        },
+        {
+          "id": "ev3-u18-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "en": "Talk about what people prefer",
+            "es": "Hablar de lo que prefiere la gente"
+          },
+          "targetWordIds": [
+            "w-有的-you3de5",
+            "w-有些-you3xie1"
+          ],
+          "supportTargetIds": [
+            "w-过-guo4",
+            "w-为-wei4"
+          ],
+          "grammar": {
+            "id": "ev3-u18-l4-note",
+            "pattern": "noun + 上 / 下 / 里 / 外 / 前 / 后",
+            "title": {
+              "en": "Words for relative position",
+              "es": "Palabras de posición"
+            },
+            "body": {
+              "en": "The reference object normally comes first, followed by the position word. Standalone 前 or 后 can also express an order in time.",
+              "es": "El objeto de referencia suele ir primero, seguido de la posición. 前 o 后 también pueden indicar un orden temporal."
+            }
+          },
+          "sentenceIds": [
+            "ev3-u01-practice-1",
+            "ev3-u01-practice-2",
+            "ev3-u01-practice-3"
+          ],
+          "writing": [
+            "过",
+            "为"
+          ],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-1-2.1.1-1"
+        }
+      ],
+      "teacherTalk": {
+        "id": "ev3-u18-talk",
+        "kind": "teacherTalk",
+        "title": {
+          "en": "A note on usage",
+          "es": "Nota de uso"
+        },
+        "body": {
+          "en": "现在 and 正在 can both point to the present. 正在 emphasizes that the activity is underway.",
+          "es": "现在 y 正在 se refieren al presente. 正在 pone el énfasis en que la actividad está en curso."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "ev3-u18-review",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "ev3-u18-practice-1",
+          "ev3-u18-practice-2",
+          "ev3-u18-practice-3",
+          "ev3-u18-practice-4"
+        ],
+        "dialogueId": "ev3-u18-dialogue",
+        "estimatedMinutes": 5
+      }
+    }
+  ]
+}

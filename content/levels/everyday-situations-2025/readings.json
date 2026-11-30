@@ -1,0 +1,1452 @@
+{
+  "readings": [
+    {
+      "id": "read25-ev3-u11",
+      "level": "everyday-situations-2025",
+      "topic": "daily",
+      "unitIds": [
+        "ev3-u11"
+      ],
+      "emoji": "🏫",
+      "title": {
+        "en": "After Chinese class",
+        "es": "Después de la clase de chino",
+        "zh": "汉语课"
+      },
+      "summary": {
+        "en": "After Chinese class",
+        "es": "Después de la clase de chino"
+      },
+      "sentences": [
+        {
+          "id": "read25-ev3-u11-s1",
+          "hanzi": "今天我和同学去学校上汉语课。",
+          "pinyin": "jīntiān wǒ hé tóngxué qù xuéxiào shàng Hànyǔ kè.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "wordId": "w-今天-jin1tian1",
+              "pinyin": "jīntiān"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "同学",
+              "wordId": "w-同学-tong2xue2",
+              "pinyin": "tóngxué"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "wordId": "w-上-shang4",
+              "pinyin": "shàng"
+            },
+            {
+              "kind": "word",
+              "text": "汉语",
+              "wordId": "w-汉语-han4yu3",
+              "pinyin": "Hànyǔ"
+            },
+            {
+              "kind": "word",
+              "text": "课",
+              "wordId": "w-课-ke4",
+              "pinyin": "kè"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "Today I went to school with my classmate for Chinese class.",
+            "es": "Hoy fui a la escuela con mi compañero para la clase de chino."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u11-s2",
+          "hanzi": "我们在学校读书，也学习写汉字。",
+          "pinyin": "wǒmen zài xuéxiào dúshū, yě xuéxí xiě Hànzì.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "word",
+              "text": "读书",
+              "wordId": "w-读书-du2shu1",
+              "pinyin": "dúshū"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "学习",
+              "wordId": "w-学习-xue2xi2",
+              "pinyin": "xuéxí"
+            },
+            {
+              "kind": "word",
+              "text": "写",
+              "wordId": "w-写-xie3",
+              "pinyin": "xiě"
+            },
+            {
+              "kind": "word",
+              "text": "汉字",
+              "wordId": "w-汉字-han4zi4",
+              "pinyin": "Hànzì"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "At school we read and also learn to write Chinese characters.",
+            "es": "En la escuela leemos y también aprendemos a escribir caracteres chinos."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u11-s3",
+          "hanzi": "下课了，我和同学去饭店吃午饭。",
+          "pinyin": "xiàkè le, wǒ hé tóngxué qù fàndiàn chī wǔfàn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "下课",
+              "wordId": "w-下课-xia4ke4",
+              "pinyin": "xiàkè"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "同学",
+              "wordId": "w-同学-tong2xue2",
+              "pinyin": "tóngxué"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "饭店",
+              "wordId": "w-饭店-fan4dian4",
+              "pinyin": "fàndiàn"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "wordId": "w-吃-chi1",
+              "pinyin": "chī"
+            },
+            {
+              "kind": "word",
+              "text": "午饭",
+              "wordId": "w-午饭-wu3fan4",
+              "pinyin": "wǔfàn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "Class ended, so my classmate and I went to a restaurant for lunch.",
+            "es": "Terminó la clase y mi compañero y yo fuimos a almorzar a un restaurante."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u11-s4",
+          "hanzi": "我喜欢汉语课，也喜欢我的同学。",
+          "pinyin": "wǒ xǐhuan Hànyǔ kè, yě xǐhuan wǒ de tóngxué.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "汉语",
+              "wordId": "w-汉语-han4yu3",
+              "pinyin": "Hànyǔ"
+            },
+            {
+              "kind": "word",
+              "text": "课",
+              "wordId": "w-课-ke4",
+              "pinyin": "kè"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "同学",
+              "wordId": "w-同学-tong2xue2",
+              "pinyin": "tóngxué"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "I like Chinese class, and I like my classmates too.",
+            "es": "Me gusta la clase de chino y también me caen bien mis compañeros."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u11-s5",
+          "hanzi": "明天我们还去学校上课。",
+          "pinyin": "míngtiān wǒmen hái qù xuéxiào shàngkè.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "明天",
+              "wordId": "w-明天-ming2tian1",
+              "pinyin": "míngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "还",
+              "wordId": "w-还-hai2",
+              "pinyin": "hái"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "word",
+              "text": "上课",
+              "wordId": "w-上课-shang4ke4",
+              "pinyin": "shàngkè"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "We'll go back to school for class tomorrow.",
+            "es": "Mañana volvemos a la escuela para la clase."
+          },
+          "review": "pending"
+        }
+      ],
+      "review": "pending",
+      "question": {
+        "prompt": {
+          "id": "read25-ev3-u11-question",
+          "hanzi": "我和谁去学校上课？",
+          "pinyin": "wǒ hé shéi qù xuéxiào shàngkè?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "谁",
+              "wordId": "w-谁-shei2",
+              "pinyin": "shéi"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "word",
+              "text": "上课",
+              "wordId": "w-上课-shang4ke4",
+              "pinyin": "shàngkè"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "Who did I go to school with?",
+            "es": "¿Con quién fui a la escuela?"
+          },
+          "review": "pending"
+        },
+        "choices": [
+          {
+            "id": "read25-ev3-u11-answer-1",
+            "hanzi": "妈妈",
+            "pinyin": "māma",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "妈妈",
+                "wordId": "w-妈妈-ma1ma5",
+                "pinyin": "māma"
+              }
+            ],
+            "level": "everyday-situations-2025",
+            "translation": {
+              "en": "Mom",
+              "es": "Mamá"
+            },
+            "review": "pending"
+          },
+          {
+            "id": "read25-ev3-u11-answer-2",
+            "hanzi": "同学",
+            "pinyin": "tóngxué",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "同学",
+                "wordId": "w-同学-tong2xue2",
+                "pinyin": "tóngxué"
+              }
+            ],
+            "level": "everyday-situations-2025",
+            "translation": {
+              "en": "A classmate",
+              "es": "Un compañero de clase"
+            },
+            "review": "pending"
+          },
+          {
+            "id": "read25-ev3-u11-answer-3",
+            "hanzi": "姐姐",
+            "pinyin": "jiějie",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "姐姐",
+                "wordId": "w-姐姐-jie3jie5",
+                "pinyin": "jiějie"
+              }
+            ],
+            "level": "everyday-situations-2025",
+            "translation": {
+              "en": "My older sister",
+              "es": "Mi hermana mayor"
+            },
+            "review": "pending"
+          }
+        ],
+        "answer": 1,
+        "review": "pending"
+      }
+    },
+    {
+      "id": "read25-ev3-u14",
+      "level": "everyday-situations-2025",
+      "topic": "travel",
+      "unitIds": [
+        "ev3-u14"
+      ],
+      "emoji": "🚆",
+      "title": {
+        "en": "Meeting at the train station",
+        "es": "Un encuentro en la estación",
+        "zh": "在火车站"
+      },
+      "summary": {
+        "en": "Meeting at the train station",
+        "es": "Un encuentro en la estación"
+      },
+      "sentences": [
+        {
+          "id": "read25-ev3-u14-s1",
+          "hanzi": "今天我和姐姐坐火车去北京。",
+          "pinyin": "jīntiān wǒ hé jiějie zuò huǒchē qù Běijīng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "wordId": "w-今天-jin1tian1",
+              "pinyin": "jīntiān"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "姐姐",
+              "wordId": "w-姐姐-jie3jie5",
+              "pinyin": "jiějie"
+            },
+            {
+              "kind": "word",
+              "text": "坐",
+              "wordId": "w-坐-zuo4",
+              "pinyin": "zuò"
+            },
+            {
+              "kind": "word",
+              "text": "火车",
+              "wordId": "w-火车-huo3che1",
+              "pinyin": "huǒchē"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "北京",
+              "wordId": "w-北京-bei3jing1",
+              "pinyin": "Běijīng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "Today my older sister and I are taking the train to Beijing.",
+            "es": "Hoy mi hermana mayor y yo vamos a Pekín en tren."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u14-s2",
+          "hanzi": "爸爸开车去火车站。",
+          "pinyin": "bàba kāichē qù huǒchēzhàn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "爸爸",
+              "wordId": "w-爸爸-ba4ba5",
+              "pinyin": "bàba"
+            },
+            {
+              "kind": "word",
+              "text": "开车",
+              "wordId": "w-开车-kai1che1",
+              "pinyin": "kāichē"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "support",
+              "text": "火车站",
+              "supportId": "w-火车站-huo3che1zhan4",
+              "pinyin": "huǒchēzhàn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "Dad drives to the train station.",
+            "es": "Papá va en auto a la estación."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u14-s3",
+          "hanzi": "我们到了北京，妈妈在火车站外边等我们。",
+          "pinyin": "wǒmen dào le Běijīng, māma zài huǒchēzhàn wàibian děng wǒmen.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "到",
+              "wordId": "w-到-dao4",
+              "pinyin": "dào"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "北京",
+              "wordId": "w-北京-bei3jing1",
+              "pinyin": "Běijīng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "wordId": "w-妈妈-ma1ma5",
+              "pinyin": "māma"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "support",
+              "text": "火车站",
+              "supportId": "w-火车站-huo3che1zhan4",
+              "pinyin": "huǒchēzhàn"
+            },
+            {
+              "kind": "word",
+              "text": "外边",
+              "wordId": "w-外边-wai4bian5",
+              "pinyin": "wàibian"
+            },
+            {
+              "kind": "support",
+              "text": "等",
+              "supportId": "w-等-deng3",
+              "pinyin": "děng"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "When we get to Beijing, Mom is waiting for us outside the station.",
+            "es": "Cuando llegamos a Pekín, mamá nos espera fuera de la estación."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u14-s4",
+          "hanzi": "妈妈开车，我们坐她的车去饭店。",
+          "pinyin": "māma kāichē, wǒmen zuò tā de chē qù fàndiàn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "wordId": "w-妈妈-ma1ma5",
+              "pinyin": "māma"
+            },
+            {
+              "kind": "word",
+              "text": "开车",
+              "wordId": "w-开车-kai1che1",
+              "pinyin": "kāichē"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "坐",
+              "wordId": "w-坐-zuo4",
+              "pinyin": "zuò"
+            },
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "车",
+              "wordId": "w-车-che1",
+              "pinyin": "chē"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "饭店",
+              "wordId": "w-饭店-fan4dian4",
+              "pinyin": "fàndiàn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "Mom drives us to a restaurant.",
+            "es": "Mamá nos lleva en su auto a un restaurante."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u14-s5",
+          "hanzi": "我们在饭店吃米饭和菜。",
+          "pinyin": "wǒmen zài fàndiàn chī mǐfàn hé cài.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "饭店",
+              "wordId": "w-饭店-fan4dian4",
+              "pinyin": "fàndiàn"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "wordId": "w-吃-chi1",
+              "pinyin": "chī"
+            },
+            {
+              "kind": "word",
+              "text": "米饭",
+              "wordId": "w-米饭-mi3fan4",
+              "pinyin": "mǐfàn"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "菜",
+              "wordId": "w-菜-cai4",
+              "pinyin": "cài"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "At the restaurant we eat rice and other dishes.",
+            "es": "En el restaurante comemos arroz y otros platos."
+          },
+          "review": "pending"
+        }
+      ],
+      "review": "pending",
+      "question": {
+        "prompt": {
+          "id": "read25-ev3-u14-question",
+          "hanzi": "谁在火车站外边等我们？",
+          "pinyin": "shéi zài huǒchēzhàn wàibian děng wǒmen?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "谁",
+              "wordId": "w-谁-shei2",
+              "pinyin": "shéi"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "support",
+              "text": "火车站",
+              "supportId": "w-火车站-huo3che1zhan4",
+              "pinyin": "huǒchēzhàn"
+            },
+            {
+              "kind": "word",
+              "text": "外边",
+              "wordId": "w-外边-wai4bian5",
+              "pinyin": "wàibian"
+            },
+            {
+              "kind": "support",
+              "text": "等",
+              "supportId": "w-等-deng3",
+              "pinyin": "děng"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "Who is waiting for us outside the train station?",
+            "es": "¿Quién nos espera afuera de la estación?"
+          },
+          "review": "pending"
+        },
+        "choices": [
+          {
+            "id": "read25-ev3-u14-answer-1",
+            "hanzi": "爸爸",
+            "pinyin": "bàba",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "爸爸",
+                "wordId": "w-爸爸-ba4ba5",
+                "pinyin": "bàba"
+              }
+            ],
+            "level": "everyday-situations-2025",
+            "translation": {
+              "en": "Dad",
+              "es": "Papá"
+            },
+            "review": "pending"
+          },
+          {
+            "id": "read25-ev3-u14-answer-2",
+            "hanzi": "妈妈",
+            "pinyin": "māma",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "妈妈",
+                "wordId": "w-妈妈-ma1ma5",
+                "pinyin": "māma"
+              }
+            ],
+            "level": "everyday-situations-2025",
+            "translation": {
+              "en": "Mom",
+              "es": "Mamá"
+            },
+            "review": "pending"
+          },
+          {
+            "id": "read25-ev3-u14-answer-3",
+            "hanzi": "姐姐",
+            "pinyin": "jiějie",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "姐姐",
+                "wordId": "w-姐姐-jie3jie5",
+                "pinyin": "jiějie"
+              }
+            ],
+            "level": "everyday-situations-2025",
+            "translation": {
+              "en": "My older sister",
+              "es": "Mi hermana mayor"
+            },
+            "review": "pending"
+          }
+        ],
+        "answer": 1,
+        "review": "pending"
+      }
+    },
+    {
+      "id": "read25-ev3-u15",
+      "level": "everyday-situations-2025",
+      "topic": "daily",
+      "unitIds": [
+        "ev3-u15"
+      ],
+      "emoji": "🕔",
+      "title": {
+        "en": "Dinner after work",
+        "es": "Cenar después del trabajo",
+        "zh": "下班"
+      },
+      "summary": {
+        "en": "Dinner after work",
+        "es": "Cenar después del trabajo"
+      },
+      "sentences": [
+        {
+          "id": "read25-ev3-u15-s1",
+          "hanzi": "今天早上七点我起床。",
+          "pinyin": "jīntiān zǎoshang qī diǎn wǒ qǐchuáng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "wordId": "w-今天-jin1tian1",
+              "pinyin": "jīntiān"
+            },
+            {
+              "kind": "word",
+              "text": "早上",
+              "wordId": "w-早上-zao3shang5",
+              "pinyin": "zǎoshang"
+            },
+            {
+              "kind": "word",
+              "text": "七",
+              "wordId": "w-七-qi1",
+              "pinyin": "qī"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "wordId": "w-点-dian3",
+              "pinyin": "diǎn"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "起床",
+              "wordId": "w-起床-qi3chuang2",
+              "pinyin": "qǐchuáng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "I got up at seven this morning.",
+            "es": "Hoy me levanté a las siete de la mañana."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u15-s2",
+          "hanzi": "爸爸九点上班，下午五点下班。",
+          "pinyin": "bàba jiǔ diǎn shàngbān, xiàwǔ wǔ diǎn xiàbān.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "爸爸",
+              "wordId": "w-爸爸-ba4ba5",
+              "pinyin": "bàba"
+            },
+            {
+              "kind": "word",
+              "text": "九",
+              "wordId": "w-九-jiu3",
+              "pinyin": "jiǔ"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "wordId": "w-点-dian3",
+              "pinyin": "diǎn"
+            },
+            {
+              "kind": "word",
+              "text": "上班",
+              "wordId": "w-上班-shang4ban1",
+              "pinyin": "shàngbān"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "下午",
+              "wordId": "w-下午-xia4wu3",
+              "pinyin": "xiàwǔ"
+            },
+            {
+              "kind": "word",
+              "text": "五",
+              "wordId": "w-五-wu3",
+              "pinyin": "wǔ"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "wordId": "w-点-dian3",
+              "pinyin": "diǎn"
+            },
+            {
+              "kind": "word",
+              "text": "下班",
+              "wordId": "w-下班-xia4ban1",
+              "pinyin": "xiàbān"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "Dad starts work at nine and finishes at five in the afternoon.",
+            "es": "Papá entra a trabajar a las nueve y sale a las cinco de la tarde."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u15-s3",
+          "hanzi": "中午我给爸爸打电话。我问他晚上想吃什么。",
+          "pinyin": "zhōngwǔ wǒ gěi bàba dǎ diànhuà. wǒ wèn tā wǎnshang xiǎng chī shénme.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "中午",
+              "wordId": "w-中午-zhong1wu3",
+              "pinyin": "zhōngwǔ"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "给",
+              "wordId": "w-给-gei3",
+              "pinyin": "gěi"
+            },
+            {
+              "kind": "word",
+              "text": "爸爸",
+              "wordId": "w-爸爸-ba4ba5",
+              "pinyin": "bàba"
+            },
+            {
+              "kind": "word",
+              "text": "打电话",
+              "wordId": "w-打电话-da3dian4hua4",
+              "pinyin": "dǎ diànhuà"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "问",
+              "wordId": "w-问-wen4",
+              "pinyin": "wèn"
+            },
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "晚上",
+              "wordId": "w-晚上-wan3shang5",
+              "pinyin": "wǎnshang"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "wordId": "w-吃-chi1",
+              "pinyin": "chī"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "wordId": "w-什么-shen2me5",
+              "pinyin": "shénme"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "At noon I called Dad and asked what he wanted to eat that evening.",
+            "es": "Al mediodía llamé a papá y le pregunté qué quería cenar."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u15-s4",
+          "hanzi": "他说他想吃米饭和菜。",
+          "pinyin": "tā shuō tā xiǎng chī mǐfàn hé cài.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "wordId": "w-说-shuo1",
+              "pinyin": "shuō"
+            },
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "wordId": "w-吃-chi1",
+              "pinyin": "chī"
+            },
+            {
+              "kind": "word",
+              "text": "米饭",
+              "wordId": "w-米饭-mi3fan4",
+              "pinyin": "mǐfàn"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "菜",
+              "wordId": "w-菜-cai4",
+              "pinyin": "cài"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "He said he wanted rice and something to go with it.",
+            "es": "Dijo que quería arroz y algo para acompañarlo."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read25-ev3-u15-s5",
+          "hanzi": "晚上我们在家吃饭，也说了今天的事。",
+          "pinyin": "wǎnshang wǒmen zài jiā chīfàn, yě shuō le jīntiān de shì.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "晚上",
+              "wordId": "w-晚上-wan3shang5",
+              "pinyin": "wǎnshang"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "support",
+              "text": "吃饭",
+              "supportId": "w-吃饭-chi1fan4",
+              "pinyin": "chīfàn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "wordId": "w-说-shuo1",
+              "pinyin": "shuō"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "今天",
+              "wordId": "w-今天-jin1tian1",
+              "pinyin": "jīntiān"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "事",
+              "wordId": "w-事-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "That evening we ate at home and talked about our day.",
+            "es": "Por la noche comimos en casa y hablamos de lo que pasó durante el día."
+          },
+          "review": "pending"
+        }
+      ],
+      "review": "pending",
+      "question": {
+        "prompt": {
+          "id": "read25-ev3-u15-question",
+          "hanzi": "爸爸几点下班？",
+          "pinyin": "bàba jǐ diǎn xiàbān?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "爸爸",
+              "wordId": "w-爸爸-ba4ba5",
+              "pinyin": "bàba"
+            },
+            {
+              "kind": "word",
+              "text": "几",
+              "wordId": "w-几-ji3",
+              "pinyin": "jǐ"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "wordId": "w-点-dian3",
+              "pinyin": "diǎn"
+            },
+            {
+              "kind": "word",
+              "text": "下班",
+              "wordId": "w-下班-xia4ban1",
+              "pinyin": "xiàbān"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "level": "everyday-situations-2025",
+          "translation": {
+            "en": "What time does Dad finish work?",
+            "es": "¿A qué hora sale papá del trabajo?"
+          },
+          "review": "pending"
+        },
+        "choices": [
+          {
+            "id": "read25-ev3-u15-answer-1",
+            "hanzi": "九点",
+            "pinyin": "jiǔ diǎn",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "九",
+                "wordId": "w-九-jiu3",
+                "pinyin": "jiǔ"
+              },
+              {
+                "kind": "word",
+                "text": "点",
+                "wordId": "w-点-dian3",
+                "pinyin": "diǎn"
+              }
+            ],
+            "level": "everyday-situations-2025",
+            "translation": {
+              "en": "Nine o'clock",
+              "es": "A las nueve"
+            },
+            "review": "pending"
+          },
+          {
+            "id": "read25-ev3-u15-answer-2",
+            "hanzi": "五点",
+            "pinyin": "wǔ diǎn",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "五",
+                "wordId": "w-五-wu3",
+                "pinyin": "wǔ"
+              },
+              {
+                "kind": "word",
+                "text": "点",
+                "wordId": "w-点-dian3",
+                "pinyin": "diǎn"
+              }
+            ],
+            "level": "everyday-situations-2025",
+            "translation": {
+              "en": "Five o'clock",
+              "es": "A las cinco"
+            },
+            "review": "pending"
+          },
+          {
+            "id": "read25-ev3-u15-answer-3",
+            "hanzi": "七点",
+            "pinyin": "qī diǎn",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "七",
+                "wordId": "w-七-qi1",
+                "pinyin": "qī"
+              },
+              {
+                "kind": "word",
+                "text": "点",
+                "wordId": "w-点-dian3",
+                "pinyin": "diǎn"
+              }
+            ],
+            "level": "everyday-situations-2025",
+            "translation": {
+              "en": "Seven o'clock",
+              "es": "A las siete"
+            },
+            "review": "pending"
+          }
+        ],
+        "answer": 1,
+        "review": "pending"
+      }
+    }
+  ]
+}

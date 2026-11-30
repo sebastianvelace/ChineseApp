@@ -20,8 +20,8 @@ export function defaultReaderPrefs(): ReaderPrefs {
   return { pinyin: true, traditional: false, spaces: false, size: 1, speed: 0.75 };
 }
 export const PROGRESS_SCHEMA_VERSION = 3;
-/** Bumped when the 2025 course was reordered by theme. Older saves restore their vocabulary once. */
-export const CURRICULUM_REVISION = 2;
+/** Revision 2 reordered HSK 1, and revision 3 introduced the independent Everyday route. */
+export const CURRICULUM_REVISION = 3;
 export type XpEvent = { id: string; amount: number; at: string };
 export type Passed = { ratio: number | null; at: string };
 export type ReviewRow = { id: string; itemId: string; cardType: CardType; rating: number; at: string; source: "lesson" | "review" | "practice" };

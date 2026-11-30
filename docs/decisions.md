@@ -2,6 +2,13 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Phase 2.5, section 8 (HSK 1 practice and Everyday situations)
+
+- **Grammar.** Eight key points explain two common errors each and offer a sentence-choice exercise alongside cloze and ordering. Distractors only rearrange the example's tokens, so they introduce no new vocabulary. Six paired sentences change the position of 了 and give a concrete context for each meaning. Neutral adjectival predicates use 很 or another appropriate degree marker. A bare adjective can work in an explicit contrast or a reply with context.
+- **Readings.** Every reading attached to an active unit after unit 10 contains 60–150 Han characters and at least 98% known words. Titles, IDs and saved reading marks still resolve. New lines and the three readings written for the Everyday situations are pending native review.
+- **Everyday.** The active path orders 18 situations, including ordering breakfast before describing ages, shopping before dates and directions, and making phone calls before planning the time of day. It retains all 300 HSK 1 entries and 70 grammar points. Only 17 of 75 lessons share an identical vocabulary set with an HSK lesson, measured across the whole course. It uses 18 newly written dialogues and keeps the four previously recovered readings available.
+- **Saved progress.** Revision 3 archives the previous Everyday path with its original routes and IDs. Earlier Everyday passes restore their vocabulary. A new lesson is credited only when all its targets have earlier evidence. Import does not rewrite XP events or FSRS schedules.
+
 ## Phase 2.5, section 7 (CI sign-in check)
 
 - **Optional accounts in E2E.** Playwright uses Next's environment loader to match the app's mode and passes only a boolean to the sign-in test. With both public Supabase values configured, the test requires the Google button. Without them, it checks that the button is absent. Both modes require the guest link to onboarding. The CI workflow keeps running without Supabase keys.
@@ -52,7 +59,7 @@ Choices made where the plan left room. Newest phase first.
 - **Rule used to place words.** A word may only move earlier than, or stay in, the unit of the first dialogue or reading that uses it, so no authored text had to change. Inside that limit each word sits in the lesson with its theme. Everyday-critical words come early (这 那 这个 那个 in unit 3, 喜欢 爱 in unit 2, 水 吃饭 会 能 in unit 7, 工作 in unit 3, 住 在 in unit 5). A test keeps `coreEarly` before unit 8 in both routes.
 - **Themes.** Each taught word has a `theme` in the lexicon and each unit lists the themes it allows, always plus `general` for function words (的 了 都 比…). `npm run validate:themes` warns when a lesson has more than one word outside its unit's themes and fails with more than two. The tags were assigned from the lesson plan, so the check guards future edits rather than judging the plan itself.
 - **Sentences and grammar.** Lesson sentences are the ones that first become readable in that lesson, at least two per lesson. The 70 syllabus points were matched to lessons so that every example sentence is readable there, keeping each as close as possible to its old position, with at most one point per lesson. Grammar-exercise distractors that were not yet taught were replaced with known words (10 in total).
-- **Everyday route.** It still shares the lesson plan and keeps its own unit order (shopping after unit 8). Section 8 gives it its own order.
+- **Everyday route.** The revision 2 path shared HSK's lesson plan and moved shopping after unit 8. Revision 3 replaced the active route in section 8 and kept revision 2 available through its original IDs.
 - **Old saves.** Progress carries `curriculumRev`. A save without it (revision 1) is migrated once. Every word taught by a lesson passed under the old order is marked seen, so cards and schedules stay. A unit finished under the old order stays finished, including its fifth lesson where one was added. The merged units only count as finished when both old halves were. Revision 1 lesson contents are kept in `content/legacy/h25-v1-lessons.json`.
 - **Writing.** Each glyph of the shared list of 100 is practiced in the lesson that introduces a word with it, two per lesson. The last lesson introduces 地 为 过 比 together and practices all four.
 

@@ -35,7 +35,7 @@ test("a passed lesson counts in either track, while a reader word only counts in
   assert.equal(progress.learned, 4);
   assert.equal(progress.inReview, 5);
   assert.equal(progress.unseen, 295);
-  assert.equal(progress.units[0].id, "ev25-u01");
+  assert.equal(progress.units[0].id, "ev3-u01");
   assert.equal(progress.units[0].learned, 4);
   assert.equal(progress.units[0].words.find(({ wordId }) => wordId === learnedId)?.practiceId, learnedId);
   assert.equal(progress.units[0].words.find(({ wordId }) => wordId === "w-我-wo3")?.learned, false);

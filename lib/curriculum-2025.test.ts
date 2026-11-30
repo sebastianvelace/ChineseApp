@@ -86,3 +86,20 @@ test("each lesson has its own title, never the unit's", () => {
     }
   }
 });
+
+test("the Everyday route has independent situations, dialogues and lesson vocabulary groupings", () => {
+  const [hsk, everyday] = allTracks();
+  const signature = (ids: string[]) => [...ids].sort().join("|");
+  const hskLessons = hsk.levels[0].units.flatMap((unit) => unit.lessons);
+  const everydayUnits = everyday.levels[0].units;
+  const hskSignatures = new Set(hskLessons.map((lesson) => signature(lessonTargets(lesson))));
+  const everydayLessons = everydayUnits.flatMap((unit) => unit.lessons);
+  const shared = everydayLessons.filter((lesson) => hskSignatures.has(signature(lessonTargets(lesson))));
+  assert.ok(shared.length / everydayLessons.length <= .30, `${shared.length}/${everydayLessons.length} matched`);
+  assert.ok(everydayUnits.every((unit) => unit.review.dialogueId === `${unit.id}-dialogue`));
+  assert.equal(new Set(everydayLessons.map((lesson) => lesson.title.es)).size, everydayLessons.length);
+  assert.ok(everydayUnits.find((unit) => unit.title.es.includes("precios"))!.order < 10);
+  for (const id of ["read-name", "read-dates", "read-shop", "read-beijing"]) {
+    assert.ok(everydayUnits.some((unit) => readingsForUnit(unit.id).some((row) => row.id === id)), id);
+  }
+});
