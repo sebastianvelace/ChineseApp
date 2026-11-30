@@ -4,7 +4,11 @@
  * It prints every word it cannot resolve instead of guessing.
  */
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { units, points } from "./hsk2-units.mjs";
+import * as first from "./hsk2-units.mjs";
+import * as second from "./hsk2-units-b.mjs";
+
+const units = [...first.units, ...second.units];
+const points = { ...first.points, ...second.points };
 import { vocabulary, segment, tokenPinyin, sentencePinyin } from "../validate/linguistic.mjs";
 
 const LEVEL = "hsk2-2025";
@@ -80,14 +84,16 @@ for (const unit of units) {
       sentenceIds.push(id);
     });
 
-    const point = lesson.point ? points[lesson.point] : undefined;
-    if (point) {
-      const exampleIds = point.examples.map((row, index) => {
-        const id = `${lesson.point}-example-${index + 1}`;
+    const pointIds = [lesson.point, ...(lesson.morePoints ?? [])].filter(Boolean);
+    const point = pointIds.length ? points[pointIds[0]] : undefined;
+    for (const pointId of pointIds) {
+      if (!points[pointId]) { unknown.push(`${lessonId}: point ${pointId} has no data`); continue; }
+      const exampleIds = points[pointId].examples.map((row, index) => {
+        const id = `${pointId}-example-${index + 1}`;
         sentences.push(sentence(id, row));
         return id;
       });
-      pointEntries.set(lesson.point, { point, lessonId, exampleIds, targetIds: targets.map((word) => word.id) });
+      pointEntries.set(pointId, { point: points[pointId], lessonId, exampleIds, targetIds: targets.map((word) => word.id) });
     }
     const note = point
       ? { id: `${lessonId}-use`, title: point.title, body: point.explanation, pattern: point.patterns[0] }
@@ -96,6 +102,7 @@ for (const unit of units) {
       id: lessonId, kind: "lesson", order: li + 1, presentation: "standard", title: lesson.title,
       targetWordIds: targets.map((word) => word.id), supportTargetIds: [], grammar: note, sentenceIds,
       writing: [], estimatedMinutes: 5, ...(lesson.point ? { grammarPointId: lesson.point } : {}),
+      ...(lesson.morePoints?.length ? { extraGrammarPointIds: lesson.morePoints } : {}),
     });
   }
 
@@ -115,7 +122,7 @@ for (const unit of units) {
 
   curriculumUnits.push({
     id: unitId, slug: `topic-${19 + unit.n - 1}`, trackId: "hsk", levelId: LEVEL, order: 18 + unit.n,
-    title: unit.title, icon: unit.icon, color: "blue", themes: THEMES[unit.n - 1],
+    title: unit.title, icon: unit.icon, color: "blue", themes: unit.themes ?? THEMES[unit.n - 1],
     requiresUnitId: unit.n === 1 ? "h25-u18" : `h2-u${pad(unit.n - 1)}`,
     teacherTalk: { id: `${unitId}-tt`, kind: "teacherTalk", title: unit.talk.title, body: unit.talk.body, checks: [], estimatedMinutes: 2, review: "pending" },
     review: {
@@ -134,12 +141,12 @@ function exercisesFor(entry, sentenceById) {
   entry.exampleIds.forEach((id, index) => {
     const row = sentenceById.get(id);
     const content = contentIndex(row);
-    const blank = entry.point.blank;
+    const blank = Array.isArray(entry.point.blank) ? entry.point.blank[index] : entry.point.blank;
     let at = content.findIndex((token) => token.text === blank);
     if (at < 0) at = content.findIndex((token) => entry.targetIds.includes(token.wordId ?? token.supportId));
     if (at < 0) { unknown.push(`${id}: no token to blank`); return; }
     const answer = content[at].text;
-    const pool = [...answer].length === 1 ? POOL_ONE : POOL_TWO;
+    const pool = [...(entry.point.distract ?? []), ...([...answer].length === 1 ? POOL_ONE : POOL_TWO)];
     const present = new Set(content.map((token) => token.text));
     const wrong = pool.filter((text) => text !== answer && !present.has(text)).slice(index, index + 2);
     const options = [...wrong]; options.splice(index % 3, 0, answer);

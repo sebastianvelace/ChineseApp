@@ -2109,6 +2109,1095 @@
         }
       ],
       "review": "pending"
+    },
+    {
+      "id": "read2-05",
+      "level": "hsk2-2025",
+      "topic": "daily",
+      "unitIds": [
+        "h2-u05"
+      ],
+      "emoji": "👵",
+      "title": {
+        "zh": "我的家",
+        "es": "Mi familia",
+        "en": "My family"
+      },
+      "summary": {
+        "es": "Presentar a la familia.",
+        "en": "Introducing the family."
+      },
+      "sentences": [
+        {
+          "id": "read2-05-s1",
+          "hanzi": "我家有六个人，有爷爷、奶奶、爸爸、妈妈、我和妹妹。",
+          "pinyin": "wǒ jiā yǒu liù gè rén, yǒu yéye, nǎinai, bàba, māma, wǒ hé mèimei.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "六",
+              "wordId": "w-六-liu4",
+              "pinyin": "liù"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "人",
+              "wordId": "w-人-ren2",
+              "pinyin": "rén"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "爷爷",
+              "wordId": "w-爷爷-ye2ye5",
+              "pinyin": "yéye"
+            },
+            {
+              "kind": "punct",
+              "text": "、"
+            },
+            {
+              "kind": "word",
+              "text": "奶奶",
+              "wordId": "w-奶奶-nai3nai5",
+              "pinyin": "nǎinai"
+            },
+            {
+              "kind": "punct",
+              "text": "、"
+            },
+            {
+              "kind": "word",
+              "text": "爸爸",
+              "wordId": "w-爸爸-ba4ba5",
+              "pinyin": "bàba"
+            },
+            {
+              "kind": "punct",
+              "text": "、"
+            },
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "wordId": "w-妈妈-ma1ma5",
+              "pinyin": "māma"
+            },
+            {
+              "kind": "punct",
+              "text": "、"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "妹妹",
+              "wordId": "w-妹妹-mei4mei5",
+              "pinyin": "mèimei"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "There are six of us: Grandpa, Grandma, Dad, Mom, my sister and me.",
+            "es": "En mi casa somos seis: abuelo, abuela, papá, mamá, mi hermana y yo."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-05-s2",
+          "hanzi": "爷爷是医生，奶奶是老师。",
+          "pinyin": "yéye shì yīshēng, nǎinai shì lǎoshī.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "爷爷",
+              "wordId": "w-爷爷-ye2ye5",
+              "pinyin": "yéye"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "医生",
+              "wordId": "w-医生-yi1sheng1",
+              "pinyin": "yīshēng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "奶奶",
+              "wordId": "w-奶奶-nai3nai5",
+              "pinyin": "nǎinai"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "老师",
+              "wordId": "w-老师-lao3shi1",
+              "pinyin": "lǎoshī"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "Grandpa is a doctor and Grandma is a teacher.",
+            "es": "Mi abuelo es médico y mi abuela es maestra."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-05-s3",
+          "hanzi": "他们都七十岁了，每天都很忙。",
+          "pinyin": "tāmen dōu qī shí suì le, měi tiān dōu hěn máng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "他们",
+              "wordId": "w-他们-ta1men5",
+              "pinyin": "tāmen"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "七",
+              "wordId": "w-七-qi1",
+              "pinyin": "qī"
+            },
+            {
+              "kind": "word",
+              "text": "十",
+              "wordId": "w-十-shi2",
+              "pinyin": "shí"
+            },
+            {
+              "kind": "word",
+              "text": "岁",
+              "wordId": "w-岁-sui4",
+              "pinyin": "suì"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "每",
+              "wordId": "w-每-mei3",
+              "pinyin": "měi"
+            },
+            {
+              "kind": "word",
+              "text": "天",
+              "wordId": "w-天-tian1",
+              "pinyin": "tiān"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "忙",
+              "wordId": "w-忙-mang2",
+              "pinyin": "máng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "They are both seventy and busy every day.",
+            "es": "Los dos tienen setenta años y cada día están muy ocupados."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-05-s4",
+          "hanzi": "我是男孩儿，妹妹是女孩儿。",
+          "pinyin": "wǒ shì nánháir, mèimei shì nǚháir.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "男孩儿",
+              "wordId": "w-男孩儿-nan2hai2r",
+              "pinyin": "nánháir"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "妹妹",
+              "wordId": "w-妹妹-mei4mei5",
+              "pinyin": "mèimei"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "女孩儿",
+              "wordId": "w-女孩儿-nv3hai2r",
+              "pinyin": "nǚháir"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "I am a boy and my sister is a girl.",
+            "es": "Yo soy un niño y mi hermana es una niña."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-05-s5",
+          "hanzi": "妹妹是小孩儿，她自己不会打开门。",
+          "pinyin": "mèimei shì xiǎoháir, tā zìjǐ bú huì dǎkāi mén.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "妹妹",
+              "wordId": "w-妹妹-mei4mei5",
+              "pinyin": "mèimei"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "小孩儿",
+              "wordId": "w-小孩儿-xiao3hai2r",
+              "pinyin": "xiǎoháir"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "自己",
+              "wordId": "w-自己-zi4ji3",
+              "pinyin": "zìjǐ"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bú"
+            },
+            {
+              "kind": "word",
+              "text": "会",
+              "wordId": "w-会-hui4",
+              "pinyin": "huì"
+            },
+            {
+              "kind": "word",
+              "text": "打开",
+              "wordId": "w-打开-da3kai1",
+              "pinyin": "dǎkāi"
+            },
+            {
+              "kind": "word",
+              "text": "门",
+              "wordId": "w-门-men2",
+              "pinyin": "mén"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "My sister is little and cannot open the door by herself.",
+            "es": "Mi hermana es pequeña y no sabe abrir la puerta sola."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-05-s6",
+          "hanzi": "我经常帮她打开门。",
+          "pinyin": "wǒ jīngcháng bāng tā dǎkāi mén.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "经常",
+              "wordId": "w-经常-jing1chang2",
+              "pinyin": "jīngcháng"
+            },
+            {
+              "kind": "word",
+              "text": "帮",
+              "wordId": "w-帮-bang1",
+              "pinyin": "bāng"
+            },
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "打开",
+              "wordId": "w-打开-da3kai1",
+              "pinyin": "dǎkāi"
+            },
+            {
+              "kind": "word",
+              "text": "门",
+              "wordId": "w-门-men2",
+              "pinyin": "mén"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "I often help her open the door.",
+            "es": "Con frecuencia la ayudo a abrir la puerta."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-05-s7",
+          "hanzi": "奶奶让我告诉妹妹：别拿这么多东西。",
+          "pinyin": "nǎinai àng wǒ gàosu mèimei: bié ná zhème duō dōngxi.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "奶奶",
+              "wordId": "w-奶奶-nai3nai5",
+              "pinyin": "nǎinai"
+            },
+            {
+              "kind": "word",
+              "text": "让",
+              "wordId": "w-让-ang4",
+              "pinyin": "àng"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "告诉",
+              "wordId": "w-告诉-gao4su5",
+              "pinyin": "gàosu"
+            },
+            {
+              "kind": "word",
+              "text": "妹妹",
+              "wordId": "w-妹妹-mei4mei5",
+              "pinyin": "mèimei"
+            },
+            {
+              "kind": "punct",
+              "text": "："
+            },
+            {
+              "kind": "word",
+              "text": "别",
+              "wordId": "w-别-bie2",
+              "pinyin": "bié"
+            },
+            {
+              "kind": "word",
+              "text": "拿",
+              "wordId": "w-拿-na2",
+              "pinyin": "ná"
+            },
+            {
+              "kind": "word",
+              "text": "这么",
+              "wordId": "w-这么-zhe4me5",
+              "pinyin": "zhème"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "wordId": "w-多-duo1",
+              "pinyin": "duō"
+            },
+            {
+              "kind": "word",
+              "text": "东西",
+              "wordId": "w-东西-dong1xi5",
+              "pinyin": "dōngxi"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "Grandma asks me to tell my sister not to carry so many things.",
+            "es": "Mi abuela me pide que le diga a mi hermana que no lleve tantas cosas."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-05-s8",
+          "hanzi": "我们都很快乐。",
+          "pinyin": "wǒmen dōu hěn kuàilè.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "快乐",
+              "wordId": "w-快乐-kuai4le4",
+              "pinyin": "kuàilè"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "We are all happy.",
+            "es": "Todos somos felices."
+          },
+          "review": "pending"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "read2-06",
+      "level": "hsk2-2025",
+      "topic": "daily",
+      "unitIds": [
+        "h2-u06"
+      ],
+      "emoji": "🛍️",
+      "title": {
+        "zh": "去商场",
+        "es": "Al centro comercial",
+        "en": "A trip to the mall"
+      },
+      "summary": {
+        "es": "De compras con mamá.",
+        "en": "Shopping with Mom."
+      },
+      "sentences": [
+        {
+          "id": "read2-06-s1",
+          "hanzi": "今天我和妈妈去商场。",
+          "pinyin": "jīntiān wǒ hé māma qù shāngchǎng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "wordId": "w-今天-jin1tian1",
+              "pinyin": "jīntiān"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "wordId": "w-妈妈-ma1ma5",
+              "pinyin": "māma"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "商场",
+              "wordId": "w-商场-shang1chang3",
+              "pinyin": "shāngchǎng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "Today Mom and I go to the mall.",
+            "es": "Hoy voy con mi mamá al centro comercial."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-06-s2",
+          "hanzi": "商场里有好多人。",
+          "pinyin": "shāngchǎng lǐ yǒu hǎo duō rén.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "商场",
+              "wordId": "w-商场-shang1chang3",
+              "pinyin": "shāngchǎng"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "wordId": "w-里-li3",
+              "pinyin": "lǐ"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "wordId": "w-多-duo1",
+              "pinyin": "duō"
+            },
+            {
+              "kind": "word",
+              "text": "人",
+              "wordId": "w-人-ren2",
+              "pinyin": "rén"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "There are a great many people in the mall.",
+            "es": "En el centro comercial hay muchísima gente."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-06-s3",
+          "hanzi": "我想买一条黑色的裤子。",
+          "pinyin": "wǒ xiǎng mǎi yì tiáo hēisè de kùzi.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "wordId": "w-买-mai3",
+              "pinyin": "mǎi"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yì"
+            },
+            {
+              "kind": "word",
+              "text": "条",
+              "wordId": "w-条-tiao2",
+              "pinyin": "tiáo"
+            },
+            {
+              "kind": "word",
+              "text": "黑色",
+              "wordId": "w-黑色-hei1se4",
+              "pinyin": "hēisè"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "裤子",
+              "wordId": "w-裤子-ku4zi5",
+              "pinyin": "kùzi"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "I want to buy a pair of black trousers.",
+            "es": "Quiero comprar unos pantalones negros."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-06-s4",
+          "hanzi": "妈妈想给奶奶买一块手表。",
+          "pinyin": "māma xiǎng gěi nǎinai mǎi yí kuài shǒubiǎo.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "wordId": "w-妈妈-ma1ma5",
+              "pinyin": "māma"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "给",
+              "wordId": "w-给-gei3",
+              "pinyin": "gěi"
+            },
+            {
+              "kind": "word",
+              "text": "奶奶",
+              "wordId": "w-奶奶-nai3nai5",
+              "pinyin": "nǎinai"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "wordId": "w-买-mai3",
+              "pinyin": "mǎi"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "块",
+              "wordId": "w-块-kuai4",
+              "pinyin": "kuài"
+            },
+            {
+              "kind": "word",
+              "text": "手表",
+              "wordId": "w-手表-shou3biao3",
+              "pinyin": "shǒubiǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "Mom wants to buy Grandma a watch.",
+            "es": "Mi mamá quiere comprarle un reloj a mi abuela."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-06-s5",
+          "hanzi": "我们喝了一杯奶茶，也点了一包红茶。",
+          "pinyin": "wǒmen hē le yì bēi nǎichá, yě diǎn le yì bāo hóngchá.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "wordId": "w-喝-he1",
+              "pinyin": "hē"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yì"
+            },
+            {
+              "kind": "support",
+              "text": "杯",
+              "supportId": "w-杯-bei1",
+              "pinyin": "bēi"
+            },
+            {
+              "kind": "word",
+              "text": "奶茶",
+              "wordId": "w-奶茶-nai3cha2",
+              "pinyin": "nǎichá"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "wordId": "w-点-dian3-2",
+              "pinyin": "diǎn"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yì"
+            },
+            {
+              "kind": "word",
+              "text": "包",
+              "wordId": "w-包-bao1",
+              "pinyin": "bāo"
+            },
+            {
+              "kind": "word",
+              "text": "红茶",
+              "wordId": "w-红茶-hong2cha2",
+              "pinyin": "hóngchá"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "We had a milk tea and also ordered a pack of black tea.",
+            "es": "Tomamos un té con leche y también pedimos un paquete de té rojo."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-06-s6",
+          "hanzi": "我花了很多钱，也很高兴。",
+          "pinyin": "wǒ huā le hěn duō qián, yě hěn gāoxìng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "花",
+              "wordId": "w-花-hua1",
+              "pinyin": "huā"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "wordId": "w-多-duo1",
+              "pinyin": "duō"
+            },
+            {
+              "kind": "word",
+              "text": "钱",
+              "wordId": "w-钱-qian2",
+              "pinyin": "qián"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "高兴",
+              "wordId": "w-高兴-gao1xing4",
+              "pinyin": "gāoxìng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "I spent a lot of money and I am happy too.",
+            "es": "Gasté mucho dinero y también estoy contenta."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read2-06-s7",
+          "hanzi": "妈妈送给我一个白色的包。",
+          "pinyin": "māma sòng gěi wǒ yí gè báisè de bāo.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "wordId": "w-妈妈-ma1ma5",
+              "pinyin": "māma"
+            },
+            {
+              "kind": "word",
+              "text": "送",
+              "wordId": "w-送-song4",
+              "pinyin": "sòng"
+            },
+            {
+              "kind": "word",
+              "text": "给",
+              "wordId": "w-给-gei3",
+              "pinyin": "gěi"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "白色",
+              "wordId": "w-白色-bai2se4",
+              "pinyin": "báisè"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "包",
+              "wordId": "w-包-bao1",
+              "pinyin": "bāo"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk2-2025",
+          "translation": {
+            "en": "Mom gives me a white bag.",
+            "es": "Mi mamá me regala un bolso blanco."
+          },
+          "review": "pending"
+        }
+      ],
+      "review": "pending"
     }
   ]
 }

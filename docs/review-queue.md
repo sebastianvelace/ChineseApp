@@ -939,6 +939,172 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-6.4.4-1` 一 … 就 … (lesson h2-u04-l1)
 - Culture note `h2-u04-tt`
 
+## h2-u05
+
+- `h2-u05-l1-s1` 我奶奶很高兴。
+- `h2-u05-l1-s2` 我爷爷喜欢喝茶。
+- `h2-u05-l1-s3` 她的丈夫在医院工作。
+- `g25-2-6.3.1-1-example-1` 我爷爷是医生。
+- `g25-2-6.3.1-1-example-2` 这个杯子是新的。
+- `g25-2-6.3.1-1-example-3` 我的丈夫是北京人。
+- `g25-2-5.2-1-example-1` 今天星期五。
+- `g25-2-5.2-1-example-2` 我奶奶七十岁。
+- `g25-2-5.2-1-example-3` 我妻子北京人。
+- `h2-u05-l2-s1` 那个男孩儿很高。
+- `h2-u05-l2-s2` 这个女孩儿是我的同学。
+- `h2-u05-l2-s3` 小孩儿喜欢吃苹果。
+- `g25-2-2.6.1-1-example-1` 这位老师很好。
+- `g25-2-2.6.1-1-example-2` 他是一名学生。
+- `g25-2-2.6.1-1-example-3` 这间商店很大。
+- `g25-2-8.1-1-example-1` 我住七楼。
+- `g25-2-8.1-1-example-2` 今天十号。
+- `g25-2-8.1-1-example-3` 我在八号楼。
+- `h2-u05-l3-s1` 请帮我打开门。
+- `h2-u05-l3-s2` 他帮我拿了一本书。
+- `h2-u05-l3-s3` 你告诉我，他在哪儿？
+- `g25-2-6.3.6-1-example-1` 老师让我们读书。
+- `g25-2-6.3.6-1-example-2` 妈妈叫我打开门。
+- `g25-2-6.3.6-1-example-3` 请你告诉我。
+- `g25-2-2.2.3-1-example-1` 你能帮我一个忙吗？
+- `g25-2-2.2.3-1-example-2` 他帮了我一个忙。
+- `g25-2-2.2.3-1-example-3` 我想帮你的忙。
+- `h2-u05-l4-s1` 我想介绍我的朋友。
+- `h2-u05-l4-s2` 他每天都很忙。
+- `h2-u05-l4-s3` 这样做很好。
+- `g25-2-2.3.2-1-example-1` 我自己做饭。
+- `g25-2-2.3.2-1-example-2` 他想自己去北京。
+- `g25-2-2.3.2-1-example-3` 请你介绍一下自己。
+- `g25-2-2.3.3-1-example-1` 今天这么冷，别出门。
+- `g25-2-2.3.3-1-example-2` 他汉语说得那么好！
+- `g25-2-2.3.3-1-example-3` 我每天都这样学汉语。
+- `read2-05-s1` 我家有六个人，有爷爷、奶奶、爸爸、妈妈、我和妹妹。
+- `read2-05-s2` 爷爷是医生，奶奶是老师。
+- `read2-05-s3` 他们都七十岁了，每天都很忙。
+- `read2-05-s4` 我是男孩儿，妹妹是女孩儿。
+- `read2-05-s5` 妹妹是小孩儿，她自己不会打开门。
+- `read2-05-s6` 我经常帮她打开门。
+- `read2-05-s7` 奶奶让我告诉妹妹：别拿这么多东西。
+- `read2-05-s8` 我们都很快乐。
+- `h2-u05-dialogue-1` 这位是谁？
+- `h2-u05-dialogue-2` 这是我奶奶，那位是我爷爷。
+- `h2-u05-dialogue-3` 他们多大了？
+- `h2-u05-dialogue-4` 奶奶七十岁，爷爷七十二岁。
+- `h2-u05-dialogue-5` 请你告诉我，他们喜欢什么？
+- `h2-u05-dialogue-6` 他们喜欢喝茶。
+- `w-帮-bang1` 帮 (bāng)
+- `w-帮忙-bang1mang2` 帮忙 (bāngmáng)
+- `w-打开-da3kai1` 打开 (dǎkāi)
+- `w-告诉-gao4su5` 告诉 (gàosu)
+- `w-间-jian1` 间 (jiān)
+- `w-介绍-jie4shao4` 介绍 (jièshào)
+- `w-每-mei3` 每 (měi)
+- `w-名-ming2` 名 (míng)
+- `w-拿-na2` 拿 (ná)
+- `w-奶奶-nai3nai5` 奶奶 (nǎinai)
+- `w-那么-na4me5` 那么 (nàme)
+- `w-男孩儿-nan2hai2r` 男孩儿 (nánháir)
+- `w-那样-na4yang4` 那样 (nàyàng)
+- `w-女孩儿-nv3hai2r` 女孩儿 (nǚháir)
+- `w-妻子-qi1zi5` 妻子 (qīzi)
+- `w-让-ang4` 让 (àng)
+- `w-位-wei4` 位 (wèi)
+- `w-小孩儿-xiao3hai2r` 小孩儿 (xiǎoháir)
+- `w-爷爷-ye2ye5` 爷爷 (yéye)
+- `w-丈夫-zhang4fu5` 丈夫 (zhàngfu)
+- `w-这么-zhe4me5` 这么 (zhème)
+- `w-这样-zhe4yang4` 这样 (zhèyàng)
+- `w-自己-zi4ji3` 自己 (zìjǐ)
+- Grammar `g25-2-2.2.3-1` Verb-object words: 帮忙 (lesson h2-u05-l3)
+- Grammar `g25-2-2.3.2-1` 自己: oneself (lesson h2-u05-l4)
+- Grammar `g25-2-2.3.3-1` 这么, 那么, 这样, 那样, 每 (lesson h2-u05-l4)
+- Grammar `g25-2-2.6.1-1` Special measure words: 条, 位, 间, 名 (lesson h2-u05-l2)
+- Grammar `g25-2-5.2-1` Noun phrase as predicate (lesson h2-u05-l1)
+- Grammar `g25-2-6.3.1-1` 是 to describe: 是 … 的 (lesson h2-u05-l1)
+- Grammar `g25-2-6.3.6-1` Causing: 请 / 叫 / 让 (lesson h2-u05-l3)
+- Grammar `g25-2-8.1-1` Ordinals with number + measure word (lesson h2-u05-l2)
+- Culture note `h2-u05-tt`
+
+## h2-u06
+
+- `h2-u06-l1-s1` 我喜欢红色。
+- `h2-u06-l1-s2` 你喜欢什么颜色？
+- `h2-u06-l1-s3` 黑色的手机很贵。
+- `g25-2-3.1.2-1-example-1` 那个杯子是白色的。
+- `g25-2-3.1.2-1-example-2` 我要黑色的。
+- `g25-2-3.1.2-1-example-3` 这本书是我的，那本是他的。
+- `g25-2-5.3-1-example-1` 这是我买的衣服。
+- `g25-2-5.3-1-example-2` 她喜欢吃的东西很多。
+- `g25-2-5.3-1-example-3` 我妈妈做的菜很好吃。
+- `h2-u06-l2-s1` 我想喝一杯咖啡。
+- `h2-u06-l2-s2` 你点什么？
+- `h2-u06-l2-s3` 奶茶不太贵。
+- `g25-2-2.8.3-1-example-1` 我给你点一杯咖啡。
+- `g25-2-2.8.3-1-example-2` 老师给我们打电话。
+- `g25-2-2.8.3-1-example-3` 他给朋友买了一本书。
+- `g25-2-3.3.1-1-example-1` 我喜欢红茶、绿茶什么的。
+- `g25-2-3.3.1-1-example-2` 我们喝了咖啡、奶茶什么的。
+- `g25-2-3.3.1-1-example-3` 桌子上有书、杯子什么的。
+- `h2-u06-l3-s1` 我喜欢吃鱼。
+- `h2-u06-l3-s2` 这条鱼很大。
+- `h2-u06-l3-s3` 你吃肉吗？
+- `g25-2-2.6.1-2-example-1` 我买了两包红茶。
+- `g25-2-2.6.1-2-example-2` 他买了一包肉。
+- `g25-2-2.6.1-2-example-3` 请给我三包绿茶。
+- `g25-2-2.5-1-example-1` 他有一万块钱。
+- `g25-2-2.5-1-example-2` 商店里有好多人。
+- `g25-2-2.5-1-example-3` 我有十多本书。
+- `h2-u06-l4-s1` 商场里有很多衣服。
+- `h2-u06-l4-s2` 这条裤子很便宜。
+- `h2-u06-l4-s3` 我花了很多钱。
+- `g25-2-6.3.7-1-example-1` 我送给奶奶一块手表。
+- `g25-2-6.3.7-1-example-2` 他送给朋友一条裤子。
+- `g25-2-6.3.7-1-example-3` 老师送给我们一本书。
+- `g25-2-2.7.6-1-example-1` 你明天再来吧。
+- `g25-2-2.7.6-1-example-2` 请你再说一次。
+- `g25-2-2.7.6-1-example-3` 我们吃了饭就去商场。
+- `read2-06-s1` 今天我和妈妈去商场。
+- `read2-06-s2` 商场里有好多人。
+- `read2-06-s3` 我想买一条黑色的裤子。
+- `read2-06-s4` 妈妈想给奶奶买一块手表。
+- `read2-06-s5` 我们喝了一杯奶茶，也点了一包红茶。
+- `read2-06-s6` 我花了很多钱，也很高兴。
+- `read2-06-s7` 妈妈送给我一个白色的包。
+- `h2-u06-dialogue-1` 你想买什么颜色的裤子？
+- `h2-u06-dialogue-2` 我想要黑色的。
+- `h2-u06-dialogue-3` 这条怎么样？
+- `h2-u06-dialogue-4` 很好，多少钱？
+- `h2-u06-dialogue-5` 一百块。
+- `h2-u06-dialogue-6` 好，我买这条，明天再看手表。
+- `w-白色-bai2se4` 白色 (báisè)
+- `w-包-bao1` 包 (bāo)
+- `w-点-dian3-2` 点 (diǎn)
+- `w-黑色-hei1se4` 黑色 (hēisè)
+- `w-红茶-hong2cha2` 红茶 (hóngchá)
+- `w-红色-hong2se4` 红色 (hóngsè)
+- `w-花-hua1` 花 (huā)
+- `w-咖啡-ka1fei1` 咖啡 (kāfēi)
+- `w-裤子-ku4zi5` 裤子 (kùzi)
+- `w-绿茶-lv4cha2` 绿茶 (lǜchá)
+- `w-绿色-lv4se4` 绿色 (lǜsè)
+- `w-奶茶-nai3cha2` 奶茶 (nǎichá)
+- `w-肉-ou4` 肉 (òu)
+- `w-商场-shang1chang3` 商场 (shāngchǎng)
+- `w-手表-shou3biao3` 手表 (shǒubiǎo)
+- `w-送-song4` 送 (sòng)
+- `w-条-tiao2` 条 (tiáo)
+- `w-万-wan4` 万 (wàn)
+- `w-颜色-yan2se4` 颜色 (yánsè)
+- `w-鱼-yu2` 鱼 (yú)
+- Grammar `g25-2-2.5-1` 万, 好多 and 多 (lesson h2-u06-l3)
+- Grammar `g25-2-2.6.1-2` Borrowed measure words: 包 (lesson h2-u06-l3)
+- Grammar `g25-2-2.7.6-1` 再 and 就 (lesson h2-u06-l4)
+- Grammar `g25-2-2.8.3-1` 给: for someone (lesson h2-u06-l2)
+- Grammar `g25-2-3.1.2-1` The 的 phrase (lesson h2-u06-l1)
+- Grammar `g25-2-3.3.1-1` 什么的: and so on (lesson h2-u06-l2)
+- Grammar `g25-2-5.3-1` A verb or clause as modifier (lesson h2-u06-l1)
+- Grammar `g25-2-6.3.7-1` Giving: 送给 (lesson h2-u06-l4)
+- Culture note `h2-u06-tt`
+
 ## ev3-u01
 
 - `ev3-u01-practice-1` 您好。您是老师吗？
@@ -1382,11 +1548,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-好-hao3-2` 好 (hǎo)
 - `w-那-na4-2` 那 (nà)
 - `w-啊-a5` 啊 (a)
-- `w-白色-bai2se4` 白色 (báisè)
 - `w-班-ban1` 班 (bān)
-- `w-帮-bang1` 帮 (bāng)
-- `w-帮忙-bang1mang2` 帮忙 (bāngmáng)
-- `w-包-bao1` 包 (bāo)
 - `w-本子-ben3zi5` 本子 (běnzi)
 - `w-笔-bi3` 笔 (bǐ)
 - `w-不好意思-bu4hao3yi4si5` 不好意思 (bùhǎoyìsi)
@@ -1396,100 +1558,61 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-词-ci2` 词 (cí)
 - `w-从小-cong2xiao3` 从小 (cóngxiǎo)
 - `w-错-cuo4` 错 (cuò)
-- `w-打开-da3kai1` 打开 (dǎkāi)
 - `w-但-dan4` 但 (dàn)
 - `w-但是-dan4shi4` 但是 (dànshì)
 - `w-地-de5` 地 (de)
-- `w-点-dian3-2` 点 (diǎn)
 - `w-懂-dong3` 懂 (dǒng)
 - `w-饭馆-fan4guan3` 饭馆 (fànguǎn)
-- `w-告诉-gao4su5` 告诉 (gàosu)
 - `w-高中-gao1zhong1` 高中 (gāozhōng)
 - `w-跟-gen1` 跟 (gēn)
 - `w-过来-guo4lai2` 过来 (guòlái)
 - `w-过年-guo4nian2` 过年 (guònián)
 - `w-过去-guo4qu4` 过去 (guòqù)
-- `w-黑色-hei1se4` 黑色 (hēisè)
-- `w-红茶-hong2cha2` 红茶 (hóngchá)
-- `w-红色-hong2se4` 红色 (hóngsè)
-- `w-花-hua1` 花 (huā)
 - `w-花-hua1-2` 花 (huā)
 - `w-回来-hui2lai5` 回来 (huílai)
 - `w-回去-hui2qu5` 回去 (huíqu)
-- `w-间-jian1` 间 (jiān)
 - `w-教-jiao1` 教 (jiāo)
 - `w-教室-jiao4shi4` 教室 (jiàoshì)
 - `w-记得-ji4de5` 记得 (jìde)
-- `w-介绍-jie4shao4` 介绍 (jièshào)
 - `w-进-jin4` 进 (jìn)
 - `w-进去-jin4qu4` 进去 (jìnqù)
-- `w-咖啡-ka1fei1` 咖啡 (kāfēi)
 - `w-开始-kai1shi3` 开始 (kāishǐ)
 - `w-开学-kai1xue2` 开学 (kāixué)
 - `w-考-kao3` 考 (kǎo)
 - `w-考试-kao3shi4` 考试 (kǎoshì)
 - `w-可能-ke3neng2` 可能 (kěnéng)
-- `w-裤子-ku4zi5` 裤子 (kùzi)
-- `w-绿茶-lv4cha2` 绿茶 (lǜchá)
-- `w-绿色-lv4se4` 绿色 (lǜsè)
-- `w-每-mei3` 每 (měi)
 - `w-面-mian4` 面 (miàn)
-- `w-名-ming2` 名 (míng)
-- `w-拿-na2` 拿 (ná)
-- `w-奶茶-nai3cha2` 奶茶 (nǎichá)
-- `w-奶奶-nai3nai5` 奶奶 (nǎinai)
-- `w-那么-na4me5` 那么 (nàme)
-- `w-男孩儿-nan2hai2r` 男孩儿 (nánháir)
-- `w-那样-na4yang4` 那样 (nàyàng)
 - `w-鸟-niao3` 鸟 (niǎo)
-- `w-女孩儿-nv3hai2r` 女孩儿 (nǚháir)
 - `w-起来-qi3lai5` 起来 (qǐlai)
 - `w-晴-qing2` 晴 (qíng)
-- `w-妻子-qi1zi5` 妻子 (qīzi)
-- `w-让-ang4` 让 (àng)
-- `w-肉-ou4` 肉 (òu)
-- `w-商场-shang1chang3` 商场 (shāngchǎng)
 - `w-上来-shang4lai2` 上来 (shànglái)
 - `w-上去-shang4qu4` 上去 (shàngqù)
 - `w-上网-shang4wang3` 上网 (shàngwǎng)
 - `w-生日-sheng1i4` 生日 (shēngì)
 - `w-时-shi2` 时 (shí)
 - `w-事情-shi4qing5` 事情 (shìqing)
-- `w-手表-shou3biao3` 手表 (shǒubiǎo)
 - `w-书包-shu1bao1` 书包 (shūbāo)
-- `w-送-song4` 送 (sòng)
 - `w-虽然-sui1an2` 虽然 (suīán)
 - `w-所以-suo3yi3` 所以 (suǒyǐ)
 - `w-题-ti2` 题 (tí)
-- `w-条-tiao2` 条 (tiáo)
 - `w-完-wan2` 完 (wán)
-- `w-万-wan4` 万 (wàn)
 - `w-忘-wang4` 忘 (wàng)
 - `w-网上-wang3shang4` 网上 (wǎngshàng)
-- `w-位-wei4` 位 (wèi)
 - `w-为什么-wei4shen2me5` 为什么 (wèishénme)
 - `w-下来-xia4lai5` 下来 (xiàlai)
-- `w-小孩儿-xiao3hai2r` 小孩儿 (xiǎoháir)
 - `w-小时候-xiao3shi2hou5` 小时候 (xiǎoshíhou)
 - `w-下去-xia4qu4` 下去 (xiàqù)
 - `w-姓-xing4` 姓 (xìng)
 - `w-姓名-xing4ming2` 姓名 (xìngmíng)
 - `w-希望-xi1wang4` 希望 (xīwàng)
-- `w-颜色-yan2se4` 颜色 (yánsè)
-- `w-爷爷-ye2ye5` 爷爷 (yéye)
 - `w-阴-yin1` 阴 (yīn)
 - `w-因为-yin1wei4` 因为 (yīnwèi)
 - `w-意思-yi4si5` 意思 (yìsi)
 - `w-有时候-you3shi2hou5` 有时候 (yǒushíhou)
-- `w-鱼-yu2` 鱼 (yú)
-- `w-丈夫-zhang4fu5` 丈夫 (zhàngfu)
 - `w-着-zhe5` 着 (zhe)
-- `w-这么-zhe4me5` 这么 (zhème)
 - `w-正-zheng4` 正 (zhèng)
-- `w-这样-zhe4yang4` 这样 (zhèyàng)
 - `w-周-zhou1` 周 (zhōu)
 - `w-准备-zhun3bei4` 准备 (zhǔnbèi)
-- `w-自己-zi4ji3` 自己 (zìjǐ)
 
 ## hsk1-mock-01
 

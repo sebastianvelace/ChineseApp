@@ -840,6 +840,447 @@
           "estimatedMinutes": 5
         }
       ]
+    },
+    {
+      "id": "h2-u05",
+      "slug": "topic-23",
+      "trackId": "hsk",
+      "levelId": "hsk2-2025",
+      "order": 23,
+      "title": {
+        "es": "La familia y la casa",
+        "en": "Family and home"
+      },
+      "icon": "👵",
+      "color": "blue",
+      "themes": [
+        "home",
+        "work",
+        "general"
+      ],
+      "requiresUnitId": "h2-u04",
+      "teacherTalk": {
+        "id": "h2-u05-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para presentar a la familia se dice 我奶奶, 我爷爷 con 我 delante, sin 的. Con 位 y 名 se habla con más respeto de las personas.",
+          "en": "To introduce family say 我奶奶, 我爷爷 with 我 in front, with no 的. 位 and 名 speak of people with more respect."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h2-u05-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read2-05-s1",
+          "read2-05-s2",
+          "read2-05-s3",
+          "read2-05-s4",
+          "read2-05-s5",
+          "read2-05-s6",
+          "read2-05-s7",
+          "read2-05-s8"
+        ],
+        "dialogueId": "h2-u05-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h2-u05-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Los abuelos y la pareja",
+            "en": "Grandparents and spouse"
+          },
+          "targetWordIds": [
+            "w-奶奶-nai3nai5",
+            "w-爷爷-ye2ye5",
+            "w-丈夫-zhang4fu5",
+            "w-妻子-qi1zi5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u05-l1-use",
+            "title": {
+              "es": "是 para describir: 是……的",
+              "en": "是 to describe: 是 … 的"
+            },
+            "body": {
+              "es": "是 une un sujeto con lo que es o cómo es. Con un adjetivo o un nombre + 的 describe una característica: 这个杯子是新的.",
+              "en": "是 links a subject to what it is or what it is like. With an adjective or noun + 的 it describes a feature: 这个杯子是新的."
+            },
+            "pattern": "subject + 是 + noun"
+          },
+          "sentenceIds": [
+            "h2-u05-l1-s1",
+            "h2-u05-l1-s2",
+            "h2-u05-l1-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-6.3.1-1",
+          "extraGrammarPointIds": [
+            "g25-2-5.2-1"
+          ]
+        },
+        {
+          "id": "h2-u05-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Niños y clasificadores",
+            "en": "Children and measure words"
+          },
+          "targetWordIds": [
+            "w-男孩儿-nan2hai2r",
+            "w-女孩儿-nv3hai2r",
+            "w-小孩儿-xiao3hai2r",
+            "w-间-jian1",
+            "w-位-wei4",
+            "w-名-ming2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u05-l2-use",
+            "title": {
+              "es": "Clasificadores especiales: 条, 位, 间, 名",
+              "en": "Special measure words: 条, 位, 间, 名"
+            },
+            "body": {
+              "es": "Cada clasificador va con ciertos nombres: 位 para personas con respeto (一位老师), 名 para ocupaciones (一名学生), 间 para locales (一间商店) y 条 para cosas largas (一条鱼).",
+              "en": "Each measure word goes with certain nouns: 位 for respected people (一位老师), 名 for roles (一名学生), 间 for rooms and shops (一间商店) and 条 for long things (一条鱼)."
+            },
+            "pattern": "number + 位 / 名 / 间 / 条 + noun"
+          },
+          "sentenceIds": [
+            "h2-u05-l2-s1",
+            "h2-u05-l2-s2",
+            "h2-u05-l2-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.6.1-1",
+          "extraGrammarPointIds": [
+            "g25-2-8.1-1"
+          ]
+        },
+        {
+          "id": "h2-u05-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Ayudar y pedir",
+            "en": "Helping and asking"
+          },
+          "targetWordIds": [
+            "w-打开-da3kai1",
+            "w-帮-bang1",
+            "w-帮忙-bang1mang2",
+            "w-告诉-gao4su5",
+            "w-让-ang4",
+            "w-拿-na2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u05-l3-use",
+            "title": {
+              "es": "Pedir u ordenar: 请 / 叫 / 让",
+              "en": "Causing: 请 / 叫 / 让"
+            },
+            "body": {
+              "es": "请, 叫 y 让 piden a alguien que haga algo. La persona va entre los dos verbos: 老师让我们读书.",
+              "en": "请, 叫 and 让 ask someone to do something. The person sits between the two verbs: 老师让我们读书."
+            },
+            "pattern": "subject + 请 / 叫 / 让 + person + verb"
+          },
+          "sentenceIds": [
+            "h2-u05-l3-s1",
+            "h2-u05-l3-s2",
+            "h2-u05-l3-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-6.3.6-1",
+          "extraGrammarPointIds": [
+            "g25-2-2.2.3-1"
+          ]
+        },
+        {
+          "id": "h2-u05-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Por uno mismo",
+            "en": "On your own"
+          },
+          "targetWordIds": [
+            "w-介绍-jie4shao4",
+            "w-自己-zi4ji3",
+            "w-这么-zhe4me5",
+            "w-那么-na4me5",
+            "w-这样-zhe4yang4",
+            "w-那样-na4yang4",
+            "w-每-mei3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u05-l4-use",
+            "title": {
+              "es": "自己: uno mismo",
+              "en": "自己: oneself"
+            },
+            "body": {
+              "es": "自己 recalca que lo hace la propia persona, sin ayuda: 我自己做饭. También significa «propio»: 自己的家.",
+              "en": "自己 stresses that the person does it alone: 我自己做饭. It also means «own»: 自己的家."
+            },
+            "pattern": "subject + 自己 + verb"
+          },
+          "sentenceIds": [
+            "h2-u05-l4-s1",
+            "h2-u05-l4-s2",
+            "h2-u05-l4-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.3.2-1",
+          "extraGrammarPointIds": [
+            "g25-2-2.3.3-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h2-u06",
+      "slug": "topic-24",
+      "trackId": "hsk",
+      "levelId": "hsk2-2025",
+      "order": 24,
+      "title": {
+        "es": "Compras y colores",
+        "en": "Shopping and colours"
+      },
+      "icon": "🛍️",
+      "color": "blue",
+      "themes": [
+        "shopping",
+        "general"
+      ],
+      "requiresUnitId": "h2-u05",
+      "teacherTalk": {
+        "id": "h2-u06-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para pedir se usa 点 (点一杯咖啡) y para regalar 送给. Un clasificador de contenedor, como 包 o 杯, sirve para pedir bebidas y comida.",
+          "en": "To order use 点 (点一杯咖啡) and to give a present 送给. A container measure word such as 包 or 杯 works for ordering drinks and food."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h2-u06-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read2-06-s1",
+          "read2-06-s2",
+          "read2-06-s3",
+          "read2-06-s4",
+          "read2-06-s5",
+          "read2-06-s6",
+          "read2-06-s7"
+        ],
+        "dialogueId": "h2-u06-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h2-u06-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Colores",
+            "en": "Colours"
+          },
+          "targetWordIds": [
+            "w-红色-hong2se4",
+            "w-白色-bai2se4",
+            "w-黑色-hei1se4",
+            "w-绿色-lv4se4",
+            "w-颜色-yan2se4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u06-l1-use",
+            "title": {
+              "es": "Frase con 的",
+              "en": "The 的 phrase"
+            },
+            "body": {
+              "es": "Una palabra + 的 puede quedarse sola cuando ya se sabe de qué se habla: 红色的 es «el rojo», 我的 es «el mío».",
+              "en": "A word + 的 can stand alone when it is clear what is meant: 红色的 is «the red one», 我的 is «mine»."
+            },
+            "pattern": "noun / adjective + 的"
+          },
+          "sentenceIds": [
+            "h2-u06-l1-s1",
+            "h2-u06-l1-s2",
+            "h2-u06-l1-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-3.1.2-1",
+          "extraGrammarPointIds": [
+            "g25-2-5.3-1"
+          ]
+        },
+        {
+          "id": "h2-u06-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Té y café",
+            "en": "Tea and coffee"
+          },
+          "targetWordIds": [
+            "w-红茶-hong2cha2",
+            "w-绿茶-lv4cha2",
+            "w-奶茶-nai3cha2",
+            "w-咖啡-ka1fei1",
+            "w-点-dian3-2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u06-l2-use",
+            "title": {
+              "es": "给: para alguien",
+              "en": "给: for someone"
+            },
+            "body": {
+              "es": "给 + persona + verbo dice para quién se hace la acción: 我给你点一杯咖啡. Va antes del verbo.",
+              "en": "给 + person + verb says for whom the action is done: 我给你点一杯咖啡. It goes before the verb."
+            },
+            "pattern": "给 + person + verb"
+          },
+          "sentenceIds": [
+            "h2-u06-l2-s1",
+            "h2-u06-l2-s2",
+            "h2-u06-l2-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.8.3-1",
+          "extraGrammarPointIds": [
+            "g25-2-3.3.1-1"
+          ]
+        },
+        {
+          "id": "h2-u06-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Comida y cantidades",
+            "en": "Food and amounts"
+          },
+          "targetWordIds": [
+            "w-肉-ou4",
+            "w-鱼-yu2",
+            "w-包-bao1",
+            "w-条-tiao2",
+            "w-万-wan4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u06-l3-use",
+            "title": {
+              "es": "Clasificadores tomados de nombres: 包",
+              "en": "Borrowed measure words: 包"
+            },
+            "body": {
+              "es": "Algunos nombres hacen de clasificador: 包 (paquete) en 一包茶, y igual 杯 en 一杯茶.",
+              "en": "Some nouns act as measure words: 包 (pack) in 一包茶, like 杯 in 一杯茶."
+            },
+            "pattern": "number + 包 + noun"
+          },
+          "sentenceIds": [
+            "h2-u06-l3-s1",
+            "h2-u06-l3-s2",
+            "h2-u06-l3-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.6.1-2",
+          "extraGrammarPointIds": [
+            "g25-2-2.5-1"
+          ]
+        },
+        {
+          "id": "h2-u06-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "En el centro comercial",
+            "en": "At the mall"
+          },
+          "targetWordIds": [
+            "w-商场-shang1chang3",
+            "w-手表-shou3biao3",
+            "w-裤子-ku4zi5",
+            "w-送-song4",
+            "w-花-hua1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u06-l4-use",
+            "title": {
+              "es": "Dar algo a alguien: 送给",
+              "en": "Giving: 送给"
+            },
+            "body": {
+              "es": "Verbo + 给 + quien recibe + lo que se da: 我送给奶奶一块手表. El receptor va antes que el objeto.",
+              "en": "Verb + 给 + receiver + thing given: 我送给奶奶一块手表. The receiver comes before the object."
+            },
+            "pattern": "subject + 送给 + person + thing"
+          },
+          "sentenceIds": [
+            "h2-u06-l4-s1",
+            "h2-u06-l4-s2",
+            "h2-u06-l4-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-6.3.7-1",
+          "extraGrammarPointIds": [
+            "g25-2-2.7.6-1"
+          ]
+        }
+      ]
     }
   ]
 }

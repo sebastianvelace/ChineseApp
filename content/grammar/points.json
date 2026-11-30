@@ -5314,7 +5314,71 @@
       "id": "g25-2-2.2.3-1",
       "level": 2,
       "section": "2.2.3",
-      "officialText": "帮忙、游泳、跳舞、跑步"
+      "officialText": "帮忙、游泳、跳舞、跑步",
+      "title": {
+        "es": "Verbos con objeto: 帮忙",
+        "en": "Verb-object words: 帮忙"
+      },
+      "explanation": {
+        "es": "帮忙 ya contiene un objeto (忙), por eso no lleva otro detrás. Se inserta a quien se ayuda en medio: 帮我一个忙, 帮你的忙. Pasa igual con 游泳, 跳舞 y 跑步.",
+        "en": "帮忙 already holds an object (忙), so it cannot take another after it. You insert the person helped in the middle: 帮我一个忙, 帮你的忙. 游泳, 跳舞 and 跑步 work the same way."
+      },
+      "commonErrors": [
+        {
+          "es": "No añadas objeto detrás: 帮忙我 es incorrecto; di 帮我的忙.",
+          "en": "Do not add an object after: 帮忙我 is wrong; say 帮我的忙."
+        }
+      ],
+      "patterns": [
+        "帮 + person + 一个忙",
+        "帮 + person + 的忙"
+      ],
+      "examples": [
+        "g25-2-2.2.3-1-example-1",
+        "g25-2-2.2.3-1-example-2",
+        "g25-2-2.2.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u05-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.2.3-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "帮",
+            "让",
+            "请"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.2.3-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "请",
+            "帮",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.2.3-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "很",
+            "也",
+            "帮"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-2.2.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-2.3.1-1",
@@ -5326,13 +5390,142 @@
       "id": "g25-2-2.3.2-1",
       "level": 2,
       "section": "2.3.2",
-      "officialText": "自己"
+      "officialText": "自己",
+      "title": {
+        "es": "自己: uno mismo",
+        "en": "自己: oneself"
+      },
+      "explanation": {
+        "es": "自己 recalca que lo hace la propia persona, sin ayuda: 我自己做饭. También significa «propio»: 自己的家.",
+        "en": "自己 stresses that the person does it alone: 我自己做饭. It also means «own»: 自己的家."
+      },
+      "commonErrors": [
+        {
+          "es": "Va antes del verbo: 我做饭自己 es incorrecto.",
+          "en": "It goes before the verb: 我做饭自己 is wrong."
+        }
+      ],
+      "patterns": [
+        "subject + 自己 + verb",
+        "自己的 + noun"
+      ],
+      "examples": [
+        "g25-2-2.3.2-1-example-1",
+        "g25-2-2.3.2-1-example-2",
+        "g25-2-2.3.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u05-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.3.2-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "自己",
+            "现在",
+            "今天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.3.2-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "今天",
+            "自己",
+            "明天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.3.2-1-example-3",
+          "blankAt": 4,
+          "options": [
+            "明天",
+            "喜欢",
+            "自己"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-2.3.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-2.3.3-1",
       "level": 2,
       "section": "2.3.3",
-      "officialText": "那么、那样、这么、这样、每"
+      "officialText": "那么、那样、这么、这样、每",
+      "title": {
+        "es": "这么, 那么, 这样, 那样, 每",
+        "en": "这么, 那么, 这样, 那样, 每"
+      },
+      "explanation": {
+        "es": "这么 y 那么 van delante de un adjetivo y dan grado: 这么冷. 这样 y 那样 sustituyen una manera: 这样说. 每 va con un clasificador: 每天.",
+        "en": "这么 and 那么 go before an adjective and give degree: 这么冷. 这样 and 那样 stand for a manner: 这样说. 每 goes with a measure word: 每天."
+      },
+      "commonErrors": [
+        {
+          "es": "每 pide clasificador: di 每个人 o 每天, no 每人个.",
+          "en": "每 needs a measure word: say 每个人 or 每天."
+        }
+      ],
+      "patterns": [
+        "这么 / 那么 + adjective",
+        "这样 / 那样 + verb",
+        "每 + measure word"
+      ],
+      "examples": [
+        "g25-2-2.3.3-1-example-1",
+        "g25-2-2.3.3-1-example-2",
+        "g25-2-2.3.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u05-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.3.3-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "这么",
+            "这样",
+            "那样"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.3.3-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "那样",
+            "那么",
+            "这么"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.3.3-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "那么",
+            "很",
+            "每"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-2.3.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-2.4.1-1",
@@ -5344,19 +5537,210 @@
       "id": "g25-2-2.5-1",
       "level": 2,
       "section": "2.5",
-      "officialText": "万、好多、多"
+      "officialText": "万、好多、多",
+      "title": {
+        "es": "万, 好多 y 多",
+        "en": "万, 好多 and 多"
+      },
+      "explanation": {
+        "es": "万 es diez mil: 一万块. 好多 significa «muchísimos»: 好多人. 多 detrás de un número dice «y pico»: 十多个.",
+        "en": "万 is ten thousand: 一万块. 好多 means «a great many»: 好多人. 多 after a number means «and a bit more»: 十多个."
+      },
+      "commonErrors": [
+        {
+          "es": "No digas 很多多; 好多 ya es «muchos».",
+          "en": "Do not say 很多多; 好多 already means «many»."
+        }
+      ],
+      "patterns": [
+        "number + 万",
+        "好多 + noun",
+        "number + 多 + measure word"
+      ],
+      "examples": [
+        "g25-2-2.5-1-example-1",
+        "g25-2-2.5-1-example-2",
+        "g25-2-2.5-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u06-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.5-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "万",
+            "少",
+            "大"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.5-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "大",
+            "多",
+            "小"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.5-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "小",
+            "很",
+            "多"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-2.5-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-2.6.1-1",
       "level": 2,
       "section": "2.6.1",
-      "officialText": "（1）专用名量词：条、位、间、名"
+      "officialText": "（1）专用名量词：条、位、间、名",
+      "title": {
+        "es": "Clasificadores especiales: 条, 位, 间, 名",
+        "en": "Special measure words: 条, 位, 间, 名"
+      },
+      "explanation": {
+        "es": "Cada clasificador va con ciertos nombres: 位 para personas con respeto (一位老师), 名 para ocupaciones (一名学生), 间 para locales (一间商店) y 条 para cosas largas (一条鱼).",
+        "en": "Each measure word goes with certain nouns: 位 for respected people (一位老师), 名 for roles (一名学生), 间 for rooms and shops (一间商店) and 条 for long things (一条鱼)."
+      },
+      "commonErrors": [
+        {
+          "es": "No uses 个 para todo: 一位老师 es más cortés que 一个老师.",
+          "en": "Do not use 个 for everything: 一位老师 is more polite than 一个老师."
+        }
+      ],
+      "patterns": [
+        "number + 位 / 名 / 间 / 条 + noun"
+      ],
+      "examples": [
+        "g25-2-2.6.1-1-example-1",
+        "g25-2-2.6.1-1-example-2",
+        "g25-2-2.6.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u05-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.6.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "位",
+            "个",
+            "本"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.6.1-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "本",
+            "名",
+            "只"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.6.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "只",
+            "也",
+            "间"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-2.6.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-2.6.1-2",
       "level": 2,
       "section": "2.6.1",
-      "officialText": "（2）借用名量词：包"
+      "officialText": "（2）借用名量词：包",
+      "title": {
+        "es": "Clasificadores tomados de nombres: 包",
+        "en": "Borrowed measure words: 包"
+      },
+      "explanation": {
+        "es": "Algunos nombres hacen de clasificador: 包 (paquete) en 一包茶, y igual 杯 en 一杯茶.",
+        "en": "Some nouns act as measure words: 包 (pack) in 一包茶, like 杯 in 一杯茶."
+      },
+      "commonErrors": [
+        {
+          "es": "No uses 个 con 茶: 一个茶 se entiende «una taza» sólo hablando.",
+          "en": "Do not use 个 with 茶 in writing: 一个茶 is only casual speech."
+        }
+      ],
+      "patterns": [
+        "number + 包 + noun"
+      ],
+      "examples": [
+        "g25-2-2.6.1-2-example-1",
+        "g25-2-2.6.1-2-example-2",
+        "g25-2-2.6.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u06-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.6.1-2-example-1",
+          "blankAt": 4,
+          "options": [
+            "包",
+            "杯",
+            "个"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.6.1-2-example-2",
+          "blankAt": 4,
+          "options": [
+            "个",
+            "包",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.6.1-2-example-3",
+          "blankAt": 4,
+          "options": [
+            "很",
+            "也",
+            "包"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-2.6.1-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-2.6.2-1",
@@ -5714,7 +6098,71 @@
       "id": "g25-2-2.7.6-1",
       "level": 2,
       "section": "2.7.6",
-      "officialText": "再2、就1"
+      "officialText": "再2、就1",
+      "title": {
+        "es": "再 y 就",
+        "en": "再 and 就"
+      },
+      "explanation": {
+        "es": "再 + verbo es repetir la acción más adelante: 明天再来. 就 enlaza dos acciones seguidas: 吃了饭就去.",
+        "en": "再 + verb repeats the action later: 明天再来. 就 links two actions in a row: 吃了饭就去."
+      },
+      "commonErrors": [
+        {
+          "es": "再 es futuro; para el pasado usa 又.",
+          "en": "再 is for the future; for the past use 又."
+        }
+      ],
+      "patterns": [
+        "再 + verb",
+        "verb + 了 + object + 就 + verb"
+      ],
+      "examples": [
+        "g25-2-2.7.6-1-example-1",
+        "g25-2-2.7.6-1-example-2",
+        "g25-2-2.7.6-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u06-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.7.6-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "再",
+            "就",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.7.6-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "也",
+            "再",
+            "都"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.7.6-1-example-3",
+          "blankAt": 4,
+          "options": [
+            "很",
+            "也",
+            "就"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-2.7.6-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-2.7.7-1",
@@ -5933,7 +6381,70 @@
       "id": "g25-2-2.8.3-1",
       "level": 2,
       "section": "2.8.3",
-      "officialText": "给"
+      "officialText": "给",
+      "title": {
+        "es": "给: para alguien",
+        "en": "给: for someone"
+      },
+      "explanation": {
+        "es": "给 + persona + verbo dice para quién se hace la acción: 我给你点一杯咖啡. Va antes del verbo.",
+        "en": "给 + person + verb says for whom the action is done: 我给你点一杯咖啡. It goes before the verb."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo pongas después del verbo en este uso: 点给你咖啡 cambia el sentido.",
+          "en": "Do not put it after the verb in this use: 点给你咖啡 changes the meaning."
+        }
+      ],
+      "patterns": [
+        "给 + person + verb"
+      ],
+      "examples": [
+        "g25-2-2.8.3-1-example-1",
+        "g25-2-2.8.3-1-example-2",
+        "g25-2-2.8.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u06-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.8.3-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "给",
+            "和",
+            "在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.8.3-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "在",
+            "给",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-2.8.3-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "也",
+            "给"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-2.8.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-2.8.3-2",
@@ -5999,7 +6510,70 @@
       "id": "g25-2-3.1.2-1",
       "level": 2,
       "section": "3.1.2",
-      "officialText": "（1）“的”字短语"
+      "officialText": "（1）“的”字短语",
+      "title": {
+        "es": "Frase con 的",
+        "en": "The 的 phrase"
+      },
+      "explanation": {
+        "es": "Una palabra + 的 puede quedarse sola cuando ya se sabe de qué se habla: 红色的 es «el rojo», 我的 es «el mío».",
+        "en": "A word + 的 can stand alone when it is clear what is meant: 红色的 is «the red one», 我的 is «mine»."
+      },
+      "commonErrors": [
+        {
+          "es": "No repitas el nombre: 红色的杯子 sólo si hace falta; si no, 红色的.",
+          "en": "Do not repeat the noun when it is clear: 红色的 is enough."
+        }
+      ],
+      "patterns": [
+        "noun / adjective + 的"
+      ],
+      "examples": [
+        "g25-2-3.1.2-1-example-1",
+        "g25-2-3.1.2-1-example-2",
+        "g25-2-3.1.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u06-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.1.2-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "的",
+            "了",
+            "吗"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.1.2-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "吗",
+            "的",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.1.2-1-example-3",
+          "blankAt": 5,
+          "options": [
+            "很",
+            "也",
+            "的"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-3.1.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-3.1.2-2",
@@ -6035,7 +6609,70 @@
       "id": "g25-2-3.3.1-1",
       "level": 2,
       "section": "3.3.1",
-      "officialText": "什么的"
+      "officialText": "什么的",
+      "title": {
+        "es": "什么的: y cosas así",
+        "en": "什么的: and so on"
+      },
+      "explanation": {
+        "es": "什么的 va al final de una lista corta y significa «etcétera»: 红茶、绿茶什么的.",
+        "en": "什么的 goes at the end of a short list and means «and so on»: 红茶、绿茶什么的."
+      },
+      "commonErrors": [
+        {
+          "es": "Pon una lista antes: 我喜欢什么的 no tiene sentido.",
+          "en": "Put a list first: 我喜欢什么的 makes no sense."
+        }
+      ],
+      "patterns": [
+        "A、B + 什么的"
+      ],
+      "examples": [
+        "g25-2-3.3.1-1-example-1",
+        "g25-2-3.3.1-1-example-2",
+        "g25-2-3.3.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u06-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.3.1-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "什么",
+            "怎么",
+            "哪"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.3.1-1-example-2",
+          "blankAt": 5,
+          "options": [
+            "哪",
+            "什么",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-3.3.1-1-example-3",
+          "blankAt": 5,
+          "options": [
+            "现在",
+            "今天",
+            "什么"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-3.3.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-4-1",
@@ -6065,13 +6702,140 @@
       "id": "g25-2-5.2-1",
       "level": 2,
       "section": "5.2",
-      "officialText": "名词性短语作谓语"
+      "officialText": "名词性短语作谓语",
+      "title": {
+        "es": "Predicado nominal",
+        "en": "Noun phrase as predicate"
+      },
+      "explanation": {
+        "es": "Con la fecha, la edad o el origen se puede omitir 是: 今天星期五, 奶奶七十岁. Es el estilo normal al hablar.",
+        "en": "With dates, ages or origin you can leave out 是: 今天星期五, 奶奶七十岁. This is normal in speech."
+      },
+      "commonErrors": [
+        {
+          "es": "No hace falta 是 con la edad: 奶奶是七十岁 suena forzado.",
+          "en": "You do not need 是 with age: 奶奶是七十岁 sounds forced."
+        }
+      ],
+      "patterns": [
+        "subject + number + 岁",
+        "time / date as predicate"
+      ],
+      "examples": [
+        "g25-2-5.2-1-example-1",
+        "g25-2-5.2-1-example-2",
+        "g25-2-5.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u05-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.2-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "五",
+            "三",
+            "六"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.2-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "六",
+            "七",
+            "八"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.2-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "八",
+            "中国",
+            "北京"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-5.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-5.3-1",
       "level": 2,
       "section": "5.3",
-      "officialText": "动词或动词性短语、主谓短语作定语"
+      "officialText": "动词或动词性短语、主谓短语作定语",
+      "title": {
+        "es": "Verbo o frase como atributo",
+        "en": "A verb or clause as modifier"
+      },
+      "explanation": {
+        "es": "Un verbo o una oración corta + 的 describe el nombre que sigue: 我买的衣服 es «la ropa que compré».",
+        "en": "A verb or short clause + 的 describes the noun after it: 我买的衣服 is «the clothes I bought»."
+      },
+      "commonErrors": [
+        {
+          "es": "El nombre va al final: 衣服我买的 es incorrecto.",
+          "en": "The noun comes last: 衣服我买的 is wrong."
+        }
+      ],
+      "patterns": [
+        "verb / clause + 的 + noun"
+      ],
+      "examples": [
+        "g25-2-5.3-1-example-1",
+        "g25-2-5.3-1-example-2",
+        "g25-2-5.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u06-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.3-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "买",
+            "吃",
+            "看"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.3-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "喝",
+            "喜欢",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-5.3-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "喝",
+            "也",
+            "做"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-5.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-5.4.1-1",
@@ -6265,7 +7029,71 @@
       "id": "g25-2-6.3.1-1",
       "level": 2,
       "section": "6.3.1",
-      "officialText": "表示说明或特征"
+      "officialText": "表示说明或特征",
+      "title": {
+        "es": "是 para describir: 是……的",
+        "en": "是 to describe: 是 … 的"
+      },
+      "explanation": {
+        "es": "是 une un sujeto con lo que es o cómo es. Con un adjetivo o un nombre + 的 describe una característica: 这个杯子是新的.",
+        "en": "是 links a subject to what it is or what it is like. With an adjective or noun + 的 it describes a feature: 这个杯子是新的."
+      },
+      "commonErrors": [
+        {
+          "es": "No olvides 的 al describir: 这个杯子是新 queda incompleto.",
+          "en": "Do not drop 的 when describing: 这个杯子是新 sounds unfinished."
+        }
+      ],
+      "patterns": [
+        "subject + 是 + noun",
+        "subject + 是 + adjective / noun + 的"
+      ],
+      "examples": [
+        "g25-2-6.3.1-1-example-1",
+        "g25-2-6.3.1-1-example-2",
+        "g25-2-6.3.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u05-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.1-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "是",
+            "很",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.1-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "也",
+            "是",
+            "都"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.1-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "都",
+            "不",
+            "是"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-6.3.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-6.3.2-1",
@@ -6376,13 +7204,139 @@
       "id": "g25-2-6.3.6-1",
       "level": 2,
       "section": "6.3.6",
-      "officialText": "表使令：主语+请/叫/让……+宾语1+动词+宾语2"
+      "officialText": "表使令：主语+请/叫/让……+宾语1+动词+宾语2",
+      "title": {
+        "es": "Pedir u ordenar: 请 / 叫 / 让",
+        "en": "Causing: 请 / 叫 / 让"
+      },
+      "explanation": {
+        "es": "请, 叫 y 让 piden a alguien que haga algo. La persona va entre los dos verbos: 老师让我们读书.",
+        "en": "请, 叫 and 让 ask someone to do something. The person sits between the two verbs: 老师让我们读书."
+      },
+      "commonErrors": [
+        {
+          "es": "No repitas el sujeto: 老师让我们我们读书 es incorrecto.",
+          "en": "Do not repeat the subject: 老师让我们我们读书 is wrong."
+        }
+      ],
+      "patterns": [
+        "subject + 请 / 叫 / 让 + person + verb"
+      ],
+      "examples": [
+        "g25-2-6.3.6-1-example-1",
+        "g25-2-6.3.6-1-example-2",
+        "g25-2-6.3.6-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u05-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.6-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "让",
+            "请",
+            "叫"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.6-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "现在",
+            "打开",
+            "今天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.6-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "今天",
+            "明天",
+            "告诉"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-6.3.6-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-6.3.7-1",
       "level": 2,
       "section": "6.3.7",
-      "officialText": "主语+动词+给+宾语1+宾语2"
+      "officialText": "主语+动词+给+宾语1+宾语2",
+      "title": {
+        "es": "Dar algo a alguien: 送给",
+        "en": "Giving: 送给"
+      },
+      "explanation": {
+        "es": "Verbo + 给 + quien recibe + lo que se da: 我送给奶奶一块手表. El receptor va antes que el objeto.",
+        "en": "Verb + 给 + receiver + thing given: 我送给奶奶一块手表. The receiver comes before the object."
+      },
+      "commonErrors": [
+        {
+          "es": "No cambies el orden: 送给手表奶奶 es incorrecto.",
+          "en": "Do not swap the order: 送给手表奶奶 is wrong."
+        }
+      ],
+      "patterns": [
+        "subject + 送给 + person + thing"
+      ],
+      "examples": [
+        "g25-2-6.3.7-1-example-1",
+        "g25-2-6.3.7-1-example-2",
+        "g25-2-6.3.7-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u06-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.7-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "给",
+            "在",
+            "和"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.7-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "和",
+            "给",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-6.3.7-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "很",
+            "也",
+            "给"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-6.3.7-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-6.4.1-1",
@@ -6620,7 +7574,70 @@
       "id": "g25-2-8.1-1",
       "level": 2,
       "section": "8.1",
-      "officialText": "序数表示法2：数词+量词"
+      "officialText": "序数表示法2：数词+量词",
+      "title": {
+        "es": "Ordinales con número + clasificador",
+        "en": "Ordinals with number + measure word"
+      },
+      "explanation": {
+        "es": "Con 楼, 号 y 班 no hace falta 第: 三楼 es el tercer piso, 五号 es el día cinco.",
+        "en": "With 楼, 号 and 班 you do not need 第: 三楼 is the third floor, 五号 is the fifth."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas 第 aquí: 第三楼 no se usa para el piso.",
+          "en": "Do not add 第 here: 第三楼 is not used for the floor."
+        }
+      ],
+      "patterns": [
+        "number + 楼 / 号 / 班"
+      ],
+      "examples": [
+        "g25-2-8.1-1-example-1",
+        "g25-2-8.1-1-example-2",
+        "g25-2-8.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h2-u05-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-8.1-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "七",
+            "五",
+            "二"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-8.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "二",
+            "十",
+            "六"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-2-8.1-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "六",
+            "很",
+            "八"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-2-8.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-2-8.1-2",
