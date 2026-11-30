@@ -1,0 +1,204 @@
+多|qué tan; cuán (antes de un adjetivo)|how (before an adjective)|adv|general
+给|para; a (introduce al receptor)|for; to (marks the recipient)|prep|general
+好|muy (enfático)|so; very (emphatic)|adv|general
+那|entonces; en ese caso|then; in that case|conj|general
+啊|partícula de énfasis o de suavizar|particle of emphasis or softening|aux|general
+爱好|afición; hobby|hobby|n|sport
+白色|blanco (color)|white (colour)|n|shopping
+班|clase; grupo|class; group|n|study
+帮|ayudar|to help|v|general
+帮忙|echar una mano; ayudar|to help out|v|general
+包|bolso; bulto; envolver|bag; package; to wrap|n|shopping
+本子|cuaderno|notebook|n|study
+比|comparar; que (comparativo)|to compare; than|prep|general
+笔|bolígrafo; lápiz|pen; pencil|n|study
+别|no (orden negativa)|don't|adv|general
+不好意思|disculpa; me da pena|sorry; embarrassed|phrase|emotion
+不错|bastante bien; nada mal|pretty good; not bad|adj|emotion
+长|largo|long|adj|general
+车站|estación (de autobús o tren)|station (bus or train)|n|travel
+出|salir|to go out|v|travel
+床|cama|bed|n|home
+出国|ir al extranjero|to go abroad|v|travel
+出来|salir (hacia el hablante)|to come out|v|travel
+出门|salir de casa|to go out (of the house)|v|travel
+出去|salir (alejándose del hablante)|to go out (away from the speaker)|v|travel
+词|palabra|word|n|study
+次|vez (ocasión)|time (occasion)|m|general
+从|desde; de|from|prep|general
+从小|desde pequeño|since childhood|adv|past
+错|equivocado; error|wrong; mistake|adj|study
+打|golpear; jugar (un deporte); hacer (una llamada)|to hit; to play (a sport); to make (a call)|v|sport
+打车|tomar un taxi|to take a taxi|v|travel
+打开|abrir; encender|to open; to turn on|v|home
+但|pero|but|conj|general
+但是|pero; sin embargo|but; however|conj|general
+得|partícula que une un verbo con su resultado|particle linking a verb to its result|aux|general
+地|partícula adverbial|adverbial particle|aux|general
+等|esperar|to wait|v|general
+点|pedir (comida); marcar|to order (food); to tick|v|shopping
+地铁|metro|subway|n|travel
+动|moverse; mover|to move|v|body
+懂|entender|to understand|v|study
+饭馆|restaurante|restaurant|n|city
+飞|volar|to fly|v|travel
+高|(ya enseñada)|(already taught)|adj|general
+告诉|decir; avisar|to tell|v|general
+高中|bachillerato; preparatoria|senior high school|n|study
+跟|con; seguir|with; to follow|prep|general
+个子|estatura|height; build|n|body
+公交车|autobús|bus|n|travel
+过|pasar; cruzar; celebrar|to pass; to cross; to spend (time)|v|general
+过|partícula de experiencia|experiential aspect particle|aux|past
+过来|venir (hacia aquí)|to come over|v|travel
+过年|celebrar el Año Nuevo|to celebrate the New Year|v|past
+过去|pasar hacia allá; el pasado|to go over; the past|v|past
+还是|o (en preguntas); todavía|or (in questions); still|conj|general
+黑色|negro (color)|black (colour)|n|shopping
+红茶|té negro|black tea|n|shopping
+红色|rojo (color)|red (colour)|n|shopping
+后面|(ya enseñada)|(already taught)|n|city
+画|dibujar; pintar; dibujo|to draw; to paint; a painting|v|sport
+花|gastar (tiempo o dinero)|to spend (time or money)|v|shopping
+花|flor|flower|n|weather
+坏|malo; estropeado|bad; broken|adj|body
+回来|volver (hacia aquí)|to come back|v|travel
+回去|volver (hacia allá)|to go back|v|travel
+间|habitación; (clasificador de cuartos)|room; (measure word for rooms)|m|home
+教|enseñar|to teach|v|study
+教室|salón de clase|classroom|n|study
+机场|aeropuerto|airport|n|travel
+记得|recordar|to remember|v|past
+介绍|presentar; explicar|to introduce; to explain|v|general
+进|entrar|to enter|v|city
+近|cerca|near|adj|city
+经常|con frecuencia|often|adv|past
+进来|entrar (hacia el hablante)|to come in|v|city
+进去|entrar (alejándose del hablante)|to go in|v|city
+机票|billete de avión|plane ticket|n|travel
+就|(ya enseñada)|(already taught)|adv|general
+酒店|hotel|hotel|n|travel
+咖啡|café|coffee|n|shopping
+开始|empezar|to begin|v|plans
+开学|empezar las clases|to start school|v|study
+考|examinar; hacer un examen|to test; to take an exam|v|study
+考试|examen|exam|n|study
+可能|posible; quizá|possible; maybe|adv|plans
+快|rápido; pronto|fast; soon|adj|general
+快乐|feliz; felicidad|happy; happiness|adj|emotion
+快要|estar a punto de|about to|adv|plans
+裤子|pantalones|trousers|n|shopping
+篮球|baloncesto|basketball|n|sport
+累|cansado|tired|adj|body
+离|estar a (distancia) de|to be away from|prep|city
+里面|dentro; el interior|inside|n|city
+楼|edificio; piso|building; floor|n|city
+路|camino; calle|road; way|n|city
+绿茶|té verde|green tea|n|shopping
+绿色|verde (color)|green (colour)|n|shopping
+路上|en el camino|on the way|n|city
+旅游|viajar (turismo)|to travel; tourism|v|travel
+慢|lento|slow|adj|general
+每|cada|every; each|pron|general
+没意思|aburrido|boring|phrase|emotion
+门|puerta|door|n|city
+门口|entrada; puerta|doorway; entrance|n|city
+门票|entrada (billete)|admission ticket|n|travel
+面|lado; superficie (sufijo)|side; surface (suffix)|suffix|city
+名|nombre; (clasificador de personas)|name; (measure word for people)|m|work
+拿|tomar; llevar en la mano|to take; to hold|v|general
+奶茶|té con leche|milk tea|n|shopping
+奶奶|abuela (paterna)|grandma (father's side)|n|home
+那么|así de; tan|so; that|pron|general
+男孩儿|niño|boy|n|home
+那样|así; de esa manera|like that|pron|general
+鸟|pájaro|bird|n|weather
+女孩儿|niña|girl|n|home
+旁边|al lado|beside|n|city
+跑|correr|to run|v|sport
+跑步|correr (hacer ejercicio)|to jog; to run|v|sport
+票|billete; boleto|ticket|n|travel
+前面|(ya enseñada)|(already taught)|n|city
+起来|levantarse; empezar a|to get up; to begin to|v|plans
+晴|despejado|clear; sunny|adj|weather
+球|pelota; balón|ball|n|sport
+妻子|esposa|wife|n|home
+让|dejar; hacer que|to let; to make (someone)|v|general
+肉|carne|meat|n|shopping
+商场|centro comercial|mall|n|shopping
+上来|subir (hacia aquí)|to come up|v|city
+上面|arriba; encima|above; on top|n|city
+上去|subir (hacia allá)|to go up|v|city
+上网|conectarse a internet|to go online|v|tech
+生日|cumpleaños|birthday|n|past
+身体|cuerpo; salud|body; health|n|body
+时|cuando; tiempo|when; time|n|past
+事情|asunto; cosa|matter; thing|n|work
+手|mano|hand|n|body
+手表|reloj de pulsera|wristwatch|n|shopping
+书包|mochila escolar|school bag|n|study
+舒服|cómodo; a gusto|comfortable; well|adj|body
+送|regalar; acompañar; enviar|to give (a gift); to see off; to send|v|shopping
+虽然|aunque|although|conj|general
+所以|por eso; así que|so; therefore|conj|general
+疼|doler|to hurt; sore|v|body
+题|pregunta; problema|question; problem|n|study
+踢|patear|to kick|v|sport
+条|(clasificador de cosas largas)|(measure word for long things)|m|shopping
+跳舞|bailar|to dance|v|sport
+头|cabeza|head|n|body
+外国|país extranjero|foreign country|n|travel
+外面|afuera; el exterior|outside|n|city
+完|terminar|to finish|v|work
+万|diez mil|ten thousand|num|shopping
+忘|olvidar|to forget|v|past
+往|hacia|toward|prep|city
+网上|en internet|online|n|tech
+位|(clasificador cortés de personas)|(polite measure word for people)|m|work
+为什么|¿por qué?|why|phrase|general
+洗|lavar|to wash|v|home
+下来|bajar (hacia aquí)|to come down|v|city
+下面|(ya enseñada)|(already taught)|n|city
+笑|reír; sonreír|to laugh; to smile|v|emotion
+小孩儿|niño; criatura|child; kid|n|home
+小时候|de pequeño|when young|n|past
+下去|bajar (hacia allá); seguir|to go down; to continue|v|city
+姓|apellidarse; apellido|to be surnamed; surname|v|work
+姓名|nombre completo|full name|n|work
+洗手间|baño; servicios|restroom|n|city
+希望|esperar; deseo|to hope; hope|v|plans
+眼睛|ojo|eye|n|body
+颜色|color|colour|n|shopping
+药|medicina|medicine|n|body
+药店|farmacia|pharmacy|n|city
+爷爷|abuelo (paterno)|grandpa (father's side)|n|home
+一会儿|un rato; enseguida|a while; in a moment|adv|body
+已经|ya|already|adv|past
+阴|nublado|overcast|adj|weather
+因为|porque|because|conj|general
+一起|juntos|together|adv|plans
+意思|significado; sentido|meaning|n|study
+游|nadar; pasear|to swim; to travel|v|sport
+右|derecha|right|n|city
+有意思|interesante; divertido|interesting; fun|phrase|emotion
+右边|lado derecho|right side|n|city
+有时候|a veces|sometimes|adv|past
+游泳|nadar; natación|to swim; swimming|v|sport
+鱼|pez; pescado|fish|n|shopping
+远|lejos|far|adj|city
+运动|hacer deporte; ejercicio|to exercise; sport|v|sport
+站|estar de pie; parada|to stand; stop|v|travel
+丈夫|esposo|husband|n|home
+着|partícula de estado en curso|particle for a continuing state|aux|general
+这么|así de; tan (aquí)|so; this (way)|pron|general
+正|justo; en ese momento|just; right now|adv|plans
+这样|así; de esta manera|like this|pron|general
+周|semana|week|n|plans
+准备|preparar; planear|to prepare; to plan|v|plans
+自己|uno mismo; propio|oneself; own|pron|general
+走|caminar; irse|to walk; to leave|v|travel
+走路|caminar; ir a pie|to walk|v|travel
+最|el más; lo más|most|adv|general
+左|izquierda|left|n|city
+左边|lado izquierdo|left side|n|city
+足球|fútbol|football; soccer|n|sport
