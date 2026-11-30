@@ -1726,6 +1726,658 @@
           ]
         }
       ]
+    },
+    {
+      "id": "h2-u09",
+      "slug": "topic-27",
+      "trackId": "hsk",
+      "levelId": "hsk2-2025",
+      "order": 27,
+      "title": {
+        "es": "Moverse y orientarse",
+        "en": "Moving around"
+      },
+      "icon": "🧭",
+      "color": "blue",
+      "themes": [
+        "city",
+        "travel",
+        "tech",
+        "general"
+      ],
+      "requiresUnitId": "h2-u08",
+      "teacherTalk": {
+        "id": "h2-u09-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "来 y 去 dependen de quién habla: si estás dentro y pides que entren, dices 进来; si estás fuera y vas hacia dentro, 进去.",
+          "en": "来 and 去 depend on the speaker: if you are inside and ask someone to enter, say 进来; if you are outside and heading in, 进去."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h2-u09-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read2-09-s1",
+          "read2-09-s2",
+          "read2-09-s3",
+          "read2-09-s4",
+          "read2-09-s5",
+          "read2-09-s6",
+          "read2-09-s7"
+        ],
+        "dialogueId": "h2-u09-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h2-u09-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Entrar y salir",
+            "en": "Going in and out"
+          },
+          "targetWordIds": [
+            "w-出-chu1",
+            "w-进-jin4",
+            "w-回来-hui2lai5",
+            "w-回去-hui2qu5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u09-l1-use",
+            "title": {
+              "es": "Verbo + 进 / 出 / 回 / 上 / 下 / 过",
+              "en": "Verb + 进 / 出 / 回 / 上 / 下 / 过"
+            },
+            "body": {
+              "es": "Estas palabras detrás del verbo marcan hacia dónde va el movimiento: 走进教室 (entrar andando), 拿出本子 (sacar), 走回家 (volver andando).",
+              "en": "After a verb these words show where the movement goes: 走进教室 (walk into), 拿出本子 (take out), 走回家 (walk back home)."
+            },
+            "pattern": "verb + 进 / 出 / 回 / 上 / 下 / 过 + place"
+          },
+          "sentenceIds": [
+            "h2-u09-l1-s1",
+            "h2-u09-l1-s2",
+            "h2-u09-l1-s3",
+            "h2-u09-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-5.4.2-2",
+          "extraGrammarPointIds": [
+            "g25-2-3.1.1-1"
+          ]
+        },
+        {
+          "id": "h2-u09-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Acercarse y alejarse",
+            "en": "Coming and going"
+          },
+          "targetWordIds": [
+            "w-出来-chu1lai2",
+            "w-进去-jin4qu4",
+            "w-过来-guo4lai2",
+            "w-过去-guo4qu4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u09-l2-use",
+            "title": {
+              "es": "Direcciones compuestas: 出来, 回去, 过来……",
+              "en": "Compound directions: 出来, 回去, 过来 …"
+            },
+            "body": {
+              "es": "Un verbo de movimiento + 来 o 去 dice a dónde va. 来 se acerca a quien habla y 去 se aleja: 出来, 进去, 过来, 回去, 上来, 下去.",
+              "en": "A movement verb + 来 or 去 says where it goes. 来 comes toward the speaker and 去 goes away: 出来, 进去, 过来, 回去, 上来, 下去."
+            },
+            "pattern": "verb + 出 / 进 / 过 / 回 / 上 / 下 + 来 / 去"
+          },
+          "sentenceIds": [
+            "h2-u09-l2-s1",
+            "h2-u09-l2-s2",
+            "h2-u09-l2-s3",
+            "h2-u09-l2-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-5.4.2-3",
+          "extraGrammarPointIds": [
+            "g25-2-6.3.2-1"
+          ]
+        },
+        {
+          "id": "h2-u09-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Arriba, abajo y lados",
+            "en": "Up, down and sides"
+          },
+          "targetWordIds": [
+            "w-上来-shang4lai2",
+            "w-上去-shang4qu4",
+            "w-下来-xia4lai5",
+            "w-下去-xia4qu4",
+            "w-面-mian4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u09-l3-use",
+            "title": {
+              "es": "Izquierda y derecha: 左, 右",
+              "en": "Left and right: 左, 右"
+            },
+            "body": {
+              "es": "左 y 右 nombran los lados: 左手, 右手. Con 边 o con 往 marcan el lugar o la dirección: 左边, 往右走.",
+              "en": "左 and 右 name the sides: 左手, 右手. With 边 or 往 they mark the place or direction: 左边, 往右走."
+            },
+            "pattern": "左 / 右 + noun"
+          },
+          "sentenceIds": [
+            "h2-u09-l3-s1",
+            "h2-u09-l3-s2",
+            "h2-u09-l3-s3",
+            "h2-u09-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.1.1-1",
+          "extraGrammarPointIds": [
+            "g25-2-1.1-1"
+          ]
+        },
+        {
+          "id": "h2-u09-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Restaurantes y la red",
+            "en": "Restaurants and the web"
+          },
+          "targetWordIds": [
+            "w-饭馆-fan4guan3",
+            "w-上网-shang4wang3",
+            "w-网上-wang3shang4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u09-l4-use",
+            "title": {
+              "es": "Preguntas de elección con 还是",
+              "en": "Choice questions with 还是"
+            },
+            "body": {
+              "es": "还是 une dos opciones y pide elegir una: 你喝茶还是喝咖啡？ No lleva 吗.",
+              "en": "还是 joins two options and asks which: 你喝茶还是喝咖啡？ It takes no 吗."
+            },
+            "pattern": "A 还是 B?"
+          },
+          "sentenceIds": [
+            "h2-u09-l4-s1",
+            "h2-u09-l4-s2",
+            "h2-u09-l4-s3",
+            "h2-u09-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-6.2.1-1",
+          "extraGrammarPointIds": [
+            "g25-2-6.2.2-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h2-u10",
+      "slug": "topic-28",
+      "trackId": "hsk",
+      "levelId": "hsk2-2025",
+      "order": 28,
+      "title": {
+        "es": "Razones y contrastes",
+        "en": "Reasons and contrasts"
+      },
+      "icon": "🌦️",
+      "color": "blue",
+      "themes": [
+        "general",
+        "weather",
+        "emotion",
+        "plans"
+      ],
+      "requiresUnitId": "h2-u09",
+      "teacherTalk": {
+        "id": "h2-u10-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para dar una razón se usan pares: 因为……所以……. Para un contraste, 虽然……但是……. En chino ambas partes se dicen, aunque en español omitamos una.",
+          "en": "Reasons come in pairs: 因为 … 所以 …. Contrast uses 虽然 … 但是 …. Chinese says both halves, even where English would drop one."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h2-u10-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read2-10-s1",
+          "read2-10-s2",
+          "read2-10-s3",
+          "read2-10-s4",
+          "read2-10-s5",
+          "read2-10-s6",
+          "read2-10-s7",
+          "read2-10-s8"
+        ],
+        "dialogueId": "h2-u10-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h2-u10-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Por qué",
+            "en": "Why"
+          },
+          "targetWordIds": [
+            "w-为什么-wei4shen2me5",
+            "w-因为-yin1wei4",
+            "w-所以-suo3yi3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u10-l1-use",
+            "title": {
+              "es": "为什么: ¿por qué?",
+              "en": "为什么: why?"
+            },
+            "body": {
+              "es": "为什么 pregunta la razón y va delante del verbo: 你为什么不去？ La respuesta suele empezar con 因为.",
+              "en": "为什么 asks for the reason and goes before the verb: 你为什么不去？ The answer usually starts with 因为."
+            },
+            "pattern": "subject + 为什么 + verb"
+          },
+          "sentenceIds": [
+            "h2-u10-l1-s1",
+            "h2-u10-l1-s2",
+            "h2-u10-l1-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.3.1-1",
+          "extraGrammarPointIds": [
+            "g25-2-2.8.4-1",
+            "g25-2-6.4.3-1"
+          ]
+        },
+        {
+          "id": "h2-u10-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Aunque y pero",
+            "en": "Although and but"
+          },
+          "targetWordIds": [
+            "w-但-dan4",
+            "w-但是-dan4shi4",
+            "w-虽然-sui1an2",
+            "w-那-na4-2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u10-l2-use",
+            "title": {
+              "es": "Conectores: 但是, 那, 虽然……",
+              "en": "Connectors: 但是, 那, 虽然 …"
+            },
+            "body": {
+              "es": "但 y 但是 oponen dos ideas, 那 saca una conclusión («entonces») y 虽然 concede algo: 我想去，但是没有时间.",
+              "en": "但 and 但是 contrast two ideas, 那 draws a conclusion («then») and 虽然 concedes a point: 我想去，但是没有时间."
+            },
+            "pattern": "A, 但是 + B"
+          },
+          "sentenceIds": [
+            "h2-u10-l2-s1",
+            "h2-u10-l2-s2",
+            "h2-u10-l2-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.9.2-1",
+          "extraGrammarPointIds": [
+            "g25-2-6.4.2-1"
+          ]
+        },
+        {
+          "id": "h2-u10-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Con, de modo y partículas",
+            "en": "With, manner and particles"
+          },
+          "targetWordIds": [
+            "w-跟-gen1",
+            "w-地-de5",
+            "w-啊-a5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u10-l3-use",
+            "title": {
+              "es": "跟: con",
+              "en": "跟: with"
+            },
+            "body": {
+              "es": "跟 + persona + verbo dice con quién se hace algo: 我跟朋友一起去. Va antes del verbo.",
+              "en": "跟 + person + verb says with whom something is done: 我跟朋友一起去. It goes before the verb."
+            },
+            "pattern": "跟 + person + (一起) + verb"
+          },
+          "sentenceIds": [
+            "h2-u10-l3-s1",
+            "h2-u10-l3-s2",
+            "h2-u10-l3-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.8.3-3",
+          "extraGrammarPointIds": [
+            "g25-2-2.9.1-1",
+            "g25-2-2.10.1-1",
+            "g25-2-2.10.3-1"
+          ]
+        },
+        {
+          "id": "h2-u10-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "El tiempo y lo que dura",
+            "en": "Weather and lasting states"
+          },
+          "targetWordIds": [
+            "w-着-zhe5",
+            "w-鸟-niao3",
+            "w-晴-qing2",
+            "w-阴-yin1",
+            "w-花-hua1-2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u10-l4-use",
+            "title": {
+              "es": "Verbo + 着: un estado que continúa",
+              "en": "Verb + 着: a lasting state"
+            },
+            "body": {
+              "es": "着 detrás de un verbo dice que el estado resultante sigue: 门开着 (la puerta está abierta), 手里拿着书 (lleva un libro en la mano).",
+              "en": "着 after a verb says the resulting state continues: 门开着 (the door is open), 手里拿着书 (holding a book in the hand)."
+            },
+            "pattern": "verb + 着"
+          },
+          "sentenceIds": [
+            "h2-u10-l4-s1",
+            "h2-u10-l4-s2",
+            "h2-u10-l4-s3",
+            "h2-u10-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-7.1.1-1",
+          "extraGrammarPointIds": [
+            "g25-2-7.1.1-2",
+            "g25-2-6.3.3-1",
+            "g25-2-2.10.2-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h2-u11",
+      "slug": "topic-29",
+      "trackId": "hsk",
+      "levelId": "hsk2-2025",
+      "order": 29,
+      "title": {
+        "es": "Comparar y combinar",
+        "en": "Comparing and combining"
+      },
+      "icon": "⚖️",
+      "color": "blue",
+      "themes": [
+        "general",
+        "sport",
+        "shopping"
+      ],
+      "requiresUnitId": "h2-u10",
+      "teacherTalk": {
+        "id": "h2-u11-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para comparar no se usa 很: 他比我高, no 他比我很高. Para decir «no tan…» se usa 没有: 我没有他那么高.",
+          "en": "Do not use 很 when comparing: 他比我高, not 他比我很高. To say «not as … as» use 没有: 我没有他那么高."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h2-u11-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read2-11-s1",
+          "read2-11-s2",
+          "read2-11-s3",
+          "read2-11-s4",
+          "read2-11-s5",
+          "read2-11-s6",
+          "read2-11-s7"
+        ],
+        "dialogueId": "h2-u11-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h2-u11-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Más y menos",
+            "en": "More and less"
+          },
+          "targetWordIds": [
+            "w-多-duo1-2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u11-l1-use",
+            "title": {
+              "es": "比 + diferencia",
+              "en": "比 + difference"
+            },
+            "body": {
+              "es": "A比B + adjetivo + cantidad o grado dice cuánta diferencia hay: 大两岁, 贵十块, 冷一点儿.",
+              "en": "A比B + adjective + amount or degree says how big the gap is: 大两岁, 贵十块, 冷一点儿."
+            },
+            "pattern": "A + 比 + B + adjective + amount"
+          },
+          "sentenceIds": [
+            "h2-u11-l1-s1",
+            "h2-u11-l1-s2",
+            "h2-u11-l1-s3",
+            "h2-u11-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-6.3.4-2",
+          "extraGrammarPointIds": [
+            "g25-2-6.3.4-3"
+          ]
+        },
+        {
+          "id": "h2-u11-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Quién lo hace mejor",
+            "en": "Who does it better"
+          },
+          "targetWordIds": [
+            "w-给-gei3-2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u11-l2-use",
+            "title": {
+              "es": "Comparar acciones: 比 + verbo + 得",
+              "en": "Comparing actions: 比 + verb + 得"
+            },
+            "body": {
+              "es": "Para comparar cómo se hace algo: A比B + verbo + 得 + adjetivo, o A + verbo + 得 + 比 + B + adjetivo.",
+              "en": "To compare how something is done: A比B + verb + 得 + adjective, or A + verb + 得 + 比 + B + adjective."
+            },
+            "pattern": "A + 比 + B + verb + 得 + adjective"
+          },
+          "sentenceIds": [
+            "h2-u11-l2-s1",
+            "h2-u11-l2-s2",
+            "h2-u11-l2-s3",
+            "h2-u11-l2-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-6.3.4-4",
+          "extraGrammarPointIds": [
+            "g25-2-2.8.3-2"
+          ]
+        },
+        {
+          "id": "h2-u11-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Veces y cantidades",
+            "en": "Times and amounts"
+          },
+          "targetWordIds": [
+            "w-好-hao3-2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h2-u11-l3-use",
+            "title": {
+              "es": "次: veces",
+              "en": "次: times"
+            },
+            "body": {
+              "es": "次 cuenta las veces que ocurre una acción y va detrás del verbo: 去过一次, 再说一次.",
+              "en": "次 counts how often an action happens and goes after the verb: 去过一次, 再说一次."
+            },
+            "pattern": "verb + number + 次"
+          },
+          "sentenceIds": [
+            "h2-u11-l3-s1",
+            "h2-u11-l3-s2",
+            "h2-u11-l3-s3",
+            "h2-u11-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.6.2-1",
+          "extraGrammarPointIds": [
+            "g25-2-8.1-3",
+            "g25-2-8.1-4"
+          ]
+        },
+        {
+          "id": "h2-u11-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Combinar frases",
+            "en": "Combining phrases"
+          },
+          "targetWordIds": [],
+          "supportTargetIds": [
+            "w-留-liu2"
+          ],
+          "grammar": {
+            "id": "h2-u11-l4-use",
+            "title": {
+              "es": "都, 就 y 还是 como adverbios",
+              "en": "都, 就 and 还是 as adverbs"
+            },
+            "body": {
+              "es": "就 puede significar «solamente»: 我就一个哥哥. 还是 significa «todavía»: 他还是不懂. 都 puede significar «incluso»: 他都没吃饭.",
+              "en": "就 can mean «only»: 我就一个哥哥. 还是 means «still»: 他还是不懂. 都 can mean «even»: 他都没吃饭."
+            },
+            "pattern": "就 + number"
+          },
+          "sentenceIds": [
+            "h2-u11-l4-s1",
+            "h2-u11-l4-s2",
+            "h2-u11-l4-s3",
+            "h2-u11-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-2-2.7.7-1",
+          "extraGrammarPointIds": [
+            "g25-2-2.10.2-1",
+            "g25-2-3.1.2-2",
+            "g25-2-3.1.2-3"
+          ]
+        }
+      ]
     }
   ]
 }

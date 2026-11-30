@@ -34757,6 +34757,38 @@
       "audio": null,
       "review": "pending",
       "theme": "sport"
+    },
+    {
+      "id": "w-留-liu2",
+      "legacyIds": [],
+      "kind": "support",
+      "hanzi": "留",
+      "trad": "留",
+      "pinyin": "liú",
+      "pinyinNumbered": "liu2",
+      "pinyinSpoken": "liú",
+      "syllables": [
+        {
+          "hanzi": "留",
+          "numbered": "liu2",
+          "pinyin": "liú",
+          "tone": 2,
+          "erhua": false
+        }
+      ],
+      "pos": [
+        "support"
+      ],
+      "gloss": {
+        "es": "quedarse; dejar",
+        "en": "to stay; to leave behind"
+      },
+      "tags": {},
+      "measureWords": [],
+      "srs": true,
+      "audio": null,
+      "review": "pending",
+      "theme": "general"
     }
   ]
 }

@@ -2143,6 +2143,794 @@
           "speaker": "B"
         }
       ]
+    },
+    {
+      "id": "h2-u09-dialogue",
+      "unitId": "h2-u09",
+      "lines": [
+        {
+          "hanzi": "你在哪儿？",
+          "pinyin": "nǐ zài nǎr?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "哪儿",
+              "wordId": "w-哪儿-na3r",
+              "pinyin": "nǎr"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Where are you?",
+            "es": "¿Dónde estás?"
+          },
+          "review": "pending",
+          "id": "h2-u09-dialogue-1",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我在饭馆外面，你快过来吧。",
+          "pinyin": "wǒ zài fànguǎn wàimiàn, nǐ kuài guòlái ba.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "饭馆",
+              "wordId": "w-饭馆-fan4guan3",
+              "pinyin": "fànguǎn"
+            },
+            {
+              "kind": "word",
+              "text": "外面",
+              "wordId": "w-外面-wai4mian4",
+              "pinyin": "wàimiàn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "快",
+              "wordId": "w-快-kuai4",
+              "pinyin": "kuài"
+            },
+            {
+              "kind": "word",
+              "text": "过来",
+              "wordId": "w-过来-guo4lai2",
+              "pinyin": "guòlái"
+            },
+            {
+              "kind": "word",
+              "text": "吧",
+              "wordId": "w-吧-ba5",
+              "pinyin": "ba"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I am outside the restaurant; come over.",
+            "es": "Estoy fuera del restaurante; ven ya."
+          },
+          "review": "pending",
+          "id": "h2-u09-dialogue-2",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "好，我现在就过去。你在左边还是右边？",
+          "pinyin": "hǎo, wǒ xiànzài jiù guòqù. nǐ zài zuǒbian háishi yòubian?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "现在",
+              "wordId": "w-现在-xian4zai4",
+              "pinyin": "xiànzài"
+            },
+            {
+              "kind": "support",
+              "text": "就",
+              "supportId": "w-就-jiu4",
+              "pinyin": "jiù"
+            },
+            {
+              "kind": "word",
+              "text": "过去",
+              "wordId": "w-过去-guo4qu4",
+              "pinyin": "guòqù"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "左边",
+              "wordId": "w-左边-zuo3bian5",
+              "pinyin": "zuǒbian"
+            },
+            {
+              "kind": "word",
+              "text": "还是",
+              "wordId": "w-还是-hai2shi5",
+              "pinyin": "háishi"
+            },
+            {
+              "kind": "word",
+              "text": "右边",
+              "wordId": "w-右边-you4bian5",
+              "pinyin": "yòubian"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "OK, I am coming. Are you on the left or the right?",
+            "es": "Bien, voy ahora mismo. ¿Estás a la izquierda o a la derecha?"
+          },
+          "review": "pending",
+          "id": "h2-u09-dialogue-3",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我在右边，你进去就看见我了。",
+          "pinyin": "wǒ zài yòubian, nǐ jìnqù jiù kànjiàn wǒ le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "右边",
+              "wordId": "w-右边-you4bian5",
+              "pinyin": "yòubian"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "进去",
+              "wordId": "w-进去-jin4qu4",
+              "pinyin": "jìnqù"
+            },
+            {
+              "kind": "support",
+              "text": "就",
+              "supportId": "w-就-jiu4",
+              "pinyin": "jiù"
+            },
+            {
+              "kind": "word",
+              "text": "看见",
+              "wordId": "w-看见-kan4jian4",
+              "pinyin": "kànjiàn"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I am on the right; you will see me as soon as you go in.",
+            "es": "Estoy a la derecha y me verás en cuanto entres."
+          },
+          "review": "pending",
+          "id": "h2-u09-dialogue-4",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h2-u10-dialogue",
+      "unitId": "h2-u10",
+      "lines": [
+        {
+          "hanzi": "你为什么没去学校？",
+          "pinyin": "nǐ wèishénme méi qù xuéxiào?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "为什么",
+              "wordId": "w-为什么-wei4shen2me5",
+              "pinyin": "wèishénme"
+            },
+            {
+              "kind": "word",
+              "text": "没",
+              "wordId": "w-没-mei2",
+              "pinyin": "méi"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Why didn't you go to school?",
+            "es": "¿Por qué no fuiste a la escuela?"
+          },
+          "review": "pending",
+          "id": "h2-u10-dialogue-1",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "因为我头疼，所以在家休息。",
+          "pinyin": "yīnwèi wǒ tóu téng, suǒyǐ zài jiā xiūxi.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "因为",
+              "wordId": "w-因为-yin1wei4",
+              "pinyin": "yīnwèi"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "头",
+              "wordId": "w-头-tou2",
+              "pinyin": "tóu"
+            },
+            {
+              "kind": "word",
+              "text": "疼",
+              "wordId": "w-疼-teng2",
+              "pinyin": "téng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "所以",
+              "wordId": "w-所以-suo3yi3",
+              "pinyin": "suǒyǐ"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "word",
+              "text": "休息",
+              "wordId": "w-休息-xiu1xi5",
+              "pinyin": "xiūxi"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Because my head hurt, so I rested at home.",
+            "es": "Porque me dolía la cabeza y me quedé descansando."
+          },
+          "review": "pending",
+          "id": "h2-u10-dialogue-2",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "现在好了吗？",
+          "pinyin": "xiànzài hǎo le ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "现在",
+              "wordId": "w-现在-xian4zai4",
+              "pinyin": "xiànzài"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Are you better now?",
+            "es": "¿Ya estás mejor?"
+          },
+          "review": "pending",
+          "id": "h2-u10-dialogue-3",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "好多了，虽然还有点儿累，但是我想明天去。",
+          "pinyin": "hǎo duō le, suīán hái yǒudiǎnr lèi, dànshì wǒ xiǎng míngtiān qù.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "wordId": "w-多-duo1",
+              "pinyin": "duō"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "虽然",
+              "wordId": "w-虽然-sui1an2",
+              "pinyin": "suīán"
+            },
+            {
+              "kind": "word",
+              "text": "还",
+              "wordId": "w-还-hai2",
+              "pinyin": "hái"
+            },
+            {
+              "kind": "word",
+              "text": "有点儿",
+              "wordId": "w-有点儿-you3dian3r",
+              "pinyin": "yǒudiǎnr"
+            },
+            {
+              "kind": "word",
+              "text": "累",
+              "wordId": "w-累-lei4",
+              "pinyin": "lèi"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "但是",
+              "wordId": "w-但是-dan4shi4",
+              "pinyin": "dànshì"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "明天",
+              "wordId": "w-明天-ming2tian1",
+              "pinyin": "míngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Much better; although I am still a bit tired, I want to go tomorrow.",
+            "es": "Mucho mejor; aunque sigo algo cansado, quiero ir mañana."
+          },
+          "review": "pending",
+          "id": "h2-u10-dialogue-4",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h2-u11-dialogue",
+      "unitId": "h2-u11",
+      "lines": [
+        {
+          "hanzi": "你的哥哥比你大几岁？",
+          "pinyin": "nǐ de gēge bǐ nǐ dà jǐ suì?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "哥哥",
+              "wordId": "w-哥哥-ge1ge5",
+              "pinyin": "gēge"
+            },
+            {
+              "kind": "support",
+              "text": "比",
+              "supportId": "w-比-bi3",
+              "pinyin": "bǐ"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "大",
+              "wordId": "w-大-da4",
+              "pinyin": "dà"
+            },
+            {
+              "kind": "word",
+              "text": "几",
+              "wordId": "w-几-ji3",
+              "pinyin": "jǐ"
+            },
+            {
+              "kind": "word",
+              "text": "岁",
+              "wordId": "w-岁-sui4",
+              "pinyin": "suì"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "How many years older than you is your brother?",
+            "es": "¿Cuántos años te lleva tu hermano?"
+          },
+          "review": "pending",
+          "id": "h2-u11-dialogue-1",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "他比我大两岁。",
+          "pinyin": "tā bǐ wǒ dà liǎng suì.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "support",
+              "text": "比",
+              "supportId": "w-比-bi3",
+              "pinyin": "bǐ"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "大",
+              "wordId": "w-大-da4",
+              "pinyin": "dà"
+            },
+            {
+              "kind": "word",
+              "text": "两",
+              "wordId": "w-两-liang3",
+              "pinyin": "liǎng"
+            },
+            {
+              "kind": "word",
+              "text": "岁",
+              "wordId": "w-岁-sui4",
+              "pinyin": "suì"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "He is two years older than I am.",
+            "es": "Me lleva dos años."
+          },
+          "review": "pending",
+          "id": "h2-u11-dialogue-2",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "他高吗？",
+          "pinyin": "tā gāo ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "support",
+              "text": "高",
+              "supportId": "w-高-gao1",
+              "pinyin": "gāo"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Is he tall?",
+            "es": "¿Es alto?"
+          },
+          "review": "pending",
+          "id": "h2-u11-dialogue-3",
+          "level": "hsk2-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "他没有我这么高，但是跑得比我快。",
+          "pinyin": "tā méiyǒu wǒ zhème gāo, dànshì pǎo dé bǐ wǒ kuài.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "没有",
+              "wordId": "w-没有-mei2you3",
+              "pinyin": "méiyǒu"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "这么",
+              "wordId": "w-这么-zhe4me5",
+              "pinyin": "zhème"
+            },
+            {
+              "kind": "support",
+              "text": "高",
+              "supportId": "w-高-gao1",
+              "pinyin": "gāo"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "但是",
+              "wordId": "w-但是-dan4shi4",
+              "pinyin": "dànshì"
+            },
+            {
+              "kind": "word",
+              "text": "跑",
+              "wordId": "w-跑-pao3",
+              "pinyin": "pǎo"
+            },
+            {
+              "kind": "word",
+              "text": "得",
+              "wordId": "w-得-de2",
+              "pinyin": "dé"
+            },
+            {
+              "kind": "support",
+              "text": "比",
+              "supportId": "w-比-bi3",
+              "pinyin": "bǐ"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "快",
+              "wordId": "w-快-kuai4",
+              "pinyin": "kuài"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "He is not as tall as I am, but he runs faster than I do.",
+            "es": "No es tan alto como yo, pero corre más rápido."
+          },
+          "review": "pending",
+          "id": "h2-u11-dialogue-4",
+          "level": "hsk2-2025",
+          "speaker": "B"
+        }
+      ]
     }
   ]
 }

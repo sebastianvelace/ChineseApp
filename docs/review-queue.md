@@ -1270,6 +1270,260 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-8.1-2` Approximate amounts with 几 (lesson h2-u08-l1)
 - Culture note `h2-u08-tt`
 
+## h2-u09
+
+- `h2-u09-l1-s1` 老师进教室了。
+- `h2-u09-l1-s2` 我想回去。
+- `h2-u09-l1-s3` 他明天回来。
+- `h2-u09-l1-s4` 请出去。
+- `g25-2-5.4.2-2-example-1` 他走进教室。
+- `g25-2-5.4.2-2-example-2` 请你拿出本子。
+- `g25-2-5.4.2-2-example-3` 我们走回家。
+- `g25-2-3.1.1-1-example-1` 他跑进了教室。
+- `g25-2-3.1.1-1-example-2` 我看完了这本书。
+- `g25-2-3.1.1-1-example-3` 她打开了门。
+- `h2-u09-l2-s1` 你快出来！
+- `h2-u09-l2-s2` 我们进去吧。
+- `h2-u09-l2-s3` 请你过来一下。
+- `h2-u09-l2-s4` 我想过去看看。
+- `g25-2-5.4.2-3-example-1` 我在教室外面等你，你快出来吧。
+- `g25-2-5.4.2-3-example-2` 妈妈出门了，晚上回来。
+- `g25-2-5.4.2-3-example-3` 你过来，我给你看一个东西。
+- `g25-2-6.3.2-1-example-1` 我们走到学校了。
+- `g25-2-6.3.2-1-example-2` 他昨天睡到十点。
+- `g25-2-6.3.2-1-example-3` 我看到你了。
+- `h2-u09-l3-s1` 你下来吃饭吧。
+- `h2-u09-l3-s2` 你上去看看。
+- `h2-u09-l3-s3` 我们下去吧，外面很热。
+- `h2-u09-l3-s4` 他下楼了。
+- `g25-2-2.1.1-1-example-1` 我的左手很疼。
+- `g25-2-2.1.1-1-example-2` 他在我的左边，她在我的右边。
+- `g25-2-2.1.1-1-example-3` 请往右走。
+- `g25-2-1.1-1-example-1` 桌子的上面有一本书。
+- `g25-2-1.1-1-example-2` 我家的后面有一个商店。
+- `g25-2-1.1-1-example-3` 教室里面有很多学生。
+- `h2-u09-l4-s1` 我们去饭馆吃饭吧。
+- `h2-u09-l4-s2` 他经常上网。
+- `h2-u09-l4-s3` 网上有很多电影。
+- `h2-u09-l4-s4` 那个饭馆的鱼很好吃。
+- `g25-2-6.2.1-1-example-1` 你喝茶还是喝咖啡？
+- `g25-2-6.2.1-1-example-2` 你去学校还是去商店？
+- `g25-2-6.2.1-1-example-3` 他是老师还是学生？
+- `g25-2-6.2.2-1-example-1` 别说话，老师来了。
+- `g25-2-6.2.2-1-example-2` 别忘了你的书包。
+- `g25-2-6.2.2-1-example-3` 请别在这儿吃饭。
+- `read2-09-s1` 今天我和朋友去饭馆吃饭。
+- `read2-09-s2` 饭馆在商店的后面，我们走进去了。
+- `read2-09-s3` 里面的人很多，我们走出来了。
+- `read2-09-s4` 我们在外面等了一会儿。
+- `read2-09-s5` 朋友说：别等了，我们回去吧。
+- `read2-09-s6` 我们回去吃了米饭，也在网上看了电影。
+- `read2-09-s7` 我们都很高兴。
+- `h2-u09-dialogue-1` 你在哪儿？
+- `h2-u09-dialogue-2` 我在饭馆外面，你快过来吧。
+- `h2-u09-dialogue-3` 好，我现在就过去。你在左边还是右边？
+- `h2-u09-dialogue-4` 我在右边，你进去就看见我了。
+- `w-出-chu1` 出 (chū)
+- `w-出来-chu1lai2` 出来 (chūlái)
+- `w-饭馆-fan4guan3` 饭馆 (fànguǎn)
+- `w-过来-guo4lai2` 过来 (guòlái)
+- `w-过去-guo4qu4` 过去 (guòqù)
+- `w-回来-hui2lai5` 回来 (huílai)
+- `w-回去-hui2qu5` 回去 (huíqu)
+- `w-进-jin4` 进 (jìn)
+- `w-进去-jin4qu4` 进去 (jìnqù)
+- `w-面-mian4` 面 (miàn)
+- `w-上来-shang4lai2` 上来 (shànglái)
+- `w-上去-shang4qu4` 上去 (shàngqù)
+- `w-上网-shang4wang3` 上网 (shàngwǎng)
+- `w-网上-wang3shang4` 网上 (wǎngshàng)
+- `w-下来-xia4lai5` 下来 (xiàlai)
+- `w-下去-xia4qu4` 下去 (xiàqù)
+- Grammar `g25-2-1.1-1` 面: side (lesson h2-u09-l3)
+- Grammar `g25-2-2.1.1-1` Left and right: 左, 右 (lesson h2-u09-l3)
+- Grammar `g25-2-3.1.1-1` Verb + complement phrase (lesson h2-u09-l1)
+- Grammar `g25-2-5.4.2-2` Verb + 进 / 出 / 回 / 上 / 下 / 过 (lesson h2-u09-l1)
+- Grammar `g25-2-5.4.2-3` Compound directions: 出来, 回去, 过来 … (lesson h2-u09-l2)
+- Grammar `g25-2-6.2.1-1` Choice questions with 还是 (lesson h2-u09-l4)
+- Grammar `g25-2-6.2.2-1` Negative commands with 别 (lesson h2-u09-l4)
+- Grammar `g25-2-6.3.2-1` Reaching a point: 到 (lesson h2-u09-l2)
+- Culture note `h2-u09-tt`
+
+## h2-u10
+
+- `h2-u10-l1-s1` 你为什么没来？
+- `h2-u10-l1-s2` 因为我很忙。
+- `h2-u10-l1-s3` 所以我今天不去。
+- `g25-2-2.3.1-1-example-1` 你为什么不去？
+- `g25-2-2.3.1-1-example-2` 你为什么今天不上班？
+- `g25-2-2.3.1-1-example-3` 你为什么学汉语？
+- `g25-2-2.8.4-1-example-1` 因为下雨，我没去学校。
+- `g25-2-2.8.4-1-example-2` 因为这件事情，他很高兴。
+- `g25-2-2.8.4-1-example-3` 我没去，因为我很累。
+- `g25-2-6.4.3-1-example-1` 因为太冷，所以我不出去。
+- `g25-2-6.4.3-1-example-2` 因为他很忙，所以不能来。
+- `g25-2-6.4.3-1-example-3` 因为我喜欢汉语，所以每天学习。
+- `h2-u10-l2-s1` 我很累，但是很高兴。
+- `h2-u10-l2-s2` 虽然他很高，但是跑得不快。
+- `h2-u10-l2-s3` 这个很贵，但我想买。
+- `g25-2-2.9.2-1-example-1` 我想去，但是没有时间。
+- `g25-2-2.9.2-1-example-2` 今天很冷，那我们在家吧。
+- `g25-2-2.9.2-1-example-3` 虽然很累，但是很高兴。
+- `g25-2-6.4.2-1-example-1` 虽然天气很冷，但是我想出去。
+- `g25-2-6.4.2-1-example-2` 虽然他很忙，但是还来了。
+- `g25-2-6.4.2-1-example-3` 虽然这个题很多，但是我做完了。
+- `h2-u10-l3-s1` 我想跟你说话。
+- `h2-u10-l3-s2` 他高兴地笑了。
+- `h2-u10-l3-s3` 你好啊！
+- `g25-2-2.8.3-3-example-1` 我跟朋友一起去。
+- `g25-2-2.8.3-3-example-2` 他跟老师说汉语。
+- `g25-2-2.8.3-3-example-3` 你跟我来。
+- `g25-2-2.9.1-1-example-1` 我跟他都是学生。
+- `g25-2-2.9.1-1-example-2` 爸爸跟妈妈都很忙。
+- `g25-2-2.9.1-1-example-3` 桌子上有书跟笔。
+- `g25-2-2.10.1-1-example-1` 他慢慢地走进教室。
+- `g25-2-2.10.1-1-example-2` 她高兴地说：你好！
+- `g25-2-2.10.1-1-example-3` 他说得很慢。
+- `g25-2-2.10.3-1-example-1` 我喜欢汉语，你呢？
+- `g25-2-2.10.3-1-example-2` 我们回家吧。
+- `g25-2-2.10.3-1-example-3` 今天天气真好啊！
+- `h2-u10-l4-s1` 今天晴，不冷。
+- `h2-u10-l4-s2` 今天天阴，可能下雨。
+- `h2-u10-l4-s3` 我喜欢鸟。
+- `h2-u10-l4-s4` 这些花很漂亮。
+- `g25-2-7.1.1-1-example-1` 门开着。
+- `g25-2-7.1.1-1-example-2` 他手里拿着一本书。
+- `g25-2-7.1.1-1-example-3` 电视开着，没有人看。
+- `g25-2-7.1.1-2-example-1` 老师笑着说：请坐。
+- `g25-2-7.1.1-2-example-2` 他站着等你。
+- `g25-2-7.1.1-2-example-3` 我们走着去学校吧。
+- `g25-2-6.3.3-1-example-1` 门口站着一个人。
+- `g25-2-6.3.3-1-example-2` 床上坐着一个小孩儿。
+- `g25-2-6.3.3-1-example-3` 手上拿着一块手表。
+- `g25-2-2.10.2-2-example-1` 别站着，请坐。
+- `g25-2-2.10.2-2-example-2` 你拿着这本书。
+- `g25-2-2.10.2-2-example-3` 你听着，别说话。
+- `read2-10-s1` 今天天阴，可能下雨。
+- `read2-10-s2` 我没去学校，因为我不太舒服。
+- `read2-10-s3` 妈妈跟我说：别出去，在家休息吧。
+- `read2-10-s4` 我就在床上坐着看书。
+- `read2-10-s5` 虽然头还有点儿疼，但是我很高兴。
+- `read2-10-s6` 因为今天可以休息，所以我看了两本书。
+- `read2-10-s7` 下午天晴了，门口有鸟在叫。
+- `read2-10-s8` 我慢慢地走到门口看鸟。
+- `h2-u10-dialogue-1` 你为什么没去学校？
+- `h2-u10-dialogue-2` 因为我头疼，所以在家休息。
+- `h2-u10-dialogue-3` 现在好了吗？
+- `h2-u10-dialogue-4` 好多了，虽然还有点儿累，但是我想明天去。
+- `w-那-na4-2` 那 (nà)
+- `w-啊-a5` 啊 (a)
+- `w-但-dan4` 但 (dàn)
+- `w-但是-dan4shi4` 但是 (dànshì)
+- `w-地-de5` 地 (de)
+- `w-跟-gen1` 跟 (gēn)
+- `w-花-hua1-2` 花 (huā)
+- `w-鸟-niao3` 鸟 (niǎo)
+- `w-晴-qing2` 晴 (qíng)
+- `w-虽然-sui1an2` 虽然 (suīán)
+- `w-所以-suo3yi3` 所以 (suǒyǐ)
+- `w-为什么-wei4shen2me5` 为什么 (wèishénme)
+- `w-阴-yin1` 阴 (yīn)
+- `w-因为-yin1wei4` 因为 (yīnwèi)
+- `w-着-zhe5` 着 (zhe)
+- Grammar `g25-2-2.3.1-1` 为什么: why? (lesson h2-u10-l1)
+- Grammar `g25-2-2.8.3-3` 跟: with (lesson h2-u10-l3)
+- Grammar `g25-2-2.8.4-1` 因为: because of (lesson h2-u10-l1)
+- Grammar `g25-2-2.9.1-1` 跟 as «and» (lesson h2-u10-l3)
+- Grammar `g25-2-2.9.2-1` Connectors: 但是, 那, 虽然 … (lesson h2-u10-l2)
+- Grammar `g25-2-2.10.1-1` 得 and 地 (lesson h2-u10-l3)
+- Grammar `g25-2-2.10.2-2` 着 in commands (lesson h2-u10-l4)
+- Grammar `g25-2-2.10.3-1` Particles: 呢, 吧, 的, 啊 (lesson h2-u10-l3)
+- Grammar `g25-2-6.3.3-1` Place + verb + 着 + noun (lesson h2-u10-l4)
+- Grammar `g25-2-6.4.2-1` 虽然 …, 但是 … (lesson h2-u10-l2)
+- Grammar `g25-2-6.4.3-1` 因为 …, 所以 … (lesson h2-u10-l1)
+- Grammar `g25-2-7.1.1-1` Verb + 着: a lasting state (lesson h2-u10-l4)
+- Grammar `g25-2-7.1.1-2` Verb + 着: an ongoing action (lesson h2-u10-l4)
+- Culture note `h2-u10-tt`
+
+## h2-u11
+
+- `h2-u11-l1-s1` 他比我高。
+- `h2-u11-l1-s2` 你哥哥多高？
+- `h2-u11-l1-s3` 这个比那个便宜。
+- `h2-u11-l1-s4` 我家没有学校那么大。
+- `g25-2-6.3.4-2-example-1` 他比我大两岁。
+- `g25-2-6.3.4-2-example-2` 这件比那件贵十块。
+- `g25-2-6.3.4-2-example-3` 今天比昨天冷一点儿。
+- `g25-2-6.3.4-3-example-1` 我没有他那么高。
+- `g25-2-6.3.4-3-example-2` 我哥哥有我这么高。
+- `g25-2-6.3.4-3-example-3` 今天没有昨天那么热。
+- `h2-u11-l2-s1` 我游得没有他快。
+- `h2-u11-l2-s2` 他说得很好。
+- `h2-u11-l2-s3` 她画得比我好。
+- `h2-u11-l2-s4` 我给朋友打电话。
+- `g25-2-6.3.4-4-example-1` 他比我跑得快。
+- `g25-2-6.3.4-4-example-2` 我哥哥游得比我好。
+- `g25-2-6.3.4-4-example-3` 她说汉语说得比我好。
+- `g25-2-2.8.3-2-example-1` 她比我高。
+- `g25-2-2.8.3-2-example-2` 弟弟比哥哥忙。
+- `g25-2-2.8.3-2-example-3` 商场比商店大。
+- `h2-u11-l3-s1` 我每个星期去两次。
+- `h2-u11-l3-s2` 这本书我看了两次。
+- `h2-u11-l3-s3` 他有十多个朋友。
+- `h2-u11-l3-s4` 商店里好多人。
+- `g25-2-2.6.2-1-example-1` 我去过一次北京。
+- `g25-2-2.6.2-1-example-2` 请你再说一次。
+- `g25-2-2.6.2-1-example-3` 他看了三次这个电影。
+- `g25-2-8.1-3-example-1` 教室里有二十多个学生。
+- `g25-2-8.1-3-example-2` 我买了三十多本书。
+- `g25-2-8.1-3-example-3` 他三十多岁。
+- `g25-2-8.1-4-example-1` 我等了两个多小时。
+- `g25-2-8.1-4-example-2` 他在北京住了三年多。
+- `g25-2-8.1-4-example-3` 我花了十块多。
+- `h2-u11-l4-s1` 我还是想去。
+- `h2-u11-l4-s2` 他喝过咖啡了。
+- `h2-u11-l4-s3` 妈妈请我吃饭。
+- `h2-u11-l4-s4` 我想留在北京。
+- `g25-2-2.7.7-1-example-1` 我就一个哥哥。
+- `g25-2-2.7.7-1-example-2` 他还是不懂。
+- `g25-2-2.7.7-1-example-3` 他今天都没吃饭。
+- `g25-2-2.10.2-1-example-1` 我吃过饭了。
+- `g25-2-2.10.2-1-example-2` 他看过这本书。
+- `g25-2-2.10.2-1-example-3` 你喝过茶吗？
+- `g25-2-3.1.2-2-example-1` 我去商店买东西。
+- `g25-2-3.1.2-2-example-2` 他坐火车去北京。
+- `g25-2-3.1.2-2-example-3` 我们打车去机场。
+- `g25-2-3.1.2-3-example-1` 老师请我们吃饭。
+- `g25-2-3.1.2-3-example-2` 妈妈让我去买肉。
+- `g25-2-3.1.2-3-example-3` 我请朋友喝咖啡。
+- `read2-11-s1` 我有一个哥哥，他比我大两岁。
+- `read2-11-s2` 他没有我这么高，但是跑得比我快。
+- `read2-11-s3` 我们都喜欢运动，每个星期去三次。
+- `read2-11-s4` 我们打篮球打了两个多小时。
+- `read2-11-s5` 他还是打得比我好。
+- `read2-11-s6` 打完球，我们去饭馆吃饭。
+- `read2-11-s7` 他请我喝咖啡，我也请他吃了一条鱼。
+- `h2-u11-dialogue-1` 你的哥哥比你大几岁？
+- `h2-u11-dialogue-2` 他比我大两岁。
+- `h2-u11-dialogue-3` 他高吗？
+- `h2-u11-dialogue-4` 他没有我这么高，但是跑得比我快。
+- `w-多-duo1-2` 多 (duō)
+- `w-给-gei3-2` 给 (gěi)
+- `w-好-hao3-2` 好 (hǎo)
+- `w-留-liu2` 留 (liú)
+- Grammar `g25-2-2.6.2-1` 次: times (lesson h2-u11-l3)
+- Grammar `g25-2-2.7.7-1` 都, 就 and 还是 as adverbs (lesson h2-u11-l4)
+- Grammar `g25-2-2.8.3-2` 比 as a preposition (lesson h2-u11-l2)
+- Grammar `g25-2-2.10.2-1` 过 for a finished action (lesson h2-u11-l4)
+- Grammar `g25-2-3.1.2-2` Verbs in a chain (lesson h2-u11-l4)
+- Grammar `g25-2-3.1.2-3` Pivot phrase: 请 / 让 (lesson h2-u11-l4)
+- Grammar `g25-2-6.3.4-2` 比 + difference (lesson h2-u11-l1)
+- Grammar `g25-2-6.3.4-3` 有 and 没有 for comparing (lesson h2-u11-l1)
+- Grammar `g25-2-6.3.4-4` Comparing actions: 比 + verb + 得 (lesson h2-u11-l2)
+- Grammar `g25-2-8.1-3` Number + 多 + measure word (lesson h2-u11-l3)
+- Grammar `g25-2-8.1-4` Number + measure word + 多 (lesson h2-u11-l3)
+- Culture note `h2-u11-tt`
+
 ## ev3-u01
 
 - `ev3-u01-practice-1` 您好。您是老师吗？
@@ -1705,43 +1959,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 - `ev-u06-d01-l05` 好。我们也去看电影，怎么样？
 - `ev-u06-d01-l06` 好，我们去吧。
-
-## Unassigned
-
-- `w-多-duo1-2` 多 (duō)
-- `w-给-gei3-2` 给 (gěi)
-- `w-好-hao3-2` 好 (hǎo)
-- `w-那-na4-2` 那 (nà)
-- `w-啊-a5` 啊 (a)
-- `w-出-chu1` 出 (chū)
-- `w-出来-chu1lai2` 出来 (chūlái)
-- `w-但-dan4` 但 (dàn)
-- `w-但是-dan4shi4` 但是 (dànshì)
-- `w-地-de5` 地 (de)
-- `w-饭馆-fan4guan3` 饭馆 (fànguǎn)
-- `w-跟-gen1` 跟 (gēn)
-- `w-过来-guo4lai2` 过来 (guòlái)
-- `w-过去-guo4qu4` 过去 (guòqù)
-- `w-花-hua1-2` 花 (huā)
-- `w-回来-hui2lai5` 回来 (huílai)
-- `w-回去-hui2qu5` 回去 (huíqu)
-- `w-进-jin4` 进 (jìn)
-- `w-进去-jin4qu4` 进去 (jìnqù)
-- `w-面-mian4` 面 (miàn)
-- `w-鸟-niao3` 鸟 (niǎo)
-- `w-晴-qing2` 晴 (qíng)
-- `w-上来-shang4lai2` 上来 (shànglái)
-- `w-上去-shang4qu4` 上去 (shàngqù)
-- `w-上网-shang4wang3` 上网 (shàngwǎng)
-- `w-虽然-sui1an2` 虽然 (suīán)
-- `w-所以-suo3yi3` 所以 (suǒyǐ)
-- `w-网上-wang3shang4` 网上 (wǎngshàng)
-- `w-为什么-wei4shen2me5` 为什么 (wèishénme)
-- `w-下来-xia4lai5` 下来 (xiàlai)
-- `w-下去-xia4qu4` 下去 (xiàqù)
-- `w-阴-yin1` 阴 (yīn)
-- `w-因为-yin1wei4` 因为 (yīnwèi)
-- `w-着-zhe5` 着 (zhe)
 
 ## hsk1-mock-01
 

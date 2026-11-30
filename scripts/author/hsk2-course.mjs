@@ -7,15 +7,30 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import * as first from "./hsk2-units.mjs";
 import * as second from "./hsk2-units-b.mjs";
 import * as third from "./hsk2-units-c.mjs";
+import * as fourth from "./hsk2-units-d.mjs";
 
-const units = [...first.units, ...second.units, ...third.units];
-const points = { ...first.points, ...second.points, ...third.points };
+const units = [...first.units, ...second.units, ...third.units, ...fourth.units];
+const points = { ...first.points, ...second.points, ...third.points, ...fourth.points };
 import { vocabulary, segment, tokenPinyin, sentencePinyin } from "../validate/linguistic.mjs";
 
 const LEVEL = "hsk2-2025";
 const read = (path) => JSON.parse(readFileSync(path, "utf8"));
 const raw = read("content/lexicon/words.json");
 const words = Array.isArray(raw) ? raw : raw.words;
+
+/** Support words the course needs that the lexicon lacks (a character the syllabus lists with no HSK 2 word). */
+let addedSupport = false;
+for (const [hanzi, spec] of Object.entries(second.supportWords ?? {}).concat(Object.entries(fourth.supportWords ?? {}))) {
+  if (words.some((word) => word.hanzi === hanzi)) continue;
+  const { numbered, pinyin, es, en } = spec;
+  words.push({
+    id: `w-${hanzi}-${numbered}`, legacyIds: [], kind: "support", hanzi, trad: hanzi, pinyin, pinyinNumbered: numbered, pinyinSpoken: pinyin,
+    syllables: [{ hanzi, numbered, pinyin, tone: Number(numbered.slice(-1)), erhua: false }], pos: ["support"], gloss: { es, en },
+    tags: {}, measureWords: [], srs: true, audio: null, review: "pending", theme: "general",
+  });
+  addedSupport = true;
+}
+if (addedSupport) writeFileSync("content/lexicon/words.json", `${JSON.stringify(Array.isArray(raw) ? words : { ...raw, words }, null, 2)}\n`);
 const lexicon = vocabulary(words);
 const THEMES = [["body", "home", "city", "general"], ["sport", "emotion", "general"], ["city", "general"], ["travel", "city", "plans", "general"]];
 const pad = (n) => String(n).padStart(2, "0");
@@ -24,10 +39,11 @@ const pad = (n) => String(n).padStart(2, "0");
 const taught = new Map();
 const unknown = [];
 
-function taughtEntry(hanzi) {
+function taughtEntry(spec) {
+  const [hanzi, nth] = spec.split("#");
   const entries = (lexicon.bySpelling.get(hanzi) ?? []).filter((word) => word.tags?.hsk2025Level === 2);
   if (hanzi === "过") return entries.find((word) => word.pinyinNumbered === "guo5");
-  return entries[0];
+  return entries[(Number(nth ?? 1)) - 1];
 }
 
 function choose(text) {
@@ -71,9 +87,16 @@ for (const unit of units) {
   const lessons = [];
   for (const [li, lesson] of unit.lessons.entries()) {
     const lessonId = `${unitId}-l${li + 1}`;
-    const targets = lesson.words.split(" ").map((hanzi) => {
+    const targets = lesson.words.split(" ").filter(Boolean).map((hanzi) => {
       const entry = taughtEntry(hanzi);
       if (!entry) unknown.push(`${lessonId}: no HSK 2 entry for ${hanzi}`);
+      else if (!taught.has(entry.hanzi)) taught.set(entry.hanzi, entry);
+      return entry;
+    }).filter(Boolean);
+
+    const supports = (lesson.support ?? "").split(" ").filter(Boolean).map((hanzi) => {
+      const entry = (lexicon.bySpelling.get(hanzi) ?? []).find((word) => word.kind === "support");
+      if (!entry) unknown.push(`${lessonId}: no support word ${hanzi}`);
       else taught.set(hanzi, entry);
       return entry;
     }).filter(Boolean);
@@ -101,7 +124,7 @@ for (const unit of units) {
       : { id: `${lessonId}-use`, ...lesson.note };
     lessons.push({
       id: lessonId, kind: "lesson", order: li + 1, presentation: "standard", title: lesson.title,
-      targetWordIds: targets.map((word) => word.id), supportTargetIds: [], grammar: note, sentenceIds,
+      targetWordIds: targets.map((word) => word.id), supportTargetIds: supports.map((word) => word.id), grammar: note, sentenceIds,
       writing: [], estimatedMinutes: 5, ...(lesson.point ? { grammarPointId: lesson.point } : {}),
       ...(lesson.morePoints?.length ? { extraGrammarPointIds: lesson.morePoints } : {}),
     });
