@@ -20,6 +20,17 @@ Choices made where the plan left room. Newest phase first.
 - **Mastered.** One FSRS card at 21 days of stability or three consecutive successful reviews, including Hard, Good and Easy, qualifies a syllabus row. Reversing the latest outcome breaks the review streak. Initial lesson grades are excluded. A course review that logged the same attempt for three card types counts once. The ring is mastered / official total. The three supporting figures report learned, unmastered words already seen or learned, and unseen words. The learned count can overlap the in-review count.
 - **Breakdown.** Counts and word actions use the active path's units. The primary syllabus entry decides the unit if a variant is introduced elsewhere. The app reuses the existing lesson and single-word practice routes. New level cards appear when lessons for those levels are published. All numbers are derived from the saved progress. There is no new persisted field.
 
+## Phase 3 (HSK 2), part 2: course content
+
+- **Shape.** HSK 2 is a second level (`hsk2-2025`) of the `hsk` track, in 11 units of 4 lessons (order 19–29), and unit 1 requires the last HSK 1 unit. It is built by `scripts/author/hsk2-course.mjs` from the authoring files `hsk2-units*.mjs` (hanzi, Spanish and English by hand; tokens, pinyin and ids generated). Nothing in these files is reviewed by a native speaker: every row is `review: "pending"`.
+- **Several points per lesson.** The syllabus lists 78 grammar points for HSK 2 against 44 lessons, so a lesson may teach more than one: `grammarPointId` is the main one and `extraGrammarPointIds` holds the rest. The lesson player runs a grammar set for each; the unit exam still draws from the main one. The reference and i+1 validators check every point of a lesson.
+- **Lessons with no new word.** Unit 11 has four lessons with at most one new word, because its points (comparisons, counting, phrase types) need only known vocabulary.
+- **Duplicate-sense entries.** 多, 给, 好, 那 and the second 花 are separate HSK 2 rows with a different sense from their HSK 1 twin. They are taught once each (`花#2` selects the second row), so the coverage rule of one canonical introduction holds.
+- **留.** The syllabus character list has 留, but the only words with it are in HSK 3. It enters as a support word taught in unit 11 so reading-character coverage reaches 371/371.
+- **Split verb-object words.** 游泳, 跳舞 and 跑步 cannot be shown split (泳, 跳 and 舞 are not words), so their examples keep them whole and the 帮忙 example shows the split.
+- **Coverage.** CI now enforces full coverage through HSK 2 (`COVERAGE_LEVEL` defaults to 2): 204/204 words, 78/78 points, 371/371 reading characters.
+- **Still open.** 11 graded readings against the 24 planned, HSK 2 writing lessons, three mock exams with a writing section, and a level selector in the UI.
+
 ## Phase 3 (HSK 2), part 1: vocabulary
 
 - **Entries.** All 204 rows of the 2025 HSK 2 list are in the lexicon (`npm run coverage`: 204/204). 193 are new, 11 reuse an HSK 1 entry: five that were already tagged level 2 (后面 前面 下面 就 高) and six HSK 1 support words with the same reading (比 长 次 等 走 and the verb 过) that only gained their HSK 2 tag. They stay taught in HSK 1, and `coverage` now counts a word as taught when its single introduction is in its own level or an earlier one.
