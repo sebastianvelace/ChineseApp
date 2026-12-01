@@ -28,6 +28,16 @@ Choices made where the plan left room. Newest phase first.
 - **Mastered.** One FSRS card at 21 days of stability or three consecutive successful reviews, including Hard, Good and Easy, qualifies a syllabus row. Reversing the latest outcome breaks the review streak. Initial lesson grades are excluded. A course review that logged the same attempt for three card types counts once. The ring is mastered / official total. The three supporting figures report learned, unmastered words already seen or learned, and unseen words. The learned count can overlap the in-review count.
 - **Breakdown.** Counts and word actions use the active path's units. The primary syllabus entry decides the unit if a variant is introduced elsewhere. The app reuses the existing lesson and single-word practice routes. New level cards appear when lessons for those levels are published. All numbers are derived from the saved progress. There is no new persisted field.
 
+## Phase 4 (HSK 3), part 2: course content
+
+- **Shape.** HSK 3 is the third level (`hsk3-2025`) of the `hsk` track: 22 units and 105 lessons (orders 30–51), built by `scripts/author/hsk3-course.mjs` from `hsk3-units-a.mjs` … `hsk3-units-h.mjs` with the same data shape as HSK 2. Unit 1 requires the last HSK 2 unit. All text is `review: "pending"`.
+- **Why 22 units, not 20.** The 507 words fit 21 units of 4–5 lessons; unit 22 has no new words and holds the 10 grammar points that need no vocabulary of their own (question words that do not ask, strong negations, connectors, accompanying 着). Each unit needs at least one point, because the unit exam draws its cloze items from them.
+- **Support words stay where they were taught.** 角, 毛 and 选 are HSK 3 rows that HSK 1 already taught as support words. They are not taught again (the coverage rule counts a second introduction as a duplicate); the lessons that use them just rely on them being known.
+- **Homographs.** The generator only lets a taught entry replace the one older content resolves to when both share a reading. 得 dé, 得 děi, 地 de, 长 zhǎng and 只 zhī keep the common reading in later sentences, and a sentence that needs another reading says so (`{ prefer: { 得: "dei3" } }`).
+- **Unit 3 teaches 把.** The first 把 pattern sits in the home unit (把书放在桌子上), so the word is taught there and the passive and 把 complement patterns come in unit 18.
+- **Coverage.** HSK 3 now has 507/507 words, 96/96 grammar points and 655/655 reading characters. Writing practice for the 150 new characters is the only gap.
+- **Still open.** 22 graded readings against the 40 planned, HSK 3 writing items, three 70-item mocks, the oral section, and the HSK 3 entry in the level selector and placement.
+
 ## Phase 4 (HSK 3), part 1: vocabulary
 
 - **Words.** The 507 rows of the 2025 HSK 3 list are in the lexicon (`scripts/author/hsk3-lexicon.mjs`, glosses in `hsk3-glosses.txt`). 504 are new entries and 3 are support words that gain the HSK 3 tag. Rows that repeat an HSK 1 or 2 spelling with another sense (点, 分, 回, 家, 头, 才, 得, 过去, 站, 只…) are separate entries with a `-2` style id, as in HSK 2, and each is taught once. Pinyin and traditional forms come from the vendored GF0025 table. The overrides cover the rows it cannot tell apart: 得 (děi, row 94), 长 (zhǎng), 行 (háng).

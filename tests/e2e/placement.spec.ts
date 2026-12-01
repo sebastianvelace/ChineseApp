@@ -78,7 +78,7 @@ test("Learn switches between HSK 1 and HSK 2, soft-locks HSK 2, and unlocks it v
   }
 
   // Passing the 8-question HSK 1 gate lands directly on Unit 19 (HSK 2 Unit 1).
-  await expect(page.getByText("Unit 19 of 29")).toBeVisible({ timeout: 10_000 });
+  await expect(page.getByText(/Unit 19 of \d+/)).toBeVisible({ timeout: 10_000 });
   await page.getByRole("button", { name: "Finish the test here" }).click();
   await expect(page.getByRole("heading", { name: "Your starting point" })).toBeVisible();
   await expect(page.getByText(/You already know 18 units/)).toBeVisible();
