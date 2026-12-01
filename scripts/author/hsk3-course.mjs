@@ -71,8 +71,8 @@ function sentence(id, [hanzi, es, en, options]) {
 function readingQuestion(readId, spec) {
   if (!spec) return undefined;
   return {
-    prompt: mandarinText(spec.prompt, `${readId} question`),
-    choices: spec.choices.map((choice, index) => mandarinText(choice, `${readId} choice ${index + 1}`)),
+    prompt: mandarinText(spec.prompt, `${readId} question`, spec.prefer),
+    choices: spec.choices.map((choice, index) => mandarinText(choice, `${readId} choice ${index + 1}`, spec.prefer)),
     answer: spec.answer,
     review: "pending",
   };
@@ -84,7 +84,7 @@ const readings = [];
 const curriculumUnits = [];
 const pointEntries = new Map();
 const contentIndex = (row) => row.tokens.filter((token) => token.kind !== "punct");
-let nextExtraReading = 30;
+let nextExtraReading = 23;
 
 for (const unit of units) {
   const unitId = `h3-u${pad(unit.n)}`;
