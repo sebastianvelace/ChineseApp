@@ -15,7 +15,7 @@ import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { canOpenOffline } from "@/lib/saved-here";
 import { openOffline } from "@/lib/warm-shell";
-import { resumeTarget, unitLockReason, unitState } from "@/lib/unlock";
+import { resumeTarget, unitLockReason, unitState, unitUnlocked } from "@/lib/unlock";
 import { wordCounts } from "@/lib/word-counts";
 import { GoalLine } from "@/components/GoalCard";
 import { HskRings } from "@/components/HskRing";
@@ -25,10 +25,19 @@ export default function LearnPage() {
   const { ready, track, setTrack, streak, xpToday, dailyGoal, locale, passed, freezeNotice, dismissFreezeNotice, seenItems, reviewSchedule: { due } } = useProgress();
   const t = useT();
   const [blocked, setBlocked] = useState(false);
+  const [pickedLevel, setPickedLevel] = useState<1 | 2 | null>(null);
   const banner = useSyncExternalStore(subscribeBanner, getBannerSnapshot, getBannerServerSnapshot);
   if (!ready) return <LoadingRows />;
   if (blocked) return <OfflineLesson onBack={() => setBlocked(false)} />;
-  const units = trackById(track)?.levels.flatMap((level) => level.units) ?? [];
+  const trackData = trackById(track);
+  const units = trackData?.levels.flatMap((level) => level.units) ?? [];
+  const hskLevels = trackById("hsk")?.levels ?? [];
+  const hsk1Units = hskLevels.find((level) => (level.hskLevel ?? 1) === 1)?.units ?? [];
+  const hsk2Units = hskLevels.find((level) => level.hskLevel === 2)?.units ?? [];
+  const hsk2Unlocked = hsk2Units[0] ? unitUnlocked(hsk2Units[0], passed) : false;
+  const activeHskLevel: 1 | 2 = pickedLevel ?? (hsk2Unlocked ? 2 : 1);
+  const visibleUnits = track === "hsk" ? (activeHskLevel === 2 ? hsk2Units : hsk1Units) : units;
+  const mocks = track === "hsk" ? mockExams(activeHskLevel) : [];
   const next = resumeTarget(units, passed);
   const firstTime = Object.keys(passed).length === 0;
   const cultureFact = dailyCultureFact();
@@ -82,22 +91,43 @@ export default function LearnPage() {
         </button>
       </div>
       {trackById(track)?.description ? <p className="mt-2 px-1 text-sm text-muted">{trackById(track)?.description?.[locale]}</p> : null}
-      {track === "hsk" ? <section className="mt-4 rounded-2xl bg-surface p-4 shadow-card space-y-3">
-        <div>
-          <h2 className="font-semibold">{t("exam.mocks")}</h2>
-          <div className="mt-2 flex flex-wrap gap-2">
-            {mockExams(1).map((exam) => <Link key={exam.id} href={`/app/exam/${exam.id}`} className="btn-ghost inline-flex">{exam.title[locale]}</Link>)}
-          </div>
+      {track === "hsk" && hsk2Units.length ? (
+        <div className="mt-3 grid grid-cols-2 gap-2" role="group" aria-label={t("hsk.chooseLevel")}>
+          {([1, 2] as const).map((level) => (
+            <button
+              key={level}
+              type="button"
+              aria-pressed={activeHskLevel === level}
+              className={`min-h-10 rounded-full text-sm font-semibold ${activeHskLevel === level ? "bg-secondary-soft text-secondary-strong ring-2 ring-secondary/40" : "bg-surface text-muted"}`}
+              onClick={() => setPickedLevel(level)}
+            >
+              {t("hsk.levelTab", { level })}
+            </button>
+          ))}
         </div>
-        {mockExams(2).length ? (
-          <div>
-            <h2 className="font-semibold">{t("exam.mocksLevel", { level: 2 })}</h2>
-            <div className="mt-2 flex flex-wrap gap-2">
-              {mockExams(2).map((exam) => <Link key={exam.id} href={`/app/exam/${exam.id}`} className="btn-ghost inline-flex">{exam.title[locale]}</Link>)}
-            </div>
+      ) : null}
+      {track === "hsk" && mocks.length ? (
+        <section className="mt-4 rounded-2xl bg-surface p-4 shadow-card">
+          <h2 className="font-semibold">{activeHskLevel === 1 ? t("exam.mocks") : t("exam.mocksLevel", { level: activeHskLevel })}</h2>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {mocks.map((exam) => <Link key={exam.id} href={`/app/exam/${exam.id}`} className="btn-ghost inline-flex">{exam.title[locale]}</Link>)}
           </div>
-        ) : null}
-      </section> : null}
+        </section>
+      ) : null}
+      {track === "hsk" && activeHskLevel === 2 && !hsk2Unlocked ? (
+        <section className="mt-4 rounded-2xl border-2 border-dashed border-secondary/40 bg-surface p-4" data-hsk2-softlock>
+          <p className="flex items-center gap-2 font-semibold"><Lock size={16} className="shrink-0 text-secondary" aria-hidden /> {t("hsk2.softLockTitle")}</p>
+          <p className="mt-1 text-sm text-muted">{t("hsk2.softLockBody")}</p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <Link href="/app/placement?level=2" onClick={(event) => openOffline(event, "/app/placement?level=2")} className="btn-primary inline-flex">
+              {t("hsk2.softLockCta")}
+            </Link>
+            <button type="button" className="btn-ghost" onClick={() => setPickedLevel(1)}>
+              {t("hsk2.backToHsk1")}
+            </button>
+          </div>
+        </section>
+      ) : null}
       {counts.skippableLessons > 0 ? (
         <p className="mt-3 rounded-2xl bg-secondary-soft px-4 py-3 text-sm text-secondary-strong" data-skippable>
           {t("learn.skippable", { count: counts.skippableLessons })}
@@ -155,7 +185,7 @@ export default function LearnPage() {
       </section>
       {/* The path: one card per unit with what it teaches and how far you are. */}
       <ol className="mt-8 flex flex-col" aria-label={t("path.label")}>
-        {units.map((unit, index) => {
+        {visibleUnits.map((unit, index) => {
           const state = unitState(unit, passed);
           const locked = state === "locked";
           const done = unit.lessons.filter((lesson) => passed[lesson.id]).length;
@@ -169,7 +199,7 @@ export default function LearnPage() {
               {index > 0 ? <span className={`ml-[2.4rem] h-4 w-0.5 ${state === "locked" ? "bg-line" : "bg-secondary"}`} aria-hidden /> : null}
               <Link
                 href={`/app/unit/${unit.id}`}
-                aria-label={`${t("path.unit", { order: index + 1 })}: ${unit.title[locale]}. ${status}`}
+                aria-label={`${t("path.unit", { order: unit.order })}: ${unit.title[locale]}. ${status}`}
                 onClick={(event) => openOffline(event, `/app/unit/${unit.id}`)}
                 className={`pressable lift flex items-center gap-4 rounded-[var(--radius-card)] border-2 bg-surface p-4 shadow-card ${state === "current" ? "border-secondary" : "border-transparent"} ${locked ? "opacity-80" : ""}`}
               >
@@ -180,7 +210,7 @@ export default function LearnPage() {
                   {state === "done" ? <Check size={26} strokeWidth={3} /> : unit.icon}
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block text-xs font-semibold uppercase tracking-wide text-muted">{t("path.unit", { order: index + 1 })}</span>
+                  <span className="block text-xs font-semibold uppercase tracking-wide text-muted">{t("path.unit", { order: unit.order })}</span>
                   <span className="block text-lg leading-tight font-bold">{unit.title[locale]}</span>
                   <span className="mt-1 line-clamp-2 block text-sm text-muted">{topics}</span>
                   {lockText ? <span className="mt-2 block text-sm font-semibold text-secondary-strong" data-lock-reason>{lockText}</span> : null}

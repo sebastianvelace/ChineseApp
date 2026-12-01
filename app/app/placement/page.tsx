@@ -1,24 +1,42 @@
 "use client";
 
 import { Check, X } from "lucide-react";
-import { useRouter } from "next/navigation";
-import { useMemo, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useMemo, useState } from "react";
 import { withHanzi } from "@/components/Hanzi";
 import { LoadingRows } from "@/components/LoadingRows";
 import { SpeechButton } from "@/components/SpeechButton";
 import { Card, ProgressBar } from "@/components/ui";
 import { getLearnable, trackById } from "@/lib/content";
 import { useT } from "@/lib/i18n";
-import { knownPrefix, PER_UNIT, placementQuestions, unitKnown } from "@/lib/placement";
+import {
+  knownPrefix,
+  LEVEL_GATE_COUNT,
+  LEVEL_GATE_PASS,
+  levelGatePassed,
+  levelGateQuestions,
+  PER_UNIT,
+  placementQuestions,
+  placementUnits,
+  unitKnown,
+} from "@/lib/placement";
 import { useProgress } from "@/lib/progress";
 import type { LessonRating } from "@/lib/srs";
 import { assignIfOffline } from "@/lib/warm-shell";
 
 /**
- * Placement: four meaning questions per unit, in course order. Three right
- * moves on to the next unit; fewer stops the test. Known units are marked done.
+ * Placement: four meaning questions per unit, in course order (across HSK 1 & HSK 2).
+ * With ?level=2 (or the HSK 2 jump shortcut), asks an 8-question HSK 1 gate before placing inside HSK 2.
  */
 export default function PlacementPage() {
+  return (
+    <Suspense fallback={<LoadingRows />}>
+      <PlacementGate />
+    </Suspense>
+  );
+}
+
+function PlacementGate() {
   const { ready } = useProgress();
   if (!ready) return <LoadingRows />;
   return <Placement />;
@@ -27,30 +45,64 @@ export default function PlacementPage() {
 function Placement() {
   const t = useT();
   const router = useRouter();
-  const { track, locale, passUnits, pinyinFor } = useProgress();
-  const units = useMemo(() => trackById(track)?.levels[0]?.units ?? [], [track]);
+  const searchParams = useSearchParams();
+  const requestedLevel = Number(searchParams.get("level") ?? "1") || 1;
+  const { track, setTrack, locale, passUnits, pinyinFor } = useProgress();
+  const effectiveTrack = requestedLevel >= 2 ? "hsk" : track;
+  const hskLevels = useMemo(() => trackById(effectiveTrack)?.levels ?? [], [effectiveTrack]);
+  const units = useMemo(() => placementUnits(effectiveTrack), [effectiveTrack]);
+  const gateUnits = useMemo(
+    () => hskLevels.filter((level) => (level.hskLevel ?? 1) < 2).flatMap((level) => level.units),
+    [hskLevels],
+  );
+  const targetHsk2Units = useMemo(
+    () => hskLevels.filter((level) => (level.hskLevel ?? 1) >= 2).flatMap((level) => level.units),
+    [hskLevels],
+  );
+
+  const [gateMode, setGateMode] = useState(requestedLevel >= 2 && targetHsk2Units.length > 0);
+  const [gateIndex, setGateIndex] = useState(0);
+  const [gateCorrect, setGateCorrect] = useState(0);
+  const [gatePassed, setGatePassed] = useState(false);
+  const [gateFailed, setGateFailed] = useState(false);
+
   const [unitIndex, setUnitIndex] = useState(0);
   const [questionIndex, setQuestionIndex] = useState(0);
   const [scores, setScores] = useState<Record<string, number>>({});
   const [ratings, setRatings] = useState<LessonRating[]>([]);
   const [picked, setPicked] = useState<string | null>(null);
   const [finished, setFinished] = useState(false);
+
+  const gateQuestions = useMemo(() => levelGateQuestions(gateUnits), [gateUnits]);
   const unit = units[unitIndex];
-  const questions = useMemo(() => (unit ? placementQuestions(unit, units.slice(0, unitIndex)) : []), [unit, units, unitIndex]);
-  const question = questions[questionIndex];
+  const unitQuestions = useMemo(
+    () => (unit ? placementQuestions(unit, units.slice(0, unitIndex)) : []),
+    [unit, units, unitIndex],
+  );
+  const question = gateMode ? gateQuestions[gateIndex] : unitQuestions[questionIndex];
 
   function go(href: string) {
     if (!assignIfOffline(href)) router.push(href);
   }
 
-  if (finished || !unit || !question) {
-    const known = knownPrefix(units, scores);
+  if (finished || !question || (!gateMode && !unit)) {
+    const known = gateFailed
+      ? []
+      : gatePassed
+        ? [...gateUnits, ...knownPrefix(targetHsk2Units, scores)]
+        : knownPrefix(units, scores);
     const start = units[known.length];
     return (
       <main className="animate-enter flex min-h-full flex-col px-5 py-8">
         <h1 className="text-3xl font-bold">{t("placement.resultTitle")}</h1>
-        <p className="mt-2 text-lg">{known.length ? t("placement.resultKnown", { count: known.length }) : t("placement.resultNew")}</p>
-        {start ? (
+        <p className="mt-2 text-lg">
+          {gateFailed
+            ? t("placement.gateFailed")
+            : known.length
+              ? t("placement.resultKnown", { count: known.length })
+              : t("placement.resultNew")}
+        </p>
+        {start && !gateFailed ? (
           <Card className="mt-6">
             <p className="text-sm font-semibold uppercase tracking-wide text-muted">{t("placement.startAt")}</p>
             <p className="mt-1 text-xl font-bold">
@@ -64,7 +116,8 @@ function Placement() {
               type="button"
               className="btn-primary"
               onClick={() => {
-                passUnits(known, `placement:${track}`, ratings);
+                if (effectiveTrack !== track) setTrack(effectiveTrack);
+                passUnits(known, `placement:${effectiveTrack}`, ratings);
                 go(start ? `/app/unit/${start.id}` : "/app/learn");
               }}
             >
@@ -72,7 +125,7 @@ function Placement() {
             </button>
           ) : null}
           <button type="button" className={known.length ? "btn-ghost" : "btn-primary"} onClick={() => go("/app/learn")}>
-            {t(known.length ? "placement.fromStart" : "placement.toLearn")}
+            {t(gateFailed ? "placement.backToLearn" : known.length ? "placement.fromStart" : "placement.toLearn")}
           </button>
         </div>
       </main>
@@ -82,10 +135,36 @@ function Placement() {
   const item = getLearnable(question.itemId);
   const answered = picked !== null;
   function answer(id: string | null) {
-    if (answered) return;
+    if (answered || !question) return;
     const ok = id === question.itemId;
     setPicked(id ?? "");
     setRatings((rows) => [...rows, { itemId: question.itemId, rating: ok ? 3 : 1 }]);
+
+    if (gateMode) {
+      const nextScore = gateCorrect + (ok ? 1 : 0);
+      setGateCorrect(nextScore);
+      window.setTimeout(() => {
+        setPicked(null);
+        const wrongSoFar = gateIndex + 1 - nextScore;
+        const cannotPass = wrongSoFar > LEVEL_GATE_COUNT - LEVEL_GATE_PASS;
+        if (gateIndex + 1 < gateQuestions.length && !cannotPass) {
+          setGateIndex(gateIndex + 1);
+          return;
+        }
+        if (levelGatePassed(nextScore)) {
+          setGatePassed(true);
+          setGateMode(false);
+          setUnitIndex(gateUnits.length);
+          setQuestionIndex(0);
+          return;
+        }
+        setGateFailed(true);
+        setFinished(true);
+      }, 650);
+      return;
+    }
+
+    if (!unit) return;
     const score = (scores[unit.id] ?? 0) + (ok ? 1 : 0);
     setScores((rows) => ({ ...rows, [unit.id]: score }));
     window.setTimeout(() => {
@@ -93,7 +172,7 @@ function Placement() {
       const wrongSoFar = questionIndex + 1 - score;
       // Stop early once the unit can no longer reach the bar.
       const cannotPass = wrongSoFar > PER_UNIT - 3;
-      if (questionIndex + 1 < questions.length && !cannotPass) {
+      if (questionIndex + 1 < unitQuestions.length && !cannotPass) {
         setQuestionIndex(questionIndex + 1);
         return;
       }
@@ -106,16 +185,38 @@ function Placement() {
     }, 650);
   }
 
+  const progressValue = gateMode ? gateIndex : unitIndex;
+  const progressMax = gateMode ? gateQuestions.length : units.length;
+  const progressText = gateMode
+    ? t("placement.gateProgress", { current: gateIndex + 1, total: gateQuestions.length })
+    : t("placement.progress", { unit: unitIndex + 1, total: units.length });
+  const canJumpHsk2 = !gateMode && effectiveTrack === "hsk" && targetHsk2Units.length > 0 && unitIndex === 0 && questionIndex === 0 && !answered;
+
   return (
     <main className="flex min-h-full flex-col px-5 py-4">
       <div className="mb-4 flex items-center gap-3">
         <button type="button" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-muted" aria-label={t("placement.stop")} onClick={() => setFinished(true)}>
           <X size={22} aria-hidden />
         </button>
-        <ProgressBar value={unitIndex} max={units.length} label={t("placement.progress", { unit: unitIndex + 1, total: units.length })} />
-        <p className="shrink-0 text-sm font-semibold tabular-nums text-muted">{t("placement.progress", { unit: unitIndex + 1, total: units.length })}</p>
+        <ProgressBar value={progressValue} max={progressMax} label={progressText} />
+        <p className="shrink-0 text-sm font-semibold tabular-nums text-muted">{progressText}</p>
       </div>
-      <p className="text-sm text-muted">{t("placement.title")} · {unit.title[locale]}</p>
+      <p className="text-sm text-muted">
+        {gateMode ? t("placement.gateTitle") : `${t("placement.title")} · ${unit!.title[locale]}`}
+      </p>
+      {canJumpHsk2 ? (
+        <button
+          type="button"
+          className="mt-2 self-start text-sm font-semibold text-secondary underline"
+          onClick={() => {
+            setGateMode(true);
+            setGateIndex(0);
+            setGateCorrect(0);
+          }}
+        >
+          {t("placement.jumpHsk2")}
+        </button>
+      ) : null}
       <p className="mt-4 text-center text-base font-semibold">{t("prompt.meaning")}</p>
       <div className="mt-2 flex items-center justify-center gap-2">
         <p className="font-[family-name:var(--font-hanzi)] text-[64px] font-medium leading-none">{item?.hanzi}</p>

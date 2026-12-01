@@ -49,6 +49,7 @@ export default function UnitPage() {
             <p className="mt-1">
               <Link href={`/app/unit/${lock.previous.id}`} className="font-semibold text-secondary underline" onClick={(event) => openOffline(event, `/app/unit/${lock.previous.id}`)}>{t("unit.lockFinish", { order: lock.previous.order })}</Link>
               {lock.open ? <> {t("unit.lockOr")} <Link href={`/app/test/${lock.previous.id}`} className="font-semibold text-secondary underline" onClick={(event) => openOffline(event, `/app/test/${lock.previous.id}`)}>{t("unit.lockExam", { order: lock.previous.order })}</Link></> : null}
+              {unit.id === "h2-u01" ? <> · <Link href="/app/placement?level=2" className="font-semibold text-secondary underline" onClick={(event) => openOffline(event, "/app/placement?level=2")}>{t("hsk2.softLockCta")}</Link></> : null}
             </p>
           </div>
         );

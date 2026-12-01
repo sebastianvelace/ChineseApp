@@ -28,6 +28,7 @@ test.beforeEach(async ({ page }) => {
 test("HSK 2 mocks open from Learn, hide listening pinyin, accept grid and IME writing, and show recommendations", async ({ page }) => {
   test.setTimeout(120_000);
   await page.goto("/app/learn");
+  await page.getByRole("button", { name: "HSK 2" }).click();
   await expect(page.getByRole("heading", { name: "HSK 2 mock exams" })).toBeVisible();
   const mockLink = page.locator('a[href="/app/exam/hsk2-mock-01"]');
   await expect(mockLink).toBeVisible();
