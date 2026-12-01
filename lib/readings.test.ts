@@ -35,13 +35,14 @@ test("unit 1 has a reading at its end", () => {
   assert.equal(readingsForUnit("hsk1-u01")[0]?.id, "read-hello");
 });
 
-test("every reading linked after unit 10 matches its level length (60–150 HSK 1, 100–250 HSK 2) with at most 2% glossed tokens", () => {
+test("every reading linked after unit 10 matches its level length (60–150 HSK 1, 100–250 HSK 2, 200–400 HSK 3) with at most 2% glossed tokens", () => {
   const hsk2Ids = new Set<string>();
+  const hsk3Ids = new Set<string>();
   for (const unit of allUnits().filter(({ order }) => order >= 11)) {
     const known = knownThrough(unit.id);
     for (const reading of readingsForUnit(unit.id)) {
       const level = readingHskLevel(reading.level);
-      const [minChars, maxChars] = level === 2 ? [100, 250] : [60, 150];
+      const [minChars, maxChars] = level === 3 ? [200, 400] : level === 2 ? [100, 250] : [60, 150];
       const length = reading.sentences.flatMap(({ hanzi }) => [...hanzi.matchAll(/\p{Script=Han}/gu)]).length;
       assert.ok(length >= minChars && length <= maxChars, `${unit.id} ${reading.id}: ${length} Han characters (expected ${minChars}–${maxChars})`);
       const words = reading.sentences.flatMap(({ tokens }) => tokens).filter(({ kind, text }) => kind !== "punct" && !isName(text));
@@ -52,9 +53,14 @@ test("every reading linked after unit 10 matches its level length (60–150 HSK 
         hsk2Ids.add(reading.id);
         assert.ok(reading.question && reading.question.choices.length === 3, `${reading.id} missing 3-choice question`);
       }
+      if (level === 3) {
+        hsk3Ids.add(reading.id);
+        assert.ok(reading.question && reading.question.choices.length === 3, `${reading.id} missing 3-choice question`);
+      }
     }
   }
   assert.ok(hsk2Ids.size >= 24, `expected at least 24 HSK 2 readings, found ${hsk2Ids.size}`);
+  assert.ok(hsk3Ids.size >= 40, `expected at least 40 HSK 3 readings, found ${hsk3Ids.size}`);
 });
 
 test("traditional conversion changes only characters that differ", () => {

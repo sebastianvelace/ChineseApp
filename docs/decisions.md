@@ -2,6 +2,11 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Phase 4 (HSK 3), part 3: readings
+
+- **Count, length and comprehension checks.** HSK 3 expands from 22 to 42 graded readings (`read3-01`–`read3-42`, exceeding the 40 target), two per unit across `h3-u01`–`h3-u20` and one each in `h3-u21` and `h3-u22`. Every `hsk3-2025` reading contains 200–400 Han characters (observed 214–318), stays within the vocabulary taught up through its linked unit (at least 98% known, 0–2% glossed), carries a topic tag, and includes a three-choice comprehension check (`question`, `review: "pending"`). `lib/readings.test.ts` parameterizes the HSK 3 band as `[200, 400]` alongside `[60, 150]` for HSK 1 after unit 10 and `[100, 250]` for HSK 2, and requires at least 40 HSK 3 readings with three-choice questions; `lib/curriculum-2025.test.ts` mirrors those checks on `read3-*`.
+- **Formats and generator fix.** New and expanded HSK 3 readings cover narratives, emails (`邮件`) and everyday service dialogues while keeping the original `read3-01`–`read3-22` IDs linked to `unit.review.sentenceIds`. `scripts/author/hsk3-course.mjs` now starts extra unit reading numbering at `23` (`nextExtraReading = 23`, producing `read3-23`–`read3-42` continuously) and forwards `prefer` tone/character hints into `readingQuestion` prompts and choices.
+
 ## Phase 3 (HSK 2), part 3: readings, writing & mocks
 
 - **Length and count.** HSK 2 reaches 25 graded readings (`read2-01`–`read2-25`, exceeding the 24 planned), two to three per unit across all 11 units. Every `hsk2-2025` reading has 100–250 Han characters, at least 98% known vocabulary at its linked unit, at most 2% glossed tokens, a topic tag, and a three-choice comprehension check (`question`, `review: "pending"`). `lib/readings.test.ts` parameterizes the character-length band by level so HSK 1 units after unit 10 keep their stricter 60–150 range.

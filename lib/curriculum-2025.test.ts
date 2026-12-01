@@ -233,6 +233,9 @@ test("HSK 3 (hsk3-2025) teaches all 507 syllabus entries in 22 units with readin
 
     const graded = readingsForUnit(unit.id).find((reading) => reading.id.startsWith("read3-"));
     assert.ok(graded, unit.id);
+    assert.ok(graded.question, `${graded.id} missing comprehension question`);
+    const length = graded.sentences.flatMap(({ hanzi }) => [...hanzi.matchAll(/\p{Script=Han}/gu)]).length;
+    assert.ok(length >= 200 && length <= 400, `${graded.id}: ${length}`);
     assert.ok(knownRatio(graded, knownThrough(unit.id)) >= 0.98, graded.id);
 
     for (const lesson of unit.lessons) {
