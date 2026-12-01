@@ -5,7 +5,7 @@
  * Run: node --import tsx scripts/author/hsk2-mocks.mjs
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { vocabulary, segment, tokenPinyin, sentencePinyin } from "../validate/linguistic.mjs";
+import { vocabularyThrough, segment, tokenPinyin, sentencePinyin } from "../validate/linguistic.mjs";
 import { copyProblems } from "../validate/copy.mjs";
 import { mock1 } from "./hsk2-mock-1.mjs";
 import { mock2 } from "./hsk2-mock-2.mjs";
@@ -14,7 +14,7 @@ import { mock3 } from "./hsk2-mock-3.mjs";
 const read = (path) => JSON.parse(readFileSync(path, "utf8"));
 const rawWords = read("content/lexicon/words.json");
 const words = Array.isArray(rawWords) ? rawWords : rawWords.words;
-const lexicon = vocabulary(words);
+const lexicon = vocabularyThrough(words, 2);
 const namesSet = new Set(read("content/lexicon/names.json").names);
 const grammarSet = new Set(read("content/grammar/points.json").points.map((p) => p.id));
 const glyphs = new Map(read("content/lexicon/characters.json").characters.map((c) => [c.hanzi, c]));

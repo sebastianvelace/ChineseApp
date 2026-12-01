@@ -10,6 +10,20 @@ const equivalents = { "。": ".", "，": ",", "？": "?", "！": "!", "：": ":"
 const pinyinKey = (value) => value?.normalize("NFC").toLowerCase().replace(/[’'\s]/g, "");
 const matches = (a, b) => pinyinKey(a) === pinyinKey(b);
 
+/** Words a course file may use: its own level and below (support words and names always). */
+export function vocabularyThrough(words, level) {
+  return vocabulary(words.filter((word) => !((word.tags?.hsk2025Level ?? 0) > level)));
+}
+
+/**
+ * The highest word level a content file may segment with. HSK 1 files keep level 2 because some
+ * support words they teach (后面, 前面, 下面) are tagged HSK 2 in the syllabus; Everyday routes use 2 too.
+ */
+export function fileLevel(file) {
+  const match = file.match(/^(?:levels\/hsk(\d)-2025\/|exams\/hsk(\d)-)/);
+  return match ? Math.max(2, Number(match[1] ?? match[2])) : 2;
+}
+
 export function vocabulary(words) {
   const byId = new Map(words.map((word) => [word.id, word]));
   const bySpelling = new Map();
@@ -101,7 +115,7 @@ export function linguisticProblems(model) {
   }
   for (const [file, contents] of Object.entries(model.files)) {
     const spellingsInCourse = (file.startsWith("levels/") && file.includes("-2025/")) || file.startsWith("exams/")
-      ? lexicon
+      ? { ...vocabularyThrough(model.words, fileLevel(file)), names }
       : legacySpellings;
     walk(contents, file, (row, path) => {
       if (!Array.isArray(row.tokens)) return;

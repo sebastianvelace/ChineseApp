@@ -11,7 +11,7 @@ import * as fourth from "./hsk2-units-d.mjs";
 
 const units = [...first.units, ...second.units, ...third.units, ...fourth.units];
 const points = { ...first.points, ...second.points, ...third.points, ...fourth.points };
-import { vocabulary, segment, tokenPinyin, sentencePinyin } from "../validate/linguistic.mjs";
+import { vocabularyThrough, segment, tokenPinyin, sentencePinyin } from "../validate/linguistic.mjs";
 
 const LEVEL = "hsk2-2025";
 const read = (path) => JSON.parse(readFileSync(path, "utf8"));
@@ -31,7 +31,7 @@ for (const [hanzi, spec] of Object.entries(second.supportWords ?? {}).concat(Obj
   addedSupport = true;
 }
 if (addedSupport) writeFileSync("content/lexicon/words.json", `${JSON.stringify(Array.isArray(raw) ? words : { ...raw, words }, null, 2)}\n`);
-const lexicon = vocabulary(words);
+const lexicon = vocabularyThrough(words, 2);
 const THEMES = [["body", "home", "city", "general"], ["sport", "emotion", "general"], ["city", "general"], ["travel", "city", "plans", "general"]];
 const pad = (n) => String(n).padStart(2, "0");
 
