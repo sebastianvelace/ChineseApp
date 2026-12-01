@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { assembleLesson, assembleUnitTest, distractorTiles, pinyinChoices } from "./assemble";
-import { allUnits, exampleSentence, findLesson, getLearnable, getSentence, keepsCards } from "./content";
+import { allUnits, contentTokens, exampleSentence, findLesson, getLearnable, getSentence, keepsCards } from "./content";
 
 function hanzi(id: string): string {
   return getLearnable(id)?.hanzi ?? id;
@@ -197,4 +197,42 @@ test("a unit test checks the unit's words without teaching cards", () => {
   assert.equal(items.some((item) => item.type === "teach" || item.type === "teach-set"), false);
   const targets = new Set(unit.lessons.flatMap((lesson) => [...lesson.targetWordIds, ...lesson.supportTargetIds]));
   for (const item of items) if (item.type === "meaning") assert.ok(targets.has(item.itemId));
+});
+
+test("HSK 2 writing lessons emit component completion and sentence pinyin writing items", () => {
+  const l3 = assembleLesson("h2-u01-l3", []);
+  const comp = l3.find((item) => item.type === "component");
+  const writeSentence = l3.find((item) => item.type === "write-sentence");
+  assert.ok(comp && comp.type === "component");
+  assert.equal(comp.char, "间");
+  assert.ok(comp.pattern.includes("____"));
+  assert.equal(new Set(comp.options).size, 4);
+  assert.ok(comp.options.includes(comp.answer));
+  assert.ok(writeSentence && writeSentence.type === "write-sentence");
+  assert.equal(writeSentence.char, "间");
+  assert.equal(writeSentence.charPinyin, "jiān");
+
+  const hsk2WritingLessons = allUnits()
+    .filter((unit) => unit.levelId === "hsk2-2025")
+    .flatMap((unit) => unit.lessons)
+    .filter((lesson) => (lesson.writing?.length ?? 0) > 0);
+  assert.equal(hsk2WritingLessons.length, 15);
+  for (const lesson of hsk2WritingLessons) {
+    const items = assembleLesson(lesson.id, []);
+    const comps = items.filter((item) => item.type === "component");
+    const writes = items.filter((item) => item.type === "write-sentence");
+    const expected = lesson.writing?.length ?? 0;
+    assert.equal(comps.length, expected, lesson.id);
+    assert.equal(writes.length, expected, lesson.id);
+    for (const c of comps) {
+      assert.equal(new Set(c.options).size, 4, `${lesson.id}:${c.char}`);
+      assert.ok(c.options.includes(c.answer), `${lesson.id}:${c.char}`);
+    }
+    for (const w of writes) {
+      assert.ok(w.charPinyin.length > 0, `${lesson.id}:${w.char}`);
+      const token = contentTokens(getSentence(w.sentenceId)!)[w.blankAt];
+      assert.ok(token, `${lesson.id}:${w.sentenceId}`);
+      assert.equal([...token.text][w.charIndex], w.char, `${lesson.id}:${w.sentenceId}`);
+    }
+  }
 });

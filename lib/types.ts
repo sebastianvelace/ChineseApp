@@ -143,7 +143,17 @@ export type SentenceChoiceItem = { type: "choose-sentence"; sentenceId: string; 
 export type LineItem = { type: "line"; sentenceId: string };
 export type ToneItem = { type: "tone"; itemId: string; tone: number };
 export type RadicalItem = { type: "radical"; char: string; radicalId: string; itemId: string; options: string[] };
+export type ComponentItem = { type: "component"; char: string; itemId: string; pattern: string; answer: string; options: string[] };
 export type StrokeItem = { type: "stroke"; char: string; itemId?: string };
+export type WriteSentenceItem = {
+  type: "write-sentence";
+  sentenceId: string;
+  char: string;
+  charPinyin: string;
+  itemId?: string;
+  blankAt: number;
+  charIndex: number;
+};
 export type MatchItem = { type: "match"; itemIds: string[] };
 
 export type ExerciseItem =
@@ -157,7 +167,9 @@ export type ExerciseItem =
   | LineItem
   | ToneItem
   | RadicalItem
+  | ComponentItem
   | StrokeItem
+  | WriteSentenceItem
   | MatchItem;
 
 export function isGraded(item: ExerciseItem): boolean {
@@ -169,7 +181,9 @@ export function isGraded(item: ExerciseItem): boolean {
     item.type === "choose-sentence" ||
     item.type === "tone" ||
     item.type === "radical" ||
+    item.type === "component" ||
     item.type === "stroke" ||
+    item.type === "write-sentence" ||
     item.type === "match"
   );
 }

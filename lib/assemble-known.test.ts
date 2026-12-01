@@ -21,6 +21,7 @@ function hanziShown(item: ExerciseItem): string[] {
     case "pinyin":
     case "tone":
     case "radical":
+    case "component":
       return [of(item.itemId)];
     case "stroke":
       return item.itemId ? [of(item.itemId)] : [];
@@ -33,6 +34,7 @@ function hanziShown(item: ExerciseItem): string[] {
     case "choose-sentence":
       return sentence(item.sentenceId); // Distractors only permute this sentence's original tokens.
     case "line":
+    case "write-sentence":
       return sentence(item.sentenceId);
   }
 }

@@ -2,10 +2,11 @@
 
 Choices made where the plan left room. Newest phase first.
 
-## Phase 3 (HSK 2), part 3: readings
+## Phase 3 (HSK 2), part 3: readings & writing
 
 - **Length and count.** HSK 2 reaches 25 graded readings (`read2-01`–`read2-25`, exceeding the 24 planned), two to three per unit across all 11 units. Every `hsk2-2025` reading has 100–250 Han characters, at least 98% known vocabulary at its linked unit, at most 2% glossed tokens, a topic tag, and a three-choice comprehension check (`question`, `review: "pending"`). `lib/readings.test.ts` parameterizes the character-length band by level so HSK 1 units after unit 10 keep their stricter 60–150 range.
 - **Formats.** Alongside short narratives, the new HSK 2 readings cover notices, notes, schedules and chats while keeping every sentence readable with HSK 1–2 vocabulary taught up to that unit. The original 11 unit readings keep their `read2-01`–`read2-11` IDs and remain linked to `unit.review.sentenceIds`.
+- **HSK 2 writing exercises.** Since all 100 syllabus handwriting characters are already practiced via traced `stroke` exercises in HSK 1, 15 HSK 2 lessons across all 11 units (`16` target characters total, with new composition notes in `content/character-notes.json` marked `review: "pending"`) add two HSK 2 writing types instead of repeating HSK 1 tracing: `component` (complete the missing character component from four choices, scored in the 80% pass mark) and `write-sentence` (write a target character in sentence context from its syllable pinyin using `StrokePad` in `recall` mode, tallied in `practice` outside the 80% pass mark like strokes and tones). `scripts/coverage.mjs` counts `write-sentence` alongside `stroke` as writing practice.
 
 ## Phase 2.5, section 8 (HSK 1 practice and Everyday situations)
 

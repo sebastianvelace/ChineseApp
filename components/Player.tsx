@@ -13,7 +13,7 @@ import { TokenLine } from "@/components/TokenLine";
 import { buildMatches, lessonPassed, lessonScore, sentenceWordIds, type FirstTry } from "@/lib/lesson-score";
 import { afterAnswer, initialPlays, itemKey, lessonProgress, type Play, type TurnResult } from "@/lib/lesson-queue";
 import { gradedItemIds, lessonRatings } from "@/lib/srs";
-import { allRadicals, contentTokens, getLearnable, getSentence, keepsCards } from "@/lib/content";
+import { allRadicals, characterCue, characterNote, contentTokens, getLearnable, getSentence, keepsCards } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { toneless } from "@/lib/pinyin";
@@ -264,6 +264,11 @@ export function Player({
       const radical = allRadicals().find((row) => row.id === item.radicalId);
       const answer = radical ? `${radical.variant} · ${radical.gloss[locale]}` : item.char;
       finish(selected === item.radicalId, answer, radical?.hint[locale] ?? "");
+      return;
+    }
+    if (item.type === "component") {
+      const note = characterNote(item.char);
+      finish(selected === item.answer, `${item.char} = ${note?.parts ?? item.answer}`, note?.note[locale] ?? "");
     }
   }
 
@@ -322,6 +327,7 @@ export function Player({
           current.item.type === "teach" ||
           current.item.type === "teach-set" ||
           current.item.type === "stroke" ||
+          current.item.type === "write-sentence" ||
           current.item.type === "match"
         ? false
         : selected !== null;
@@ -390,11 +396,11 @@ export function Player({
           <button type="button" className="btn-primary" onClick={skipUnplayable}>
             {t("lesson.continue")}
           </button>
-        ) : current.item.type === "teach" || current.item.type === "teach-set" || current.item.type === "line" || ((current.item.type === "stroke" || current.item.type === "match") && checked) ? (
+        ) : current.item.type === "teach" || current.item.type === "teach-set" || current.item.type === "line" || ((current.item.type === "stroke" || current.item.type === "write-sentence" || current.item.type === "match") && checked) ? (
           <button className="btn-primary" onClick={onContinue}>
             {t("lesson.continue")}
           </button>
-        ) : current.item.type === "stroke" || current.item.type === "match" ? null : checked ? (
+        ) : current.item.type === "stroke" || current.item.type === "write-sentence" || current.item.type === "match" ? null : checked ? (
           <button className="btn-primary" onClick={onContinue}>
             {t("lesson.continue")}
           </button>
@@ -619,8 +625,72 @@ function Card({
     );
   }
 
+  if (item.type === "component") {
+    const cue = characterCue(item.char, item.itemId);
+    const shownPattern = selected ? item.pattern.replace("____", selected) : item.pattern;
+    return (
+      <div>
+        <p className="text-center text-base font-semibold">{t("component.prompt")}</p>
+        <p className="mt-3 text-center font-[family-name:var(--font-hanzi)] text-[44px] font-medium leading-none">{shownPattern}</p>
+        {cue ? (
+          <div className="mt-3 flex flex-wrap items-center justify-center gap-2 text-base text-muted">
+            <span className="font-semibold text-ink">{cue.pinyin}</span>
+            <span>· {cue.gloss[locale]}</span>
+            <SpeechButton text={cue.context ?? item.char} />
+          </div>
+        ) : null}
+        <div className="choice-grid">
+          {item.options.map((option) => (
+            <Choice key={option} label={option} selected={selected === option} verdict={verdict(checked, selected, option, item.answer)} disabled={!!checked} onClick={() => onSelect(option)} />
+          ))}
+        </div>
+      </div>
+    );
+  }
+
   if (item.type === "stroke") {
     return <StrokePad char={item.char} itemId={item.itemId} disabled={!!checked} onResult={(ok, _mistakes, how) => onResolved(ok, item.char, how === "clean" ? undefined : how)} />;
+  }
+
+  if (item.type === "write-sentence") {
+    const sentence = getSentence(item.sentenceId);
+    const tokens = sentence?.tokens ?? [];
+    const contentPositions = tokens.map((_, idx) => tokens.slice(0, idx + 1).filter((part) => part.kind !== "punct").length - 1);
+    return (
+      <div className="flex flex-col gap-4">
+        <div className="rounded-2xl bg-surface p-4 text-center shadow-card">
+          <p className="text-sm font-semibold text-muted">{t("writeSentence.prompt")}</p>
+          <div className="mt-2 flex flex-wrap items-center justify-center gap-1 font-[family-name:var(--font-hanzi)] text-2xl leading-10" lang="zh-CN">
+            {tokens.map((part, idx) => {
+              if (part.kind === "punct" || contentPositions[idx] !== item.blankAt) {
+                return <span key={idx}>{part.text}</span>;
+              }
+              const chars = [...part.text];
+              return (
+                <span key={idx} className="inline-flex items-center">
+                  {chars.map((ch, ci) =>
+                    ci === item.charIndex ? (
+                      checked ? (
+                        <span key={ci} className="mx-0.5 font-semibold text-success">{ch}</span>
+                      ) : (
+                        <span key={ci} lang="en" className="mx-1 inline-flex min-h-8 items-center rounded-lg bg-secondary-soft px-2 font-sans text-base font-semibold text-secondary-strong">
+                          {item.charPinyin}
+                        </span>
+                      )
+                    ) : (
+                      <span key={ci}>{ch}</span>
+                    ),
+                  )}
+                </span>
+              );
+            })}
+            {sentence ? <SpeechButton text={sentence.hanzi} /> : null}
+          </div>
+          {sentence ? <p className="mt-1 text-base text-muted">{sentence.translation[locale]}</p> : null}
+        </div>
+        <StrokePad char={item.char} itemId={item.itemId} mode="recall" disabled={!!checked} onResult={(ok, _mistakes, how) => onResolved(ok, item.char, how === "clean" ? undefined : how)} />
+      </div>
+    );
   }
 
   if (item.type === "match") {

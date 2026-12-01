@@ -19,9 +19,12 @@ export function itemKey(item: ExerciseItem): string {
     case "pinyin":
     case "tone":
     case "radical":
+    case "component":
       return `${item.type}:${item.itemId}`;
     case "stroke":
       return `stroke:${item.itemId}:${item.char}`;
+    case "write-sentence":
+      return `write-sentence:${item.sentenceId}:${item.blankAt}:${item.charIndex}`;
     case "teach-set":
     case "match":
       return `${item.type}:${item.itemIds.join(",")}`;

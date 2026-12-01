@@ -1,4 +1,4 @@
-import { allRadicals, courseUnits, contentTokens, findLesson, firstTone, getDialogue, getLearnable, getSentence, isName, learnableByHanzi, radicalFor, radicalIsMeaningful } from "./content";
+import { allRadicals, characterCue, characterNote, courseUnits, contentTokens, findLesson, firstTone, getDialogue, getLearnable, getSentence, isName, learnableByHanzi, radicalFor, radicalIsMeaningful } from "./content";
 import { getGrammarPoint } from "./grammar";
 import { canonicalContentId } from "./content-ids";
 import { firstNumberedTone, markPinyin, toneless, withFirstTone } from "./pinyin";
@@ -226,7 +226,9 @@ function nextSentence(sentenceIds: string[], currentId: string) {
 
 export function assembleLesson(lessonId: string, seenWordIds: readonly string[] = [], contentVersion = "1.0.0"): ExerciseItem[] {
   void contentVersion;
-  const lesson = findLesson(lessonId)?.lesson;
+  const hit = findLesson(lessonId);
+  const lesson = hit?.lesson;
+  const unit = hit?.unit;
   if (!lesson) return [];
   const seen = new Set(seenWordIds.map(canonicalContentId));
   const targets = [...lesson.targetWordIds, ...lesson.supportTargetIds];
@@ -280,10 +282,14 @@ export function assembleLesson(lessonId: string, seenWordIds: readonly string[] 
   for (const id of [lesson.grammarPointId, ...(lesson.extraGrammarPointIds ?? [])]) if (id) items.push(...assembleGrammarPoint(id));
   items.push(...radicalItems(lesson.id, targets));
   if (lesson.writing) {
-    for (const char of lesson.writing) {
-      if (!hasStroke(char)) continue;
-      const itemId = pool.find((id) => getLearnable(id)?.hanzi.includes(char));
-      items.push(itemId ? { type: "stroke", char, itemId } : { type: "stroke", char });
+    if (unit?.levelId === "hsk2-2025") {
+      items.push(...hsk2WritingItems(lesson, pool));
+    } else {
+      for (const char of lesson.writing) {
+        if (!hasStroke(char)) continue;
+        const itemId = pool.find((id) => getLearnable(id)?.hanzi.includes(char));
+        items.push(itemId ? { type: "stroke", char, itemId } : { type: "stroke", char });
+      }
     }
   } else {
     const stroke = strokeTarget(targets);
@@ -353,6 +359,65 @@ function radicalItems(lessonId: string, targets: string[]): ExerciseItem[] {
 
 function strokeTarget(targets: string[]): { char: string; itemId: string } | null {
   return pickStroke(targets.map((id) => ({ id, hanzi: getLearnable(id)?.hanzi ?? "" })));
+}
+
+const COMPONENT_POOL = ["亻", "女", "口", "氵", "扌", "日", "月", "木", "土", "门", "宀", "辶", "讠", "心", "火", "目", "田", "子", "寸", "也", "马", "巴", "力", "丁", "工", "又", "儿", "夕", "十", "大", "云", "玉"];
+
+function componentItem(char: string, itemId: string, seed: string): ExerciseItem | null {
+  const parts = characterNote(char)?.parts.split(" + ").filter(Boolean) ?? [];
+  if (parts.length < 2) return null;
+  const blankIndex = shuffle(parts.map((_, i) => i), `${seed}:part`)[0] ?? 0;
+  const answer = parts[blankIndex]!;
+  const pattern = parts.map((part, i) => (i === blankIndex ? "____" : part)).join(" + ");
+  const used = new Set(parts);
+  const distractors = shuffle(COMPONENT_POOL.filter((part) => !used.has(part)), `${seed}:dist`).slice(0, 3);
+  return { type: "component", char, itemId, pattern, answer, options: shuffle([answer, ...distractors], `${seed}:opts`) };
+}
+
+function writeSentenceItem(char: string, lesson: Lesson, itemId: string | undefined): ExerciseItem | null {
+  const pointIds = [lesson.grammarPointId, ...(lesson.extraGrammarPointIds ?? [])].filter((id): id is string => !!id);
+  const candidateIds = [...lesson.sentenceIds, ...pointIds.flatMap((id) => getGrammarPoint(id)?.examples ?? [])];
+  for (const sentenceId of candidateIds) {
+    const sentence = getSentence(sentenceId);
+    if (!sentence) continue;
+    const tokens = contentTokens(sentence);
+    const matches = tokens
+      .map((token, blankAt) => ({ token, blankAt, tokenId: token.wordId ?? token.supportId }))
+      .filter(({ token }) => [...token.text].includes(char));
+    const picked = matches.find((row) => itemId && row.tokenId === itemId) ?? matches[0];
+    if (!picked) continue;
+    const charIndex = [...picked.token.text].indexOf(char);
+    const tokenItemId = picked.tokenId ?? itemId;
+    const cue = characterCue(char, tokenItemId);
+    const charPinyin = [...picked.token.text].length === 1 ? (picked.token.pinyin ?? cue?.pinyin ?? "") : (cue?.pinyin ?? picked.token.pinyin ?? "");
+    if (!charPinyin) continue;
+    return {
+      type: "write-sentence",
+      sentenceId,
+      char,
+      charPinyin,
+      ...(tokenItemId ? { itemId: tokenItemId } : {}),
+      blankAt: picked.blankAt,
+      charIndex,
+    };
+  }
+  return null;
+}
+
+function hsk2WritingItems(lesson: Lesson, pool: string[]): ExerciseItem[] {
+  const items: ExerciseItem[] = [];
+  const preferredPool = [...lesson.targetWordIds, ...lesson.supportTargetIds, ...pool];
+  for (const char of lesson.writing ?? []) {
+    if (!hasStroke(char)) continue;
+    const itemId = preferredPool.find((id) => getLearnable(id)?.hanzi.includes(char));
+    if (itemId) {
+      const comp = componentItem(char, itemId, `${lesson.id}:comp:${char}`);
+      if (comp) items.push(comp);
+    }
+    const write = writeSentenceItem(char, lesson, itemId);
+    items.push(write ?? (itemId ? { type: "stroke", char, itemId } : { type: "stroke", char }));
+  }
+  return items;
 }
 
 export function assembleReview(unit: Unit, review: Review): ExerciseItem[] {

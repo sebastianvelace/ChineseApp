@@ -182,7 +182,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       for (const unit of level.units) {
         for (const lesson of unit.lessons) {
           for (const exercise of assembleLesson(lesson.id)) {
-            if (exercise.type === "stroke" && !writingLevel.has(exercise.char)) writingLevel.set(exercise.char, level.hskLevel);
+            if ((exercise.type === "stroke" || exercise.type === "write-sentence") && !writingLevel.has(exercise.char)) writingLevel.set(exercise.char, level.hskLevel);
           }
         }
       }
