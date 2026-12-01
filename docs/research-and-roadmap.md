@@ -159,18 +159,22 @@ Reviewed on GitHub (2026-11-28). Ideas only: the GPL/AGPL projects must not be c
 2. Daily quests + first achievements (one small rules module, reuses the review log).
 3. Blitz mode over known words.
 
-## 6. Status (2026-11-29, updated after phase 5)
+## 6. Status (2026-11-30, updated after Phase 3 / HSK 2)
+
+> Note: Sections 1–5 above record the initial 2026-11-28 audit. See [decisions.md](decisions.md) and [coverage.md](coverage.md) for current architectural decisions and 2025 HSK syllabus coverage.
 
 | Phase | Scope | Status |
 |---|---|---|
 | 1 | Bugs and copy: review phase, tone card, prompts, strokes, sentence tiles, fail screen, 404, empty states | Done |
 | 2 | Design system, dark mode, desktop layout, lesson intro and celebration | Done |
-| 3 | Onboarding, placement test, unit tests, fading pinyin, distinct paths, character notes | Done |
-| 4 | Graded reader and reading library | Done |
-| 5 | Grammar hubs, pinyin trainer (initials, finals, tones, 一/不 sandhi), dictation, mini-dialogues, achievements and quests | Done |
-| 6 | Optional account with sync (Supabase + Google), HSK mock tests | Later; needs a Supabase project and Google OAuth credentials |
+| 3 (Early) | Onboarding, placement test, unit tests, fading pinyin, distinct paths, character notes | Done |
+| 4 (Early) | Graded reader and reading library | Done |
+| 5 (Early) | Grammar hubs, pinyin trainer (initials, finals, tones, 一/不 sandhi), dictation, mini-dialogues, achievements and quests | Done |
+| 2025 Curriculum: HSK 1 + Everyday + Sync | Optional Supabase sync, 2025 HSK 1 (300 words, 70 grammar points, 18 thematic units), 20+ readings, 2 HSK 1 mock exams, Everyday situations track | Done |
+| 2025 Curriculum: HSK 2 | 204 new words, 78 grammar points, 11 units (44 lessons), 25 graded readings, component + sentence-recall writing, 3 full 60-item HSK 2 mock exams, HSK 1/2 Learn selector, soft lock & extended placement | Done |
+| Next | Phase 4: HSK 3 (~507 new words, 96 grammar points, +150 writing glyphs, oral exam/recording), offline recorded neural audio | Pending |
 
-Open items outside the phases: recorded audio (today: browser voice), a mascot, new situational content for the Everyday path, HSK 2 content (decide HSK 2.0 vs 3.0 first), and a review of readings and character notes by a Chinese teacher.
+Open items: recorded native/TTS audio (currently browser speech synthesis with reading-only fallback), native-speaker review of `review: "pending"` items in [review-queue.md](review-queue.md), and Phase 4 (HSK 3) curriculum authoring.
 
 ## Sources
 - [Dunlosky et al. 2013, PubMed](https://www.pubmed.gov/26173288/) · [AFT summary](https://www.aft.org/ae/fall2013/dunlosky)
