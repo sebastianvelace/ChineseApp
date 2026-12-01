@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { allUnits, getLearnable, getUnit, isName } from "./content";
-import { allReadings, knownRatio, knownThrough, readingsForUnit, toTraditional } from "./readings";
+import { allReadings, knownRatio, knownThrough, readingHskLevel, readingsForUnit, toTraditional } from "./readings";
 
 test("every reading token is a known word with pinyin, punctuation has none", () => {
   for (const reading of allReadings()) {
@@ -52,4 +52,12 @@ test("every reading linked after unit 10 has 60–150 Han characters with at mos
 test("traditional conversion changes only characters that differ", () => {
   assert.equal(toTraditional("我们去饭店"), "我們去飯店");
   assert.equal(toTraditional("你好"), "你好");
+});
+
+test("readingHskLevel maps HSK 1, Everyday, HSK 2 and HSK 3 reading levels", () => {
+  assert.equal(readingHskLevel("hsk1-2025"), 1);
+  assert.equal(readingHskLevel("hsk1"), 1);
+  assert.equal(readingHskLevel("everyday-situations-2025"), 1);
+  assert.equal(readingHskLevel("hsk2-2025"), 2);
+  assert.equal(readingHskLevel("hsk3-2025"), 3);
 });

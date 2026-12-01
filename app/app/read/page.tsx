@@ -7,7 +7,7 @@ import { LoadingRows } from "@/components/LoadingRows";
 import { Chip, EmptyState } from "@/components/ui";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
-import { allReadings, TOPICS, type ReadingTopic } from "@/lib/readings";
+import { allReadings, readingHskLevel, TOPICS, type ReadingTopic } from "@/lib/readings";
 import { openOffline } from "@/lib/warm-shell";
 
 const PAGE = 6;
@@ -18,6 +18,7 @@ export default function ReadLibrary() {
   const { ready, locale, readings } = useProgress();
   const t = useT();
   const [topic, setTopic] = useState<ReadingTopic | "all">("all");
+  const [level, setLevel] = useState<1 | 2 | "all">("all");
   const [status, setStatus] = useState<Status>("all");
   const [query, setQuery] = useState("");
   const [limit, setLimit] = useState(PAGE);
@@ -25,12 +26,13 @@ export default function ReadLibrary() {
     const q = query.trim().toLowerCase();
     return allReadings().filter((reading) => {
       if (topic !== "all" && reading.topic !== topic) return false;
+      if (level !== "all" && readingHskLevel(reading.level) !== level) return false;
       if (status === "read" && !readings[reading.id]) return false;
       if (status === "unread" && readings[reading.id]) return false;
       if (!q) return true;
       return [reading.title.zh, reading.title.es, reading.title.en, reading.summary.es, reading.summary.en].some((value) => value.toLowerCase().includes(q));
     });
-  }, [topic, status, query, readings]);
+  }, [topic, level, status, query, readings]);
   if (!ready) return <LoadingRows />;
   const readCount = allReadings().filter((reading) => readings[reading.id]).length;
 
@@ -60,7 +62,9 @@ export default function ReadLibrary() {
         ))}
       </div>
       <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label={t("library.status")}>
-        <Filter on onClick={() => undefined} label="HSK 1" />
+        {([1, 2] as const).map((value) => (
+          <Filter key={value} on={level === value} onClick={() => { setLevel(level === value ? "all" : value); setLimit(PAGE); }} label={`HSK ${value}`} />
+        ))}
         {(["all", "unread", "read"] as const).map((value) => (
           <Filter key={value} on={status === value} onClick={() => { setStatus(value); setLimit(PAGE); }} label={t(`library.${value}`)} />
         ))}
@@ -80,7 +84,7 @@ export default function ReadLibrary() {
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="flex flex-wrap gap-1.5">
-                    <Chip tone="accent">HSK 1</Chip>
+                    <Chip tone="accent">{`HSK ${readingHskLevel(reading.level)}`}</Chip>
                     <Chip>{t(`topic.${reading.topic}`)}</Chip>
                     {readings[reading.id] ? (
                       <Chip tone="warm">

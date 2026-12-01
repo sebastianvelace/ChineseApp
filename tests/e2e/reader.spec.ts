@@ -51,3 +51,27 @@ test("a graded 2025 reading can check an answer drawn from its story", async ({ 
   await page.getByRole("button", { name: "Check", exact: true }).click();
   await expect(page.getByRole("status").filter({ hasText: "Correct" })).toContainText("是");
 });
+
+test("HSK 2 reader shows HSK 2 filter and badge without missing-stroke 404s", async ({ page }) => {
+  const badResponses: string[] = [];
+  page.on("response", (res) => {
+    if (res.status() >= 400) badResponses.push(`${res.status()} ${res.url()}`);
+  });
+  await page.addInitScript(() => {
+    if (sessionStorage.getItem("hanlu-reading-hsk2")) return;
+    sessionStorage.setItem("hanlu-reading-hsk2", "1");
+    sessionStorage.setItem("hanlu-e2e-reset", "1");
+    localStorage.setItem("hanlu-progress-v1", JSON.stringify({ schemaVersion: 3, onboarded: true, locale: "en" }));
+  });
+  await page.goto("/app/read");
+  await page.getByRole("button", { name: "HSK 2", exact: true }).click();
+  const card = page.getByRole("link", { name: /My body/ });
+  await expect(card).toContainText("HSK 2");
+  await card.click();
+
+  await expect(page).toHaveURL(/\/app\/read\/read2-01$/);
+  await expect(page.getByText("HSK 2", { exact: true }).first()).toBeVisible();
+  await page.locator(".reader-word", { hasText: "疼" }).first().click();
+  await expect(page.getByRole("dialog", { name: "Word" })).toBeVisible();
+  expect(badResponses).toEqual([]);
+});

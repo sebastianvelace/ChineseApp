@@ -5,6 +5,7 @@ import { SpeechButton } from "@/components/SpeechButton";
 import { characterCue } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
+import { hasStroke } from "@/lib/stroke-pack";
 
 type StrokeInfo = { strokeNum: number; strokesRemaining: number; totalMistakes: number };
 type QuizOptions = {
@@ -43,16 +44,15 @@ function ink() {
 }
 
 function loadStrokeData(glyph: string, onLoad: (data: never) => void, onErr: (err?: unknown) => void) {
-  fetch(`/strokes/${encodeURIComponent(glyph)}.json`)
-    .then((res) => {
-      if (res.ok) return res.json();
-      return fetch(`https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(glyph)}.json`).then((cdn) => {
-        if (!cdn.ok) throw new Error("missing");
-        return cdn.json();
-      });
-    })
-            .then((data) => onLoad(data as never))
-            .catch((err: unknown) => onErr(err));
+  const cdn = () =>
+    fetch(`https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(glyph)}.json`).then((res) => {
+      if (!res.ok) throw new Error("missing");
+      return res.json();
+    });
+  const source = hasStroke(glyph)
+    ? fetch(`/strokes/${encodeURIComponent(glyph)}.json`).then((res) => (res.ok ? res.json() : cdn()))
+    : cdn();
+  source.then((data) => onLoad(data as never)).catch((err: unknown) => onErr(err));
 }
 
 type StrokePadProps = {

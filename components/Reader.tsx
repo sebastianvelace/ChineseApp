@@ -12,8 +12,9 @@ import { getLearnable, keepsCards } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { READER_SIZES, READER_SPEEDS } from "@/lib/progress-rules";
 import { useProgress } from "@/lib/progress";
-import { sentenceText, toTraditional, tokenId, type Reading, type ReadingSentence, type ReadingToken } from "@/lib/readings";
+import { sentenceText, readingHskLevel, toTraditional, tokenId, type Reading, type ReadingSentence, type ReadingToken } from "@/lib/readings";
 import { speakChinese, useChineseVoice } from "@/lib/speech";
+import { hasStroke } from "@/lib/stroke-pack";
 import { openOffline } from "@/lib/warm-shell";
 
 /**
@@ -76,7 +77,7 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
         <Link href="/app/read" aria-label={t("reader.library")} onClick={(event) => openOffline(event, "/app/read")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
           <ChevronLeft size={22} aria-hidden />
         </Link>
-        <Chip tone="accent">HSK 1</Chip>
+        <Chip tone="accent">{`HSK ${readingHskLevel(reading.level)}`}</Chip>
         <Chip>{t(`topic.${reading.topic}`)}</Chip>
         {done ? (
           <Chip tone="warm">
@@ -285,6 +286,7 @@ function WordSheet({ token, gloss, traditional, inReview, onAdd, onClose }: { to
   const id = tokenId(token) ?? "";
   const item = getLearnable(id);
   const chars = [...token.text];
+  const strokeChars = chars.length <= 2 ? chars.filter(hasStroke) : [];
   const meaning = gloss ?? item?.gloss[locale];
   return (
     <Sheet title={t("reader.word")} closeLabel={t("sheet.close")} onClose={onClose}>
@@ -295,9 +297,9 @@ function WordSheet({ token, gloss, traditional, inReview, onAdd, onClose }: { to
         </div>
         <p className="mt-1 text-xl text-muted">{token.pinyin}</p>
         {meaning ? <p className="mt-1 text-lg">{meaning}</p> : null}
-        {chars.length <= 2 ? (
+        {strokeChars.length > 0 ? (
           <div className="mt-4 flex flex-wrap gap-3">
-            {chars.map((char, index) => (
+            {strokeChars.map((char, index) => (
               <StrokeReplay key={`${char}-${index}`} char={char} />
             ))}
           </div>

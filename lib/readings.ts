@@ -25,6 +25,12 @@ const byId = new Map(readings.map((reading) => [reading.id, reading]));
 
 export const TOPICS: ReadingTopic[] = ["daily", "food", "travel", "culture"];
 
+export function readingHskLevel(level: string): 1 | 2 | 3 {
+  if (level.startsWith("hsk2")) return 2;
+  if (level.startsWith("hsk3")) return 3;
+  return 1;
+}
+
 export function allReadings(): Reading[] {
   return readings;
 }
