@@ -1919,6 +1919,300 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-3-3.2.1-1` 不A不B (lesson h3-u04-l2)
 - Culture note `h3-u04-tt`
 
+## h3-u05
+
+- `h3-u05-l1-s1` 现在是下午三点一刻。
+- `h3-u05-l1-s2` 我等了半天，他还没来。
+- `h3-u05-l1-s3` 现在五点二十分。
+- `h3-u05-l1-s4` 请等一会儿。
+- `g25-3-3.2.2-1-example-1` 他出去了，不一会儿就回来了。
+- `g25-3-3.2.2-1-example-2` 不一会儿，我们就到学校了。
+- `g25-3-3.2.2-1-example-3` 妈妈做饭，不一会儿就好了。
+- `g25-3-6.3.3-1-example-1` 他一会儿看电视，一会儿看书。
+- `g25-3-6.3.3-1-example-2` 今天的天气一会儿冷，一会儿热。
+- `g25-3-6.3.3-1-example-3` 孩子一会儿跑，一会儿笑。
+- `h3-u05-l2-s1` 他刚才还在这儿。
+- `h3-u05-l2-s2` 我不久就要回家了。
+- `h3-u05-l2-s3` 你等一下，我马上来。
+- `h3-u05-l2-s4` 他刚走不久。
+- `g25-3-2.5.3-1-example-1` 我刚到家，你就来了。
+- `g25-3-2.5.3-1-example-2` 老师马上就来。
+- `g25-3-2.5.3-1-example-3` 他刚刚出去。
+- `h3-u05-l3-s1` 我好久没看见你了。
+- `h3-u05-l3-s2` 他等了很久。
+- `h3-u05-l3-s3` 平时我七点起床。
+- `h3-u05-l3-s4` 最近你忙吗？
+- `h3-u05-l3-s5` 以前我不会说汉语。
+- `g25-3-4-7-example-1` 去中国以前，我学过汉语。
+- `g25-3-4-7-example-2` 吃饭以前，请洗手。
+- `g25-3-4-7-example-3` 来北京以前，他在学校工作。
+- `h3-u05-l4-s1` 他终于来了。
+- `h3-u05-l4-s2` 我等到十点。
+- `h3-u05-l4-s3` 他一直在学习。
+- `h3-u05-l4-s4` 最后我们都回家了。
+- `g25-3-6.3.1-1-example-1` 我先吃饭，再看电视。
+- `g25-3-6.3.1-1-example-2` 你先想一想，再回答。
+- `g25-3-6.3.1-1-example-3` 我们先去商店，再去学校。
+- `h3-u05-l5-s1` 以后我想去中国。
+- `h3-u05-l5-s2` 后来他来了。
+- `h3-u05-l5-s3` 他是在北京出生的。
+- `h3-u05-l5-s4` 我忘记了他的名字。
+- `h3-u05-l5-s5` 过去我不喜欢学习。
+- `g25-3-6.3.9-1-example-1` 下了课，我就回家。
+- `g25-3-6.3.9-1-example-2` 吃了饭，我们去商店。
+- `g25-3-6.3.9-1-example-3` 他到了北京，就给我打电话。
+- `read3-05-s1` 我的朋友王兰最近很忙。
+- `read3-05-s2` 她平时早上七点半出门，下午五点回家。
+- `read3-05-s3` 她先去学校上课，再去图书馆复习。
+- `read3-05-s4` 有一次，她一直学习，直到晚上十一点。
+- `read3-05-s5` 我说：你累了吧，休息一会儿。
+- `read3-05-s6` 她笑着说：我马上就好。
+- `read3-05-s7` 不一会儿，她终于做完了作业。
+- `read3-05-s8` 以后我们都要早点儿睡觉。
+- `h3-u05-dialogue-1` 好久没看见你了，你最近忙吗？
+- `h3-u05-dialogue-2` 很忙。我先去学校上课，再去公司工作。
+- `h3-u05-dialogue-3` 你一直这么忙吗？
+- `h3-u05-dialogue-4` 以前不忙，最近忙起来了。
+- `w-点-dian3-2-2` 点 (diǎn)
+- `w-分-fen1-2` 分 (fēn)
+- `w-一会儿-yi1hui4r-2` 一会儿 (yīhuìr)
+- `w-半天-ban4tian1` 半天 (bàntiān)
+- `w-不久-bu4jiu3` 不久 (bùjiǔ)
+- `w-出生-chu1sheng1` 出生 (chūshēng)
+- `w-刚-gang1` 刚 (gāng)
+- `w-刚才-gang1cai2` 刚才 (gāngcái)
+- `w-刚刚-gang1gang5` 刚刚 (gānggang)
+- `w-过去-guo4qu4-2` 过去 (guòqù)
+- `w-好久-hao3jiu3` 好久 (hǎojiǔ)
+- `w-后来-hou4lai2` 后来 (hòulái)
+- `w-久-jiu3` 久 (jiǔ)
+- `w-刻-ke4` 刻 (kè)
+- `w-马上-ma3shang4` 马上 (mǎshàng)
+- `w-平时-ping2shi2` 平时 (píngshí)
+- `w-忘记-wang4ji4` 忘记 (wàngjì)
+- `w-先-xian1` 先 (xiān)
+- `w-以后-yi3hou4` 以后 (yǐhòu)
+- `w-以前-yi3qian2` 以前 (yǐqián)
+- `w-一直-yi1zhi2` 一直 (yīzhí)
+- `w-直到-zhi2dao4` 直到 (zhídào)
+- `w-终于-zhong1yu2` 终于 (zhōngyú)
+- `w-最后-zui4hou4` 最后 (zuìhòu)
+- `w-最近-zui4jin4` 最近 (zuìjìn)
+- Grammar `g25-3-2.5.3-1` Time adverbs: 刚, 刚刚, 马上 (lesson h3-u05-l2)
+- Grammar `g25-3-3.2.2-1` 不一会儿: soon after (lesson h3-u05-l1)
+- Grammar `g25-3-4-7` (在) … 以前 / 以后 (lesson h3-u05-l3)
+- Grammar `g25-3-6.3.1-1` 先 …, 再 … (lesson h3-u05-l4)
+- Grammar `g25-3-6.3.3-1` 一会儿 …, 一会儿 … (lesson h3-u05-l1)
+- Grammar `g25-3-6.3.9-1` … 了 … (就) … (lesson h3-u05-l5)
+- Culture note `h3-u05-tt`
+
+## h3-u06
+
+- `h3-u06-l1-s1` 一年有四个季节。
+- `h3-u06-l1-s2` 春天来了，花开了。
+- `h3-u06-l1-s3` 夏天很热。
+- `h3-u06-l1-s4` 你喜欢哪个季节？
+- `h3-u06-l2-s1` 秋天天气很好。
+- `h3-u06-l2-s2` 冬天很冷。
+- `h3-u06-l2-s3` 今天的太阳很大。
+- `h3-u06-l2-s4` 今天风很大。
+- `h3-u06-l2-s5` 外面在刮风。
+- `h3-u06-l3-s1` 今天很凉快。
+- `h3-u06-l3-s2` 外面下雨了，你有伞吗？
+- `h3-u06-l3-s3` 他有一件雨衣。
+- `h3-u06-l3-s4` 前天下了雨。
+- `h3-u06-l3-s5` 后天是星期六。
+- `h3-u06-l4-s1` 前年我在北京。
+- `h3-u06-l4-s2` 后年我想去中国。
+- `h3-u06-l4-s3` 中国有很多节日。
+- `h3-u06-l4-s4` 你们怎么过节？
+- `h3-u06-l5-s1` 新年快乐！
+- `h3-u06-l5-s2` 这个假期你想去哪儿？
+- `h3-u06-l5-s3` 周末我不上班。
+- `h3-u06-l5-s4` 工作日我七点起床。
+- `h3-u06-l5-s5` 今天晚上的月亮很大。
+- `g25-3-7.1-2-example-1` 我们周末有三四个朋友来。
+- `g25-3-7.1-2-example-2` 这个假期我想去玩五六天。
+- `g25-3-7.1-2-example-3` 他有两三个朋友。
+- `read3-06-s1` 中国有四个季节：春天、夏天、秋天和冬天。
+- `read3-06-s2` 春天花开了，天气一天比一天好。
+- `read3-06-s3` 夏天很热，太阳很大，大家都开空调。
+- `read3-06-s4` 秋天很凉快，月亮也很漂亮。
+- `read3-06-s5` 冬天很冷，有时候刮风。
+- `read3-06-s6` 每个季节都有自己的节日。
+- `read3-06-s7` 过节的时候，大家都放假，一家人在一起。
+- `read3-06-s8` 我最喜欢秋天。
+- `h3-u06-dialogue-1` 你喜欢哪个季节？
+- `h3-u06-dialogue-2` 我喜欢秋天，天气很凉快。
+- `h3-u06-dialogue-3` 为什么？
+- `h3-u06-dialogue-4` 因为不冷也不热，月亮也很漂亮。
+- `w-春天-chun1tian1` 春天 (chūntiān)
+- `w-冬天-dong1tian1` 冬天 (dōngtiān)
+- `w-风-feng1` 风 (fēng)
+- `w-工作日-gong1zuo4ri4` 工作日 (gōngzuòrì)
+- `w-刮-gua1` 刮 (guā)
+- `w-过节-guo4jie2` 过节 (guòjié)
+- `w-后年-hou4nian2` 后年 (hòunián)
+- `w-后天-hou4tian1` 后天 (hòutiān)
+- `w-季-ji4` 季 (jì)
+- `w-假期-jia4qi1` 假期 (jiàqī)
+- `w-节-jie2` 节 (jié)
+- `w-节日-jie2ri4` 节日 (jiérì)
+- `w-季节-ji4jie2` 季节 (jìjié)
+- `w-凉快-liang2kuai5` 凉快 (liángkuai)
+- `w-前年-qian2nian2` 前年 (qiánnián)
+- `w-前天-qian2tian1` 前天 (qiántiān)
+- `w-秋天-qiu1tian1` 秋天 (qiūtiān)
+- `w-伞-san3` 伞 (sǎn)
+- `w-四季-si4ji4` 四季 (sìjì)
+- `w-太阳-tai4yang5` 太阳 (tàiyang)
+- `w-夏天-xia4tian1` 夏天 (xiàtiān)
+- `w-新年-xin1nian2` 新年 (xīnnián)
+- `w-月亮-yue4liang5` 月亮 (yuèliang)
+- `w-雨衣-yu3yi1` 雨衣 (yǔyī)
+- `w-周末-zhou1mo4` 周末 (zhōumò)
+- Grammar `g25-3-7.1-2` Approximation with two adjacent numbers (lesson h3-u06-l5)
+- Culture note `h3-u06-tt`
+
+## h3-u07
+
+- `h3-u07-l1-s1` 我往北走。
+- `h3-u07-l1-s2` 你往东走，不要往西走。
+- `h3-u07-l1-s3` 学校在我家的东面。
+- `g25-3-4-10-example-1` 在学习上，他很努力。
+- `g25-3-4-10-example-2` 在朋友的帮忙下，我找到了房子。
+- `g25-3-4-10-example-3` 在学习中，我认识了很多朋友。
+- `h3-u07-l2-s1` 他是北方人，我是南方人。
+- `h3-u07-l2-s2` 北方的冬天很冷，南方的冬天不太冷。
+- `h3-u07-l2-s3` 你站在中间，我站在旁边。
+- `g25-3-2.1.1-1-example-1` 北方的冬天很冷。
+- `g25-3-2.1.1-1-example-2` 南方的夏天很热。
+- `g25-3-2.1.1-1-example-3` 桌子中间有一个杯子。
+- `h3-u07-l3-s1` 东北在中国的北方。
+- `h3-u07-l3-s2` 西南的天气很好。
+- `h3-u07-l3-s3` 我家在东南。
+- `h3-u07-l3-s4` 他站在我的面前。
+- `h3-u07-l4-s1` 他在我身边。
+- `h3-u07-l4-s2` 学校附近有一个商店。
+- `h3-u07-l4-s3` 这里到处都是人。
+- `h3-u07-l4-s4` 请写一下地点。
+- `h3-u07-l4-s5` 你知道那个地方吗？
+- `h3-u07-l5-s1` 中国是一个很大的国家。
+- `h3-u07-l5-s2` 世界很大。
+- `h3-u07-l5-s3` 他是外地人。
+- `h3-u07-l5-s4` 我来自北京。
+- `h3-u07-l5-s5` 你要往哪个方向走？
+- `read3-07-s1` 我来自南方，现在在北方学习。
+- `read3-07-s2` 北方的冬天很冷，南方的冬天不太冷。
+- `read3-07-s3` 学校附近有商店和饭馆，到处都有人。
+- `read3-07-s4` 我住在学校的东面，朋友住在西面。
+- `read3-07-s5` 放假的时候，我想去东北看看，那里的冬天很漂亮。
+- `read3-07-s6` 世界上有很多国家。
+- `read3-07-s7` 我想去很多地方，认识很多朋友。
+- `h3-u07-dialogue-1` 请问，这附近有饭店吗？
+- `h3-u07-dialogue-2` 有，你往北走，饭店就在你的左边。
+- `h3-u07-dialogue-3` 远吗？
+- `h3-u07-dialogue-4` 不远，三分钟就到了。
+- `w-北-bei3` 北 (běi)
+- `w-北方-bei3fang1` 北方 (běifāng)
+- `w-到处-dao4chu4` 到处 (dàochù)
+- `w-地点-di4dian3` 地点 (dìdiǎn)
+- `w-地方-di4fang5` 地方 (dìfang)
+- `w-东-dong1` 东 (dōng)
+- `w-东北-dong1bei3` 东北 (dōngběi)
+- `w-东方-dong1fang1` 东方 (dōngfāng)
+- `w-东南-dong1nan2` 东南 (dōngnán)
+- `w-方向-fang1xiang4` 方向 (fāngxiàng)
+- `w-附近-fu4jin4` 附近 (fùjìn)
+- `w-国家-guo2jia1` 国家 (guójiā)
+- `w-来自-lai2zi4` 来自 (láizì)
+- `w-面前-mian4qian2` 面前 (miànqián)
+- `w-南-nan2` 南 (nán)
+- `w-南方-nan2fang1` 南方 (nánfāng)
+- `w-身边-shen1bian1` 身边 (shēnbiān)
+- `w-世界-shi4jie4` 世界 (shìjiè)
+- `w-外地-wai4di4` 外地 (wàidì)
+- `w-西-xi1` 西 (xī)
+- `w-西北-xi1bei3` 西北 (xīběi)
+- `w-西方-xi1fang1` 西方 (xīfāng)
+- `w-西南-xi1nan2` 西南 (xīnán)
+- `w-中-zhong1` 中 (zhōng)
+- `w-中间-zhong1jian1` 中间 (zhōngjiān)
+- Grammar `g25-3-2.1.1-1` Compass directions (lesson h3-u07-l2)
+- Grammar `g25-3-4-10` 在 … 上 / 下 / 中 (lesson h3-u07-l1)
+- Culture note `h3-u07-tt`
+
+## h3-u08
+
+- `h3-u08-l1-s1` 北京是一个大城市。
+- `h3-u08-l1-s2` 我家在市里。
+- `h3-u08-l1-s3` 这条街很长。
+- `h3-u08-l1-s4` 马路上有很多车。
+- `g25-3-5.3.1-1-example-1` 我走到了路口。
+- `g25-3-5.3.1-1-example-2` 请你记住这条街。
+- `g25-3-5.3.1-1-example-3` 他拿走了我的书。
+- `h3-u08-l2-s1` 路边有一个小区。
+- `h3-u08-l2-s2` 红绿灯在路口。
+- `h3-u08-l2-s3` 小区里有一个公园。
+- `h3-u08-l2-s4` 公园很大，有很多人。
+- `h3-u08-l2-s5` 请在路边等我。
+- `h3-u08-l3-s1` 银行在公园旁边。
+- `h3-u08-l3-s2` 我坐电梯上楼。
+- `h3-u08-l3-s3` 汽车很多。
+- `h3-u08-l3-s4` 高铁很快。
+- `h3-u08-l3-s5` 我的自行车是新的。
+- `h3-u08-l4-s1` 我想坐船。
+- `h3-u08-l4-s2` 路上有三辆汽车。
+- `h3-u08-l4-s3` 我骑自行车去学校。
+- `h3-u08-l4-s4` 地铁站在前面。
+- `h3-u08-l4-s5` 高铁晚点了。
+- `h3-u08-l5-s1` 飞机几点起飞？
+- `h3-u08-l5-s2` 请检票。
+- `h3-u08-l5-s3` 我们八点出发。
+- `h3-u08-l5-s4` 这是我的行李。
+- `g25-3-5.3.5-1-example-1` 他离开北京三年了。
+- `g25-3-5.3.5-1-example-2` 我来中国两个月了。
+- `g25-3-5.3.5-1-example-3` 他出去半个小时了。
+- `read3-08-s1` 我家在一个大城市里，市里有很多马路和公园。
+- `read3-08-s2` 我家附近有一个小区，小区旁边就是银行。
+- `read3-08-s3` 我每天骑自行车去学校，路上有两个红绿灯。
+- `read3-08-s4` 周末，我和家人坐高铁去北京。
+- `read3-08-s5` 高铁八点出发，我们先检票，再进去。
+- `read3-08-s6` 高铁晚点了，我们在站里等了半个小时。
+- `read3-08-s7` 我们的行李不多，大家都很高兴。
+- `h3-u08-dialogue-1` 请问，去银行怎么走？
+- `h3-u08-dialogue-2` 你先往前走，到路口往左走。
+- `h3-u08-dialogue-3` 远吗？
+- `h3-u08-dialogue-4` 不远，走路五分钟就到了。
+- `w-城市-cheng2shi4` 城市 (chéngshì)
+- `w-船-chuan2` 船 (chuán)
+- `w-出发-chu1fa1` 出发 (chūfā)
+- `w-电梯-dian4ti1` 电梯 (diàntī)
+- `w-高铁-gao1tie3` 高铁 (gāotiě)
+- `w-公园-gong1yuan2` 公园 (gōngyuán)
+- `w-红绿灯-hong2lv4deng1` 红绿灯 (hónglǜdēng)
+- `w-检票-jian3piao4` 检票 (jiǎnpiào)
+- `w-街-jie1` 街 (jiē)
+- `w-辆-liang4` 辆 (liàng)
+- `w-离开-li2kai1` 离开 (líkāi)
+- `w-路边-lu4bian1` 路边 (lùbiān)
+- `w-路口-lu4kou3` 路口 (lùkǒu)
+- `w-马路-ma3lu4` 马路 (mǎlù)
+- `w-骑-qi2` 骑 (qí)
+- `w-汽车-qi4che1` 汽车 (qìchē)
+- `w-起飞-qi3fei1` 起飞 (qǐfēi)
+- `w-市-shi4` 市 (shì)
+- `w-晚点-wan3dian3` 晚点 (wǎndiǎn)
+- `w-小区-xiao3qu1` 小区 (xiǎoqū)
+- `w-行李-xing2li5` 行李 (xíngli)
+- `w-银行-yin2hang2` 银行 (yínháng)
+- `w-园-yuan2` 园 (yuán)
+- `w-站-zhan4-2` 站 (zhàn)
+- `w-自行车-zi4xing2che1` 自行车 (zìxíngchē)
+- Grammar `g25-3-5.3.1-1` Verb + 到 / 住 / 走 / 上 (lesson h3-u08-l1)
+- Grammar `g25-3-5.3.5-1` How long since … (lesson h3-u08-l5)
+- Culture note `h3-u08-tt`
+
 ## ev3-u01
 
 - `ev3-u01-practice-1` 您好。您是老师吗？
@@ -2357,13 +2651,10 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 ## Unassigned
 
-- `w-点-dian3-2-2` 点 (diǎn)
-- `w-分-fen1-2` 分 (fēn)
 - `w-回-hui2-2` 回 (huí)
 - `w-家-jia1-2` 家 (jiā)
 - `w-有些-you3xie1-2` 有些 (yǒuxiē)
 - `w-头-tou2-2` 头 (tóu)
-- `w-一会儿-yi1hui4r-2` 一会儿 (yīhuìr)
 - `w-矮-ai3` 矮 (ǎi)
 - `w-爱人-ai4ren5` 爱人 (àiren)
 - `w-安静-an1jing4` 安静 (ānjìng)
@@ -2373,11 +2664,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-办法-ban4fa3` 办法 (bànfǎ)
 - `w-办公室-ban4gong1shi4` 办公室 (bàngōngshì)
 - `w-帮助-bang1zhu4` 帮助 (bāngzhù)
-- `w-半天-ban4tian1` 半天 (bàntiān)
 - `w-报纸-bao4zhi3` 报纸 (bàozhǐ)
 - `w-被-bei4` 被 (bèi)
-- `w-北-bei3` 北 (běi)
-- `w-北方-bei3fang1` 北方 (běifāng)
 - `w-变-bian4` 变 (biàn)
 - `w-遍-bian4` 遍 (biàn)
 - `w-变成-bian4cheng2` 变成 (biànchéng)
@@ -2394,7 +2682,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-不同-bu4tong2` 不同 (bùtóng)
 - `w-不但-bu4dan4` 不但 (bùdàn)
 - `w-不见-bu4jian4` 不见 (bùjiàn)
-- `w-不久-bu4jiu3` 不久 (bùjiǔ)
 - `w-不行-bu4xing2` 不行 (bùxíng)
 - `w-不用-bu4yong4` 不用 (bùyòng)
 - `w-才-cai2` 才 (cái)
@@ -2407,20 +2694,14 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-常见-chang2jian4` 常见 (chángjiàn)
 - `w-常用-chang2yong4` 常用 (chángyòng)
 - `w-常常-chang2chang2` 常常 (chángcháng)
-- `w-城市-cheng2shi4` 城市 (chéngshì)
 - `w-衬衫-chen4shan1` 衬衫 (chènshān)
-- `w-船-chuan2` 船 (chuán)
-- `w-出发-chu1fa1` 出发 (chūfā)
 - `w-除了-chu2le5` 除了 (chúle)
-- `w-春天-chun1tian1` 春天 (chūntiān)
-- `w-出生-chu1sheng1` 出生 (chūshēng)
 - `w-出院-chu1yuan4` 出院 (chūyuàn)
 - `w-聪明-cong1ming5` 聪明 (cōngming)
 - `w-大概-da4gai4` 大概 (dàgài)
 - `w-带-dai4` 带 (dài)
 - `w-当然-dang1ran2` 当然 (dāngrán)
 - `w-担心-dan1xin1` 担心 (dānxīn)
-- `w-到处-dao4chu4` 到处 (dàochù)
 - `w-大人-da4ren5` 大人 (dàren)
 - `w-打算-da3suan4` 打算 (dǎsuàn)
 - `w-大小-da4xiao3` 大小 (dàxiǎo)
@@ -2433,17 +2714,9 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-得-dei3` 得 (děi)
 - `w-地-de5-2` 地 (de)
 - `w-电-dian4` 电 (diàn)
-- `w-电梯-dian4ti1` 电梯 (diàntī)
 - `w-电子书-dian4zi3shu1` 电子书 (diànzǐshū)
-- `w-地点-di4dian3` 地点 (dìdiǎn)
-- `w-地方-di4fang5` 地方 (dìfang)
 - `w-地图-di4tu2` 地图 (dìtú)
 - `w-丢-diu1` 丢 (diū)
-- `w-东-dong1` 东 (dōng)
-- `w-东北-dong1bei3` 东北 (dōngběi)
-- `w-东方-dong1fang1` 东方 (dōngfāng)
-- `w-东南-dong1nan2` 东南 (dōngnán)
-- `w-冬天-dong1tian1` 冬天 (dōngtiān)
 - `w-动物-dong4wu4` 动物 (dòngwù)
 - `w-动物园-dong4wu4yuan2` 动物园 (dòngwùyuán)
 - `w-段-duan4` 段 (duàn)
@@ -2456,54 +2729,36 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-发-fa1` 发 (fā)
 - `w-方便-fang1bian4` 方便 (fāngbiàn)
 - `w-方法-fang1fa3` 方法 (fāngfǎ)
-- `w-方向-fang1xiang4` 方向 (fāngxiàng)
 - `w-放心-fang4xin1` 放心 (fàngxīn)
 - `w-发烧-fa1shao1` 发烧 (fāshāo)
 - `w-发生-fa1sheng1` 发生 (fāshēng)
 - `w-发现-fa1xian4` 发现 (fāxiàn)
 - `w-发展-fa1zhan3` 发展 (fāzhǎn)
-- `w-风-feng1` 风 (fēng)
 - `w-封-feng1` 封 (fēng)
 - `w-分开-fen1kai1` 分开 (fēnkāi)
-- `w-附近-fu4jin4` 附近 (fùjìn)
 - `w-夫妻-fu1qi1` 夫妻 (fūqī)
 - `w-服务-fu2wu4` 服务 (fúwù)
 - `w-该-gai1` 该 (gāi)
 - `w-干-gan1` 干 (gān)
 - `w-感兴趣-gan3xing4qu4` 感兴趣 (gǎnxìngqù)
 - `w-感到-gan3dao4` 感到 (gǎndào)
-- `w-刚-gang1` 刚 (gāng)
-- `w-刚才-gang1cai2` 刚才 (gāngcái)
-- `w-刚刚-gang1gang5` 刚刚 (gānggang)
 - `w-感冒-gan3mao4` 感冒 (gǎnmào)
-- `w-高铁-gao1tie3` 高铁 (gāotiě)
 - `w-更-geng4` 更 (gèng)
 - `w-根据-gen1ju4` 根据 (gēnjù)
 - `w-公斤-gong1jin1` 公斤 (gōngjīn)
-- `w-公园-gong1yuan2` 公园 (gōngyuán)
-- `w-工作日-gong1zuo4ri4` 工作日 (gōngzuòrì)
-- `w-刮-gua1` 刮 (guā)
 - `w-关机-guan1ji1` 关机 (guānjī)
 - `w-关系-guan1xi5` 关系 (guānxi)
 - `w-关心-guan1xin1` 关心 (guānxīn)
 - `w-关于-guan1yu2` 关于 (guānyú)
 - `w-关注-guan1zhu4` 关注 (guānzhù)
-- `w-国家-guo2jia1` 国家 (guójiā)
-- `w-过节-guo4jie2` 过节 (guòjié)
-- `w-过去-guo4qu4-2` 过去 (guòqù)
 - `w-故事-gu4shi5` 故事 (gùshi)
 - `w-海-hai3` 海 (hǎi)
 - `w-害怕-hai4pa4` 害怕 (hàipà)
 - `w-好多-hao3duo1` 好多 (hǎoduō)
-- `w-好久-hao3jiu3` 好久 (hǎojiǔ)
 - `w-号码-hao4ma3` 号码 (hàomǎ)
 - `w-好像-hao3xiang4` 好像 (hǎoxiàng)
 - `w-河-he2` 河 (hé)
 - `w-合适-he2shi4` 合适 (héshì)
-- `w-红绿灯-hong2lv4deng1` 红绿灯 (hónglǜdēng)
-- `w-后来-hou4lai2` 后来 (hòulái)
-- `w-后年-hou4nian2` 后年 (hòunián)
-- `w-后天-hou4tian1` 后天 (hòutiān)
 - `w-画家-hua4jia1` 画家 (huàjiā)
 - `w-还-hai2-2` 还 (hái)
 - `w-换-huan4` 换 (huàn)
@@ -2517,34 +2772,26 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-护照-hu4zhao4` 护照 (hùzhào)
 - `w-极-ji2` 极 (jí)
 - `w-急-ji2` 急 (jí)
-- `w-季-ji4` 季 (jì)
 - `w-加-jia1` 加 (jiā)
 - `w-检查-jian3cha2` 检查 (jiǎnchá)
 - `w-坚持-jian1chi2` 坚持 (jiānchí)
 - `w-简单-jian3dan1` 简单 (jiǎndān)
 - `w-健康-jian4kang1` 健康 (jiànkāng)
 - `w-见面-jian4mian4` 见面 (jiànmiàn)
-- `w-检票-jian3piao4` 检票 (jiǎnpiào)
 - `w-脚-jiao3` 脚 (jiǎo)
-- `w-假期-jia4qi1` 假期 (jiàqī)
-- `w-节-jie2` 节 (jié)
 - `w-借-jie4` 借 (jiè)
 - `w-接-jie1` 接 (jiē)
-- `w-街-jie1` 街 (jiē)
 - `w-结婚-jie2hun1` 结婚 (jiéhūn)
 - `w-解决-jie3jue2` 解决 (jiějué)
 - `w-姐妹-jie3mei4` 姐妹 (jiěmèi)
 - `w-节目-jie2mu4` 节目 (jiémù)
-- `w-节日-jie2ri4` 节日 (jiérì)
 - `w-结束-jie2shu4` 结束 (jiéshù)
 - `w-几乎-ji1hu1` 几乎 (jīhū)
 - `w-机会-ji1hui4` 机会 (jīhuì)
-- `w-季节-ji4jie2` 季节 (jìjié)
 - `w-斤-jin1` 斤 (jīn)
 - `w-经过-jing1guo4` 经过 (jīngguò)
 - `w-经理-jing1li3` 经理 (jīnglǐ)
 - `w-旧-jiu4` 旧 (jiù)
-- `w-久-jiu3` 久 (jiǔ)
 - `w-决定-jue2ding4` 决定 (juédìng)
 - `w-卡-ka3` 卡 (kǎ)
 - `w-开花-kai1hua1` 开花 (kāihuā)
@@ -2552,36 +2799,24 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-开机-kai1ji1` 开机 (kāijī)
 - `w-开心-kai1xin1` 开心 (kāixīn)
 - `w-看来-kan4lai5` 看来 (kànlai)
-- `w-刻-ke4` 刻 (kè)
 - `w-可-ke3` 可 (kě)
 - `w-可爱-ke3ai4` 可爱 (kěài)
 - `w-客人-ke4ren2` 客人 (kèrén)
 - `w-可是-ke3shi4` 可是 (kěshì)
 - `w-哭-ku1` 哭 (kū)
-- `w-来自-lai2zi4` 来自 (láizì)
 - `w-蓝-lan2` 蓝 (lán)
 - `w-老-lao3` 老 (lǎo)
 - `w-老人-lao3ren2` 老人 (lǎorén)
 - `w-脸-lian3` 脸 (liǎn)
-- `w-辆-liang4` 辆 (liàng)
-- `w-凉快-liang2kuai5` 凉快 (liángkuai)
 - `w-聊-liao2` 聊 (liáo)
 - `w-聊天儿-liao2tian1r` 聊天儿 (liáotiānr)
-- `w-离开-li2kai1` 离开 (líkāi)
 - `w-邻居-lin2ju1` 邻居 (línjū)
 - `w-礼物-li3wu4` 礼物 (lǐwù)
-- `w-路边-lu4bian1` 路边 (lùbiān)
-- `w-路口-lu4kou3` 路口 (lùkǒu)
 - `w-马-ma3` 马 (mǎ)
-- `w-马路-ma3lu4` 马路 (mǎlù)
 - `w-满意-man3yi4` 满意 (mǎnyì)
-- `w-马上-ma3shang4` 马上 (mǎshàng)
 - `w-米-mi3` 米 (mǐ)
-- `w-面前-mian4qian2` 面前 (miànqián)
 - `w-名单-ming2dan1` 名单 (míngdān)
 - `w-名人-ming2ren2` 名人 (míngrén)
-- `w-南-nan2` 南 (nán)
-- `w-南方-nan2fang1` 南方 (nánfāng)
 - `w-难过-nan2guo4` 难过 (nánguò)
 - `w-难看-nan2kan4` 难看 (nánkàn)
 - `w-男人-nan2ren2` 男人 (nánrén)
@@ -2593,13 +2828,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-怕-pa4` 怕 (pà)
 - `w-拍照-pai1zhao4` 拍照 (pāizhào)
 - `w-胖-pang4` 胖 (pàng)
-- `w-平时-ping2shi2` 平时 (píngshí)
-- `w-骑-qi2` 骑 (qí)
 - `w-起-qi3` 起 (qǐ)
-- `w-前年-qian2nian2` 前年 (qiánnián)
-- `w-前天-qian2tian1` 前天 (qiántiān)
-- `w-汽车-qi4che1` 汽车 (qìchē)
-- `w-起飞-qi3fei1` 起飞 (qǐfēi)
 - `w-奇怪-qi2guai4` 奇怪 (qíguài)
 - `w-清楚-qing1chu5` 清楚 (qīngchu)
 - `w-请假-qing3jia4` 请假 (qǐngjià)
@@ -2607,25 +2836,20 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-其实-qi2shi2` 其实 (qíshí)
 - `w-其他-qi2ta1` 其他 (qítā)
 - `w-球场-qiu2chang3` 球场 (qiúchǎng)
-- `w-秋天-qiu1tian1` 秋天 (qiūtiān)
 - `w-裙子-qun2zi5` 裙子 (qúnzi)
 - `w-然后-ran2hou4` 然后 (ránhòu)
 - `w-认为-ren4wei2` 认为 (rènwéi)
 - `w-认真-ren4zhen1` 认真 (rènzhēn)
 - `w-热情-re4qing2` 热情 (rèqíng)
 - `w-如果-ru2guo3` 如果 (rúguǒ)
-- `w-伞-san3` 伞 (sǎn)
 - `w-山-shan1` 山 (shān)
 - `w-上衣-shang4yi1` 上衣 (shàngyī)
-- `w-身边-shen1bian1` 身边 (shēnbiān)
 - `w-声-sheng1` 声 (shēng)
 - `w-身高-shen1gao1` 身高 (shēngāo)
 - `w-生活-sheng1huo2` 生活 (shēnghuó)
 - `w-生气-sheng1qi4` 生气 (shēngqì)
 - `w-声音-sheng1yin1` 声音 (shēngyīn)
-- `w-市-shi4` 市 (shì)
 - `w-试-shi4` 试 (shì)
-- `w-世界-shi4jie4` 世界 (shìjiè)
 - `w-受-shou4` 受 (shòu)
 - `w-瘦-shou4` 瘦 (shòu)
 - `w-收-shou1` 收 (shōu)
@@ -2634,9 +2858,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-树-shu4` 树 (shù)
 - `w-双-shuang1` 双 (shuāng)
 - `w-叔叔-shu1shu5` 叔叔 (shūshu)
-- `w-四季-si4ji4` 四季 (sìjì)
 - `w-司机-si1ji1` 司机 (sījī)
-- `w-太阳-tai4yang5` 太阳 (tàiyang)
 - `w-特别-te4bie2` 特别 (tèbié)
 - `w-跳-tiao4` 跳 (tiào)
 - `w-挺-ting3` 挺 (tǐng)
@@ -2648,37 +2870,25 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-头发-tou2fa5` 头发 (tóufa)
 - `w-腿-tui3` 腿 (tuǐ)
 - `w-突然-tu1ran2` 突然 (tūrán)
-- `w-外地-wai4di4` 外地 (wàidì)
 - `w-完成-wan2cheng2` 完成 (wánchéng)
-- `w-晚点-wan3dian3` 晚点 (wǎndiǎn)
-- `w-忘记-wang4ji4` 忘记 (wàngjì)
 - `w-网球-wang3qiu2` 网球 (wǎngqiú)
 - `w-网站-wang3zhan4` 网站 (wǎngzhàn)
 - `w-晚会-wan3hui4` 晚会 (wǎnhuì)
 - `w-为-wei2` 为 (wéi)
 - `w-为了-wei4le5` 为了 (wèile)
 - `w-文化-wen2hua4` 文化 (wénhuà)
-- `w-西-xi1` 西 (xī)
 - `w-喜爱-xi3ai4` 喜爱 (xǐài)
-- `w-先-xian1` 先 (xiān)
 - `w-向-xiang4` 向 (xiàng)
 - `w-像-xiang4` 像 (xiàng)
 - `w-相机-xiang4ji1` 相机 (xiàngjī)
 - `w-相信-xiang1xin4` 相信 (xiāngxìn)
-- `w-小区-xiao3qu1` 小区 (xiǎoqū)
 - `w-小心-xiao3xin1` 小心 (xiǎoxīn)
-- `w-夏天-xia4tian1` 夏天 (xiàtiān)
-- `w-西北-xi1bei3` 西北 (xīběi)
 - `w-鞋-xie2` 鞋 (xié)
-- `w-西方-xi1fang1` 西方 (xīfāng)
 - `w-习惯-xi2guan4` 习惯 (xíguàn)
 - `w-信-xin4` 信 (xìn)
-- `w-西南-xi1nan2` 西南 (xīnán)
 - `w-行-hang2` 行 (háng)
-- `w-行李-xing2li5` 行李 (xíngli)
 - `w-兴趣-xing4qu4` 兴趣 (xìngqù)
 - `w-心里-xin1li5` 心里 (xīnli)
-- `w-新年-xin1nian2` 新年 (xīnnián)
 - `w-新闻-xin1wen2` 新闻 (xīnwén)
 - `w-信用卡-xin4yong4ka3` 信用卡 (xìnyòngkǎ)
 - `w-休假-xiu1jia4` 休假 (xiūjià)
@@ -2691,20 +2901,16 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-一边-yi1bian1` 一边 (yībiān)
 - `w-一定-yi1ding4` 一定 (yīdìng)
 - `w-一共-yi1gong4` 一共 (yīgòng)
-- `w-以后-yi3hou4` 以后 (yǐhòu)
 - `w-一块儿-yi1kuai4r` 一块儿 (yīkuàir)
 - `w-应该-ying1gai1` 应该 (yīnggāi)
 - `w-影响-ying3xiang3` 影响 (yǐngxiǎng)
-- `w-银行-yin2hang2` 银行 (yínháng)
 - `w-银行卡-yin2hang2ka3` 银行卡 (yínhángkǎ)
 - `w-音乐-yin1yue4` 音乐 (yīnyuè)
-- `w-以前-yi3qian2` 以前 (yǐqián)
 - `w-以上-yi3shang4` 以上 (yǐshàng)
 - `w-以外-yi3wai4` 以外 (yǐwài)
 - `w-以为-yi3wei2` 以为 (yǐwéi)
 - `w-以下-yi3xia4` 以下 (yǐxià)
 - `w-一样-yi1yang4` 一样 (yīyàng)
-- `w-一直-yi1zhi2` 一直 (yīzhí)
 - `w-用-yong4` 用 (yòng)
 - `w-又-you4` 又 (yòu)
 - `w-有关-you3guan1` 有关 (yǒuguān)
@@ -2714,21 +2920,17 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-游戏-you2xi4` 游戏 (yóuxì)
 - `w-邮箱-you2xiang1` 邮箱 (yóuxiāng)
 - `w-有用-you3yong4` 有用 (yǒuyòng)
-- `w-园-yuan2` 园 (yuán)
 - `w-员-yuan2` 员 (yuán)
 - `w-愿意-yuan4yi4` 愿意 (yuànyì)
 - `w-遇到-yu4dao4` 遇到 (yùdào)
 - `w-越-yue4` 越 (yuè)
-- `w-月亮-yue4liang5` 月亮 (yuèliang)
 - `w-遇见-yu4jian4` 遇见 (yùjiàn)
 - `w-羽毛球-yu3mao2qiu2` 羽毛球 (yǔmáoqiú)
 - `w-运动会-yun4dong4hui4` 运动会 (yùndònghuì)
 - `w-运动员-yun4dong4yuan2` 运动员 (yùndòngyuán)
-- `w-雨衣-yu3yi1` 雨衣 (yǔyī)
 - `w-咱们-zan2men5` 咱们 (zánmen)
 - `w-怎么办-zen3me5ban4` 怎么办 (zěnmebàn)
 - `w-怎样-zen3yang4` 怎样 (zěnyàng)
-- `w-站-zhan4-2` 站 (zhàn)
 - `w-长-zhang3` 长 (zhǎng)
 - `w-张-zhang1` 张 (zhāng)
 - `w-照-zhao4` 照 (zhào)
@@ -2738,27 +2940,19 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-照相-zhao4xiang4` 照相 (zhàoxiàng)
 - `w-只-zhi1-2` 只 (zhī)
 - `w-只能-zhi3neng2` 只能 (zhǐnéng)
-- `w-直到-zhi2dao4` 直到 (zhídào)
 - `w-只是-zhi3shi4` 只是 (zhǐshì)
 - `w-只要-zhi3yao4` 只要 (zhǐyào)
 - `w-只有-zhi3you3` 只有 (zhǐyǒu)
 - `w-种-zhong3` 种 (zhǒng)
-- `w-中-zhong1` 中 (zhōng)
-- `w-中间-zhong1jian1` 中间 (zhōngjiān)
 - `w-重要-zhong4yao4` 重要 (zhòngyào)
-- `w-终于-zhong1yu2` 终于 (zhōngyú)
-- `w-周末-zhou1mo4` 周末 (zhōumò)
 - `w-主要-zhu3yao4` 主要 (zhǔyào)
 - `w-注意-zhu4yi4` 注意 (zhùyì)
 - `w-住院-zhu4yuan4` 住院 (zhùyuàn)
 - `w-子-zi5` 子 (zi)
-- `w-自行车-zi4xing2che1` 自行车 (zìxíngchē)
 - `w-总-zong3` 总 (zǒng)
 - `w-总是-zong3shi4` 总是 (zǒngshì)
 - `w-嘴-zui3` 嘴 (zuǐ)
 - `w-最好-zui4hao3` 最好 (zuìhǎo)
-- `w-最后-zui4hou4` 最后 (zuìhòu)
-- `w-最近-zui4jin4` 最近 (zuìjìn)
 - `w-做客-zuo4ke4` 做客 (zuòkè)
 
 ## hsk1-mock-01

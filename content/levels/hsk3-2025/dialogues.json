@@ -1049,6 +1049,994 @@
           "speaker": "B"
         }
       ]
+    },
+    {
+      "id": "h3-u05-dialogue",
+      "unitId": "h3-u05",
+      "lines": [
+        {
+          "hanzi": "好久没看见你了，你最近忙吗？",
+          "pinyin": "hǎojiǔ méi kànjiàn nǐ le, nǐ zuìjìn máng ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "好久",
+              "wordId": "w-好久-hao3jiu3",
+              "pinyin": "hǎojiǔ"
+            },
+            {
+              "kind": "word",
+              "text": "没",
+              "wordId": "w-没-mei2",
+              "pinyin": "méi"
+            },
+            {
+              "kind": "word",
+              "text": "看见",
+              "wordId": "w-看见-kan4jian4",
+              "pinyin": "kànjiàn"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "最近",
+              "wordId": "w-最近-zui4jin4",
+              "pinyin": "zuìjìn"
+            },
+            {
+              "kind": "word",
+              "text": "忙",
+              "wordId": "w-忙-mang2",
+              "pinyin": "máng"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "I have not seen you for ages; have you been busy?",
+            "es": "Hace mucho que no te veo; ¿has estado ocupado?"
+          },
+          "review": "pending",
+          "id": "h3-u05-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "很忙。我先去学校上课，再去公司工作。",
+          "pinyin": "hěn máng. wǒ xiān qù xuéxiào shàngkè, zài qù gōngsī gōngzuò.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "忙",
+              "wordId": "w-忙-mang2",
+              "pinyin": "máng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "先",
+              "wordId": "w-先-xian1",
+              "pinyin": "xiān"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "word",
+              "text": "上课",
+              "wordId": "w-上课-shang4ke4",
+              "pinyin": "shàngkè"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "再",
+              "wordId": "w-再-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "公司",
+              "wordId": "w-公司-gong1si1",
+              "pinyin": "gōngsī"
+            },
+            {
+              "kind": "word",
+              "text": "工作",
+              "wordId": "w-工作-gong1zuo4",
+              "pinyin": "gōngzuò"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Very busy. I go to class first and then to work.",
+            "es": "Mucho. Primero voy a clase y luego a trabajar."
+          },
+          "review": "pending",
+          "id": "h3-u05-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "你一直这么忙吗？",
+          "pinyin": "nǐ yìzhí zhème máng ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "一直",
+              "wordId": "w-一直-yi1zhi2",
+              "pinyin": "yìzhí"
+            },
+            {
+              "kind": "word",
+              "text": "这么",
+              "wordId": "w-这么-zhe4me5",
+              "pinyin": "zhème"
+            },
+            {
+              "kind": "word",
+              "text": "忙",
+              "wordId": "w-忙-mang2",
+              "pinyin": "máng"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Are you always this busy?",
+            "es": "¿Siempre estás tan ocupado?"
+          },
+          "review": "pending",
+          "id": "h3-u05-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "以前不忙，最近忙起来了。",
+          "pinyin": "yǐqián bù máng, zuìjìn máng qǐlai le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "以前",
+              "wordId": "w-以前-yi3qian2",
+              "pinyin": "yǐqián"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "忙",
+              "wordId": "w-忙-mang2",
+              "pinyin": "máng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "最近",
+              "wordId": "w-最近-zui4jin4",
+              "pinyin": "zuìjìn"
+            },
+            {
+              "kind": "word",
+              "text": "忙",
+              "wordId": "w-忙-mang2",
+              "pinyin": "máng"
+            },
+            {
+              "kind": "word",
+              "text": "起来",
+              "wordId": "w-起来-qi3lai5",
+              "pinyin": "qǐlai"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Not before, but lately I have become busy.",
+            "es": "Antes no, pero últimamente sí."
+          },
+          "review": "pending",
+          "id": "h3-u05-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u06-dialogue",
+      "unitId": "h3-u06",
+      "lines": [
+        {
+          "hanzi": "你喜欢哪个季节？",
+          "pinyin": "nǐ xǐhuan nǎge jìjié?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "哪个",
+              "wordId": "w-哪个-na3ge5",
+              "pinyin": "nǎge"
+            },
+            {
+              "kind": "word",
+              "text": "季节",
+              "wordId": "w-季节-ji4jie2",
+              "pinyin": "jìjié"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Which season do you like?",
+            "es": "¿Qué estación te gusta?"
+          },
+          "review": "pending",
+          "id": "h3-u06-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我喜欢秋天，天气很凉快。",
+          "pinyin": "wǒ xǐhuan qiūtiān, tiānqì hěn liángkuai.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "秋天",
+              "wordId": "w-秋天-qiu1tian1",
+              "pinyin": "qiūtiān"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "天气",
+              "wordId": "w-天气-tian1qi4",
+              "pinyin": "tiānqì"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "凉快",
+              "wordId": "w-凉快-liang2kuai5",
+              "pinyin": "liángkuai"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I like autumn; the weather is pleasantly cool.",
+            "es": "Me gusta el otoño, el tiempo es fresco."
+          },
+          "review": "pending",
+          "id": "h3-u06-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "为什么？",
+          "pinyin": "wèishénme?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "为什么",
+              "wordId": "w-为什么-wei4shen2me5",
+              "pinyin": "wèishénme"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Why?",
+            "es": "¿Por qué?"
+          },
+          "review": "pending",
+          "id": "h3-u06-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "因为不冷也不热，月亮也很漂亮。",
+          "pinyin": "yīnwèi bù lěng yě bú rè, yuèliang yě hěn piàoliang.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "因为",
+              "wordId": "w-因为-yin1wei4",
+              "pinyin": "yīnwèi"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "冷",
+              "wordId": "w-冷-leng3",
+              "pinyin": "lěng"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bú"
+            },
+            {
+              "kind": "word",
+              "text": "热",
+              "wordId": "w-热-re4",
+              "pinyin": "rè"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "月亮",
+              "wordId": "w-月亮-yue4liang5",
+              "pinyin": "yuèliang"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "漂亮",
+              "wordId": "w-漂亮-piao4liang5",
+              "pinyin": "piàoliang"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Because it is neither cold nor hot, and the moon is lovely too.",
+            "es": "Porque no hace ni frío ni calor, y además la luna es preciosa."
+          },
+          "review": "pending",
+          "id": "h3-u06-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u07-dialogue",
+      "unitId": "h3-u07",
+      "lines": [
+        {
+          "hanzi": "请问，这附近有饭店吗？",
+          "pinyin": "qǐngwèn, zhè fùjìn yǒu fàndiàn ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "请问",
+              "wordId": "w-请问-qing3wen4",
+              "pinyin": "qǐngwèn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "这",
+              "wordId": "w-这-zhe4",
+              "pinyin": "zhè"
+            },
+            {
+              "kind": "word",
+              "text": "附近",
+              "wordId": "w-附近-fu4jin4",
+              "pinyin": "fùjìn"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "饭店",
+              "wordId": "w-饭店-fan4dian4",
+              "pinyin": "fàndiàn"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Excuse me, is there a restaurant nearby?",
+            "es": "Disculpa, ¿hay algún restaurante por aquí?"
+          },
+          "review": "pending",
+          "id": "h3-u07-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "有，你往北走，饭店就在你的左边。",
+          "pinyin": "yǒu, nǐ wǎng běi zǒu, fàndiàn jiù zài nǐ de zuǒbian.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "往",
+              "wordId": "w-往-wang3",
+              "pinyin": "wǎng"
+            },
+            {
+              "kind": "word",
+              "text": "北",
+              "wordId": "w-北-bei3",
+              "pinyin": "běi"
+            },
+            {
+              "kind": "support",
+              "text": "走",
+              "supportId": "w-走-zou3",
+              "pinyin": "zǒu"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "饭店",
+              "wordId": "w-饭店-fan4dian4",
+              "pinyin": "fàndiàn"
+            },
+            {
+              "kind": "support",
+              "text": "就",
+              "supportId": "w-就-jiu4",
+              "pinyin": "jiù"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "左边",
+              "wordId": "w-左边-zuo3bian5",
+              "pinyin": "zuǒbian"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Yes, go north and it will be on your left.",
+            "es": "Sí, ve hacia el norte y lo tendrás a tu izquierda."
+          },
+          "review": "pending",
+          "id": "h3-u07-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "远吗？",
+          "pinyin": "yuǎn ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "远",
+              "wordId": "w-远-yuan3",
+              "pinyin": "yuǎn"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Is it far?",
+            "es": "¿Está lejos?"
+          },
+          "review": "pending",
+          "id": "h3-u07-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "不远，三分钟就到了。",
+          "pinyin": "bù yuǎn, sān fēnzhōng jiù dào le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "远",
+              "wordId": "w-远-yuan3",
+              "pinyin": "yuǎn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "三",
+              "wordId": "w-三-san1",
+              "pinyin": "sān"
+            },
+            {
+              "kind": "word",
+              "text": "分钟",
+              "wordId": "w-分钟-fen1zhong1",
+              "pinyin": "fēnzhōng"
+            },
+            {
+              "kind": "support",
+              "text": "就",
+              "supportId": "w-就-jiu4",
+              "pinyin": "jiù"
+            },
+            {
+              "kind": "word",
+              "text": "到",
+              "wordId": "w-到-dao4",
+              "pinyin": "dào"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Not far; you will be there in three minutes.",
+            "es": "No, en tres minutos llegas."
+          },
+          "review": "pending",
+          "id": "h3-u07-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u08-dialogue",
+      "unitId": "h3-u08",
+      "lines": [
+        {
+          "hanzi": "请问，去银行怎么走？",
+          "pinyin": "qǐngwèn, qù yínháng zěnme zǒu?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "请问",
+              "wordId": "w-请问-qing3wen4",
+              "pinyin": "qǐngwèn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "银行",
+              "wordId": "w-银行-yin2hang2",
+              "pinyin": "yínháng"
+            },
+            {
+              "kind": "word",
+              "text": "怎么",
+              "wordId": "w-怎么-zen3me5",
+              "pinyin": "zěnme"
+            },
+            {
+              "kind": "support",
+              "text": "走",
+              "supportId": "w-走-zou3",
+              "pinyin": "zǒu"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Excuse me, how do I get to the bank?",
+            "es": "Disculpa, ¿cómo se va al banco?"
+          },
+          "review": "pending",
+          "id": "h3-u08-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "你先往前走，到路口往左走。",
+          "pinyin": "nǐ xiān wǎng qián zǒu, dào lùkǒu wǎng zuǒ zǒu.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "先",
+              "wordId": "w-先-xian1",
+              "pinyin": "xiān"
+            },
+            {
+              "kind": "word",
+              "text": "往",
+              "wordId": "w-往-wang3",
+              "pinyin": "wǎng"
+            },
+            {
+              "kind": "word",
+              "text": "前",
+              "wordId": "w-前-qian2",
+              "pinyin": "qián"
+            },
+            {
+              "kind": "support",
+              "text": "走",
+              "supportId": "w-走-zou3",
+              "pinyin": "zǒu"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "到",
+              "wordId": "w-到-dao4",
+              "pinyin": "dào"
+            },
+            {
+              "kind": "word",
+              "text": "路口",
+              "wordId": "w-路口-lu4kou3",
+              "pinyin": "lùkǒu"
+            },
+            {
+              "kind": "word",
+              "text": "往",
+              "wordId": "w-往-wang3",
+              "pinyin": "wǎng"
+            },
+            {
+              "kind": "word",
+              "text": "左",
+              "wordId": "w-左-zuo3",
+              "pinyin": "zuǒ"
+            },
+            {
+              "kind": "support",
+              "text": "走",
+              "supportId": "w-走-zou3",
+              "pinyin": "zǒu"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Go straight first, then turn left at the intersection.",
+            "es": "Primero sigue recto y en el cruce gira a la izquierda."
+          },
+          "review": "pending",
+          "id": "h3-u08-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "远吗？",
+          "pinyin": "yuǎn ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "远",
+              "wordId": "w-远-yuan3",
+              "pinyin": "yuǎn"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Is it far?",
+            "es": "¿Está lejos?"
+          },
+          "review": "pending",
+          "id": "h3-u08-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "不远，走路五分钟就到了。",
+          "pinyin": "bù yuǎn, zǒulù wǔ fēnzhōng jiù dào le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "远",
+              "wordId": "w-远-yuan3",
+              "pinyin": "yuǎn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "走路",
+              "wordId": "w-走路-zou3lu4",
+              "pinyin": "zǒulù"
+            },
+            {
+              "kind": "word",
+              "text": "五",
+              "wordId": "w-五-wu3",
+              "pinyin": "wǔ"
+            },
+            {
+              "kind": "word",
+              "text": "分钟",
+              "wordId": "w-分钟-fen1zhong1",
+              "pinyin": "fēnzhōng"
+            },
+            {
+              "kind": "support",
+              "text": "就",
+              "supportId": "w-就-jiu4",
+              "pinyin": "jiù"
+            },
+            {
+              "kind": "word",
+              "text": "到",
+              "wordId": "w-到-dao4",
+              "pinyin": "dào"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "No, it is five minutes on foot.",
+            "es": "No, a pie son cinco minutos."
+          },
+          "review": "pending",
+          "id": "h3-u08-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
     }
   ]
 }

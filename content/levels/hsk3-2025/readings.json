@@ -2565,6 +2565,2436 @@
         }
       ],
       "review": "pending"
+    },
+    {
+      "id": "read3-05",
+      "level": "hsk3-2025",
+      "topic": "daily",
+      "unitIds": [
+        "h3-u05"
+      ],
+      "emoji": "⏰",
+      "title": {
+        "zh": "最近很忙",
+        "es": "Muy ocupada últimamente",
+        "en": "Busy lately"
+      },
+      "summary": {
+        "es": "Un día de una amiga muy ocupada.",
+        "en": "A day in the life of a busy friend."
+      },
+      "sentences": [
+        {
+          "id": "read3-05-s1",
+          "hanzi": "我的朋友王兰最近很忙。",
+          "pinyin": "wǒ de péngyou Wáng Lán zuìjìn hěn máng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "support",
+              "text": "王兰",
+              "supportId": "w-王兰-wang2lan2",
+              "pinyin": "Wáng Lán"
+            },
+            {
+              "kind": "word",
+              "text": "最近",
+              "wordId": "w-最近-zui4jin4",
+              "pinyin": "zuìjìn"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "忙",
+              "wordId": "w-忙-mang2",
+              "pinyin": "máng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "My friend Wang Lan has been very busy lately.",
+            "es": "Mi amiga Wang Lan está muy ocupada últimamente."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-05-s2",
+          "hanzi": "她平时早上七点半出门，下午五点回家。",
+          "pinyin": "tā píngshí zǎoshang qī diǎn bàn chūmén, xiàwǔ wǔ diǎn huí jiā.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "平时",
+              "wordId": "w-平时-ping2shi2",
+              "pinyin": "píngshí"
+            },
+            {
+              "kind": "word",
+              "text": "早上",
+              "wordId": "w-早上-zao3shang5",
+              "pinyin": "zǎoshang"
+            },
+            {
+              "kind": "word",
+              "text": "七",
+              "wordId": "w-七-qi1",
+              "pinyin": "qī"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "wordId": "w-点-dian3-2-2",
+              "pinyin": "diǎn"
+            },
+            {
+              "kind": "word",
+              "text": "半",
+              "wordId": "w-半-ban4",
+              "pinyin": "bàn"
+            },
+            {
+              "kind": "word",
+              "text": "出门",
+              "wordId": "w-出门-chu1men2",
+              "pinyin": "chūmén"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "下午",
+              "wordId": "w-下午-xia4wu3",
+              "pinyin": "xiàwǔ"
+            },
+            {
+              "kind": "word",
+              "text": "五",
+              "wordId": "w-五-wu3",
+              "pinyin": "wǔ"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "wordId": "w-点-dian3-2-2",
+              "pinyin": "diǎn"
+            },
+            {
+              "kind": "word",
+              "text": "回",
+              "wordId": "w-回-hui2",
+              "pinyin": "huí"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "She usually leaves home at half past seven and returns at five.",
+            "es": "Normalmente sale de casa a las siete y media y vuelve a las cinco."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-05-s3",
+          "hanzi": "她先去学校上课，再去图书馆复习。",
+          "pinyin": "tā xiān qù xuéxiào shàngkè, zài qù túshūguǎn fùxí.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "先",
+              "wordId": "w-先-xian1",
+              "pinyin": "xiān"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "word",
+              "text": "上课",
+              "wordId": "w-上课-shang4ke4",
+              "pinyin": "shàngkè"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "再",
+              "wordId": "w-再-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "图书馆",
+              "wordId": "w-图书馆-tu2shu1guan3",
+              "pinyin": "túshūguǎn"
+            },
+            {
+              "kind": "word",
+              "text": "复习",
+              "wordId": "w-复习-fu4xi2",
+              "pinyin": "fùxí"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "She goes to class first, then reviews at the library.",
+            "es": "Primero va a clase y luego repasa en la biblioteca."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-05-s4",
+          "hanzi": "有一次，她一直学习，直到晚上十一点。",
+          "pinyin": "yǒu yí cì, tā yìzhí xuéxí, zhídào wǎnshang shí yī diǎn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "support",
+              "text": "次",
+              "supportId": "w-次-ci4",
+              "pinyin": "cì"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "一直",
+              "wordId": "w-一直-yi1zhi2",
+              "pinyin": "yìzhí"
+            },
+            {
+              "kind": "word",
+              "text": "学习",
+              "wordId": "w-学习-xue2xi2",
+              "pinyin": "xuéxí"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "直到",
+              "wordId": "w-直到-zhi2dao4",
+              "pinyin": "zhídào"
+            },
+            {
+              "kind": "word",
+              "text": "晚上",
+              "wordId": "w-晚上-wan3shang5",
+              "pinyin": "wǎnshang"
+            },
+            {
+              "kind": "word",
+              "text": "十",
+              "wordId": "w-十-shi2",
+              "pinyin": "shí"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yī"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "wordId": "w-点-dian3-2-2",
+              "pinyin": "diǎn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "Once she studied without a break until eleven at night.",
+            "es": "Una vez estudió sin parar hasta las once de la noche."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-05-s5",
+          "hanzi": "我说：你累了吧，休息一会儿。",
+          "pinyin": "wǒ shuō: nǐ lèi le ba, xiūxi yíhuìr.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "wordId": "w-说-shuo1",
+              "pinyin": "shuō"
+            },
+            {
+              "kind": "punct",
+              "text": "："
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "累",
+              "wordId": "w-累-lei4",
+              "pinyin": "lèi"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "吧",
+              "wordId": "w-吧-ba5",
+              "pinyin": "ba"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "休息",
+              "wordId": "w-休息-xiu1xi5",
+              "pinyin": "xiūxi"
+            },
+            {
+              "kind": "word",
+              "text": "一会儿",
+              "wordId": "w-一会儿-yi1hui4r-2",
+              "pinyin": "yíhuìr"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "I said: you must be tired; rest for a while.",
+            "es": "Le dije: estás cansada, descansa un rato."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-05-s6",
+          "hanzi": "她笑着说：我马上就好。",
+          "pinyin": "tā xiào zhe shuō: wǒ mǎshàng jiù hǎo.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "笑",
+              "wordId": "w-笑-xiao4",
+              "pinyin": "xiào"
+            },
+            {
+              "kind": "word",
+              "text": "着",
+              "wordId": "w-着-zhe5",
+              "pinyin": "zhe"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "wordId": "w-说-shuo1",
+              "pinyin": "shuō"
+            },
+            {
+              "kind": "punct",
+              "text": "："
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "马上",
+              "wordId": "w-马上-ma3shang4",
+              "pinyin": "mǎshàng"
+            },
+            {
+              "kind": "support",
+              "text": "就",
+              "supportId": "w-就-jiu4",
+              "pinyin": "jiù"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "She said with a smile: I will be done in a moment.",
+            "es": "Ella dijo sonriendo: enseguida termino."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-05-s7",
+          "hanzi": "不一会儿，她终于做完了作业。",
+          "pinyin": "bù yíhuìr, tā zhōngyú zuò wán le zuòyè.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "一会儿",
+              "wordId": "w-一会儿-yi1hui4r-2",
+              "pinyin": "yíhuìr"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "她",
+              "wordId": "w-她-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "终于",
+              "wordId": "w-终于-zhong1yu2",
+              "pinyin": "zhōngyú"
+            },
+            {
+              "kind": "word",
+              "text": "做",
+              "wordId": "w-做-zuo4",
+              "pinyin": "zuò"
+            },
+            {
+              "kind": "word",
+              "text": "完",
+              "wordId": "w-完-wan2",
+              "pinyin": "wán"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "作业",
+              "wordId": "w-作业-zuo4ye4",
+              "pinyin": "zuòyè"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "A moment later she finally finished her homework.",
+            "es": "Poco después terminó por fin la tarea."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-05-s8",
+          "hanzi": "以后我们都要早点儿睡觉。",
+          "pinyin": "yǐhòu wǒmen dōu yào zǎo diǎnr shuìjiào.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "以后",
+              "wordId": "w-以后-yi3hou4",
+              "pinyin": "yǐhòu"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "要",
+              "wordId": "w-要-yao4",
+              "pinyin": "yào"
+            },
+            {
+              "kind": "word",
+              "text": "早",
+              "wordId": "w-早-zao3",
+              "pinyin": "zǎo"
+            },
+            {
+              "kind": "support",
+              "text": "点儿",
+              "supportId": "w-点儿-dian3r",
+              "pinyin": "diǎnr"
+            },
+            {
+              "kind": "word",
+              "text": "睡觉",
+              "wordId": "w-睡觉-shui4jiao4",
+              "pinyin": "shuìjiào"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "From now on we should all go to bed earlier.",
+            "es": "De ahora en adelante tenemos que acostarnos más temprano."
+          },
+          "review": "pending"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "read3-06",
+      "level": "hsk3-2025",
+      "topic": "daily",
+      "unitIds": [
+        "h3-u06"
+      ],
+      "emoji": "🍂",
+      "title": {
+        "zh": "中国的四季",
+        "es": "Las cuatro estaciones de China",
+        "en": "China's four seasons"
+      },
+      "summary": {
+        "es": "El año en China, estación por estación.",
+        "en": "The year in China, season by season."
+      },
+      "sentences": [
+        {
+          "id": "read3-06-s1",
+          "hanzi": "中国有四个季节：春天、夏天、秋天和冬天。",
+          "pinyin": "Zhōngguó yǒu sì gè jìjié: chūntiān, xiàtiān, qiūtiān hé dōngtiān.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "中国",
+              "wordId": "w-中国-zhong1guo2",
+              "pinyin": "Zhōngguó"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "四",
+              "wordId": "w-四-si4",
+              "pinyin": "sì"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "季节",
+              "wordId": "w-季节-ji4jie2",
+              "pinyin": "jìjié"
+            },
+            {
+              "kind": "punct",
+              "text": "："
+            },
+            {
+              "kind": "word",
+              "text": "春天",
+              "wordId": "w-春天-chun1tian1",
+              "pinyin": "chūntiān"
+            },
+            {
+              "kind": "punct",
+              "text": "、"
+            },
+            {
+              "kind": "word",
+              "text": "夏天",
+              "wordId": "w-夏天-xia4tian1",
+              "pinyin": "xiàtiān"
+            },
+            {
+              "kind": "punct",
+              "text": "、"
+            },
+            {
+              "kind": "word",
+              "text": "秋天",
+              "wordId": "w-秋天-qiu1tian1",
+              "pinyin": "qiūtiān"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "冬天",
+              "wordId": "w-冬天-dong1tian1",
+              "pinyin": "dōngtiān"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "China has four seasons: spring, summer, autumn and winter.",
+            "es": "China tiene cuatro estaciones: primavera, verano, otoño e invierno."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-06-s2",
+          "hanzi": "春天花开了，天气一天比一天好。",
+          "pinyin": "chūntiān huā kāi le, tiānqì yì tiān bǐ yì tiān hǎo.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "春天",
+              "wordId": "w-春天-chun1tian1",
+              "pinyin": "chūntiān"
+            },
+            {
+              "kind": "word",
+              "text": "花",
+              "wordId": "w-花-hua1",
+              "pinyin": "huā"
+            },
+            {
+              "kind": "word",
+              "text": "开",
+              "wordId": "w-开-kai1",
+              "pinyin": "kāi"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "天气",
+              "wordId": "w-天气-tian1qi4",
+              "pinyin": "tiānqì"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yì"
+            },
+            {
+              "kind": "word",
+              "text": "天",
+              "wordId": "w-天-tian1",
+              "pinyin": "tiān"
+            },
+            {
+              "kind": "support",
+              "text": "比",
+              "supportId": "w-比-bi3",
+              "pinyin": "bǐ"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yì"
+            },
+            {
+              "kind": "word",
+              "text": "天",
+              "wordId": "w-天-tian1",
+              "pinyin": "tiān"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "In spring the flowers come out and the weather gets better each day.",
+            "es": "En primavera florecen las flores y el tiempo mejora cada día."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-06-s3",
+          "hanzi": "夏天很热，太阳很大，大家都开空调。",
+          "pinyin": "xiàtiān hěn rè, tàiyang hěn dà, dàjiā dōu kāi kōngtiáo.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "夏天",
+              "wordId": "w-夏天-xia4tian1",
+              "pinyin": "xiàtiān"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "热",
+              "wordId": "w-热-re4",
+              "pinyin": "rè"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "太阳",
+              "wordId": "w-太阳-tai4yang5",
+              "pinyin": "tàiyang"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "大",
+              "wordId": "w-大-da4",
+              "pinyin": "dà"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "大家",
+              "wordId": "w-大家-da4jia1",
+              "pinyin": "dàjiā"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "开",
+              "wordId": "w-开-kai1",
+              "pinyin": "kāi"
+            },
+            {
+              "kind": "word",
+              "text": "空调",
+              "wordId": "w-空调-kong1tiao2",
+              "pinyin": "kōngtiáo"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "Summer is hot, the sun is strong and everyone turns on the air conditioning.",
+            "es": "El verano es caluroso, el sol es fuerte y todos encienden el aire acondicionado."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-06-s4",
+          "hanzi": "秋天很凉快，月亮也很漂亮。",
+          "pinyin": "qiūtiān hěn liángkuai, yuèliang yě hěn piàoliang.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "秋天",
+              "wordId": "w-秋天-qiu1tian1",
+              "pinyin": "qiūtiān"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "凉快",
+              "wordId": "w-凉快-liang2kuai5",
+              "pinyin": "liángkuai"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "月亮",
+              "wordId": "w-月亮-yue4liang5",
+              "pinyin": "yuèliang"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "漂亮",
+              "wordId": "w-漂亮-piao4liang5",
+              "pinyin": "piàoliang"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "Autumn is pleasantly cool and the moon is beautiful.",
+            "es": "El otoño es fresco y la luna es preciosa."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-06-s5",
+          "hanzi": "冬天很冷，有时候刮风。",
+          "pinyin": "dōngtiān hěn lěng, yǒushíhou guā fēng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "冬天",
+              "wordId": "w-冬天-dong1tian1",
+              "pinyin": "dōngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "冷",
+              "wordId": "w-冷-leng3",
+              "pinyin": "lěng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "有时候",
+              "wordId": "w-有时候-you3shi2hou5",
+              "pinyin": "yǒushíhou"
+            },
+            {
+              "kind": "word",
+              "text": "刮",
+              "wordId": "w-刮-gua1",
+              "pinyin": "guā"
+            },
+            {
+              "kind": "word",
+              "text": "风",
+              "wordId": "w-风-feng1",
+              "pinyin": "fēng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "Winter is cold and sometimes windy.",
+            "es": "El invierno es frío y a veces hace viento."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-06-s6",
+          "hanzi": "每个季节都有自己的节日。",
+          "pinyin": "měi gè jìjié dōu yǒu zìjǐ de jiérì.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "每",
+              "wordId": "w-每-mei3",
+              "pinyin": "měi"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "季节",
+              "wordId": "w-季节-ji4jie2",
+              "pinyin": "jìjié"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "自己",
+              "wordId": "w-自己-zi4ji3",
+              "pinyin": "zìjǐ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "节日",
+              "wordId": "w-节日-jie2ri4",
+              "pinyin": "jiérì"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "Every season has its own festivals.",
+            "es": "Cada estación tiene sus propias fiestas."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-06-s7",
+          "hanzi": "过节的时候，大家都放假，一家人在一起。",
+          "pinyin": "guòjié de shíhou, dàjiā dōu fàngjià, yì jiārén zài yìqǐ.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "过节",
+              "wordId": "w-过节-guo4jie2",
+              "pinyin": "guòjié"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "时候",
+              "wordId": "w-时候-shi2hou5",
+              "pinyin": "shíhou"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "大家",
+              "wordId": "w-大家-da4jia1",
+              "pinyin": "dàjiā"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "放假",
+              "wordId": "w-放假-fang4jia4",
+              "pinyin": "fàngjià"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yì"
+            },
+            {
+              "kind": "word",
+              "text": "家人",
+              "wordId": "w-家人-jia1ren2",
+              "pinyin": "jiārén"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "一起",
+              "wordId": "w-一起-yi1qi3",
+              "pinyin": "yìqǐ"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "At festival time everyone has a holiday and families are together.",
+            "es": "En las fiestas todos tienen vacaciones y la familia se reúne."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-06-s8",
+          "hanzi": "我最喜欢秋天。",
+          "pinyin": "wǒ zuì xǐhuan qiūtiān.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "最",
+              "wordId": "w-最-zui4",
+              "pinyin": "zuì"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "秋天",
+              "wordId": "w-秋天-qiu1tian1",
+              "pinyin": "qiūtiān"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "My favourite season is autumn.",
+            "es": "Mi estación favorita es el otoño."
+          },
+          "review": "pending"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "read3-07",
+      "level": "hsk3-2025",
+      "topic": "travel",
+      "unitIds": [
+        "h3-u07"
+      ],
+      "emoji": "🧭",
+      "title": {
+        "zh": "南方和北方",
+        "es": "El sur y el norte",
+        "en": "South and north"
+      },
+      "summary": {
+        "es": "Un estudiante del sur que vive en el norte.",
+        "en": "A southerner living in the north."
+      },
+      "sentences": [
+        {
+          "id": "read3-07-s1",
+          "hanzi": "我来自南方，现在在北方学习。",
+          "pinyin": "wǒ láizì nánfāng, xiànzài zài běifāng xuéxí.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "来自",
+              "wordId": "w-来自-lai2zi4",
+              "pinyin": "láizì"
+            },
+            {
+              "kind": "word",
+              "text": "南方",
+              "wordId": "w-南方-nan2fang1",
+              "pinyin": "nánfāng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "现在",
+              "wordId": "w-现在-xian4zai4",
+              "pinyin": "xiànzài"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "北方",
+              "wordId": "w-北方-bei3fang1",
+              "pinyin": "běifāng"
+            },
+            {
+              "kind": "word",
+              "text": "学习",
+              "wordId": "w-学习-xue2xi2",
+              "pinyin": "xuéxí"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "I come from the south and now study in the north.",
+            "es": "Vengo del sur y ahora estudio en el norte."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-07-s2",
+          "hanzi": "北方的冬天很冷，南方的冬天不太冷。",
+          "pinyin": "běifāng de dōngtiān hěn lěng, nánfāng de dōngtiān bú tài lěng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "北方",
+              "wordId": "w-北方-bei3fang1",
+              "pinyin": "běifāng"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "冬天",
+              "wordId": "w-冬天-dong1tian1",
+              "pinyin": "dōngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "冷",
+              "wordId": "w-冷-leng3",
+              "pinyin": "lěng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "南方",
+              "wordId": "w-南方-nan2fang1",
+              "pinyin": "nánfāng"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "冬天",
+              "wordId": "w-冬天-dong1tian1",
+              "pinyin": "dōngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bú"
+            },
+            {
+              "kind": "word",
+              "text": "太",
+              "wordId": "w-太-tai4",
+              "pinyin": "tài"
+            },
+            {
+              "kind": "word",
+              "text": "冷",
+              "wordId": "w-冷-leng3",
+              "pinyin": "lěng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "Winters in the north are cold and southern winters are not very cold.",
+            "es": "El invierno del norte es frío y el del sur no tanto."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-07-s3",
+          "hanzi": "学校附近有商店和饭馆，到处都有人。",
+          "pinyin": "xuéxiào fùjìn yǒu shāngdiàn hé fànguǎn, dàochù dōu yǒu rén.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "word",
+              "text": "附近",
+              "wordId": "w-附近-fu4jin4",
+              "pinyin": "fùjìn"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "商店",
+              "wordId": "w-商店-shang1dian4",
+              "pinyin": "shāngdiàn"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "饭馆",
+              "wordId": "w-饭馆-fan4guan3",
+              "pinyin": "fànguǎn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "到处",
+              "wordId": "w-到处-dao4chu4",
+              "pinyin": "dàochù"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "人",
+              "wordId": "w-人-ren2",
+              "pinyin": "rén"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "There are shops and restaurants near the school and people everywhere.",
+            "es": "Cerca de la escuela hay tiendas y restaurantes, y gente por todas partes."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-07-s4",
+          "hanzi": "我住在学校的东面，朋友住在西面。",
+          "pinyin": "wǒ zhù zài xuéxiào de dōng miàn, péngyou zhù zài xī miàn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "住",
+              "wordId": "w-住-zhu4",
+              "pinyin": "zhù"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "东",
+              "wordId": "w-东-dong1",
+              "pinyin": "dōng"
+            },
+            {
+              "kind": "word",
+              "text": "面",
+              "wordId": "w-面-mian4",
+              "pinyin": "miàn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "word",
+              "text": "住",
+              "wordId": "w-住-zhu4",
+              "pinyin": "zhù"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "西",
+              "wordId": "w-西-xi1",
+              "pinyin": "xī"
+            },
+            {
+              "kind": "word",
+              "text": "面",
+              "wordId": "w-面-mian4",
+              "pinyin": "miàn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "I live east of the school and my friend lives west of it.",
+            "es": "Yo vivo al este de la escuela y mi amigo al oeste."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-07-s5",
+          "hanzi": "放假的时候，我想去东北看看，那里的冬天很漂亮。",
+          "pinyin": "fàngjià de shíhou, wǒ xiǎng qù dōngběi kàn kàn, nàlǐ de dōngtiān hěn piàoliang.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "放假",
+              "wordId": "w-放假-fang4jia4",
+              "pinyin": "fàngjià"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "时候",
+              "wordId": "w-时候-shi2hou5",
+              "pinyin": "shíhou"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "东北",
+              "wordId": "w-东北-dong1bei3",
+              "pinyin": "dōngběi"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "wordId": "w-看-kan4",
+              "pinyin": "kàn"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "wordId": "w-看-kan4",
+              "pinyin": "kàn"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "那里",
+              "wordId": "w-那里-na4li3",
+              "pinyin": "nàlǐ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "冬天",
+              "wordId": "w-冬天-dong1tian1",
+              "pinyin": "dōngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "漂亮",
+              "wordId": "w-漂亮-piao4liang5",
+              "pinyin": "piàoliang"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "On holiday I want to visit the northeast, where winter is beautiful.",
+            "es": "En vacaciones quiero visitar el noreste, donde el invierno es precioso."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-07-s6",
+          "hanzi": "世界上有很多国家。",
+          "pinyin": "shìjiè shàng yǒu hěn duō guójiā.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "世界",
+              "wordId": "w-世界-shi4jie4",
+              "pinyin": "shìjiè"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "wordId": "w-上-shang4",
+              "pinyin": "shàng"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "wordId": "w-多-duo1",
+              "pinyin": "duō"
+            },
+            {
+              "kind": "word",
+              "text": "国家",
+              "wordId": "w-国家-guo2jia1",
+              "pinyin": "guójiā"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "There are many countries in the world.",
+            "es": "Hay muchos países en el mundo."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-07-s7",
+          "hanzi": "我想去很多地方，认识很多朋友。",
+          "pinyin": "wǒ xiǎng qù hěn duō dìfang, rènshi hěn duō péngyou.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "wordId": "w-多-duo1",
+              "pinyin": "duō"
+            },
+            {
+              "kind": "word",
+              "text": "地方",
+              "wordId": "w-地方-di4fang5",
+              "pinyin": "dìfang"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "认识",
+              "wordId": "w-认识-ren4shi5",
+              "pinyin": "rènshi"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "wordId": "w-多-duo1",
+              "pinyin": "duō"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "I want to go to many places and meet many friends.",
+            "es": "Quiero ir a muchos lugares y conocer a muchos amigos."
+          },
+          "review": "pending"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "read3-08",
+      "level": "hsk3-2025",
+      "topic": "travel",
+      "unitIds": [
+        "h3-u08"
+      ],
+      "emoji": "🚄",
+      "title": {
+        "zh": "坐高铁",
+        "es": "En el tren de alta velocidad",
+        "en": "Taking the high-speed train"
+      },
+      "summary": {
+        "es": "Un viaje en tren desde la ciudad.",
+        "en": "A train trip from the city."
+      },
+      "sentences": [
+        {
+          "id": "read3-08-s1",
+          "hanzi": "我家在一个大城市里，市里有很多马路和公园。",
+          "pinyin": "wǒ jiā zài yí gè dà chéngshì lǐ, shì lǐ yǒu hěn duō mǎlù hé gōngyuán.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "大",
+              "wordId": "w-大-da4",
+              "pinyin": "dà"
+            },
+            {
+              "kind": "word",
+              "text": "城市",
+              "wordId": "w-城市-cheng2shi4",
+              "pinyin": "chéngshì"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "wordId": "w-里-li3",
+              "pinyin": "lǐ"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "市",
+              "wordId": "w-市-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "wordId": "w-里-li3",
+              "pinyin": "lǐ"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "wordId": "w-多-duo1",
+              "pinyin": "duō"
+            },
+            {
+              "kind": "word",
+              "text": "马路",
+              "wordId": "w-马路-ma3lu4",
+              "pinyin": "mǎlù"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "公园",
+              "wordId": "w-公园-gong1yuan2",
+              "pinyin": "gōngyuán"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "My home is in a big city with many roads and parks.",
+            "es": "Mi casa está en una gran ciudad con muchas calles y parques."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-08-s2",
+          "hanzi": "我家附近有一个小区，小区旁边就是银行。",
+          "pinyin": "wǒ jiā fùjìn yǒu yí gè xiǎoqū, xiǎoqū pángbiān jiù shì yínháng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "word",
+              "text": "附近",
+              "wordId": "w-附近-fu4jin4",
+              "pinyin": "fùjìn"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "小区",
+              "wordId": "w-小区-xiao3qu1",
+              "pinyin": "xiǎoqū"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "小区",
+              "wordId": "w-小区-xiao3qu1",
+              "pinyin": "xiǎoqū"
+            },
+            {
+              "kind": "word",
+              "text": "旁边",
+              "wordId": "w-旁边-pang2bian1",
+              "pinyin": "pángbiān"
+            },
+            {
+              "kind": "support",
+              "text": "就",
+              "supportId": "w-就-jiu4",
+              "pinyin": "jiù"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "银行",
+              "wordId": "w-银行-yin2hang2",
+              "pinyin": "yínháng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "There is a residential compound near my home and the bank is right next to it.",
+            "es": "Cerca de mi casa hay un conjunto residencial y al lado está el banco."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-08-s3",
+          "hanzi": "我每天骑自行车去学校，路上有两个红绿灯。",
+          "pinyin": "wǒ měi tiān qí zìxíngchē qù xuéxiào, lùshang yǒu liǎng gè hónglǜdēng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "每",
+              "wordId": "w-每-mei3",
+              "pinyin": "měi"
+            },
+            {
+              "kind": "word",
+              "text": "天",
+              "wordId": "w-天-tian1",
+              "pinyin": "tiān"
+            },
+            {
+              "kind": "word",
+              "text": "骑",
+              "wordId": "w-骑-qi2",
+              "pinyin": "qí"
+            },
+            {
+              "kind": "word",
+              "text": "自行车",
+              "wordId": "w-自行车-zi4xing2che1",
+              "pinyin": "zìxíngchē"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "路上",
+              "wordId": "w-路上-lu4shang5",
+              "pinyin": "lùshang"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "两",
+              "wordId": "w-两-liang3",
+              "pinyin": "liǎng"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "红绿灯",
+              "wordId": "w-红绿灯-hong2lv4deng1",
+              "pinyin": "hónglǜdēng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "I cycle to school every day and there are two traffic lights on the way.",
+            "es": "Voy a la escuela en bicicleta todos los días y por el camino hay dos semáforos."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-08-s4",
+          "hanzi": "周末，我和家人坐高铁去北京。",
+          "pinyin": "zhōumò, wǒ hé jiārén zuò gāotiě qù Běijīng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "周末",
+              "wordId": "w-周末-zhou1mo4",
+              "pinyin": "zhōumò"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "和",
+              "wordId": "w-和-he2",
+              "pinyin": "hé"
+            },
+            {
+              "kind": "word",
+              "text": "家人",
+              "wordId": "w-家人-jia1ren2",
+              "pinyin": "jiārén"
+            },
+            {
+              "kind": "word",
+              "text": "坐",
+              "wordId": "w-坐-zuo4",
+              "pinyin": "zuò"
+            },
+            {
+              "kind": "word",
+              "text": "高铁",
+              "wordId": "w-高铁-gao1tie3",
+              "pinyin": "gāotiě"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "北京",
+              "wordId": "w-北京-bei3jing1",
+              "pinyin": "Běijīng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "At the weekend my family and I take the high-speed train to Beijing.",
+            "es": "El fin de semana voy con mi familia a Pekín en tren de alta velocidad."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-08-s5",
+          "hanzi": "高铁八点出发，我们先检票，再进去。",
+          "pinyin": "gāotiě bā diǎn chūfā, wǒmen xiān jiǎnpiào, zài jìnqù.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "高铁",
+              "wordId": "w-高铁-gao1tie3",
+              "pinyin": "gāotiě"
+            },
+            {
+              "kind": "word",
+              "text": "八",
+              "wordId": "w-八-ba1",
+              "pinyin": "bā"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "wordId": "w-点-dian3-2-2",
+              "pinyin": "diǎn"
+            },
+            {
+              "kind": "word",
+              "text": "出发",
+              "wordId": "w-出发-chu1fa1",
+              "pinyin": "chūfā"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "先",
+              "wordId": "w-先-xian1",
+              "pinyin": "xiān"
+            },
+            {
+              "kind": "word",
+              "text": "检票",
+              "wordId": "w-检票-jian3piao4",
+              "pinyin": "jiǎnpiào"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "再",
+              "wordId": "w-再-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "进去",
+              "wordId": "w-进去-jin4qu4",
+              "pinyin": "jìnqù"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "The train leaves at eight; we have our tickets checked first and then go in.",
+            "es": "El tren sale a las ocho; primero pasamos el control de billetes y luego entramos."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-08-s6",
+          "hanzi": "高铁晚点了，我们在站里等了半个小时。",
+          "pinyin": "gāotiě wǎndiǎn le, wǒmen zài zhàn lǐ děng le bàn gè xiǎoshí.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "高铁",
+              "wordId": "w-高铁-gao1tie3",
+              "pinyin": "gāotiě"
+            },
+            {
+              "kind": "word",
+              "text": "晚点",
+              "wordId": "w-晚点-wan3dian3",
+              "pinyin": "wǎndiǎn"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "站",
+              "wordId": "w-站-zhan4-2",
+              "pinyin": "zhàn"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "wordId": "w-里-li3",
+              "pinyin": "lǐ"
+            },
+            {
+              "kind": "support",
+              "text": "等",
+              "supportId": "w-等-deng3",
+              "pinyin": "děng"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "半",
+              "wordId": "w-半-ban4",
+              "pinyin": "bàn"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "小时",
+              "wordId": "w-小时-xiao3shi2",
+              "pinyin": "xiǎoshí"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "The train was late and we waited half an hour in the station.",
+            "es": "El tren se retrasó y esperamos media hora en la estación."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-08-s7",
+          "hanzi": "我们的行李不多，大家都很高兴。",
+          "pinyin": "wǒmen de xíngli bù duō, dàjiā dōu hěn gāoxìng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "行李",
+              "wordId": "w-行李-xing2li5",
+              "pinyin": "xíngli"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "wordId": "w-多-duo1",
+              "pinyin": "duō"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "大家",
+              "wordId": "w-大家-da4jia1",
+              "pinyin": "dàjiā"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "高兴",
+              "wordId": "w-高兴-gao1xing4",
+              "pinyin": "gāoxìng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "We do not have much luggage and everyone is happy.",
+            "es": "No llevamos mucho equipaje y todos estamos contentos."
+          },
+          "review": "pending"
+        }
+      ],
+      "review": "pending"
     }
   ]
 }

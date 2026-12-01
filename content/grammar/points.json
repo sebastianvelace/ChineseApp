@@ -10717,7 +10717,71 @@
       "id": "g25-3-2.1.1-1",
       "level": 3,
       "section": "2.1.1",
-      "officialText": "东、南、西、北、北方、东方、南方、西方、中间"
+      "officialText": "东、南、西、北、北方、东方、南方、西方、中间",
+      "title": {
+        "es": "Puntos cardinales",
+        "en": "Compass directions"
+      },
+      "explanation": {
+        "es": "东, 南, 西 y 北 son los cuatro puntos; con 方 forman 东方, 南方, 西方, 北方. 中间 es el centro, entre dos cosas.",
+        "en": "东, 南, 西 and 北 are the four directions; with 方 they form 东方, 南方, 西方, 北方. 中间 is the middle, between two things."
+      },
+      "commonErrors": [
+        {
+          "es": "El orden chino es 东南 (este-sur), no 南东.",
+          "en": "The Chinese order is 东南 (east-south), never 南东."
+        }
+      ],
+      "patterns": [
+        "北方 / 南方 / 东方 / 西方 + 的 + noun",
+        "A + 在 + B + 中间"
+      ],
+      "examples": [
+        "g25-3-2.1.1-1-example-1",
+        "g25-3-2.1.1-1-example-2",
+        "g25-3-2.1.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u07-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.1.1-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "北方",
+            "东方",
+            "西方"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.1.1-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "西方",
+            "南方",
+            "旁边"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.1.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "旁边",
+            "现在",
+            "中间"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.1.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.2.1-1",
@@ -10870,7 +10934,71 @@
       "id": "g25-3-2.5.3-1",
       "level": 3,
       "section": "2.5.3",
-      "officialText": "才1、马上、先、一会儿、刚、刚刚、一直"
+      "officialText": "才1、马上、先、一会儿、刚、刚刚、一直",
+      "title": {
+        "es": "Adverbios de tiempo: 刚, 刚刚, 马上",
+        "en": "Time adverbs: 刚, 刚刚, 马上"
+      },
+      "explanation": {
+        "es": "刚 y 刚刚 dicen que algo acaba de pasar: 我刚到家. 马上 dice que va a pasar enseguida: 老师马上就来. Van delante del verbo.",
+        "en": "刚 and 刚刚 say something has just happened: 我刚到家. 马上 says it will happen right away: 老师马上就来. They go before the verb."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas 刚 detrás del verbo: 我到刚家 es incorrecto.",
+          "en": "Do not put 刚 after the verb: 我到刚家 is wrong."
+        }
+      ],
+      "patterns": [
+        "subject + 刚 / 刚刚 + verb",
+        "subject + 马上 + 就 + verb"
+      ],
+      "examples": [
+        "g25-3-2.5.3-1-example-1",
+        "g25-3-2.5.3-1-example-2",
+        "g25-3-2.5.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u05-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.3-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "刚",
+            "已经",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.3-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "马上",
+            "今天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.3-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "刚刚"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.5.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.5.4-1",
@@ -11167,7 +11295,70 @@
       "id": "g25-3-3.2.2-1",
       "level": 3,
       "section": "3.2.2",
-      "officialText": "不一会儿"
+      "officialText": "不一会儿",
+      "title": {
+        "es": "不一会儿: enseguida",
+        "en": "不一会儿: soon after"
+      },
+      "explanation": {
+        "es": "不一会儿 va al principio o delante del verbo y dice que algo ocurrió poco después: 不一会儿就回来了. Se suele cerrar con 就.",
+        "en": "不一会儿 goes at the start or before the verb and says something happened a moment later: 不一会儿就回来了. It usually pairs with 就."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo uses para el futuro: 不一会儿 habla de algo ya ocurrido.",
+          "en": "Do not use it for the future: 不一会儿 describes something that already happened."
+        }
+      ],
+      "patterns": [
+        "不一会儿 + 就 + verb + 了"
+      ],
+      "examples": [
+        "g25-3-3.2.2-1-example-1",
+        "g25-3-3.2.2-1-example-2",
+        "g25-3-3.2.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u05-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "不",
+            "没",
+            "别"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "别",
+            "不",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "很",
+            "也",
+            "不"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-3.2.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-3.2.2-2",
@@ -11251,7 +11442,71 @@
       "id": "g25-3-4-7",
       "level": 3,
       "section": "4",
-      "officialText": "（在）……以前/以后/前/后"
+      "officialText": "（在）……以前/以后/前/后",
+      "title": {
+        "es": "(在)……以前 / 以后",
+        "en": "(在) … 以前 / 以后"
+      },
+      "explanation": {
+        "es": "以前 y 以后 se ponen tras una acción o un momento para decir «antes de» y «después de»: 去中国以前, 吃饭以后.",
+        "en": "以前 and 以后 follow an action or time to say «before» and «after»: 去中国以前, 吃饭以后."
+      },
+      "commonErrors": [
+        {
+          "es": "No repitas 在 y 的 a la vez: 在去中国的以前 suena pesado.",
+          "en": "Do not stack 在 and 的: 在去中国的以前 sounds heavy."
+        }
+      ],
+      "patterns": [
+        "(在) + verb phrase / time + 以前",
+        "(在) + verb phrase / time + 以后"
+      ],
+      "examples": [
+        "g25-3-4-7-example-1",
+        "g25-3-4-7-example-2",
+        "g25-3-4-7-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u05-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-7-example-1",
+          "blankAt": 2,
+          "options": [
+            "以前",
+            "现在",
+            "今天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-7-example-2",
+          "blankAt": 1,
+          "options": [
+            "今天",
+            "以前",
+            "明天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-7-example-3",
+          "blankAt": 2,
+          "options": [
+            "明天",
+            "喜欢",
+            "以前"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-4-7-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-4-8",
@@ -11269,7 +11524,72 @@
       "id": "g25-3-4-10",
       "level": 3,
       "section": "4",
-      "officialText": "在……上/下/中"
+      "officialText": "在……上/下/中",
+      "title": {
+        "es": "在……上 / 下 / 中",
+        "en": "在 … 上 / 下 / 中"
+      },
+      "explanation": {
+        "es": "在……上, 在……下 y 在……中 marcan un campo, una condición o un proceso: 在学习上 («en los estudios»), 在朋友的帮忙下 («con la ayuda de un amigo»), 在学习中 («mientras se estudia»).",
+        "en": "在 … 上, 在 … 下 and 在 … 中 mark a field, a condition or a process: 在学习上 («in studies»), 在朋友的帮忙下 («with a friend's help»), 在学习中 («while studying»)."
+      },
+      "commonErrors": [
+        {
+          "es": "No es un lugar físico: 在桌子上 es otra cosa.",
+          "en": "It is not a physical place: 在桌子上 is something else."
+        }
+      ],
+      "patterns": [
+        "在 + noun + 上",
+        "在 + noun / clause + 下",
+        "在 + verb / noun + 中"
+      ],
+      "examples": [
+        "g25-3-4-10-example-1",
+        "g25-3-4-10-example-2",
+        "g25-3-4-10-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u07-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-10-example-1",
+          "blankAt": 2,
+          "options": [
+            "上",
+            "里",
+            "边"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-10-example-2",
+          "blankAt": 4,
+          "options": [
+            "边",
+            "下",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-10-example-3",
+          "blankAt": 2,
+          "options": [
+            "也",
+            "都",
+            "中"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-4-10-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-5.1-1",
@@ -11293,7 +11613,70 @@
       "id": "g25-3-5.3.1-1",
       "level": 3,
       "section": "5.3.1",
-      "officialText": "动词+到/住/走/上"
+      "officialText": "动词+到/住/走/上",
+      "title": {
+        "es": "Verbo + 到 / 住 / 走 / 上",
+        "en": "Verb + 到 / 住 / 走 / 上"
+      },
+      "explanation": {
+        "es": "Estos complementos dicen el resultado de la acción: 走到 (llegar andando), 记住 (fijar en la memoria), 拿走 (llevarse), 关上 (cerrar).",
+        "en": "These complements give the outcome of the action: 走到 (walk to), 记住 (remember firmly), 拿走 (take away), 关上 (close)."
+      },
+      "commonErrors": [
+        {
+          "es": "Para negar usa 没: 我没记住, no 我不记住.",
+          "en": "Negate with 没: 我没记住, not 我不记住."
+        }
+      ],
+      "patterns": [
+        "verb + 到 / 住 / 走 / 上 (+ object)"
+      ],
+      "examples": [
+        "g25-3-5.3.1-1-example-1",
+        "g25-3-5.3.1-1-example-2",
+        "g25-3-5.3.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u08-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.1-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "到",
+            "在",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.1-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "了",
+            "住",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.1-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "也",
+            "都",
+            "走"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-5.3.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-5.3.2-1",
@@ -11399,7 +11782,70 @@
       "id": "g25-3-5.3.5-1",
       "level": 3,
       "section": "5.3.5",
-      "officialText": "表示动作结束到某个时间点的间隔时间"
+      "officialText": "表示动作结束到某个时间点的间隔时间",
+      "title": {
+        "es": "Cuánto tiempo hace que…",
+        "en": "How long since …"
+      },
+      "explanation": {
+        "es": "Verbo + tiempo + 了 dice cuánto tiempo ha pasado desde que acabó la acción: 他离开北京三年了, 我来中国两个月了.",
+        "en": "Verb + time + 了 says how long it has been since the action ended: 他离开北京三年了, 我来中国两个月了."
+      },
+      "commonErrors": [
+        {
+          "es": "No añadas 已经 y 才 a la vez: basta con 了 al final.",
+          "en": "Do not stack 已经 and 才: 了 at the end is enough."
+        }
+      ],
+      "patterns": [
+        "subject + verb + time + 了"
+      ],
+      "examples": [
+        "g25-3-5.3.5-1-example-1",
+        "g25-3-5.3.5-1-example-2",
+        "g25-3-5.3.5-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u08-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.5-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "三",
+            "四",
+            "五"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.5-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "五",
+            "两",
+            "一"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.5-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "一",
+            "很",
+            "半"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-5.3.5-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.1.1-1",
@@ -11570,7 +12016,70 @@
       "id": "g25-3-6.3.1-1",
       "level": 3,
       "section": "6.3.1",
-      "officialText": "先……，再/然后……"
+      "officialText": "先……，再/然后……",
+      "title": {
+        "es": "先……，再……",
+        "en": "先 …, 再 …"
+      },
+      "explanation": {
+        "es": "先 marca lo que se hace primero y 再 lo que se hace después: 我先吃饭，再看电视. Con 然后 el segundo paso queda más suave.",
+        "en": "先 marks what comes first and 再 what comes next: 我先吃饭，再看电视. With 然后 the second step reads more softly."
+      },
+      "commonErrors": [
+        {
+          "es": "No olvides 再: 我先吃饭，看电视 pierde el orden.",
+          "en": "Do not drop 再: 我先吃饭，看电视 loses the order."
+        }
+      ],
+      "patterns": [
+        "先 + A, 再 + B"
+      ],
+      "examples": [
+        "g25-3-6.3.1-1-example-1",
+        "g25-3-6.3.1-1-example-2",
+        "g25-3-6.3.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u05-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "先",
+            "就",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "先",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "也",
+            "都",
+            "先"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.2-1",
@@ -11582,7 +12091,70 @@
       "id": "g25-3-6.3.3-1",
       "level": 3,
       "section": "6.3.3",
-      "officialText": "一会儿……，一会儿……"
+      "officialText": "一会儿……，一会儿……",
+      "title": {
+        "es": "一会儿……，一会儿……",
+        "en": "一会儿 …, 一会儿 …"
+      },
+      "explanation": {
+        "es": "一会儿……，一会儿…… dice que algo cambia o alterna rápido: 一会儿冷，一会儿热. Cada parte lleva un verbo o un adjetivo.",
+        "en": "一会儿 …, 一会儿 … says something changes or alternates quickly: 一会儿冷，一会儿热. Each half holds a verb or an adjective."
+      },
+      "commonErrors": [
+        {
+          "es": "Repite 一会儿 en las dos partes: 一会儿冷，热 es incorrecto.",
+          "en": "Repeat 一会儿 in both halves: 一会儿冷，热 is wrong."
+        }
+      ],
+      "patterns": [
+        "一会儿 + A, 一会儿 + B"
+      ],
+      "examples": [
+        "g25-3-6.3.3-1-example-1",
+        "g25-3-6.3.3-1-example-2",
+        "g25-3-6.3.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u05-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.3-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "一会儿",
+            "一下",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.3-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "现在",
+            "一会儿",
+            "明天"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.3-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "今天",
+            "明天",
+            "一会儿"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.3-2",
@@ -11642,7 +12214,70 @@
       "id": "g25-3-6.3.9-1",
       "level": 3,
       "section": "6.3.9",
-      "officialText": "……了……（就）……"
+      "officialText": "……了……（就）……",
+      "title": {
+        "es": "……了……（就）……",
+        "en": "… 了 … (就) …"
+      },
+      "explanation": {
+        "es": "Verbo + 了 + objeto, y luego otra acción con 就 o sin él, dice que la segunda sigue a la primera: 下了课，我就回家.",
+        "en": "Verb + 了 + object, then another action with or without 就, says the second follows the first: 下了课，我就回家."
+      },
+      "commonErrors": [
+        {
+          "es": "No olvides 了 en la primera parte: 下课，我就回家 es otra frase.",
+          "en": "Do not drop 了 in the first part: 下课，我就回家 is a different sentence."
+        }
+      ],
+      "patterns": [
+        "verb + 了 + object, (就) + verb"
+      ],
+      "examples": [
+        "g25-3-6.3.9-1-example-1",
+        "g25-3-6.3.9-1-example-2",
+        "g25-3-6.3.9-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u05-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.9-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "了",
+            "过",
+            "着"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.9-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "着",
+            "了",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.9-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "很",
+            "也",
+            "了"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.9-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-7.1-1",
@@ -11654,7 +12289,70 @@
       "id": "g25-3-7.1-2",
       "level": 3,
       "section": "7.1",
-      "officialText": "（2）相邻数词连用表示概数"
+      "officialText": "（2）相邻数词连用表示概数",
+      "title": {
+        "es": "Aproximar con dos números seguidos",
+        "en": "Approximation with two adjacent numbers"
+      },
+      "explanation": {
+        "es": "Dos números seguidos dan una cantidad aproximada: 三四个人 («tres o cuatro personas»), 五六天. Los números van de menor a mayor.",
+        "en": "Two adjacent numbers give a rough amount: 三四个人 («three or four people»), 五六天. The numbers go from smaller to larger."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas el mayor primero: 四三个 es incorrecto.",
+          "en": "Do not put the larger first: 四三个 is wrong."
+        }
+      ],
+      "patterns": [
+        "number + number + measure word + noun"
+      ],
+      "examples": [
+        "g25-3-7.1-2-example-1",
+        "g25-3-7.1-2-example-2",
+        "g25-3-7.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u06-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-7.1-2-example-1",
+          "blankAt": 4,
+          "options": [
+            "四",
+            "五",
+            "八"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-7.1-2-example-2",
+          "blankAt": 7,
+          "options": [
+            "二",
+            "六",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-7.1-2-example-3",
+          "blankAt": 3,
+          "options": [
+            "二",
+            "很",
+            "三"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-7.1-2-example-2"
+        }
+      ]
     }
   ]
 }

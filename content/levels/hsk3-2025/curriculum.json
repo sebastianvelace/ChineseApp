@@ -1001,6 +1001,1012 @@
           "estimatedMinutes": 5
         }
       ]
+    },
+    {
+      "id": "h3-u05",
+      "slug": "topic-34",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 34,
+      "title": {
+        "es": "El tiempo y los momentos",
+        "en": "Time and moments"
+      },
+      "icon": "⏰",
+      "color": "blue",
+      "themes": [
+        "time",
+        "past",
+        "general"
+      ],
+      "requiresUnitId": "h3-u04",
+      "teacherTalk": {
+        "id": "h3-u05-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para ordenar acciones se usan 先……再……; para algo que ocurre justo ahora, 刚; para algo inmediato, 马上. 以前 y 以后 ponen una acción antes o después de otra.",
+          "en": "To order actions use 先 … 再 …; for something that just happened, 刚; for something immediate, 马上. 以前 and 以后 place one action before or after another."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u05-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-05-s1",
+          "read3-05-s2",
+          "read3-05-s3",
+          "read3-05-s4",
+          "read3-05-s5",
+          "read3-05-s6",
+          "read3-05-s7",
+          "read3-05-s8"
+        ],
+        "dialogueId": "h3-u05-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u05-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "La hora y los ratos",
+            "en": "The hour and short times"
+          },
+          "targetWordIds": [
+            "w-点-dian3-2-2",
+            "w-分-fen1-2",
+            "w-刻-ke4",
+            "w-一会儿-yi1hui4r-2",
+            "w-半天-ban4tian1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u05-l1-use",
+            "title": {
+              "es": "不一会儿: enseguida",
+              "en": "不一会儿: soon after"
+            },
+            "body": {
+              "es": "不一会儿 va al principio o delante del verbo y dice que algo ocurrió poco después: 不一会儿就回来了. Se suele cerrar con 就.",
+              "en": "不一会儿 goes at the start or before the verb and says something happened a moment later: 不一会儿就回来了. It usually pairs with 就."
+            },
+            "pattern": "不一会儿 + 就 + verb + 了"
+          },
+          "sentenceIds": [
+            "h3-u05-l1-s1",
+            "h3-u05-l1-s2",
+            "h3-u05-l1-s3",
+            "h3-u05-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-3.2.2-1",
+          "extraGrammarPointIds": [
+            "g25-3-6.3.3-1"
+          ]
+        },
+        {
+          "id": "h3-u05-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Acabar de hacer algo",
+            "en": "Having just done something"
+          },
+          "targetWordIds": [
+            "w-刚-gang1",
+            "w-刚才-gang1cai2",
+            "w-刚刚-gang1gang5",
+            "w-马上-ma3shang4",
+            "w-不久-bu4jiu3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u05-l2-use",
+            "title": {
+              "es": "Adverbios de tiempo: 刚, 刚刚, 马上",
+              "en": "Time adverbs: 刚, 刚刚, 马上"
+            },
+            "body": {
+              "es": "刚 y 刚刚 dicen que algo acaba de pasar: 我刚到家. 马上 dice que va a pasar enseguida: 老师马上就来. Van delante del verbo.",
+              "en": "刚 and 刚刚 say something has just happened: 我刚到家. 马上 says it will happen right away: 老师马上就来. They go before the verb."
+            },
+            "pattern": "subject + 刚 / 刚刚 + verb"
+          },
+          "sentenceIds": [
+            "h3-u05-l2-s1",
+            "h3-u05-l2-s2",
+            "h3-u05-l2-s3",
+            "h3-u05-l2-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.5.3-1"
+        },
+        {
+          "id": "h3-u05-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Hace mucho y antes",
+            "en": "A long time and before"
+          },
+          "targetWordIds": [
+            "w-好久-hao3jiu3",
+            "w-久-jiu3",
+            "w-平时-ping2shi2",
+            "w-最近-zui4jin4",
+            "w-以前-yi3qian2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u05-l3-use",
+            "title": {
+              "es": "(在)……以前 / 以后",
+              "en": "(在) … 以前 / 以后"
+            },
+            "body": {
+              "es": "以前 y 以后 se ponen tras una acción o un momento para decir «antes de» y «después de»: 去中国以前, 吃饭以后.",
+              "en": "以前 and 以后 follow an action or time to say «before» and «after»: 去中国以前, 吃饭以后."
+            },
+            "pattern": "(在) + verb phrase / time + 以前"
+          },
+          "sentenceIds": [
+            "h3-u05-l3-s1",
+            "h3-u05-l3-s2",
+            "h3-u05-l3-s3",
+            "h3-u05-l3-s4",
+            "h3-u05-l3-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-4-7"
+        },
+        {
+          "id": "h3-u05-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Orden de los hechos",
+            "en": "The order of events"
+          },
+          "targetWordIds": [
+            "w-先-xian1",
+            "w-终于-zhong1yu2",
+            "w-直到-zhi2dao4",
+            "w-一直-yi1zhi2",
+            "w-最后-zui4hou4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u05-l4-use",
+            "title": {
+              "es": "先……，再……",
+              "en": "先 …, 再 …"
+            },
+            "body": {
+              "es": "先 marca lo que se hace primero y 再 lo que se hace después: 我先吃饭，再看电视. Con 然后 el segundo paso queda más suave.",
+              "en": "先 marks what comes first and 再 what comes next: 我先吃饭，再看电视. With 然后 the second step reads more softly."
+            },
+            "pattern": "先 + A, 再 + B"
+          },
+          "sentenceIds": [
+            "h3-u05-l4-s1",
+            "h3-u05-l4-s2",
+            "h3-u05-l4-s3",
+            "h3-u05-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.3.1-1"
+        },
+        {
+          "id": "h3-u05-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Después y antes",
+            "en": "Afterwards and the past"
+          },
+          "targetWordIds": [
+            "w-以后-yi3hou4",
+            "w-后来-hou4lai2",
+            "w-过去-guo4qu4-2",
+            "w-出生-chu1sheng1",
+            "w-忘记-wang4ji4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u05-l5-use",
+            "title": {
+              "es": "……了……（就）……",
+              "en": "… 了 … (就) …"
+            },
+            "body": {
+              "es": "Verbo + 了 + objeto, y luego otra acción con 就 o sin él, dice que la segunda sigue a la primera: 下了课，我就回家.",
+              "en": "Verb + 了 + object, then another action with or without 就, says the second follows the first: 下了课，我就回家."
+            },
+            "pattern": "verb + 了 + object, (就) + verb"
+          },
+          "sentenceIds": [
+            "h3-u05-l5-s1",
+            "h3-u05-l5-s2",
+            "h3-u05-l5-s3",
+            "h3-u05-l5-s4",
+            "h3-u05-l5-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.3.9-1"
+        }
+      ]
+    },
+    {
+      "id": "h3-u06",
+      "slug": "topic-35",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 35,
+      "title": {
+        "es": "Estaciones y fiestas",
+        "en": "Seasons and festivals"
+      },
+      "icon": "🍂",
+      "color": "blue",
+      "themes": [
+        "weather",
+        "dates",
+        "time",
+        "nature",
+        "general"
+      ],
+      "requiresUnitId": "h3-u05",
+      "teacherTalk": {
+        "id": "h3-u06-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "El chino distingue 季节 (las estaciones) y 节日 (los días de fiesta). Para cantidades aproximadas, dos números seguidos: 三四天, 五六个.",
+          "en": "Chinese separates 季节 (the seasons) from 节日 (festival days). For rough amounts use two adjacent numbers: 三四天, 五六个."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u06-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-06-s1",
+          "read3-06-s2",
+          "read3-06-s3",
+          "read3-06-s4",
+          "read3-06-s5",
+          "read3-06-s6",
+          "read3-06-s7",
+          "read3-06-s8"
+        ],
+        "dialogueId": "h3-u06-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u06-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Las cuatro estaciones",
+            "en": "The four seasons"
+          },
+          "targetWordIds": [
+            "w-季-ji4",
+            "w-季节-ji4jie2",
+            "w-四季-si4ji4",
+            "w-春天-chun1tian1",
+            "w-夏天-xia4tian1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u06-l1-use",
+            "title": {
+              "es": "季节",
+              "en": "季节"
+            },
+            "body": {
+              "es": "一年有四个季节: 春天, 夏天, 秋天 y 冬天. 四季 es «las cuatro estaciones».",
+              "en": "A year has four seasons: 春天, 夏天, 秋天 and 冬天. 四季 means «the four seasons»."
+            },
+            "pattern": "一年有四个季节"
+          },
+          "sentenceIds": [
+            "h3-u06-l1-s1",
+            "h3-u06-l1-s2",
+            "h3-u06-l1-s3",
+            "h3-u06-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u06-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Otoño e invierno",
+            "en": "Autumn and winter"
+          },
+          "targetWordIds": [
+            "w-秋天-qiu1tian1",
+            "w-冬天-dong1tian1",
+            "w-太阳-tai4yang5",
+            "w-风-feng1",
+            "w-刮-gua1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u06-l2-use",
+            "title": {
+              "es": "刮风",
+              "en": "刮风"
+            },
+            "body": {
+              "es": "刮 se usa con el viento: 刮风 es «soplar el viento». 太阳 es el sol.",
+              "en": "刮 goes with wind: 刮风 is «for the wind to blow». 太阳 is the sun."
+            },
+            "pattern": "刮风 / 太阳 + 大"
+          },
+          "sentenceIds": [
+            "h3-u06-l2-s1",
+            "h3-u06-l2-s2",
+            "h3-u06-l2-s3",
+            "h3-u06-l2-s4",
+            "h3-u06-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u06-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Lluvia y días cercanos",
+            "en": "Rain and nearby days"
+          },
+          "targetWordIds": [
+            "w-凉快-liang2kuai5",
+            "w-伞-san3",
+            "w-雨衣-yu3yi1",
+            "w-前天-qian2tian1",
+            "w-后天-hou4tian1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u06-l3-use",
+            "title": {
+              "es": "前天 y 后天",
+              "en": "前天 and 后天"
+            },
+            "body": {
+              "es": "前天 es anteayer y 后天 es pasado mañana. 凉快 describe un tiempo fresco y agradable.",
+              "en": "前天 is the day before yesterday and 后天 the day after tomorrow. 凉快 describes pleasantly cool weather."
+            },
+            "pattern": "前天 / 昨天 / 今天 / 明天 / 后天"
+          },
+          "sentenceIds": [
+            "h3-u06-l3-s1",
+            "h3-u06-l3-s2",
+            "h3-u06-l3-s3",
+            "h3-u06-l3-s4",
+            "h3-u06-l3-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u06-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Años y festivos",
+            "en": "Years and holidays"
+          },
+          "targetWordIds": [
+            "w-前年-qian2nian2",
+            "w-后年-hou4nian2",
+            "w-节-jie2",
+            "w-节日-jie2ri4",
+            "w-过节-guo4jie2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u06-l4-use",
+            "title": {
+              "es": "节 y 过节",
+              "en": "节 and 过节"
+            },
+            "body": {
+              "es": "节 es una fiesta, 节日 es el día de fiesta y 过节 es celebrarla. 前年 y 后年 son hace dos años y dentro de dos años.",
+              "en": "节 is a festival, 节日 the festival day and 过节 to celebrate it. 前年 and 后年 are the year before last and the year after next."
+            },
+            "pattern": "前年 / 去年 / 今年 / 明年 / 后年"
+          },
+          "sentenceIds": [
+            "h3-u06-l4-s1",
+            "h3-u06-l4-s2",
+            "h3-u06-l4-s3",
+            "h3-u06-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u06-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Vacaciones y fines de semana",
+            "en": "Holidays and weekends"
+          },
+          "targetWordIds": [
+            "w-新年-xin1nian2",
+            "w-假期-jia4qi1",
+            "w-周末-zhou1mo4",
+            "w-工作日-gong1zuo4ri4",
+            "w-月亮-yue4liang5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u06-l5-use",
+            "title": {
+              "es": "Aproximar con dos números seguidos",
+              "en": "Approximation with two adjacent numbers"
+            },
+            "body": {
+              "es": "Dos números seguidos dan una cantidad aproximada: 三四个人 («tres o cuatro personas»), 五六天. Los números van de menor a mayor.",
+              "en": "Two adjacent numbers give a rough amount: 三四个人 («three or four people»), 五六天. The numbers go from smaller to larger."
+            },
+            "pattern": "number + number + measure word + noun"
+          },
+          "sentenceIds": [
+            "h3-u06-l5-s1",
+            "h3-u06-l5-s2",
+            "h3-u06-l5-s3",
+            "h3-u06-l5-s4",
+            "h3-u06-l5-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-7.1-2"
+        }
+      ]
+    },
+    {
+      "id": "h3-u07",
+      "slug": "topic-36",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 36,
+      "title": {
+        "es": "Lugares y direcciones",
+        "en": "Places and directions"
+      },
+      "icon": "🧭",
+      "color": "blue",
+      "themes": [
+        "places",
+        "city",
+        "general"
+      ],
+      "requiresUnitId": "h3-u06",
+      "teacherTalk": {
+        "id": "h3-u07-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Al combinar puntos cardinales, 东 y 西 van primero: 东北, 东南, 西北, 西南. 面前 significa «delante de alguien».",
+          "en": "When combining compass points, 东 and 西 come first: 东北, 东南, 西北, 西南. 面前 means «in front of someone»."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u07-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-07-s1",
+          "read3-07-s2",
+          "read3-07-s3",
+          "read3-07-s4",
+          "read3-07-s5",
+          "read3-07-s6",
+          "read3-07-s7"
+        ],
+        "dialogueId": "h3-u07-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u07-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Los cuatro puntos",
+            "en": "The four points"
+          },
+          "targetWordIds": [
+            "w-北-bei3",
+            "w-南-nan2",
+            "w-东-dong1",
+            "w-西-xi1",
+            "w-中-zhong1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u07-l1-use",
+            "title": {
+              "es": "在……上 / 下 / 中",
+              "en": "在 … 上 / 下 / 中"
+            },
+            "body": {
+              "es": "在……上, 在……下 y 在……中 marcan un campo, una condición o un proceso: 在学习上 («en los estudios»), 在朋友的帮忙下 («con la ayuda de un amigo»), 在学习中 («mientras se estudia»).",
+              "en": "在 … 上, 在 … 下 and 在 … 中 mark a field, a condition or a process: 在学习上 («in studies»), 在朋友的帮忙下 («with a friend's help»), 在学习中 («while studying»)."
+            },
+            "pattern": "在 + noun + 上"
+          },
+          "sentenceIds": [
+            "h3-u07-l1-s1",
+            "h3-u07-l1-s2",
+            "h3-u07-l1-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-4-10"
+        },
+        {
+          "id": "h3-u07-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Regiones",
+            "en": "Regions"
+          },
+          "targetWordIds": [
+            "w-北方-bei3fang1",
+            "w-南方-nan2fang1",
+            "w-东方-dong1fang1",
+            "w-西方-xi1fang1",
+            "w-中间-zhong1jian1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u07-l2-use",
+            "title": {
+              "es": "Puntos cardinales",
+              "en": "Compass directions"
+            },
+            "body": {
+              "es": "东, 南, 西 y 北 son los cuatro puntos; con 方 forman 东方, 南方, 西方, 北方. 中间 es el centro, entre dos cosas.",
+              "en": "东, 南, 西 and 北 are the four directions; with 方 they form 东方, 南方, 西方, 北方. 中间 is the middle, between two things."
+            },
+            "pattern": "北方 / 南方 / 东方 / 西方 + 的 + noun"
+          },
+          "sentenceIds": [
+            "h3-u07-l2-s1",
+            "h3-u07-l2-s2",
+            "h3-u07-l2-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.1.1-1"
+        },
+        {
+          "id": "h3-u07-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Direcciones combinadas",
+            "en": "Combined directions"
+          },
+          "targetWordIds": [
+            "w-东北-dong1bei3",
+            "w-东南-dong1nan2",
+            "w-西北-xi1bei3",
+            "w-西南-xi1nan2",
+            "w-面前-mian4qian2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u07-l3-use",
+            "title": {
+              "es": "东北 y 西南",
+              "en": "东北 and 西南"
+            },
+            "body": {
+              "es": "El chino une dos puntos con 东 o 西 delante: 东北 y 东南, 西北 y 西南. 面前 significa «delante de».",
+              "en": "Chinese joins two points with 东 or 西 first: 东北 and 东南, 西北 and 西南. 面前 means «in front of»."
+            },
+            "pattern": "东北 / 东南 / 西北 / 西南"
+          },
+          "sentenceIds": [
+            "h3-u07-l3-s1",
+            "h3-u07-l3-s2",
+            "h3-u07-l3-s3",
+            "h3-u07-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u07-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Cerca y en todas partes",
+            "en": "Nearby and everywhere"
+          },
+          "targetWordIds": [
+            "w-身边-shen1bian1",
+            "w-附近-fu4jin4",
+            "w-到处-dao4chu4",
+            "w-地点-di4dian3",
+            "w-地方-di4fang5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u07-l4-use",
+            "title": {
+              "es": "附近 y 身边",
+              "en": "附近 and 身边"
+            },
+            "body": {
+              "es": "附近 es «cerca»; 身边 es «junto a uno». 到处 significa «por todas partes» y va antes del verbo.",
+              "en": "附近 is «nearby»; 身边 is «at one's side». 到处 means «everywhere» and goes before the verb."
+            },
+            "pattern": "到处 + verb / 是"
+          },
+          "sentenceIds": [
+            "h3-u07-l4-s1",
+            "h3-u07-l4-s2",
+            "h3-u07-l4-s3",
+            "h3-u07-l4-s4",
+            "h3-u07-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u07-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Países y mundo",
+            "en": "Countries and the world"
+          },
+          "targetWordIds": [
+            "w-国家-guo2jia1",
+            "w-世界-shi4jie4",
+            "w-外地-wai4di4",
+            "w-来自-lai2zi4",
+            "w-方向-fang1xiang4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u07-l5-use",
+            "title": {
+              "es": "来自",
+              "en": "来自"
+            },
+            "body": {
+              "es": "来自 + lugar dice de dónde viene alguien: 我来自北京. 外地 es cualquier lugar distinto del de uno.",
+              "en": "来自 + place says where someone comes from: 我来自北京. 外地 is any place other than where one lives."
+            },
+            "pattern": "来自 + place"
+          },
+          "sentenceIds": [
+            "h3-u07-l5-s1",
+            "h3-u07-l5-s2",
+            "h3-u07-l5-s3",
+            "h3-u07-l5-s4",
+            "h3-u07-l5-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "h3-u08",
+      "slug": "topic-37",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 37,
+      "title": {
+        "es": "La ciudad y el transporte",
+        "en": "The city and transport"
+      },
+      "icon": "🚄",
+      "color": "blue",
+      "themes": [
+        "city",
+        "transport",
+        "travel",
+        "general"
+      ],
+      "requiresUnitId": "h3-u07",
+      "teacherTalk": {
+        "id": "h3-u08-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para decir cuánto hace que algo terminó se usa verbo + tiempo + 了: 他离开北京三年了. Los complementos 到, 住, 走 y 上 dicen cómo acabó la acción.",
+          "en": "To say how long ago something ended use verb + time + 了: 他离开北京三年了. The complements 到, 住, 走 and 上 say how the action turned out."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u08-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-08-s1",
+          "read3-08-s2",
+          "read3-08-s3",
+          "read3-08-s4",
+          "read3-08-s5",
+          "read3-08-s6",
+          "read3-08-s7"
+        ],
+        "dialogueId": "h3-u08-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u08-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Calles y cruces",
+            "en": "Streets and crossings"
+          },
+          "targetWordIds": [
+            "w-城市-cheng2shi4",
+            "w-市-shi4",
+            "w-街-jie1",
+            "w-马路-ma3lu4",
+            "w-路口-lu4kou3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u08-l1-use",
+            "title": {
+              "es": "Verbo + 到 / 住 / 走 / 上",
+              "en": "Verb + 到 / 住 / 走 / 上"
+            },
+            "body": {
+              "es": "Estos complementos dicen el resultado de la acción: 走到 (llegar andando), 记住 (fijar en la memoria), 拿走 (llevarse), 关上 (cerrar).",
+              "en": "These complements give the outcome of the action: 走到 (walk to), 记住 (remember firmly), 拿走 (take away), 关上 (close)."
+            },
+            "pattern": "verb + 到 / 住 / 走 / 上 (+ object)"
+          },
+          "sentenceIds": [
+            "h3-u08-l1-s1",
+            "h3-u08-l1-s2",
+            "h3-u08-l1-s3",
+            "h3-u08-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-5.3.1-1"
+        },
+        {
+          "id": "h3-u08-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Barrio y parque",
+            "en": "Neighbourhood and park"
+          },
+          "targetWordIds": [
+            "w-路边-lu4bian1",
+            "w-红绿灯-hong2lv4deng1",
+            "w-小区-xiao3qu1",
+            "w-公园-gong1yuan2",
+            "w-园-yuan2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u08-l2-use",
+            "title": {
+              "es": "公园",
+              "en": "公园"
+            },
+            "body": {
+              "es": "园 aparece en palabras de lugares verdes o cerrados: 公园 (parque), 花园 (jardín), 动物园 (zoológico).",
+              "en": "园 appears in words for green or enclosed places: 公园 (park), 花园 (garden), 动物园 (zoo)."
+            },
+            "pattern": "…园"
+          },
+          "sentenceIds": [
+            "h3-u08-l2-s1",
+            "h3-u08-l2-s2",
+            "h3-u08-l2-s3",
+            "h3-u08-l2-s4",
+            "h3-u08-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u08-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Vehículos y servicios",
+            "en": "Vehicles and services"
+          },
+          "targetWordIds": [
+            "w-银行-yin2hang2",
+            "w-电梯-dian4ti1",
+            "w-汽车-qi4che1",
+            "w-高铁-gao1tie3",
+            "w-自行车-zi4xing2che1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u08-l3-use",
+            "title": {
+              "es": "高铁",
+              "en": "高铁"
+            },
+            "body": {
+              "es": "高铁 es el tren de alta velocidad. 电梯 es el ascensor y 自行车 la bicicleta.",
+              "en": "高铁 is the high-speed train. 电梯 is the elevator and 自行车 the bicycle."
+            },
+            "pattern": "坐 + 高铁 / 电梯"
+          },
+          "sentenceIds": [
+            "h3-u08-l3-s1",
+            "h3-u08-l3-s2",
+            "h3-u08-l3-s3",
+            "h3-u08-l3-s4",
+            "h3-u08-l3-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u08-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Barcos, bicis y estaciones",
+            "en": "Boats, bikes and stations"
+          },
+          "targetWordIds": [
+            "w-船-chuan2",
+            "w-辆-liang4",
+            "w-骑-qi2",
+            "w-站-zhan4-2",
+            "w-晚点-wan3dian3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u08-l4-use",
+            "title": {
+              "es": "辆",
+              "en": "辆"
+            },
+            "body": {
+              "es": "辆 es el clasificador de los vehículos: 一辆汽车, 一辆自行车. 骑 se usa con bicicletas y caballos; 晚点 dice que un transporte llega tarde.",
+              "en": "辆 is the measure word for vehicles: 一辆汽车, 一辆自行车. 骑 goes with bikes and horses; 晚点 says a transport is running late."
+            },
+            "pattern": "number + 辆 + vehicle"
+          },
+          "sentenceIds": [
+            "h3-u08-l4-s1",
+            "h3-u08-l4-s2",
+            "h3-u08-l4-s3",
+            "h3-u08-l4-s4",
+            "h3-u08-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u08-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Partir",
+            "en": "Setting out"
+          },
+          "targetWordIds": [
+            "w-出发-chu1fa1",
+            "w-离开-li2kai1",
+            "w-起飞-qi3fei1",
+            "w-检票-jian3piao4",
+            "w-行李-xing2li5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u08-l5-use",
+            "title": {
+              "es": "Cuánto tiempo hace que…",
+              "en": "How long since …"
+            },
+            "body": {
+              "es": "Verbo + tiempo + 了 dice cuánto tiempo ha pasado desde que acabó la acción: 他离开北京三年了, 我来中国两个月了.",
+              "en": "Verb + time + 了 says how long it has been since the action ended: 他离开北京三年了, 我来中国两个月了."
+            },
+            "pattern": "subject + verb + time + 了"
+          },
+          "sentenceIds": [
+            "h3-u08-l5-s1",
+            "h3-u08-l5-s2",
+            "h3-u08-l5-s3",
+            "h3-u08-l5-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-5.3.5-1"
+        }
+      ]
     }
   ]
 }
