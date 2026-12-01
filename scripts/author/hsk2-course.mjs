@@ -137,10 +137,11 @@ for (const unit of units) {
     const note = point
       ? { id: `${lessonId}-use`, title: point.title, body: point.explanation, pattern: point.patterns[0] }
       : { id: `${lessonId}-use`, ...lesson.note };
+    const writing = Array.isArray(lesson.writing) ? lesson.writing : (lesson.writing ?? "").split(" ").filter(Boolean);
     lessons.push({
       id: lessonId, kind: "lesson", order: li + 1, presentation: "standard", title: lesson.title,
       targetWordIds: targets.map((word) => word.id), supportTargetIds: supports.map((word) => word.id), grammar: note, sentenceIds,
-      writing: [], estimatedMinutes: 5, ...(lesson.point ? { grammarPointId: lesson.point } : {}),
+      writing, estimatedMinutes: 5, ...(lesson.point ? { grammarPointId: lesson.point } : {}),
       ...(lesson.morePoints?.length ? { extraGrammarPointIds: lesson.morePoints } : {}),
     });
   }
