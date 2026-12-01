@@ -55,7 +55,10 @@
           "read3-01-s4",
           "read3-01-s5",
           "read3-01-s6",
-          "read3-01-s7"
+          "read3-01-s7",
+          "read3-01-s8",
+          "read3-01-s9",
+          "read3-01-s10"
         ],
         "dialogueId": "h3-u01-dialogue",
         "estimatedMinutes": 5
@@ -303,7 +306,10 @@
           "read3-02-s4",
           "read3-02-s5",
           "read3-02-s6",
-          "read3-02-s7"
+          "read3-02-s7",
+          "read3-02-s8",
+          "read3-02-s9",
+          "read3-02-s10"
         ],
         "dialogueId": "h3-u02-dialogue",
         "estimatedMinutes": 5
@@ -552,7 +558,10 @@
           "read3-03-s4",
           "read3-03-s5",
           "read3-03-s6",
-          "read3-03-s7"
+          "read3-03-s7",
+          "read3-03-s8",
+          "read3-03-s9",
+          "read3-03-s10"
         ],
         "dialogueId": "h3-u03-dialogue",
         "estimatedMinutes": 5
@@ -800,7 +809,9 @@
           "read3-04-s5",
           "read3-04-s6",
           "read3-04-s7",
-          "read3-04-s8"
+          "read3-04-s8",
+          "read3-04-s9",
+          "read3-04-s10"
         ],
         "dialogueId": "h3-u04-dialogue",
         "estimatedMinutes": 5
@@ -1050,7 +1061,9 @@
           "read3-05-s5",
           "read3-05-s6",
           "read3-05-s7",
-          "read3-05-s8"
+          "read3-05-s8",
+          "read3-05-s9",
+          "read3-05-s10"
         ],
         "dialogueId": "h3-u05-dialogue",
         "estimatedMinutes": 5
@@ -1308,7 +1321,8 @@
           "read3-06-s5",
           "read3-06-s6",
           "read3-06-s7",
-          "read3-06-s8"
+          "read3-06-s8",
+          "read3-06-s9"
         ],
         "dialogueId": "h3-u06-dialogue",
         "estimatedMinutes": 5
@@ -1557,7 +1571,8 @@
           "read3-07-s4",
           "read3-07-s5",
           "read3-07-s6",
-          "read3-07-s7"
+          "read3-07-s7",
+          "read3-07-s8"
         ],
         "dialogueId": "h3-u07-dialogue",
         "estimatedMinutes": 5
@@ -1805,7 +1820,8 @@
           "read3-08-s4",
           "read3-08-s5",
           "read3-08-s6",
-          "read3-08-s7"
+          "read3-08-s7",
+          "read3-08-s8"
         ],
         "dialogueId": "h3-u08-dialogue",
         "estimatedMinutes": 5
@@ -2057,7 +2073,10 @@
           "read3-09-s4",
           "read3-09-s5",
           "read3-09-s6",
-          "read3-09-s7"
+          "read3-09-s7",
+          "read3-09-s8",
+          "read3-09-s9",
+          "read3-09-s10"
         ],
         "dialogueId": "h3-u09-dialogue",
         "estimatedMinutes": 5
@@ -2308,7 +2327,9 @@
           "read3-10-s4",
           "read3-10-s5",
           "read3-10-s6",
-          "read3-10-s7"
+          "read3-10-s7",
+          "read3-10-s8",
+          "read3-10-s9"
         ],
         "dialogueId": "h3-u10-dialogue",
         "estimatedMinutes": 5
@@ -2777,7 +2798,8 @@
           "read3-12-s4",
           "read3-12-s5",
           "read3-12-s6",
-          "read3-12-s7"
+          "read3-12-s7",
+          "read3-12-s8"
         ],
         "dialogueId": "h3-u12-dialogue",
         "estimatedMinutes": 5
@@ -3025,7 +3047,8 @@
           "read3-13-s4",
           "read3-13-s5",
           "read3-13-s6",
-          "read3-13-s7"
+          "read3-13-s7",
+          "read3-13-s8"
         ],
         "dialogueId": "h3-u13-dialogue",
         "estimatedMinutes": 5
@@ -3282,7 +3305,8 @@
           "read3-14-s4",
           "read3-14-s5",
           "read3-14-s6",
-          "read3-14-s7"
+          "read3-14-s7",
+          "read3-14-s8"
         ],
         "dialogueId": "h3-u14-dialogue",
         "estimatedMinutes": 5
@@ -3530,7 +3554,8 @@
           "read3-15-s4",
           "read3-15-s5",
           "read3-15-s6",
-          "read3-15-s7"
+          "read3-15-s7",
+          "read3-15-s8"
         ],
         "dialogueId": "h3-u15-dialogue",
         "estimatedMinutes": 5
@@ -3786,7 +3811,8 @@
           "read3-16-s4",
           "read3-16-s5",
           "read3-16-s6",
-          "read3-16-s7"
+          "read3-16-s7",
+          "read3-16-s8"
         ],
         "dialogueId": "h3-u16-dialogue",
         "estimatedMinutes": 5
@@ -4053,7 +4079,8 @@
           "read3-17-s4",
           "read3-17-s5",
           "read3-17-s6",
-          "read3-17-s7"
+          "read3-17-s7",
+          "read3-17-s8"
         ],
         "dialogueId": "h3-u17-dialogue",
         "estimatedMinutes": 5
@@ -4321,7 +4348,8 @@
           "read3-18-s4",
           "read3-18-s5",
           "read3-18-s6",
-          "read3-18-s7"
+          "read3-18-s7",
+          "read3-18-s8"
         ],
         "dialogueId": "h3-u18-dialogue",
         "estimatedMinutes": 5
@@ -4578,7 +4606,8 @@
           "read3-19-s4",
           "read3-19-s5",
           "read3-19-s6",
-          "read3-19-s7"
+          "read3-19-s7",
+          "read3-19-s8"
         ],
         "dialogueId": "h3-u19-dialogue",
         "estimatedMinutes": 5
@@ -5230,7 +5259,8 @@
           "read3-22-s4",
           "read3-22-s5",
           "read3-22-s6",
-          "read3-22-s7"
+          "read3-22-s7",
+          "read3-22-s8"
         ],
         "dialogueId": "h3-u22-dialogue",
         "estimatedMinutes": 5
