@@ -67,12 +67,26 @@ function tokensFor(hanzi, where) {
   });
 }
 
-function sentence(id, [hanzi, es, en]) {
-  const tokens = tokensFor(hanzi, id);
-  if (tokens.some((token) => token.wordId?.startsWith("?"))) return { id, hanzi, tokens, level: LEVEL, translation: { en, es }, review: "pending" };
+function mandarinText(hanzi, where) {
+  const tokens = tokensFor(hanzi, where);
+  if (tokens.some((token) => token.wordId?.startsWith("?"))) return { hanzi, tokens };
   const forms = tokenPinyin(tokens, lexicon);
   const withPinyin = tokens.map((token, index) => token.kind === "punct" ? token : { ...token, pinyin: forms[index] });
-  return { id, hanzi, pinyin: sentencePinyin(tokens, forms), tokens: withPinyin, level: LEVEL, translation: { en, es }, review: "pending" };
+  return { hanzi, pinyin: sentencePinyin(tokens, forms), tokens: withPinyin };
+}
+
+function sentence(id, [hanzi, es, en]) {
+  return { id, ...mandarinText(hanzi, id), level: LEVEL, translation: { en, es }, review: "pending" };
+}
+
+function readingQuestion(readId, spec) {
+  if (!spec) return undefined;
+  return {
+    prompt: mandarinText(spec.prompt, `${readId} question`),
+    choices: spec.choices.map((choice, index) => mandarinText(choice, `${readId} choice ${index + 1}`)),
+    answer: spec.answer,
+    review: "pending",
+  };
 }
 
 const sentences = [];
@@ -81,6 +95,7 @@ const readings = [];
 const curriculumUnits = [];
 const pointEntries = new Map();
 const contentIndex = (row) => row.tokens.filter((token) => token.kind !== "punct");
+let nextExtraReading = 12;
 
 for (const unit of units) {
   const unitId = `h2-u${pad(unit.n)}`;
@@ -137,12 +152,27 @@ for (const unit of units) {
     })).map(({ id, hanzi, pinyin, tokens, translation, review, level, speaker }) => ({ hanzi, pinyin, tokens, translation, review, id, level, speaker })),
   });
 
-  const readId = `read2-${pad(unit.n)}`;
-  const readSentences = unit.reading.sentences.map((row, index) => sentence(`${readId}-s${index + 1}`, row));
-  readings.push({
-    id: readId, level: LEVEL, topic: unit.reading.topic, unitIds: [unitId], emoji: unit.reading.emoji,
-    title: unit.reading.title, summary: unit.reading.summary, sentences: readSentences, review: "pending",
-  });
+  const unitReadings = unit.readings ?? (unit.reading ? [unit.reading] : []);
+  let primarySentences = [];
+  for (const [ri, spec] of unitReadings.entries()) {
+    const readId = spec.id ?? (ri === 0 ? `read2-${pad(unit.n)}` : `read2-${pad(nextExtraReading++)}`);
+    const readSentences = spec.sentences.map((row, index) => sentence(`${readId}-s${index + 1}`, row));
+    if (ri === 0) primarySentences = readSentences;
+    const question = readingQuestion(readId, spec.question);
+    readings.push({
+      id: readId,
+      level: LEVEL,
+      ...(spec.glosses ? { glosses: spec.glosses } : {}),
+      ...(question ? { question } : {}),
+      topic: spec.topic,
+      unitIds: [unitId],
+      emoji: spec.emoji,
+      title: spec.title,
+      summary: spec.summary,
+      sentences: readSentences,
+      review: "pending",
+    });
+  }
 
   curriculumUnits.push({
     id: unitId, slug: `topic-${19 + unit.n - 1}`, trackId: "hsk", levelId: LEVEL, order: 18 + unit.n,
@@ -151,7 +181,7 @@ for (const unit of units) {
     teacherTalk: { id: `${unitId}-tt`, kind: "teacherTalk", title: unit.talk.title, body: unit.talk.body, checks: [], estimatedMinutes: 2, review: "pending" },
     review: {
       id: `${unitId}-rv`, kind: "review", title: { en: "Review in context", es: "Repaso en contexto" },
-      sentenceIds: readSentences.map((row) => row.id), dialogueId: `${unitId}-dialogue`, estimatedMinutes: 5,
+      sentenceIds: primarySentences.map((row) => row.id), dialogueId: `${unitId}-dialogue`, estimatedMinutes: 5,
     },
     lessons,
   });

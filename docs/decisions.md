@@ -2,6 +2,11 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Phase 3 (HSK 2), part 3: readings
+
+- **Length and count.** HSK 2 reaches 25 graded readings (`read2-01`–`read2-25`, exceeding the 24 planned), two to three per unit across all 11 units. Every `hsk2-2025` reading has 100–250 Han characters, at least 98% known vocabulary at its linked unit, at most 2% glossed tokens, a topic tag, and a three-choice comprehension check (`question`, `review: "pending"`). `lib/readings.test.ts` parameterizes the character-length band by level so HSK 1 units after unit 10 keep their stricter 60–150 range.
+- **Formats.** Alongside short narratives, the new HSK 2 readings cover notices, notes, schedules and chats while keeping every sentence readable with HSK 1–2 vocabulary taught up to that unit. The original 11 unit readings keep their `read2-01`–`read2-11` IDs and remain linked to `unit.review.sentenceIds`.
+
 ## Phase 2.5, section 8 (HSK 1 practice and Everyday situations)
 
 - **Grammar.** Eight key points explain two common errors each and offer a sentence-choice exercise alongside cloze and ordering. Distractors only rearrange the example's tokens, so they introduce no new vocabulary. Six paired sentences change the position of 了 and give a concrete context for each meaning. Neutral adjectival predicates use 很 or another appropriate degree marker. A bare adjective can work in an explicit contrast or a reply with context.
