@@ -60,3 +60,13 @@ test("finishing HSK 1 continues to HSK 2 unit 1 when all levels of the HSK track
   const passed = Object.fromEntries(units.flatMap((unit) => unit.lessons.map((lesson) => [lesson.id, { at: "t" }])));
   assert.equal(resumeTarget(allHskUnits, passed)?.href, "/app/lesson/h2-u01-l1");
 });
+
+test("finishing HSK 2 continues to HSK 3 unit 1 when all levels of the HSK track are included", () => {
+  const levels = trackById("hsk")!.levels;
+  const allHskUnits = levels.flatMap((level) => level.units);
+  const prior = [...levels[0]!.units, ...levels[1]!.units];
+  const passed = Object.fromEntries(prior.flatMap((unit) => unit.lessons.map((lesson) => [lesson.id, { at: "t" }])));
+  assert.equal(resumeTarget(allHskUnits, passed)?.href, "/app/lesson/h3-u01-l1");
+  const lastHsk2 = levels[1]!.units.at(-1)!;
+  assert.deepEqual(nextLessonStep(lastHsk2, "h2-u11-l4", passed), { href: "/app/lesson/h3-u01-l1", kind: "lesson" });
+});
