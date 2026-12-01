@@ -4353,6 +4353,704 @@
           "speaker": "B"
         }
       ]
+    },
+    {
+      "id": "h3-u20-dialogue",
+      "unitId": "h3-u20",
+      "lines": [
+        {
+          "hanzi": "这个饭馆怎么样？",
+          "pinyin": "zhège fànguǎn zěnmeyàng?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "这个",
+              "wordId": "w-这个-zhe4ge5",
+              "pinyin": "zhège"
+            },
+            {
+              "kind": "word",
+              "text": "饭馆",
+              "wordId": "w-饭馆-fan4guan3",
+              "pinyin": "fànguǎn"
+            },
+            {
+              "kind": "word",
+              "text": "怎么样",
+              "wordId": "w-怎么样-zen3me5yang4",
+              "pinyin": "zěnmeyàng"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "How is this restaurant?",
+            "es": "¿Qué tal este restaurante?"
+          },
+          "review": "pending",
+          "id": "h3-u20-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "不怎么样，菜不新鲜。",
+          "pinyin": "bù zěnmeyàng, cài bù xīnxiān.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "怎么样",
+              "wordId": "w-怎么样-zen3me5yang4",
+              "pinyin": "zěnmeyàng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "菜",
+              "wordId": "w-菜-cai4",
+              "pinyin": "cài"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "新鲜",
+              "wordId": "w-新鲜-xin1xian1",
+              "pinyin": "xīnxiān"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Not great; the food is not fresh.",
+            "es": "No es gran cosa; la comida no es fresca."
+          },
+          "review": "pending",
+          "id": "h3-u20-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "那我们换一个饭馆吧。",
+          "pinyin": "nà wǒmen huàn yí gè fànguǎn ba.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "那",
+              "wordId": "w-那-na4",
+              "pinyin": "nà"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "换",
+              "wordId": "w-换-huan4",
+              "pinyin": "huàn"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "饭馆",
+              "wordId": "w-饭馆-fan4guan3",
+              "pinyin": "fànguǎn"
+            },
+            {
+              "kind": "word",
+              "text": "吧",
+              "wordId": "w-吧-ba5",
+              "pinyin": "ba"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Then let's change to another restaurant.",
+            "es": "Entonces cambiemos de restaurante."
+          },
+          "review": "pending",
+          "id": "h3-u20-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "好，我听说学校旁边有一个新的。",
+          "pinyin": "hǎo, wǒ tīngshuō xuéxiào pángbiān yǒu yí gè xīn de.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "听说",
+              "wordId": "w-听说-ting1shuo1",
+              "pinyin": "tīngshuō"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "wordId": "w-学校-xue2xiao4",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "kind": "word",
+              "text": "旁边",
+              "wordId": "w-旁边-pang2bian1",
+              "pinyin": "pángbiān"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "新",
+              "wordId": "w-新-xin1",
+              "pinyin": "xīn"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "OK; I heard there is a new one next to the school.",
+            "es": "Bien; me dijeron que junto a la escuela hay uno nuevo."
+          },
+          "review": "pending",
+          "id": "h3-u20-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u21-dialogue",
+      "unitId": "h3-u21",
+      "lines": [
+        {
+          "hanzi": "你以为他来了吗？",
+          "pinyin": "nǐ yǐwéi tā lái le ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "以为",
+              "wordId": "w-以为-yi3wei2",
+              "pinyin": "yǐwéi"
+            },
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "来",
+              "wordId": "w-来-lai2",
+              "pinyin": "lái"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Did you think he had come?",
+            "es": "¿Pensabas que había venido?"
+          },
+          "review": "pending",
+          "id": "h3-u21-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我以为他不来了。",
+          "pinyin": "wǒ yǐwéi tā bù lái le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "以为",
+              "wordId": "w-以为-yi3wei2",
+              "pinyin": "yǐwéi"
+            },
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "来",
+              "wordId": "w-来-lai2",
+              "pinyin": "lái"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I thought he was not coming.",
+            "es": "Pensé que no vendría."
+          },
+          "review": "pending",
+          "id": "h3-u21-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "他刚才在路口遇到我。",
+          "pinyin": "tā gāngcái zài lùkǒu yùdào wǒ.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "刚才",
+              "wordId": "w-刚才-gang1cai2",
+              "pinyin": "gāngcái"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "路口",
+              "wordId": "w-路口-lu4kou3",
+              "pinyin": "lùkǒu"
+            },
+            {
+              "kind": "word",
+              "text": "遇到",
+              "wordId": "w-遇到-yu4dao4",
+              "pinyin": "yùdào"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I ran into him just now at the intersection.",
+            "es": "Me encontré con él hace un momento en el cruce."
+          },
+          "review": "pending",
+          "id": "h3-u21-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "看来他坚持来了。",
+          "pinyin": "kànlai tā jiānchí lái le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "看来",
+              "wordId": "w-看来-kan4lai5",
+              "pinyin": "kànlai"
+            },
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "坚持",
+              "wordId": "w-坚持-jian1chi2",
+              "pinyin": "jiānchí"
+            },
+            {
+              "kind": "word",
+              "text": "来",
+              "wordId": "w-来-lai2",
+              "pinyin": "lái"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "It seems he insisted on coming.",
+            "es": "Parece que insistió en venir."
+          },
+          "review": "pending",
+          "id": "h3-u21-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u22-dialogue",
+      "unitId": "h3-u22",
+      "lines": [
+        {
+          "hanzi": "你今天去哪儿？",
+          "pinyin": "nǐ jīntiān qù nǎr?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "今天",
+              "wordId": "w-今天-jin1tian1",
+              "pinyin": "jīntiān"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "哪儿",
+              "wordId": "w-哪儿-na3r",
+              "pinyin": "nǎr"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Where are you going today?",
+            "es": "¿Adónde vas hoy?"
+          },
+          "review": "pending",
+          "id": "h3-u22-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我哪儿都不去，在家休息。",
+          "pinyin": "wǒ nǎr dōu bú qù, zài jiā xiūxi.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "哪儿",
+              "wordId": "w-哪儿-na3r",
+              "pinyin": "nǎr"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bú"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1-2",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "word",
+              "text": "休息",
+              "wordId": "w-休息-xiu1xi5",
+              "pinyin": "xiūxi"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I am not going anywhere; I will rest at home.",
+            "es": "No voy a ninguna parte; me quedo descansando."
+          },
+          "review": "pending",
+          "id": "h3-u22-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "一点儿也不想出门吗？",
+          "pinyin": "yìdiǎnr yě bù xiǎng chūmén ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "一点儿",
+              "wordId": "w-一点儿-yi1dian3r",
+              "pinyin": "yìdiǎnr"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "出门",
+              "wordId": "w-出门-chu1men2",
+              "pinyin": "chūmén"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "You do not feel like going out at all?",
+            "es": "¿No tienes ganas de salir en absoluto?"
+          },
+          "review": "pending",
+          "id": "h3-u22-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "对，为了身体，我要好好睡觉。",
+          "pinyin": "duì, wèile shēntǐ, wǒ yào hǎo hǎo shuìjiào.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "对",
+              "wordId": "w-对-dui4",
+              "pinyin": "duì"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "为了",
+              "wordId": "w-为了-wei4le5",
+              "pinyin": "wèile"
+            },
+            {
+              "kind": "word",
+              "text": "身体",
+              "wordId": "w-身体-shen1ti3",
+              "pinyin": "shēntǐ"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "要",
+              "wordId": "w-要-yao4",
+              "pinyin": "yào"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "word",
+              "text": "睡觉",
+              "wordId": "w-睡觉-shui4jiao4",
+              "pinyin": "shuìjiào"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "No; for the sake of my health I will have a good sleep.",
+            "es": "No; por mi salud voy a dormir bien."
+          },
+          "review": "pending",
+          "id": "h3-u22-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
     }
   ]
 }

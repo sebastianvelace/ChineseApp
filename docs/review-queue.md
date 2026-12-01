@@ -3121,6 +3121,213 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-3-5.3.4-1` Adjective + 得很 (lesson h3-u19-l4)
 - Culture note `h3-u19-tt`
 
+## h3-u20
+
+- `h3-u20-l1-s1` 这个人很奇怪。
+- `h3-u20-l1-s2` 这件衣服很难看。
+- `h3-u20-l1-s3` 这个名字很难听。
+- `h3-u20-l1-s4` 我听得很清楚。
+- `h3-u20-l1-s5` 他做事很认真。
+- `g25-3-3.2.2-8-example-1` 这个饭馆不怎么样。
+- `g25-3-3.2.2-8-example-2` 今天的天气不怎么样。
+- `g25-3-3.2.2-8-example-3` 他的汉语不怎么样。
+- `h3-u20-l2-s1` 这是一个重要的问题。
+- `h3-u20-l2-s2` 主要的菜是鱼和肉。
+- `h3-u20-l2-s3` 这个人很有名。
+- `h3-u20-l2-s4` 这本书很有用。
+- `h3-u20-l2-s5` 两个城市不同。
+- `g25-3-5.1-1-example-1` 学习很重要。
+- `g25-3-5.1-1-example-2` 锻炼身体很有用。
+- `g25-3-5.1-1-example-3` 认真是最重要的。
+- `g25-3-5.1-2-example-1` 他来不来不重要。
+- `g25-3-5.1-2-example-2` 汉语好不好主要看练习。
+- `g25-3-5.1-2-example-3` 你们去不去没有关系。
+- `h3-u20-l3-s1` 这个字很常见。
+- `h3-u20-l3-s2` 这个词很常用。
+- `h3-u20-l3-s3` 房子的大小怎么样？
+- `h3-u20-l3-s4` 我听到了一个声音。
+- `g25-3-6.2.4-2-example-1` 我的手机跟你的一样。
+- `g25-3-6.2.4-2-example-2` 这个跟那个一样。
+- `g25-3-6.2.4-2-example-3` 他的名字跟我的一样。
+- `g25-3-6.2.4-3-example-1` 我跟他一样高。
+- `g25-3-6.2.4-3-example-2` 这个房子跟那个一样大。
+- `g25-3-6.2.4-3-example-3` 今天跟昨天一样冷。
+- `h3-u20-l4-s1` 我喜欢这里的生活。
+- `h3-u20-l4-s2` 他突然来了。
+- `h3-u20-l4-s3` 今天好多人。
+- `h3-u20-l4-s4` 我听说他去中国了。
+- `h3-u20-l4-s5` 我相信你。
+- `g25-3-4-8-example-1` 急什么，时间还早。
+- `g25-3-4-8-example-2` 怕什么，我在这儿。
+- `g25-3-4-8-example-3` 哭什么啊，别难过。
+- `read3-20-s1` 听说学校旁边有一个新饭馆。
+- `read3-20-s2` 很多人说，这个饭馆很有名。
+- `read3-20-s3` 我们去了，可是人太多。
+- `read3-20-s4` 菜不怎么样，而且很贵。
+- `read3-20-s5` 朋友说：这个跟上次的一样，不好吃。
+- `read3-20-s6` 我突然想起了家里的饭。
+- `read3-20-s7` 回家吃饭才是最重要的。
+- `h3-u20-dialogue-1` 这个饭馆怎么样？
+- `h3-u20-dialogue-2` 不怎么样，菜不新鲜。
+- `h3-u20-dialogue-3` 那我们换一个饭馆吧。
+- `h3-u20-dialogue-4` 好，我听说学校旁边有一个新的。
+- `w-不同-bu4tong2` 不同 (bùtóng)
+- `w-常见-chang2jian4` 常见 (chángjiàn)
+- `w-常用-chang2yong4` 常用 (chángyòng)
+- `w-大小-da4xiao3` 大小 (dàxiǎo)
+- `w-好多-hao3duo1` 好多 (hǎoduō)
+- `w-难看-nan2kan4` 难看 (nánkàn)
+- `w-难听-nan2ting1` 难听 (nántīng)
+- `w-奇怪-qi2guai4` 奇怪 (qíguài)
+- `w-清楚-qing1chu5` 清楚 (qīngchu)
+- `w-认真-ren4zhen1` 认真 (rènzhēn)
+- `w-生活-sheng1huo2` 生活 (shēnghuó)
+- `w-声音-sheng1yin1` 声音 (shēngyīn)
+- `w-听说-ting1shuo1` 听说 (tīngshuō)
+- `w-突然-tu1ran2` 突然 (tūrán)
+- `w-相信-xiang1xin4` 相信 (xiāngxìn)
+- `w-一样-yi1yang4` 一样 (yīyàng)
+- `w-有名-you3ming2` 有名 (yǒumíng)
+- `w-有用-you3yong4` 有用 (yǒuyòng)
+- `w-重要-zhong4yao4` 重要 (zhòngyào)
+- `w-主要-zhu3yao4` 主要 (zhǔyào)
+- Grammar `g25-3-3.2.2-8` 不怎么样: not so great (lesson h3-u20-l1)
+- Grammar `g25-3-4-8` X什么(啊): reproach or denial (lesson h3-u20-l4)
+- Grammar `g25-3-5.1-1` A verb or adjective as subject (lesson h3-u20-l2)
+- Grammar `g25-3-5.1-2` A clause as subject (lesson h3-u20-l2)
+- Grammar `g25-3-6.2.4-2` A跟B一样: the same as (lesson h3-u20-l3)
+- Grammar `g25-3-6.2.4-3` A跟B一样 + adjective (lesson h3-u20-l3)
+- Culture note `h3-u20-tt`
+
+## h3-u21
+
+- `h3-u21-l1-s1` 他像他爸爸。
+- `h3-u21-l1-s2` 我收到了一封信。
+- `h3-u21-l1-s3` 我以为他不来了。
+- `h3-u21-l1-s4` 我在路上遇到了老师。
+- `h3-u21-l1-s5` 我很关注这件事。
+- `g25-3-3.1.1-1-example-1` 我的朋友小王是医生。
+- `g25-3-3.1.1-1-example-2` 老师王先生今天不在。
+- `g25-3-3.1.1-1-example-3` 我们的校长李老师来了。
+- `h3-u21-l2-s1` 这件事怎么办？
+- `h3-u21-l2-s2` 他坚持每天锻炼。
+- `h3-u21-l2-s3` 你想吃别的吗？
+- `h3-u21-l2-s4` 其他的我不知道。
+- `g25-3-2.3.1-1-example-1` 这个办法怎样？
+- `g25-3-2.3.1-1-example-2` 你的身体怎样？
+- `g25-3-2.3.1-1-example-3` 你觉得这个电影怎样？
+- `g25-3-6.1.1-1-example-1` 你们怎样学习汉语？
+- `g25-3-6.1.1-1-example-2` 你怎样去北京？
+- `g25-3-6.1.1-1-example-3` 他怎样回家？
+- `g25-3-2.3.3-1-example-1` 你还有别的问题吗？
+- `g25-3-2.3.3-1-example-2` 除了你，其他的人都来了。
+- `g25-3-2.3.3-1-example-3` 我不喜欢这个，想看看别的。
+- `h3-u21-l3-s1` 他们分开了。
+- `h3-u21-l3-s2` 这家商店很大。
+- `h3-u21-l3-s3` 我是头一个来的。
+- `h3-u21-l3-s4` 路上有三只鸟。
+- `g25-3-6.2.7-1-example-1` 他说汉语说得很好。
+- `g25-3-6.2.7-1-example-2` 我学汉语学了三年。
+- `g25-3-6.2.7-1-example-3` 她打篮球打得不错。
+- `read3-21-s1` 今天我收到了一封信，是我的朋友小王写的。
+- `read3-21-s2` 我以为他早就把我忘了。
+- `read3-21-s3` 他说，他和家人分开了，一个人在外地生活。
+- `read3-21-s4` 他很关注我的学习，也想知道我怎样学习汉语。
+- `read3-21-s5` 我想，他像以前一样，还是坚持锻炼。
+- `read3-21-s6` 除了这封信，我还想给他打电话。
+- `read3-21-s7` 其他的事，等见面再说。
+- `h3-u21-dialogue-1` 你以为他来了吗？
+- `h3-u21-dialogue-2` 我以为他不来了。
+- `h3-u21-dialogue-3` 他刚才在路口遇到我。
+- `h3-u21-dialogue-4` 看来他坚持来了。
+- `w-家-jia1-2` 家 (jiā)
+- `w-头-tou2-2` 头 (tóu)
+- `w-别的-bie2de5` 别的 (biéde)
+- `w-分开-fen1kai1` 分开 (fēnkāi)
+- `w-关注-guan1zhu4` 关注 (guānzhù)
+- `w-坚持-jian1chi2` 坚持 (jiānchí)
+- `w-其他-qi2ta1` 其他 (qítā)
+- `w-像-xiang4` 像 (xiàng)
+- `w-信-xin4` 信 (xìn)
+- `w-以为-yi3wei2` 以为 (yǐwéi)
+- `w-遇到-yu4dao4` 遇到 (yùdào)
+- `w-怎么办-zen3me5ban4` 怎么办 (zěnmebàn)
+- `w-怎样-zen3yang4` 怎样 (zěnyàng)
+- `w-只-zhi1-2` 只 (zhī)
+- Grammar `g25-3-2.3.1-1` 怎样: how (lesson h3-u21-l2)
+- Grammar `g25-3-2.3.3-1` 别的 and 其他: other (lesson h3-u21-l2)
+- Grammar `g25-3-3.1.1-1` Appositive phrase (lesson h3-u21-l1)
+- Grammar `g25-3-6.1.1-1` 怎样 + verb: in what way? (lesson h3-u21-l2)
+- Grammar `g25-3-6.2.7-1` Verb repeated: 说汉语说得很好 (lesson h3-u21-l3)
+- Culture note `h3-u21-tt`
+
+## h3-u22
+
+- `h3-u22-l1-s1` 谁都喜欢他。
+- `h3-u22-l1-s2` 我什么都不想吃。
+- `h3-u22-l1-s3` 你想去哪儿就去哪儿。
+- `g25-3-2.3.1-2-example-1` 谁都知道这件事。
+- `g25-3-2.3.1-2-example-2` 你想吃什么就吃什么。
+- `g25-3-2.3.1-2-example-3` 他哪儿都不想去。
+- `g25-3-2.3.1-3-example-1` 我好像在哪儿见过他。
+- `g25-3-2.3.1-3-example-2` 你想喝点儿什么？
+- `g25-3-2.3.1-3-example-3` 有谁知道这件事吗？
+- `h3-u22-l2-s1` 我一个人也不认识。
+- `h3-u22-l2-s2` 今天一点儿也不冷。
+- `h3-u22-l2-s3` 这家商店看上去很大。
+- `g25-3-4-4-example-1` 他一个字也不会写。
+- `g25-3-4-4-example-2` 我一口饭也没吃。
+- `g25-3-4-4-example-3` 他一天都没休息。
+- `g25-3-4-5-example-1` 我一点儿也不累。
+- `g25-3-4-5-example-2` 这个菜一点儿也不甜。
+- `g25-3-4-5-example-3` 他一点儿也不着急。
+- `g25-3-3.2.2-6-example-1` 他看上去很年轻。
+- `g25-3-3.2.2-6-example-2` 这个房子看上去很旧。
+- `g25-3-3.2.2-6-example-3` 她看上去不太高兴。
+- `h3-u22-l3-s1` 我先吃饭，然后去学校。
+- `h3-u22-l3-s2` 他一边走，一边看书。
+- `h3-u22-l3-s3` 为了学好汉语，他去了中国。
+- `g25-3-2.7.2-1-example-1` 我先看书，然后睡觉。
+- `g25-3-2.7.2-1-example-2` 这个办法好，可是太贵了。
+- `g25-3-2.7.2-1-example-3` 只要努力，就会有机会。
+- `g25-3-2.5.5-1-example-1` 他一边说，一边笑。
+- `g25-3-2.5.5-1-example-2` 我们一边走，一边看。
+- `g25-3-2.5.5-1-example-3` 孩子一边吃饭，一边看电视。
+- `g25-3-6.3.8-1-example-1` 为了身体健康，他每天锻炼。
+- `g25-3-6.3.8-1-example-2` 为了你，我什么都愿意做。
+- `g25-3-6.3.8-1-example-3` 为了不迟到，我早点儿出门。
+- `h3-u22-l4-s1` 别怕，你说下去。
+- `h3-u22-l4-s2` 他坐着看书。
+- `h3-u22-l4-s3` 她笑着走进教室。
+- `g25-3-5.3.2-3-example-1` 请你说下去。
+- `g25-3-5.3.2-3-example-2` 我想坚持下去。
+- `g25-3-5.3.2-3-example-3` 你一定要学下去。
+- `g25-3-6.2.3-1-example-1` 他笑着说话。
+- `g25-3-6.2.3-1-example-2` 孩子哭着找妈妈。
+- `g25-3-6.2.3-1-example-3` 他听着音乐做作业。
+- `read3-22-s1` 今天我哪儿都没去。
+- `read3-22-s2` 为了好好休息，我一天都没出门。
+- `read3-22-s3` 我一点儿也不累，可是想在家看书。
+- `read3-22-s4` 我坐着看书，看了一个小时。
+- `read3-22-s5` 我一边听音乐，一边吃东西。
+- `read3-22-s6` 我想把汉语学下去。
+- `read3-22-s7` 看上去很简单的事，其实也要坚持。
+- `h3-u22-dialogue-1` 你今天去哪儿？
+- `h3-u22-dialogue-2` 我哪儿都不去，在家休息。
+- `h3-u22-dialogue-3` 一点儿也不想出门吗？
+- `h3-u22-dialogue-4` 对，为了身体，我要好好睡觉。
+- Grammar `g25-3-2.3.1-2` Question words that do not ask: «any» (lesson h3-u22-l1)
+- Grammar `g25-3-2.3.1-3` Indefinite question words: «some» (lesson h3-u22-l1)
+- Grammar `g25-3-2.5.5-1` 一边: at the same time (lesson h3-u22-l3)
+- Grammar `g25-3-2.7.2-1` Connectors: 然后, 可是, 只要 (lesson h3-u22-l3)
+- Grammar `g25-3-3.2.2-6` 看上去: seems (lesson h3-u22-l2)
+- Grammar `g25-3-4-4` 一 … 也 / 都 + 不 / 没 (lesson h3-u22-l2)
+- Grammar `g25-3-4-5` 一点儿也不: not at all (lesson h3-u22-l2)
+- Grammar `g25-3-5.3.2-3` Verb + 下去 / 下来: continuing (lesson h3-u22-l4)
+- Grammar `g25-3-6.2.3-1` 着: an accompanying action (lesson h3-u22-l4)
+- Grammar `g25-3-6.3.8-1` 为了 …, … (lesson h3-u22-l3)
+- Culture note `h3-u22-tt`
+
 ## ev3-u01
 
 - `ev3-u01-practice-1` 您好。您是老师吗？
@@ -3556,43 +3763,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 - `ev-u06-d01-l05` 好。我们也去看电影，怎么样？
 - `ev-u06-d01-l06` 好，我们去吧。
-
-## Unassigned
-
-- `w-家-jia1-2` 家 (jiā)
-- `w-头-tou2-2` 头 (tóu)
-- `w-别的-bie2de5` 别的 (biéde)
-- `w-不同-bu4tong2` 不同 (bùtóng)
-- `w-常见-chang2jian4` 常见 (chángjiàn)
-- `w-常用-chang2yong4` 常用 (chángyòng)
-- `w-大小-da4xiao3` 大小 (dàxiǎo)
-- `w-分开-fen1kai1` 分开 (fēnkāi)
-- `w-关注-guan1zhu4` 关注 (guānzhù)
-- `w-好多-hao3duo1` 好多 (hǎoduō)
-- `w-坚持-jian1chi2` 坚持 (jiānchí)
-- `w-难看-nan2kan4` 难看 (nánkàn)
-- `w-难听-nan2ting1` 难听 (nántīng)
-- `w-奇怪-qi2guai4` 奇怪 (qíguài)
-- `w-清楚-qing1chu5` 清楚 (qīngchu)
-- `w-其他-qi2ta1` 其他 (qítā)
-- `w-认真-ren4zhen1` 认真 (rènzhēn)
-- `w-生活-sheng1huo2` 生活 (shēnghuó)
-- `w-声音-sheng1yin1` 声音 (shēngyīn)
-- `w-听说-ting1shuo1` 听说 (tīngshuō)
-- `w-突然-tu1ran2` 突然 (tūrán)
-- `w-像-xiang4` 像 (xiàng)
-- `w-相信-xiang1xin4` 相信 (xiāngxìn)
-- `w-信-xin4` 信 (xìn)
-- `w-以为-yi3wei2` 以为 (yǐwéi)
-- `w-一样-yi1yang4` 一样 (yīyàng)
-- `w-有名-you3ming2` 有名 (yǒumíng)
-- `w-有用-you3yong4` 有用 (yǒuyòng)
-- `w-遇到-yu4dao4` 遇到 (yùdào)
-- `w-怎么办-zen3me5ban4` 怎么办 (zěnmebàn)
-- `w-怎样-zen3yang4` 怎样 (zěnyàng)
-- `w-只-zhi1-2` 只 (zhī)
-- `w-重要-zhong4yao4` 重要 (zhòngyào)
-- `w-主要-zhu3yao4` 主要 (zhǔyào)
 
 ## hsk1-mock-01
 

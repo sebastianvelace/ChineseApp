@@ -2950,7 +2950,6 @@
           "targetWordIds": [
             "w-打算-da3suan4",
             "w-决定-jue2ding4",
-            "w-选-xuan3",
             "w-选择-xuan3ze2",
             "w-影响-ying3xiang3"
           ],
@@ -3417,8 +3416,6 @@
           "targetWordIds": [
             "w-公斤-gong1jin1",
             "w-斤-jin1",
-            "w-角-jiao3",
-            "w-毛-mao2",
             "w-遍-bian4"
           ],
           "supportTargetIds": [],
@@ -4787,6 +4784,599 @@
           ],
           "writing": [],
           "estimatedMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "h3-u20",
+      "slug": "topic-49",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 49,
+      "title": {
+        "es": "Describir y valorar",
+        "en": "Describing and judging"
+      },
+      "icon": "🔍",
+      "color": "blue",
+      "themes": [
+        "general",
+        "opinion",
+        "emotion"
+      ],
+      "requiresUnitId": "h3-u19",
+      "teacherTalk": {
+        "id": "h3-u20-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para valorar con suavidad se dice 不怎么样. Para comparar parecidos, 跟……一样. Un verbo o un adjetivo pueden ser el sujeto: 学习很重要.",
+          "en": "To judge gently say 不怎么样. To compare likeness use 跟 … 一样. A verb or an adjective can be the subject: 学习很重要."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u20-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-20-s1",
+          "read3-20-s2",
+          "read3-20-s3",
+          "read3-20-s4",
+          "read3-20-s5",
+          "read3-20-s6",
+          "read3-20-s7"
+        ],
+        "dialogueId": "h3-u20-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u20-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Cosas raras y claras",
+            "en": "Odd and clear things"
+          },
+          "targetWordIds": [
+            "w-奇怪-qi2guai4",
+            "w-难看-nan2kan4",
+            "w-难听-nan2ting1",
+            "w-清楚-qing1chu5",
+            "w-认真-ren4zhen1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u20-l1-use",
+            "title": {
+              "es": "不怎么样: no muy bueno",
+              "en": "不怎么样: not so great"
+            },
+            "body": {
+              "es": "不怎么样 va al final y dice con suavidad que algo no es muy bueno: 这个饭馆不怎么样.",
+              "en": "不怎么样 goes at the end and says mildly that something is not very good: 这个饭馆不怎么样."
+            },
+            "pattern": "noun + 不怎么样"
+          },
+          "sentenceIds": [
+            "h3-u20-l1-s1",
+            "h3-u20-l1-s2",
+            "h3-u20-l1-s3",
+            "h3-u20-l1-s4",
+            "h3-u20-l1-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-3.2.2-8"
+        },
+        {
+          "id": "h3-u20-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Importante y útil",
+            "en": "Important and useful"
+          },
+          "targetWordIds": [
+            "w-重要-zhong4yao4",
+            "w-主要-zhu3yao4",
+            "w-有名-you3ming2",
+            "w-有用-you3yong4",
+            "w-不同-bu4tong2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u20-l2-use",
+            "title": {
+              "es": "Verbo o adjetivo como sujeto",
+              "en": "A verb or adjective as subject"
+            },
+            "body": {
+              "es": "Un verbo con su objeto o un adjetivo puede ser el sujeto: 学习很重要, 锻炼身体很有用. No necesita 的 ni otro nombre.",
+              "en": "A verb with its object or an adjective can be the subject: 学习很重要, 锻炼身体很有用. It needs no 的 or extra noun."
+            },
+            "pattern": "verb (+ object) + 很 + adjective"
+          },
+          "sentenceIds": [
+            "h3-u20-l2-s1",
+            "h3-u20-l2-s2",
+            "h3-u20-l2-s3",
+            "h3-u20-l2-s4",
+            "h3-u20-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-5.1-1",
+          "extraGrammarPointIds": [
+            "g25-3-5.1-2"
+          ]
+        },
+        {
+          "id": "h3-u20-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Igual y común",
+            "en": "Same and common"
+          },
+          "targetWordIds": [
+            "w-一样-yi1yang4",
+            "w-常见-chang2jian4",
+            "w-常用-chang2yong4",
+            "w-大小-da4xiao3",
+            "w-声音-sheng1yin1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u20-l3-use",
+            "title": {
+              "es": "A跟B一样: igual que",
+              "en": "A跟B一样: the same as"
+            },
+            "body": {
+              "es": "A跟B一样 dice que dos cosas son iguales: 我的手机跟你的一样. La negación es 不一样.",
+              "en": "A跟B一样 says two things are the same: 我的手机跟你的一样. The negative is 不一样."
+            },
+            "pattern": "A + 跟 + B + 一样"
+          },
+          "sentenceIds": [
+            "h3-u20-l3-s1",
+            "h3-u20-l3-s2",
+            "h3-u20-l3-s3",
+            "h3-u20-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.2.4-2",
+          "extraGrammarPointIds": [
+            "g25-3-6.2.4-3"
+          ]
+        },
+        {
+          "id": "h3-u20-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Vida, sorpresa y rumores",
+            "en": "Life, surprise and hearsay"
+          },
+          "targetWordIds": [
+            "w-生活-sheng1huo2",
+            "w-突然-tu1ran2",
+            "w-好多-hao3duo1",
+            "w-听说-ting1shuo1",
+            "w-相信-xiang1xin4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u20-l4-use",
+            "title": {
+              "es": "X什么(啊): reproche o negación",
+              "en": "X什么(啊): reproach or denial"
+            },
+            "body": {
+              "es": "Verbo o adjetivo + 什么 (啊) no pregunta: rechaza la idea. 急什么 significa «¿para qué tanta prisa?».",
+              "en": "Verb or adjective + 什么 (啊) is not a question: it rejects the idea. 急什么 means «what is the hurry?»."
+            },
+            "pattern": "verb / adjective + 什么 (啊)"
+          },
+          "sentenceIds": [
+            "h3-u20-l4-s1",
+            "h3-u20-l4-s2",
+            "h3-u20-l4-s3",
+            "h3-u20-l4-s4",
+            "h3-u20-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-4-8"
+        }
+      ]
+    },
+    {
+      "id": "h3-u21",
+      "slug": "topic-50",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 50,
+      "title": {
+        "es": "Parecer, creer y preguntar",
+        "en": "Seeming, believing and asking"
+      },
+      "icon": "💡",
+      "color": "blue",
+      "themes": [
+        "general",
+        "opinion",
+        "people"
+      ],
+      "requiresUnitId": "h3-u20",
+      "teacherTalk": {
+        "id": "h3-u21-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "以为 se usa para una creencia que resultó falsa: 我以为他不来了. 怎样 es la forma formal de «cómo». 别的 y 其他 señalan «otro».",
+          "en": "以为 is used for a belief that turned out false: 我以为他不来了. 怎样 is the formal «how». 别的 and 其他 mean «other»."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u21-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-21-s1",
+          "read3-21-s2",
+          "read3-21-s3",
+          "read3-21-s4",
+          "read3-21-s5",
+          "read3-21-s6",
+          "read3-21-s7"
+        ],
+        "dialogueId": "h3-u21-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u21-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Parecer y creer",
+            "en": "Seeming and believing"
+          },
+          "targetWordIds": [
+            "w-像-xiang4",
+            "w-信-xin4",
+            "w-以为-yi3wei2",
+            "w-遇到-yu4dao4",
+            "w-关注-guan1zhu4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u21-l1-use",
+            "title": {
+              "es": "Aposición",
+              "en": "Appositive phrase"
+            },
+            "body": {
+              "es": "Dos nombres seguidos que se refieren a lo mismo forman una aposición: 我的朋友小王 («mi amigo Xiao Wang»). Los dos son la misma persona.",
+              "en": "Two nouns in a row that refer to the same thing form an appositive: 我的朋友小王 («my friend Xiao Wang»). Both are the same person."
+            },
+            "pattern": "noun 1 + noun 2 (same referent)"
+          },
+          "sentenceIds": [
+            "h3-u21-l1-s1",
+            "h3-u21-l1-s2",
+            "h3-u21-l1-s3",
+            "h3-u21-l1-s4",
+            "h3-u21-l1-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-3.1.1-1"
+        },
+        {
+          "id": "h3-u21-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Cómo y otro",
+            "en": "How and other"
+          },
+          "targetWordIds": [
+            "w-怎样-zen3yang4",
+            "w-怎么办-zen3me5ban4",
+            "w-别的-bie2de5",
+            "w-其他-qi2ta1",
+            "w-坚持-jian1chi2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u21-l2-use",
+            "title": {
+              "es": "怎样: cómo",
+              "en": "怎样: how"
+            },
+            "body": {
+              "es": "怎样 pregunta cómo es algo o cómo se hace: 这个办法怎样？ Es más formal que 怎么样.",
+              "en": "怎样 asks what something is like or how it is done: 这个办法怎样？ It is more formal than 怎么样."
+            },
+            "pattern": "noun + 怎样？"
+          },
+          "sentenceIds": [
+            "h3-u21-l2-s1",
+            "h3-u21-l2-s2",
+            "h3-u21-l2-s3",
+            "h3-u21-l2-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.3.1-1",
+          "extraGrammarPointIds": [
+            "g25-3-6.1.1-1",
+            "g25-3-2.3.3-1"
+          ]
+        },
+        {
+          "id": "h3-u21-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Separar y repetir el verbo",
+            "en": "Separating and repeating the verb"
+          },
+          "targetWordIds": [
+            "w-分开-fen1kai1",
+            "w-家-jia1-2",
+            "w-头-tou2-2",
+            "w-只-zhi1-2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u21-l3-use",
+            "title": {
+              "es": "Verbo repetido: 说汉语说得很好",
+              "en": "Verb repeated: 说汉语说得很好"
+            },
+            "body": {
+              "es": "Cuando el verbo tiene objeto y además un complemento, se repite el verbo: 说汉语说得很好, 学汉语学了三年.",
+              "en": "When a verb has an object and also a complement, the verb repeats: 说汉语说得很好, 学汉语学了三年."
+            },
+            "pattern": "verb + object + verb + 得 / 了 + complement"
+          },
+          "sentenceIds": [
+            "h3-u21-l3-s1",
+            "h3-u21-l3-s2",
+            "h3-u21-l3-s3",
+            "h3-u21-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.2.7-1"
+        }
+      ]
+    },
+    {
+      "id": "h3-u22",
+      "slug": "topic-51",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 51,
+      "title": {
+        "es": "Estructuras para hablar con naturalidad",
+        "en": "Patterns for natural speech"
+      },
+      "icon": "🧠",
+      "color": "blue",
+      "themes": [
+        "general",
+        "opinion",
+        "emotion"
+      ],
+      "requiresUnitId": "h3-u21",
+      "teacherTalk": {
+        "id": "h3-u22-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Esta unidad no trae palabras nuevas: reúne estructuras que hacen el chino más natural, como los interrogativos que no preguntan (谁都知道), las negaciones fuertes (一点儿也不) y los verbos que acompañan (笑着说).",
+          "en": "This unit has no new words: it gathers patterns that make Chinese sound natural, such as question words that do not ask (谁都知道), strong negations (一点儿也不) and accompanying verbs (笑着说)."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u22-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-22-s1",
+          "read3-22-s2",
+          "read3-22-s3",
+          "read3-22-s4",
+          "read3-22-s5",
+          "read3-22-s6",
+          "read3-22-s7"
+        ],
+        "dialogueId": "h3-u22-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u22-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Interrogativos que no preguntan",
+            "en": "Question words that do not ask"
+          },
+          "targetWordIds": [],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u22-l1-use",
+            "title": {
+              "es": "Pronombres interrogativos sin preguntar: «cualquiera»",
+              "en": "Question words that do not ask: «any»"
+            },
+            "body": {
+              "es": "谁, 什么 y 哪儿 con 都 o 也 dicen «todo el mundo, todo, en todas partes»: 谁都知道. Si se repite el mismo interrogativo, ambos remiten a lo mismo: 你想吃什么就吃什么.",
+              "en": "谁, 什么 and 哪儿 with 都 or 也 mean «everyone, anything, anywhere»: 谁都知道. If the same question word repeats, both refer to the same thing: 你想吃什么就吃什么."
+            },
+            "pattern": "question word + 都 / 也 + verb"
+          },
+          "sentenceIds": [
+            "h3-u22-l1-s1",
+            "h3-u22-l1-s2",
+            "h3-u22-l1-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.3.1-2",
+          "extraGrammarPointIds": [
+            "g25-3-2.3.1-3"
+          ]
+        },
+        {
+          "id": "h3-u22-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Negaciones fuertes",
+            "en": "Strong negations"
+          },
+          "targetWordIds": [],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u22-l2-use",
+            "title": {
+              "es": "一……也 / 都 + 不 / 没",
+              "en": "一 … 也 / 都 + 不 / 没"
+            },
+            "body": {
+              "es": "一 + clasificador + 也 o 都 + 不 o 没 niega por completo: 一个字也不会写 («no sabe escribir ni un carácter»).",
+              "en": "一 + measure word + 也 or 都 + 不 or 没 negates completely: 一个字也不会写 («cannot write a single character»)."
+            },
+            "pattern": "一 + measure word + noun + 也 / 都 + 不 / 没 + verb"
+          },
+          "sentenceIds": [
+            "h3-u22-l2-s1",
+            "h3-u22-l2-s2",
+            "h3-u22-l2-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-4-4",
+          "extraGrammarPointIds": [
+            "g25-3-4-5",
+            "g25-3-3.2.2-6"
+          ]
+        },
+        {
+          "id": "h3-u22-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Conectores y finalidad",
+            "en": "Connectors and purpose"
+          },
+          "targetWordIds": [],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u22-l3-use",
+            "title": {
+              "es": "Conectores: 然后, 可是, 只要",
+              "en": "Connectors: 然后, 可是, 只要"
+            },
+            "body": {
+              "es": "然后 une dos pasos seguidos, 可是 opone dos ideas y 只要 pone una condición suficiente. Los demás conectores (只有, 不但, 而且, 如果, 可) siguen el mismo patrón.",
+              "en": "然后 joins two steps in sequence, 可是 contrasts two ideas and 只要 gives a sufficient condition. The other connectors (只有, 不但, 而且, 如果, 可) follow the same pattern."
+            },
+            "pattern": "A, 然后 + B"
+          },
+          "sentenceIds": [
+            "h3-u22-l3-s1",
+            "h3-u22-l3-s2",
+            "h3-u22-l3-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.7.2-1",
+          "extraGrammarPointIds": [
+            "g25-3-2.5.5-1",
+            "g25-3-6.3.8-1"
+          ]
+        },
+        {
+          "id": "h3-u22-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Continuar y acompañar",
+            "en": "Continuing and accompanying"
+          },
+          "targetWordIds": [],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u22-l4-use",
+            "title": {
+              "es": "Verbo + 下去 / 下来: continuar",
+              "en": "Verb + 下去 / 下来: continuing"
+            },
+            "body": {
+              "es": "下去 detrás de un verbo dice que la acción continúa hacia el futuro: 说下去, 坚持下去. 下来 la deja fijada desde el pasado.",
+              "en": "下去 after a verb says the action continues into the future: 说下去, 坚持下去. 下来 fixes it from the past."
+            },
+            "pattern": "verb + 下去"
+          },
+          "sentenceIds": [
+            "h3-u22-l4-s1",
+            "h3-u22-l4-s2",
+            "h3-u22-l4-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-5.3.2-3",
+          "extraGrammarPointIds": [
+            "g25-3-6.2.3-1"
+          ]
         }
       ]
     }

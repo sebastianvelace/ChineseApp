@@ -195,7 +195,7 @@ export const units = [
       { title: { es: "Médico y cultura", en: "Doctor and culture" }, words: "检查 住院 文化 照顾",
         note: { title: { es: "检查 y 住院", en: "检查 and 住院" }, body: { es: "检查 es revisar o hacerse un chequeo; 住院 es estar ingresado. 米 es el metro y 文化 la cultura.", en: "检查 is to check or have a check-up; 住院 is to be in hospital. 米 is the metre and 文化 is culture." }, pattern: "去医院 + 检查" },
         extra: [["我去医院检查身体。", "Voy al hospital a hacerme un chequeo.", "I am going to the hospital for a check-up."], ["他住院了。", "Está hospitalizado.", "He is in hospital."], ["这个房子有一百米。", "Esta casa mide cien metros.", "This house is a hundred metres long."], ["中国的文化很有意思。", "La cultura china es muy interesante.", "Chinese culture is very interesting."], ["妈妈照顾弟弟。", "Mi mamá cuida a mi hermano menor.", "Mom looks after my younger brother."]] },
-      { title: { es: "Planes y decisiones", en: "Plans and decisions" }, words: "打算 决定 选 选择 影响",
+      { title: { es: "Planes y decisiones", en: "Plans and decisions" }, words: "打算 决定 选择 影响",
         note: { title: { es: "打算 y 决定", en: "打算 and 决定" }, body: { es: "打算 es tener pensado hacer algo y 决定 es haberlo decidido. 选 y 选择 significan elegir; 影响 es influir.", en: "打算 is to plan to do something and 决定 is to have decided it. 选 and 选择 mean to choose; 影响 is to influence." }, pattern: "打算 / 决定 + verb" },
         extra: [["你打算做什么？", "¿Qué piensas hacer?", "What do you plan to do?"], ["我决定去北京。", "Decidí ir a Pekín.", "I have decided to go to Beijing."], ["我选这个。", "Elijo este.", "I choose this one."], ["你可以选择。", "Puedes elegir.", "You can choose."], ["雨会影响比赛。", "La lluvia afectará al partido.", "The rain will affect the match."]] },
     ],

@@ -8,7 +8,7 @@ Vocabulary and grammar rows are new material per level. Reading characters are c
 |---|---:|---:|---:|---:|---:|---:|
 | HSK 1 | 300/300 (100.0%) | 300/300 (100.0%) | 246/246 (100.0%) | 100/100 (100.0%) | 100/100 (100.0%) | 70/70 (100.0%) |
 | HSK 2 | 204/204 (100.0%) | 204/204 (100.0%) | 371/371 (100.0%) | 100/100 (100.0%) | 100/100 (100.0%) | 78/78 (100.0%) |
-| HSK 3 | 507/507 (100.0%) | 470/507 (92.7%) | 645/655 (98.5%) | 250/250 (100.0%) | 100/250 (40.0%) | 75/96 (78.1%) |
+| HSK 3 | 507/507 (100.0%) | 507/507 (100.0%) | 655/655 (100.0%) | 250/250 (100.0%) | 100/250 (40.0%) | 96/96 (100.0%) |
 | Everyday (HSK 1) | 300/300 (100.0%) | 300/300 (100.0%) | 246/246 (100.0%) | 100/100 (100.0%) | 100/100 (100.0%) | 70/70 (100.0%) |
 
 The first two levels share 100 writing characters. HSK 3 adds 150.
@@ -43,19 +43,14 @@ Exact simplified spelling overlap with the lexicon, per level.
 
 ### HSK 3
 
-- Vocabulary without a canonical introduction (37). 家、头、别的、不同、常见、常用、大小、分开、关注、好多、坚持、角、毛、难看、难听、奇怪、清楚、其他、认真、生活、声音、听说、突然、像、相信、信、选、以为、一样、有名、有用、遇到、怎么办、怎样、只、重要、主要
-- Reading characters missing from taught vocabulary (10). 持、楚、怪、活、坚、奇、清、突、重、主
+- Vocabulary without a canonical introduction (0). None.
+- Reading characters missing from taught vocabulary (0). None.
 - Writing characters without stroke assets (0). None.
 - Writing characters without a verified exercise and asset (150). 安、把、般、板、办、饱、报、北、被、必、变、冰、才、参、草、层、查、差、成、城、除、处、春、答、带、单、当、灯、典、调、定、丢、冬、段、而、耳、发、法、方、放、风、复、该、干、刚、更、共、故、瓜、海、合、河、护、化、换、活、或、级、急、加、假、讲、角、饺、节、结、借、斤、净、久、句、卡、渴、刻、空、哭、礼、李、力、练、凉、马、毛、目、南、难、努、怕、胖、片、平、瓶、其、汽、且、轻、秋、求、区、全、如、伞、山、勺、声、实、适、收、受、树、特、挺、图、闻、务、物、夏、相、香、响、向、心、信、行、须、选、牙、言、羊、阳、养、业、页、音、饮、应、用、又、于、育、咱、张、者、直、纸、种、重、主、助、总
-- Grammar points without complete evidence (21). `g25-3-2.3.1-1`, `g25-3-2.3.1-2`, `g25-3-2.3.1-3`, `g25-3-2.3.3-1`, `g25-3-2.5.5-1`, `g25-3-2.7.2-1`, `g25-3-3.1.1-1`, `g25-3-3.2.2-6`, `g25-3-3.2.2-8`, `g25-3-4-4`, `g25-3-4-5`, `g25-3-4-8`, `g25-3-5.1-1`, `g25-3-5.1-2`, `g25-3-5.3.2-3`, `g25-3-6.1.1-1`, `g25-3-6.2.3-1`, `g25-3-6.2.4-2`, `g25-3-6.2.4-3`, `g25-3-6.2.7-1`, `g25-3-6.3.8-1`
+- Grammar points without complete evidence (0). None.
 
 ### Duplicate introductions
 
-- `w-角-jiao3` in h25-u13-l4, h3-u14-l4
-- `w-毛-mao2` in h25-u13-l4, h3-u14-l4
-- `w-选-xuan3` in h25-u18-l3, h3-u12-l5
-- `角` in h25-u13-l4, h3-u14-l4
-- `毛` in h25-u13-l4, h3-u14-l4
-- `选` in h25-u18-l3, h3-u12-l5
+None.
 
 CI enforces full coverage through `COVERAGE_LEVEL` (default 2) with `COVERAGE_STRICT=1`.

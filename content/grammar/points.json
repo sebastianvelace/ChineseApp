@@ -11121,19 +11121,209 @@
       "id": "g25-3-2.3.1-1",
       "level": 3,
       "section": "2.3.1",
-      "officialText": "怎样"
+      "officialText": "怎样",
+      "title": {
+        "es": "怎样: cómo",
+        "en": "怎样: how"
+      },
+      "explanation": {
+        "es": "怎样 pregunta cómo es algo o cómo se hace: 这个办法怎样？ Es más formal que 怎么样.",
+        "en": "怎样 asks what something is like or how it is done: 这个办法怎样？ It is more formal than 怎么样."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo combines con 吗: 怎样吗 es incorrecto.",
+          "en": "Do not pair it with 吗: 怎样吗 is wrong."
+        }
+      ],
+      "patterns": [
+        "noun + 怎样？"
+      ],
+      "examples": [
+        "g25-3-2.3.1-1-example-1",
+        "g25-3-2.3.1-1-example-2",
+        "g25-3-2.3.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u21-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.1-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "怎样",
+            "怎么",
+            "什么"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.1-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "什么",
+            "怎样",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.1-1-example-3",
+          "blankAt": 4,
+          "options": [
+            "现在",
+            "今天",
+            "怎样"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.3.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.3.1-2",
       "level": 3,
       "section": "2.3.1",
-      "officialText": "疑问代词的非疑问用法：（1）任指用法：①疑问代词+都……②疑问代词+疑问代词"
+      "officialText": "疑问代词的非疑问用法：（1）任指用法：①疑问代词+都……②疑问代词+疑问代词",
+      "title": {
+        "es": "Pronombres interrogativos sin preguntar: «cualquiera»",
+        "en": "Question words that do not ask: «any»"
+      },
+      "explanation": {
+        "es": "谁, 什么 y 哪儿 con 都 o 也 dicen «todo el mundo, todo, en todas partes»: 谁都知道. Si se repite el mismo interrogativo, ambos remiten a lo mismo: 你想吃什么就吃什么.",
+        "en": "谁, 什么 and 哪儿 with 都 or 也 mean «everyone, anything, anywhere»: 谁都知道. If the same question word repeats, both refer to the same thing: 你想吃什么就吃什么."
+      },
+      "commonErrors": [
+        {
+          "es": "No lleva signo de pregunta: no es una pregunta.",
+          "en": "No question mark: it is not a question."
+        }
+      ],
+      "patterns": [
+        "question word + 都 / 也 + verb",
+        "…什么 + 就 + …什么"
+      ],
+      "examples": [
+        "g25-3-2.3.1-2-example-1",
+        "g25-3-2.3.1-2-example-2",
+        "g25-3-2.3.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u22-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.1-2-example-1",
+          "blankAt": 0,
+          "options": [
+            "谁",
+            "有",
+            "一"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.1-2-example-2",
+          "blankAt": 3,
+          "options": [
+            "一",
+            "什么",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.1-2-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "哪儿"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.3.1-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.3.1-3",
       "level": 3,
       "section": "2.3.1",
-      "officialText": "（2）不定指用法"
+      "officialText": "（2）不定指用法",
+      "title": {
+        "es": "Pronombres interrogativos indefinidos: «algo, alguien»",
+        "en": "Indefinite question words: «some»"
+      },
+      "explanation": {
+        "es": "谁, 什么 y 哪儿 también pueden significar «alguien, algo, algún sitio» cuando no se pregunta por algo concreto: 我好像在哪儿见过他.",
+        "en": "谁, 什么 and 哪儿 can also mean «someone, something, somewhere» when nothing specific is being asked: 我好像在哪儿见过他."
+      },
+      "commonErrors": [
+        {
+          "es": "El tono decide: con 吗 pregunta, sin 吗 suele ser indefinido.",
+          "en": "Tone decides: with 吗 it asks, without it it is often indefinite."
+        }
+      ],
+      "patterns": [
+        "…哪儿 / 什么 / 谁 …"
+      ],
+      "examples": [
+        "g25-3-2.3.1-3-example-1",
+        "g25-3-2.3.1-3-example-2",
+        "g25-3-2.3.1-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u22-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.1-3-example-1",
+          "blankAt": 3,
+          "options": [
+            "哪儿",
+            "怎么",
+            "几"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.1-3-example-2",
+          "blankAt": 4,
+          "options": [
+            "几",
+            "什么",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.1-3-example-3",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "也",
+            "谁"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.3.1-3-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.3.2-1",
@@ -11209,7 +11399,70 @@
       "id": "g25-3-2.3.3-1",
       "level": 3,
       "section": "2.3.3",
-      "officialText": "别的、其他"
+      "officialText": "别的、其他",
+      "title": {
+        "es": "别的 y 其他: otro",
+        "en": "别的 and 其他: other"
+      },
+      "explanation": {
+        "es": "别的 y 其他 señalan lo que no es lo ya nombrado: 别的问题, 其他人. 别的suele ir sin nombre: 想看看别的.",
+        "en": "别的 and 其他 point to what is not already named: 别的问题, 其他人. 别的 often stands alone: 想看看别的."
+      },
+      "commonErrors": [
+        {
+          "es": "No los uses con números: 其他两个 es poco natural.",
+          "en": "Do not use them with numbers: 其他两个 is unnatural."
+        }
+      ],
+      "patterns": [
+        "别的 / 其他 + noun"
+      ],
+      "examples": [
+        "g25-3-2.3.3-1-example-1",
+        "g25-3-2.3.3-1-example-2",
+        "g25-3-2.3.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u21-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.3-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "别的",
+            "自己",
+            "别人"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.3-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "别人",
+            "其他",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.3-1-example-3",
+          "blankAt": 7,
+          "options": [
+            "现在",
+            "今天",
+            "别的"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.3.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.4.1-1",
@@ -11771,7 +12024,70 @@
       "id": "g25-3-2.5.5-1",
       "level": 3,
       "section": "2.5.5",
-      "officialText": "一边"
+      "officialText": "一边",
+      "title": {
+        "es": "一边: a la vez",
+        "en": "一边: at the same time"
+      },
+      "explanation": {
+        "es": "一边 delante de un verbo dice que se hace a la vez que otra cosa: 他一边说，一边笑. Casi siempre aparece dos veces.",
+        "en": "一边 before a verb says it is done while something else is done: 他一边说，一边笑. It almost always appears twice."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo uses con estados: 一边累 es incorrecto.",
+          "en": "Do not use it with states: 一边累 is wrong."
+        }
+      ],
+      "patterns": [
+        "一边 + verb 1, 一边 + verb 2"
+      ],
+      "examples": [
+        "g25-3-2.5.5-1-example-1",
+        "g25-3-2.5.5-1-example-2",
+        "g25-3-2.5.5-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u22-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.5-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "一边",
+            "又",
+            "还"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.5-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "还",
+            "一边",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.5-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "一边"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.5.5-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.5.6-1",
@@ -12405,7 +12721,72 @@
       "id": "g25-3-2.7.2-1",
       "level": 3,
       "section": "2.7.2",
-      "officialText": "只有、只要、不但、而且、如果、可1、可是、然后"
+      "officialText": "只有、只要、不但、而且、如果、可1、可是、然后",
+      "title": {
+        "es": "Conectores: 然后, 可是, 只要",
+        "en": "Connectors: 然后, 可是, 只要"
+      },
+      "explanation": {
+        "es": "然后 une dos pasos seguidos, 可是 opone dos ideas y 只要 pone una condición suficiente. Los demás conectores (只有, 不但, 而且, 如果, 可) siguen el mismo patrón.",
+        "en": "然后 joins two steps in sequence, 可是 contrasts two ideas and 只要 gives a sufficient condition. The other connectors (只有, 不但, 而且, 如果, 可) follow the same pattern."
+      },
+      "commonErrors": [
+        {
+          "es": "No repitas dos conectores del mismo tipo: 因为……所以 ya es una pareja.",
+          "en": "Do not stack two connectors of one kind: 因为 … 所以 is already a pair."
+        }
+      ],
+      "patterns": [
+        "A, 然后 + B",
+        "A, 可是 + B",
+        "只要 + A, 就 + B"
+      ],
+      "examples": [
+        "g25-3-2.7.2-1-example-1",
+        "g25-3-2.7.2-1-example-2",
+        "g25-3-2.7.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u22-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.7.2-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "然后",
+            "所以",
+            "因为"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.7.2-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "因为",
+            "可是",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.7.2-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "只要"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.7.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.8.1-1",
@@ -12480,7 +12861,70 @@
       "id": "g25-3-3.1.1-1",
       "level": 3,
       "section": "3.1.1",
-      "officialText": "同位短语"
+      "officialText": "同位短语",
+      "title": {
+        "es": "Aposición",
+        "en": "Appositive phrase"
+      },
+      "explanation": {
+        "es": "Dos nombres seguidos que se refieren a lo mismo forman una aposición: 我的朋友小王 («mi amigo Xiao Wang»). Los dos son la misma persona.",
+        "en": "Two nouns in a row that refer to the same thing form an appositive: 我的朋友小王 («my friend Xiao Wang»). Both are the same person."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas 的 entre los dos: 朋友的小王 cambia el sentido.",
+          "en": "Do not put 的 between them: 朋友的小王 changes the meaning."
+        }
+      ],
+      "patterns": [
+        "noun 1 + noun 2 (same referent)"
+      ],
+      "examples": [
+        "g25-3-3.1.1-1-example-1",
+        "g25-3-3.1.1-1-example-2",
+        "g25-3-3.1.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u21-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.1.1-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "朋友",
+            "同学",
+            "老人"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.1.1-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "老人",
+            "先生",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.1.1-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "现在",
+            "今天",
+            "校长"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-3.1.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-3.1.1-2",
@@ -13038,7 +13482,70 @@
       "id": "g25-3-3.2.2-6",
       "level": 3,
       "section": "3.2.2",
-      "officialText": "看上去"
+      "officialText": "看上去",
+      "title": {
+        "es": "看上去: parece",
+        "en": "看上去: seems"
+      },
+      "explanation": {
+        "es": "看上去 significa lo mismo que 看起来: describe cómo parece algo a primera vista. 他看上去很年轻.",
+        "en": "看上去 means the same as 看起来: it describes how something looks at first sight. 他看上去很年轻."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo confundas con 看来, que saca una conclusión.",
+          "en": "Do not confuse it with 看来, which draws a conclusion."
+        }
+      ],
+      "patterns": [
+        "subject + 看上去 + adjective"
+      ],
+      "examples": [
+        "g25-3-3.2.2-6-example-1",
+        "g25-3-3.2.2-6-example-2",
+        "g25-3-3.2.2-6-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u22-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-6-example-1",
+          "blankAt": 2,
+          "options": [
+            "上去",
+            "回来",
+            "下去"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-6-example-2",
+          "blankAt": 3,
+          "options": [
+            "下去",
+            "上去",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-6-example-3",
+          "blankAt": 2,
+          "options": [
+            "现在",
+            "今天",
+            "上去"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-3.2.2-6-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-3.2.2-7",
@@ -13113,7 +13620,70 @@
       "id": "g25-3-3.2.2-8",
       "level": 3,
       "section": "3.2.2",
-      "officialText": "不怎么样"
+      "officialText": "不怎么样",
+      "title": {
+        "es": "不怎么样: no muy bueno",
+        "en": "不怎么样: not so great"
+      },
+      "explanation": {
+        "es": "不怎么样 va al final y dice con suavidad que algo no es muy bueno: 这个饭馆不怎么样.",
+        "en": "不怎么样 goes at the end and says mildly that something is not very good: 这个饭馆不怎么样."
+      },
+      "commonErrors": [
+        {
+          "es": "No añadas 很: 很不怎么样 es incorrecto.",
+          "en": "Do not add 很: 很不怎么样 is wrong."
+        }
+      ],
+      "patterns": [
+        "noun + 不怎么样"
+      ],
+      "examples": [
+        "g25-3-3.2.2-8-example-1",
+        "g25-3-3.2.2-8-example-2",
+        "g25-3-3.2.2-8-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u20-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-8-example-1",
+          "blankAt": 3,
+          "options": [
+            "怎么样",
+            "怎么",
+            "什么"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-8-example-2",
+          "blankAt": 4,
+          "options": [
+            "什么",
+            "怎么样",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-8-example-3",
+          "blankAt": 4,
+          "options": [
+            "现在",
+            "今天",
+            "怎么样"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-3.2.2-8-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-4-1",
@@ -13327,13 +13897,139 @@
       "id": "g25-3-4-4",
       "level": 3,
       "section": "4",
-      "officialText": "一……也/都+不/没……"
+      "officialText": "一……也/都+不/没……",
+      "title": {
+        "es": "一……也 / 都 + 不 / 没",
+        "en": "一 … 也 / 都 + 不 / 没"
+      },
+      "explanation": {
+        "es": "一 + clasificador + 也 o 都 + 不 o 没 niega por completo: 一个字也不会写 («no sabe escribir ni un carácter»).",
+        "en": "一 + measure word + 也 or 都 + 不 or 没 negates completely: 一个字也不会写 («cannot write a single character»)."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas 很: 很一个字也不会 es incorrecto.",
+          "en": "Do not add 很: 很一个字也不会 is wrong."
+        }
+      ],
+      "patterns": [
+        "一 + measure word + noun + 也 / 都 + 不 / 没 + verb"
+      ],
+      "examples": [
+        "g25-3-4-4-example-1",
+        "g25-3-4-4-example-2",
+        "g25-3-4-4-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u22-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-4-example-1",
+          "blankAt": 4,
+          "options": [
+            "也",
+            "还",
+            "就"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-4-example-2",
+          "blankAt": 4,
+          "options": [
+            "就",
+            "也",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-4-example-3",
+          "blankAt": 3,
+          "options": [
+            "很",
+            "也",
+            "都"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-4-4-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-4-5",
       "level": 3,
       "section": "4",
-      "officialText": "一点儿也不"
+      "officialText": "一点儿也不",
+      "title": {
+        "es": "一点儿也不: nada en absoluto",
+        "en": "一点儿也不: not at all"
+      },
+      "explanation": {
+        "es": "一点儿也不 + adjetivo o verbo niega del todo: 我一点儿也不累 («no estoy nada cansado»).",
+        "en": "一点儿也不 + adjective or verb denies entirely: 我一点儿也不累 («I am not tired at all»)."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo uses con 没: para el pasado, 一点儿也没.",
+          "en": "Do not use it with 没: for the past use 一点儿也没."
+        }
+      ],
+      "patterns": [
+        "一点儿也不 + adjective / verb"
+      ],
+      "examples": [
+        "g25-3-4-5-example-1",
+        "g25-3-4-5-example-2",
+        "g25-3-4-5-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u22-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-5-example-1",
+          "blankAt": 2,
+          "options": [
+            "也",
+            "还",
+            "就"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-5-example-2",
+          "blankAt": 3,
+          "options": [
+            "就",
+            "也",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-5-example-3",
+          "blankAt": 2,
+          "options": [
+            "很",
+            "都",
+            "也"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-4-5-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-4-6",
@@ -13478,7 +14174,70 @@
       "id": "g25-3-4-8",
       "level": 3,
       "section": "4",
-      "officialText": "X什么（啊）"
+      "officialText": "X什么（啊）",
+      "title": {
+        "es": "X什么(啊): reproche o negación",
+        "en": "X什么(啊): reproach or denial"
+      },
+      "explanation": {
+        "es": "Verbo o adjetivo + 什么 (啊) no pregunta: rechaza la idea. 急什么 significa «¿para qué tanta prisa?».",
+        "en": "Verb or adjective + 什么 (啊) is not a question: it rejects the idea. 急什么 means «what is the hurry?»."
+      },
+      "commonErrors": [
+        {
+          "es": "Es coloquial: no lo uses con superiores.",
+          "en": "It is colloquial: do not use it with superiors."
+        }
+      ],
+      "patterns": [
+        "verb / adjective + 什么 (啊)"
+      ],
+      "examples": [
+        "g25-3-4-8-example-1",
+        "g25-3-4-8-example-2",
+        "g25-3-4-8-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u20-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-8-example-1",
+          "blankAt": 1,
+          "options": [
+            "什么",
+            "怎么",
+            "为什么"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-8-example-2",
+          "blankAt": 1,
+          "options": [
+            "为什么",
+            "什么",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-8-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "什么"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-4-8-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-4-9",
@@ -13624,13 +14383,140 @@
       "id": "g25-3-5.1-1",
       "level": 3,
       "section": "5.1",
-      "officialText": "动词或动词性短语、形容词或形容词性短语作主语"
+      "officialText": "动词或动词性短语、形容词或形容词性短语作主语",
+      "title": {
+        "es": "Verbo o adjetivo como sujeto",
+        "en": "A verb or adjective as subject"
+      },
+      "explanation": {
+        "es": "Un verbo con su objeto o un adjetivo puede ser el sujeto: 学习很重要, 锻炼身体很有用. No necesita 的 ni otro nombre.",
+        "en": "A verb with its object or an adjective can be the subject: 学习很重要, 锻炼身体很有用. It needs no 的 or extra noun."
+      },
+      "commonErrors": [
+        {
+          "es": "No añadas 的 tras el verbo: 学习的很重要 cambia el sentido.",
+          "en": "Do not add 的 after the verb: 学习的很重要 changes the meaning."
+        }
+      ],
+      "patterns": [
+        "verb (+ object) + 很 + adjective",
+        "adjective + 是 + …"
+      ],
+      "examples": [
+        "g25-3-5.1-1-example-1",
+        "g25-3-5.1-1-example-2",
+        "g25-3-5.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u20-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.1-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "重要",
+            "主要",
+            "不同"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.1-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "不同",
+            "有用",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.1-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "认真"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-5.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-5.1-2",
       "level": 3,
       "section": "5.1",
-      "officialText": "主谓短语作主语"
+      "officialText": "主谓短语作主语",
+      "title": {
+        "es": "Una oración como sujeto",
+        "en": "A clause as subject"
+      },
+      "explanation": {
+        "es": "Una oración entera, a menudo con la forma A不A, puede ser el sujeto de la frase: 他来不来不重要.",
+        "en": "A whole clause, often in the A不A form, can be the subject of a sentence: 他来不来不重要."
+      },
+      "commonErrors": [
+        {
+          "es": "No añadas 是 entre la oración sujeto y el predicado.",
+          "en": "Do not add 是 between the subject clause and the predicate."
+        }
+      ],
+      "patterns": [
+        "clause + predicate"
+      ],
+      "examples": [
+        "g25-3-5.1-2-example-1",
+        "g25-3-5.1-2-example-2",
+        "g25-3-5.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u20-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.1-2-example-1",
+          "blankAt": 5,
+          "options": [
+            "重要",
+            "有用",
+            "不同"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.1-2-example-2",
+          "blankAt": 4,
+          "options": [
+            "不同",
+            "主要",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.1-2-example-3",
+          "blankAt": 4,
+          "options": [
+            "现在",
+            "今天",
+            "没有"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-5.1-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-5.2-1",
@@ -13913,7 +14799,71 @@
       "id": "g25-3-5.3.2-3",
       "level": 3,
       "section": "5.3.2",
-      "officialText": "（3）表示动作行为的持续：动词+下去/下来"
+      "officialText": "（3）表示动作行为的持续：动词+下去/下来",
+      "title": {
+        "es": "Verbo + 下去 / 下来: continuar",
+        "en": "Verb + 下去 / 下来: continuing"
+      },
+      "explanation": {
+        "es": "下去 detrás de un verbo dice que la acción continúa hacia el futuro: 说下去, 坚持下去. 下来 la deja fijada desde el pasado.",
+        "en": "下去 after a verb says the action continues into the future: 说下去, 坚持下去. 下来 fixes it from the past."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo uses con verbos puntuales: 到下去 es incorrecto.",
+          "en": "Do not use it with instant verbs: 到下去 is wrong."
+        }
+      ],
+      "patterns": [
+        "verb + 下去",
+        "verb + 下来"
+      ],
+      "examples": [
+        "g25-3-5.3.2-3-example-1",
+        "g25-3-5.3.2-3-example-2",
+        "g25-3-5.3.2-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u22-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.2-3-example-1",
+          "blankAt": 3,
+          "options": [
+            "下去",
+            "起来",
+            "回来"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.2-3-example-2",
+          "blankAt": 3,
+          "options": [
+            "回来",
+            "下去",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.2-3-example-3",
+          "blankAt": 4,
+          "options": [
+            "现在",
+            "今天",
+            "下去"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-5.3.2-3-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-5.3.3-1",
@@ -14196,7 +15146,70 @@
       "id": "g25-3-6.1.1-1",
       "level": 3,
       "section": "6.1.1",
-      "officialText": "“怎样+动词”的特指问句"
+      "officialText": "“怎样+动词”的特指问句",
+      "title": {
+        "es": "怎样 + verbo: ¿de qué modo?",
+        "en": "怎样 + verb: in what way?"
+      },
+      "explanation": {
+        "es": "怎样 delante de un verbo pregunta por el modo de hacer algo: 你们怎样学习汉语？",
+        "en": "怎样 before a verb asks how something is done: 你们怎样学习汉语？"
+      },
+      "commonErrors": [
+        {
+          "es": "怎样 va delante del verbo, no al final.",
+          "en": "怎样 goes before the verb, not at the end."
+        }
+      ],
+      "patterns": [
+        "subject + 怎样 + verb？"
+      ],
+      "examples": [
+        "g25-3-6.1.1-1-example-1",
+        "g25-3-6.1.1-1-example-2",
+        "g25-3-6.1.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u21-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.1.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "怎样",
+            "哪儿",
+            "几"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.1.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "几",
+            "怎样",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.1.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "怎样"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.1.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.1.2-1",
@@ -14616,7 +15629,70 @@
       "id": "g25-3-6.2.3-1",
       "level": 3,
       "section": "6.2.3",
-      "officialText": "“着”表示动作的伴随：动词1+着+动词2"
+      "officialText": "“着”表示动作的伴随：动词1+着+动词2",
+      "title": {
+        "es": "着: acción que acompaña",
+        "en": "着: an accompanying action"
+      },
+      "explanation": {
+        "es": "Verbo 1 + 着 + verbo 2 dice cómo o en qué estado se hace la segunda acción: 孩子哭着找妈妈 («el niño busca llorando a su mamá»).",
+        "en": "Verb 1 + 着 + verb 2 says in what way or state the second action is done: 孩子哭着找妈妈 («the child cries as it looks for Mom»)."
+      },
+      "commonErrors": [
+        {
+          "es": "El primer verbo es el modo, no la acción principal.",
+          "en": "The first verb is the manner, not the main action."
+        }
+      ],
+      "patterns": [
+        "verb 1 + 着 + verb 2"
+      ],
+      "examples": [
+        "g25-3-6.2.3-1-example-1",
+        "g25-3-6.2.3-1-example-2",
+        "g25-3-6.2.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u22-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.3-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "着",
+            "了",
+            "过"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.3-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "过",
+            "着",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.3-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "很",
+            "也",
+            "着"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.2.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.2.4-1",
@@ -14691,13 +15767,139 @@
       "id": "g25-3-6.2.4-2",
       "level": 3,
       "section": "6.2.4",
-      "officialText": "（2）A跟B一样"
+      "officialText": "（2）A跟B一样",
+      "title": {
+        "es": "A跟B一样: igual que",
+        "en": "A跟B一样: the same as"
+      },
+      "explanation": {
+        "es": "A跟B一样 dice que dos cosas son iguales: 我的手机跟你的一样. La negación es 不一样.",
+        "en": "A跟B一样 says two things are the same: 我的手机跟你的一样. The negative is 不一样."
+      },
+      "commonErrors": [
+        {
+          "es": "Para negar usa 不一样, no 没一样.",
+          "en": "Negate with 不一样, not 没一样."
+        }
+      ],
+      "patterns": [
+        "A + 跟 + B + 一样"
+      ],
+      "examples": [
+        "g25-3-6.2.4-2-example-1",
+        "g25-3-6.2.4-2-example-2",
+        "g25-3-6.2.4-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u20-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-2-example-1",
+          "blankAt": 6,
+          "options": [
+            "一样",
+            "已经",
+            "可能"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-2-example-2",
+          "blankAt": 3,
+          "options": [
+            "可能",
+            "一样",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-2-example-3",
+          "blankAt": 6,
+          "options": [
+            "现在",
+            "今天",
+            "一样"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.2.4-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.2.4-3",
       "level": 3,
       "section": "6.2.4",
-      "officialText": "（3）A跟B一样+形容词"
+      "officialText": "（3）A跟B一样+形容词",
+      "title": {
+        "es": "A跟B一样 + adjetivo",
+        "en": "A跟B一样 + adjective"
+      },
+      "explanation": {
+        "es": "Si se añade un adjetivo, se dice en qué son iguales: 我跟他一样高 («soy tan alto como él»).",
+        "en": "Adding an adjective says in what way they are the same: 我跟他一样高 («I am as tall as he is»)."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas 很 delante del adjetivo.",
+          "en": "Do not put 很 before the adjective."
+        }
+      ],
+      "patterns": [
+        "A + 跟 + B + 一样 + adjective"
+      ],
+      "examples": [
+        "g25-3-6.2.4-3-example-1",
+        "g25-3-6.2.4-3-example-2",
+        "g25-3-6.2.4-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u20-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-3-example-1",
+          "blankAt": 3,
+          "options": [
+            "一样",
+            "已经",
+            "可能"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-3-example-2",
+          "blankAt": 4,
+          "options": [
+            "可能",
+            "一样",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-3-example-3",
+          "blankAt": 3,
+          "options": [
+            "现在",
+            "明天",
+            "一样"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.2.4-3-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.2.4-4",
@@ -15050,7 +16252,70 @@
       "id": "g25-3-6.2.7-1",
       "level": 3,
       "section": "6.2.7",
-      "officialText": "主语+动词+宾语+动词+补语"
+      "officialText": "主语+动词+宾语+动词+补语",
+      "title": {
+        "es": "Verbo repetido: 说汉语说得很好",
+        "en": "Verb repeated: 说汉语说得很好"
+      },
+      "explanation": {
+        "es": "Cuando el verbo tiene objeto y además un complemento, se repite el verbo: 说汉语说得很好, 学汉语学了三年.",
+        "en": "When a verb has an object and also a complement, the verb repeats: 说汉语说得很好, 学汉语学了三年."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas el complemento tras el objeto: 说汉语得很好 es incorrecto.",
+          "en": "Do not put the complement after the object: 说汉语得很好 is wrong."
+        }
+      ],
+      "patterns": [
+        "verb + object + verb + 得 / 了 + complement"
+      ],
+      "examples": [
+        "g25-3-6.2.7-1-example-1",
+        "g25-3-6.2.7-1-example-2",
+        "g25-3-6.2.7-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u21-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.7-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "说",
+            "看",
+            "做"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.7-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "做",
+            "学",
+            "写"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.7-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "写",
+            "很",
+            "打"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.2.7-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.1-1",
@@ -15815,7 +17080,70 @@
       "id": "g25-3-6.3.8-1",
       "level": 3,
       "section": "6.3.8",
-      "officialText": "为了……，……"
+      "officialText": "为了……，……",
+      "title": {
+        "es": "为了……，……",
+        "en": "为了 …, …"
+      },
+      "explanation": {
+        "es": "为了 + objetivo, + acción dice para qué se hace algo: 为了身体健康，他每天锻炼. El objetivo va primero.",
+        "en": "为了 + goal, + action says what something is done for: 为了身体健康，他每天锻炼. The goal comes first."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo uses para una causa pasada: eso es 因为.",
+          "en": "Do not use it for a past cause: that is 因为."
+        }
+      ],
+      "patterns": [
+        "为了 + goal, + action"
+      ],
+      "examples": [
+        "g25-3-6.3.8-1-example-1",
+        "g25-3-6.3.8-1-example-2",
+        "g25-3-6.3.8-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u22-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.8-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "为了",
+            "因为",
+            "所以"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.8-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "所以",
+            "为了",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.8-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "为了"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.8-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.9-1",

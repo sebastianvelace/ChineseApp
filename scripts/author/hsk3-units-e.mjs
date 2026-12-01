@@ -234,7 +234,7 @@ export const units = [
       { title: { es: "Tarjetas y pagos", en: "Cards and payments" }, words: "换 卡 信用卡 银行卡 一共",
         note: { title: { es: "卡", en: "卡" }, body: { es: "卡 es «tarjeta»: 信用卡 es la de crédito y 银行卡 la bancaria. 一共 suma el total de lo comprado.", en: "卡 is «card»: 信用卡 is a credit card and 银行卡 a bank card. 一共 adds up the total of what was bought." }, pattern: "一共 + amount" },
         extra: [["我想换一件衣服。", "Quiero cambiar una prenda.", "I would like to exchange a piece of clothing."], ["请给我看一下你的卡。", "Muéstreme su tarjeta, por favor.", "Please show me your card."], ["我有信用卡。", "Tengo tarjeta de crédito.", "I have a credit card."], ["银行卡在钱包里。", "La tarjeta bancaria está en la cartera.", "The bank card is in my wallet."], ["一共五十块。", "En total son cincuenta yuanes.", "That is fifty yuan altogether."]] },
-      { title: { es: "Pesos y dinero", en: "Weights and money" }, words: "公斤 斤 角 毛 遍",
+      { title: { es: "Pesos y dinero", en: "Weights and money" }, words: "公斤 斤 遍",
         note: { title: { es: "斤 y 公斤", en: "斤 and 公斤" }, body: { es: "公斤 es el kilogramo y 斤 es medio kilo. 角 y 毛 son décimas de yuan: 五毛 = 5 mao.", en: "公斤 is the kilogram and 斤 is half a kilo. 角 and 毛 are tenths of a yuan: 五毛 = 5 mao." }, pattern: "number + 斤 / 公斤" },
         extra: [["这个西瓜两公斤。", "Esta sandía pesa dos kilos.", "This watermelon weighs two kilograms."], ["一斤苹果多少钱？", "¿Cuánto cuesta medio kilo de manzanas?", "How much is half a kilo of apples?"], ["这个五毛钱。", "Esto cuesta cincuenta céntimos.", "This costs five mao."], ["我买了两斤香蕉。", "Compré un kilo de plátanos.", "I bought a kilo of bananas."]] },
       { title: { es: "Cartas, tipos y sonidos", en: "Letters, kinds and sounds" }, words: "张 封 种 段 声", point: "g25-3-2.4.2-1", morePoints: ["g25-3-2.4.3-1"],
