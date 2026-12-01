@@ -73,5 +73,10 @@ test("HSK 2 reader shows HSK 2 filter and badge without missing-stroke 404s", as
   await expect(page.getByText("HSK 2", { exact: true }).first()).toBeVisible();
   await page.locator(".reader-word", { hasText: "疼" }).first().click();
   await expect(page.getByRole("dialog", { name: "Word" })).toBeVisible();
+  await page.getByRole("button", { name: "Close" }).click();
+  await expect(page.getByText("妈妈去哪儿买药？", { exact: true })).toBeVisible();
+  await page.getByRole("group", { name: "Answer options" }).getByRole("button").first().click();
+  await page.getByRole("button", { name: "Check", exact: true }).click();
+  await expect(page.getByRole("status").filter({ hasText: "Correct" })).toContainText("药店");
   expect(badResponses).toEqual([]);
 });

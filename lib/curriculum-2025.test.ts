@@ -133,8 +133,9 @@ test("HSK 2 (hsk2-2025) teaches all 204 syllabus entries in 11 units with readin
 
     const graded = readingsForUnit(unit.id).find((reading) => reading.id.startsWith("read2-"));
     assert.ok(graded, unit.id);
+    assert.ok(graded.question, `${graded.id} missing comprehension question`);
     const length = graded.sentences.flatMap(({ hanzi }) => [...hanzi.matchAll(/\p{Script=Han}/gu)]).length;
-    assert.ok(length >= 60 && length <= 150, graded.id);
+    assert.ok(length >= 100 && length <= 250, graded.id);
     assert.ok(knownRatio(graded, knownThrough(unit.id)) >= 0.98, graded.id);
 
     for (const lesson of unit.lessons) {

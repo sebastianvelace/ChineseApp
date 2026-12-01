@@ -35,18 +35,26 @@ test("unit 1 has a reading at its end", () => {
   assert.equal(readingsForUnit("hsk1-u01")[0]?.id, "read-hello");
 });
 
-test("every reading linked after unit 10 has 60–150 Han characters with at most 2% glossed tokens", () => {
+test("every reading linked after unit 10 matches its level length (60–150 HSK 1, 100–250 HSK 2) with at most 2% glossed tokens", () => {
+  const hsk2Ids = new Set<string>();
   for (const unit of allUnits().filter(({ order }) => order >= 11)) {
     const known = knownThrough(unit.id);
     for (const reading of readingsForUnit(unit.id)) {
+      const level = readingHskLevel(reading.level);
+      const [minChars, maxChars] = level === 2 ? [100, 250] : [60, 150];
       const length = reading.sentences.flatMap(({ hanzi }) => [...hanzi.matchAll(/\p{Script=Han}/gu)]).length;
-      assert.ok(length >= 60 && length <= 150, `${unit.id} ${reading.id}: ${length} Han characters`);
+      assert.ok(length >= minChars && length <= maxChars, `${unit.id} ${reading.id}: ${length} Han characters (expected ${minChars}–${maxChars})`);
       const words = reading.sentences.flatMap(({ tokens }) => tokens).filter(({ kind, text }) => kind !== "punct" && !isName(text));
       const glossed = words.filter(({ text }) => reading.glosses?.[text]);
       assert.ok(glossed.length <= words.length * .02, `${unit.id} ${reading.id}: ${glossed.length}/${words.length} glossed`);
       assert.ok(knownRatio(reading, known) >= .98, `${unit.id} ${reading.id} vocabulary`);
+      if (level === 2) {
+        hsk2Ids.add(reading.id);
+        assert.ok(reading.question && reading.question.choices.length === 3, `${reading.id} missing 3-choice question`);
+      }
     }
   }
+  assert.ok(hsk2Ids.size >= 24, `expected at least 24 HSK 2 readings, found ${hsk2Ids.size}`);
 });
 
 test("traditional conversion changes only characters that differ", () => {
