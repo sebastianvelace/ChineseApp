@@ -1,9 +1,32 @@
 "use client";
 
 import { Check, Volume2, X } from "lucide-react";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { SpeechButton } from "@/components/SpeechButton";
-import { advanceExam, answersToPass, examItems, examPosition, expireExam, reviewExam, scoreExam, startExam, UNIT_EXAM_PASS, type Choice, type Exam, type ExamMode } from "@/lib/exam";
+import { StrokePad } from "@/components/StrokePad";
+import { getLearnable } from "@/lib/content";
+import {
+  advanceExam,
+  answersToPass,
+  examCounts,
+  examEstimatedScores,
+  examItems,
+  examPosition,
+  examRecommendations,
+  examTimedMinutes,
+  expireExam,
+  isWriting,
+  reviewExam,
+  scoreExam,
+  startExam,
+  UNIT_EXAM_PASS,
+  type Choice,
+  type Exam,
+  type ExamItem,
+  type ExamMode,
+  type WrittenAnswer,
+} from "@/lib/exam";
 import type { Locale, Localized, MandarinText } from "@/lib/types";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
@@ -67,25 +90,60 @@ function AudioCue({ text, timed }: { text: string; timed: boolean }) {
   );
 }
 
-function Prompt({ text, blankAt }: { text: MandarinText; blankAt?: number }) {
+function Prompt({
+  text,
+  blankAt,
+  blankCharIndex,
+  blankPinyin,
+  hidePinyin = false,
+}: {
+  text: MandarinText;
+  blankAt?: number;
+  blankCharIndex?: number;
+  blankPinyin?: string;
+  hidePinyin?: boolean;
+}) {
   if (blankAt === undefined) {
-    return <div lang="zh-CN"><p className="text-muted">{text.pinyin}</p><p className="text-2xl font-medium">{text.hanzi}</p></div>;
+    return (
+      <div lang="zh-CN">
+        {!hidePinyin && text.pinyin ? <p className="text-muted">{text.pinyin}</p> : null}
+        <p className="text-2xl font-medium">{text.hanzi}</p>
+      </div>
+    );
   }
   const tokens = text.tokens ?? [];
   const blankIndex = tokens.flatMap((token, index) => token.kind === "punct" ? [] : [index])[blankAt];
-  return <div lang="zh-CN" className="flex flex-wrap items-end gap-x-2 text-2xl font-medium">
-    {tokens.map((token, i) => {
-      if (i === blankIndex) return <span key={i}>（　）</span>;
-      return <ruby key={i}>{token.text}<rt className="text-sm text-muted">{token.pinyin}</rt></ruby>;
-    })}
-  </div>;
+  return (
+    <div lang="zh-CN" className="flex flex-wrap items-end gap-x-2 text-2xl font-medium">
+      {tokens.map((token, i) => {
+        if (i === blankIndex && blankCharIndex !== undefined) {
+          return (
+            <span key={i} className="inline-flex items-center gap-0.5">
+              {[...token.text].map((ch, ci) =>
+                ci === blankCharIndex ? (
+                  <span key={ci} className="mx-0.5 inline-flex items-center rounded-lg border border-secondary/40 bg-secondary-soft px-2 py-0.5 text-lg font-semibold text-secondary-strong">
+                    ({blankPinyin ?? "＿"})
+                  </span>
+                ) : (
+                  <span key={ci}>{ch}</span>
+                ),
+              )}
+            </span>
+          );
+        }
+        if (i === blankIndex) return <span key={i}>（　）</span>;
+        if (hidePinyin) return <span key={i}>{token.text}</span>;
+        return <ruby key={i}>{token.text}<rt className="text-sm text-muted">{token.pinyin}</rt></ruby>;
+      })}
+    </div>
+  );
 }
 
 /** One answer option. Listening options in a unit exam are text in the learner's language only. */
-function ChoiceView({ choice, locale }: { choice: Choice; locale: Locale }) {
+function ChoiceView({ choice, locale, hidePinyin = false }: { choice: Choice; locale: Locale; hidePinyin?: boolean }) {
   if ("picture" in choice) return <span className="text-4xl" role="img" aria-label={choice.label[locale]}>{choice.picture}</span>;
   if ("label" in choice) return <span className="text-lg">{choice.label[locale]}</span>;
-  return <Prompt text={choice} />;
+  return <Prompt text={choice} hidePinyin={hidePinyin} />;
 }
 
 /** The same choice once the exam is over: now the Chinese may be shown. */
@@ -94,6 +152,101 @@ function RevealedChoice({ choice, locale }: { choice: Choice; locale: Locale }) 
     return <span><span className="block">{choice.label[locale]}</span><span lang="zh-CN" className="block text-muted">{choice.reveal.hanzi} · {choice.reveal.pinyin}</span></span>;
   }
   return <ChoiceView choice={choice} locale={locale} />;
+}
+
+function ExamWritingPanel({
+  item,
+  locale,
+  timed,
+  voiceAvailable,
+  inputMode,
+  imeValue,
+  strokeDraft,
+  onToggleMode,
+  onImeChange,
+  onStrokeDraft,
+  onSkipIme,
+}: {
+  item: ExamItem;
+  locale: Locale;
+  timed: boolean;
+  voiceAvailable: boolean;
+  inputMode: "stroke" | "ime";
+  imeValue: string;
+  strokeDraft: WrittenAnswer | undefined;
+  onToggleMode: () => void;
+  onImeChange: (value: string) => void;
+  onStrokeDraft: (result: WrittenAnswer) => void;
+  onSkipIme: () => void;
+}) {
+  const t = useT();
+  const targetChar = item.targetChar ?? "";
+  const wordAudio = item.wordIds?.[0] ? getLearnable(item.wordIds[0])?.hanzi : undefined;
+  return (
+    <div className="mt-3 space-y-4">
+      <div className="rounded-2xl bg-surface p-4 space-y-2">
+        {item.prompt ? (
+          <Prompt
+            text={item.prompt}
+            blankAt={item.blankAt}
+            blankCharIndex={item.charIndex}
+            blankPinyin={item.charPinyin}
+            hidePinyin
+          />
+        ) : null}
+        <div className="flex flex-wrap items-center gap-3">
+          {item.cueSlot ? <span lang="zh-CN" className="text-2xl font-medium tracking-wider">{item.cueSlot}</span> : null}
+          {!item.prompt && item.charPinyin ? <span className="rounded-lg bg-secondary-soft px-2.5 py-0.5 text-lg font-semibold text-secondary-strong">{item.charPinyin}</span> : null}
+          {voiceAvailable && !item.prompt && wordAudio ? <SpeechButton text={wordAudio} /> : null}
+        </div>
+        {item.meaning ? <p className="text-base text-muted">{t("exam.meaningCue")}: {item.meaning[locale]}</p> : null}
+      </div>
+
+      <div className="flex justify-end">
+        <button type="button" className="btn-ghost" onClick={onToggleMode}>
+          {t(inputMode === "stroke" ? "exam.useIme" : "exam.useGrid")}
+        </button>
+      </div>
+
+      {inputMode === "stroke" ? (
+        <div className="rounded-2xl bg-surface p-4">
+          <StrokePad
+            char={targetChar}
+            disabled={Boolean(strokeDraft)}
+            mode="recall"
+            allowHint={!timed}
+            onResult={(ok, _, how) => {
+              const correct = ok && how === "clean";
+              onStrokeDraft({ value: correct ? targetChar : "", method: "stroke", correct });
+            }}
+          />
+        </div>
+      ) : (
+        <div className="rounded-2xl bg-surface p-4 space-y-3">
+          <label className="block">
+            <span className="sr-only">{t("exam.imePlaceholder")}</span>
+            <input
+              type="text"
+              lang="zh-CN"
+              autoComplete="off"
+              autoCorrect="off"
+              spellCheck={false}
+              value={imeValue}
+              onChange={(event) => onImeChange(event.target.value)}
+              placeholder={t("exam.imePlaceholder")}
+              className="w-full rounded-xl border border-line bg-paper px-4 py-3 text-2xl font-medium focus:border-secondary focus:outline-none"
+            />
+          </label>
+          <p className="text-sm text-muted">{t("exam.imeHint")}</p>
+          <div>
+            <button type="button" className="btn-ghost" onClick={onSkipIme}>
+              {t("stroke.skip")}
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
 }
 
 function clockText(ms: number): string {
@@ -117,13 +270,21 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
   const voice = useChineseVoice();
   const [attempt, setAttempt] = useState<ReturnType<typeof startExam> | null>(null);
   const [selection, setSelection] = useState<{ cursor: number; choice: number }>();
+  const [writeMode, setWriteMode] = useState<"stroke" | "ime">("stroke");
+  const [imeDraft, setImeDraft] = useState<{ cursor: number; value: string }>();
+  const [strokeDraft, setStrokeDraft] = useState<{ cursor: number; answer: WrittenAnswer }>();
   const [onlyMistakes, setOnlyMistakes] = useState(false);
   const [now, setNow] = useState(0);
   const finished = useRef(false);
   const items = examItems(exam);
+  const counts = examCounts(exam);
+  const timedMinutes = examTimedMinutes(exam);
   const row = attempt ? items[attempt.cursor] : undefined;
   const selected = selection && selection.cursor === attempt?.cursor ? selection.choice : undefined;
+  const imeValue = imeDraft && imeDraft.cursor === attempt?.cursor ? imeDraft.value : "";
+  const currentStrokeDraft = strokeDraft && strokeDraft.cursor === attempt?.cursor ? strokeDraft.answer : undefined;
   const score = attempt?.phase === "finished" ? scoreExam(exam, attempt) : undefined;
+  const hidePinyin = (exam.hskLevel ?? 1) >= 2 && attempt?.phase !== "reading";
 
   useEffect(() => {
     if (attempt?.deadline == null) return;
@@ -145,13 +306,37 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
     finished.current = false;
     setNow(started);
     setSelection(undefined);
+    setImeDraft(undefined);
+    setStrokeDraft(undefined);
+    setWriteMode("stroke");
     setOnlyMistakes(false);
     setAttempt(startExam(exam, mode, started));
   }
-  function next() {
-    setAttempt((current) => current ? advanceExam(exam, current, Date.now(), selected) : current);
+  function next(forcedWritten?: WrittenAnswer) {
+    let writtenInput = forcedWritten;
+    if (!writtenInput && row && isWriting(row.type)) {
+      if (writeMode === "ime") {
+        const trimmed = imeValue.trim();
+        if (!trimmed) return;
+        writtenInput = { value: trimmed, method: "ime", correct: trimmed === (row.item.targetChar ?? "") };
+      } else {
+        writtenInput = currentStrokeDraft;
+      }
+    }
+    setAttempt((current) => current ? advanceExam(exam, current, Date.now(), selected, writtenInput) : current);
     setSelection(undefined);
+    setImeDraft(undefined);
+    setStrokeDraft(undefined);
   }
+
+  const canContinue = row && isWriting(row.type)
+    ? (writeMode === "ime" ? imeValue.trim().length > 0 : currentStrokeDraft !== undefined)
+    : selected !== undefined;
+  const headingKey = row
+    ? row.type === "listen-dialogue" && row.choices.every((choice) => !("picture" in choice))
+      ? "exam.listen-dialogueText"
+      : `exam.${row.type}`
+    : "";
 
   return (
     <main className="mx-auto max-w-3xl px-5 py-6">
@@ -160,7 +345,14 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
 
       {!attempt ? (
         <div className="mt-5 rounded-2xl bg-surface p-5 shadow-card">
-          <p>{t(checkpoint ? "exam.checkpointIntro" : "exam.intro")}</p>
+          <p>{t(
+            checkpoint
+              ? "exam.checkpointIntro"
+              : counts.writing > 0
+                ? "exam.introWithWriting"
+                : "exam.intro",
+            { listening: counts.listening, reading: counts.reading, writing: counts.writing, minutes: timedMinutes.total },
+          )}</p>
           {voice !== "available" ? <p className="mt-3 text-muted">{t("exam.voice")}</p> : null}
           <div className="mt-4 flex flex-wrap gap-3">
             {!checkpoint ? <button type="button" className="btn-primary" disabled={voice !== "available"} onClick={() => begin("timed")}>{t("exam.timed")}</button> : null}
@@ -175,30 +367,52 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
       {attempt?.phase === "transfer" ? (
         <section className="mt-5 rounded-2xl bg-surface p-5">
           <h2 className="text-xl font-semibold">{t("exam.transfer")}</h2>
-          <button type="button" className="btn-primary mt-4" onClick={next}>{t("exam.startReading")}</button>
+          <button type="button" className="btn-primary mt-4" onClick={() => next()}>{t("exam.startReading")}</button>
         </section>
       ) : null}
 
-      {attempt && row && (attempt.phase === "reading" || attempt.phase === "listening") ? (
+      {attempt && row && (attempt.phase === "reading" || attempt.phase === "listening" || attempt.phase === "writing") ? (
         <section className="mt-4" key={attempt.cursor}>
           <p className="text-sm text-muted">{t("exam.position", examPosition(exam, attempt))}</p>
-          <h2 className="mt-1 text-xl font-semibold">{t(`exam.${row.type}`)}</h2>
-          <div className="mt-3 rounded-2xl bg-surface p-4">
-            {row.item.transcript ? <AudioCue text={row.item.transcript.hanzi} timed={attempt.mode === "timed"} /> : null}
-            {row.item.prompt ? <Prompt text={row.item.prompt} blankAt={row.item.blankAt} /> : null}
-            {row.item.question ? <div className="mt-4"><Prompt text={row.item.question} /></div> : null}
-          </div>
-          <div className="mt-4 grid gap-3 sm:grid-cols-2" role="group" aria-label={t("exam.choices")}>
-            {row.choices.map((choice, index) => (
-              <button key={index} type="button" aria-pressed={selected === index}
-                className="flex min-h-16 items-center gap-3 rounded-xl border border-line bg-surface p-3 text-left aria-pressed:border-secondary aria-pressed:bg-secondary-soft"
-                onClick={() => setSelection({ cursor: attempt.cursor, choice: index })}>
-                <span className="font-semibold text-muted">{String.fromCharCode(65 + index)}</span>
-                <ChoiceView choice={choice} locale={locale} />
-              </button>
-            ))}
-          </div>
-          <button type="button" className="btn-primary mt-5" disabled={selected === undefined} onClick={next}>{t("lesson.continue")}</button>
+          <h2 className="mt-1 text-xl font-semibold">{t(headingKey)}</h2>
+          {isWriting(row.type) ? (
+            <ExamWritingPanel
+              item={row.item}
+              locale={locale}
+              timed={attempt.mode === "timed"}
+              voiceAvailable={voice === "available"}
+              inputMode={writeMode}
+              imeValue={imeValue}
+              strokeDraft={currentStrokeDraft}
+              onToggleMode={() => {
+                setWriteMode((mode) => (mode === "stroke" ? "ime" : "stroke"));
+                setStrokeDraft(undefined);
+                setImeDraft(undefined);
+              }}
+              onImeChange={(value) => setImeDraft({ cursor: attempt.cursor, value })}
+              onStrokeDraft={(answer) => setStrokeDraft({ cursor: attempt.cursor, answer })}
+              onSkipIme={() => next({ value: "", method: "ime", correct: false })}
+            />
+          ) : (
+            <>
+              <div className="mt-3 rounded-2xl bg-surface p-4">
+                {row.item.transcript ? <AudioCue text={row.item.transcript.hanzi} timed={attempt.mode === "timed"} /> : null}
+                {row.item.prompt ? <Prompt text={row.item.prompt} blankAt={row.item.blankAt} hidePinyin={hidePinyin} /> : null}
+                {row.item.question ? <div className="mt-4"><Prompt text={row.item.question} hidePinyin={hidePinyin} /></div> : null}
+              </div>
+              <div className="mt-4 grid gap-3 sm:grid-cols-2" role="group" aria-label={t("exam.choices")}>
+                {row.choices.map((choice, index) => (
+                  <button key={index} type="button" aria-pressed={selected === index}
+                    className="flex min-h-16 items-center gap-3 rounded-xl border border-line bg-surface p-3 text-left aria-pressed:border-secondary aria-pressed:bg-secondary-soft"
+                    onClick={() => setSelection({ cursor: attempt.cursor, choice: index })}>
+                    <span className="font-semibold text-muted">{String.fromCharCode(65 + index)}</span>
+                    <ChoiceView choice={choice} locale={locale} hidePinyin={hidePinyin} />
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+          <button type="button" className="btn-primary mt-5" disabled={!canContinue} onClick={() => next()}>{t("lesson.continue")}</button>
         </section>
       ) : null}
 
@@ -230,26 +444,59 @@ function ExamResults({ exam, attempt, score, locale, checkpoint, passMark, unloc
   const graded = checkpoint && attempt.mode !== "reading";
   const passed = score.ratio >= passMark;
   const missing = answersToPass(score.correct, score.total, passMark);
+  const estimates = examEstimatedScores(score);
+  const recommendations = !checkpoint ? examRecommendations(score.missed, score.missedGrammar) : [];
+  const elapsedMs = attempt.finishedAt !== undefined ? Math.max(0, attempt.finishedAt - attempt.beganAt) : undefined;
   return (
     <section className="mt-5 rounded-2xl bg-surface p-5">
       <div role="status">
         <h2 className="text-xl font-semibold">{graded ? t(passed ? "exam.passed" : "exam.notPassed") : t("exam.results")}</h2>
         <p className="mt-2 text-2xl font-bold">{score.correct} / {score.total} · {Math.round(score.ratio * 100)}%</p>
         {graded ? <p className="text-muted">{t("exam.passMark", { percent: Math.round(passMark * 100) })}</p> : null}
-        {attempt.mode !== "reading" && !checkpoint ? <p className="text-muted">{t("exam.estimated", { score: Math.round(score.ratio * 200) })}</p> : null}
+        {attempt.mode !== "reading" && !checkpoint ? (
+          <p className="text-muted">
+            {estimates.maxTotal === 200
+              ? t("exam.estimated", { score: estimates.total })
+              : t("exam.estimatedTotal", { score: estimates.total, max: estimates.maxTotal })}
+          </p>
+        ) : null}
+        {elapsedMs !== undefined && !checkpoint ? <p className="text-sm text-muted">{t("exam.timeUsed", { duration: clockText(elapsedMs) })}</p> : null}
         {graded ? (
           <p className={`mt-3 rounded-xl px-4 py-3 font-semibold ${passed ? "bg-secondary-soft text-secondary-strong" : "bg-paper-sunken"}`} data-exam-unlock>
             {passed ? (unlocks ? t("exam.unlocked", { order: unlocks.order, title: unlocks.title[locale] }) : t("exam.levelDone")) : t("exam.needMore", { count: missing })}
           </p>
         ) : checkpoint ? <p className="mt-3 text-muted">{t("exam.readingNoUnlock")}</p> : null}
-        <dl className="mt-3 grid grid-cols-2 gap-2">
-          {(["listening", "reading"] as const).map((part) => score.sections[part].total ? (
-            <div key={part}>
-              <dt>{t(`exam.${part}`)}</dt>
-              <dd>{score.sections[part].correct} / {score.sections[part].total}</dd>
-            </div>
-          ) : null)}
+        <dl className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">
+          {(["listening", "reading", "writing"] as const).map((part) => {
+            const sectionScore = score.sections[part];
+            if (!sectionScore?.total) return null;
+            const partEstimate = estimates.parts.find((entry) => entry.part === part)?.score ?? 0;
+            return (
+              <div key={part}>
+                <dt>{t(`exam.${part}`)}</dt>
+                <dd>
+                  {sectionScore.correct} / {sectionScore.total}
+                  {!checkpoint ? <span className="ml-1.5 text-sm text-muted">({t("exam.sectionEstimate", { score: partEstimate })})</span> : null}
+                </dd>
+              </div>
+            );
+          })}
         </dl>
+        {recommendations.length ? (
+          <div className="mt-4 rounded-xl bg-paper-sunken p-3" data-exam-recommendations>
+            <p className="text-sm font-semibold">{t("exam.recommendations")}</p>
+            <ul className="mt-1.5 flex flex-wrap gap-2">
+              {recommendations.map((rec) => (
+                <li key={rec.unitId}>
+                  <Link href={rec.href} className="inline-flex rounded-full border border-line bg-surface px-3 py-1 text-sm font-medium text-secondary-strong hover:border-secondary">
+                    {t("exam.reviewUnit", { order: rec.order, title: rec.title[locale] })}
+                    {rec.focus ? ` · ${rec.focus[locale]}` : ""}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
       </div>
       <div className="mt-4 flex flex-wrap gap-3">
         {wrong.length ? <button type="button" className="btn-primary" aria-pressed={onlyMistakes} onClick={onToggleMistakes}>{t(onlyMistakes ? "exam.showAll" : "exam.reviewMistakes")}</button> : null}
@@ -260,6 +507,38 @@ function ExamResults({ exam, attempt, score, locale, checkpoint, passMark, unloc
       <ol className="mt-3 flex flex-col gap-4" aria-label={t("exam.reviewTitle")}>
         {shown.map((row) => {
           const heard = row.item.transcript ?? row.item.prompt;
+          const targetChar = row.item.targetChar;
+          if (isWriting(row.type)) {
+            return (
+              <li key={row.index} className="rounded-xl border border-line p-3" data-review-row>
+                <p className="flex items-center gap-2 text-sm font-semibold text-muted">
+                  {row.correct ? <Check size={16} className="text-success" aria-hidden /> : <X size={16} className="text-danger" aria-hidden />}
+                  {t("exam.position", { current: row.position, total: rows.length })} · {t(`exam.${row.type}`)}
+                </p>
+                {heard ? (
+                  <div className="mt-2 flex items-center gap-3" lang="zh-CN">
+                    <SpeechButton text={heard.hanzi} />
+                    <span><span className="block text-xl">{heard.hanzi}</span><span className="block text-sm text-muted">{heard.pinyin}</span></span>
+                  </div>
+                ) : row.item.meaning ? (
+                  <p className="mt-2 text-sm text-muted">{row.item.meaning[locale]} · {row.item.charPinyin}</p>
+                ) : null}
+                <div className="mt-2 text-sm">
+                  <span className="font-semibold">{t("exam.yourAnswer")}: </span>
+                  {row.written?.value
+                    ? <span lang="zh-CN">{row.written.value} <span className="text-muted">({t(row.written.method === "ime" ? "exam.writtenMethodIme" : "exam.writtenMethodStroke")})</span></span>
+                    : t("exam.noAnswer")}
+                </div>
+                {row.correct || !targetChar ? null : (
+                  <div className="mt-1 text-sm">
+                    <span className="font-semibold">{t("exam.correctAnswer")}: </span>
+                    <span lang="zh-CN" className="font-medium">{targetChar}</span>
+                    {row.item.charPinyin ? <span className="ml-1 text-muted">({row.item.charPinyin})</span> : null}
+                  </div>
+                )}
+              </li>
+            );
+          }
           const mine = row.picked === undefined ? undefined : row.choices[row.picked];
           return (
             <li key={row.index} className="rounded-xl border border-line p-3" data-review-row>

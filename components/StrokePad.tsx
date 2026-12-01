@@ -63,10 +63,12 @@ type StrokePadProps = {
   onResult: (ok: boolean, mistakes: number, how: StrokeHow) => void;
   /** recall hides the outline so the learner writes from memory. */
   mode?: "trace" | "recall";
+  /** Disable guided stroke hints and the Show me button in timed exam mode. */
+  allowHint?: boolean;
 };
 
 export function StrokePad(props: StrokePadProps) {
-  return <StrokePadInner key={`${props.char}:${props.mode ?? "trace"}`} {...props} />;
+  return <StrokePadInner key={`${props.char}:${props.mode ?? "trace"}:${props.allowHint ?? true}`} {...props} />;
 }
 
 /** Grid side in px, rounded so small layout jitters do not rebuild the pad. */
@@ -81,6 +83,7 @@ function StrokePadInner({
   disabled,
   onResult,
   mode = "trace",
+  allowHint = true,
 }: StrokePadProps) {
   const t = useT();
   const { locale } = useProgress();
@@ -161,7 +164,7 @@ function StrokePadInner({
         setDone(0);
         setStatus(guided.current ? "guided" : "idle");
         created.quiz({
-          showHintAfterMisses: guided.current ? 1 : mode === "recall" ? 2 : 3,
+          showHintAfterMisses: allowHint ? (guided.current ? 1 : mode === "recall" ? 2 : 3) : false,
           onCorrectStroke: (data) => {
             if (dead) return;
             setDone(data.strokeNum + 1);
@@ -183,7 +186,7 @@ function StrokePadInner({
       dead = true;
       run.current += 1;
     };
-  }, [char, mode, size]);
+  }, [char, mode, size, allowHint]);
 
   /** Draw the answer one stroke at a time with the counter following, then let the learner trace it. */
   function showMe() {
@@ -254,10 +257,12 @@ function StrokePadInner({
       {state === "loading" ? <p className="mt-1 text-base text-muted">{t("stroke.loading")}</p> : null}
       {state === "missing" ? <p className="mt-1 text-base text-muted">{t("stroke.missing")}</p> : null}
       {canAct ? (
-        <div className="mt-3 grid w-full grid-cols-2 gap-2">
-          <button type="button" className="btn-ghost" disabled={busy || guidedOn} onClick={showMe}>
-            {t("stroke.giveUp")}
-          </button>
+        <div className={`mt-3 grid w-full gap-2 ${allowHint ? "grid-cols-2" : "grid-cols-1"}`}>
+          {allowHint ? (
+            <button type="button" className="btn-ghost" disabled={busy || guidedOn} onClick={showMe}>
+              {t("stroke.giveUp")}
+            </button>
+          ) : null}
           <button type="button" className="btn-ghost" onClick={skip}>
             {t("stroke.skip")}
           </button>

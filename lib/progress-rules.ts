@@ -219,6 +219,12 @@ export function passNode(
       reviews = [...reviews, ...lessonReviewRows(nodeId, ratings, now.toISOString(), reviews, "review")];
     }
   }
+  if (kind === "mock" && info?.ratings?.length) {
+    cards = ensureCards(cards, info.ratings.map((row) => row.itemId).filter((id) => keepsCards(id)), dayNow, now);
+    const rated = new Set(cards.map((card) => card.itemId));
+    const ratings = info.ratings.filter((row) => rated.has(row.itemId));
+    if (ratings.length) cards = applyLessonRatings(cards, ratings, state.practice.retention);
+  }
   const streak = bumpStreak(state.streak, dayNow);
   const streakBurst = streak.lastActive === dayNow && state.streak.lastActive !== dayNow ? streak.current : null;
   return { ...state, xpEvents, passed, seen, cards, reviews, streak, streakBurst };

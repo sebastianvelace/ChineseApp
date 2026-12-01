@@ -82,11 +82,21 @@ export default function LearnPage() {
         </button>
       </div>
       {trackById(track)?.description ? <p className="mt-2 px-1 text-sm text-muted">{trackById(track)?.description?.[locale]}</p> : null}
-      {track === "hsk" ? <section className="mt-4 rounded-2xl bg-surface p-4 shadow-card">
-        <h2 className="font-semibold">{t("exam.mocks")}</h2>
-        <div className="mt-2 flex flex-wrap gap-2">
-          {mockExams().map((exam) => <Link key={exam.id} href={`/app/exam/${exam.id}`} className="btn-ghost inline-flex">{exam.title[locale]}</Link>)}
+      {track === "hsk" ? <section className="mt-4 rounded-2xl bg-surface p-4 shadow-card space-y-3">
+        <div>
+          <h2 className="font-semibold">{t("exam.mocks")}</h2>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {mockExams(1).map((exam) => <Link key={exam.id} href={`/app/exam/${exam.id}`} className="btn-ghost inline-flex">{exam.title[locale]}</Link>)}
+          </div>
         </div>
+        {mockExams(2).length ? (
+          <div>
+            <h2 className="font-semibold">{t("exam.mocksLevel", { level: 2 })}</h2>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {mockExams(2).map((exam) => <Link key={exam.id} href={`/app/exam/${exam.id}`} className="btn-ghost inline-flex">{exam.title[locale]}</Link>)}
+            </div>
+          </div>
+        ) : null}
       </section> : null}
       {counts.skippableLessons > 0 ? (
         <p className="mt-3 rounded-2xl bg-secondary-soft px-4 py-3 text-sm text-secondary-strong" data-skippable>

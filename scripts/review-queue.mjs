@@ -69,16 +69,25 @@ const out = [
 for (const unit of [...units.map(({ id }) => id), "Unassigned"]) {
   if (queue.has(unit)) out.push(`## ${unit}`, "", ...queue.get(unit), "");
 }
-for (const exam of model.files["exams/hsk1-mocks.json"]?.exams ?? []) {
-  out.push(`## ${exam.id}`, "");
-  for (const [section, block] of exam.sections.entries()) {
-    for (const [index, item] of block.items.entries()) {
-      if (item.review !== "pending") continue;
-      const cue = item.transcript ?? item.prompt;
-      const answer = (item.choices ?? block.pool)[item.answer];
-      out.push(`- ${section * 5 + index + 1}. ${cue.hanzi}${item.question ? ` ${item.question.hanzi}` : ""} (answer: ${answer.hanzi ?? answer.label.en})`);
+for (const file of ["exams/hsk1-mocks.json", "exams/hsk2-mocks.json"]) {
+  for (const exam of model.files[file]?.exams ?? []) {
+    out.push(`## ${exam.id}`, "");
+    let number = 0;
+    for (const block of exam.sections) {
+      for (const item of block.items) {
+        number += 1;
+        if (item.review !== "pending") continue;
+        if (block.type.startsWith("write-")) {
+          const cue = item.prompt?.hanzi ?? item.meaning?.en ?? item.cueSlot ?? "";
+          out.push(`- ${number}. ${cue} (write: ${item.targetChar} · ${item.charPinyin})`);
+          continue;
+        }
+        const cue = item.transcript ?? item.prompt;
+        const answer = (item.choices ?? block.pool)[item.answer];
+        out.push(`- ${number}. ${cue.hanzi}${item.question ? ` ${item.question.hanzi}` : ""} (answer: ${answer.hanzi ?? answer.label.en})`);
+      }
     }
+    out.push("");
   }
-  out.push("");
 }
 writeFileSync(new URL("../docs/review-queue.md", import.meta.url), out.join("\n"));

@@ -1,8 +1,27 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { allTracks, courseUnits, getUnit, isName, learnableByHanzi } from "./content";
-import { advanceExam, answersToPass, buildUnitExam, examItems, examPosition, expireExam, HSK1_SECTIONS, mockExams, reviewExam, scoreExam, startExam } from "./exam";
+import {
+  advanceExam,
+  allMockExams,
+  answersToPass,
+  buildUnitExam,
+  examCounts,
+  examEstimatedScores,
+  examItems,
+  examPosition,
+  examRecommendations,
+  expireExam,
+  HSK1_SECTIONS,
+  HSK2_SECTIONS,
+  isWriting,
+  mockExams,
+  reviewExam,
+  scoreExam,
+  startExam,
+} from "./exam";
 import { emptyProgress, passNode } from "./progress-rules";
+import { hasStroke } from "./stroke-pack";
 
 test("the two mocks each contain eight original sections of five questions", () => {
   const exams = mockExams();
@@ -136,4 +155,126 @@ test("reading-only mode numbers both active questions and review rows from 1 of 
   }
   const rows = reviewExam(exam, state);
   assert.deepEqual(rows.map((row) => row.position), [1, 2, 3]);
+});
+
+test("the three HSK 2 mocks each have 60 tagged items across listening, reading and writing", () => {
+  const exams = mockExams(2);
+  assert.equal(exams.length, 3);
+  assert.equal(allMockExams().length, 5);
+  const cues = new Set<string>();
+  const writtenKeys = new Set<string>();
+  for (const exam of exams) {
+    assert.equal(exam.hskLevel, 2);
+    assert.deepEqual(exam.sections.map(({ type }) => type), [...HSK2_SECTIONS]);
+    assert.deepEqual(examCounts(exam), { listening: 25, reading: 25, writing: 10, total: 60 });
+    for (const { type, item, choices } of examItems(exam)) {
+      assert.ok(item.wordIds && item.wordIds.length > 0, `${exam.id}:${type}`);
+      assert.ok(Array.isArray(item.grammarIds), `${exam.id}:${type}`);
+      assert.ok(item.difficulty === 1 || item.difficulty === 2 || item.difficulty === 3, `${exam.id}:${type}`);
+      if (isWriting(type)) {
+        assert.ok(item.targetChar && [...item.targetChar].length === 1 && hasStroke(item.targetChar), `${exam.id}:${item.targetChar}`);
+        assert.ok(item.charPinyin && item.charPinyin.length > 0);
+        const key = `${type}:${item.targetChar}:${item.prompt?.hanzi ?? item.wordIds[0]}`;
+        assert.equal(writtenKeys.has(key), false, key);
+        writtenKeys.add(key);
+      } else {
+        assert.equal(choices.length, 3, `${exam.id}:${type}`);
+        assert.ok(choices[item.answer], `${exam.id}:${type}`);
+        const cue = item.transcript?.hanzi ?? item.prompt?.hanzi;
+        assert.ok(cue && !cues.has(cue), `${exam.id}:${cue}`);
+        cues.add(cue);
+      }
+    }
+  }
+  assert.equal(cues.size, 150);
+  assert.equal(writtenKeys.size, 30);
+});
+
+test("HSK 2 timed mode enforces 17, 3, 25 and 10 minute phases across listening, transfer, reading and writing", () => {
+  const exam = mockExams(2)[0]!;
+  const minute = 60_000;
+  let state = startExam(exam, "timed", 0);
+  assert.equal(state.phase, "listening");
+  assert.equal(state.deadline, 17 * minute);
+  const items = examItems(exam);
+  for (let i = 0; i < 25; i += 1) {
+    state = advanceExam(exam, state, 17 * minute - 1_000, items[i]!.item.answer);
+  }
+  assert.equal(state.phase, "transfer");
+  assert.equal(state.deadline, 20 * minute - 1_000);
+  state = advanceExam(exam, state, 20 * minute - 1_000);
+  assert.equal(state.phase, "reading");
+  assert.equal(state.deadline, 45 * minute - 1_000);
+  for (let i = 25; i < 50; i += 1) {
+    state = advanceExam(exam, state, 45 * minute - 2_000, items[i]!.item.answer);
+  }
+  assert.equal(state.phase, "writing");
+  assert.equal(state.deadline, 55 * minute - 2_000);
+  state = expireExam(exam, state, 55 * minute);
+  assert.equal(state.phase, "finished");
+  assert.equal(state.finishedAt, 55 * minute - 2_000);
+  const score = scoreExam(exam, state);
+  assert.deepEqual(score.sections, {
+    listening: { correct: 25, total: 25 },
+    reading: { correct: 25, total: 25 },
+    writing: { correct: 0, total: 10 },
+  });
+  assert.equal(score.total, 60);
+});
+
+test("HSK 2 scoring handles stroke and IME answers, 100-point section estimates, and unit recommendations", () => {
+  const exam = mockExams(2)[0]!;
+  const items = examItems(exam);
+  let state = startExam(exam, "practice", 0);
+  for (let i = 0; i < 50; i += 1) {
+    // Miss grammar-tagged listening/reading items intentionally to trigger unit recommendations.
+    const miss = (items[i]!.item.grammarIds?.length ?? 0) > 0;
+    const pick = miss ? (items[i]!.item.answer + 1) % 3 : items[i]!.item.answer;
+    state = advanceExam(exam, state, 1_000, pick);
+  }
+  for (let i = 50; i < 60; i += 1) {
+    const method = i % 2 === 0 ? "stroke" : "ime";
+    const correct = i < 56;
+    const value = correct ? (items[i]!.item.targetChar ?? "") : "";
+    state = advanceExam(exam, state, 5_000, undefined, { value, method, correct });
+  }
+  assert.equal(state.phase, "finished");
+  const score = scoreExam(exam, state);
+  assert.equal(score.sections.writing?.correct, 6);
+  assert.equal(score.sections.writing?.total, 10);
+  const estimates = examEstimatedScores(score);
+  assert.equal(estimates.maxTotal, 300);
+  assert.equal(estimates.parts.find((part) => part.part === "writing")?.score, 60);
+  const recs = examRecommendations(score.missed, score.missedGrammar);
+  assert.ok(recs.length > 0 && recs.length <= 3);
+  assert.ok(recs.every((rec) => rec.href.startsWith("/app/unit/h2-") || rec.href.startsWith("/app/unit/h25-")));
+  const rows = reviewExam(exam, state);
+  assert.equal(rows.length, 60);
+  assert.equal(rows[50]!.written?.method, "stroke");
+  assert.equal(rows[51]!.written?.method, "ime");
+});
+
+test("HSK 2 reading-only mode runs only the 25 reading items and feeds missed mock words into SRS", () => {
+  const exam = mockExams(2)[1]!;
+  let state = startExam(exam, "reading", 0);
+  assert.deepEqual(examPosition(exam, state), { current: 1, total: 25 });
+  const items = examItems(exam);
+  for (let i = 25; i < 50; i += 1) {
+    state = advanceExam(exam, state, 100, items[i]!.item.answer);
+  }
+  assert.equal(state.phase, "finished");
+  const score = scoreExam(exam, state);
+  assert.deepEqual(score.sections, { listening: { correct: 0, total: 0 }, reading: { correct: 25, total: 25 } });
+  assert.equal(reviewExam(exam, state).length, 25);
+
+  const now = new Date("2026-11-30T12:00:00Z");
+  const prog = passNode(
+    emptyProgress(),
+    "hsk2-mock-01",
+    "mock",
+    { ratio: 0.7, correct: 42, itemIds: ["w-疼-teng2"], ratings: [{ itemId: "w-疼-teng2", rating: 1 }] },
+    now,
+  );
+  assert.equal(prog.passed["hsk2-mock-01"]?.ratio, 0.7);
+  assert.ok(prog.cards.some((card) => card.itemId === "w-疼-teng2"));
 });
