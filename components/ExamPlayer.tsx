@@ -3,7 +3,7 @@
 import { Check, Volume2, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { SpeechButton } from "@/components/SpeechButton";
-import { advanceExam, answersToPass, examItems, expireExam, reviewExam, scoreExam, startExam, UNIT_EXAM_PASS, type Choice, type Exam, type ExamMode } from "@/lib/exam";
+import { advanceExam, answersToPass, examItems, examPosition, expireExam, reviewExam, scoreExam, startExam, UNIT_EXAM_PASS, type Choice, type Exam, type ExamMode } from "@/lib/exam";
 import type { Locale, Localized, MandarinText } from "@/lib/types";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
@@ -181,7 +181,7 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
 
       {attempt && row && (attempt.phase === "reading" || attempt.phase === "listening") ? (
         <section className="mt-4" key={attempt.cursor}>
-          <p className="text-sm text-muted">{t("exam.position", { current: attempt.cursor + 1, total: items.length })}</p>
+          <p className="text-sm text-muted">{t("exam.position", examPosition(exam, attempt))}</p>
           <h2 className="mt-1 text-xl font-semibold">{t(`exam.${row.type}`)}</h2>
           <div className="mt-3 rounded-2xl bg-surface p-4">
             {row.item.transcript ? <AudioCue text={row.item.transcript.hanzi} timed={attempt.mode === "timed"} /> : null}
@@ -265,7 +265,7 @@ function ExamResults({ exam, attempt, score, locale, checkpoint, passMark, unloc
             <li key={row.index} className="rounded-xl border border-line p-3" data-review-row>
               <p className="flex items-center gap-2 text-sm font-semibold text-muted">
                 {row.correct ? <Check size={16} className="text-success" aria-hidden /> : <X size={16} className="text-danger" aria-hidden />}
-                {t("exam.position", { current: row.index + 1, total: rows.length })} · {t(`exam.${row.type}`)}
+                {t("exam.position", { current: row.position, total: rows.length })} · {t(`exam.${row.type}`)}
               </p>
               {heard ? (
                 <div className="mt-2 flex items-center gap-3" lang="zh-CN">
@@ -273,8 +273,8 @@ function ExamResults({ exam, attempt, score, locale, checkpoint, passMark, unloc
                   <span><span className="block text-xl">{heard.hanzi}</span><span className="block text-sm text-muted">{heard.pinyin}</span></span>
                 </div>
               ) : null}
-              <p className="mt-2 text-sm"><span className="font-semibold">{t("exam.yourAnswer")}: </span>{mine ? <RevealedChoice choice={mine} locale={locale} /> : t("exam.noAnswer")}</p>
-              {row.correct ? null : <p className="mt-1 text-sm"><span className="font-semibold">{t("exam.correctAnswer")}: </span>{row.choices[row.item.answer] ? <RevealedChoice choice={row.choices[row.item.answer]!} locale={locale} /> : null}</p>}
+              <div className="mt-2 text-sm"><span className="font-semibold">{t("exam.yourAnswer")}: </span>{mine ? <RevealedChoice choice={mine} locale={locale} /> : t("exam.noAnswer")}</div>
+              {row.correct ? null : <div className="mt-1 text-sm"><span className="font-semibold">{t("exam.correctAnswer")}: </span>{row.choices[row.item.answer] ? <RevealedChoice choice={row.choices[row.item.answer]!} locale={locale} /> : null}</div>}
             </li>
           );
         })}

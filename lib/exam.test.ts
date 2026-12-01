@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { allTracks, courseUnits, getUnit, isName, learnableByHanzi } from "./content";
-import { advanceExam, answersToPass, buildUnitExam, examItems, expireExam, HSK1_SECTIONS, mockExams, reviewExam, scoreExam, startExam } from "./exam";
+import { advanceExam, answersToPass, buildUnitExam, examItems, examPosition, expireExam, HSK1_SECTIONS, mockExams, reviewExam, scoreExam, startExam } from "./exam";
 import { emptyProgress, passNode } from "./progress-rules";
 
 test("the two mocks each contain eight original sections of five questions", () => {
@@ -124,4 +124,16 @@ test("the review lists every question with the pick and whether it was right", (
   assert.equal(rows.length, items.length);
   assert.equal(rows[0]!.correct, true);
   assert.ok(rows.slice(1).every((row) => !row.correct));
+});
+
+test("reading-only mode numbers both active questions and review rows from 1 of reading total", () => {
+  const exam = buildUnitExam(getUnit("h2-u01")!);
+  let state = startExam(exam, "reading", 0);
+  assert.deepEqual(examPosition(exam, state), { current: 1, total: 3 });
+  const items = examItems(exam);
+  for (let i = state.cursor; i < items.length; i += 1) {
+    state = advanceExam(exam, state, 0, items[i]!.item.answer);
+  }
+  const rows = reviewExam(exam, state);
+  assert.deepEqual(rows.map((row) => row.position), [1, 2, 3]);
 });

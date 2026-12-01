@@ -23,11 +23,20 @@ export function answersToPass(correct: number, total: number, passMark = UNIT_EX
 
 /** Every question with the learner's pick and the right answer, for the review after the exam. */
 export function reviewExam(exam: Exam, state: Pick<Attempt, "answers" | "mode">) {
-  return examItems(exam).flatMap(({ type, item, choices }, index) => {
-    if (isListening(type) && state.mode === "reading") return [];
-    const picked = state.answers[index];
-    return [{ index, type, item, choices, picked, correct: picked === item.answer }];
-  });
+  return examItems(exam)
+    .flatMap(({ type, item, choices }, index) => {
+      if (isListening(type) && state.mode === "reading") return [];
+      const picked = state.answers[index];
+      return [{ index, type, item, choices, picked, correct: picked === item.answer }];
+    })
+    .map((row, position) => ({ ...row, position: position + 1 }));
+}
+
+/** 1-based position within the questions active in the learner's chosen mode. */
+export function examPosition(exam: Exam, state: Pick<Attempt, "cursor" | "mode">): { current: number; total: number } {
+  const offset = state.mode === "reading" ? listeningCount(exam) : 0;
+  const total = Math.max(0, examItems(exam).length - offset);
+  return { current: state.cursor - offset + 1, total };
 }
 export type ExamItem = {
   transcript?: MandarinText;
