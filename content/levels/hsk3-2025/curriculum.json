@@ -2978,6 +2978,769 @@
           "estimatedMinutes": 5
         }
       ]
+    },
+    {
+      "id": "h3-u13",
+      "slug": "topic-42",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 42,
+      "title": {
+        "es": "Vecinos, familia y trato",
+        "en": "Neighbours, family and manners"
+      },
+      "icon": "👵",
+      "color": "blue",
+      "themes": [
+        "people",
+        "family",
+        "general"
+      ],
+      "requiresUnitId": "h3-u12",
+      "teacherTalk": {
+        "id": "h3-u13-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "咱们 incluye al oyente («tú y yo») y 我们 puede excluirlo. 老 + apellido es un trato cálido: 老王. Con 见面, 结婚 o 放假 el objeto va dentro de la palabra.",
+          "en": "咱们 includes the listener («you and I») while 我们 may leave them out. 老 + surname is a warm form of address: 老王. With 见面, 结婚 or 放假 the object sits inside the word."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u13-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-13-s1",
+          "read3-13-s2",
+          "read3-13-s3",
+          "read3-13-s4",
+          "read3-13-s5",
+          "read3-13-s6",
+          "read3-13-s7"
+        ],
+        "dialogueId": "h3-u13-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u13-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Mayores y trato",
+            "en": "Elders and forms of address"
+          },
+          "targetWordIds": [
+            "w-阿姨-a1yi2",
+            "w-叔叔-shu1shu5",
+            "w-老人-lao3ren2",
+            "w-老-lao3",
+            "w-男人-nan2ren2",
+            "w-女人-nv3ren2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u13-l1-use",
+            "title": {
+              "es": "El prefijo 老",
+              "en": "The prefix 老"
+            },
+            "body": {
+              "es": "老 delante de un apellido o de un nombre de pariente es un trato familiar o respetuoso: 老王, 老张, 老师. También forma 老人 («persona mayor»).",
+              "en": "老 before a surname or a kinship term is a friendly or respectful form of address: 老王, 老张, 老师. It also forms 老人 («an elderly person»)."
+            },
+            "pattern": "老 + surname"
+          },
+          "sentenceIds": [
+            "h3-u13-l1-s1",
+            "h3-u13-l1-s2",
+            "h3-u13-l1-s3",
+            "h3-u13-l1-s4",
+            "h3-u13-l1-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-1.1-1"
+        },
+        {
+          "id": "h3-u13-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Pareja y hermanas",
+            "en": "Couples and sisters"
+          },
+          "targetWordIds": [
+            "w-爱人-ai4ren5",
+            "w-夫妻-fu1qi1",
+            "w-结婚-jie2hun1",
+            "w-姐妹-jie3mei4",
+            "w-年轻-nian2qing1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u13-l2-use",
+            "title": {
+              "es": "爱人 y 夫妻",
+              "en": "爱人 and 夫妻"
+            },
+            "body": {
+              "es": "爱人 es el esposo o la esposa; 夫妻 es la pareja casada. 结婚 es casarse y 姐妹 son las hermanas.",
+              "en": "爱人 is a husband or wife; 夫妻 is a married couple. 结婚 is to get married and 姐妹 are sisters."
+            },
+            "pattern": "和 + 爱人 + 结婚"
+          },
+          "sentenceIds": [
+            "h3-u13-l2-s1",
+            "h3-u13-l2-s2",
+            "h3-u13-l2-s3",
+            "h3-u13-l2-s4",
+            "h3-u13-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u13-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Visitas e invitados",
+            "en": "Visits and guests"
+          },
+          "targetWordIds": [
+            "w-邻居-lin2ju1",
+            "w-客人-ke4ren2",
+            "w-请客-qing3ke4",
+            "w-做客-zuo4ke4",
+            "w-热情-re4qing2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u13-l3-use",
+            "title": {
+              "es": "请客 y 做客",
+              "en": "请客 and 做客"
+            },
+            "body": {
+              "es": "请客 es invitar y pagar tú; 做客 es ir de visita como invitado. 热情 describe a alguien cálido y atento.",
+              "en": "请客 is to host and pay; 做客 is to visit as a guest. 热情 describes someone warm and attentive."
+            },
+            "pattern": "请客 / 做客"
+          },
+          "sentenceIds": [
+            "h3-u13-l3-s1",
+            "h3-u13-l3-s2",
+            "h3-u13-l3-s3",
+            "h3-u13-l3-s4",
+            "h3-u13-l3-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u13-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Verse y los demás",
+            "en": "Meeting and others"
+          },
+          "targetWordIds": [
+            "w-见面-jian4mian4",
+            "w-遇见-yu4jian4",
+            "w-关系-guan1xi5",
+            "w-别人-bie2ren5",
+            "w-咱们-zan2men5",
+            "w-一块儿-yi1kuai4r"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u13-l4-use",
+            "title": {
+              "es": "Verbos con objeto: 见面, 放假, 结婚, 洗澡",
+              "en": "Verb-object words: 见面, 放假, 结婚, 洗澡"
+            },
+            "body": {
+              "es": "Estas palabras ya llevan su objeto (见+面, 放+假…), por eso no admiten otro. Se intercala lo que falta: 见一次面, 见了面. No se dice 见面你.",
+              "en": "These words already hold an object (见+面, 放+假 …), so they cannot take another. Extras go in the middle: 见一次面, 见了面. You do not say 见面你."
+            },
+            "pattern": "verb + (了 / 过) + amount + object part"
+          },
+          "sentenceIds": [
+            "h3-u13-l4-s1",
+            "h3-u13-l4-s2",
+            "h3-u13-l4-s3",
+            "h3-u13-l4-s4",
+            "h3-u13-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.2.2-1",
+          "extraGrammarPointIds": [
+            "g25-3-2.3.2-1"
+          ]
+        },
+        {
+          "id": "h3-u13-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Oficios y sufijos",
+            "en": "Jobs and suffixes"
+          },
+          "targetWordIds": [
+            "w-画家-hua4jia1",
+            "w-名人-ming2ren2",
+            "w-大人-da4ren5",
+            "w-员-yuan2",
+            "w-子-zi5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u13-l5-use",
+            "title": {
+              "es": "Sufijos 家, 子 y 员",
+              "en": "Suffixes 家, 子 and 员"
+            },
+            "body": {
+              "es": "家 nombra a un experto (画家), 员 a un miembro o profesional (运动员) y 子 forma nombres cotidianos (杯子). Van siempre al final de la palabra.",
+              "en": "家 names an expert (画家), 员 a member or professional (运动员) and 子 forms everyday nouns (杯子). They always come at the end of the word."
+            },
+            "pattern": "noun / verb + 家 / 员 / 子"
+          },
+          "sentenceIds": [
+            "h3-u13-l5-s1",
+            "h3-u13-l5-s2",
+            "h3-u13-l5-s3",
+            "h3-u13-l5-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-1.2-1"
+        }
+      ]
+    },
+    {
+      "id": "h3-u14",
+      "slug": "topic-43",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 43,
+      "title": {
+        "es": "Ropa, compras y clasificadores",
+        "en": "Clothes, shopping and measure words"
+      },
+      "icon": "👗",
+      "color": "blue",
+      "themes": [
+        "shopping",
+        "numbers",
+        "general"
+      ],
+      "requiresUnitId": "h3-u13",
+      "teacherTalk": {
+        "id": "h3-u14-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Cada nombre pide su clasificador: 一双鞋, 一条裙子, 一件衬衫, 一封邮件. Para contar veces se usa 遍 (de principio a fin) o 声 (un sonido).",
+          "en": "Each noun asks for its measure word: 一双鞋, 一条裙子, 一件衬衫, 一封邮件. To count times use 遍 (start to end) or 声 (a sound)."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u14-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-14-s1",
+          "read3-14-s2",
+          "read3-14-s3",
+          "read3-14-s4",
+          "read3-14-s5",
+          "read3-14-s6",
+          "read3-14-s7"
+        ],
+        "dialogueId": "h3-u14-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u14-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Prendas",
+            "en": "Garments"
+          },
+          "targetWordIds": [
+            "w-衬衫-chen4shan1",
+            "w-大衣-da4yi1",
+            "w-短裤-duan3ku4",
+            "w-裙子-qun2zi5",
+            "w-上衣-shang4yi1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u14-l1-use",
+            "title": {
+              "es": "Ropa",
+              "en": "Clothing"
+            },
+            "body": {
+              "es": "衬衫 es la camisa, 大衣 el abrigo, 短裤 los pantalones cortos, 裙子 la falda y 上衣 la prenda de arriba.",
+              "en": "衬衫 is a shirt, 大衣 an overcoat, 短裤 shorts, 裙子 a skirt and 上衣 a top or jacket."
+            },
+            "pattern": "一件 + 衬衫 / 大衣 / 上衣, 一条 + 短裤 / 裙子"
+          },
+          "sentenceIds": [
+            "h3-u14-l1-s1",
+            "h3-u14-l1-s2",
+            "h3-u14-l1-s3",
+            "h3-u14-l1-s4",
+            "h3-u14-l1-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u14-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Zapatos y colores",
+            "en": "Shoes and colours"
+          },
+          "targetWordIds": [
+            "w-鞋-xie2",
+            "w-双-shuang1",
+            "w-蓝-lan2",
+            "w-黄色-huang2se4",
+            "w-礼物-li3wu4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u14-l2-use",
+            "title": {
+              "es": "Clasificadores especiales",
+              "en": "Special measure words"
+            },
+            "body": {
+              "es": "Muchos nombres piden su clasificador: 双 para pares (一双鞋), 条, 件, 本, 张, 封, 种, 段, 层, 页, 辆, 句 y las unidades 公斤, 斤, 角, 毛.",
+              "en": "Many nouns ask for their own measure word: 双 for pairs (一双鞋), 条, 件, 本, 张, 封, 种, 段, 层, 页, 辆, 句 and the units 公斤, 斤, 角, 毛."
+            },
+            "pattern": "number + 双 / 张 / 封 / 种 + noun"
+          },
+          "sentenceIds": [
+            "h3-u14-l2-s1",
+            "h3-u14-l2-s2",
+            "h3-u14-l2-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.4.1-1"
+        },
+        {
+          "id": "h3-u14-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Tarjetas y pagos",
+            "en": "Cards and payments"
+          },
+          "targetWordIds": [
+            "w-换-huan4",
+            "w-卡-ka3",
+            "w-信用卡-xin4yong4ka3",
+            "w-银行卡-yin2hang2ka3",
+            "w-一共-yi1gong4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u14-l3-use",
+            "title": {
+              "es": "卡",
+              "en": "卡"
+            },
+            "body": {
+              "es": "卡 es «tarjeta»: 信用卡 es la de crédito y 银行卡 la bancaria. 一共 suma el total de lo comprado.",
+              "en": "卡 is «card»: 信用卡 is a credit card and 银行卡 a bank card. 一共 adds up the total of what was bought."
+            },
+            "pattern": "一共 + amount"
+          },
+          "sentenceIds": [
+            "h3-u14-l3-s1",
+            "h3-u14-l3-s2",
+            "h3-u14-l3-s3",
+            "h3-u14-l3-s4",
+            "h3-u14-l3-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u14-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Pesos y dinero",
+            "en": "Weights and money"
+          },
+          "targetWordIds": [
+            "w-公斤-gong1jin1",
+            "w-斤-jin1",
+            "w-角-jiao3",
+            "w-毛-mao2",
+            "w-遍-bian4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u14-l4-use",
+            "title": {
+              "es": "斤 y 公斤",
+              "en": "斤 and 公斤"
+            },
+            "body": {
+              "es": "公斤 es el kilogramo y 斤 es medio kilo. 角 y 毛 son décimas de yuan: 五毛 = 5 mao.",
+              "en": "公斤 is the kilogram and 斤 is half a kilo. 角 and 毛 are tenths of a yuan: 五毛 = 5 mao."
+            },
+            "pattern": "number + 斤 / 公斤"
+          },
+          "sentenceIds": [
+            "h3-u14-l4-s1",
+            "h3-u14-l4-s2",
+            "h3-u14-l4-s3",
+            "h3-u14-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u14-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Cartas, tipos y sonidos",
+            "en": "Letters, kinds and sounds"
+          },
+          "targetWordIds": [
+            "w-张-zhang1",
+            "w-封-feng1",
+            "w-种-zhong3",
+            "w-段-duan4",
+            "w-声-sheng1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u14-l5-use",
+            "title": {
+              "es": "Clasificadores de acción: 遍, 声, 回, 口",
+              "en": "Action measure words: 遍, 声, 回, 口"
+            },
+            "body": {
+              "es": "遍 cuenta cuántas veces se hace algo de principio a fin (读三遍), 声 los sonidos y gritos (说一声), 回 las veces y 口 los bocados. Van detrás del verbo.",
+              "en": "遍 counts how many times something is done from start to end (读三遍), 声 sounds and calls (说一声), 回 occasions and 口 mouthfuls. They go after the verb."
+            },
+            "pattern": "verb + number + 遍 / 声"
+          },
+          "sentenceIds": [
+            "h3-u14-l5-s1",
+            "h3-u14-l5-s2",
+            "h3-u14-l5-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.4.2-1",
+          "extraGrammarPointIds": [
+            "g25-3-2.4.3-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h3-u15",
+      "slug": "topic-44",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 44,
+      "title": {
+        "es": "Emociones y opiniones",
+        "en": "Feelings and opinions"
+      },
+      "icon": "💭",
+      "color": "blue",
+      "themes": [
+        "emotion",
+        "opinion",
+        "general"
+      ],
+      "requiresUnitId": "h3-u14",
+      "teacherTalk": {
+        "id": "h3-u15-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para dar una opinión con cortesía se usa 我认为, 在我看来 o 对我来说. 看来 saca una conclusión de lo que se ve, y 其实 corrige una idea previa.",
+          "en": "To give an opinion politely use 我认为, 在我看来 or 对我来说. 看来 draws a conclusion from what you see, and 其实 corrects a previous idea."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u15-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-15-s1",
+          "read3-15-s2",
+          "read3-15-s3",
+          "read3-15-s4",
+          "read3-15-s5",
+          "read3-15-s6",
+          "read3-15-s7"
+        ],
+        "dialogueId": "h3-u15-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u15-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Preocuparse y sentir",
+            "en": "Worrying and feeling"
+          },
+          "targetWordIds": [
+            "w-担心-dan1xin1",
+            "w-放心-fang4xin1",
+            "w-关心-guan1xin1",
+            "w-感到-gan3dao4",
+            "w-感兴趣-gan3xing4qu4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u15-l1-use",
+            "title": {
+              "es": "对……来说",
+              "en": "对 … 来说"
+            },
+            "body": {
+              "es": "对 + persona + 来说 introduce el punto de vista de alguien: 对我来说, 汉语不难 («para mí, el chino no es difícil»).",
+              "en": "对 + person + 来说 introduces someone's point of view: 对我来说, 汉语不难 («for me, Chinese is not hard»)."
+            },
+            "pattern": "对 + person + 来说, + comment"
+          },
+          "sentenceIds": [
+            "h3-u15-l1-s1",
+            "h3-u15-l1-s2",
+            "h3-u15-l1-s3",
+            "h3-u15-l1-s4",
+            "h3-u15-l1-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-4-3"
+        },
+        {
+          "id": "h3-u15-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Miedo y prisa",
+            "en": "Fear and haste"
+          },
+          "targetWordIds": [
+            "w-害怕-hai4pa4",
+            "w-怕-pa4",
+            "w-急-ji2",
+            "w-着急-zhao2ji2",
+            "w-哭-ku1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u15-l2-use",
+            "title": {
+              "es": "Pregunta retórica: 不是……吗？",
+              "en": "Rhetorical question: 不是 … 吗？"
+            },
+            "body": {
+              "es": "不是……吗？ no pide información: recuerda algo que debería saberse o expresa sorpresa. 你不是说你不怕吗？ significa «pero ¿no dijiste que no tenías miedo?».",
+              "en": "不是 … 吗？ does not ask for information: it reminds someone of something they should know or shows surprise. 你不是说你不怕吗？ means «didn't you say you were not afraid?»."
+            },
+            "pattern": "不是 + statement + 吗？"
+          },
+          "sentenceIds": [
+            "h3-u15-l2-s1",
+            "h3-u15-l2-s2",
+            "h3-u15-l2-s3",
+            "h3-u15-l2-s4",
+            "h3-u15-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.1.2-1"
+        },
+        {
+          "id": "h3-u15-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Alegría y enfado",
+            "en": "Joy and anger"
+          },
+          "targetWordIds": [
+            "w-开心-kai1xin1",
+            "w-满意-man3yi4",
+            "w-难过-nan2guo4",
+            "w-生气-sheng1qi4",
+            "w-喜爱-xi3ai4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u15-l3-use",
+            "title": {
+              "es": "开心 y 难过",
+              "en": "开心 and 难过"
+            },
+            "body": {
+              "es": "开心 es estar contento y 难过 estar triste. 满意 es sentirse satisfecho y 生气 es enfadarse. 喜爱 es querer algo con cariño.",
+              "en": "开心 is to be happy and 难过 to be sad. 满意 is to be satisfied and 生气 to be angry. 喜爱 is to be fond of something."
+            },
+            "pattern": "很 + 开心 / 难过"
+          },
+          "sentenceIds": [
+            "h3-u15-l3-s1",
+            "h3-u15-l3-s2",
+            "h3-u15-l3-s3",
+            "h3-u15-l3-s4",
+            "h3-u15-l3-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u15-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Cuidado y costumbre",
+            "en": "Care and habit"
+          },
+          "targetWordIds": [
+            "w-心里-xin1li5",
+            "w-小心-xiao3xin1",
+            "w-注意-zhu4yi4",
+            "w-习惯-xi2guan4",
+            "w-愿意-yuan4yi4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u15-l4-use",
+            "title": {
+              "es": "小心 y 注意",
+              "en": "小心 and 注意"
+            },
+            "body": {
+              "es": "小心 es tener cuidado con un peligro; 注意 es prestar atención. 习惯 es acostumbrarse y 愿意 es estar dispuesto.",
+              "en": "小心 is to be careful of a danger; 注意 is to pay attention. 习惯 is to get used to and 愿意 is to be willing."
+            },
+            "pattern": "小心 / 注意 + verb"
+          },
+          "sentenceIds": [
+            "h3-u15-l4-s1",
+            "h3-u15-l4-s2",
+            "h3-u15-l4-s3",
+            "h3-u15-l4-s4",
+            "h3-u15-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u15-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Opinar",
+            "en": "Giving opinions"
+          },
+          "targetWordIds": [
+            "w-好像-hao3xiang4",
+            "w-看来-kan4lai5",
+            "w-其实-qi2shi2",
+            "w-认为-ren4wei2",
+            "w-同意-tong2yi4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u15-l5-use",
+            "title": {
+              "es": "看来: parece que",
+              "en": "看来: it seems"
+            },
+            "body": {
+              "es": "看来 abre una frase para sacar una conclusión a partir de lo que se ve u oye: 看来，今天要下雨.",
+              "en": "看来 opens a sentence to draw a conclusion from what one sees or hears: 看来，今天要下雨."
+            },
+            "pattern": "看来, + conclusion"
+          },
+          "sentenceIds": [
+            "h3-u15-l5-s1",
+            "h3-u15-l5-s2",
+            "h3-u15-l5-s3",
+            "h3-u15-l5-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-3.2.2-2",
+          "extraGrammarPointIds": [
+            "g25-3-3.2.2-3",
+            "g25-3-6.2.6-1"
+          ]
+        }
+      ]
     }
   ]
 }

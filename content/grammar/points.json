@@ -10705,13 +10705,140 @@
       "id": "g25-3-1.1-1",
       "level": 3,
       "section": "1.1",
-      "officialText": "老—"
+      "officialText": "老—",
+      "title": {
+        "es": "El prefijo 老",
+        "en": "The prefix 老"
+      },
+      "explanation": {
+        "es": "老 delante de un apellido o de un nombre de pariente es un trato familiar o respetuoso: 老王, 老张, 老师. También forma 老人 («persona mayor»).",
+        "en": "老 before a surname or a kinship term is a friendly or respectful form of address: 老王, 老张, 老师. It also forms 老人 («an elderly person»)."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo uses con jóvenes: para ellos se dice 小, como 小王.",
+          "en": "Do not use it for young people: for them say 小, as in 小王."
+        }
+      ],
+      "patterns": [
+        "老 + surname",
+        "老 + noun"
+      ],
+      "examples": [
+        "g25-3-1.1-1-example-1",
+        "g25-3-1.1-1-example-2",
+        "g25-3-1.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u13-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-1.1-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "老",
+            "小",
+            "大"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-1.1-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "大",
+            "老人",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-1.1-1-example-3",
+          "blankAt": 4,
+          "options": [
+            "很",
+            "也",
+            "老"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-1.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-1.2-1",
       "level": 3,
       "section": "1.2",
-      "officialText": "—家、—子、—员"
+      "officialText": "—家、—子、—员",
+      "title": {
+        "es": "Sufijos 家, 子 y 员",
+        "en": "Suffixes 家, 子 and 员"
+      },
+      "explanation": {
+        "es": "家 nombra a un experto (画家), 员 a un miembro o profesional (运动员) y 子 forma nombres cotidianos (杯子). Van siempre al final de la palabra.",
+        "en": "家 names an expert (画家), 员 a member or professional (运动员) and 子 forms everyday nouns (杯子). They always come at the end of the word."
+      },
+      "commonErrors": [
+        {
+          "es": "Son sufijos, no palabras sueltas: 画家 no se separa.",
+          "en": "They are suffixes, not words on their own: 画家 does not split."
+        }
+      ],
+      "patterns": [
+        "noun / verb + 家 / 员 / 子"
+      ],
+      "examples": [
+        "g25-3-1.2-1-example-1",
+        "g25-3-1.2-1-example-2",
+        "g25-3-1.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u13-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-1.2-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "画家",
+            "老师",
+            "学生"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-1.2-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "学生",
+            "运动员",
+            "桌子"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-1.2-1-example-3",
+          "blankAt": 5,
+          "options": [
+            "现在",
+            "今天",
+            "杯子"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-1.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.1.1-1",
@@ -10793,7 +10920,70 @@
       "id": "g25-3-2.2.2-1",
       "level": 3,
       "section": "2.2.2",
-      "officialText": "动宾式离合词：放假、见面、结婚、洗澡"
+      "officialText": "动宾式离合词：放假、见面、结婚、洗澡",
+      "title": {
+        "es": "Verbos con objeto: 见面, 放假, 结婚, 洗澡",
+        "en": "Verb-object words: 见面, 放假, 结婚, 洗澡"
+      },
+      "explanation": {
+        "es": "Estas palabras ya llevan su objeto (见+面, 放+假…), por eso no admiten otro. Se intercala lo que falta: 见一次面, 见了面. No se dice 见面你.",
+        "en": "These words already hold an object (见+面, 放+假 …), so they cannot take another. Extras go in the middle: 见一次面, 见了面. You do not say 见面你."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas el objeto detrás: 见面他 es incorrecto; di 跟他见面.",
+          "en": "Do not put an object after: 见面他 is wrong; say 跟他见面."
+        }
+      ],
+      "patterns": [
+        "verb + (了 / 过) + amount + object part"
+      ],
+      "examples": [
+        "g25-3-2.2.2-1-example-1",
+        "g25-3-2.2.2-1-example-2",
+        "g25-3-2.2.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u13-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.2.2-1-example-1",
+          "blankAt": 5,
+          "options": [
+            "面",
+            "书",
+            "钱"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.2.2-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "钱",
+            "面",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.2.2-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "很",
+            "也",
+            "面"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.2.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.2.2-2",
@@ -10886,7 +11076,71 @@
       "id": "g25-3-2.3.2-1",
       "level": 3,
       "section": "2.3.2",
-      "officialText": "别人、咱们"
+      "officialText": "别人、咱们",
+      "title": {
+        "es": "别人 y 咱们",
+        "en": "别人 and 咱们"
+      },
+      "explanation": {
+        "es": "别人 son «los demás» (no yo). 咱们 es «nosotros» incluyendo a quien escucha, a diferencia de 我们, que puede excluirlo.",
+        "en": "别人 means «other people» (not me). 咱们 is «we» including the listener, unlike 我们, which may leave them out."
+      },
+      "commonErrors": [
+        {
+          "es": "咱们 incluye al oyente: no lo uses para «nosotros sin ti».",
+          "en": "咱们 includes the listener: do not use it for «we without you»."
+        }
+      ],
+      "patterns": [
+        "别人 + verb",
+        "咱们 + verb"
+      ],
+      "examples": [
+        "g25-3-2.3.2-1-example-1",
+        "g25-3-2.3.2-1-example-2",
+        "g25-3-2.3.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u13-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.2-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "别人",
+            "自己",
+            "老人"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.2-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "老人",
+            "咱们",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.3.2-1-example-3",
+          "blankAt": 7,
+          "options": [
+            "现在",
+            "今天",
+            "别人"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.3.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.3.3-1",
@@ -10898,7 +11152,70 @@
       "id": "g25-3-2.4.1-1",
       "level": 3,
       "section": "2.4.1",
-      "officialText": "（1）专用名量词：把、双、张、种、层、封、页、辆、节、所、班、段、头、句公斤、斤、角、毛、刻、米"
+      "officialText": "（1）专用名量词：把、双、张、种、层、封、页、辆、节、所、班、段、头、句公斤、斤、角、毛、刻、米",
+      "title": {
+        "es": "Clasificadores especiales",
+        "en": "Special measure words"
+      },
+      "explanation": {
+        "es": "Muchos nombres piden su clasificador: 双 para pares (一双鞋), 条, 件, 本, 张, 封, 种, 段, 层, 页, 辆, 句 y las unidades 公斤, 斤, 角, 毛.",
+        "en": "Many nouns ask for their own measure word: 双 for pairs (一双鞋), 条, 件, 本, 张, 封, 种, 段, 层, 页, 辆, 句 and the units 公斤, 斤, 角, 毛."
+      },
+      "commonErrors": [
+        {
+          "es": "No uses 个 para todo: 一个鞋 es incorrecto; di 一双鞋.",
+          "en": "Do not use 个 for everything: 一个鞋 is wrong; say 一双鞋."
+        }
+      ],
+      "patterns": [
+        "number + 双 / 张 / 封 / 种 + noun"
+      ],
+      "examples": [
+        "g25-3-2.4.1-1-example-1",
+        "g25-3-2.4.1-1-example-2",
+        "g25-3-2.4.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u14-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.1-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "双",
+            "个",
+            "件"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "件",
+            "双",
+            "条"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.1-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "条",
+            "很",
+            "双"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.4.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.4.1-2",
@@ -10973,13 +11290,139 @@
       "id": "g25-3-2.4.2-1",
       "level": 3,
       "section": "2.4.2",
-      "officialText": "口、回、遍、声"
+      "officialText": "口、回、遍、声",
+      "title": {
+        "es": "Clasificadores de acción: 遍, 声, 回, 口",
+        "en": "Action measure words: 遍, 声, 回, 口"
+      },
+      "explanation": {
+        "es": "遍 cuenta cuántas veces se hace algo de principio a fin (读三遍), 声 los sonidos y gritos (说一声), 回 las veces y 口 los bocados. Van detrás del verbo.",
+        "en": "遍 counts how many times something is done from start to end (读三遍), 声 sounds and calls (说一声), 回 occasions and 口 mouthfuls. They go after the verb."
+      },
+      "commonErrors": [
+        {
+          "es": "No confundas 遍 con 次: 遍 implica hacerlo completo.",
+          "en": "Do not confuse 遍 with 次: 遍 implies doing it through."
+        }
+      ],
+      "patterns": [
+        "verb + number + 遍 / 声"
+      ],
+      "examples": [
+        "g25-3-2.4.2-1-example-1",
+        "g25-3-2.4.2-1-example-2",
+        "g25-3-2.4.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u14-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.2-1-example-1",
+          "blankAt": 6,
+          "options": [
+            "遍",
+            "次",
+            "个"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.2-1-example-2",
+          "blankAt": 5,
+          "options": [
+            "个",
+            "遍",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.2-1-example-3",
+          "blankAt": 4,
+          "options": [
+            "很",
+            "也",
+            "声"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.4.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.4.3-1",
       "level": 3,
       "section": "2.4.3",
-      "officialText": "个个、张张"
+      "officialText": "个个、张张",
+      "title": {
+        "es": "Clasificador repetido: 个个, 张张",
+        "en": "Repeated measure word: 个个, 张张"
+      },
+      "explanation": {
+        "es": "Un clasificador repetido significa «cada uno, sin excepción»: 个个都高兴 (todos están contentos), 张张都漂亮 (todas son bonitas). Suele ir con 都.",
+        "en": "A repeated measure word means «every single one»: 个个都高兴 (every one is happy), 张张都漂亮 (every one is pretty). It usually goes with 都."
+      },
+      "commonErrors": [
+        {
+          "es": "No añadas 每: 每个个 es incorrecto.",
+          "en": "Do not add 每: 每个个 is wrong."
+        }
+      ],
+      "patterns": [
+        "measure word + measure word + 都 + predicate"
+      ],
+      "examples": [
+        "g25-3-2.4.3-1-example-1",
+        "g25-3-2.4.3-1-example-2",
+        "g25-3-2.4.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u14-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.3-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "个",
+            "件",
+            "条"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.3-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "条",
+            "张",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.3-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "很",
+            "也",
+            "本"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.4.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.5.1-1",
@@ -11427,13 +11870,139 @@
       "id": "g25-3-3.2.2-2",
       "level": 3,
       "section": "3.2.2",
-      "officialText": "看来"
+      "officialText": "看来",
+      "title": {
+        "es": "看来: parece que",
+        "en": "看来: it seems"
+      },
+      "explanation": {
+        "es": "看来 abre una frase para sacar una conclusión a partir de lo que se ve u oye: 看来，今天要下雨.",
+        "en": "看来 opens a sentence to draw a conclusion from what one sees or hears: 看来，今天要下雨."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo confundas con 看起来, que describe la apariencia.",
+          "en": "Do not confuse it with 看起来, which describes appearance."
+        }
+      ],
+      "patterns": [
+        "看来, + conclusion"
+      ],
+      "examples": [
+        "g25-3-3.2.2-2-example-1",
+        "g25-3-3.2.2-2-example-2",
+        "g25-3-3.2.2-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u15-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-2-example-1",
+          "blankAt": 0,
+          "options": [
+            "看来",
+            "好像",
+            "其实"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-2-example-2",
+          "blankAt": 0,
+          "options": [
+            "其实",
+            "看来",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-2-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "看来"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-3.2.2-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-3.2.2-3",
       "level": 3,
       "section": "3.2.2",
-      "officialText": "在……看来"
+      "officialText": "在……看来",
+      "title": {
+        "es": "在……看来: a juicio de",
+        "en": "在 … 看来: in the view of"
+      },
+      "explanation": {
+        "es": "在 + persona + 看来 da el juicio de alguien: 在我看来, 这个电影很有意思 («a mi parecer…»).",
+        "en": "在 + person + 看来 gives someone's judgement: 在我看来, 这个电影很有意思 («in my view …»)."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas el verbo antes: 看来在我 es incorrecto.",
+          "en": "Do not put the verb first: 看来在我 is wrong."
+        }
+      ],
+      "patterns": [
+        "在 + person + 看来, + opinion"
+      ],
+      "examples": [
+        "g25-3-3.2.2-3-example-1",
+        "g25-3-3.2.2-3-example-2",
+        "g25-3-3.2.2-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u15-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-3-example-1",
+          "blankAt": 2,
+          "options": [
+            "看来",
+            "以后",
+            "以前"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-3-example-2",
+          "blankAt": 2,
+          "options": [
+            "以前",
+            "看来",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-3-example-3",
+          "blankAt": 2,
+          "options": [
+            "现在",
+            "今天",
+            "看来"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-3.2.2-3-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-3.2.2-4",
@@ -11481,7 +12050,70 @@
       "id": "g25-3-4-3",
       "level": 3,
       "section": "4",
-      "officialText": "对……来说"
+      "officialText": "对……来说",
+      "title": {
+        "es": "对……来说",
+        "en": "对 … 来说"
+      },
+      "explanation": {
+        "es": "对 + persona + 来说 introduce el punto de vista de alguien: 对我来说, 汉语不难 («para mí, el chino no es difícil»).",
+        "en": "对 + person + 来说 introduces someone's point of view: 对我来说, 汉语不难 («for me, Chinese is not hard»)."
+      },
+      "commonErrors": [
+        {
+          "es": "No olvides 来说: 对我，汉语不难 cambia el sentido.",
+          "en": "Do not drop 来说: 对我，汉语不难 changes the meaning."
+        }
+      ],
+      "patterns": [
+        "对 + person + 来说, + comment"
+      ],
+      "examples": [
+        "g25-3-4-3-example-1",
+        "g25-3-4-3-example-2",
+        "g25-3-4-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u15-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-3-example-1",
+          "blankAt": 0,
+          "options": [
+            "对",
+            "给",
+            "跟"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-3-example-2",
+          "blankAt": 0,
+          "options": [
+            "跟",
+            "对",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-3-example-3",
+          "blankAt": 0,
+          "options": [
+            "也",
+            "都",
+            "对"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-4-3-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-4-4",
@@ -11983,7 +12615,70 @@
       "id": "g25-3-6.1.2-1",
       "level": 3,
       "section": "6.1.2",
-      "officialText": "用反问句表示强调：不是……吗？"
+      "officialText": "用反问句表示强调：不是……吗？",
+      "title": {
+        "es": "Pregunta retórica: 不是……吗？",
+        "en": "Rhetorical question: 不是 … 吗？"
+      },
+      "explanation": {
+        "es": "不是……吗？ no pide información: recuerda algo que debería saberse o expresa sorpresa. 你不是说你不怕吗？ significa «pero ¿no dijiste que no tenías miedo?».",
+        "en": "不是 … 吗？ does not ask for information: it reminds someone of something they should know or shows surprise. 你不是说你不怕吗？ means «didn't you say you were not afraid?»."
+      },
+      "commonErrors": [
+        {
+          "es": "No la contestes con 吗: es una afirmación disfrazada.",
+          "en": "Do not answer it as a plain question: it is a statement in disguise."
+        }
+      ],
+      "patterns": [
+        "不是 + statement + 吗？"
+      ],
+      "examples": [
+        "g25-3-6.1.2-1-example-1",
+        "g25-3-6.1.2-1-example-2",
+        "g25-3-6.1.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u15-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.1.2-1-example-1",
+          "blankAt": 7,
+          "options": [
+            "吗",
+            "吧",
+            "呢"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.1.2-1-example-2",
+          "blankAt": 6,
+          "options": [
+            "呢",
+            "吗",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.1.2-1-example-3",
+          "blankAt": 6,
+          "options": [
+            "很",
+            "也",
+            "吗"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.1.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.2.1-1",
@@ -12382,7 +13077,72 @@
       "id": "g25-3-6.2.6-1",
       "level": 3,
       "section": "6.2.6",
-      "officialText": "强调说话人的看法或态度"
+      "officialText": "强调说话人的看法或态度",
+      "title": {
+        "es": "Expresar una opinión o actitud",
+        "en": "Expressing a view or attitude"
+      },
+      "explanation": {
+        "es": "Palabras como 认为, 其实 y 好像 marcan el punto de vista de quien habla: 我认为…, 其实…, 他好像…. Van delante del comentario.",
+        "en": "Words such as 认为, 其实 and 好像 mark the speaker's stance: 我认为 …, 其实 …, 他好像 …. They go before the comment."
+      },
+      "commonErrors": [
+        {
+          "es": "好像 va delante del verbo o adjetivo, no al final.",
+          "en": "好像 goes before the verb or adjective, not at the end."
+        }
+      ],
+      "patterns": [
+        "我认为 + clause",
+        "其实 + clause",
+        "subject + 好像 + predicate"
+      ],
+      "examples": [
+        "g25-3-6.2.6-1-example-1",
+        "g25-3-6.2.6-1-example-2",
+        "g25-3-6.2.6-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u15-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.6-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "认为",
+            "同意",
+            "看来"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.6-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "看来",
+            "其实",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.6-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "好像"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.2.6-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.2.7-1",

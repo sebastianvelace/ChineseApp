@@ -2843,6 +2843,644 @@
           "speaker": "B"
         }
       ]
+    },
+    {
+      "id": "h3-u13-dialogue",
+      "unitId": "h3-u13",
+      "lines": [
+        {
+          "hanzi": "这位是你的爱人吗？",
+          "pinyin": "zhè wèi shì nǐ de àiren ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "这",
+              "wordId": "w-这-zhe4",
+              "pinyin": "zhè"
+            },
+            {
+              "kind": "word",
+              "text": "位",
+              "wordId": "w-位-wei4",
+              "pinyin": "wèi"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "爱人",
+              "wordId": "w-爱人-ai4ren5",
+              "pinyin": "àiren"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Is this your wife?",
+            "es": "¿Esta es tu esposa?"
+          },
+          "review": "pending",
+          "id": "h3-u13-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "是，我们去年结婚了。",
+          "pinyin": "shì, wǒmen qùnián jiéhūn le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "去年",
+              "wordId": "w-去年-qu4nian2",
+              "pinyin": "qùnián"
+            },
+            {
+              "kind": "word",
+              "text": "结婚",
+              "wordId": "w-结婚-jie2hun1",
+              "pinyin": "jiéhūn"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Yes, we got married last year.",
+            "es": "Sí, nos casamos el año pasado."
+          },
+          "review": "pending",
+          "id": "h3-u13-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "你们是怎么认识的？",
+          "pinyin": "nǐmen shì zěnme rènshi de?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你们",
+              "wordId": "w-你们-ni3men5",
+              "pinyin": "nǐmen"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "怎么",
+              "wordId": "w-怎么-zen3me5",
+              "pinyin": "zěnme"
+            },
+            {
+              "kind": "word",
+              "text": "认识",
+              "wordId": "w-认识-ren4shi5",
+              "pinyin": "rènshi"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "How did you meet?",
+            "es": "¿Cómo se conocieron?"
+          },
+          "review": "pending",
+          "id": "h3-u13-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我们是同事。",
+          "pinyin": "wǒmen shì tóngshì.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "同事",
+              "wordId": "w-同事-tong2shi4",
+              "pinyin": "tóngshì"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "We were colleagues.",
+            "es": "Éramos colegas."
+          },
+          "review": "pending",
+          "id": "h3-u13-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u14-dialogue",
+      "unitId": "h3-u14",
+      "lines": [
+        {
+          "hanzi": "我想买一件衬衫。",
+          "pinyin": "wǒ xiǎng mǎi yí jiàn chènshān.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "wordId": "w-买-mai3",
+              "pinyin": "mǎi"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "件",
+              "wordId": "w-件-jian4",
+              "pinyin": "jiàn"
+            },
+            {
+              "kind": "word",
+              "text": "衬衫",
+              "wordId": "w-衬衫-chen4shan1",
+              "pinyin": "chènshān"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I want to buy a shirt.",
+            "es": "Quiero comprar una camisa."
+          },
+          "review": "pending",
+          "id": "h3-u14-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "您喜欢什么颜色？",
+          "pinyin": "nín xǐhuan shénme yánsè?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "您",
+              "wordId": "w-您-nin2",
+              "pinyin": "nín"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "wordId": "w-喜欢-xi3huan5",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "wordId": "w-什么-shen2me5",
+              "pinyin": "shénme"
+            },
+            {
+              "kind": "word",
+              "text": "颜色",
+              "wordId": "w-颜色-yan2se4",
+              "pinyin": "yánsè"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "What colour do you like?",
+            "es": "¿Qué color le gusta?"
+          },
+          "review": "pending",
+          "id": "h3-u14-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "蓝的。这件怎么样？",
+          "pinyin": "lán de. zhè jiàn zěnmeyàng?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "蓝",
+              "wordId": "w-蓝-lan2",
+              "pinyin": "lán"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            },
+            {
+              "kind": "word",
+              "text": "这",
+              "wordId": "w-这-zhe4",
+              "pinyin": "zhè"
+            },
+            {
+              "kind": "word",
+              "text": "件",
+              "wordId": "w-件-jian4",
+              "pinyin": "jiàn"
+            },
+            {
+              "kind": "word",
+              "text": "怎么样",
+              "wordId": "w-怎么样-zen3me5yang4",
+              "pinyin": "zěnmeyàng"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Blue. How about this one?",
+            "es": "Azul. ¿Qué tal esta?"
+          },
+          "review": "pending",
+          "id": "h3-u14-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "很好，一共五十块。",
+          "pinyin": "hěn hǎo, yígòng wǔ shí kuài.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "一共",
+              "wordId": "w-一共-yi1gong4",
+              "pinyin": "yígòng"
+            },
+            {
+              "kind": "word",
+              "text": "五",
+              "wordId": "w-五-wu3",
+              "pinyin": "wǔ"
+            },
+            {
+              "kind": "word",
+              "text": "十",
+              "wordId": "w-十-shi2",
+              "pinyin": "shí"
+            },
+            {
+              "kind": "word",
+              "text": "块",
+              "wordId": "w-块-kuai4",
+              "pinyin": "kuài"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Very nice; it is fifty yuan altogether.",
+            "es": "Muy bien; son cincuenta yuanes en total."
+          },
+          "review": "pending",
+          "id": "h3-u14-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u15-dialogue",
+      "unitId": "h3-u15",
+      "lines": [
+        {
+          "hanzi": "你怎么了？好像不太开心。",
+          "pinyin": "nǐ zěnme le? hǎoxiàng bú tài kāixīn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "怎么",
+              "wordId": "w-怎么-zen3me5",
+              "pinyin": "zěnme"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            },
+            {
+              "kind": "word",
+              "text": "好像",
+              "wordId": "w-好像-hao3xiang4",
+              "pinyin": "hǎoxiàng"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bú"
+            },
+            {
+              "kind": "word",
+              "text": "太",
+              "wordId": "w-太-tai4",
+              "pinyin": "tài"
+            },
+            {
+              "kind": "word",
+              "text": "开心",
+              "wordId": "w-开心-kai1xin1",
+              "pinyin": "kāixīn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "What is wrong? You do not seem very happy.",
+            "es": "¿Qué te pasa? Pareces algo triste."
+          },
+          "review": "pending",
+          "id": "h3-u15-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "其实我有点儿担心考试。",
+          "pinyin": "qíshí wǒ yǒudiǎnr dānxīn kǎoshì.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "其实",
+              "wordId": "w-其实-qi2shi2",
+              "pinyin": "qíshí"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "有点儿",
+              "wordId": "w-有点儿-you3dian3r",
+              "pinyin": "yǒudiǎnr"
+            },
+            {
+              "kind": "word",
+              "text": "担心",
+              "wordId": "w-担心-dan1xin1",
+              "pinyin": "dānxīn"
+            },
+            {
+              "kind": "word",
+              "text": "考试",
+              "wordId": "w-考试-kao3shi4",
+              "pinyin": "kǎoshì"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Actually I am a little worried about the exam.",
+            "es": "En realidad me preocupa un poco el examen."
+          },
+          "review": "pending",
+          "id": "h3-u15-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "别着急，我认为你可以的。",
+          "pinyin": "bié zháojí, wǒ rènwéi nǐ kěyǐ de.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "别",
+              "wordId": "w-别-bie2",
+              "pinyin": "bié"
+            },
+            {
+              "kind": "word",
+              "text": "着急",
+              "wordId": "w-着急-zhao2ji2",
+              "pinyin": "zháojí"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "认为",
+              "wordId": "w-认为-ren4wei2",
+              "pinyin": "rènwéi"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "可以",
+              "wordId": "w-可以-ke3yi3",
+              "pinyin": "kěyǐ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Don't worry; I think you can do it.",
+            "es": "No te agobies; creo que puedes."
+          },
+          "review": "pending",
+          "id": "h3-u15-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "谢谢你关心我。",
+          "pinyin": "xièxie nǐ guānxīn wǒ.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "谢谢",
+              "wordId": "w-谢谢-xie4xie5",
+              "pinyin": "xièxie"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "关心",
+              "wordId": "w-关心-guan1xin1",
+              "pinyin": "guānxīn"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Thank you for caring about me.",
+            "es": "Gracias por preocuparte por mí."
+          },
+          "review": "pending",
+          "id": "h3-u15-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
     }
   ]
 }

@@ -2482,6 +2482,242 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-3-6.2.5-2` Disappearance: place + verb + 了 + number + noun (lesson h3-u12-l3)
 - Culture note `h3-u12-tt`
 
+## h3-u13
+
+- `h3-u13-l1-s1` 这位阿姨是我妈妈的朋友。
+- `h3-u13-l1-s2` 叔叔在银行工作。
+- `h3-u13-l1-s3` 老人在公园里。
+- `h3-u13-l1-s4` 那个男人是谁？
+- `h3-u13-l1-s5` 这个女人是我的老师。
+- `g25-3-1.1-1-example-1` 老王是我的同事。
+- `g25-3-1.1-1-example-2` 这位老人是我的爷爷。
+- `g25-3-1.1-1-example-3` 大家都叫他老李。
+- `h3-u13-l2-s1` 这是我的爱人。
+- `h3-u13-l2-s2` 他们是一对夫妻。
+- `h3-u13-l2-s3` 他们去年结婚了。
+- `h3-u13-l2-s4` 我有两个姐妹。
+- `h3-u13-l2-s5` 她很年轻。
+- `h3-u13-l3-s1` 我的邻居很好。
+- `h3-u13-l3-s2` 今天家里有客人。
+- `h3-u13-l3-s3` 周末我请客。
+- `h3-u13-l3-s4` 我去朋友家做客。
+- `h3-u13-l3-s5` 他对客人很热情。
+- `h3-u13-l4-s1` 我好久没和朋友见面了。
+- `h3-u13-l4-s2` 我在路上遇见了老师。
+- `h3-u13-l4-s3` 我们的关系很好。
+- `h3-u13-l4-s4` 咱们一块儿去吧。
+- `h3-u13-l4-s5` 别人的事我不知道。
+- `g25-3-2.2.2-1-example-1` 我们见过一次面。
+- `g25-3-2.2.2-1-example-2` 明天我们见个面吧。
+- `g25-3-2.2.2-1-example-3` 你们见了面，说什么了？
+- `g25-3-2.3.2-1-example-1` 别人都在学习，你怎么玩游戏？
+- `g25-3-2.3.2-1-example-2` 咱们一起去吧。
+- `g25-3-2.3.2-1-example-3` 这是我的书，不是别人的。
+- `h3-u13-l5-s1` 这个画家很年轻。
+- `h3-u13-l5-s2` 名人都很忙。
+- `h3-u13-l5-s3` 大人和孩子都来了。
+- `h3-u13-l5-s4` 他是公司的经理，也是运动员。
+- `g25-3-1.2-1-example-1` 他是一个画家。
+- `g25-3-1.2-1-example-2` 我哥哥是运动员。
+- `g25-3-1.2-1-example-3` 桌子上有一个杯子。
+- `read3-13-s1` 我家有一个邻居，是一位老人，大家都叫他老王。
+- `read3-13-s2` 老王和他的爱人是一对夫妻，她是画家，很年轻，也很热情。
+- `read3-13-s3` 他们有时候请客，我们去做客。
+- `read3-13-s4` 遇见别人，他们都笑着说你好。
+- `read3-13-s5` 我们的关系很好，咱们一块儿吃饭，一块儿聊天儿。
+- `read3-13-s6` 大人和孩子都喜欢他们。
+- `read3-13-s7` 我想，有这样的邻居真好。
+- `h3-u13-dialogue-1` 这位是你的爱人吗？
+- `h3-u13-dialogue-2` 是，我们去年结婚了。
+- `h3-u13-dialogue-3` 你们是怎么认识的？
+- `h3-u13-dialogue-4` 我们是同事。
+- `w-爱人-ai4ren5` 爱人 (àiren)
+- `w-阿姨-a1yi2` 阿姨 (āyí)
+- `w-别人-bie2ren5` 别人 (biéren)
+- `w-大人-da4ren5` 大人 (dàren)
+- `w-夫妻-fu1qi1` 夫妻 (fūqī)
+- `w-关系-guan1xi5` 关系 (guānxi)
+- `w-画家-hua4jia1` 画家 (huàjiā)
+- `w-见面-jian4mian4` 见面 (jiànmiàn)
+- `w-结婚-jie2hun1` 结婚 (jiéhūn)
+- `w-姐妹-jie3mei4` 姐妹 (jiěmèi)
+- `w-客人-ke4ren2` 客人 (kèrén)
+- `w-老-lao3` 老 (lǎo)
+- `w-老人-lao3ren2` 老人 (lǎorén)
+- `w-邻居-lin2ju1` 邻居 (línjū)
+- `w-名人-ming2ren2` 名人 (míngrén)
+- `w-男人-nan2ren2` 男人 (nánrén)
+- `w-年轻-nian2qing1` 年轻 (niánqīng)
+- `w-女人-nv3ren2` 女人 (nǚrén)
+- `w-请客-qing3ke4` 请客 (qǐngkè)
+- `w-热情-re4qing2` 热情 (rèqíng)
+- `w-叔叔-shu1shu5` 叔叔 (shūshu)
+- `w-一块儿-yi1kuai4r` 一块儿 (yīkuàir)
+- `w-员-yuan2` 员 (yuán)
+- `w-遇见-yu4jian4` 遇见 (yùjiàn)
+- `w-咱们-zan2men5` 咱们 (zánmen)
+- `w-子-zi5` 子 (zi)
+- `w-做客-zuo4ke4` 做客 (zuòkè)
+- Grammar `g25-3-1.1-1` The prefix 老 (lesson h3-u13-l1)
+- Grammar `g25-3-1.2-1` Suffixes 家, 子 and 员 (lesson h3-u13-l5)
+- Grammar `g25-3-2.2.2-1` Verb-object words: 见面, 放假, 结婚, 洗澡 (lesson h3-u13-l4)
+- Grammar `g25-3-2.3.2-1` 别人 and 咱们 (lesson h3-u13-l4)
+- Culture note `h3-u13-tt`
+
+## h3-u14
+
+- `h3-u14-l1-s1` 他的衬衫是白色的。
+- `h3-u14-l1-s2` 冬天我穿大衣。
+- `h3-u14-l1-s3` 夏天他穿短裤。
+- `h3-u14-l1-s4` 这条裙子很漂亮。
+- `h3-u14-l1-s5` 这件上衣很便宜。
+- `h3-u14-l2-s1` 他给我买了一件礼物。
+- `h3-u14-l2-s2` 我喜欢黄色。
+- `h3-u14-l2-s3` 这双鞋很大。
+- `g25-3-2.4.1-1-example-1` 我想买一双蓝鞋。
+- `g25-3-2.4.1-1-example-2` 这双鞋是黄色的。
+- `g25-3-2.4.1-1-example-3` 他有两双新鞋。
+- `h3-u14-l3-s1` 我想换一件衣服。
+- `h3-u14-l3-s2` 请给我看一下你的卡。
+- `h3-u14-l3-s3` 我有信用卡。
+- `h3-u14-l3-s4` 银行卡在钱包里。
+- `h3-u14-l3-s5` 一共五十块。
+- `h3-u14-l4-s1` 这个西瓜两公斤。
+- `h3-u14-l4-s2` 一斤苹果多少钱？
+- `h3-u14-l4-s3` 这个五毛钱。
+- `h3-u14-l4-s4` 我买了两斤香蕉。
+- `h3-u14-l5-s1` 他写了一封邮件。
+- `h3-u14-l5-s2` 这种水果很甜。
+- `h3-u14-l5-s3` 这一段课文很长。
+- `g25-3-2.4.2-1-example-1` 这个课文我读了三遍。
+- `g25-3-2.4.2-1-example-2` 请你再说一遍。
+- `g25-3-2.4.2-1-example-3` 他说了一声再见。
+- `g25-3-2.4.3-1-example-1` 孩子们个个都很高兴。
+- `g25-3-2.4.3-1-example-2` 他的画张张都很漂亮。
+- `g25-3-2.4.3-1-example-3` 这里的书本本都是新的。
+- `read3-14-s1` 周末我和妈妈去商店。
+- `read3-14-s2` 我想买一双鞋、一件衬衫。
+- `read3-14-s3` 鞋是黄色的，衬衫是蓝的。
+- `read3-14-s4` 一共两百五十块，我给了钱。
+- `read3-14-s5` 我还想换一条裙子，送给妈妈。
+- `read3-14-s6` 妈妈说这件礼物她很喜欢。
+- `read3-14-s7` 我们都很高兴。
+- `h3-u14-dialogue-1` 我想买一件衬衫。
+- `h3-u14-dialogue-2` 您喜欢什么颜色？
+- `h3-u14-dialogue-3` 蓝的。这件怎么样？
+- `h3-u14-dialogue-4` 很好，一共五十块。
+- `w-遍-bian4` 遍 (biàn)
+- `w-衬衫-chen4shan1` 衬衫 (chènshān)
+- `w-大衣-da4yi1` 大衣 (dàyī)
+- `w-段-duan4` 段 (duàn)
+- `w-短裤-duan3ku4` 短裤 (duǎnkù)
+- `w-封-feng1` 封 (fēng)
+- `w-公斤-gong1jin1` 公斤 (gōngjīn)
+- `w-换-huan4` 换 (huàn)
+- `w-黄色-huang2se4` 黄色 (huángsè)
+- `w-斤-jin1` 斤 (jīn)
+- `w-卡-ka3` 卡 (kǎ)
+- `w-蓝-lan2` 蓝 (lán)
+- `w-礼物-li3wu4` 礼物 (lǐwù)
+- `w-裙子-qun2zi5` 裙子 (qúnzi)
+- `w-上衣-shang4yi1` 上衣 (shàngyī)
+- `w-声-sheng1` 声 (shēng)
+- `w-双-shuang1` 双 (shuāng)
+- `w-鞋-xie2` 鞋 (xié)
+- `w-信用卡-xin4yong4ka3` 信用卡 (xìnyòngkǎ)
+- `w-一共-yi1gong4` 一共 (yīgòng)
+- `w-银行卡-yin2hang2ka3` 银行卡 (yínhángkǎ)
+- `w-张-zhang1` 张 (zhāng)
+- `w-种-zhong3` 种 (zhǒng)
+- Grammar `g25-3-2.4.1-1` Special measure words (lesson h3-u14-l2)
+- Grammar `g25-3-2.4.2-1` Action measure words: 遍, 声, 回, 口 (lesson h3-u14-l5)
+- Grammar `g25-3-2.4.3-1` Repeated measure word: 个个, 张张 (lesson h3-u14-l5)
+- Culture note `h3-u14-tt`
+
+## h3-u15
+
+- `h3-u15-l1-s1` 妈妈很担心我。
+- `h3-u15-l1-s2` 你放心吧。
+- `h3-u15-l1-s3` 老师很关心学生。
+- `h3-u15-l1-s4` 我感到很高兴。
+- `h3-u15-l1-s5` 我对音乐很感兴趣。
+- `g25-3-4-3-example-1` 对我来说，汉语不太难。
+- `g25-3-4-3-example-2` 对孩子来说，这个游戏很有意思。
+- `g25-3-4-3-example-3` 对他来说，数学很容易。
+- `h3-u15-l2-s1` 我害怕考试。
+- `h3-u15-l2-s2` 别怕，我在这儿。
+- `h3-u15-l2-s3` 我很急，快来吧。
+- `h3-u15-l2-s4` 你别着急。
+- `h3-u15-l2-s5` 孩子哭了。
+- `g25-3-6.1.2-1-example-1` 你不是说你不怕吗？
+- `g25-3-6.1.2-1-example-2` 他不是你的朋友吗？
+- `g25-3-6.1.2-1-example-3` 你不是已经吃了吗？
+- `h3-u15-l3-s1` 今天我很开心。
+- `h3-u15-l3-s2` 老师对我的成绩很满意。
+- `h3-u15-l3-s3` 他听了很难过。
+- `h3-u15-l3-s4` 妈妈生气了。
+- `h3-u15-l3-s5` 我喜爱音乐。
+- `h3-u15-l4-s1` 我心里很高兴。
+- `h3-u15-l4-s2` 路上请小心。
+- `h3-u15-l4-s3` 请注意听。
+- `h3-u15-l4-s4` 我还不习惯这里的天气。
+- `h3-u15-l4-s5` 你愿意和我去吗？
+- `h3-u15-l5-s1` 我同意你说的。
+- `h3-u15-l5-s2` 好像要下雨了。
+- `h3-u15-l5-s3` 其实不难。
+- `h3-u15-l5-s4` 你认为呢？
+- `g25-3-3.2.2-2-example-1` 看来，今天要下雨。
+- `g25-3-3.2.2-2-example-2` 看来，他不想来了。
+- `g25-3-3.2.2-2-example-3` 看来你很喜欢这个故事。
+- `g25-3-3.2.2-3-example-1` 在我看来，这个电影很有意思。
+- `g25-3-3.2.2-3-example-2` 在老师看来，他很努力。
+- `g25-3-3.2.2-3-example-3` 在他看来，汉语不难。
+- `g25-3-6.2.6-1-example-1` 我认为汉语很有意思。
+- `g25-3-6.2.6-1-example-2` 其实我也不知道。
+- `g25-3-6.2.6-1-example-3` 他好像不太高兴。
+- `read3-15-s1` 明天我有一个考试，我心里很着急。
+- `read3-15-s2` 妈妈很关心我，她说：别害怕，你已经复习了很多。
+- `read3-15-s3` 我对汉语很感兴趣，其实这个考试不太难。
+- `read3-15-s4` 在老师看来，我的成绩不错。
+- `read3-15-s5` 看来，我不要太担心。
+- `read3-15-s6` 我认为今天晚上要早点儿睡觉。
+- `read3-15-s7` 明天我会小心做题，我愿意努力。
+- `h3-u15-dialogue-1` 你怎么了？好像不太开心。
+- `h3-u15-dialogue-2` 其实我有点儿担心考试。
+- `h3-u15-dialogue-3` 别着急，我认为你可以的。
+- `h3-u15-dialogue-4` 谢谢你关心我。
+- `w-担心-dan1xin1` 担心 (dānxīn)
+- `w-放心-fang4xin1` 放心 (fàngxīn)
+- `w-感兴趣-gan3xing4qu4` 感兴趣 (gǎnxìngqù)
+- `w-感到-gan3dao4` 感到 (gǎndào)
+- `w-关心-guan1xin1` 关心 (guānxīn)
+- `w-害怕-hai4pa4` 害怕 (hàipà)
+- `w-好像-hao3xiang4` 好像 (hǎoxiàng)
+- `w-急-ji2` 急 (jí)
+- `w-开心-kai1xin1` 开心 (kāixīn)
+- `w-看来-kan4lai5` 看来 (kànlai)
+- `w-哭-ku1` 哭 (kū)
+- `w-满意-man3yi4` 满意 (mǎnyì)
+- `w-难过-nan2guo4` 难过 (nánguò)
+- `w-怕-pa4` 怕 (pà)
+- `w-其实-qi2shi2` 其实 (qíshí)
+- `w-认为-ren4wei2` 认为 (rènwéi)
+- `w-生气-sheng1qi4` 生气 (shēngqì)
+- `w-同意-tong2yi4` 同意 (tóngyì)
+- `w-喜爱-xi3ai4` 喜爱 (xǐài)
+- `w-小心-xiao3xin1` 小心 (xiǎoxīn)
+- `w-习惯-xi2guan4` 习惯 (xíguàn)
+- `w-心里-xin1li5` 心里 (xīnli)
+- `w-愿意-yuan4yi4` 愿意 (yuànyì)
+- `w-着急-zhao2ji2` 着急 (zháojí)
+- `w-注意-zhu4yi4` 注意 (zhùyì)
+- Grammar `g25-3-3.2.2-2` 看来: it seems (lesson h3-u15-l5)
+- Grammar `g25-3-3.2.2-3` 在 … 看来: in the view of (lesson h3-u15-l5)
+- Grammar `g25-3-4-3` 对 … 来说 (lesson h3-u15-l1)
+- Grammar `g25-3-6.1.2-1` Rhetorical question: 不是 … 吗？ (lesson h3-u15-l2)
+- Grammar `g25-3-6.2.6-1` Expressing a view or attitude (lesson h3-u15-l5)
+- Culture note `h3-u15-tt`
+
 ## ev3-u01
 
 - `ev3-u01-practice-1` 您好。您是老师吗？
@@ -2924,19 +3160,15 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-家-jia1-2` 家 (jiā)
 - `w-有些-you3xie1-2` 有些 (yǒuxiē)
 - `w-头-tou2-2` 头 (tóu)
-- `w-爱人-ai4ren5` 爱人 (àiren)
 - `w-安静-an1jing4` 安静 (ānjìng)
 - `w-安全-an1quan2` 安全 (ānquán)
-- `w-阿姨-a1yi2` 阿姨 (āyí)
 - `w-办法-ban4fa3` 办法 (bànfǎ)
 - `w-帮助-bang1zhu4` 帮助 (bāngzhù)
 - `w-被-bei4` 被 (bèi)
 - `w-变-bian4` 变 (biàn)
-- `w-遍-bian4` 遍 (biàn)
 - `w-变成-bian4cheng2` 变成 (biànchéng)
 - `w-变化-bian4hua4` 变化 (biànhuà)
 - `w-别的-bie2de5` 别的 (biéde)
-- `w-别人-bie2ren5` 别人 (biéren)
 - `w-比较-bi3jiao4` 比较 (bǐjiào)
 - `w-比如-bi3ru2` 比如 (bǐrú)
 - `w-必须-bi4xu1` 必须 (bìxū)
@@ -2953,147 +3185,86 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-常见-chang2jian4` 常见 (chángjiàn)
 - `w-常用-chang2yong4` 常用 (chángyòng)
 - `w-常常-chang2chang2` 常常 (chángcháng)
-- `w-衬衫-chen4shan1` 衬衫 (chènshān)
 - `w-除了-chu2le5` 除了 (chúle)
 - `w-聪明-cong1ming5` 聪明 (cōngming)
 - `w-大概-da4gai4` 大概 (dàgài)
 - `w-带-dai4` 带 (dài)
 - `w-当然-dang1ran2` 当然 (dāngrán)
-- `w-担心-dan1xin1` 担心 (dānxīn)
-- `w-大人-da4ren5` 大人 (dàren)
 - `w-大小-da4xiao3` 大小 (dàxiǎo)
-- `w-大衣-da4yi1` 大衣 (dàyī)
 - `w-得-de2-2` 得 (dé)
 - `w-得到-de2dao4` 得到 (dédào)
 - `w-的话-de5hua4` 的话 (dehuà)
 - `w-得-dei3` 得 (děi)
 - `w-地-de5-2` 地 (de)
 - `w-丢-diu1` 丢 (diū)
-- `w-段-duan4` 段 (duàn)
 - `w-短-duan3` 短 (duǎn)
-- `w-短裤-duan3ku4` 短裤 (duǎnkù)
 - `w-而且-er2qie3` 而且 (érqiě)
 - `w-方便-fang1bian4` 方便 (fāngbiàn)
 - `w-方法-fang1fa3` 方法 (fāngfǎ)
-- `w-放心-fang4xin1` 放心 (fàngxīn)
 - `w-发生-fa1sheng1` 发生 (fāshēng)
 - `w-发现-fa1xian4` 发现 (fāxiàn)
 - `w-发展-fa1zhan3` 发展 (fāzhǎn)
-- `w-封-feng1` 封 (fēng)
 - `w-分开-fen1kai1` 分开 (fēnkāi)
-- `w-夫妻-fu1qi1` 夫妻 (fūqī)
 - `w-该-gai1` 该 (gāi)
 - `w-干-gan1` 干 (gān)
-- `w-感兴趣-gan3xing4qu4` 感兴趣 (gǎnxìngqù)
-- `w-感到-gan3dao4` 感到 (gǎndào)
 - `w-更-geng4` 更 (gèng)
 - `w-根据-gen1ju4` 根据 (gēnjù)
-- `w-公斤-gong1jin1` 公斤 (gōngjīn)
-- `w-关系-guan1xi5` 关系 (guānxi)
-- `w-关心-guan1xin1` 关心 (guānxīn)
 - `w-关于-guan1yu2` 关于 (guānyú)
 - `w-关注-guan1zhu4` 关注 (guānzhù)
-- `w-害怕-hai4pa4` 害怕 (hàipà)
 - `w-好多-hao3duo1` 好多 (hǎoduō)
-- `w-好像-hao3xiang4` 好像 (hǎoxiàng)
 - `w-合适-he2shi4` 合适 (héshì)
-- `w-画家-hua4jia1` 画家 (huàjiā)
 - `w-还-hai2-2` 还 (hái)
-- `w-换-huan4` 换 (huàn)
-- `w-黄色-huang2se4` 黄色 (huángsè)
 - `w-欢迎-huan1ying2` 欢迎 (huānyíng)
 - `w-会-hui4-2` 会 (huì)
 - `w-或-huo4` 或 (huò)
 - `w-或者-huo4zhe3` 或者 (huòzhě)
 - `w-极-ji2` 极 (jí)
-- `w-急-ji2` 急 (jí)
 - `w-加-jia1` 加 (jiā)
 - `w-坚持-jian1chi2` 坚持 (jiānchí)
 - `w-简单-jian3dan1` 简单 (jiǎndān)
-- `w-见面-jian4mian4` 见面 (jiànmiàn)
 - `w-借-jie4` 借 (jiè)
 - `w-接-jie1` 接 (jiē)
-- `w-结婚-jie2hun1` 结婚 (jiéhūn)
 - `w-解决-jie3jue2` 解决 (jiějué)
-- `w-姐妹-jie3mei4` 姐妹 (jiěmèi)
 - `w-结束-jie2shu4` 结束 (jiéshù)
 - `w-几乎-ji1hu1` 几乎 (jīhū)
 - `w-机会-ji1hui4` 机会 (jīhuì)
-- `w-斤-jin1` 斤 (jīn)
 - `w-经过-jing1guo4` 经过 (jīngguò)
 - `w-旧-jiu4` 旧 (jiù)
-- `w-卡-ka3` 卡 (kǎ)
-- `w-开心-kai1xin1` 开心 (kāixīn)
-- `w-看来-kan4lai5` 看来 (kànlai)
 - `w-可-ke3` 可 (kě)
 - `w-可爱-ke3ai4` 可爱 (kěài)
-- `w-客人-ke4ren2` 客人 (kèrén)
 - `w-可是-ke3shi4` 可是 (kěshì)
-- `w-哭-ku1` 哭 (kū)
-- `w-蓝-lan2` 蓝 (lán)
-- `w-老-lao3` 老 (lǎo)
-- `w-老人-lao3ren2` 老人 (lǎorén)
-- `w-邻居-lin2ju1` 邻居 (línjū)
-- `w-礼物-li3wu4` 礼物 (lǐwù)
-- `w-满意-man3yi4` 满意 (mǎnyì)
-- `w-名人-ming2ren2` 名人 (míngrén)
-- `w-难过-nan2guo4` 难过 (nánguò)
 - `w-难看-nan2kan4` 难看 (nánkàn)
-- `w-男人-nan2ren2` 男人 (nánrén)
 - `w-难听-nan2ting1` 难听 (nántīng)
-- `w-年轻-nian2qing1` 年轻 (niánqīng)
-- `w-女人-nv3ren2` 女人 (nǚrén)
-- `w-怕-pa4` 怕 (pà)
 - `w-起-qi3` 起 (qǐ)
 - `w-奇怪-qi2guai4` 奇怪 (qíguài)
 - `w-清楚-qing1chu5` 清楚 (qīngchu)
-- `w-请客-qing3ke4` 请客 (qǐngkè)
-- `w-其实-qi2shi2` 其实 (qíshí)
 - `w-其他-qi2ta1` 其他 (qítā)
-- `w-裙子-qun2zi5` 裙子 (qúnzi)
 - `w-然后-ran2hou4` 然后 (ránhòu)
-- `w-认为-ren4wei2` 认为 (rènwéi)
 - `w-认真-ren4zhen1` 认真 (rènzhēn)
-- `w-热情-re4qing2` 热情 (rèqíng)
 - `w-如果-ru2guo3` 如果 (rúguǒ)
-- `w-上衣-shang4yi1` 上衣 (shàngyī)
-- `w-声-sheng1` 声 (shēng)
 - `w-生活-sheng1huo2` 生活 (shēnghuó)
-- `w-生气-sheng1qi4` 生气 (shēngqì)
 - `w-声音-sheng1yin1` 声音 (shēngyīn)
 - `w-试-shi4` 试 (shì)
 - `w-受-shou4` 受 (shòu)
 - `w-收-shou1` 收 (shōu)
 - `w-受到-shou4dao4` 受到 (shòudào)
 - `w-收到-shou1dao4` 收到 (shōudào)
-- `w-双-shuang1` 双 (shuāng)
-- `w-叔叔-shu1shu5` 叔叔 (shūshu)
 - `w-特别-te4bie2` 特别 (tèbié)
 - `w-挺-ting3` 挺 (tǐng)
 - `w-听说-ting1shuo1` 听说 (tīngshuō)
-- `w-同意-tong2yi4` 同意 (tóngyì)
 - `w-突然-tu1ran2` 突然 (tūrán)
 - `w-为-wei2` 为 (wéi)
 - `w-为了-wei4le5` 为了 (wèile)
-- `w-喜爱-xi3ai4` 喜爱 (xǐài)
 - `w-向-xiang4` 向 (xiàng)
 - `w-像-xiang4` 像 (xiàng)
 - `w-相信-xiang1xin4` 相信 (xiāngxìn)
-- `w-小心-xiao3xin1` 小心 (xiǎoxīn)
-- `w-鞋-xie2` 鞋 (xié)
-- `w-习惯-xi2guan4` 习惯 (xíguàn)
 - `w-信-xin4` 信 (xìn)
 - `w-行-hang2` 行 (háng)
-- `w-心里-xin1li5` 心里 (xīnli)
-- `w-信用卡-xin4yong4ka3` 信用卡 (xìnyòngkǎ)
 - `w-需要-xu1yao4` 需要 (xūyào)
 - `w-一般-yi1ban1` 一般 (yībān)
 - `w-一边-yi1bian1` 一边 (yībiān)
 - `w-一定-yi1ding4` 一定 (yīdìng)
-- `w-一共-yi1gong4` 一共 (yīgòng)
-- `w-一块儿-yi1kuai4r` 一块儿 (yīkuàir)
 - `w-应该-ying1gai1` 应该 (yīnggāi)
-- `w-银行卡-yin2hang2ka3` 银行卡 (yínhángkǎ)
 - `w-以上-yi3shang4` 以上 (yǐshàng)
 - `w-以外-yi3wai4` 以外 (yǐwài)
 - `w-以为-yi3wei2` 以为 (yǐwéi)
@@ -3104,31 +3275,21 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-有关-you3guan1` 有关 (yǒuguān)
 - `w-有名-you3ming2` 有名 (yǒumíng)
 - `w-有用-you3yong4` 有用 (yǒuyòng)
-- `w-员-yuan2` 员 (yuán)
-- `w-愿意-yuan4yi4` 愿意 (yuànyì)
 - `w-遇到-yu4dao4` 遇到 (yùdào)
 - `w-越-yue4` 越 (yuè)
-- `w-遇见-yu4jian4` 遇见 (yùjiàn)
-- `w-咱们-zan2men5` 咱们 (zánmen)
 - `w-怎么办-zen3me5ban4` 怎么办 (zěnmebàn)
 - `w-怎样-zen3yang4` 怎样 (zěnyàng)
 - `w-长-zhang3` 长 (zhǎng)
-- `w-张-zhang1` 张 (zhāng)
-- `w-着急-zhao2ji2` 着急 (zháojí)
 - `w-只-zhi1-2` 只 (zhī)
 - `w-只能-zhi3neng2` 只能 (zhǐnéng)
 - `w-只是-zhi3shi4` 只是 (zhǐshì)
 - `w-只要-zhi3yao4` 只要 (zhǐyào)
 - `w-只有-zhi3you3` 只有 (zhǐyǒu)
-- `w-种-zhong3` 种 (zhǒng)
 - `w-重要-zhong4yao4` 重要 (zhòngyào)
 - `w-主要-zhu3yao4` 主要 (zhǔyào)
-- `w-注意-zhu4yi4` 注意 (zhùyì)
-- `w-子-zi5` 子 (zi)
 - `w-总-zong3` 总 (zǒng)
 - `w-总是-zong3shi4` 总是 (zǒngshì)
 - `w-最好-zui4hao3` 最好 (zuìhǎo)
-- `w-做客-zuo4ke4` 做客 (zuòkè)
 
 ## hsk1-mock-01
 
