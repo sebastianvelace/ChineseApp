@@ -174,7 +174,9 @@
             "h2-u01-l3-s2",
             "h2-u01-l3-s3"
           ],
-          "writing": [],
+          "writing": [
+            "间"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-2.7.4-1"
         },
@@ -214,7 +216,9 @@
             "h2-u01-l4-s4",
             "h2-u01-l4-s5"
           ],
-          "writing": [],
+          "writing": [
+            "会"
+          ],
           "estimatedMinutes": 5
         }
       ]
@@ -308,7 +312,9 @@
             "h2-u02-l1-s1",
             "h2-u02-l1-s2"
           ],
-          "writing": [],
+          "writing": [
+            "好"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-2.7.2-1"
         },
@@ -346,7 +352,9 @@
             "h2-u02-l2-s2",
             "h2-u02-l2-s3"
           ],
-          "writing": [],
+          "writing": [
+            "打"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-6.3.4-1"
         },
@@ -556,7 +564,9 @@
             "h2-u03-l2-s2",
             "h2-u03-l2-s3"
           ],
-          "writing": [],
+          "writing": [
+            "边"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-2.8.2-1"
         },
@@ -727,7 +737,9 @@
             "h2-u04-l1-s2",
             "h2-u04-l1-s3"
           ],
-          "writing": [],
+          "writing": [
+            "地"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-6.4.4-1"
         },
@@ -804,7 +816,9 @@
             "h2-u04-l3-s2",
             "h2-u04-l3-s3"
           ],
-          "writing": [],
+          "writing": [
+            "国"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-6.4.1-1"
         },
@@ -977,7 +991,9 @@
             "h2-u05-l2-s2",
             "h2-u05-l2-s3"
           ],
-          "writing": [],
+          "writing": [
+            "男"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-2.6.1-1",
           "extraGrammarPointIds": [
@@ -1199,7 +1215,10 @@
             "h2-u06-l2-s2",
             "h2-u06-l2-s3"
           ],
-          "writing": [],
+          "writing": [
+            "茶",
+            "点"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-2.8.3-1",
           "extraGrammarPointIds": [
@@ -1380,7 +1399,9 @@
             "h2-u07-l1-s3",
             "h2-u07-l1-s4"
           ],
-          "writing": [],
+          "writing": [
+            "学"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-2.2.1-1",
           "extraGrammarPointIds": [
@@ -1606,7 +1627,9 @@
             "h2-u08-l1-s3",
             "h2-u08-l1-s4"
           ],
-          "writing": [],
+          "writing": [
+            "时"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-6.3.5-1",
           "extraGrammarPointIds": [
@@ -1727,7 +1750,9 @@
             "h2-u08-l4-s3",
             "h2-u08-l4-s4"
           ],
-          "writing": [],
+          "writing": [
+            "名"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-4-3",
           "extraGrammarPointIds": [
@@ -1865,7 +1890,9 @@
             "h2-u09-l2-s3",
             "h2-u09-l2-s4"
           ],
-          "writing": [],
+          "writing": [
+            "过"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-5.4.2-3",
           "extraGrammarPointIds": [
@@ -2043,7 +2070,9 @@
             "h2-u10-l1-s2",
             "h2-u10-l1-s3"
           ],
-          "writing": [],
+          "writing": [
+            "什"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-2.3.1-1",
           "extraGrammarPointIds": [
@@ -2263,7 +2292,9 @@
             "h2-u11-l1-s3",
             "h2-u11-l1-s4"
           ],
-          "writing": [],
+          "writing": [
+            "多"
+          ],
           "estimatedMinutes": 5,
           "grammarPointId": "g25-2-6.3.4-2",
           "extraGrammarPointIds": [

@@ -281,7 +281,7 @@ export const units = [
     lessons: [
       { title: { es: "Los abuelos y la pareja", en: "Grandparents and spouse" }, words: "奶奶 爷爷 丈夫 妻子", point: "g25-2-6.3.1-1", morePoints: ["g25-2-5.2-1"],
         extra: [["我奶奶很高兴。", "Mi abuela está muy contenta.", "My grandma is very happy."], ["我爷爷喜欢喝茶。", "A mi abuelo le gusta el té.", "My grandpa likes tea."], ["她的丈夫在医院工作。", "Su esposo trabaja en el hospital.", "Her husband works at the hospital."]] },
-      { title: { es: "Niños y clasificadores", en: "Children and measure words" }, words: "男孩儿 女孩儿 小孩儿 间 位 名", point: "g25-2-2.6.1-1", morePoints: ["g25-2-8.1-1"],
+      { title: { es: "Niños y clasificadores", en: "Children and measure words" }, words: "男孩儿 女孩儿 小孩儿 间 位 名", writing: "男", point: "g25-2-2.6.1-1", morePoints: ["g25-2-8.1-1"],
         extra: [["那个男孩儿很高。", "Ese niño es muy alto.", "That boy is very tall."], ["这个女孩儿是我的同学。", "Esta niña es mi compañera.", "This girl is my classmate."], ["小孩儿喜欢吃苹果。", "A los niños les gusta comer manzanas.", "Kids like eating apples."]] },
       { title: { es: "Ayudar y pedir", en: "Helping and asking" }, words: "打开 帮 帮忙 告诉 让 拿", point: "g25-2-6.3.6-1", morePoints: ["g25-2-2.2.3-1"],
         extra: [["请帮我打开门。", "Ayúdame a abrir la puerta, por favor.", "Please help me open the door."], ["他帮我拿了一本书。", "Me ayudó a llevar un libro.", "He helped me carry a book."], ["你告诉我，他在哪儿？", "Dime dónde está él.", "Tell me where he is."]] },
@@ -327,7 +327,7 @@ export const units = [
     lessons: [
       { title: { es: "Colores", en: "Colours" }, words: "红色 白色 黑色 绿色 颜色", point: "g25-2-3.1.2-1", morePoints: ["g25-2-5.3-1"],
         extra: [["我喜欢红色。", "Me gusta el rojo.", "I like red."], ["你喜欢什么颜色？", "¿Qué color te gusta?", "What colour do you like?"], ["黑色的手机很贵。", "El celular negro es muy caro.", "The black phone is very expensive."]] },
-      { title: { es: "Té y café", en: "Tea and coffee" }, words: "红茶 绿茶 奶茶 咖啡 点", point: "g25-2-2.8.3-1", morePoints: ["g25-2-3.3.1-1"],
+      { title: { es: "Té y café", en: "Tea and coffee" }, words: "红茶 绿茶 奶茶 咖啡 点", writing: "茶 点", point: "g25-2-2.8.3-1", morePoints: ["g25-2-3.3.1-1"],
         extra: [["我想喝一杯咖啡。", "Quiero tomar un café.", "I would like a cup of coffee."], ["你点什么？", "¿Qué pides?", "What are you ordering?"], ["奶茶不太贵。", "El té con leche no es muy caro.", "Milk tea is not very expensive."]] },
       { title: { es: "Comida y cantidades", en: "Food and amounts" }, words: "肉 鱼 包 条 万", point: "g25-2-2.6.1-2", morePoints: ["g25-2-2.5-1"],
         extra: [["我喜欢吃鱼。", "Me gusta comer pescado.", "I like eating fish."], ["这条鱼很大。", "Este pescado es muy grande.", "This fish is very big."], ["你吃肉吗？", "¿Comes carne?", "Do you eat meat?"]] },

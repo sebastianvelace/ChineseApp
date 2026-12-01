@@ -777,6 +777,94 @@
         "es": "Su forma no explica el sentido: apréndelo como un todo."
       },
       "radicalMeaningful": false
+    },
+    "间": {
+      "parts": "门 + 日",
+      "note": {
+        "en": "Sun (日) shining through a door (门): a space, room, or time between.",
+        "es": "El sol (日) entrando por una puerta (门): espacio, cuarto o lapso."
+      },
+      "radicalMeaningful": true
+    },
+    "打": {
+      "parts": "扌 + 丁",
+      "note": {
+        "en": "扌 (hand) marks an action done with the hand; 丁 gives the sound.",
+        "es": "扌 «mano» marca una acción hecha con la mano; 丁 da el sonido."
+      },
+      "radicalMeaningful": true
+    },
+    "男": {
+      "parts": "田 + 力",
+      "note": {
+        "en": "Strength (力) in the field (田): the traditional picture of a man.",
+        "es": "Fuerza (力) en el campo (田): imagen clásica de «hombre»."
+      },
+      "radicalMeaningful": true
+    },
+    "边": {
+      "parts": "力 + 辶",
+      "note": {
+        "en": "辶 (walk) marks a side or edge along a path.",
+        "es": "辶 «caminar» marca un lado o borde a lo largo del camino."
+      },
+      "radicalMeaningful": true
+    },
+    "地": {
+      "parts": "土 + 也",
+      "note": {
+        "en": "土 (earth) gives the meaning 'ground'; 也 (yě) hints at the sound.",
+        "es": "土 «tierra» da el sentido de suelo o lugar; 也 ayuda con la forma."
+      },
+      "radicalMeaningful": true
+    },
+    "会": {
+      "parts": "人 + 云",
+      "note": {
+        "en": "People (人) gathered together under clouds (云): to meet, know how, or will.",
+        "es": "Personas (人) reunidas bajo nubes (云): reunirse, saber hacer o poder."
+      },
+      "radicalMeaningful": false
+    },
+    "过": {
+      "parts": "寸 + 辶",
+      "note": {
+        "en": "辶 (walk) marks passing or crossing; 寸 acts as the inner part.",
+        "es": "辶 «caminar» indica pasar o cruzar; 寸 va en el interior."
+      },
+      "radicalMeaningful": true
+    },
+    "还": {
+      "parts": "不 + 辶",
+      "note": {
+        "en": "辶 (walk) around 不: originally 'to return', now also 'still' or 'also'.",
+        "es": "辶 «caminar» alrededor de 不: originalmente volver, hoy también «todavía»."
+      },
+      "radicalMeaningful": true
+    },
+    "这": {
+      "parts": "文 + 辶",
+      "note": {
+        "en": "辶 (walk) around 文: 'this' (pointing close by).",
+        "es": "辶 «caminar» alrededor de 文: «este» o «esto»."
+      },
+      "radicalMeaningful": false
+    },
+    "多": {
+      "parts": "夕 + 夕",
+      "note": {
+        "en": "Two evenings (夕) stacked together: 'many' or 'much'.",
+        "es": "Dos tardes (夕) una sobre otra: «mucho»."
+      },
+      "radicalMeaningful": false
+    },
+    "什": {
+      "parts": "亻 + 十",
+      "note": {
+        "en": "亻 (person) next to 十: used in 什么 ('what').",
+        "es": "亻 «persona» junto a 十: se usa en 什么 («qué»)."
+      },
+      "radicalMeaningful": false
     }
   }
 }

@@ -525,7 +525,7 @@ export const units = [
     lessons: [
       { title: { es: "Entrar y salir", en: "Going in and out" }, words: "出 进 回来 回去", point: "g25-2-5.4.2-2", morePoints: ["g25-2-3.1.1-1"],
         extra: [["老师进教室了。", "El profesor entró al aula.", "The teacher went into the classroom."], ["我想回去。", "Quiero volver.", "I want to go back."], ["他明天回来。", "Vuelve mañana.", "He is coming back tomorrow."], ["请出去。", "Salga, por favor.", "Please go out."]] },
-      { title: { es: "Acercarse y alejarse", en: "Coming and going" }, words: "出来 进去 过来 过去", point: "g25-2-5.4.2-3", morePoints: ["g25-2-6.3.2-1"],
+      { title: { es: "Acercarse y alejarse", en: "Coming and going" }, words: "出来 进去 过来 过去", writing: "过", point: "g25-2-5.4.2-3", morePoints: ["g25-2-6.3.2-1"],
         extra: [["你快出来！", "¡Sal ya!", "Come out now!"], ["我们进去吧。", "Entremos.", "Let's go in."], ["请你过来一下。", "Ven un momento, por favor.", "Please come over for a moment."], ["我想过去看看。", "Quiero ir a echar un vistazo.", "I want to go over and take a look."]] },
       { title: { es: "Arriba, abajo y lados", en: "Up, down and sides" }, words: "上来 上去 下来 下去 面", point: "g25-2-2.1.1-1", morePoints: ["g25-2-1.1-1"],
         extra: [["你下来吃饭吧。", "Baja a comer.", "Come down and eat."], ["你上去看看。", "Sube a ver.", "Go up and have a look."], ["我们下去吧，外面很热。", "Bajemos; afuera hace calor.", "Let's go down; it is hot outside."], ["他下楼了。", "Bajó las escaleras.", "He went downstairs."]] },
@@ -567,7 +567,7 @@ export const units = [
     n: 10, icon: "🌦️", themes: ["general", "weather", "emotion", "plans"], title: { es: "Razones y contrastes", en: "Reasons and contrasts" },
     talk: { title: { es: "Nota de uso", en: "A note on usage" }, body: { es: "Para dar una razón se usan pares: 因为……所以……. Para un contraste, 虽然……但是……. En chino ambas partes se dicen, aunque en español omitamos una.", en: "Reasons come in pairs: 因为 … 所以 …. Contrast uses 虽然 … 但是 …. Chinese says both halves, even where English would drop one." } },
     lessons: [
-      { title: { es: "Por qué", en: "Why" }, words: "为什么 因为 所以", point: "g25-2-2.3.1-1", morePoints: ["g25-2-2.8.4-1", "g25-2-6.4.3-1"],
+      { title: { es: "Por qué", en: "Why" }, words: "为什么 因为 所以", writing: "什", point: "g25-2-2.3.1-1", morePoints: ["g25-2-2.8.4-1", "g25-2-6.4.3-1"],
         extra: [["你为什么没来？", "¿Por qué no viniste?", "Why didn't you come?"], ["因为我很忙。", "Porque estaba ocupado.", "Because I was busy."], ["所以我今天不去。", "Por eso hoy no voy.", "So I am not going today."]] },
       { title: { es: "Aunque y pero", en: "Although and but" }, words: "但 但是 虽然 那", point: "g25-2-2.9.2-1", morePoints: ["g25-2-6.4.2-1"],
         extra: [["我很累，但是很高兴。", "Estoy cansado, pero contento.", "I am tired, but happy."], ["虽然他很高，但是跑得不快。", "Aunque es alto, no corre rápido.", "Although he is tall, he does not run fast."], ["这个很贵，但我想买。", "Esto es caro, pero lo quiero comprar.", "This is expensive, but I want to buy it."]] },
@@ -611,7 +611,7 @@ export const units = [
     n: 11, icon: "⚖️", themes: ["general", "sport", "shopping"], title: { es: "Comparar y combinar", en: "Comparing and combining" },
     talk: { title: { es: "Nota de uso", en: "A note on usage" }, body: { es: "Para comparar no se usa 很: 他比我高, no 他比我很高. Para decir «no tan…» se usa 没有: 我没有他那么高.", en: "Do not use 很 when comparing: 他比我高, not 他比我很高. To say «not as … as» use 没有: 我没有他那么高." } },
     lessons: [
-      { title: { es: "Más y menos", en: "More and less" }, words: "多", point: "g25-2-6.3.4-2", morePoints: ["g25-2-6.3.4-3"],
+      { title: { es: "Más y menos", en: "More and less" }, words: "多", writing: "多", point: "g25-2-6.3.4-2", morePoints: ["g25-2-6.3.4-3"],
         extra: [["他比我高。", "Es más alto que yo.", "He is taller than I am."], ["你哥哥多高？", "¿Qué altura tiene tu hermano?", "How tall is your older brother?"], ["这个比那个便宜。", "Este es más barato que aquel.", "This one is cheaper than that one."], ["我家没有学校那么大。", "Mi casa no es tan grande como la escuela.", "My home is not as big as the school."]] },
       { title: { es: "Quién lo hace mejor", en: "Who does it better" }, words: "给", point: "g25-2-6.3.4-4", morePoints: ["g25-2-2.8.3-2"],
         extra: [["我游得没有他快。", "Nado más despacio que él.", "I do not swim as fast as he does."], ["他说得很好。", "Habla muy bien.", "He speaks very well."], ["她画得比我好。", "Dibuja mejor que yo.", "She draws better than I do."], ["我给朋友打电话。", "Llamo por teléfono a mi amigo.", "I phone my friend."]] },

@@ -247,7 +247,7 @@ export const units = [
     n: 7, icon: "🎒", themes: ["study", "past", "emotion", "general"], title: { es: "Escuela y estudio", en: "School and study" },
     talk: { title: { es: "Nota de uso", en: "A note on usage" }, body: { es: "Cuando preguntas por una clase se dice 几班; 三班 es «la clase tres». 不好意思 es la forma cortés de disculparse por algo pequeño.", en: "To ask about a class say 几班; 三班 is «class three». 不好意思 is the polite way to excuse yourself for something small." } },
     lessons: [
-      { title: { es: "El primer día", en: "The first day" }, words: "班 教室 高中 开学 教", point: "g25-2-2.2.1-1", morePoints: ["g25-2-2.4.1-1"],
+      { title: { es: "El primer día", en: "The first day" }, words: "班 教室 高中 开学 教", writing: "学", point: "g25-2-2.2.1-1", morePoints: ["g25-2-2.4.1-1"],
         extra: [["他是我的高中同学。", "Es mi compañero de bachillerato.", "He is my high school classmate."], ["开学了，我们去教室。", "Empieza el curso y vamos al aula.", "School has started and we go to the classroom."], ["老师教我们汉语。", "El profesor nos enseña chino.", "The teacher teaches us Chinese."], ["我们班有二十个学生。", "En mi clase hay veinte estudiantes.", "There are twenty students in my class."]] },
       { title: { es: "Útiles escolares", en: "School things" }, words: "书包 本子 笔 词 题", point: "g25-2-3.2.1-1", morePoints: ["g25-2-3.2.2-1"],
         extra: [["我的书包很大。", "Mi mochila es muy grande.", "My school bag is very big."], ["这个词怎么读？", "¿Cómo se lee esta palabra?", "How do you read this word?"], ["这个题我会做。", "Esta pregunta sé hacerla.", "I know how to do this question."], ["我想写这个词。", "Quiero escribir esta palabra.", "I want to write this word."]] },
@@ -293,13 +293,13 @@ export const units = [
     n: 8, icon: "🎂", themes: ["past", "plans", "work", "general"], title: { es: "Fechas y planes", en: "Dates and plans" },
     talk: { title: { es: "Nota de uso", en: "A note on usage" }, body: { es: "Para destacar cuándo o cómo ocurrió algo ya pasado se usa 是……的. Para consejos suaves, 还是……吧 es más amable que una orden.", en: "To stress when or how something already happened use 是 … 的. For gentle advice, 还是 … 吧 is kinder than a command." } },
     lessons: [
-      { title: { es: "Cumpleaños y fiestas", en: "Birthdays and holidays" }, words: "生日 过年 小时候 从小 时", point: "g25-2-6.3.5-1", morePoints: ["g25-2-8.1-2"],
+      { title: { es: "Cumpleaños y fiestas", en: "Birthdays and holidays" }, words: "生日 过年 小时候 从小 时", writing: "时", point: "g25-2-6.3.5-1", morePoints: ["g25-2-8.1-2"],
         extra: [["今天是我的生日。", "Hoy es mi cumpleaños.", "Today is my birthday."], ["我小时候喜欢吃鱼。", "De pequeño me gustaba comer pescado.", "I liked eating fish when I was little."], ["过年的时候，我们回奶奶家。", "En Año Nuevo volvemos a casa de mi abuela.", "At the New Year we go back to Grandma's."], ["我从小就喜欢运动。", "Desde pequeño me gusta el deporte.", "I have liked sports since I was little."]] },
       { title: { es: "Cuánto tiempo", en: "How long" }, words: "有时候 周 开始 准备", point: "g25-2-5.4.4-1", morePoints: ["g25-2-5.4.4-2"],
         extra: [["有时候我早上跑步。", "A veces corro por la mañana.", "Sometimes I run in the morning."], ["这周我很忙。", "Esta semana estoy muy ocupado.", "I am very busy this week."], ["我准备开学。", "Me preparo para el inicio del curso.", "I am getting ready for school."], ["现在开始吧。", "Empecemos ahora.", "Let's start now."]] },
       { title: { es: "Esperanzas y posibilidades", en: "Hopes and chances" }, words: "可能 希望 正 起来", point: "g25-2-2.2.2-1", morePoints: ["g25-2-4-2"],
         extra: [["我希望你来。", "Espero que vengas.", "I hope you will come."], ["他正看书呢。", "Está leyendo.", "He is reading right now."], ["他笑起来了。", "Se echó a reír.", "He started to laugh."]] },
-      { title: { es: "Nombres y asuntos", en: "Names and matters" }, words: "事情 姓 姓名", point: "g25-2-4-3", morePoints: ["g25-2-4-1"],
+      { title: { es: "Nombres y asuntos", en: "Names and matters" }, words: "事情 姓 姓名", writing: "名", point: "g25-2-4-3", morePoints: ["g25-2-4-1"],
         extra: [["你姓什么？", "¿Cuál es tu apellido?", "What is your surname?"], ["我姓李。", "Me apellido Li.", "My surname is Li."], ["你的姓名是什么？", "¿Cuál es tu nombre completo?", "What is your full name?"], ["这件事情我不知道。", "No sé nada de este asunto.", "I do not know about this matter."]] },
     ],
     dialogue: [
