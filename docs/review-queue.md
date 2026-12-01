@@ -717,9 +717,18 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read2-01-s3` 妈妈说：别动，你睡一会儿。
 - `read2-01-s4` 我在床上睡了一会儿。
 - `read2-01-s5` 妈妈去药店给我买药。
-- `read2-01-s6` 我吃了药，身体舒服多了。
-- `read2-01-s7` 我笑了，妈妈也笑了。
-- `read2-01-s8` 她说：别太累，你要经常洗手。
+- `read2-01-s6` 她还买了一点儿水果，说：你多喝点儿水，早点儿休息。
+- `read2-01-s7` 我吃了药，身体舒服多了。
+- `read2-01-s8` 我笑了，妈妈也笑了。
+- `read2-01-s9` 她说：别太累，你要经常洗手。
+- `read2-01-s10` 明天身体好了再去学校吧。
+- `read2-12-s1` 王兰：李明，你今天怎么没来学校？
+- `read2-12-s2` 李明：我昨天太晚睡觉了，今天身体不太舒服。
+- `read2-12-s3` 王兰：你的头还疼吗？去医院了吗？
+- `read2-12-s4` 李明：不太疼了。妈妈去药店买了药，我现在好多了。
+- `read2-12-s5` 王兰：太好了！你在床上休息一会儿，别看手机了。
+- `read2-12-s6` 李明：好，我喝点儿热水就睡觉，明天见。
+- `read2-12-s7` 王兰：不客气，好好睡觉，明天早上我们在学校见！
 - `h2-u01-dialogue-1` 你怎么了？
 - `h2-u01-dialogue-2` 我头疼，身体不舒服。
 - `h2-u01-dialogue-3` 你去医院了吗？
@@ -749,6 +758,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-2.7.4-1` 经常: often (lesson h2-u01-l3)
 - Grammar `g25-2-2.7.5-1` 别: don't do something (lesson h2-u01-l2)
 - Culture note `h2-u01-tt`
+- Reading check `read2-01` 妈妈去哪儿买药？ (choices: 药店 / 学校 / 医院)
+- Reading check `read2-12` 李明今天怎么了？ (choices: 他身体不太舒服 / 他去药店买东西 / 他在朋友家吃饭)
 
 ## h2-u02
 
@@ -782,8 +793,17 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read2-02-s4` 我哥哥爱踢足球，他踢得很好。
 - `read2-02-s5` 他的个子比我高，跑得也比我快。
 - `read2-02-s6` 我们经常一起打篮球。
-- `read2-02-s7` 打球的时候，我们都很快乐。
-- `read2-02-s8` 运动很有意思，我爱运动。
+- `read2-02-s7` 妹妹也喜欢和我们一起玩。
+- `read2-02-s8` 星期天早上，我经常和朋友一起跑步。
+- `read2-02-s9` 打球的时候，我们都很快乐。
+- `read2-02-s10` 运动很有意思，我爱运动。
+- `read2-13-s1` 这是我这星期的运动时间。
+- `read2-13-s2` 星期一早上七点：我和爸爸一起跑步半小时。
+- `read2-13-s3` 星期二下午五点：和朋友一起打篮球。
+- `read2-13-s4` 星期三下午四点半：我去游泳，游得很快。
+- `read2-13-s5` 星期四晚上：在家唱歌、画画。
+- `read2-13-s6` 星期五下午五点：踢足球。星期六早上和哥哥去打球。
+- `read2-13-s7` 星期日休息，不运动。经常运动，身体非常舒服，大家都很高兴。
 - `h2-u02-dialogue-1` 你有什么爱好？
 - `h2-u02-dialogue-2` 我喜欢运动，我经常踢足球。
 - `h2-u02-dialogue-3` 你踢得好吗？
@@ -814,6 +834,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-6.3.4-1` Comparing with 比 (lesson h2-u02-l2)
 - Grammar `g25-2-7.1.2-1` Experience with 过 (lesson h2-u02-l4)
 - Culture note `h2-u02-tt`
+- Reading check `read2-02` 谁比王兰跑得快？ (choices: 王兰的妹妹 / 王兰的哥哥 / 王兰的朋友)
+- Reading check `read2-13` 她星期三下午做什么？ (choices: 打篮球 / 踢足球 / 游泳)
 
 ## h2-u03
 
@@ -842,13 +864,26 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-2-2.8.2-2-example-2` 从这儿到火车站很远。
 - `g25-2-2.8.2-2-example-3` 从星期一到星期五我上班。
 - `read2-03-s1` 我家在学校旁边。
-- `read2-03-s2` 从我家到学校很近。
+- `read2-03-s2` 从我家到学校很近，走五分钟就到了。
 - `read2-03-s3` 从我家往左走，就是学校。
 - `read2-03-s4` 学校的门口有一个商店。
-- `read2-03-s5` 商店在门口的右边。
-- `read2-03-s6` 学校里面有很多学生。
-- `read2-03-s7` 我经常在路上看见老师。
-- `read2-03-s8` 老师说：进来吧，外面很冷。
+- `read2-03-s5` 商店在门口的右边，里面有很多水果。
+- `read2-03-s6` 学校旁边还有一个书店，里面有很多好看的中文书。
+- `read2-03-s7` 学校里面有很多学生，他们都在好好读书。
+- `read2-03-s8` 我经常在路上看见老师。
+- `read2-03-s9` 老师说：进来吧，外面很冷。
+- `read2-14-s1` 朋友们好！本店在医院旁边，从药店往右走就到了。
+- `read2-14-s2` 早上八点开门，晚上九点不开门了。
+- `read2-14-s3` 门口左边有椅子，里面有水、水果和面包。
+- `read2-14-s4` 中午十二点到一点半休息，请不要在外面等。
+- `read2-14-s5` 商店离学校和医院都很近，大家下课后可以来买东西。
+- `read2-14-s6` 水果、牛奶和茶都很便宜，谢谢大家！
+- `read2-15-s1` 王兰，我今天有事要出去一会儿。
+- `read2-15-s2` 你到我家楼门口后，往右边走，我的房间在五楼。
+- `read2-15-s3` 楼里面两边都有路，从左边走也可以到五楼。
+- `read2-15-s4` 门口的桌子上面有书、面包，还有一杯茶和水果。
+- `read2-15-s5` 那些苹果很好吃，你喜欢就多吃一点儿。
+- `read2-15-s6` 外面很冷，你快进来坐吧，我很快回家。
 - `h2-u03-dialogue-1` 请问，医院在哪儿？
 - `h2-u03-dialogue-2` 往左走，就在商店旁边。
 - `h2-u03-dialogue-3` 离这里远吗？
@@ -878,6 +913,9 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-2.8.2-2` 从 … 到 … (lesson h2-u03-l4)
 - Grammar `g25-2-5.4.2-1` Verb + 来 / 去 (lesson h2-u03-l3)
 - Culture note `h2-u03-tt`
+- Reading check `read2-03` 商店在哪儿？ (choices: 学校里面 / 学校门口的右边 / 我家旁边)
+- Reading check `read2-14` 这家商店早上几点开门？ (choices: 早上八点 / 晚上九点 / 中午十二点)
+- Reading check `read2-15` 朋友的房间在几楼？ (choices: 一楼 / 三楼 / 五楼)
 
 ## h2-u04
 
@@ -905,12 +943,21 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `h2-u04-l4-s4` 我早上七点出门。
 - `h2-u04-l4-s5` 地铁站离这儿很近。
 - `read2-04-s1` 我想去北京旅游。
-- `read2-04-s2` 我已经买了机票。
-- `read2-04-s3` 我家离机场很远，我想打车去。
+- `read2-04-s2` 我已经买了机票，酒店也找好了。
+- `read2-04-s3` 我家离机场很远，打车有点儿贵。
 - `read2-04-s4` 下午两点我出门，坐地铁去机场。
-- `read2-04-s5` 我想在北京看朋友，也想去商店买东西。
-- `read2-04-s6` 那儿的门票不太贵。
-- `read2-04-s7` 我很快乐，我想快点儿去北京。
+- `read2-04-s5` 机场里面很大，快要到三点半了。
+- `read2-04-s6` 在飞机上，我可以看看书，也可以喝一杯茶。
+- `read2-04-s7` 我想在北京看朋友，也想去商店买东西。
+- `read2-04-s8` 那儿的门票不太贵。
+- `read2-04-s9` 我很快乐，我想快点儿去北京。
+- `read2-16-s1` 早上七点：起床吃早饭，看看手机上的时间。
+- `read2-16-s2` 早上七点半：从家出门，走路去公交车站。
+- `read2-16-s3` 早上八点：坐公交车去火车站。
+- `read2-16-s4` 上午九点：火车开了，中午十二点半到站。
+- `read2-16-s5` 下午两点：坐地铁到酒店，酒店离地铁站很近。
+- `read2-16-s6` 下午四点：去买门票看学校和书店，晚上在旁边的饭店吃饭。
+- `read2-16-s7` 晚上九点：回酒店睡觉，明天坐公交车去机场。
 - `h2-u04-dialogue-1` 你坐什么去机场？
 - `h2-u04-dialogue-2` 我打车去，你呢？
 - `h2-u04-dialogue-3` 我坐地铁。你什么时候出门？
@@ -938,6 +985,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-6.4.1-1` (是) … 还是 … (lesson h2-u04-l3)
 - Grammar `g25-2-6.4.4-1` 一 … 就 … (lesson h2-u04-l1)
 - Culture note `h2-u04-tt`
+- Reading check `read2-04` 他怎么去机场？ (choices: 坐地铁 / 打车 / 坐公交车)
+- Reading check `read2-16` 他下午几点到酒店？ (choices: 中午十二点半 / 下午两点 / 下午四点)
 
 ## h2-u05
 
@@ -978,13 +1027,19 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-2-2.3.3-1-example-2` 他汉语说得那么好！
 - `g25-2-2.3.3-1-example-3` 我每天都这样学汉语。
 - `read2-05-s1` 我家有六个人，有爷爷、奶奶、爸爸、妈妈、我和妹妹。
-- `read2-05-s2` 爷爷是医生，奶奶是老师。
-- `read2-05-s3` 他们都七十岁了，每天都很忙。
+- `read2-05-s2` 爷爷是医生，奶奶是老师，他们都七十岁了。
+- `read2-05-s3` 爸爸每天去医院工作，妈妈每天在学校工作。
 - `read2-05-s4` 我是男孩儿，妹妹是女孩儿。
 - `read2-05-s5` 妹妹是小孩儿，她自己不会打开门。
-- `read2-05-s6` 我经常帮她打开门。
+- `read2-05-s6` 我经常帮她打开门，也经常帮爸爸拿东西。
 - `read2-05-s7` 奶奶让我告诉妹妹：别拿这么多东西。
-- `read2-05-s8` 我们都很快乐。
+- `read2-05-s8` 晚上大家坐在一起说话，我们都很快乐。
+- `read2-17-s1` 李明，我和你爸爸今天早上去医院，中午不回家吃饭。
+- `read2-17-s2` 桌子上面有饭菜和水果，你和妹妹自己热一下再吃。
+- `read2-17-s3` 桌子上还有热牛奶和面包，你们十二点要吃午饭。
+- `read2-17-s4` 爷爷和奶奶下午三点回家，请你帮他们打开门。
+- `read2-17-s5` 别让妹妹拿太多东西，也别让她在外面玩太晚。
+- `read2-17-s6` 爸爸晚上六点回家，有问题就给我打电话。
 - `h2-u05-dialogue-1` 这位是谁？
 - `h2-u05-dialogue-2` 这是我奶奶，那位是我爷爷。
 - `h2-u05-dialogue-3` 他们多大了？
@@ -1023,6 +1078,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-6.3.6-1` Causing: 请 / 叫 / 让 (lesson h2-u05-l3)
 - Grammar `g25-2-8.1-1` Ordinals with number + measure word (lesson h2-u05-l2)
 - Culture note `h2-u05-tt`
+- Reading check `read2-05` 爷爷和奶奶几岁了？ (choices: 七十岁 / 六十岁 / 五十岁)
+- Reading check `read2-17` 爸爸什么时候回家？ (choices: 下午三点 / 晚上六点 / 中午十二点)
 
 ## h2-u06
 
@@ -1063,12 +1120,24 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-2-2.7.6-1-example-2` 请你再说一次。
 - `g25-2-2.7.6-1-example-3` 我们吃了饭就去商场。
 - `read2-06-s1` 今天我和妈妈去商场。
-- `read2-06-s2` 商场里有好多人。
-- `read2-06-s3` 我想买一条黑色的裤子。
-- `read2-06-s4` 妈妈想给奶奶买一块手表。
-- `read2-06-s5` 我们喝了一杯奶茶，也点了一包红茶。
-- `read2-06-s6` 我花了很多钱，也很高兴。
-- `read2-06-s7` 妈妈送给我一个白色的包。
+- `read2-06-s2` 商场里有好多人，东西也很多。
+- `read2-06-s3` 我想买一条黑色的裤子，那条太贵了。
+- `read2-06-s4` 我们看了一条绿色的，很便宜。
+- `read2-06-s5` 妈妈想给奶奶买一块手表。
+- `read2-06-s6` 我们喝了一杯奶茶，也点了一包红茶。
+- `read2-06-s7` 我花了很多钱，也很高兴。
+- `read2-06-s8` 回家的时候，妈妈送给我一个白色的包。
+- `read2-18-s1` 大家好！今天我们的红茶、绿茶和奶茶都十块钱一杯。
+- `read2-18-s2` 热的咖啡十五块一杯，买两杯送一包面包。
+- `read2-18-s3` 中午十二点到两点，我们还有鱼和肉，米饭和菜都很好吃。
+- `read2-18-s4` 店里没有很多椅子，可以在门口左边点东西。
+- `read2-18-s5` 早上八点到十一点，点热牛奶和面包也很便宜，牛奶八块钱一杯。
+- `read2-18-s6` 我们早上七点开门，晚上九点不开门，请大家早点儿来。
+- `read2-19-s1` 李明：王兰，明天我们去看王老师，送什么好？
+- `read2-19-s2` 王兰：我想去商场买一块手表，你觉得黑色还是白色好？
+- `read2-19-s3` 李明：手表太贵了。王老师喜欢喝茶，我们买一包绿茶吧。
+- `read2-19-s4` 王兰：好吧！商场二楼有一家茶店，里面的绿茶很好喝。
+- `read2-19-s5` 李明：那我们下午四点在商场门口见，一起去买。
 - `h2-u06-dialogue-1` 你想买什么颜色的裤子？
 - `h2-u06-dialogue-2` 我想要黑色的。
 - `h2-u06-dialogue-3` 这条怎么样？
@@ -1104,6 +1173,9 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-5.3-1` A verb or clause as modifier (lesson h2-u06-l1)
 - Grammar `g25-2-6.3.7-1` Giving: 送给 (lesson h2-u06-l4)
 - Culture note `h2-u06-tt`
+- Reading check `read2-06` 妈妈想给奶奶买什么？ (choices: 一块手表 / 一条裤子 / 一个白色的包)
+- Reading check `read2-18` 今天红茶多少钱一杯？ (choices: 十五块 / 二十块 / 十块)
+- Reading check `read2-19` 他们最后想买什么送给王老师？ (choices: 一块手表 / 一包绿茶 / 一条红色的裤子)
 
 ## h2-u07
 
@@ -1148,13 +1220,19 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-2-6.1.1-1-example-2` 我头很疼。
 - `g25-2-6.1.1-1-example-3` 奶奶眼睛不好。
 - `read2-07-s1` 今天开学，我去高中。
-- `read2-07-s2` 我在三班，教室在二楼。
+- `read2-07-s2` 我在三班，教室在二楼，里面有三十个学生。
 - `read2-07-s3` 我的书包里有本子、笔和一本书。
-- `read2-07-s4` 老师教我们汉语。
+- `read2-07-s4` 王老师教我们汉语，她的课很有意思。
 - `read2-07-s5` 她说得很慢，我都听懂了。
 - `read2-07-s6` 有一个词我读错了，老师让我再读一次。
-- `read2-07-s7` 老师说，下个星期考试。
-- `read2-07-s8` 我要好好学习。
+- `read2-07-s7` 下课后我和同学一起做题，大家都记得很对。
+- `read2-07-s8` 老师说，下个星期考试，我要好好学习。
+- `read2-20-s1` 同学们：下星期二上午九点在三楼五班教室考试。
+- `read2-20-s2` 请大家八点半前到教室，别忘拿笔和本子。
+- `read2-20-s3` 书包要在教室外面，大家不要在教室里看手机。
+- `read2-20-s4` 做完题后别忘写自己的名字，再看一次有没有错。
+- `read2-20-s5` 考试时间是一个半小时，请大家慢慢读题，不要写错字。
+- `read2-20-s6` 考完后可以在一楼休息，下午两点上课。
 - `h2-u07-dialogue-1` 开学了，你在几班？
 - `h2-u07-dialogue-2` 我在三班，教室在二楼。
 - `h2-u07-dialogue-3` 老师是谁？
@@ -1190,6 +1268,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-5.4.1-1` Result complements: 错, 懂, 好, 完 (lesson h2-u07-l3)
 - Grammar `g25-2-6.1.1-1` Subject-predicate predicate (lesson h2-u07-l4)
 - Culture note `h2-u07-tt`
+- Reading check `read2-07` 三班的教室在几楼？ (choices: 二楼 / 三楼 / 一楼)
+- Reading check `read2-20` 考试的时候书包要在哪儿？ (choices: 教室里面 / 桌子上面 / 教室外面)
 
 ## h2-u08
 
@@ -1234,12 +1314,25 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-2-4-1-example-3` 这件太贵，我们还是买那件吧。
 - `read2-08-s1` 今天是我的生日。
 - `read2-08-s2` 我小时候，每个生日都在奶奶家。
-- `read2-08-s3` 奶奶会做很多菜，有鱼，有肉。
+- `read2-08-s3` 奶奶会做很多菜，有鱼，有肉，还有水果。
 - `read2-08-s4` 过年的时候，我们也回奶奶家。
-- `read2-08-s5` 现在我在北京工作，有时候很忙。
-- `read2-08-s6` 今天朋友们要来，我正在准备。
-- `read2-08-s7` 我希望他们都喜欢我做的菜。
-- `read2-08-s8` 可能有十几个人来，我很高兴。
+- `read2-08-s5` 我从小就喜欢和爷爷一起学写汉字。
+- `read2-08-s6` 现在我在北京工作，有时候很忙。
+- `read2-08-s7` 今天朋友们要来，我正在准备晚饭。
+- `read2-08-s8` 我希望他们都喜欢我做的菜。
+- `read2-08-s9` 可能有十几个人来，我很高兴。
+- `read2-21-s1` 王兰：李明，今天晚上你的生日晚饭准备好了吗？
+- `read2-21-s2` 李明：我正在做菜呢！我买了鱼和肉，还买了很多水果。
+- `read2-21-s3` 王兰：太好了！我下班后去买奶茶和红茶，可能七点到。
+- `read2-21-s4` 李明：没问题，我们七点半开始吃饭。你坐地铁还是打车来？
+- `read2-21-s5` 王兰：坐地铁很近，七点就到你家门口。
+- `read2-21-s6` 李明：好，你到楼门口就给我打电话，今天大家一起吃饭、说话，都会很高兴。
+- `read2-22-s1` 星期一和星期二：每天早上八点去高中上课，下午在教室做题。
+- `read2-22-s2` 星期三：下课后去医院看爷爷。
+- `read2-22-s3` 星期四：准备周五的汉语考试，晚上九点半睡觉。
+- `read2-22-s4` 星期五：上午考试，下午和朋友一起去打球。
+- `read2-22-s5` 星期六：和妈妈去商场买过年的新衣服。星期日：在家休息。
+- `read2-22-s6` 星期日晚上：在家看电影，写完本子上的题，准备下一周的课。
 - `h2-u08-dialogue-1` 明天是你的生日吧？
 - `h2-u08-dialogue-2` 对，我希望朋友们都来。
 - `h2-u08-dialogue-3` 我可能八点到。
@@ -1269,6 +1362,9 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-6.3.5-1` 是 … 的: stressing a detail (lesson h2-u08-l1)
 - Grammar `g25-2-8.1-2` Approximate amounts with 几 (lesson h2-u08-l1)
 - Culture note `h2-u08-tt`
+- Reading check `read2-08` 他小时候在哪儿过生日？ (choices: 奶奶家 / 北京 / 学校)
+- Reading check `read2-21` 他们准备几点开始吃晚饭？ (choices: 七点 / 七点半 / 六点半)
+- Reading check `read2-22` 他星期六准备做什么？ (choices: 去商场买东西 / 去医院看爷爷 / 在家休息)
 
 ## h2-u09
 
@@ -1314,11 +1410,18 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-2-6.2.2-1-example-3` 请别在这儿吃饭。
 - `read2-09-s1` 今天我和朋友去饭馆吃饭。
 - `read2-09-s2` 饭馆在商店的后面，我们走进去了。
-- `read2-09-s3` 里面的人很多，我们走出来了。
-- `read2-09-s4` 我们在外面等了一会儿。
-- `read2-09-s5` 朋友说：别等了，我们回去吧。
-- `read2-09-s6` 我们回去吃了米饭，也在网上看了电影。
-- `read2-09-s7` 我们都很高兴。
+- `read2-09-s3` 里面的人很多，一楼和二楼都没有桌子，我们走出来了。
+- `read2-09-s4` 我们在外面等了一会儿，天气很冷。
+- `read2-09-s5` 朋友说：别等了，我们回去吧，在网上点菜也很快。
+- `read2-09-s6` 我们回去吃了米饭和面，也在网上看了电影。
+- `read2-09-s7` 饭菜很好吃，我们都很高兴。
+- `read2-23-s1` 李明：王兰，我已经到饭馆门口了，你在哪儿呢？
+- `read2-23-s2` 王兰：我下了地铁，正往饭馆走过去，三分钟就到。
+- `read2-23-s3` 李明：好，你进来后往右边走，我在二楼门口。
+- `read2-23-s4` 王兰：那你点两杯热茶和面吧，我现在就上来！
+- `read2-23-s5` 李明：好，这里的面和鱼都不错，我已经点好了。
+- `read2-23-s6` 李明：二楼左边人很多，右边人很少，桌子很大，我们坐这儿吧。
+- `read2-23-s7` 王兰：太好了，外面这么冷，我快点儿走过去。
 - `h2-u09-dialogue-1` 你在哪儿？
 - `h2-u09-dialogue-2` 我在饭馆外面，你快过来吧。
 - `h2-u09-dialogue-3` 好，我现在就过去。你在左边还是右边？
@@ -1348,6 +1451,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-6.2.2-1` Negative commands with 别 (lesson h2-u09-l4)
 - Grammar `g25-2-6.3.2-1` Reaching a point: 到 (lesson h2-u09-l2)
 - Culture note `h2-u09-tt`
+- Reading check `read2-09` 他们最后在哪儿吃的饭？ (choices: 在家里 / 在饭馆一楼 / 在商店门口)
+- Reading check `read2-23` 李明在饭馆的几楼？ (choices: 一楼 / 二楼 / 三楼)
 
 ## h2-u10
 
@@ -1406,11 +1511,17 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read2-10-s1` 今天天阴，可能下雨。
 - `read2-10-s2` 我没去学校，因为我不太舒服。
 - `read2-10-s3` 妈妈跟我说：别出去，在家休息吧。
-- `read2-10-s4` 我就在床上坐着看书。
+- `read2-10-s4` 我就在床上坐着看书，还喝了一杯热牛奶。
 - `read2-10-s5` 虽然头还有点儿疼，但是我很高兴。
 - `read2-10-s6` 因为今天可以休息，所以我看了两本书。
-- `read2-10-s7` 下午天晴了，门口有鸟在叫。
-- `read2-10-s8` 我慢慢地走到门口看鸟。
+- `read2-10-s7` 下午天晴了，门口有鸟在叫，花也开了。
+- `read2-10-s8` 我慢慢地走到门口看鸟，觉得好多了。
+- `read2-24-s1` 朋友们：因为今天上午下雨，去机场的路不好走。
+- `read2-24-s2` 十点前从火车站开出的公交车都晚了二十分钟。
+- `read2-24-s3` 虽然天气不太好，但是车门都开了，大家可以在车站里面等。
+- `read2-24-s4` 坐地铁去机场也很快，但是别忘早点儿出门。
+- `read2-24-s5` 下午两点后天气会好一点儿，公交车也会快起来。
+- `read2-24-s6` 因为今天人少，所以车站里面有很多椅子可以坐着等。
 - `h2-u10-dialogue-1` 你为什么没去学校？
 - `h2-u10-dialogue-2` 因为我头疼，所以在家休息。
 - `h2-u10-dialogue-3` 现在好了吗？
@@ -1444,6 +1555,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-7.1.1-1` Verb + 着: a lasting state (lesson h2-u10-l4)
 - Grammar `g25-2-7.1.1-2` Verb + 着: an ongoing action (lesson h2-u10-l4)
 - Culture note `h2-u10-tt`
+- Reading check `read2-10` 他今天为什么没去学校？ (choices: 因为身体不太舒服 / 因为下雨了 / 因为他要去买书)
+- Reading check `read2-24` 为什么去机场的公交车晚了？ (choices: 因为人太多 / 因为车坏了 / 因为上午下雨)
 
 ## h2-u11
 
@@ -1499,10 +1612,16 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `read2-11-s1` 我有一个哥哥，他比我大两岁。
 - `read2-11-s2` 他没有我这么高，但是跑得比我快。
 - `read2-11-s3` 我们都喜欢运动，每个星期去三次。
-- `read2-11-s4` 我们打篮球打了两个多小时。
-- `read2-11-s5` 他还是打得比我好。
-- `read2-11-s6` 打完球，我们去饭馆吃饭。
+- `read2-11-s4` 这个星期天早上，我们打篮球打了两个多小时。
+- `read2-11-s5` 他还是打得比我好，我跟不上他。
+- `read2-11-s6` 打完球，我们走去学校旁边的饭馆吃饭。
 - `read2-11-s7` 他请我喝咖啡，我也请他吃了一条鱼。
+- `read2-11-s8` 哥哥说下次还要教我打球。
+- `read2-25-s1` 王兰，今天我要坐飞机回家了，这是我留给你的字。
+- `read2-25-s2` 来北京一年多，我觉得这儿没有我家那么热，但是比我家大得多。
+- `read2-25-s3` 我非常谢谢你这一年来天天帮我的忙。
+- `read2-25-s4` 你的汉语说得比去年好多了，我也跟你学了不少。
+- `read2-25-s5` 明年我想再回来工作，希望到时候我们还可以一起喝茶。
 - `h2-u11-dialogue-1` 你的哥哥比你大几岁？
 - `h2-u11-dialogue-2` 他比我大两岁。
 - `h2-u11-dialogue-3` 他高吗？
@@ -1523,6 +1642,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-2-8.1-3` Number + 多 + measure word (lesson h2-u11-l3)
 - Grammar `g25-2-8.1-4` Number + measure word + 多 (lesson h2-u11-l3)
 - Culture note `h2-u11-tt`
+- Reading check `read2-11` 他们每个星期去运动几次？ (choices: 三次 / 两次 / 一次)
+- Reading check `read2-25` 说话的人明年想做什么？ (choices: 去外国旅游 / 在家教书 / 再回北京工作)
 
 ## ev3-u01
 

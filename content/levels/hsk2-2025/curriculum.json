@@ -57,7 +57,9 @@
           "read2-01-s5",
           "read2-01-s6",
           "read2-01-s7",
-          "read2-01-s8"
+          "read2-01-s8",
+          "read2-01-s9",
+          "read2-01-s10"
         ],
         "dialogueId": "h2-u01-dialogue",
         "estimatedMinutes": 5
@@ -265,7 +267,9 @@
           "read2-02-s5",
           "read2-02-s6",
           "read2-02-s7",
-          "read2-02-s8"
+          "read2-02-s8",
+          "read2-02-s9",
+          "read2-02-s10"
         ],
         "dialogueId": "h2-u02-dialogue",
         "estimatedMinutes": 5
@@ -473,7 +477,8 @@
           "read2-03-s5",
           "read2-03-s6",
           "read2-03-s7",
-          "read2-03-s8"
+          "read2-03-s8",
+          "read2-03-s9"
         ],
         "dialogueId": "h2-u03-dialogue",
         "estimatedMinutes": 5
@@ -681,7 +686,9 @@
           "read2-04-s4",
           "read2-04-s5",
           "read2-04-s6",
-          "read2-04-s7"
+          "read2-04-s7",
+          "read2-04-s8",
+          "read2-04-s9"
         ],
         "dialogueId": "h2-u04-dialogue",
         "estimatedMinutes": 5
@@ -1110,7 +1117,8 @@
           "read2-06-s4",
           "read2-06-s5",
           "read2-06-s6",
-          "read2-06-s7"
+          "read2-06-s7",
+          "read2-06-s8"
         ],
         "dialogueId": "h2-u06-dialogue",
         "estimatedMinutes": 5
@@ -1556,7 +1564,8 @@
           "read2-08-s5",
           "read2-08-s6",
           "read2-08-s7",
-          "read2-08-s8"
+          "read2-08-s8",
+          "read2-08-s9"
         ],
         "dialogueId": "h2-u08-dialogue",
         "estimatedMinutes": 5
@@ -2216,7 +2225,8 @@
           "read2-11-s4",
           "read2-11-s5",
           "read2-11-s6",
-          "read2-11-s7"
+          "read2-11-s7",
+          "read2-11-s8"
         ],
         "dialogueId": "h2-u11-dialogue",
         "estimatedMinutes": 5
