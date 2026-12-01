@@ -7,7 +7,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { existsSync } from "node:fs";
 
 const parts = [];
-for (const name of ["a", "b", "c", "d", "e", "f"]) {
+for (const name of ["a", "b", "c", "d", "e", "f", "g", "h"]) {
   const file = new URL(`./hsk3-units-${name}.mjs`, import.meta.url);
   if (existsSync(file)) parts.push(await import(file.href));
 }
@@ -33,16 +33,18 @@ function taughtEntry(spec) {
   return entries[(Number(nth ?? 1)) - 1];
 }
 
-function choose(text) {
+/** `prefer` maps a spelling to the numbered reading a sentence needs (得 děi in a sentence about must). */
+function choose(text, prefer = {}) {
   const entries = lexicon.bySpelling.get(text) ?? [];
+  if (prefer[text]) return entries.find((word) => word.pinyinNumbered === prefer[text]) ?? entries[0];
   return taught.get(text) ?? entries[0];
 }
 
-function tokensFor(hanzi, where) {
+function tokensFor(hanzi, where, prefer) {
   const parts = segment(hanzi, lexicon);
   return parts.map((text) => {
     if (/^[\p{P}\p{Z}]+$/u.test(text)) return { kind: "punct", text };
-    const word = choose(text);
+    const word = choose(text, prefer);
     if (!word) {
       unknown.push(`${where}: ${text} in ${hanzi}`);
       return { kind: "word", text, wordId: `?${text}`, pinyin: "" };
@@ -54,16 +56,16 @@ function tokensFor(hanzi, where) {
   });
 }
 
-function mandarinText(hanzi, where) {
-  const tokens = tokensFor(hanzi, where);
+function mandarinText(hanzi, where, prefer) {
+  const tokens = tokensFor(hanzi, where, prefer);
   if (tokens.some((token) => token.wordId?.startsWith("?"))) return { hanzi, tokens };
   const forms = tokenPinyin(tokens, lexicon);
   const withPinyin = tokens.map((token, index) => token.kind === "punct" ? token : { ...token, pinyin: forms[index] });
   return { hanzi, pinyin: sentencePinyin(tokens, forms), tokens: withPinyin };
 }
 
-function sentence(id, [hanzi, es, en]) {
-  return { id, ...mandarinText(hanzi, id), level: LEVEL, translation: { en, es }, review: "pending" };
+function sentence(id, [hanzi, es, en, options]) {
+  return { id, ...mandarinText(hanzi, id, options?.prefer), level: LEVEL, translation: { en, es }, review: "pending" };
 }
 
 function readingQuestion(readId, spec) {
@@ -92,7 +94,11 @@ for (const unit of units) {
     const targets = lesson.words.split(" ").filter(Boolean).map((hanzi) => {
       const entry = taughtEntry(hanzi);
       if (!entry) unknown.push(`${lessonId}: no HSK 3 entry for ${hanzi}`);
-      else if (!taught.has(entry.hanzi)) taught.set(entry.hanzi, entry);
+      else if (!taught.has(entry.hanzi)) {
+        // A homograph read differently from the entry older content resolves to stays out of the map.
+        const first = (lexicon.bySpelling.get(entry.hanzi) ?? [])[0];
+        if (!first || first.pinyinNumbered === entry.pinyinNumbered) taught.set(entry.hanzi, entry);
+      }
       return entry;
     }).filter(Boolean);
 

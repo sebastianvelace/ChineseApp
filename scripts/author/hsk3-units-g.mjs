@@ -1,0 +1,250 @@
+/** HSK 3, units 18-19 (see hsk3-units-a.mjs for the shape). Every line is [hanzi, Spanish, English]. */
+
+export const points = {
+  "g25-3-2.6.4-1": {
+    title: { es: "Las preposiciones 把 y 被", en: "The prepositions 把 and 被" },
+    explanation: {
+      es: "把 saca el objeto delante del verbo para decir qué se hace con él: 请把书带来. 被 marca la pasiva: 书被他借走了 («el libro se lo llevó prestado él»).",
+      en: "把 moves the object before the verb to say what is done to it: 请把书带来. 被 marks the passive: 书被他借走了 («the book was borrowed by him»).",
+    },
+    patterns: ["subject + 把 + object + verb + other", "object + 被 + (agent) + verb + other"],
+    errors: [{ es: "Con 把 y 被 el verbo no va solo: añade un complemento o 了.", en: "With 把 and 被 the verb is not bare: add a complement or 了." }],
+    blank: ["把", "被", "被"],
+    distract: ["给", "在"],
+    examples: [
+      ["请把书带来。", "Trae el libro, por favor.", "Please bring the book."],
+      ["我的书被他借走了。", "Mi libro se lo llevó prestado él.", "My book was borrowed by him."],
+      ["自行车被朋友骑走了。", "Mi amigo se llevó la bicicleta.", "The bike was ridden off by a friend."],
+    ],
+  },
+  "g25-3-6.2.1-2": {
+    title: { es: "把 + objeto 1 + verbo (+ 给) + objeto 2", en: "把 + object 1 + verb (+ 给) + object 2" },
+    explanation: {
+      es: "Para dar algo a alguien: 把 + lo que se da + verbo + 给 + quien lo recibe: 我把书借给他了.",
+      en: "To give something to someone: 把 + thing given + verb + 给 + receiver: 我把书借给他了.",
+    },
+    patterns: ["subject + 把 + thing + verb + 给 + person"],
+    errors: [{ es: "No olvides 给 delante de quien recibe.", en: "Do not drop 给 before the receiver." }],
+    blank: "给",
+    distract: ["到", "在"],
+    examples: [
+      ["我把书借给他了。", "Le presté el libro.", "I lent him the book."],
+      ["他把礼物送给我。", "Me regaló el obsequio.", "He gave me the gift."],
+      ["请把名单发给我。", "Envíame la lista, por favor.", "Please send me the list."],
+    ],
+  },
+  "g25-3-6.2.1-3": {
+    title: { es: "把 + objeto + verbo + complemento", en: "把 + object + verb + complement" },
+    explanation: {
+      es: "Con 把 el verbo suele llevar un complemento de resultado, de dirección o de estado: 把作业做完, 把门打开, 把屋子打扫得很干净.",
+      en: "With 把 the verb usually takes a result, direction or state complement: 把作业做完, 把门打开, 把屋子打扫得很干净.",
+    },
+    patterns: ["把 + object + verb + result / direction / state complement"],
+    errors: [{ es: "No dejes el verbo desnudo: 把作业做 está incompleto.", en: "Do not leave the verb bare: 把作业做 is incomplete." }],
+    blank: "把",
+    distract: ["被", "给"],
+    examples: [
+      ["请把作业做完。", "Termina la tarea, por favor.", "Please finish the homework."],
+      ["他把门打开了。", "Abrió la puerta.", "He opened the door."],
+      ["我把屋子打扫得很干净。", "Dejé la habitación muy limpia.", "I cleaned the room until it was spotless."],
+    ],
+  },
+  "g25-3-6.2.2-1": {
+    title: { es: "Pasiva con agente: 被 + persona", en: "Passive with agent: 被 + person" },
+    explanation: {
+      es: "Sujeto + 被 + quien actúa + verbo + otro elemento: 我的手机被他拿走了. Se usa sobre todo cuando le ocurre algo a alguien.",
+      en: "Subject + 被 + the doer + verb + other element: 我的手机被他拿走了. It is mostly used when something happens to someone.",
+    },
+    patterns: ["object + 被 + agent + verb + other"],
+    errors: [{ es: "Después del verbo hace falta algo: 被他拿 está incompleto.", en: "Something must follow the verb: 被他拿 is incomplete." }],
+    blank: "被",
+    distract: ["把", "在"],
+    examples: [
+      ["我的手机被他拿走了。", "Él se llevó mi celular.", "My phone was taken by him."],
+      ["我的蛋糕被弟弟吃完了。", "Mi hermano se comió mi pastel.", "My cake was finished off by my younger brother."],
+      ["他的钱被人拿走了。", "Alguien se llevó su dinero.", "His money was taken by someone."],
+    ],
+  },
+  "g25-3-6.2.2-2": {
+    title: { es: "Pasiva sin agente: 被 + verbo", en: "Passive without agent: 被 + verb" },
+    explanation: {
+      es: "Cuando no importa o no se sabe quién actúa, 被 va directamente delante del verbo: 书被借走了, 门被关上了.",
+      en: "When the doer does not matter or is unknown, 被 goes straight before the verb: 书被借走了, 门被关上了.",
+    },
+    patterns: ["object + 被 + verb + other"],
+    errors: [{ es: "El verbo necesita un complemento o 了.", en: "The verb needs a complement or 了." }],
+    blank: "被",
+    distract: ["把", "在"],
+    examples: [
+      ["书被借走了。", "Se llevaron prestado el libro.", "The book has been borrowed."],
+      ["我的蛋糕被吃完了。", "Se acabaron mi pastel.", "My cake has been eaten up."],
+      ["门被关上了。", "La puerta fue cerrada.", "The door has been shut."],
+    ],
+  },
+  "g25-3-4-9": {
+    title: { es: "该……了: ya es hora", en: "该 … 了: it is time to" },
+    explanation: {
+      es: "该 + verbo + 了 dice que ha llegado el momento de hacer algo: 该吃饭了, 我们该走了.",
+      en: "该 + verb + 了 says it is time to do something: 该吃饭了, 我们该走了.",
+    },
+    patterns: ["该 + verb + 了"],
+    errors: [{ es: "Sin 了 significa «debería»: 该吃饭 es un consejo, no la hora.", en: "Without 了 it means «should»: 该吃饭 is advice, not the time." }],
+    blank: "该",
+    distract: ["把", "被"],
+    examples: [
+      ["该吃饭了。", "Ya es hora de comer.", "It is time to eat."],
+      ["你该睡觉了。", "Ya es hora de que te acuestes.", "It is time for you to go to bed."],
+      ["时间到了，我们该走了。", "Llegó la hora; tenemos que irnos.", "Time is up; we should go now."],
+    ],
+  },
+  "g25-3-2.2.1-1": {
+    title: { es: "Verbos modales: 需要, 应该, 愿意, 得", en: "Modal verbs: 需要, 应该, 愿意, 得" },
+    explanation: {
+      es: "需要 es «necesitar», 应该 «deber (por lógica o norma)», 愿意 «estar dispuesto» y 得 (děi) «tener que». Todos van delante del verbo.",
+      en: "需要 is «to need», 应该 «should (by logic or norm)», 愿意 «to be willing» and 得 (děi) «to have to». All go before the verb.",
+    },
+    patterns: ["需要 / 应该 / 愿意 / 得 + verb"],
+    errors: [{ es: "得 (děi) no se niega con 不: usa 不用.", en: "得 (děi) is not negated with 不: use 不用." }],
+    blank: ["需要", "应该", "得"],
+    distract: ["已经", "可能"],
+    examples: [
+      ["你需要休息。", "Necesitas descansar.", "You need to rest."],
+      ["我们应该早点儿睡觉。", "Deberíamos acostarnos temprano.", "We should go to bed early."],
+      ["我得去学校了。", "Tengo que ir a la escuela.", "I have to go to school now.", { prefer: { 得: "dei3" } }],
+    ],
+  },
+  "g25-3-5.3.2-1": {
+    title: { es: "Verbo + 出 / 起 / 下: resultado", en: "Verb + 出 / 起 / 下: result" },
+    explanation: {
+      es: "出, 起 y 下 detrás de un verbo dan un sentido de resultado: 看出 (notar), 想起 (recordar), 记下 (anotar).",
+      en: "出, 起 and 下 after a verb give a result meaning: 看出 (make out), 想起 (recall), 记下 (note down).",
+    },
+    patterns: ["verb + 出 / 起 / 下 (+ object)"],
+    errors: [{ es: "El objeto va detrás del complemento: 想起了他的名字.", en: "The object follows the complement: 想起了他的名字." }],
+    blank: ["起", "出", "下"],
+    distract: ["到", "住", "上"],
+    examples: [
+      ["我想起了他的名字。", "Recordé su nombre.", "I remembered his name."],
+      ["我看出他不高兴。", "Noté que no estaba contento.", "I could tell he was unhappy."],
+      ["请记下我的号码。", "Anota mi número, por favor.", "Please note down my number."],
+    ],
+  },
+  "g25-3-5.3.2-2": {
+    title: { es: "Verbo + 上 / 起来: empezar", en: "Verb + 上 / 起来: beginning" },
+    explanation: {
+      es: "上 o 起来 detrás de un verbo o adjetivo dice que algo empieza y continúa: 爱上 (enamorarse de), 笑起来 (echarse a reír), 热起来 (empezar a hacer calor).",
+      en: "上 or 起来 after a verb or adjective says something begins and goes on: 爱上 (fall for), 笑起来 (burst out laughing), 热起来 (start getting hot).",
+    },
+    patterns: ["verb + 上", "verb / adjective + 起来 + 了"],
+    errors: [{ es: "起来 va pegado al verbo: no pongas el objeto en medio.", en: "起来 stays attached to the verb: do not put the object in between." }],
+    blank: ["起来", "上", "起来"],
+    distract: ["下去", "回来"],
+    examples: [
+      ["他笑起来了。", "Se echó a reír.", "He burst out laughing."],
+      ["我爱上了这个城市。", "Me enamoré de esta ciudad.", "I fell in love with this city."],
+      ["天气热起来了。", "Empezó a hacer calor.", "It has started to get hot."],
+    ],
+  },
+  "g25-3-3.2.2-5": {
+    title: { es: "看起来: parece", en: "看起来: it looks as if" },
+    explanation: {
+      es: "看起来 describe la apariencia y va delante del adjetivo o de la frase: 他看起来很累, 这个菜看起来很好吃.",
+      en: "看起来 describes appearance and goes before the adjective or clause: 他看起来很累, 这个菜看起来很好吃.",
+    },
+    patterns: ["subject + 看起来 + adjective"],
+    errors: [{ es: "No lo uses para sacar una conclusión lógica: para eso es 看来.", en: "Do not use it for a logical conclusion: that is 看来." }],
+    blank: "起来",
+    distract: ["下去", "回来"],
+    examples: [
+      ["他看起来很累。", "Parece muy cansado.", "He looks very tired."],
+      ["这个菜看起来很好吃。", "Este plato tiene muy buena pinta.", "This dish looks delicious."],
+      ["天看起来要下雨。", "El cielo parece de lluvia.", "The sky looks like rain."],
+    ],
+  },
+  "g25-3-4-2": {
+    title: { es: "从……起: a partir de", en: "从 … 起: starting from" },
+    explanation: {
+      es: "从 + momento + 起 marca desde cuándo empieza algo: 从明天起, 我每天跑步.",
+      en: "从 + time + 起 marks when something starts: 从明天起, 我每天跑步.",
+    },
+    patterns: ["从 + time + 起, + action"],
+    errors: [{ es: "No olvides 起: 从明天，我每天跑步 pierde el valor de inicio.", en: "Do not drop 起: 从明天，我每天跑步 loses the sense of a start." }],
+    blank: "起",
+    distract: ["到", "来"],
+    examples: [
+      ["从明天起，我每天跑步。", "A partir de mañana corro todos los días.", "From tomorrow on, I will run every day."],
+      ["从今年起，他在北京工作。", "Desde este año trabaja en Pekín.", "From this year on, he works in Beijing."],
+      ["从下个星期起，我们放假。", "A partir de la semana que viene tenemos vacaciones.", "From next week on, we are on holiday."],
+    ],
+  },
+  "g25-3-5.3.4-1": {
+    title: { es: "Adjetivo + 得很", en: "Adjective + 得很" },
+    explanation: {
+      es: "得很 detrás de un adjetivo da un grado alto, en tono coloquial: 热得很, 忙得很. Se usa sin 很 delante.",
+      en: "得很 after an adjective gives a high degree in colloquial speech: 热得很, 忙得很. It is used with no 很 before.",
+    },
+    patterns: ["adjective + 得很"],
+    errors: [{ es: "No pongas 很 delante: 很热得很 es incorrecto.", en: "Do not put 很 before: 很热得很 is wrong." }],
+    blank: "得",
+    distract: ["很", "的"],
+    examples: [
+      ["这里热得很。", "Aquí hace muchísimo calor.", "It is extremely hot here."],
+      ["他忙得很。", "Está ocupadísimo.", "He is very busy indeed."],
+      ["这个菜好吃得很。", "Este plato está riquísimo.", "This dish is really tasty."],
+    ],
+  },
+};
+
+export const units = [
+  {
+    n: 18, icon: "🤲", themes: ["general", "work", "tech"], title: { es: "Acciones: dar, recibir y cambiar", en: "Actions: giving, receiving and changing" },
+    talk: { title: { es: "Nota de uso", en: "A note on usage" }, body: { es: "Con 把 y 被 el verbo nunca va solo: lleva siempre un complemento o 了. 把 pone el foco en lo que se hace con el objeto; 被 en lo que le ocurre.", en: "With 把 and 被 the verb is never bare: it always takes a complement or 了. 把 focuses on what is done to the object; 被 on what happens to it." } },
+    lessons: [
+      { title: { es: "Llevar, perder y prestar", en: "Bringing, losing and lending" }, words: "被 带 丢 借 接", point: "g25-3-2.6.4-1", morePoints: ["g25-3-6.2.1-2"],
+        extra: [["我带了一本书。", "Traje un libro.", "I brought a book."], ["我的手机丢了。", "Perdí mi celular.", "I lost my phone."], ["我想借一本书。", "Quiero tomar prestado un libro.", "I would like to borrow a book."], ["我去机场接朋友。", "Voy al aeropuerto a recoger a un amigo.", "I am going to the airport to pick up a friend."]] },
+      { title: { es: "Recibir y sumar", en: "Receiving and adding" }, words: "收 受 受到 收到 加", point: "g25-3-6.2.1-3", morePoints: ["g25-3-6.2.2-1"],
+        extra: [["我收到了你的邮件。", "Recibí tu correo.", "I received your email."], ["他受到了很多人的关心。", "Recibió la atención de mucha gente.", "He received care from many people."], ["我加了一个新朋友。", "Añadí a un nuevo amigo.", "I added a new friend."], ["他收了我的钱。", "Cogió mi dinero.", "He took my money."]] },
+      { title: { es: "Participar y ayudar", en: "Taking part and helping" }, words: "参加 欢迎 帮助 办法 方法", point: "g25-3-6.2.2-2",
+        extra: [["我想参加这个晚会。", "Quiero ir a esta fiesta.", "I want to take part in this party."], ["欢迎你来我家。", "Eres bienvenido a mi casa.", "You are welcome at my home."], ["谢谢你的帮助。", "Gracias por tu ayuda.", "Thank you for your help."], ["这个办法很好。", "Esta solución es muy buena.", "This way of doing it is very good."], ["你有什么好方法？", "¿Tienes algún buen método?", "Do you have a good method?"]] },
+      { title: { es: "Cambios y sucesos", en: "Changes and events" }, words: "变 变成 变化 发生 发现",
+        note: { title: { es: "变 y 变成", en: "变 and 变成" }, body: { es: "变 es cambiar y 变成 es convertirse en algo concreto: 水变成了冰. 发生 es ocurrir y 发现 es descubrir.", en: "变 is to change and 变成 is to turn into something specific: 水变成了冰. 发生 is to happen and 发现 is to discover." }, pattern: "A + 变成 + B" },
+        extra: [["天气变了。", "El tiempo ha cambiado.", "The weather has changed."], ["水变成了冰。", "El agua se convirtió en hielo.", "The water turned into ice."], ["这里的变化很大。", "Aquí los cambios son grandes.", "The changes here are big."], ["昨天发生了一件事。", "Ayer ocurrió algo.", "Something happened yesterday."], ["我发现他不见了。", "Descubrí que había desaparecido.", "I found that he was missing."]] },
+      { title: { es: "Problemas y oportunidades", en: "Problems and chances" }, words: "发展 解决 结束 经过 机会",
+        note: { title: { es: "解决 y 结束", en: "解决 and 结束" }, body: { es: "解决 es resolver un problema y 结束 es terminar algo. 经过 es pasar por un sitio o por un proceso.", en: "解决 is to solve a problem and 结束 is to finish something. 经过 is to pass through a place or process." }, pattern: "解决 + 问题" },
+        extra: [["中国发展得很快。", "China se desarrolla muy rápido.", "China is developing very fast."], ["这个问题解决了吗？", "¿Se resolvió este problema?", "Has this problem been solved?"], ["会议结束了。", "La reunión terminó.", "The meeting is over."], ["经过这条街，就是银行。", "Al pasar esta calle está el banco.", "Past this street is the bank."], ["这是一个好机会。", "Esta es una buena oportunidad.", "This is a good opportunity."]] },
+    ],
+    dialogue: [
+      ["A", "你怎么了？", "¿Qué te pasa?", "What is wrong?"],
+      ["B", "我的手机丢了。", "Perdí mi celular.", "I lost my phone."],
+      ["A", "你把它放在哪儿了？", "¿Dónde lo dejaste?", "Where did you put it?"],
+      ["B", "我把它放在桌子上了，可是不见了。", "Lo dejé en la mesa, pero desapareció.", "I put it on the table, but it has gone."],
+    ],
+    reading: { topic: "daily", emoji: "🤲", title: { zh: "不见了的手机", es: "El celular desaparecido", en: "The missing phone" }, summary: { es: "Un celular que se pierde y aparece.", en: "A phone that goes missing and turns up." },
+      sentences: [["昨天发生了一件事：我的手机不见了。", "Ayer ocurrió algo: desapareció mi celular.", "Something happened yesterday: my phone went missing."], ["我把手机放在桌子上，回来就没有了。", "Dejé el celular en la mesa y al volver ya no estaba.", "I put the phone on the table and when I came back it was gone."], ["我找了半天，也没有找到。", "Lo busqué mucho rato y no lo encontré.", "I searched for ages and could not find it."], ["妈妈说：手机可能被弟弟拿走了。", "Mi mamá dijo: quizá se lo llevó tu hermano.", "Mom said: your brother may have taken the phone."], ["我去问弟弟，他说他把手机借给朋友了。", "Le pregunté a mi hermano y dijo que se lo había prestado a un amigo.", "I asked my brother and he said he had lent the phone to a friend."], ["我很生气，可是朋友很快把手机带来了。", "Me enfadé, pero mi amigo trajo el celular enseguida.", "I was angry, but my friend soon brought the phone back."], ["这件事解决了，大家都很高兴。", "El asunto se resolvió y todos estamos contentos.", "The matter was settled and everyone is happy."]] },
+  },
+  {
+    n: 19, icon: "🧩", themes: ["general", "opinion", "emotion"], title: { es: "Resultados, obligación y descripciones", en: "Results, obligation and descriptions" },
+    talk: { title: { es: "Nota de uso", en: "A note on usage" }, body: { es: "得 tiene tres usos: dé («obtener»), děi («tener que») y de (complemento). 地 convierte un adjetivo en adverbio: 慢慢地走. 起来 puede significar «empezar» (笑起来) o «parecer» (看起来).", en: "得 has three uses: dé («to get»), děi («have to») and de (complement). 地 turns an adjective into an adverb: 慢慢地走. 起来 can mean «to begin» (笑起来) or «to seem» (看起来)." } },
+    lessons: [
+      { title: { es: "得, 地 y 该", en: "得, 地 and 该" }, words: "得#1 得到 得#2 地 该", point: "g25-3-4-9",
+        extra: [["他得到了很多帮助。", "Recibió mucha ayuda.", "He got a lot of help."], ["他慢慢地走。", "Camina despacito.", "He walks slowly.", { prefer: { 地: "de5" } }], ["我得去学校了。", "Tengo que ir a la escuela.", "I have to go to school now.", { prefer: { 得: "dei3" } }]] },
+      { title: { es: "Deber y necesitar", en: "Obligation and need" }, words: "应该 需要 会 用 试", point: "g25-3-2.2.1-1",
+        extra: [["你应该多休息。", "Deberías descansar más.", "You should rest more."], ["我需要你的帮助。", "Necesito tu ayuda.", "I need your help."], ["他会做很多菜。", "Sabe cocinar muchos platos.", "He can cook many dishes."], ["请用这个杯子。", "Use esta taza, por favor.", "Please use this cup."], ["你试一下这件衣服。", "Pruébate esta prenda.", "Try on this piece of clothing."]] },
+      { title: { es: "Empezar y parecer", en: "Beginning and seeming" }, words: "起 回 长 行 差", point: "g25-3-5.3.2-1", morePoints: ["g25-3-5.3.2-2", "g25-3-3.2.2-5", "g25-3-4-2"],
+        extra: [["这件事我听过两回。", "He oído esto dos veces.", "I have heard about this twice."], ["这样行不行？", "¿Así está bien?", "Is this OK?"], ["我的钱差一块。", "Me faltan un yuan.", "I am one yuan short."], ["这条河很长。", "Este río es muy largo.", "This river is very long."]] },
+      { title: { es: "Seco, corto y sencillo", en: "Dry, short and simple" }, words: "干 短 旧 方便 简单", point: "g25-3-5.3.4-1",
+        extra: [["衣服干了。", "La ropa ya está seca.", "The clothes are dry."], ["这条裙子很短。", "Esta falda es muy corta.", "This skirt is very short."], ["这个手机太旧了。", "Este celular es muy viejo.", "This phone is too old."], ["这个办法很方便。", "Este método es muy cómodo.", "This method is very convenient."], ["这个题很简单。", "Esta pregunta es muy sencilla.", "This question is very simple."]] },
+      { title: { es: "Cómo es algo", en: "What something is like" }, words: "安静 安全 聪明 合适 可爱",
+        note: { title: { es: "Adjetivos útiles", en: "Useful adjectives" }, body: { es: "安静 es tranquilo, 安全 es seguro, 聪明 es inteligente, 合适 es adecuado y 可爱 es adorable.", en: "安静 is quiet, 安全 is safe, 聪明 is clever, 合适 is suitable and 可爱 is lovely." }, pattern: "很 + adjective" },
+        extra: [["图书馆很安静。", "La biblioteca es muy tranquila.", "The library is very quiet."], ["这里很安全。", "Aquí es muy seguro.", "It is very safe here."], ["他很聪明。", "Es muy inteligente.", "He is very clever."], ["这件衣服很合适。", "Esta prenda te queda bien.", "This piece of clothing fits well."], ["小狗很可爱。", "El perrito es adorable.", "The puppy is lovely."]] },
+    ],
+    dialogue: [
+      ["A", "这件衣服你试一下。", "Pruébate esta prenda.", "Try on this piece of clothing."],
+      ["B", "看起来很合适，可是有点儿短。", "Parece que me queda bien, pero es un poco corta.", "It looks fine, but it is a bit short."],
+      ["A", "那你应该试试大的。", "Entonces deberías probar una más grande.", "Then you should try a bigger one."],
+      ["B", "好，我再试一件。", "Bien, pruebo otra.", "OK, I will try another one."],
+    ],
+    reading: { topic: "daily", emoji: "🧩", title: { zh: "买新衣服", es: "Comprar ropa nueva", en: "Buying new clothes" }, summary: { es: "Una tarde probando ropa.", en: "An afternoon trying on clothes." },
+      sentences: [["我最近需要买一件新衣服。", "Últimamente necesito comprar una prenda nueva.", "Lately I need to buy a new piece of clothing."], ["旧的已经太短了。", "La vieja ya me queda muy corta.", "The old one is already too short."], ["商店里的衣服看起来都很漂亮。", "La ropa de la tienda parece toda muy bonita.", "The clothes in the shop all look beautiful."], ["我试了一件蓝的，朋友说很合适。", "Me probé una azul y mi amiga dijo que me quedaba bien.", "I tried on a blue one and my friend said it fitted well."], ["这件衣服不贵，也很方便。", "Esta prenda no es cara y además es cómoda.", "This piece is not expensive and it is practical too."], ["从明天起，我要每天穿新衣服。", "A partir de mañana llevaré ropa nueva todos los días.", "From tomorrow on I will wear new clothes every day."], ["我很开心。", "Estoy muy contento.", "I am very happy."]] },
+  },
+];

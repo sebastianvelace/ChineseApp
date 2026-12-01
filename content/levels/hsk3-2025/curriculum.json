@@ -4276,6 +4276,519 @@
           ]
         }
       ]
+    },
+    {
+      "id": "h3-u18",
+      "slug": "topic-47",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 47,
+      "title": {
+        "es": "Acciones: dar, recibir y cambiar",
+        "en": "Actions: giving, receiving and changing"
+      },
+      "icon": "🤲",
+      "color": "blue",
+      "themes": [
+        "general",
+        "work",
+        "tech"
+      ],
+      "requiresUnitId": "h3-u17",
+      "teacherTalk": {
+        "id": "h3-u18-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Con 把 y 被 el verbo nunca va solo: lleva siempre un complemento o 了. 把 pone el foco en lo que se hace con el objeto; 被 en lo que le ocurre.",
+          "en": "With 把 and 被 the verb is never bare: it always takes a complement or 了. 把 focuses on what is done to the object; 被 on what happens to it."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u18-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-18-s1",
+          "read3-18-s2",
+          "read3-18-s3",
+          "read3-18-s4",
+          "read3-18-s5",
+          "read3-18-s6",
+          "read3-18-s7"
+        ],
+        "dialogueId": "h3-u18-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u18-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Llevar, perder y prestar",
+            "en": "Bringing, losing and lending"
+          },
+          "targetWordIds": [
+            "w-被-bei4",
+            "w-带-dai4",
+            "w-丢-diu1",
+            "w-借-jie4",
+            "w-接-jie1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u18-l1-use",
+            "title": {
+              "es": "Las preposiciones 把 y 被",
+              "en": "The prepositions 把 and 被"
+            },
+            "body": {
+              "es": "把 saca el objeto delante del verbo para decir qué se hace con él: 请把书带来. 被 marca la pasiva: 书被他借走了 («el libro se lo llevó prestado él»).",
+              "en": "把 moves the object before the verb to say what is done to it: 请把书带来. 被 marks the passive: 书被他借走了 («the book was borrowed by him»)."
+            },
+            "pattern": "subject + 把 + object + verb + other"
+          },
+          "sentenceIds": [
+            "h3-u18-l1-s1",
+            "h3-u18-l1-s2",
+            "h3-u18-l1-s3",
+            "h3-u18-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.6.4-1",
+          "extraGrammarPointIds": [
+            "g25-3-6.2.1-2"
+          ]
+        },
+        {
+          "id": "h3-u18-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Recibir y sumar",
+            "en": "Receiving and adding"
+          },
+          "targetWordIds": [
+            "w-收-shou1",
+            "w-受-shou4",
+            "w-受到-shou4dao4",
+            "w-收到-shou1dao4",
+            "w-加-jia1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u18-l2-use",
+            "title": {
+              "es": "把 + objeto + verbo + complemento",
+              "en": "把 + object + verb + complement"
+            },
+            "body": {
+              "es": "Con 把 el verbo suele llevar un complemento de resultado, de dirección o de estado: 把作业做完, 把门打开, 把屋子打扫得很干净.",
+              "en": "With 把 the verb usually takes a result, direction or state complement: 把作业做完, 把门打开, 把屋子打扫得很干净."
+            },
+            "pattern": "把 + object + verb + result / direction / state complement"
+          },
+          "sentenceIds": [
+            "h3-u18-l2-s1",
+            "h3-u18-l2-s2",
+            "h3-u18-l2-s3",
+            "h3-u18-l2-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.2.1-3",
+          "extraGrammarPointIds": [
+            "g25-3-6.2.2-1"
+          ]
+        },
+        {
+          "id": "h3-u18-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Participar y ayudar",
+            "en": "Taking part and helping"
+          },
+          "targetWordIds": [
+            "w-参加-can1jia1",
+            "w-欢迎-huan1ying2",
+            "w-帮助-bang1zhu4",
+            "w-办法-ban4fa3",
+            "w-方法-fang1fa3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u18-l3-use",
+            "title": {
+              "es": "Pasiva sin agente: 被 + verbo",
+              "en": "Passive without agent: 被 + verb"
+            },
+            "body": {
+              "es": "Cuando no importa o no se sabe quién actúa, 被 va directamente delante del verbo: 书被借走了, 门被关上了.",
+              "en": "When the doer does not matter or is unknown, 被 goes straight before the verb: 书被借走了, 门被关上了."
+            },
+            "pattern": "object + 被 + verb + other"
+          },
+          "sentenceIds": [
+            "h3-u18-l3-s1",
+            "h3-u18-l3-s2",
+            "h3-u18-l3-s3",
+            "h3-u18-l3-s4",
+            "h3-u18-l3-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.2.2-2"
+        },
+        {
+          "id": "h3-u18-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Cambios y sucesos",
+            "en": "Changes and events"
+          },
+          "targetWordIds": [
+            "w-变-bian4",
+            "w-变成-bian4cheng2",
+            "w-变化-bian4hua4",
+            "w-发生-fa1sheng1",
+            "w-发现-fa1xian4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u18-l4-use",
+            "title": {
+              "es": "变 y 变成",
+              "en": "变 and 变成"
+            },
+            "body": {
+              "es": "变 es cambiar y 变成 es convertirse en algo concreto: 水变成了冰. 发生 es ocurrir y 发现 es descubrir.",
+              "en": "变 is to change and 变成 is to turn into something specific: 水变成了冰. 发生 is to happen and 发现 is to discover."
+            },
+            "pattern": "A + 变成 + B"
+          },
+          "sentenceIds": [
+            "h3-u18-l4-s1",
+            "h3-u18-l4-s2",
+            "h3-u18-l4-s3",
+            "h3-u18-l4-s4",
+            "h3-u18-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u18-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Problemas y oportunidades",
+            "en": "Problems and chances"
+          },
+          "targetWordIds": [
+            "w-发展-fa1zhan3",
+            "w-解决-jie3jue2",
+            "w-结束-jie2shu4",
+            "w-经过-jing1guo4",
+            "w-机会-ji1hui4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u18-l5-use",
+            "title": {
+              "es": "解决 y 结束",
+              "en": "解决 and 结束"
+            },
+            "body": {
+              "es": "解决 es resolver un problema y 结束 es terminar algo. 经过 es pasar por un sitio o por un proceso.",
+              "en": "解决 is to solve a problem and 结束 is to finish something. 经过 is to pass through a place or process."
+            },
+            "pattern": "解决 + 问题"
+          },
+          "sentenceIds": [
+            "h3-u18-l5-s1",
+            "h3-u18-l5-s2",
+            "h3-u18-l5-s3",
+            "h3-u18-l5-s4",
+            "h3-u18-l5-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "h3-u19",
+      "slug": "topic-48",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 48,
+      "title": {
+        "es": "Resultados, obligación y descripciones",
+        "en": "Results, obligation and descriptions"
+      },
+      "icon": "🧩",
+      "color": "blue",
+      "themes": [
+        "general",
+        "opinion",
+        "emotion"
+      ],
+      "requiresUnitId": "h3-u18",
+      "teacherTalk": {
+        "id": "h3-u19-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "得 tiene tres usos: dé («obtener»), děi («tener que») y de (complemento). 地 convierte un adjetivo en adverbio: 慢慢地走. 起来 puede significar «empezar» (笑起来) o «parecer» (看起来).",
+          "en": "得 has three uses: dé («to get»), děi («have to») and de (complement). 地 turns an adjective into an adverb: 慢慢地走. 起来 can mean «to begin» (笑起来) or «to seem» (看起来)."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u19-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-19-s1",
+          "read3-19-s2",
+          "read3-19-s3",
+          "read3-19-s4",
+          "read3-19-s5",
+          "read3-19-s6",
+          "read3-19-s7"
+        ],
+        "dialogueId": "h3-u19-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u19-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "得, 地 y 该",
+            "en": "得, 地 and 该"
+          },
+          "targetWordIds": [
+            "w-得-de2-2",
+            "w-得到-de2dao4",
+            "w-得-dei3",
+            "w-地-de5-2",
+            "w-该-gai1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u19-l1-use",
+            "title": {
+              "es": "该……了: ya es hora",
+              "en": "该 … 了: it is time to"
+            },
+            "body": {
+              "es": "该 + verbo + 了 dice que ha llegado el momento de hacer algo: 该吃饭了, 我们该走了.",
+              "en": "该 + verb + 了 says it is time to do something: 该吃饭了, 我们该走了."
+            },
+            "pattern": "该 + verb + 了"
+          },
+          "sentenceIds": [
+            "h3-u19-l1-s1",
+            "h3-u19-l1-s2",
+            "h3-u19-l1-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-4-9"
+        },
+        {
+          "id": "h3-u19-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Deber y necesitar",
+            "en": "Obligation and need"
+          },
+          "targetWordIds": [
+            "w-应该-ying1gai1",
+            "w-需要-xu1yao4",
+            "w-会-hui4-2",
+            "w-用-yong4",
+            "w-试-shi4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u19-l2-use",
+            "title": {
+              "es": "Verbos modales: 需要, 应该, 愿意, 得",
+              "en": "Modal verbs: 需要, 应该, 愿意, 得"
+            },
+            "body": {
+              "es": "需要 es «necesitar», 应该 «deber (por lógica o norma)», 愿意 «estar dispuesto» y 得 (děi) «tener que». Todos van delante del verbo.",
+              "en": "需要 is «to need», 应该 «should (by logic or norm)», 愿意 «to be willing» and 得 (děi) «to have to». All go before the verb."
+            },
+            "pattern": "需要 / 应该 / 愿意 / 得 + verb"
+          },
+          "sentenceIds": [
+            "h3-u19-l2-s1",
+            "h3-u19-l2-s2",
+            "h3-u19-l2-s3",
+            "h3-u19-l2-s4",
+            "h3-u19-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.2.1-1"
+        },
+        {
+          "id": "h3-u19-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Empezar y parecer",
+            "en": "Beginning and seeming"
+          },
+          "targetWordIds": [
+            "w-起-qi3",
+            "w-回-hui2-2",
+            "w-长-zhang3",
+            "w-行-hang2",
+            "w-差-cha4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u19-l3-use",
+            "title": {
+              "es": "Verbo + 出 / 起 / 下: resultado",
+              "en": "Verb + 出 / 起 / 下: result"
+            },
+            "body": {
+              "es": "出, 起 y 下 detrás de un verbo dan un sentido de resultado: 看出 (notar), 想起 (recordar), 记下 (anotar).",
+              "en": "出, 起 and 下 after a verb give a result meaning: 看出 (make out), 想起 (recall), 记下 (note down)."
+            },
+            "pattern": "verb + 出 / 起 / 下 (+ object)"
+          },
+          "sentenceIds": [
+            "h3-u19-l3-s1",
+            "h3-u19-l3-s2",
+            "h3-u19-l3-s3",
+            "h3-u19-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-5.3.2-1",
+          "extraGrammarPointIds": [
+            "g25-3-5.3.2-2",
+            "g25-3-3.2.2-5",
+            "g25-3-4-2"
+          ]
+        },
+        {
+          "id": "h3-u19-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Seco, corto y sencillo",
+            "en": "Dry, short and simple"
+          },
+          "targetWordIds": [
+            "w-干-gan1",
+            "w-短-duan3",
+            "w-旧-jiu4",
+            "w-方便-fang1bian4",
+            "w-简单-jian3dan1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u19-l4-use",
+            "title": {
+              "es": "Adjetivo + 得很",
+              "en": "Adjective + 得很"
+            },
+            "body": {
+              "es": "得很 detrás de un adjetivo da un grado alto, en tono coloquial: 热得很, 忙得很. Se usa sin 很 delante.",
+              "en": "得很 after an adjective gives a high degree in colloquial speech: 热得很, 忙得很. It is used with no 很 before."
+            },
+            "pattern": "adjective + 得很"
+          },
+          "sentenceIds": [
+            "h3-u19-l4-s1",
+            "h3-u19-l4-s2",
+            "h3-u19-l4-s3",
+            "h3-u19-l4-s4",
+            "h3-u19-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-5.3.4-1"
+        },
+        {
+          "id": "h3-u19-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Cómo es algo",
+            "en": "What something is like"
+          },
+          "targetWordIds": [
+            "w-安静-an1jing4",
+            "w-安全-an1quan2",
+            "w-聪明-cong1ming5",
+            "w-合适-he2shi4",
+            "w-可爱-ke3ai4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u19-l5-use",
+            "title": {
+              "es": "Adjetivos útiles",
+              "en": "Useful adjectives"
+            },
+            "body": {
+              "es": "安静 es tranquilo, 安全 es seguro, 聪明 es inteligente, 合适 es adecuado y 可爱 es adorable.",
+              "en": "安静 is quiet, 安全 is safe, 聪明 is clever, 合适 is suitable and 可爱 is lovely."
+            },
+            "pattern": "很 + adjective"
+          },
+          "sentenceIds": [
+            "h3-u19-l5-s1",
+            "h3-u19-l5-s2",
+            "h3-u19-l5-s3",
+            "h3-u19-l5-s4",
+            "h3-u19-l5-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
     }
   ]
 }

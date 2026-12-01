@@ -2948,6 +2948,179 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-3-6.3.7-2` 只要 … 就 … (lesson h3-u17-l4)
 - Culture note `h3-u17-tt`
 
+## h3-u18
+
+- `h3-u18-l1-s1` 我带了一本书。
+- `h3-u18-l1-s2` 我的手机丢了。
+- `h3-u18-l1-s3` 我想借一本书。
+- `h3-u18-l1-s4` 我去机场接朋友。
+- `g25-3-2.6.4-1-example-1` 请把书带来。
+- `g25-3-2.6.4-1-example-2` 我的书被他借走了。
+- `g25-3-2.6.4-1-example-3` 自行车被朋友骑走了。
+- `g25-3-6.2.1-2-example-1` 我把书借给他了。
+- `g25-3-6.2.1-2-example-2` 他把礼物送给我。
+- `g25-3-6.2.1-2-example-3` 请把名单发给我。
+- `h3-u18-l2-s1` 我收到了你的邮件。
+- `h3-u18-l2-s2` 他受到了很多人的关心。
+- `h3-u18-l2-s3` 我加了一个新朋友。
+- `h3-u18-l2-s4` 他收了我的钱。
+- `g25-3-6.2.1-3-example-1` 请把作业做完。
+- `g25-3-6.2.1-3-example-2` 他把门打开了。
+- `g25-3-6.2.1-3-example-3` 我把屋子打扫得很干净。
+- `g25-3-6.2.2-1-example-1` 我的手机被他拿走了。
+- `g25-3-6.2.2-1-example-2` 我的蛋糕被弟弟吃完了。
+- `g25-3-6.2.2-1-example-3` 他的钱被人拿走了。
+- `h3-u18-l3-s1` 我想参加这个晚会。
+- `h3-u18-l3-s2` 欢迎你来我家。
+- `h3-u18-l3-s3` 谢谢你的帮助。
+- `h3-u18-l3-s4` 这个办法很好。
+- `h3-u18-l3-s5` 你有什么好方法？
+- `g25-3-6.2.2-2-example-1` 书被借走了。
+- `g25-3-6.2.2-2-example-2` 我的蛋糕被吃完了。
+- `g25-3-6.2.2-2-example-3` 门被关上了。
+- `h3-u18-l4-s1` 天气变了。
+- `h3-u18-l4-s2` 水变成了冰。
+- `h3-u18-l4-s3` 这里的变化很大。
+- `h3-u18-l4-s4` 昨天发生了一件事。
+- `h3-u18-l4-s5` 我发现他不见了。
+- `h3-u18-l5-s1` 中国发展得很快。
+- `h3-u18-l5-s2` 这个问题解决了吗？
+- `h3-u18-l5-s3` 会议结束了。
+- `h3-u18-l5-s4` 经过这条街，就是银行。
+- `h3-u18-l5-s5` 这是一个好机会。
+- `read3-18-s1` 昨天发生了一件事：我的手机不见了。
+- `read3-18-s2` 我把手机放在桌子上，回来就没有了。
+- `read3-18-s3` 我找了半天，也没有找到。
+- `read3-18-s4` 妈妈说：手机可能被弟弟拿走了。
+- `read3-18-s5` 我去问弟弟，他说他把手机借给朋友了。
+- `read3-18-s6` 我很生气，可是朋友很快把手机带来了。
+- `read3-18-s7` 这件事解决了，大家都很高兴。
+- `h3-u18-dialogue-1` 你怎么了？
+- `h3-u18-dialogue-2` 我的手机丢了。
+- `h3-u18-dialogue-3` 你把它放在哪儿了？
+- `h3-u18-dialogue-4` 我把它放在桌子上了，可是不见了。
+- `w-办法-ban4fa3` 办法 (bànfǎ)
+- `w-帮助-bang1zhu4` 帮助 (bāngzhù)
+- `w-被-bei4` 被 (bèi)
+- `w-变-bian4` 变 (biàn)
+- `w-变成-bian4cheng2` 变成 (biànchéng)
+- `w-变化-bian4hua4` 变化 (biànhuà)
+- `w-参加-can1jia1` 参加 (cānjiā)
+- `w-带-dai4` 带 (dài)
+- `w-丢-diu1` 丢 (diū)
+- `w-方法-fang1fa3` 方法 (fāngfǎ)
+- `w-发生-fa1sheng1` 发生 (fāshēng)
+- `w-发现-fa1xian4` 发现 (fāxiàn)
+- `w-发展-fa1zhan3` 发展 (fāzhǎn)
+- `w-欢迎-huan1ying2` 欢迎 (huānyíng)
+- `w-加-jia1` 加 (jiā)
+- `w-借-jie4` 借 (jiè)
+- `w-接-jie1` 接 (jiē)
+- `w-解决-jie3jue2` 解决 (jiějué)
+- `w-结束-jie2shu4` 结束 (jiéshù)
+- `w-机会-ji1hui4` 机会 (jīhuì)
+- `w-经过-jing1guo4` 经过 (jīngguò)
+- `w-受-shou4` 受 (shòu)
+- `w-收-shou1` 收 (shōu)
+- `w-受到-shou4dao4` 受到 (shòudào)
+- `w-收到-shou1dao4` 收到 (shōudào)
+- Grammar `g25-3-2.6.4-1` The prepositions 把 and 被 (lesson h3-u18-l1)
+- Grammar `g25-3-6.2.1-2` 把 + object 1 + verb (+ 给) + object 2 (lesson h3-u18-l1)
+- Grammar `g25-3-6.2.1-3` 把 + object + verb + complement (lesson h3-u18-l2)
+- Grammar `g25-3-6.2.2-1` Passive with agent: 被 + person (lesson h3-u18-l2)
+- Grammar `g25-3-6.2.2-2` Passive without agent: 被 + verb (lesson h3-u18-l3)
+- Culture note `h3-u18-tt`
+
+## h3-u19
+
+- `h3-u19-l1-s1` 他得到了很多帮助。
+- `h3-u19-l1-s2` 他慢慢地走。
+- `h3-u19-l1-s3` 我得去学校了。
+- `g25-3-4-9-example-1` 该吃饭了。
+- `g25-3-4-9-example-2` 你该睡觉了。
+- `g25-3-4-9-example-3` 时间到了，我们该走了。
+- `h3-u19-l2-s1` 你应该多休息。
+- `h3-u19-l2-s2` 我需要你的帮助。
+- `h3-u19-l2-s3` 他会做很多菜。
+- `h3-u19-l2-s4` 请用这个杯子。
+- `h3-u19-l2-s5` 你试一下这件衣服。
+- `g25-3-2.2.1-1-example-1` 你需要休息。
+- `g25-3-2.2.1-1-example-2` 我们应该早点儿睡觉。
+- `g25-3-2.2.1-1-example-3` 我得去学校了。
+- `h3-u19-l3-s1` 这件事我听过两回。
+- `h3-u19-l3-s2` 这样行不行？
+- `h3-u19-l3-s3` 我的钱差一块。
+- `h3-u19-l3-s4` 这条河很长。
+- `g25-3-5.3.2-1-example-1` 我想起了他的名字。
+- `g25-3-5.3.2-1-example-2` 我看出他不高兴。
+- `g25-3-5.3.2-1-example-3` 请记下我的号码。
+- `g25-3-5.3.2-2-example-1` 他笑起来了。
+- `g25-3-5.3.2-2-example-2` 我爱上了这个城市。
+- `g25-3-5.3.2-2-example-3` 天气热起来了。
+- `g25-3-3.2.2-5-example-1` 他看起来很累。
+- `g25-3-3.2.2-5-example-2` 这个菜看起来很好吃。
+- `g25-3-3.2.2-5-example-3` 天看起来要下雨。
+- `g25-3-4-2-example-1` 从明天起，我每天跑步。
+- `g25-3-4-2-example-2` 从今年起，他在北京工作。
+- `g25-3-4-2-example-3` 从下个星期起，我们放假。
+- `h3-u19-l4-s1` 衣服干了。
+- `h3-u19-l4-s2` 这条裙子很短。
+- `h3-u19-l4-s3` 这个手机太旧了。
+- `h3-u19-l4-s4` 这个办法很方便。
+- `h3-u19-l4-s5` 这个题很简单。
+- `g25-3-5.3.4-1-example-1` 这里热得很。
+- `g25-3-5.3.4-1-example-2` 他忙得很。
+- `g25-3-5.3.4-1-example-3` 这个菜好吃得很。
+- `h3-u19-l5-s1` 图书馆很安静。
+- `h3-u19-l5-s2` 这里很安全。
+- `h3-u19-l5-s3` 他很聪明。
+- `h3-u19-l5-s4` 这件衣服很合适。
+- `h3-u19-l5-s5` 小狗很可爱。
+- `read3-19-s1` 我最近需要买一件新衣服。
+- `read3-19-s2` 旧的已经太短了。
+- `read3-19-s3` 商店里的衣服看起来都很漂亮。
+- `read3-19-s4` 我试了一件蓝的，朋友说很合适。
+- `read3-19-s5` 这件衣服不贵，也很方便。
+- `read3-19-s6` 从明天起，我要每天穿新衣服。
+- `read3-19-s7` 我很开心。
+- `h3-u19-dialogue-1` 这件衣服你试一下。
+- `h3-u19-dialogue-2` 看起来很合适，可是有点儿短。
+- `h3-u19-dialogue-3` 那你应该试试大的。
+- `h3-u19-dialogue-4` 好，我再试一件。
+- `w-回-hui2-2` 回 (huí)
+- `w-安静-an1jing4` 安静 (ānjìng)
+- `w-安全-an1quan2` 安全 (ānquán)
+- `w-差-cha4` 差 (chà)
+- `w-聪明-cong1ming5` 聪明 (cōngming)
+- `w-得-de2-2` 得 (dé)
+- `w-得到-de2dao4` 得到 (dédào)
+- `w-得-dei3` 得 (děi)
+- `w-地-de5-2` 地 (de)
+- `w-短-duan3` 短 (duǎn)
+- `w-方便-fang1bian4` 方便 (fāngbiàn)
+- `w-该-gai1` 该 (gāi)
+- `w-干-gan1` 干 (gān)
+- `w-合适-he2shi4` 合适 (héshì)
+- `w-会-hui4-2` 会 (huì)
+- `w-简单-jian3dan1` 简单 (jiǎndān)
+- `w-旧-jiu4` 旧 (jiù)
+- `w-可爱-ke3ai4` 可爱 (kěài)
+- `w-起-qi3` 起 (qǐ)
+- `w-试-shi4` 试 (shì)
+- `w-行-hang2` 行 (háng)
+- `w-需要-xu1yao4` 需要 (xūyào)
+- `w-应该-ying1gai1` 应该 (yīnggāi)
+- `w-用-yong4` 用 (yòng)
+- `w-长-zhang3` 长 (zhǎng)
+- Grammar `g25-3-2.2.1-1` Modal verbs: 需要, 应该, 愿意, 得 (lesson h3-u19-l2)
+- Grammar `g25-3-3.2.2-5` 看起来: it looks as if (lesson h3-u19-l3)
+- Grammar `g25-3-4-2` 从 … 起: starting from (lesson h3-u19-l3)
+- Grammar `g25-3-4-9` 该 … 了: it is time to (lesson h3-u19-l1)
+- Grammar `g25-3-5.3.2-1` Verb + 出 / 起 / 下: result (lesson h3-u19-l3)
+- Grammar `g25-3-5.3.2-2` Verb + 上 / 起来: beginning (lesson h3-u19-l3)
+- Grammar `g25-3-5.3.4-1` Adjective + 得很 (lesson h3-u19-l4)
+- Culture note `h3-u19-tt`
+
 ## ev3-u01
 
 - `ev3-u01-practice-1` 您好。您是老师吗？
@@ -3386,87 +3559,37 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 ## Unassigned
 
-- `w-回-hui2-2` 回 (huí)
 - `w-家-jia1-2` 家 (jiā)
 - `w-头-tou2-2` 头 (tóu)
-- `w-安静-an1jing4` 安静 (ānjìng)
-- `w-安全-an1quan2` 安全 (ānquán)
-- `w-办法-ban4fa3` 办法 (bànfǎ)
-- `w-帮助-bang1zhu4` 帮助 (bāngzhù)
-- `w-被-bei4` 被 (bèi)
-- `w-变-bian4` 变 (biàn)
-- `w-变成-bian4cheng2` 变成 (biànchéng)
-- `w-变化-bian4hua4` 变化 (biànhuà)
 - `w-别的-bie2de5` 别的 (biéde)
 - `w-不同-bu4tong2` 不同 (bùtóng)
-- `w-参加-can1jia1` 参加 (cānjiā)
-- `w-差-cha4` 差 (chà)
 - `w-常见-chang2jian4` 常见 (chángjiàn)
 - `w-常用-chang2yong4` 常用 (chángyòng)
-- `w-聪明-cong1ming5` 聪明 (cōngming)
-- `w-带-dai4` 带 (dài)
 - `w-大小-da4xiao3` 大小 (dàxiǎo)
-- `w-得-de2-2` 得 (dé)
-- `w-得到-de2dao4` 得到 (dédào)
-- `w-得-dei3` 得 (děi)
-- `w-地-de5-2` 地 (de)
-- `w-丢-diu1` 丢 (diū)
-- `w-短-duan3` 短 (duǎn)
-- `w-方便-fang1bian4` 方便 (fāngbiàn)
-- `w-方法-fang1fa3` 方法 (fāngfǎ)
-- `w-发生-fa1sheng1` 发生 (fāshēng)
-- `w-发现-fa1xian4` 发现 (fāxiàn)
-- `w-发展-fa1zhan3` 发展 (fāzhǎn)
 - `w-分开-fen1kai1` 分开 (fēnkāi)
-- `w-该-gai1` 该 (gāi)
-- `w-干-gan1` 干 (gān)
 - `w-关注-guan1zhu4` 关注 (guānzhù)
 - `w-好多-hao3duo1` 好多 (hǎoduō)
-- `w-合适-he2shi4` 合适 (héshì)
-- `w-欢迎-huan1ying2` 欢迎 (huānyíng)
-- `w-会-hui4-2` 会 (huì)
-- `w-加-jia1` 加 (jiā)
 - `w-坚持-jian1chi2` 坚持 (jiānchí)
-- `w-简单-jian3dan1` 简单 (jiǎndān)
-- `w-借-jie4` 借 (jiè)
-- `w-接-jie1` 接 (jiē)
-- `w-解决-jie3jue2` 解决 (jiějué)
-- `w-结束-jie2shu4` 结束 (jiéshù)
-- `w-机会-ji1hui4` 机会 (jīhuì)
-- `w-经过-jing1guo4` 经过 (jīngguò)
-- `w-旧-jiu4` 旧 (jiù)
-- `w-可爱-ke3ai4` 可爱 (kěài)
 - `w-难看-nan2kan4` 难看 (nánkàn)
 - `w-难听-nan2ting1` 难听 (nántīng)
-- `w-起-qi3` 起 (qǐ)
 - `w-奇怪-qi2guai4` 奇怪 (qíguài)
 - `w-清楚-qing1chu5` 清楚 (qīngchu)
 - `w-其他-qi2ta1` 其他 (qítā)
 - `w-认真-ren4zhen1` 认真 (rènzhēn)
 - `w-生活-sheng1huo2` 生活 (shēnghuó)
 - `w-声音-sheng1yin1` 声音 (shēngyīn)
-- `w-试-shi4` 试 (shì)
-- `w-受-shou4` 受 (shòu)
-- `w-收-shou1` 收 (shōu)
-- `w-受到-shou4dao4` 受到 (shòudào)
-- `w-收到-shou1dao4` 收到 (shōudào)
 - `w-听说-ting1shuo1` 听说 (tīngshuō)
 - `w-突然-tu1ran2` 突然 (tūrán)
 - `w-像-xiang4` 像 (xiàng)
 - `w-相信-xiang1xin4` 相信 (xiāngxìn)
 - `w-信-xin4` 信 (xìn)
-- `w-行-hang2` 行 (háng)
-- `w-需要-xu1yao4` 需要 (xūyào)
-- `w-应该-ying1gai1` 应该 (yīnggāi)
 - `w-以为-yi3wei2` 以为 (yǐwéi)
 - `w-一样-yi1yang4` 一样 (yīyàng)
-- `w-用-yong4` 用 (yòng)
 - `w-有名-you3ming2` 有名 (yǒumíng)
 - `w-有用-you3yong4` 有用 (yǒuyòng)
 - `w-遇到-yu4dao4` 遇到 (yùdào)
 - `w-怎么办-zen3me5ban4` 怎么办 (zěnmebàn)
 - `w-怎样-zen3yang4` 怎样 (zěnyàng)
-- `w-长-zhang3` 长 (zhǎng)
 - `w-只-zhi1-2` 只 (zhī)
 - `w-重要-zhong4yao4` 重要 (zhòngyào)
 - `w-主要-zhu3yao4` 主要 (zhǔyào)

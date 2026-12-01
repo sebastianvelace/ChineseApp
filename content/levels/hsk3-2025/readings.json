@@ -10174,6 +10174,1094 @@
         }
       ],
       "review": "pending"
+    },
+    {
+      "id": "read3-18",
+      "level": "hsk3-2025",
+      "topic": "daily",
+      "unitIds": [
+        "h3-u18"
+      ],
+      "emoji": "🤲",
+      "title": {
+        "zh": "不见了的手机",
+        "es": "El celular desaparecido",
+        "en": "The missing phone"
+      },
+      "summary": {
+        "es": "Un celular que se pierde y aparece.",
+        "en": "A phone that goes missing and turns up."
+      },
+      "sentences": [
+        {
+          "id": "read3-18-s1",
+          "hanzi": "昨天发生了一件事：我的手机不见了。",
+          "pinyin": "zuótiān fāshēng le yí jiàn shì: wǒ de shǒujī bújiàn le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "昨天",
+              "wordId": "w-昨天-zuo2tian1",
+              "pinyin": "zuótiān"
+            },
+            {
+              "kind": "word",
+              "text": "发生",
+              "wordId": "w-发生-fa1sheng1",
+              "pinyin": "fāshēng"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "件",
+              "wordId": "w-件-jian4",
+              "pinyin": "jiàn"
+            },
+            {
+              "kind": "word",
+              "text": "事",
+              "wordId": "w-事-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "punct",
+              "text": "："
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "手机",
+              "wordId": "w-手机-shou3ji1",
+              "pinyin": "shǒujī"
+            },
+            {
+              "kind": "word",
+              "text": "不见",
+              "wordId": "w-不见-bu4jian4",
+              "pinyin": "bújiàn"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "Something happened yesterday: my phone went missing.",
+            "es": "Ayer ocurrió algo: desapareció mi celular."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-18-s2",
+          "hanzi": "我把手机放在桌子上，回来就没有了。",
+          "pinyin": "wǒ bǎ shǒujī fàng zài zhuōzi shàng, huílai jiù méiyǒu le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "把",
+              "wordId": "w-把-ba3",
+              "pinyin": "bǎ"
+            },
+            {
+              "kind": "word",
+              "text": "手机",
+              "wordId": "w-手机-shou3ji1",
+              "pinyin": "shǒujī"
+            },
+            {
+              "kind": "word",
+              "text": "放",
+              "wordId": "w-放-fang4",
+              "pinyin": "fàng"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "桌子",
+              "wordId": "w-桌子-zhuo1zi5",
+              "pinyin": "zhuōzi"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "wordId": "w-上-shang4",
+              "pinyin": "shàng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "回来",
+              "wordId": "w-回来-hui2lai5",
+              "pinyin": "huílai"
+            },
+            {
+              "kind": "support",
+              "text": "就",
+              "supportId": "w-就-jiu4",
+              "pinyin": "jiù"
+            },
+            {
+              "kind": "word",
+              "text": "没有",
+              "wordId": "w-没有-mei2you3",
+              "pinyin": "méiyǒu"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "I put the phone on the table and when I came back it was gone.",
+            "es": "Dejé el celular en la mesa y al volver ya no estaba."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-18-s3",
+          "hanzi": "我找了半天，也没有找到。",
+          "pinyin": "wǒ zhǎo le bàntiān, yě méiyǒu zhǎo dào.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "找",
+              "wordId": "w-找-zhao3",
+              "pinyin": "zhǎo"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "半天",
+              "wordId": "w-半天-ban4tian1",
+              "pinyin": "bàntiān"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "没有",
+              "wordId": "w-没有-mei2you3",
+              "pinyin": "méiyǒu"
+            },
+            {
+              "kind": "word",
+              "text": "找",
+              "wordId": "w-找-zhao3",
+              "pinyin": "zhǎo"
+            },
+            {
+              "kind": "word",
+              "text": "到",
+              "wordId": "w-到-dao4",
+              "pinyin": "dào"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "I searched for ages and could not find it.",
+            "es": "Lo busqué mucho rato y no lo encontré."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-18-s4",
+          "hanzi": "妈妈说：手机可能被弟弟拿走了。",
+          "pinyin": "māma shuō: shǒujī kěnéng bèi dìdi ná zǒu le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "wordId": "w-妈妈-ma1ma5",
+              "pinyin": "māma"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "wordId": "w-说-shuo1",
+              "pinyin": "shuō"
+            },
+            {
+              "kind": "punct",
+              "text": "："
+            },
+            {
+              "kind": "word",
+              "text": "手机",
+              "wordId": "w-手机-shou3ji1",
+              "pinyin": "shǒujī"
+            },
+            {
+              "kind": "word",
+              "text": "可能",
+              "wordId": "w-可能-ke3neng2",
+              "pinyin": "kěnéng"
+            },
+            {
+              "kind": "word",
+              "text": "被",
+              "wordId": "w-被-bei4",
+              "pinyin": "bèi"
+            },
+            {
+              "kind": "word",
+              "text": "弟弟",
+              "wordId": "w-弟弟-di4di5",
+              "pinyin": "dìdi"
+            },
+            {
+              "kind": "word",
+              "text": "拿",
+              "wordId": "w-拿-na2",
+              "pinyin": "ná"
+            },
+            {
+              "kind": "support",
+              "text": "走",
+              "supportId": "w-走-zou3",
+              "pinyin": "zǒu"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "Mom said: your brother may have taken the phone.",
+            "es": "Mi mamá dijo: quizá se lo llevó tu hermano."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-18-s5",
+          "hanzi": "我去问弟弟，他说他把手机借给朋友了。",
+          "pinyin": "wǒ qù wèn dìdi, tā shuō tā bǎ shǒujī jiè gěi péngyou le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "问",
+              "wordId": "w-问-wen4",
+              "pinyin": "wèn"
+            },
+            {
+              "kind": "word",
+              "text": "弟弟",
+              "wordId": "w-弟弟-di4di5",
+              "pinyin": "dìdi"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "wordId": "w-说-shuo1",
+              "pinyin": "shuō"
+            },
+            {
+              "kind": "word",
+              "text": "他",
+              "wordId": "w-他-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "把",
+              "wordId": "w-把-ba3",
+              "pinyin": "bǎ"
+            },
+            {
+              "kind": "word",
+              "text": "手机",
+              "wordId": "w-手机-shou3ji1",
+              "pinyin": "shǒujī"
+            },
+            {
+              "kind": "word",
+              "text": "借",
+              "wordId": "w-借-jie4",
+              "pinyin": "jiè"
+            },
+            {
+              "kind": "word",
+              "text": "给",
+              "wordId": "w-给-gei3",
+              "pinyin": "gěi"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "I asked my brother and he said he had lent the phone to a friend.",
+            "es": "Le pregunté a mi hermano y dijo que se lo había prestado a un amigo."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-18-s6",
+          "hanzi": "我很生气，可是朋友很快把手机带来了。",
+          "pinyin": "wǒ hěn shēngqì, kěshì péngyou hěn kuài bǎ shǒujī dài lái le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "生气",
+              "wordId": "w-生气-sheng1qi4",
+              "pinyin": "shēngqì"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "可是",
+              "wordId": "w-可是-ke3shi4",
+              "pinyin": "kěshì"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "快",
+              "wordId": "w-快-kuai4",
+              "pinyin": "kuài"
+            },
+            {
+              "kind": "word",
+              "text": "把",
+              "wordId": "w-把-ba3",
+              "pinyin": "bǎ"
+            },
+            {
+              "kind": "word",
+              "text": "手机",
+              "wordId": "w-手机-shou3ji1",
+              "pinyin": "shǒujī"
+            },
+            {
+              "kind": "word",
+              "text": "带",
+              "wordId": "w-带-dai4",
+              "pinyin": "dài"
+            },
+            {
+              "kind": "word",
+              "text": "来",
+              "wordId": "w-来-lai2",
+              "pinyin": "lái"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "I was angry, but my friend soon brought the phone back.",
+            "es": "Me enfadé, pero mi amigo trajo el celular enseguida."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-18-s7",
+          "hanzi": "这件事解决了，大家都很高兴。",
+          "pinyin": "zhè jiàn shì jiějué le, dàjiā dōu hěn gāoxìng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "这",
+              "wordId": "w-这-zhe4",
+              "pinyin": "zhè"
+            },
+            {
+              "kind": "word",
+              "text": "件",
+              "wordId": "w-件-jian4",
+              "pinyin": "jiàn"
+            },
+            {
+              "kind": "word",
+              "text": "事",
+              "wordId": "w-事-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "解决",
+              "wordId": "w-解决-jie3jue2",
+              "pinyin": "jiějué"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "大家",
+              "wordId": "w-大家-da4jia1",
+              "pinyin": "dàjiā"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "高兴",
+              "wordId": "w-高兴-gao1xing4",
+              "pinyin": "gāoxìng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "The matter was settled and everyone is happy.",
+            "es": "El asunto se resolvió y todos estamos contentos."
+          },
+          "review": "pending"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "read3-19",
+      "level": "hsk3-2025",
+      "topic": "daily",
+      "unitIds": [
+        "h3-u19"
+      ],
+      "emoji": "🧩",
+      "title": {
+        "zh": "买新衣服",
+        "es": "Comprar ropa nueva",
+        "en": "Buying new clothes"
+      },
+      "summary": {
+        "es": "Una tarde probando ropa.",
+        "en": "An afternoon trying on clothes."
+      },
+      "sentences": [
+        {
+          "id": "read3-19-s1",
+          "hanzi": "我最近需要买一件新衣服。",
+          "pinyin": "wǒ zuìjìn xūyào mǎi yí jiàn xīn yīfu.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "最近",
+              "wordId": "w-最近-zui4jin4",
+              "pinyin": "zuìjìn"
+            },
+            {
+              "kind": "word",
+              "text": "需要",
+              "wordId": "w-需要-xu1yao4",
+              "pinyin": "xūyào"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "wordId": "w-买-mai3",
+              "pinyin": "mǎi"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "件",
+              "wordId": "w-件-jian4",
+              "pinyin": "jiàn"
+            },
+            {
+              "kind": "word",
+              "text": "新",
+              "wordId": "w-新-xin1",
+              "pinyin": "xīn"
+            },
+            {
+              "kind": "word",
+              "text": "衣服",
+              "wordId": "w-衣服-yi1fu5",
+              "pinyin": "yīfu"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "Lately I need to buy a new piece of clothing.",
+            "es": "Últimamente necesito comprar una prenda nueva."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-19-s2",
+          "hanzi": "旧的已经太短了。",
+          "pinyin": "jiù de yǐjīng tài duǎn le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "旧",
+              "wordId": "w-旧-jiu4",
+              "pinyin": "jiù"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "已经",
+              "wordId": "w-已经-yi3jing1",
+              "pinyin": "yǐjīng"
+            },
+            {
+              "kind": "word",
+              "text": "太",
+              "wordId": "w-太-tai4",
+              "pinyin": "tài"
+            },
+            {
+              "kind": "word",
+              "text": "短",
+              "wordId": "w-短-duan3",
+              "pinyin": "duǎn"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "The old one is already too short.",
+            "es": "La vieja ya me queda muy corta."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-19-s3",
+          "hanzi": "商店里的衣服看起来都很漂亮。",
+          "pinyin": "shāngdiàn lǐ de yīfu kàn qǐlai dōu hěn piàoliang.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "商店",
+              "wordId": "w-商店-shang1dian4",
+              "pinyin": "shāngdiàn"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "wordId": "w-里-li3",
+              "pinyin": "lǐ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "衣服",
+              "wordId": "w-衣服-yi1fu5",
+              "pinyin": "yīfu"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "wordId": "w-看-kan4",
+              "pinyin": "kàn"
+            },
+            {
+              "kind": "word",
+              "text": "起来",
+              "wordId": "w-起来-qi3lai5",
+              "pinyin": "qǐlai"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "wordId": "w-都-dou1",
+              "pinyin": "dōu"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "漂亮",
+              "wordId": "w-漂亮-piao4liang5",
+              "pinyin": "piàoliang"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "The clothes in the shop all look beautiful.",
+            "es": "La ropa de la tienda parece toda muy bonita."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-19-s4",
+          "hanzi": "我试了一件蓝的，朋友说很合适。",
+          "pinyin": "wǒ shì le yí jiàn lán de, péngyou shuō hěn héshì.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "试",
+              "wordId": "w-试-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "件",
+              "wordId": "w-件-jian4",
+              "pinyin": "jiàn"
+            },
+            {
+              "kind": "word",
+              "text": "蓝",
+              "wordId": "w-蓝-lan2",
+              "pinyin": "lán"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "朋友",
+              "wordId": "w-朋友-peng2you5",
+              "pinyin": "péngyou"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "wordId": "w-说-shuo1",
+              "pinyin": "shuō"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "合适",
+              "wordId": "w-合适-he2shi4",
+              "pinyin": "héshì"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "I tried on a blue one and my friend said it fitted well.",
+            "es": "Me probé una azul y mi amiga dijo que me quedaba bien."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-19-s5",
+          "hanzi": "这件衣服不贵，也很方便。",
+          "pinyin": "zhè jiàn yīfu bú guì, yě hěn fāngbiàn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "这",
+              "wordId": "w-这-zhe4",
+              "pinyin": "zhè"
+            },
+            {
+              "kind": "word",
+              "text": "件",
+              "wordId": "w-件-jian4",
+              "pinyin": "jiàn"
+            },
+            {
+              "kind": "word",
+              "text": "衣服",
+              "wordId": "w-衣服-yi1fu5",
+              "pinyin": "yīfu"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bú"
+            },
+            {
+              "kind": "word",
+              "text": "贵",
+              "wordId": "w-贵-gui4",
+              "pinyin": "guì"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "方便",
+              "wordId": "w-方便-fang1bian4",
+              "pinyin": "fāngbiàn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "This piece is not expensive and it is practical too.",
+            "es": "Esta prenda no es cara y además es cómoda."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-19-s6",
+          "hanzi": "从明天起，我要每天穿新衣服。",
+          "pinyin": "cóng míngtiān qǐ, wǒ yào měi tiān chuān xīn yīfu.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "从",
+              "wordId": "w-从-cong2",
+              "pinyin": "cóng"
+            },
+            {
+              "kind": "word",
+              "text": "明天",
+              "wordId": "w-明天-ming2tian1",
+              "pinyin": "míngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "起",
+              "wordId": "w-起-qi3",
+              "pinyin": "qǐ"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "要",
+              "wordId": "w-要-yao4",
+              "pinyin": "yào"
+            },
+            {
+              "kind": "word",
+              "text": "每",
+              "wordId": "w-每-mei3",
+              "pinyin": "měi"
+            },
+            {
+              "kind": "word",
+              "text": "天",
+              "wordId": "w-天-tian1",
+              "pinyin": "tiān"
+            },
+            {
+              "kind": "word",
+              "text": "穿",
+              "wordId": "w-穿-chuan1",
+              "pinyin": "chuān"
+            },
+            {
+              "kind": "word",
+              "text": "新",
+              "wordId": "w-新-xin1",
+              "pinyin": "xīn"
+            },
+            {
+              "kind": "word",
+              "text": "衣服",
+              "wordId": "w-衣服-yi1fu5",
+              "pinyin": "yīfu"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "From tomorrow on I will wear new clothes every day.",
+            "es": "A partir de mañana llevaré ropa nueva todos los días."
+          },
+          "review": "pending"
+        },
+        {
+          "id": "read3-19-s7",
+          "hanzi": "我很开心。",
+          "pinyin": "wǒ hěn kāixīn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "开心",
+              "wordId": "w-开心-kai1xin1",
+              "pinyin": "kāixīn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "level": "hsk3-2025",
+          "translation": {
+            "en": "I am very happy.",
+            "es": "Estoy muy contento."
+          },
+          "review": "pending"
+        }
+      ],
+      "review": "pending"
     }
   ]
 }

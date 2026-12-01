@@ -3873,6 +3873,486 @@
           "speaker": "B"
         }
       ]
+    },
+    {
+      "id": "h3-u18-dialogue",
+      "unitId": "h3-u18",
+      "lines": [
+        {
+          "hanzi": "你怎么了？",
+          "pinyin": "nǐ zěnme le?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "怎么",
+              "wordId": "w-怎么-zen3me5",
+              "pinyin": "zěnme"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "What is wrong?",
+            "es": "¿Qué te pasa?"
+          },
+          "review": "pending",
+          "id": "h3-u18-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我的手机丢了。",
+          "pinyin": "wǒ de shǒujī diū le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "手机",
+              "wordId": "w-手机-shou3ji1",
+              "pinyin": "shǒujī"
+            },
+            {
+              "kind": "word",
+              "text": "丢",
+              "wordId": "w-丢-diu1",
+              "pinyin": "diū"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I lost my phone.",
+            "es": "Perdí mi celular."
+          },
+          "review": "pending",
+          "id": "h3-u18-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "你把它放在哪儿了？",
+          "pinyin": "nǐ bǎ tā fàng zài nǎr le?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "把",
+              "wordId": "w-把-ba3",
+              "pinyin": "bǎ"
+            },
+            {
+              "kind": "word",
+              "text": "它",
+              "wordId": "w-它-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "放",
+              "wordId": "w-放-fang4",
+              "pinyin": "fàng"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "哪儿",
+              "wordId": "w-哪儿-na3r",
+              "pinyin": "nǎr"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Where did you put it?",
+            "es": "¿Dónde lo dejaste?"
+          },
+          "review": "pending",
+          "id": "h3-u18-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我把它放在桌子上了，可是不见了。",
+          "pinyin": "wǒ bǎ tā fàng zài zhuōzi shàng le, kěshì bújiàn le.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "把",
+              "wordId": "w-把-ba3",
+              "pinyin": "bǎ"
+            },
+            {
+              "kind": "word",
+              "text": "它",
+              "wordId": "w-它-ta1",
+              "pinyin": "tā"
+            },
+            {
+              "kind": "word",
+              "text": "放",
+              "wordId": "w-放-fang4",
+              "pinyin": "fàng"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "wordId": "w-在-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "桌子",
+              "wordId": "w-桌子-zhuo1zi5",
+              "pinyin": "zhuōzi"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "wordId": "w-上-shang4",
+              "pinyin": "shàng"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "可是",
+              "wordId": "w-可是-ke3shi4",
+              "pinyin": "kěshì"
+            },
+            {
+              "kind": "word",
+              "text": "不见",
+              "wordId": "w-不见-bu4jian4",
+              "pinyin": "bújiàn"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I put it on the table, but it has gone.",
+            "es": "Lo dejé en la mesa, pero desapareció."
+          },
+          "review": "pending",
+          "id": "h3-u18-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u19-dialogue",
+      "unitId": "h3-u19",
+      "lines": [
+        {
+          "hanzi": "这件衣服你试一下。",
+          "pinyin": "zhè jiàn yīfu nǐ shì yíxià.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "这",
+              "wordId": "w-这-zhe4",
+              "pinyin": "zhè"
+            },
+            {
+              "kind": "word",
+              "text": "件",
+              "wordId": "w-件-jian4",
+              "pinyin": "jiàn"
+            },
+            {
+              "kind": "word",
+              "text": "衣服",
+              "wordId": "w-衣服-yi1fu5",
+              "pinyin": "yīfu"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "试",
+              "wordId": "w-试-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "一下",
+              "wordId": "w-一下-yi1xia4",
+              "pinyin": "yíxià"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Try on this piece of clothing.",
+            "es": "Pruébate esta prenda."
+          },
+          "review": "pending",
+          "id": "h3-u19-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "看起来很合适，可是有点儿短。",
+          "pinyin": "kàn qǐlai hěn héshì, kěshì yǒudiǎnr duǎn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "看",
+              "wordId": "w-看-kan4",
+              "pinyin": "kàn"
+            },
+            {
+              "kind": "word",
+              "text": "起来",
+              "wordId": "w-起来-qi3lai5",
+              "pinyin": "qǐlai"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "合适",
+              "wordId": "w-合适-he2shi4",
+              "pinyin": "héshì"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "可是",
+              "wordId": "w-可是-ke3shi4",
+              "pinyin": "kěshì"
+            },
+            {
+              "kind": "word",
+              "text": "有点儿",
+              "wordId": "w-有点儿-you3dian3r",
+              "pinyin": "yǒudiǎnr"
+            },
+            {
+              "kind": "word",
+              "text": "短",
+              "wordId": "w-短-duan3",
+              "pinyin": "duǎn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "It looks fine, but it is a bit short.",
+            "es": "Parece que me queda bien, pero es un poco corta."
+          },
+          "review": "pending",
+          "id": "h3-u19-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "那你应该试试大的。",
+          "pinyin": "nà nǐ yīnggāi shì shì dà de.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "那",
+              "wordId": "w-那-na4",
+              "pinyin": "nà"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "应该",
+              "wordId": "w-应该-ying1gai1",
+              "pinyin": "yīnggāi"
+            },
+            {
+              "kind": "word",
+              "text": "试",
+              "wordId": "w-试-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "试",
+              "wordId": "w-试-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "大",
+              "wordId": "w-大-da4",
+              "pinyin": "dà"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Then you should try a bigger one.",
+            "es": "Entonces deberías probar una más grande."
+          },
+          "review": "pending",
+          "id": "h3-u19-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "好，我再试一件。",
+          "pinyin": "hǎo, wǒ zài shì yí jiàn.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "再",
+              "wordId": "w-再-zai4",
+              "pinyin": "zài"
+            },
+            {
+              "kind": "word",
+              "text": "试",
+              "wordId": "w-试-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "件",
+              "wordId": "w-件-jian4",
+              "pinyin": "jiàn"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "OK, I will try another one.",
+            "es": "Bien, pruebo otra."
+          },
+          "review": "pending",
+          "id": "h3-u19-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
     }
   ]
 }
