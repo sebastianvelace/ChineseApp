@@ -53,7 +53,7 @@ test("scores include section and question type and the reading fallback scores 2
 
 test("unit tests use only the vocabulary taught by that point in each track", () => {
   for (const track of allTracks()) {
-    for (const unit of track.levels[0].units) {
+    for (const unit of track.levels.flatMap((level) => level.units)) {
       const known = new Set<string>();
       for (const row of courseUnits(unit.id)) {
         for (const lesson of row.lessons) for (const id of [...lesson.targetWordIds, ...lesson.supportTargetIds]) known.add(id);

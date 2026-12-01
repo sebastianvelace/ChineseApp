@@ -2,12 +2,14 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import lexicon from "@/content/lexicon/words.json";
-import { allTracks, courseUnits, getUnit } from "./content";
+import { allTracks, courseUnits, getUnit, trackById } from "./content";
 import { assembleLesson, lessonTargets } from "./assemble";
 import { allGrammarPoints } from "./grammar";
+import { CURRICULUM_REVISION, emptyProgress, passNode } from "./progress-rules";
+import { normalizeProgress, parseProgressExport, serializeProgress } from "./progress-schema";
 import { knownRatio, knownThrough, readingsForUnit } from "./readings";
-import { canTestLesson } from "./unlock";
-import { normalizeProgress } from "./progress-schema";
+import { isGraded } from "./types";
+import { canTestLesson, unitUnlocked } from "./unlock";
 
 test("both 2025 tracks teach every syllabus entry once with reading and writing practice", () => {
   const words = new Map(lexicon.words.map((word) => [word.id, word]));
@@ -100,7 +102,97 @@ test("the Everyday route has independent situations, dialogues and lesson vocabu
   assert.ok(everydayUnits.every((unit) => unit.review.dialogueId === `${unit.id}-dialogue`));
   assert.equal(new Set(everydayLessons.map((lesson) => lesson.title.es)).size, everydayLessons.length);
   assert.ok(everydayUnits.find((unit) => unit.title.es.includes("precios"))!.order < 10);
-  for (const id of ["read-name", "read-dates", "read-shop", "read-beijing"]) {
-    assert.ok(everydayUnits.some((unit) => readingsForUnit(unit.id).some((row) => row.id === id)), id);
+    for (const id of ["read-name", "read-dates", "read-shop", "read-beijing"]) {
+      assert.ok(everydayUnits.some((unit) => readingsForUnit(unit.id).some((row) => row.id === id)), id);
+    }
+});
+
+test("HSK 2 (hsk2-2025) teaches all 204 syllabus entries in 11 units with readings and grammar", () => {
+  const words = new Map(lexicon.words.map((word) => [word.id, word]));
+  const hsk = trackById("hsk")!;
+  const hsk1 = hsk.levels[0]!;
+  const hsk2 = hsk.levels.find((level) => level.id === "hsk2-2025")!;
+  assert.ok(hsk2);
+  assert.equal(hsk2.units.length, 11);
+  assert.equal(hsk2.units[0]!.requiresUnitId, hsk1.units.at(-1)!.id);
+
+  const active = hsk2.units.flatMap((unit) => unit.lessons);
+  const allHskLessons = [...hsk1.units.flatMap((unit) => unit.lessons), ...active];
+  const level2Indexes = allHskLessons.flatMap(lessonTargets).flatMap((id) => {
+    const tags = words.get(id)?.tags;
+    return tags?.hsk2025Level === 2 ? [tags.hsk2025Index] : [];
+  });
+  assert.equal(level2Indexes.length, 204);
+  assert.equal(new Set(level2Indexes).size, 204);
+
+  for (const [index, unit] of hsk2.units.entries()) {
+    if (index > 0) assert.equal(unit.requiresUnitId, hsk2.units[index - 1]!.id, unit.id);
+    assert.equal(unit.lessons.length, 4, unit.id);
+    const titles = unit.lessons.map((lesson) => lesson.title.es);
+    assert.equal(new Set(titles).size, titles.length, unit.id);
+
+    const graded = readingsForUnit(unit.id).find((reading) => reading.id.startsWith("read2-"));
+    assert.ok(graded, unit.id);
+    const length = graded.sentences.flatMap(({ hanzi }) => [...hanzi.matchAll(/\p{Script=Han}/gu)]).length;
+    assert.ok(length >= 60 && length <= 150, graded.id);
+    assert.ok(knownRatio(graded, knownThrough(unit.id)) >= 0.98, graded.id);
+
+    for (const lesson of unit.lessons) {
+      assert.notEqual(lesson.title.es, unit.title.es, lesson.id);
+      const count = lessonTargets(lesson).length;
+      // Unit 11 focuses on grammar using already known vocabulary (0–1 new words per lesson).
+      if (unit.id === "h2-u11") {
+        assert.ok(count <= 1, lesson.id);
+      } else {
+        assert.ok(count >= 3 && count <= 7, `${lesson.id} has ${count} target words`);
+      }
+      const assembled = assembleLesson(lesson.id);
+      assert.ok(assembled.some(isGraded), `${lesson.id} has no graded items`);
+    }
   }
+
+  const points = allGrammarPoints().filter(({ level }) => level === 2);
+  assert.equal(points.length, 78);
+  for (const point of points) {
+    const lesson = active.find(({ id }) => id === point.taughtIn?.hsk);
+    assert.ok(lesson, `${point.id} missing taughtIn.hsk`);
+    const taughtPoints = [lesson.grammarPointId, ...(lesson.extraGrammarPointIds ?? [])];
+    assert.ok(taughtPoints.includes(point.id), `${point.id} not listed on ${lesson.id}`);
+    const examples = new Set(point.examples);
+    const graded = assembleLesson(lesson.id).filter((item) => "sentenceId" in item && examples.has(item.sentenceId));
+    assert.ok(graded.length >= 4, `${point.id} has only ${graded.length} graded exercises`);
+  }
+});
+
+test("HSK 2 progress integration: passing h2-u01 unlocks h2-u02, awards XP/streak, and preserves curriculumRev", () => {
+  const hsk = trackById("hsk")!;
+  const hsk1 = hsk.levels[0]!;
+  const h2u01 = getUnit("h2-u01")!;
+  const h2u02 = getUnit("h2-u02")!;
+  const now = new Date("2026-11-30T12:00:00.000Z");
+
+  let state = emptyProgress();
+  assert.equal(unitUnlocked(h2u01, state.passed), false);
+  for (const unit of hsk1.units) {
+    for (const lesson of unit.lessons) {
+      state = { ...state, passed: { ...state.passed, [lesson.id]: { at: now.toISOString(), ratio: 1 } } };
+    }
+  }
+  assert.equal(unitUnlocked(h2u01, state.passed), true);
+  assert.equal(unitUnlocked(h2u02, state.passed), false);
+
+  for (const lesson of h2u01.lessons) {
+    state = passNode(state, lesson.id, "lesson", { ratio: 1, correct: 5, itemIds: lessonTargets(lesson) }, now);
+  }
+  assert.equal(unitUnlocked(h2u02, state.passed), true);
+  assert.equal(unitUnlocked(getUnit("h2-u03")!, state.passed), false);
+  assert.equal(state.xpEvents.length, 4);
+  assert.equal(state.streak.current, 1);
+  assert.ok(lessonTargets(h2u01.lessons[0]!).every((id) => state.seen.some((row) => row.id === id)));
+
+  const exported = parseProgressExport(serializeProgress(state, now.toISOString()));
+  assert.ok(exported.ok);
+  assert.equal(exported.data.curriculumRev, CURRICULUM_REVISION);
+  assert.equal(unitUnlocked(h2u02, exported.data.passed), true);
+  assert.deepEqual(normalizeProgress(exported.data).xpEvents, state.xpEvents);
 });
