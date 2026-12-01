@@ -26,7 +26,10 @@ test.beforeEach(async ({ page }) => {
 
 test("completing an HSK 2 lesson shows what was learned and unlocks the next lesson", async ({ page }) => {
   test.setTimeout(90_000);
-  await page.goto("/app/unit/h2-u01");
+  await page.goto("/app/learn");
+  await expect(page.locator('a[href="/app/lesson/h2-u01-l1"]')).toBeVisible();
+  await page.locator('a[href="/app/unit/h2-u01"]').click();
+  await expect(page).toHaveURL(/\/unit\/h2-u01$/);
   await expect(page.getByRole("heading", { name: "The body and health" })).toBeVisible();
   await expect(page.locator("[data-lock-reason]")).toHaveCount(0);
 

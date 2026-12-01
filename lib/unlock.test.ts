@@ -54,3 +54,9 @@ test("a locked lesson names the lesson to finish first", () => {
   assert.equal(lessonLockOrder(unit, unit.lessons[2]!, { [unit.lessons[0]!.id]: true }), 2);
   assert.equal(lessonLockOrder(unit, unit.lessons[1]!, { [unit.lessons[0]!.id]: true }), null);
 });
+
+test("finishing HSK 1 continues to HSK 2 unit 1 when all levels of the HSK track are included", () => {
+  const allHskUnits = trackById("hsk")!.levels.flatMap((level) => level.units);
+  const passed = Object.fromEntries(units.flatMap((unit) => unit.lessons.map((lesson) => [lesson.id, { at: "t" }])));
+  assert.equal(resumeTarget(allHskUnits, passed)?.href, "/app/lesson/h2-u01-l1");
+});

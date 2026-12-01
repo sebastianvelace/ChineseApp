@@ -28,7 +28,7 @@ export default function LearnPage() {
   const banner = useSyncExternalStore(subscribeBanner, getBannerSnapshot, getBannerServerSnapshot);
   if (!ready) return <LoadingRows />;
   if (blocked) return <OfflineLesson onBack={() => setBlocked(false)} />;
-  const units = trackById(track)?.levels[0]?.units ?? [];
+  const units = trackById(track)?.levels.flatMap((level) => level.units) ?? [];
   const next = resumeTarget(units, passed);
   const firstTime = Object.keys(passed).length === 0;
   const cultureFact = dailyCultureFact();
