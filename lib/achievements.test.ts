@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { trackById } from "./content";
 import { achievements, dailyQuests, newAchievements } from "./achievements";
 import { emptyProgress, markReadingDone, passNode } from "./progress-rules";
 
@@ -26,4 +27,15 @@ test("daily quests: the goal plus two that fit the learner, with today's progres
   const read = dailyQuests(markReadingDone(emptyProgress(), "read-hello", now), now);
   const quest = read.find((row) => row.id === "read");
   if (quest) assert.equal(quest.done, true);
+});
+
+test("hsk1 achievement unlocks after finishing the 18 HSK 1 units regardless of HSK 2", () => {
+  const hsk1 = trackById("hsk")!.levels.find((level) => level.hskLevel === 1)!;
+  const passed = Object.fromEntries(
+    hsk1.units.flatMap((unit) => unit.lessons.map((lesson) => [lesson.id, { ratio: 1, at: now.toISOString() }])),
+  );
+  const hsk1Achievement = achievements({ ...emptyProgress(), passed }).find((row) => row.id === "hsk1")!;
+  assert.equal(hsk1Achievement.max, hsk1.units.length);
+  assert.equal(hsk1Achievement.value, hsk1.units.length);
+  assert.equal(hsk1Achievement.unlocked, true);
 });

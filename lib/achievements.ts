@@ -1,4 +1,4 @@
-import { allUnits, keepsCards } from "./content";
+import { allUnits, keepsCards, trackById } from "./content";
 import { dailyGoalProgress, localDay, localDayFromIso, type ProgressState } from "./progress-rules";
 
 export type Achievement = { id: string; icon: string; value: number; max: number; unlocked: boolean };
@@ -13,11 +13,15 @@ function unitsDone(state: ProgressState, trackId?: string): number {
   return allUnits().filter((unit) => (!trackId || unit.trackId === trackId) && unit.lessons.every((lesson) => state.passed[lesson.id])).length;
 }
 
+const HSK1_UNITS = trackById("hsk")?.levels.find((level) => level.hskLevel === 1)?.units ?? [];
+
+function hsk1UnitsDone(state: ProgressState): number {
+  return HSK1_UNITS.filter((unit) => unit.lessons.every((lesson) => state.passed[lesson.id])).length;
+}
+
 function practiceCount(state: ProgressState, cardType?: string): number {
   return state.reviews.filter((row) => row.source === "practice" && (!cardType || row.cardType === cardType)).length;
 }
-
-const HSK_UNITS = allUnits().filter((unit) => unit.trackId === "hsk").length;
 
 /** Milestones, ordered roughly by when a learner reaches them. */
 const RULES: Rule[] = [
@@ -36,7 +40,7 @@ const RULES: Rule[] = [
   { id: "reviews-500", icon: "🧠", max: 500, value: (state) => practiceCount(state) },
   { id: "streak-30", icon: "🏮", max: 30, value: (state) => state.streak.longest },
   { id: "words-150", icon: "📕", max: 150, value: wordsKnown },
-  { id: "hsk1", icon: "🎓", max: HSK_UNITS, value: (state) => unitsDone(state, "hsk") },
+  { id: "hsk1", icon: "🎓", max: HSK1_UNITS.length, value: hsk1UnitsDone },
 ];
 
 export function achievements(state: ProgressState): Achievement[] {
