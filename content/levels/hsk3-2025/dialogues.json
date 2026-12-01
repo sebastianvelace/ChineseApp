@@ -3481,6 +3481,398 @@
           "speaker": "B"
         }
       ]
+    },
+    {
+      "id": "h3-u16-dialogue",
+      "unitId": "h3-u16",
+      "lines": [
+        {
+          "hanzi": "你常常锻炼吗？",
+          "pinyin": "nǐ chángcháng duànliàn ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "常常",
+              "wordId": "w-常常-chang2chang2",
+              "pinyin": "chángcháng"
+            },
+            {
+              "kind": "word",
+              "text": "锻炼",
+              "wordId": "w-锻炼-duan4lian4",
+              "pinyin": "duànliàn"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Do you exercise often?",
+            "es": "¿Haces ejercicio a menudo?"
+          },
+          "review": "pending",
+          "id": "h3-u16-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我总是早上跑步。",
+          "pinyin": "wǒ zǒngshì zǎoshang pǎobù.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "总是",
+              "wordId": "w-总是-zong3shi4",
+              "pinyin": "zǒngshì"
+            },
+            {
+              "kind": "word",
+              "text": "早上",
+              "wordId": "w-早上-zao3shang5",
+              "pinyin": "zǎoshang"
+            },
+            {
+              "kind": "word",
+              "text": "跑步",
+              "wordId": "w-跑步-pao3bu4",
+              "pinyin": "pǎobù"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I always run in the morning.",
+            "es": "Siempre corro por la mañana."
+          },
+          "review": "pending",
+          "id": "h3-u16-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "一般跑多长时间？",
+          "pinyin": "yìbān pǎo duō cháng shíjiān?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "一般",
+              "wordId": "w-一般-yi1ban1",
+              "pinyin": "yìbān"
+            },
+            {
+              "kind": "word",
+              "text": "跑",
+              "wordId": "w-跑-pao3",
+              "pinyin": "pǎo"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "wordId": "w-多-duo1",
+              "pinyin": "duō"
+            },
+            {
+              "kind": "support",
+              "text": "长",
+              "supportId": "w-长-chang2",
+              "pinyin": "cháng"
+            },
+            {
+              "kind": "word",
+              "text": "时间",
+              "wordId": "w-时间-shi2jian1",
+              "pinyin": "shíjiān"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "How long do you usually run?",
+            "es": "¿Cuánto tiempo sueles correr?"
+          },
+          "review": "pending",
+          "id": "h3-u16-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "大概三十分钟。",
+          "pinyin": "dàgài sān shí fēnzhōng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "大概",
+              "wordId": "w-大概-da4gai4",
+              "pinyin": "dàgài"
+            },
+            {
+              "kind": "word",
+              "text": "三",
+              "wordId": "w-三-san1",
+              "pinyin": "sān"
+            },
+            {
+              "kind": "word",
+              "text": "十",
+              "wordId": "w-十-shi2",
+              "pinyin": "shí"
+            },
+            {
+              "kind": "word",
+              "text": "分钟",
+              "wordId": "w-分钟-fen1zhong1",
+              "pinyin": "fēnzhōng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "About thirty minutes.",
+            "es": "Unos treinta minutos."
+          },
+          "review": "pending",
+          "id": "h3-u16-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u17-dialogue",
+      "unitId": "h3-u17",
+      "lines": [
+        {
+          "hanzi": "明天下雨的话，我们还去吗？",
+          "pinyin": "míngtiān xiàyǔ dehuà, wǒmen hái qù ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "明天",
+              "wordId": "w-明天-ming2tian1",
+              "pinyin": "míngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "下雨",
+              "wordId": "w-下雨-xia4yu3",
+              "pinyin": "xiàyǔ"
+            },
+            {
+              "kind": "word",
+              "text": "的话",
+              "wordId": "w-的话-de5hua4",
+              "pinyin": "dehuà"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "还",
+              "wordId": "w-还-hai2-2",
+              "pinyin": "hái"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "If it rains tomorrow, are we still going?",
+            "es": "Si mañana llueve, ¿vamos igual?"
+          },
+          "review": "pending",
+          "id": "h3-u17-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "虽然下雨，可是我们还是去吧。",
+          "pinyin": "suīán xiàyǔ, kěshì wǒmen háishi qù ba.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "虽然",
+              "wordId": "w-虽然-sui1an2",
+              "pinyin": "suīán"
+            },
+            {
+              "kind": "word",
+              "text": "下雨",
+              "wordId": "w-下雨-xia4yu3",
+              "pinyin": "xiàyǔ"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "可是",
+              "wordId": "w-可是-ke3shi4",
+              "pinyin": "kěshì"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "wordId": "w-我们-wo3men5",
+              "pinyin": "wǒmen"
+            },
+            {
+              "kind": "word",
+              "text": "还是",
+              "wordId": "w-还是-hai2shi5",
+              "pinyin": "háishi"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "wordId": "w-去-qu4",
+              "pinyin": "qù"
+            },
+            {
+              "kind": "word",
+              "text": "吧",
+              "wordId": "w-吧-ba5",
+              "pinyin": "ba"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Even though it rains, let's go anyway.",
+            "es": "Aunque llueva, vayamos igual."
+          },
+          "review": "pending",
+          "id": "h3-u17-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "为什么？",
+          "pinyin": "wèishénme?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "为什么",
+              "wordId": "w-为什么-wei4shen2me5",
+              "pinyin": "wèishénme"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Why?",
+            "es": "¿Por qué?"
+          },
+          "review": "pending",
+          "id": "h3-u17-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "因为只有明天我有时间。",
+          "pinyin": "yīnwèi zhǐyǒu míngtiān wǒ yǒu shíjiān.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "因为",
+              "wordId": "w-因为-yin1wei4",
+              "pinyin": "yīnwèi"
+            },
+            {
+              "kind": "word",
+              "text": "只有",
+              "wordId": "w-只有-zhi3you3",
+              "pinyin": "zhǐyǒu"
+            },
+            {
+              "kind": "word",
+              "text": "明天",
+              "wordId": "w-明天-ming2tian1",
+              "pinyin": "míngtiān"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "时间",
+              "wordId": "w-时间-shi2jian1",
+              "pinyin": "shíjiān"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Because tomorrow is the only day I have time.",
+            "es": "Porque solo mañana tengo tiempo."
+          },
+          "review": "pending",
+          "id": "h3-u17-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
     }
   ]
 }

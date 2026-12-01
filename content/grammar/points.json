@@ -11428,13 +11428,141 @@
       "id": "g25-3-2.5.1-1",
       "level": 3,
       "section": "2.5.1",
-      "officialText": "比较、还3、更、特别、挺、有些、越、极"
+      "officialText": "比较、还3、更、特别、挺、有些、越、极",
+      "title": {
+        "es": "Adverbios de grado",
+        "en": "Degree adverbs"
+      },
+      "explanation": {
+        "es": "比较, 更, 特别, 挺, 有些, 越 y 极 van delante del adjetivo y dan grado: 比较便宜 (bastante barato), 挺好看 (bastante bonito), 有些累 (algo cansado).",
+        "en": "比较, 更, 特别, 挺, 有些, 越 and 极 go before the adjective and give degree: 比较便宜 (fairly cheap), 挺好看 (quite nice), 有些累 (a bit tired)."
+      },
+      "commonErrors": [
+        {
+          "es": "No los combines con 很: 很挺好 es incorrecto.",
+          "en": "Do not combine them with 很: 很挺好 is wrong."
+        }
+      ],
+      "patterns": [
+        "比较 / 挺 / 特别 / 有些 + adjective"
+      ],
+      "examples": [
+        "g25-3-2.5.1-1-example-1",
+        "g25-3-2.5.1-1-example-2",
+        "g25-3-2.5.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "比较",
+            "已经",
+            "可能"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.1-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "可能",
+            "挺",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "有些"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.5.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.5.2-1",
       "level": 3,
       "section": "2.5.2",
-      "officialText": "就3、一块儿、一共、只、到处、只是"
+      "officialText": "就3、一块儿、一共、只、到处、只是",
+      "title": {
+        "es": "Adverbios de alcance: 一块儿, 到处, 只是",
+        "en": "Adverbs of range: 一块儿, 到处, 只是"
+      },
+      "explanation": {
+        "es": "一块儿 es «juntos», 到处 es «por todas partes» y 只是 es «solo» o «pero»: 我们一块儿去, 这里到处都是人, 他只是笑了.",
+        "en": "一块儿 is «together», 到处 is «everywhere» and 只是 is «just» or «but»: 我们一块儿去, 这里到处都是人, 他只是笑了."
+      },
+      "commonErrors": [
+        {
+          "es": "Van delante del verbo, no detrás.",
+          "en": "They go before the verb, not after."
+        }
+      ],
+      "patterns": [
+        "一块儿 + verb",
+        "到处 + 都 + verb",
+        "只是 + verb"
+      ],
+      "examples": [
+        "g25-3-2.5.2-1-example-1",
+        "g25-3-2.5.2-1-example-2",
+        "g25-3-2.5.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.2-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "一块儿",
+            "已经",
+            "可能"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.2-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "可能",
+            "到处",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.2-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "只是"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.5.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.5.3-1",
@@ -11510,7 +11638,71 @@
       "id": "g25-3-2.5.4-1",
       "level": 3,
       "section": "2.5.4",
-      "officialText": "总、总是、又、常常"
+      "officialText": "总、总是、又、常常",
+      "title": {
+        "es": "Frecuencia: 总, 总是, 常常, 又",
+        "en": "Frequency: 总, 总是, 常常, 又"
+      },
+      "explanation": {
+        "es": "总是 y 总 significan «siempre»; 常常 y 常, «a menudo»; 又 repite algo que ya ocurrió: 他又来了. Van delante del verbo.",
+        "en": "总是 and 总 mean «always»; 常常 and 常 mean «often»; 又 repeats something that already happened: 他又来了. They go before the verb."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas 又 para el futuro: para eso usa 再.",
+          "en": "Do not use 又 for the future: use 再."
+        }
+      ],
+      "patterns": [
+        "subject + 总是 / 常常 + verb",
+        "subject + 又 + verb + 了"
+      ],
+      "examples": [
+        "g25-3-2.5.4-1-example-1",
+        "g25-3-2.5.4-1-example-2",
+        "g25-3-2.5.4-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.4-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "总是",
+            "已经",
+            "可能"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.4-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "可能",
+            "常常",
+            "马上"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.4-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "马上",
+            "很",
+            "又"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.5.4-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.5.5-1",
@@ -11522,37 +11714,420 @@
       "id": "g25-3-2.5.6-1",
       "level": 3,
       "section": "2.5.6",
-      "officialText": "大概、必须、差不多、一定、好像、几乎"
+      "officialText": "大概、必须、差不多、一定、好像、几乎",
+      "title": {
+        "es": "Adverbios de estimación y necesidad",
+        "en": "Adverbs of estimate and necessity"
+      },
+      "explanation": {
+        "es": "大概 estima («más o menos»), 差不多 dice que algo casi iguala, 几乎 que casi ocurre y 必须 que es obligatorio: 你必须先做作业.",
+        "en": "大概 estimates («roughly»), 差不多 says something nearly matches, 几乎 that it nearly happens and 必须 that it is compulsory: 你必须先做作业."
+      },
+      "commonErrors": [
+        {
+          "es": "必须 no se niega con 不: usa 不用 o 不能.",
+          "en": "必须 is not negated with 不: use 不用 or 不能."
+        }
+      ],
+      "patterns": [
+        "大概 + number",
+        "必须 + verb",
+        "几乎 + verb"
+      ],
+      "examples": [
+        "g25-3-2.5.6-1-example-1",
+        "g25-3-2.5.6-1-example-2",
+        "g25-3-2.5.6-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.6-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "大概",
+            "已经",
+            "可能"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.6-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "可能",
+            "必须",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.6-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "几乎"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.5.6-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.5.7-1",
       "level": 3,
       "section": "2.5.7",
-      "officialText": "当然、其实、终于、才2、才3、就4"
+      "officialText": "当然、其实、终于、才2、才3、就4",
+      "title": {
+        "es": "Adverbios de actitud: 当然, 才, 其实",
+        "en": "Attitude adverbs: 当然, 才, 其实"
+      },
+      "explanation": {
+        "es": "当然 es «claro»; 才 marca que algo ocurre tarde o con dificultad (他八点才到); 其实 corrige una idea: «en realidad». Todos van delante del verbo.",
+        "en": "当然 is «of course»; 才 marks that something happens late or with difficulty (他八点才到); 其实 corrects an idea: «actually». All go before the verb."
+      },
+      "commonErrors": [
+        {
+          "es": "No confundas 才 con 就: 就 indica que es pronto.",
+          "en": "Do not confuse 才 with 就: 就 says it is early."
+        }
+      ],
+      "patterns": [
+        "当然 + verb",
+        "time + 才 + verb",
+        "其实 + clause"
+      ],
+      "examples": [
+        "g25-3-2.5.7-1-example-1",
+        "g25-3-2.5.7-1-example-2",
+        "g25-3-2.5.7-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.7-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "当然",
+            "已经",
+            "可能"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.7-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "可能",
+            "才",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.7-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "现在",
+            "今天",
+            "其实"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.5.7-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.5.8-1",
       "level": 3,
       "section": "2.5.8",
-      "officialText": "不必、不用"
+      "officialText": "不必、不用",
+      "title": {
+        "es": "不用: no hace falta",
+        "en": "不用: no need"
+      },
+      "explanation": {
+        "es": "不用 + verbo dice que no es necesario hacerlo: 你不用来了. Es la negación habitual de 必须.",
+        "en": "不用 + verb says it is not necessary: 你不用来了. It is the usual negation of 必须."
+      },
+      "commonErrors": [
+        {
+          "es": "No digas 不必须: usa 不用.",
+          "en": "Do not say 不必须: use 不用."
+        }
+      ],
+      "patterns": [
+        "不用 + verb"
+      ],
+      "examples": [
+        "g25-3-2.5.8-1-example-1",
+        "g25-3-2.5.8-1-example-2",
+        "g25-3-2.5.8-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.8-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "不用",
+            "别",
+            "没"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.8-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "没",
+            "不用",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.5.8-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "不用"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.5.8-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.6.1-1",
       "level": 3,
       "section": "2.6.1",
-      "officialText": "为1、向1、关于"
+      "officialText": "为1、向1、关于",
+      "title": {
+        "es": "Preposiciones: 关于 y 向",
+        "en": "Prepositions: 关于 and 向"
+      },
+      "explanation": {
+        "es": "关于 introduce el tema («acerca de»): 关于这件事. 向 indica la dirección o el destinatario de una acción: 向前走, 向我笑.",
+        "en": "关于 introduces the topic («about»): 关于这件事. 向 marks the direction or target of an action: 向前走, 向我笑."
+      },
+      "commonErrors": [
+        {
+          "es": "关于 abre la frase; no va tras el verbo.",
+          "en": "关于 opens the sentence; it does not follow the verb."
+        }
+      ],
+      "patterns": [
+        "关于 + topic, + comment",
+        "向 + direction / person + verb"
+      ],
+      "examples": [
+        "g25-3-2.6.1-1-example-1",
+        "g25-3-2.6.1-1-example-2",
+        "g25-3-2.6.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.1-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "关于",
+            "除了",
+            "还是"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "还是",
+            "向",
+            "在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "在",
+            "和",
+            "向"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.6.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.6.2-1",
       "level": 3,
       "section": "2.6.2",
-      "officialText": "向2"
+      "officialText": "向2",
+      "title": {
+        "es": "向 + persona: de quién",
+        "en": "向 + person: from whom"
+      },
+      "explanation": {
+        "es": "向 + persona + verbo marca a quién va dirigida o de quién viene la acción: 向你学习 («aprender de ti»), 向老师要书.",
+        "en": "向 + person + verb marks whom the action is directed at or comes from: 向你学习 («learn from you»), 向老师要书."
+      },
+      "commonErrors": [
+        {
+          "es": "No uses 对 para pedir o aprender de alguien: se dice 向.",
+          "en": "Do not use 对 to ask or learn from someone: use 向."
+        }
+      ],
+      "patterns": [
+        "向 + person + verb"
+      ],
+      "examples": [
+        "g25-3-2.6.2-1-example-1",
+        "g25-3-2.6.2-1-example-2",
+        "g25-3-2.6.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.2-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "向",
+            "在",
+            "和"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.2-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "和",
+            "向",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.2-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "很",
+            "也",
+            "向"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.6.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.6.3-1",
       "level": 3,
       "section": "2.6.3",
-      "officialText": "为了、为2"
+      "officialText": "为了、为2",
+      "title": {
+        "es": "为了: para",
+        "en": "为了: in order to"
+      },
+      "explanation": {
+        "es": "为了 + objetivo introduce el fin de una acción: 为了学好汉语，我每天练习. El objetivo va al principio.",
+        "en": "为了 + goal introduces the purpose of an action: 为了学好汉语，我每天练习. The goal comes first."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo confundas con 因为: 为了 mira al futuro, 因为 al pasado.",
+          "en": "Do not confuse it with 因为: 为了 looks ahead, 因为 looks back."
+        }
+      ],
+      "patterns": [
+        "为了 + goal, + action"
+      ],
+      "examples": [
+        "g25-3-2.6.3-1-example-1",
+        "g25-3-2.6.3-1-example-2",
+        "g25-3-2.6.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.3-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "为了",
+            "因为",
+            "所以"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.3-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "所以",
+            "为了",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.3-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "为了"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.6.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.6.4-1",
@@ -11564,13 +12139,140 @@
       "id": "g25-3-2.6.5-1",
       "level": 3,
       "section": "2.6.5",
-      "officialText": "根据"
+      "officialText": "根据",
+      "title": {
+        "es": "根据: según",
+        "en": "根据: according to"
+      },
+      "explanation": {
+        "es": "根据 + fuente o dato introduce lo que sirve de base a una conclusión: 根据新闻, 根据地图.",
+        "en": "根据 + source or fact introduces what a conclusion rests on: 根据新闻, 根据地图."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo uses con personas: para eso se dice 听……说.",
+          "en": "Do not use it with people: for that say 听 … 说."
+        }
+      ],
+      "patterns": [
+        "根据 + source, + conclusion"
+      ],
+      "examples": [
+        "g25-3-2.6.5-1-example-1",
+        "g25-3-2.6.5-1-example-2",
+        "g25-3-2.6.5-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.5-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "根据",
+            "关于",
+            "除了"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.5-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "除了",
+            "根据",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.6.5-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "根据"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.6.5-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.7.1-1",
       "level": 3,
       "section": "2.7.1",
-      "officialText": "或、或者"
+      "officialText": "或、或者",
+      "title": {
+        "es": "或 y 或者: o",
+        "en": "或 and 或者: or"
+      },
+      "explanation": {
+        "es": "或 y 或者 unen opciones en una afirmación («o»). En preguntas se usa 还是, no 或者.",
+        "en": "或 and 或者 join options in a statement («or»). In questions use 还是, not 或者."
+      },
+      "commonErrors": [
+        {
+          "es": "En una pregunta no uses 或者: di 茶还是咖啡？",
+          "en": "In a question do not use 或者: say 茶还是咖啡？"
+        }
+      ],
+      "patterns": [
+        "A 或者 B",
+        "A 或 B"
+      ],
+      "examples": [
+        "g25-3-2.7.1-1-example-1",
+        "g25-3-2.7.1-1-example-2",
+        "g25-3-2.7.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.7.1-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "或者",
+            "还是",
+            "和"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.7.1-1-example-2",
+          "blankAt": 2,
+          "options": [
+            "和",
+            "或",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.7.1-1-example-3",
+          "blankAt": 5,
+          "options": [
+            "现在",
+            "今天",
+            "或者"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.7.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.7.2-1",
@@ -11582,7 +12284,70 @@
       "id": "g25-3-2.8.1-1",
       "level": 3,
       "section": "2.8.1",
-      "officialText": "的话"
+      "officialText": "的话",
+      "title": {
+        "es": "的话 como marca de condición",
+        "en": "的话 as a condition marker"
+      },
+      "explanation": {
+        "es": "的话 marca que lo anterior es una suposición, a veces junto a 如果: 如果你有时间的话. Suaviza la frase.",
+        "en": "的话 marks what precedes as a supposition, sometimes together with 如果: 如果你有时间的话. It softens the sentence."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo uses con 因为: no marca una causa.",
+          "en": "Do not use it with 因为: it does not mark a cause."
+        }
+      ],
+      "patterns": [
+        "(如果) + clause + 的话"
+      ],
+      "examples": [
+        "g25-3-2.8.1-1-example-1",
+        "g25-3-2.8.1-1-example-2",
+        "g25-3-2.8.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.8.1-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "的话",
+            "虽然",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.8.1-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "虽然",
+            "的话",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.8.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "的话"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.8.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-3.1.1-1",
@@ -12008,7 +12773,70 @@
       "id": "g25-3-3.2.2-4",
       "level": 3,
       "section": "3.2.2",
-      "officialText": "越来越"
+      "officialText": "越来越",
+      "title": {
+        "es": "越来越: cada vez más",
+        "en": "越来越: more and more"
+      },
+      "explanation": {
+        "es": "越来越 + adjetivo o verbo dice que algo aumenta con el tiempo: 越来越热, 越来越喜欢.",
+        "en": "越来越 + adjective or verb says something grows over time: 越来越热, 越来越喜欢."
+      },
+      "commonErrors": [
+        {
+          "es": "No añadas 很: 很越来越热 es incorrecto.",
+          "en": "Do not add 很: 很越来越热 is wrong."
+        }
+      ],
+      "patterns": [
+        "越来越 + adjective / verb"
+      ],
+      "examples": [
+        "g25-3-3.2.2-4-example-1",
+        "g25-3-3.2.2-4-example-2",
+        "g25-3-3.2.2-4-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-4-example-1",
+          "blankAt": 1,
+          "options": [
+            "越",
+            "更",
+            "总"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-4-example-2",
+          "blankAt": 1,
+          "options": [
+            "总",
+            "越",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-4-example-3",
+          "blankAt": 3,
+          "options": [
+            "很",
+            "也",
+            "越"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-3.2.2-4-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-3.2.2-5",
@@ -12026,7 +12854,70 @@
       "id": "g25-3-3.2.2-7",
       "level": 3,
       "section": "3.2.2",
-      "officialText": "一般来说"
+      "officialText": "一般来说",
+      "title": {
+        "es": "一般来说: en general",
+        "en": "一般来说: generally speaking"
+      },
+      "explanation": {
+        "es": "一般来说 abre una frase para decir lo que suele ocurrir: 一般来说, 我七点起床. Admite excepciones.",
+        "en": "一般来说 opens a sentence to say what usually happens: 一般来说, 我七点起床. It allows exceptions."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo uses para algo único: es solo para tendencias.",
+          "en": "Do not use it for a one-off: it is only for tendencies."
+        }
+      ],
+      "patterns": [
+        "一般来说, + general statement"
+      ],
+      "examples": [
+        "g25-3-3.2.2-7-example-1",
+        "g25-3-3.2.2-7-example-2",
+        "g25-3-3.2.2-7-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-7-example-1",
+          "blankAt": 0,
+          "options": [
+            "一般",
+            "已经",
+            "可能"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-7-example-2",
+          "blankAt": 0,
+          "options": [
+            "可能",
+            "一般",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.2-7-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "一般"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-3.2.2-7-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-3.2.2-8",
@@ -12038,7 +12929,71 @@
       "id": "g25-3-4-1",
       "level": 3,
       "section": "4",
-      "officialText": "除了 ……（以外），……还/也/都……"
+      "officialText": "除了 ……（以外），……还/也/都……",
+      "title": {
+        "es": "除了……以外，……还 / 也 / 都……",
+        "en": "除了 … 以外, … 还 / 也 / 都 …"
+      },
+      "explanation": {
+        "es": "除了A以外, B... tiene dos usos: «además de A, también B» (con 还 o 也) y «salvo A, todos B» (con 都): 除了他以外，大家都来了.",
+        "en": "除了A以外, B … has two uses: «besides A, also B» (with 还 or 也) and «except A, all B» (with 都): 除了他以外，大家都来了."
+      },
+      "commonErrors": [
+        {
+          "es": "Fíjate en la segunda parte: 还 suma, 都 excluye.",
+          "en": "Watch the second half: 还 adds, 都 excludes."
+        }
+      ],
+      "patterns": [
+        "除了 + A + 以外, + 还 / 也 + B",
+        "除了 + A + 以外, + 都 + B"
+      ],
+      "examples": [
+        "g25-3-4-1-example-1",
+        "g25-3-4-1-example-2",
+        "g25-3-4-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "除了",
+            "关于",
+            "根据"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "根据",
+            "除了",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "除了"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-4-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-4-2",
@@ -12131,7 +13086,70 @@
       "id": "g25-3-4-6",
       "level": 3,
       "section": "4",
-      "officialText": "越……越……"
+      "officialText": "越……越……",
+      "title": {
+        "es": "越……越……",
+        "en": "越 … 越 …"
+      },
+      "explanation": {
+        "es": "越……越…… dice que dos cosas crecen a la vez: 越学越有意思 («cuanto más estudio, más interesante»). El segundo 越 va delante del resultado.",
+        "en": "越 … 越 … says two things grow together: 越学越有意思 («the more I study, the more interesting»). The second 越 goes before the result."
+      },
+      "commonErrors": [
+        {
+          "es": "Pon 越 delante de cada verbo o adjetivo.",
+          "en": "Put 越 before each verb or adjective."
+        }
+      ],
+      "patterns": [
+        "越 + A + 越 + B"
+      ],
+      "examples": [
+        "g25-3-4-6-example-1",
+        "g25-3-4-6-example-2",
+        "g25-3-4-6-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-6-example-1",
+          "blankAt": 0,
+          "options": [
+            "越",
+            "更",
+            "总"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-6-example-2",
+          "blankAt": 1,
+          "options": [
+            "总",
+            "越",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-4-6-example-3",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "也",
+            "越"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-4-6-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-4-7",
@@ -12534,7 +13552,70 @@
       "id": "g25-3-5.3.4-2",
       "level": 3,
       "section": "5.3.4",
-      "officialText": "（2）形容词/动词+极了/坏了"
+      "officialText": "（2）形容词/动词+极了/坏了",
+      "title": {
+        "es": "Adjetivo + 极了 / 坏了",
+        "en": "Adjective + 极了 / 坏了"
+      },
+      "explanation": {
+        "es": "极了 y 坏了 detrás de un adjetivo o verbo lo llevan al extremo: 热极了 («muchísimo calor»), 累坏了 («agotado»).",
+        "en": "极了 and 坏了 after an adjective or verb take it to the extreme: 热极了 («extremely hot»), 累坏了 («worn out»)."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas 很 delante: 很热极了 es incorrecto.",
+          "en": "Do not add 很 before: 很热极了 is wrong."
+        }
+      ],
+      "patterns": [
+        "adjective / verb + 极了 / 坏了"
+      ],
+      "examples": [
+        "g25-3-5.3.4-2-example-1",
+        "g25-3-5.3.4-2-example-2",
+        "g25-3-5.3.4-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.4-2-example-1",
+          "blankAt": 2,
+          "options": [
+            "极",
+            "很",
+            "太"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.4-2-example-2",
+          "blankAt": 2,
+          "options": [
+            "太",
+            "坏",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.4-2-example-3",
+          "blankAt": 3,
+          "options": [
+            "也",
+            "都",
+            "极"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-5.3.4-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-5.3.5-1",
@@ -12783,7 +13864,70 @@
       "id": "g25-3-6.2.4-1",
       "level": 3,
       "section": "6.2.4",
-      "officialText": "（1）A比B+更/还+形容词"
+      "officialText": "（1）A比B+更/还+形容词",
+      "title": {
+        "es": "A比B更 / 还 + adjetivo",
+        "en": "A比B更 / 还 + adjective"
+      },
+      "explanation": {
+        "es": "更 o 还 delante del adjetivo refuerza la comparación: A比B更 + adjetivo significa «A es todavía más… que B». Ambos se usan igual.",
+        "en": "更 or 还 before the adjective strengthens the comparison: A比B更 + adjective means «A is even more … than B». Both work the same way."
+      },
+      "commonErrors": [
+        {
+          "es": "No uses 很 con 比: 他比我很高 es incorrecto.",
+          "en": "Do not use 很 with 比: 他比我很高 is wrong."
+        }
+      ],
+      "patterns": [
+        "A + 比 + B + 更 / 还 + adjective"
+      ],
+      "examples": [
+        "g25-3-6.2.4-1-example-1",
+        "g25-3-6.2.4-1-example-2",
+        "g25-3-6.2.4-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "更",
+            "很",
+            "太"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "太",
+            "还",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "也",
+            "都",
+            "更"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.2.4-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.2.4-2",
@@ -13223,7 +14367,70 @@
       "id": "g25-3-6.3.2-1",
       "level": 3,
       "section": "6.3.2",
-      "officialText": "或者……，或者……"
+      "officialText": "或者……，或者……",
+      "title": {
+        "es": "或者……，或者……",
+        "en": "或者 …, 或者 …"
+      },
+      "explanation": {
+        "es": "或者……，或者…… presenta dos opciones, y cualquiera sirve: 或者你去，或者我去.",
+        "en": "或者 …, 或者 … presents two options, either of which will do: 或者你去，或者我去."
+      },
+      "commonErrors": [
+        {
+          "es": "No es una pregunta: no añadas 吗.",
+          "en": "It is not a question: do not add 吗."
+        }
+      ],
+      "patterns": [
+        "或者 + A, 或者 + B"
+      ],
+      "examples": [
+        "g25-3-6.3.2-1-example-1",
+        "g25-3-6.3.2-1-example-2",
+        "g25-3-6.3.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.2-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "或者",
+            "还是",
+            "因为"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.2-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "因为",
+            "或者",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.2-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "或者"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.3-1",
@@ -13298,49 +14505,553 @@
       "id": "g25-3-6.3.3-2",
       "level": 3,
       "section": "6.3.3",
-      "officialText": "又……，又……"
+      "officialText": "又……，又……",
+      "title": {
+        "es": "又……又……",
+        "en": "又 … 又 …"
+      },
+      "explanation": {
+        "es": "又……又…… une dos cualidades o acciones que se dan a la vez: 又高又漂亮, 又累又饿. Cada parte lleva un adjetivo o un verbo.",
+        "en": "又 … 又 … joins two qualities or actions that hold at once: 又高又漂亮, 又累又饿. Each half takes an adjective or a verb."
+      },
+      "commonErrors": [
+        {
+          "es": "No mezcles buenas y malas cualidades: sería extraño.",
+          "en": "Do not mix a good and a bad quality: it sounds odd."
+        }
+      ],
+      "patterns": [
+        "又 + A + 又 + B"
+      ],
+      "examples": [
+        "g25-3-6.3.3-2-example-1",
+        "g25-3-6.3.3-2-example-2",
+        "g25-3-6.3.3-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.3-2-example-1",
+          "blankAt": 2,
+          "options": [
+            "又",
+            "也",
+            "都"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.3-2-example-2",
+          "blankAt": 1,
+          "options": [
+            "都",
+            "又",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.3-2-example-3",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "不",
+            "又"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.3-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.3-3",
       "level": 3,
       "section": "6.3.3",
-      "officialText": "一边……，一边……"
+      "officialText": "一边……，一边……",
+      "title": {
+        "es": "一边……，一边……",
+        "en": "一边 …, 一边 …"
+      },
+      "explanation": {
+        "es": "一边……，一边…… une dos acciones que se hacen a la vez: 他一边吃饭，一边看电视. Cada 一边 va delante de un verbo.",
+        "en": "一边 …, 一边 … joins two actions done at the same time: 他一边吃饭，一边看电视. Each 一边 goes before a verb."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo uses con adjetivos: solo con verbos.",
+          "en": "Do not use it with adjectives: only with verbs."
+        }
+      ],
+      "patterns": [
+        "一边 + verb 1, 一边 + verb 2"
+      ],
+      "examples": [
+        "g25-3-6.3.3-3-example-1",
+        "g25-3-6.3.3-3-example-2",
+        "g25-3-6.3.3-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.3-3-example-1",
+          "blankAt": 1,
+          "options": [
+            "一边",
+            "又",
+            "还"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.3-3-example-2",
+          "blankAt": 1,
+          "options": [
+            "还",
+            "一边",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.3-3-example-3",
+          "blankAt": 1,
+          "options": [
+            "现在",
+            "今天",
+            "一边"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.3-3-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.4-1",
       "level": 3,
       "section": "6.3.4",
-      "officialText": "不但……，而且……"
+      "officialText": "不但……，而且……",
+      "title": {
+        "es": "不但……，而且……",
+        "en": "不但 …, 而且 …"
+      },
+      "explanation": {
+        "es": "不但A，而且B dice que no solo se da A, sino también B, algo más fuerte: 他不但会说，而且会写.",
+        "en": "不但A，而且B says not only A holds but also B, which goes further: 他不但会说，而且会写."
+      },
+      "commonErrors": [
+        {
+          "es": "No uses 但是 en lugar de 而且.",
+          "en": "Do not use 但是 in place of 而且."
+        }
+      ],
+      "patterns": [
+        "不但 + A, 而且 + B"
+      ],
+      "examples": [
+        "g25-3-6.3.4-1-example-1",
+        "g25-3-6.3.4-1-example-2",
+        "g25-3-6.3.4-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.4-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "不但",
+            "因为",
+            "所以"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.4-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "所以",
+            "而且",
+            "虽然"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.4-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "虽然",
+            "现在",
+            "不但"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.4-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.5-1",
       "level": 3,
       "section": "6.3.5",
-      "officialText": "虽然……，可是……"
+      "officialText": "虽然……，可是……",
+      "title": {
+        "es": "虽然……，可是……",
+        "en": "虽然 …, 可是 …"
+      },
+      "explanation": {
+        "es": "虽然 concede un hecho y 可是 añade el contraste: 虽然很累，可是我很高兴. 可是 es un poco más coloquial que 但是.",
+        "en": "虽然 concedes a fact and 可是 adds the contrast: 虽然很累，可是我很高兴. 可是 is slightly more colloquial than 但是."
+      },
+      "commonErrors": [
+        {
+          "es": "No uses 因为 con 可是: son lógicas distintas.",
+          "en": "Do not use 因为 with 可是: they work on different logic."
+        }
+      ],
+      "patterns": [
+        "虽然 + A, 可是 + B"
+      ],
+      "examples": [
+        "g25-3-6.3.5-1-example-1",
+        "g25-3-6.3.5-1-example-2",
+        "g25-3-6.3.5-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.5-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "可是",
+            "所以",
+            "因为"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.5-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "因为",
+            "可是",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.5-1-example-3",
+          "blankAt": 4,
+          "options": [
+            "现在",
+            "今天",
+            "可是"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.5-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.6-1",
       "level": 3,
       "section": "6.3.6",
-      "officialText": "如果……，就……"
+      "officialText": "如果……，就……",
+      "title": {
+        "es": "如果……，就……",
+        "en": "如果 …, 就 …"
+      },
+      "explanation": {
+        "es": "如果A，就B presenta una condición y su consecuencia: 如果下雨，我们就不去了. 就 enlaza con el resultado.",
+        "en": "如果A，就B presents a condition and its consequence: 如果下雨，我们就不去了. 就 links to the result."
+      },
+      "commonErrors": [
+        {
+          "es": "No añadas 因为: 如果因为 es incorrecto.",
+          "en": "Do not add 因为: 如果因为 is wrong."
+        }
+      ],
+      "patterns": [
+        "如果 + condition, 就 + result"
+      ],
+      "examples": [
+        "g25-3-6.3.6-1-example-1",
+        "g25-3-6.3.6-1-example-2",
+        "g25-3-6.3.6-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.6-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "如果",
+            "因为",
+            "虽然"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.6-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "虽然",
+            "如果",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.6-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "如果"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.6-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.6-2",
       "level": 3,
       "section": "6.3.6",
-      "officialText": "……的话，就……"
+      "officialText": "……的话，就……",
+      "title": {
+        "es": "……的话，就……",
+        "en": "… 的话, 就 …"
+      },
+      "explanation": {
+        "es": "的话 cierra la condición y 就 abre la consecuencia: 你累的话，就休息吧. Se puede usar con o sin 如果.",
+        "en": "的话 closes the condition and 就 opens the consequence: 你累的话，就休息吧. It can be used with or without 如果."
+      },
+      "commonErrors": [
+        {
+          "es": "的话 va al final de la condición, no al principio.",
+          "en": "的话 goes at the end of the condition, not the start."
+        }
+      ],
+      "patterns": [
+        "condition + 的话, 就 + result"
+      ],
+      "examples": [
+        "g25-3-6.3.6-2-example-1",
+        "g25-3-6.3.6-2-example-2",
+        "g25-3-6.3.6-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.6-2-example-1",
+          "blankAt": 2,
+          "options": [
+            "的话",
+            "如果",
+            "虽然"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.6-2-example-2",
+          "blankAt": 2,
+          "options": [
+            "虽然",
+            "的话",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.6-2-example-3",
+          "blankAt": 3,
+          "options": [
+            "现在",
+            "今天",
+            "的话"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.6-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.7-1",
       "level": 3,
       "section": "6.3.7",
-      "officialText": "只有……，才……"
+      "officialText": "只有……，才……",
+      "title": {
+        "es": "只有……才……",
+        "en": "只有 … 才 …"
+      },
+      "explanation": {
+        "es": "只有A，才B dice que A es la única condición para B: 只有多练习，才能学好汉语. Sin A no hay B.",
+        "en": "只有A，才B says A is the only condition for B: 只有多练习，才能学好汉语. Without A there is no B."
+      },
+      "commonErrors": [
+        {
+          "es": "No cambies 才 por 就: 就 sería otra condición (只要).",
+          "en": "Do not swap 才 for 就: 就 goes with 只要."
+        }
+      ],
+      "patterns": [
+        "只有 + condition, 才 + result"
+      ],
+      "examples": [
+        "g25-3-6.3.7-1-example-1",
+        "g25-3-6.3.7-1-example-2",
+        "g25-3-6.3.7-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.7-1-example-1",
+          "blankAt": 0,
+          "options": [
+            "只有",
+            "因为",
+            "所以"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.7-1-example-2",
+          "blankAt": 0,
+          "options": [
+            "所以",
+            "只有",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.7-1-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "只有"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.7-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.7-2",
       "level": 3,
       "section": "6.3.7",
-      "officialText": "只要……，就……"
+      "officialText": "只要……，就……",
+      "title": {
+        "es": "只要……就……",
+        "en": "只要 … 就 …"
+      },
+      "explanation": {
+        "es": "只要A，就B dice que A basta para B: 只要你来，我就高兴. A diferencia de 只有, no es la única condición.",
+        "en": "只要A，就B says A is enough for B: 只要你来，我就高兴. Unlike 只有, it is not the only condition."
+      },
+      "commonErrors": [
+        {
+          "es": "No cambies 就 por 才: eso sería 只有.",
+          "en": "Do not swap 就 for 才: that would be 只有."
+        }
+      ],
+      "patterns": [
+        "只要 + condition, 就 + result"
+      ],
+      "examples": [
+        "g25-3-6.3.7-2-example-1",
+        "g25-3-6.3.7-2-example-2",
+        "g25-3-6.3.7-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u17-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.7-2-example-1",
+          "blankAt": 0,
+          "options": [
+            "只要",
+            "只有",
+            "因为"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.7-2-example-2",
+          "blankAt": 0,
+          "options": [
+            "因为",
+            "只要",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.3.7-2-example-3",
+          "blankAt": 0,
+          "options": [
+            "现在",
+            "今天",
+            "只要"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.3.7-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.3.8-1",
@@ -13421,7 +15132,70 @@
       "id": "g25-3-7.1-1",
       "level": 3,
       "section": "7.1",
-      "officialText": "概数表达法2：（1）用“大概”表示概数"
+      "officialText": "概数表达法2：（1）用“大概”表示概数",
+      "title": {
+        "es": "Cantidad aproximada con 大概",
+        "en": "Approximate amounts with 大概"
+      },
+      "explanation": {
+        "es": "大概 delante de una cantidad dice «alrededor de»: 大概三十个学生, 大概四十岁.",
+        "en": "大概 before an amount says «around»: 大概三十个学生, 大概四十岁."
+      },
+      "commonErrors": [
+        {
+          "es": "No lo combines con 多: 大概三十多个 es redundante.",
+          "en": "Do not combine it with 多: 大概三十多个 is redundant."
+        }
+      ],
+      "patterns": [
+        "大概 + number + measure word"
+      ],
+      "examples": [
+        "g25-3-7.1-1-example-1",
+        "g25-3-7.1-1-example-2",
+        "g25-3-7.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u16-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-7.1-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "大概",
+            "已经",
+            "可能"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-7.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "可能",
+            "大概",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-7.1-1-example-3",
+          "blankAt": 3,
+          "options": [
+            "现在",
+            "今天",
+            "大概"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-7.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-7.1-2",

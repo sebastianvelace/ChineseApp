@@ -3741,6 +3741,541 @@
           ]
         }
       ]
+    },
+    {
+      "id": "h3-u16",
+      "slug": "topic-45",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 45,
+      "title": {
+        "es": "Grados, frecuencia y estimaciones",
+        "en": "Degree, frequency and estimates"
+      },
+      "icon": "📈",
+      "color": "blue",
+      "themes": [
+        "general",
+        "opinion",
+        "time"
+      ],
+      "requiresUnitId": "h3-u15",
+      "teacherTalk": {
+        "id": "h3-u16-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Los adverbios de grado (比较, 挺, 特别) van delante del adjetivo y no se combinan con 很. 越来越 dice que algo crece con el tiempo y 越……越…… que dos cosas crecen juntas.",
+          "en": "Degree adverbs (比较, 挺, 特别) go before the adjective and are not combined with 很. 越来越 says something grows over time and 越 … 越 … says two things grow together."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u16-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-16-s1",
+          "read3-16-s2",
+          "read3-16-s3",
+          "read3-16-s4",
+          "read3-16-s5",
+          "read3-16-s6",
+          "read3-16-s7"
+        ],
+        "dialogueId": "h3-u16-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u16-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Más y todavía más",
+            "en": "More and even more"
+          },
+          "targetWordIds": [
+            "w-比较-bi3jiao4",
+            "w-更-geng4",
+            "w-特别-te4bie2",
+            "w-挺-ting3",
+            "w-极-ji2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u16-l1-use",
+            "title": {
+              "es": "A比B更 / 还 + adjetivo",
+              "en": "A比B更 / 还 + adjective"
+            },
+            "body": {
+              "es": "更 o 还 delante del adjetivo refuerza la comparación: A比B更 + adjetivo significa «A es todavía más… que B». Ambos se usan igual.",
+              "en": "更 or 还 before the adjective strengthens the comparison: A比B更 + adjective means «A is even more … than B». Both work the same way."
+            },
+            "pattern": "A + 比 + B + 更 / 还 + adjective"
+          },
+          "sentenceIds": [
+            "h3-u16-l1-s1",
+            "h3-u16-l1-s2",
+            "h3-u16-l1-s3",
+            "h3-u16-l1-s4",
+            "h3-u16-l1-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.2.4-1",
+          "extraGrammarPointIds": [
+            "g25-3-5.3.4-2"
+          ]
+        },
+        {
+          "id": "h3-u16-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Un poco, otra vez, en general",
+            "en": "A little, again, generally"
+          },
+          "targetWordIds": [
+            "w-有些-you3xie1-2",
+            "w-还-hai2-2",
+            "w-越-yue4",
+            "w-又-you4",
+            "w-一般-yi1ban1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u16-l2-use",
+            "title": {
+              "es": "Adverbios de grado",
+              "en": "Degree adverbs"
+            },
+            "body": {
+              "es": "比较, 更, 特别, 挺, 有些, 越 y 极 van delante del adjetivo y dan grado: 比较便宜 (bastante barato), 挺好看 (bastante bonito), 有些累 (algo cansado).",
+              "en": "比较, 更, 特别, 挺, 有些, 越 and 极 go before the adjective and give degree: 比较便宜 (fairly cheap), 挺好看 (quite nice), 有些累 (a bit tired)."
+            },
+            "pattern": "比较 / 挺 / 特别 / 有些 + adjective"
+          },
+          "sentenceIds": [
+            "h3-u16-l2-s1",
+            "h3-u16-l2-s2",
+            "h3-u16-l2-s3",
+            "h3-u16-l2-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.5.1-1",
+          "extraGrammarPointIds": [
+            "g25-3-6.3.3-2",
+            "g25-3-3.2.2-7"
+          ]
+        },
+        {
+          "id": "h3-u16-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Siempre y a menudo",
+            "en": "Always and often"
+          },
+          "targetWordIds": [
+            "w-总-zong3",
+            "w-总是-zong3shi4",
+            "w-常-chang2",
+            "w-常常-chang2chang2",
+            "w-才-cai2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u16-l3-use",
+            "title": {
+              "es": "Frecuencia: 总, 总是, 常常, 又",
+              "en": "Frequency: 总, 总是, 常常, 又"
+            },
+            "body": {
+              "es": "总是 y 总 significan «siempre»; 常常 y 常, «a menudo»; 又 repite algo que ya ocurrió: 他又来了. Van delante del verbo.",
+              "en": "总是 and 总 mean «always»; 常常 and 常 mean «often»; 又 repeats something that already happened: 他又来了. They go before the verb."
+            },
+            "pattern": "subject + 总是 / 常常 + verb"
+          },
+          "sentenceIds": [
+            "h3-u16-l3-s1",
+            "h3-u16-l3-s2",
+            "h3-u16-l3-s3",
+            "h3-u16-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.5.4-1",
+          "extraGrammarPointIds": [
+            "g25-3-3.2.2-4",
+            "g25-3-4-6"
+          ]
+        },
+        {
+          "id": "h3-u16-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Estimar y deber",
+            "en": "Estimating and obligation"
+          },
+          "targetWordIds": [
+            "w-大概-da4gai4",
+            "w-必须-bi4xu1",
+            "w-差不多-cha4bu5duo1",
+            "w-一定-yi1ding4",
+            "w-几乎-ji1hu1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u16-l4-use",
+            "title": {
+              "es": "Adverbios de estimación y necesidad",
+              "en": "Adverbs of estimate and necessity"
+            },
+            "body": {
+              "es": "大概 estima («más o menos»), 差不多 dice que algo casi iguala, 几乎 que casi ocurre y 必须 que es obligatorio: 你必须先做作业.",
+              "en": "大概 estimates («roughly»), 差不多 says something nearly matches, 几乎 that it nearly happens and 必须 that it is compulsory: 你必须先做作业."
+            },
+            "pattern": "大概 + number"
+          },
+          "sentenceIds": [
+            "h3-u16-l4-s1",
+            "h3-u16-l4-s2",
+            "h3-u16-l4-s3",
+            "h3-u16-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.5.6-1",
+          "extraGrammarPointIds": [
+            "g25-3-7.1-1"
+          ]
+        },
+        {
+          "id": "h3-u16-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Actitud y necesidad",
+            "en": "Attitude and need"
+          },
+          "targetWordIds": [
+            "w-当然-dang1ran2",
+            "w-不用-bu4yong4",
+            "w-不行-bu4xing2",
+            "w-不见-bu4jian4",
+            "w-最好-zui4hao3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u16-l5-use",
+            "title": {
+              "es": "Adverbios de actitud: 当然, 才, 其实",
+              "en": "Attitude adverbs: 当然, 才, 其实"
+            },
+            "body": {
+              "es": "当然 es «claro»; 才 marca que algo ocurre tarde o con dificultad (他八点才到); 其实 corrige una idea: «en realidad». Todos van delante del verbo.",
+              "en": "当然 is «of course»; 才 marks that something happens late or with difficulty (他八点才到); 其实 corrects an idea: «actually». All go before the verb."
+            },
+            "pattern": "当然 + verb"
+          },
+          "sentenceIds": [
+            "h3-u16-l5-s1",
+            "h3-u16-l5-s2",
+            "h3-u16-l5-s3",
+            "h3-u16-l5-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.5.7-1",
+          "extraGrammarPointIds": [
+            "g25-3-2.5.8-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h3-u17",
+      "slug": "topic-46",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 46,
+      "title": {
+        "es": "Preposiciones y conectores",
+        "en": "Prepositions and connectors"
+      },
+      "icon": "🔗",
+      "color": "blue",
+      "themes": [
+        "general",
+        "opinion"
+      ],
+      "requiresUnitId": "h3-u16",
+      "teacherTalk": {
+        "id": "h3-u17-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Los conectores del chino van en pareja: 只有……才…… (condición única), 只要……就…… (condición suficiente), 不但……而且…… (suma) y 虽然……可是…… (contraste). En preguntas, «o» es 还是; en afirmaciones, 或者.",
+          "en": "Chinese connectors come in pairs: 只有 … 才 … (sole condition), 只要 … 就 … (sufficient condition), 不但 … 而且 … (addition) and 虽然 … 可是 … (contrast). In questions «or» is 还是; in statements, 或者."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u17-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-17-s1",
+          "read3-17-s2",
+          "read3-17-s3",
+          "read3-17-s4",
+          "read3-17-s5",
+          "read3-17-s6",
+          "read3-17-s7"
+        ],
+        "dialogueId": "h3-u17-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u17-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Tema, dirección y fuente",
+            "en": "Topic, direction and source"
+          },
+          "targetWordIds": [
+            "w-为-wei2",
+            "w-向-xiang4",
+            "w-关于-guan1yu2",
+            "w-根据-gen1ju4",
+            "w-除了-chu2le5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u17-l1-use",
+            "title": {
+              "es": "Preposiciones: 关于 y 向",
+              "en": "Prepositions: 关于 and 向"
+            },
+            "body": {
+              "es": "关于 introduce el tema («acerca de»): 关于这件事. 向 indica la dirección o el destinatario de una acción: 向前走, 向我笑.",
+              "en": "关于 introduces the topic («about»): 关于这件事. 向 marks the direction or target of an action: 向前走, 向我笑."
+            },
+            "pattern": "关于 + topic, + comment"
+          },
+          "sentenceIds": [
+            "h3-u17-l1-s1",
+            "h3-u17-l1-s2",
+            "h3-u17-l1-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.6.1-1",
+          "extraGrammarPointIds": [
+            "g25-3-2.6.2-1",
+            "g25-3-2.6.5-1"
+          ]
+        },
+        {
+          "id": "h3-u17-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Finalidad y límites",
+            "en": "Purpose and limits"
+          },
+          "targetWordIds": [
+            "w-为了-wei4le5",
+            "w-以外-yi3wai4",
+            "w-以上-yi3shang4",
+            "w-以下-yi3xia4",
+            "w-有关-you3guan1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u17-l2-use",
+            "title": {
+              "es": "为了: para",
+              "en": "为了: in order to"
+            },
+            "body": {
+              "es": "为了 + objetivo introduce el fin de una acción: 为了学好汉语，我每天练习. El objetivo va al principio.",
+              "en": "为了 + goal introduces the purpose of an action: 为了学好汉语，我每天练习. The goal comes first."
+            },
+            "pattern": "为了 + goal, + action"
+          },
+          "sentenceIds": [
+            "h3-u17-l2-s1",
+            "h3-u17-l2-s2",
+            "h3-u17-l2-s3",
+            "h3-u17-l2-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.6.3-1",
+          "extraGrammarPointIds": [
+            "g25-3-4-1"
+          ]
+        },
+        {
+          "id": "h3-u17-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Opciones y condiciones",
+            "en": "Options and conditions"
+          },
+          "targetWordIds": [
+            "w-或-huo4",
+            "w-或者-huo4zhe3",
+            "w-只能-zhi3neng2",
+            "w-只是-zhi3shi4",
+            "w-只有-zhi3you3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u17-l3-use",
+            "title": {
+              "es": "或 y 或者: o",
+              "en": "或 and 或者: or"
+            },
+            "body": {
+              "es": "或 y 或者 unen opciones en una afirmación («o»). En preguntas se usa 还是, no 或者.",
+              "en": "或 and 或者 join options in a statement («or»). In questions use 还是, not 或者."
+            },
+            "pattern": "A 或者 B"
+          },
+          "sentenceIds": [
+            "h3-u17-l3-s1",
+            "h3-u17-l3-s2",
+            "h3-u17-l3-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.7.1-1",
+          "extraGrammarPointIds": [
+            "g25-3-6.3.2-1",
+            "g25-3-6.3.7-1",
+            "g25-3-2.5.2-1"
+          ]
+        },
+        {
+          "id": "h3-u17-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Suficiente, además y si",
+            "en": "Enough, besides and if"
+          },
+          "targetWordIds": [
+            "w-只要-zhi3yao4",
+            "w-不但-bu4dan4",
+            "w-而且-er2qie3",
+            "w-如果-ru2guo3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u17-l4-use",
+            "title": {
+              "es": "只要……就……",
+              "en": "只要 … 就 …"
+            },
+            "body": {
+              "es": "只要A，就B dice que A basta para B: 只要你来，我就高兴. A diferencia de 只有, no es la única condición.",
+              "en": "只要A，就B says A is enough for B: 只要你来，我就高兴. Unlike 只有, it is not the only condition."
+            },
+            "pattern": "只要 + condition, 就 + result"
+          },
+          "sentenceIds": [
+            "h3-u17-l4-s1",
+            "h3-u17-l4-s2",
+            "h3-u17-l4-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.3.7-2",
+          "extraGrammarPointIds": [
+            "g25-3-6.3.4-1",
+            "g25-3-6.3.6-1"
+          ]
+        },
+        {
+          "id": "h3-u17-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Contraste y simultaneidad",
+            "en": "Contrast and simultaneity"
+          },
+          "targetWordIds": [
+            "w-可-ke3",
+            "w-可是-ke3shi4",
+            "w-然后-ran2hou4",
+            "w-一边-yi1bian1",
+            "w-比如-bi3ru2",
+            "w-的话-de5hua4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u17-l5-use",
+            "title": {
+              "es": "……的话，就……",
+              "en": "… 的话, 就 …"
+            },
+            "body": {
+              "es": "的话 cierra la condición y 就 abre la consecuencia: 你累的话，就休息吧. Se puede usar con o sin 如果.",
+              "en": "的话 closes the condition and 就 opens the consequence: 你累的话，就休息吧. It can be used with or without 如果."
+            },
+            "pattern": "condition + 的话, 就 + result"
+          },
+          "sentenceIds": [
+            "h3-u17-l5-s1",
+            "h3-u17-l5-s2",
+            "h3-u17-l5-s3",
+            "h3-u17-l5-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.3.6-2",
+          "extraGrammarPointIds": [
+            "g25-3-2.8.1-1",
+            "g25-3-6.3.5-1",
+            "g25-3-6.3.3-3"
+          ]
+        }
+      ]
     }
   ]
 }

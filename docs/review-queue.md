@@ -2718,6 +2718,236 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-3-6.2.6-1` Expressing a view or attitude (lesson h3-u15-l5)
 - Culture note `h3-u15-tt`
 
+## h3-u16
+
+- `h3-u16-l1-s1` 这个比较好。
+- `h3-u16-l1-s2` 他特别喜欢音乐。
+- `h3-u16-l1-s3` 这件衣服挺好看。
+- `h3-u16-l1-s4` 天气好极了。
+- `h3-u16-l1-s5` 我更喜欢春天。
+- `g25-3-6.2.4-1-example-1` 他比我更高。
+- `g25-3-6.2.4-1-example-2` 今天比昨天还冷。
+- `g25-3-6.2.4-1-example-3` 这个比那个更便宜。
+- `g25-3-5.3.4-2-example-1` 今天热极了。
+- `g25-3-5.3.4-2-example-2` 我累坏了。
+- `g25-3-5.3.4-2-example-3` 这个蛋糕好吃极了。
+- `h3-u16-l2-s1` 我有些累。
+- `h3-u16-l2-s2` 他还没来。
+- `h3-u16-l2-s3` 他又来了。
+- `h3-u16-l2-s4` 一般我七点起床。
+- `g25-3-2.5.1-1-example-1` 这个比较便宜。
+- `g25-3-2.5.1-1-example-2` 这个电影挺好看的。
+- `g25-3-2.5.1-1-example-3` 我有些累了。
+- `g25-3-6.3.3-2-example-1` 这个菜又好吃又便宜。
+- `g25-3-6.3.3-2-example-2` 她又高又漂亮。
+- `g25-3-6.3.3-2-example-3` 他又累又饿。
+- `g25-3-3.2.2-7-example-1` 一般来说，我七点起床。
+- `g25-3-3.2.2-7-example-2` 一般来说，周末商店的人很多。
+- `g25-3-3.2.2-7-example-3` 一般来说，冬天比夏天冷。
+- `h3-u16-l3-s1` 他总是笑。
+- `h3-u16-l3-s2` 我常常看新闻。
+- `h3-u16-l3-s3` 你常去那里吗？
+- `h3-u16-l3-s4` 他八点才起床。
+- `g25-3-2.5.4-1-example-1` 他总是迟到。
+- `g25-3-2.5.4-1-example-2` 我常常去图书馆。
+- `g25-3-2.5.4-1-example-3` 他又来了。
+- `g25-3-3.2.2-4-example-1` 天气越来越热。
+- `g25-3-3.2.2-4-example-2` 我越来越喜欢汉语。
+- `g25-3-3.2.2-4-example-3` 他的汉语越来越好。
+- `g25-3-4-6-example-1` 越学越有意思。
+- `g25-3-4-6-example-2` 你越说，我越不懂。
+- `g25-3-4-6-example-3` 他越跑越快。
+- `h3-u16-l4-s1` 他大概三十岁。
+- `h3-u16-l4-s2` 我们必须走了。
+- `h3-u16-l4-s3` 这两个杯子差不多大。
+- `h3-u16-l4-s4` 你一定要来。
+- `g25-3-2.5.6-1-example-1` 我大概十点到。
+- `g25-3-2.5.6-1-example-2` 你必须先做作业。
+- `g25-3-2.5.6-1-example-3` 他几乎每天都来。
+- `g25-3-7.1-1-example-1` 这个班大概有三十个学生。
+- `g25-3-7.1-1-example-2` 他大概四十岁。
+- `g25-3-7.1-1-example-3` 这本书大概两百页。
+- `h3-u16-l5-s1` 当然可以。
+- `h3-u16-l5-s2` 不行，我不能去。
+- `h3-u16-l5-s3` 我的手机不见了。
+- `h3-u16-l5-s4` 你最好早点儿来。
+- `g25-3-2.5.7-1-example-1` 你当然可以去。
+- `g25-3-2.5.7-1-example-2` 他八点才到。
+- `g25-3-2.5.7-1-example-3` 这个题其实不难。
+- `g25-3-2.5.8-1-example-1` 你不用来了。
+- `g25-3-2.5.8-1-example-2` 这件事不用你办。
+- `g25-3-2.5.8-1-example-3` 不用说了。
+- `read3-16-s1` 我越来越喜欢运动。
+- `read3-16-s2` 一般来说，我早上六点起床，大概跑三十分钟。
+- `read3-16-s3` 我总是先喝水，再出门。
+- `read3-16-s4` 天气特别热的时候，我不用跑太久。
+- `read3-16-s5` 有时候我很累，几乎不想动。
+- `read3-16-s6` 但是我知道，越练越好。
+- `read3-16-s7` 当然，我也必须好好休息。
+- `h3-u16-dialogue-1` 你常常锻炼吗？
+- `h3-u16-dialogue-2` 我总是早上跑步。
+- `h3-u16-dialogue-3` 一般跑多长时间？
+- `h3-u16-dialogue-4` 大概三十分钟。
+- `w-有些-you3xie1-2` 有些 (yǒuxiē)
+- `w-比较-bi3jiao4` 比较 (bǐjiào)
+- `w-必须-bi4xu1` 必须 (bìxū)
+- `w-不见-bu4jian4` 不见 (bùjiàn)
+- `w-不行-bu4xing2` 不行 (bùxíng)
+- `w-不用-bu4yong4` 不用 (bùyòng)
+- `w-才-cai2` 才 (cái)
+- `w-差不多-cha4bu5duo1` 差不多 (chàbuduō)
+- `w-常-chang2` 常 (cháng)
+- `w-常常-chang2chang2` 常常 (chángcháng)
+- `w-大概-da4gai4` 大概 (dàgài)
+- `w-当然-dang1ran2` 当然 (dāngrán)
+- `w-更-geng4` 更 (gèng)
+- `w-还-hai2-2` 还 (hái)
+- `w-极-ji2` 极 (jí)
+- `w-几乎-ji1hu1` 几乎 (jīhū)
+- `w-特别-te4bie2` 特别 (tèbié)
+- `w-挺-ting3` 挺 (tǐng)
+- `w-一般-yi1ban1` 一般 (yībān)
+- `w-一定-yi1ding4` 一定 (yīdìng)
+- `w-又-you4` 又 (yòu)
+- `w-越-yue4` 越 (yuè)
+- `w-总-zong3` 总 (zǒng)
+- `w-总是-zong3shi4` 总是 (zǒngshì)
+- `w-最好-zui4hao3` 最好 (zuìhǎo)
+- Grammar `g25-3-2.5.1-1` Degree adverbs (lesson h3-u16-l2)
+- Grammar `g25-3-2.5.4-1` Frequency: 总, 总是, 常常, 又 (lesson h3-u16-l3)
+- Grammar `g25-3-2.5.6-1` Adverbs of estimate and necessity (lesson h3-u16-l4)
+- Grammar `g25-3-2.5.7-1` Attitude adverbs: 当然, 才, 其实 (lesson h3-u16-l5)
+- Grammar `g25-3-2.5.8-1` 不用: no need (lesson h3-u16-l5)
+- Grammar `g25-3-3.2.2-4` 越来越: more and more (lesson h3-u16-l3)
+- Grammar `g25-3-3.2.2-7` 一般来说: generally speaking (lesson h3-u16-l2)
+- Grammar `g25-3-4-6` 越 … 越 … (lesson h3-u16-l3)
+- Grammar `g25-3-5.3.4-2` Adjective + 极了 / 坏了 (lesson h3-u16-l1)
+- Grammar `g25-3-6.2.4-1` A比B更 / 还 + adjective (lesson h3-u16-l1)
+- Grammar `g25-3-6.3.3-2` 又 … 又 … (lesson h3-u16-l2)
+- Grammar `g25-3-7.1-1` Approximate amounts with 大概 (lesson h3-u16-l4)
+- Culture note `h3-u16-tt`
+
+## h3-u17
+
+- `h3-u17-l1-s1` 除了我，大家都来了。
+- `h3-u17-l1-s2` 关于学习，我有三个问题。
+- `h3-u17-l1-s3` 请向前看。
+- `g25-3-2.6.1-1-example-1` 关于这件事，我不知道。
+- `g25-3-2.6.1-1-example-2` 我们向前走。
+- `g25-3-2.6.1-1-example-3` 他向我笑了。
+- `g25-3-2.6.2-1-example-1` 我要向你学习汉语。
+- `g25-3-2.6.2-1-example-2` 他向老师要了一本书。
+- `g25-3-2.6.2-1-example-3` 你要向他说对不起。
+- `g25-3-2.6.5-1-example-1` 根据新闻，明天会下雨。
+- `g25-3-2.6.5-1-example-2` 根据地图，银行在前面。
+- `g25-3-2.6.5-1-example-3` 根据我的了解，他很努力。
+- `h3-u17-l2-s1` 以上的问题你都懂吗？
+- `h3-u17-l2-s2` 他的身高在一米八以下。
+- `h3-u17-l2-s3` 公园以外有一个商店。
+- `h3-u17-l2-s4` 这件事和他有关。
+- `g25-3-2.6.3-1-example-1` 为了学好汉语，我每天练习。
+- `g25-3-2.6.3-1-example-2` 他为了锻炼身体，每天骑自行车。
+- `g25-3-2.6.3-1-example-3` 为了去北京，我买了机票。
+- `g25-3-4-1-example-1` 除了汉语以外，我还学历史。
+- `g25-3-4-1-example-2` 除了他以外，大家都来了。
+- `g25-3-4-1-example-3` 除了苹果，我也喜欢香蕉。
+- `h3-u17-l3-s1` 我只能走路去。
+- `h3-u17-l3-s2` 只是我有点儿累。
+- `h3-u17-l3-s3` 只有一个人来了。
+- `g25-3-2.7.1-1-example-1` 你可以喝茶或者咖啡。
+- `g25-3-2.7.1-1-example-2` 星期六或星期天都可以。
+- `g25-3-2.7.1-1-example-3` 我想买蓝的或者白色的。
+- `g25-3-6.3.2-1-example-1` 或者你去，或者我去。
+- `g25-3-6.3.2-1-example-2` 或者坐地铁，或者骑自行车，都可以。
+- `g25-3-6.3.2-1-example-3` 或者先吃饭，或者先看电视，都可以。
+- `g25-3-6.3.7-1-example-1` 只有多练习，才能学好汉语。
+- `g25-3-6.3.7-1-example-2` 只有你来，我才高兴。
+- `g25-3-6.3.7-1-example-3` 只有休息好，才能好得快。
+- `g25-3-2.5.2-1-example-1` 我们一块儿去吧。
+- `g25-3-2.5.2-1-example-2` 这里到处都是人。
+- `g25-3-2.5.2-1-example-3` 他只是笑了。
+- `h3-u17-l4-s1` 如果你愿意，我们一起去。
+- `h3-u17-l4-s2` 他很忙，而且很累。
+- `h3-u17-l4-s3` 只要你说，我就做。
+- `g25-3-6.3.7-2-example-1` 只要你来，我就高兴。
+- `g25-3-6.3.7-2-example-2` 只要多练习，就能学好。
+- `g25-3-6.3.7-2-example-3` 只要不下雨，我们就去。
+- `g25-3-6.3.4-1-example-1` 他不但会说汉语，而且会写汉字。
+- `g25-3-6.3.4-1-example-2` 这个菜不但好吃，而且便宜。
+- `g25-3-6.3.4-1-example-3` 他不但会游泳，而且游得很快。
+- `g25-3-6.3.6-1-example-1` 如果下雨，我们就不去了。
+- `g25-3-6.3.6-1-example-2` 如果你有时间，就来我家吧。
+- `g25-3-6.3.6-1-example-3` 如果你累了，就休息一会儿。
+- `h3-u17-l5-s1` 我想去，可是没有时间。
+- `h3-u17-l5-s2` 先吃饭，然后看电视。
+- `h3-u17-l5-s3` 我喜欢水果，比如苹果、香蕉。
+- `h3-u17-l5-s4` 他一边走一边说。
+- `g25-3-6.3.6-2-example-1` 你累的话，就休息吧。
+- `g25-3-6.3.6-2-example-2` 明天下雨的话，我们就不去了。
+- `g25-3-6.3.6-2-example-3` 你想去的话，就跟我一起去。
+- `g25-3-2.8.1-1-example-1` 如果你有时间的话，来我家吧。
+- `g25-3-2.8.1-1-example-2` 你不想去的话，别去了。
+- `g25-3-2.8.1-1-example-3` 下雨的话，我们就在家里玩。
+- `g25-3-6.3.5-1-example-1` 虽然很累，可是我很高兴。
+- `g25-3-6.3.5-1-example-2` 虽然他很忙，可是还来了。
+- `g25-3-6.3.5-1-example-3` 虽然天气不好，可是我们还是去了。
+- `g25-3-6.3.3-3-example-1` 他一边吃饭，一边看电视。
+- `g25-3-6.3.3-3-example-2` 她一边走，一边听音乐。
+- `g25-3-6.3.3-3-example-3` 孩子一边哭，一边说话。
+- `read3-17-s1` 如果明天不下雨，我们就去公园。
+- `read3-17-s2` 我们一边走，一边聊天儿。
+- `read3-17-s3` 除了我以外，朋友也想去。
+- `read3-17-s4` 我们不但想看花，而且想拍照。
+- `read3-17-s5` 为了照好照片，我买了新相机。
+- `read3-17-s6` 虽然天气有点儿冷，可是大家都很开心。
+- `read3-17-s7` 只要大家在一起，就很高兴。
+- `h3-u17-dialogue-1` 明天下雨的话，我们还去吗？
+- `h3-u17-dialogue-2` 虽然下雨，可是我们还是去吧。
+- `h3-u17-dialogue-3` 为什么？
+- `h3-u17-dialogue-4` 因为只有明天我有时间。
+- `w-比如-bi3ru2` 比如 (bǐrú)
+- `w-不但-bu4dan4` 不但 (bùdàn)
+- `w-除了-chu2le5` 除了 (chúle)
+- `w-的话-de5hua4` 的话 (dehuà)
+- `w-而且-er2qie3` 而且 (érqiě)
+- `w-根据-gen1ju4` 根据 (gēnjù)
+- `w-关于-guan1yu2` 关于 (guānyú)
+- `w-或-huo4` 或 (huò)
+- `w-或者-huo4zhe3` 或者 (huòzhě)
+- `w-可-ke3` 可 (kě)
+- `w-可是-ke3shi4` 可是 (kěshì)
+- `w-然后-ran2hou4` 然后 (ránhòu)
+- `w-如果-ru2guo3` 如果 (rúguǒ)
+- `w-为-wei2` 为 (wéi)
+- `w-为了-wei4le5` 为了 (wèile)
+- `w-向-xiang4` 向 (xiàng)
+- `w-一边-yi1bian1` 一边 (yībiān)
+- `w-以上-yi3shang4` 以上 (yǐshàng)
+- `w-以外-yi3wai4` 以外 (yǐwài)
+- `w-以下-yi3xia4` 以下 (yǐxià)
+- `w-有关-you3guan1` 有关 (yǒuguān)
+- `w-只能-zhi3neng2` 只能 (zhǐnéng)
+- `w-只是-zhi3shi4` 只是 (zhǐshì)
+- `w-只要-zhi3yao4` 只要 (zhǐyào)
+- `w-只有-zhi3you3` 只有 (zhǐyǒu)
+- Grammar `g25-3-2.5.2-1` Adverbs of range: 一块儿, 到处, 只是 (lesson h3-u17-l3)
+- Grammar `g25-3-2.6.1-1` Prepositions: 关于 and 向 (lesson h3-u17-l1)
+- Grammar `g25-3-2.6.2-1` 向 + person: from whom (lesson h3-u17-l1)
+- Grammar `g25-3-2.6.3-1` 为了: in order to (lesson h3-u17-l2)
+- Grammar `g25-3-2.6.5-1` 根据: according to (lesson h3-u17-l1)
+- Grammar `g25-3-2.7.1-1` 或 and 或者: or (lesson h3-u17-l3)
+- Grammar `g25-3-2.8.1-1` 的话 as a condition marker (lesson h3-u17-l5)
+- Grammar `g25-3-4-1` 除了 … 以外, … 还 / 也 / 都 … (lesson h3-u17-l2)
+- Grammar `g25-3-6.3.2-1` 或者 …, 或者 … (lesson h3-u17-l3)
+- Grammar `g25-3-6.3.3-3` 一边 …, 一边 … (lesson h3-u17-l5)
+- Grammar `g25-3-6.3.4-1` 不但 …, 而且 … (lesson h3-u17-l4)
+- Grammar `g25-3-6.3.5-1` 虽然 …, 可是 … (lesson h3-u17-l5)
+- Grammar `g25-3-6.3.6-1` 如果 …, 就 … (lesson h3-u17-l4)
+- Grammar `g25-3-6.3.6-2` … 的话, 就 … (lesson h3-u17-l5)
+- Grammar `g25-3-6.3.7-1` 只有 … 才 … (lesson h3-u17-l3)
+- Grammar `g25-3-6.3.7-2` 只要 … 就 … (lesson h3-u17-l4)
+- Culture note `h3-u17-tt`
+
 ## ev3-u01
 
 - `ev3-u01-practice-1` 您好。您是老师吗？
@@ -3158,7 +3388,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 
 - `w-回-hui2-2` 回 (huí)
 - `w-家-jia1-2` 家 (jiā)
-- `w-有些-you3xie1-2` 有些 (yǒuxiē)
 - `w-头-tou2-2` 头 (tóu)
 - `w-安静-an1jing4` 安静 (ānjìng)
 - `w-安全-an1quan2` 安全 (ānquán)
@@ -3169,36 +3398,20 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-变成-bian4cheng2` 变成 (biànchéng)
 - `w-变化-bian4hua4` 变化 (biànhuà)
 - `w-别的-bie2de5` 别的 (biéde)
-- `w-比较-bi3jiao4` 比较 (bǐjiào)
-- `w-比如-bi3ru2` 比如 (bǐrú)
-- `w-必须-bi4xu1` 必须 (bìxū)
 - `w-不同-bu4tong2` 不同 (bùtóng)
-- `w-不但-bu4dan4` 不但 (bùdàn)
-- `w-不见-bu4jian4` 不见 (bùjiàn)
-- `w-不行-bu4xing2` 不行 (bùxíng)
-- `w-不用-bu4yong4` 不用 (bùyòng)
-- `w-才-cai2` 才 (cái)
 - `w-参加-can1jia1` 参加 (cānjiā)
 - `w-差-cha4` 差 (chà)
-- `w-差不多-cha4bu5duo1` 差不多 (chàbuduō)
-- `w-常-chang2` 常 (cháng)
 - `w-常见-chang2jian4` 常见 (chángjiàn)
 - `w-常用-chang2yong4` 常用 (chángyòng)
-- `w-常常-chang2chang2` 常常 (chángcháng)
-- `w-除了-chu2le5` 除了 (chúle)
 - `w-聪明-cong1ming5` 聪明 (cōngming)
-- `w-大概-da4gai4` 大概 (dàgài)
 - `w-带-dai4` 带 (dài)
-- `w-当然-dang1ran2` 当然 (dāngrán)
 - `w-大小-da4xiao3` 大小 (dàxiǎo)
 - `w-得-de2-2` 得 (dé)
 - `w-得到-de2dao4` 得到 (dédào)
-- `w-的话-de5hua4` 的话 (dehuà)
 - `w-得-dei3` 得 (děi)
 - `w-地-de5-2` 地 (de)
 - `w-丢-diu1` 丢 (diū)
 - `w-短-duan3` 短 (duǎn)
-- `w-而且-er2qie3` 而且 (érqiě)
 - `w-方便-fang1bian4` 方便 (fāngbiàn)
 - `w-方法-fang1fa3` 方法 (fāngfǎ)
 - `w-发生-fa1sheng1` 发生 (fāshēng)
@@ -3207,18 +3420,11 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-分开-fen1kai1` 分开 (fēnkāi)
 - `w-该-gai1` 该 (gāi)
 - `w-干-gan1` 干 (gān)
-- `w-更-geng4` 更 (gèng)
-- `w-根据-gen1ju4` 根据 (gēnjù)
-- `w-关于-guan1yu2` 关于 (guānyú)
 - `w-关注-guan1zhu4` 关注 (guānzhù)
 - `w-好多-hao3duo1` 好多 (hǎoduō)
 - `w-合适-he2shi4` 合适 (héshì)
-- `w-还-hai2-2` 还 (hái)
 - `w-欢迎-huan1ying2` 欢迎 (huānyíng)
 - `w-会-hui4-2` 会 (huì)
-- `w-或-huo4` 或 (huò)
-- `w-或者-huo4zhe3` 或者 (huòzhě)
-- `w-极-ji2` 极 (jí)
 - `w-加-jia1` 加 (jiā)
 - `w-坚持-jian1chi2` 坚持 (jiānchí)
 - `w-简单-jian3dan1` 简单 (jiǎndān)
@@ -3226,22 +3432,17 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-接-jie1` 接 (jiē)
 - `w-解决-jie3jue2` 解决 (jiějué)
 - `w-结束-jie2shu4` 结束 (jiéshù)
-- `w-几乎-ji1hu1` 几乎 (jīhū)
 - `w-机会-ji1hui4` 机会 (jīhuì)
 - `w-经过-jing1guo4` 经过 (jīngguò)
 - `w-旧-jiu4` 旧 (jiù)
-- `w-可-ke3` 可 (kě)
 - `w-可爱-ke3ai4` 可爱 (kěài)
-- `w-可是-ke3shi4` 可是 (kěshì)
 - `w-难看-nan2kan4` 难看 (nánkàn)
 - `w-难听-nan2ting1` 难听 (nántīng)
 - `w-起-qi3` 起 (qǐ)
 - `w-奇怪-qi2guai4` 奇怪 (qíguài)
 - `w-清楚-qing1chu5` 清楚 (qīngchu)
 - `w-其他-qi2ta1` 其他 (qítā)
-- `w-然后-ran2hou4` 然后 (ránhòu)
 - `w-认真-ren4zhen1` 认真 (rènzhēn)
-- `w-如果-ru2guo3` 如果 (rúguǒ)
 - `w-生活-sheng1huo2` 生活 (shēnghuó)
 - `w-声音-sheng1yin1` 声音 (shēngyīn)
 - `w-试-shi4` 试 (shì)
@@ -3249,47 +3450,26 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-收-shou1` 收 (shōu)
 - `w-受到-shou4dao4` 受到 (shòudào)
 - `w-收到-shou1dao4` 收到 (shōudào)
-- `w-特别-te4bie2` 特别 (tèbié)
-- `w-挺-ting3` 挺 (tǐng)
 - `w-听说-ting1shuo1` 听说 (tīngshuō)
 - `w-突然-tu1ran2` 突然 (tūrán)
-- `w-为-wei2` 为 (wéi)
-- `w-为了-wei4le5` 为了 (wèile)
-- `w-向-xiang4` 向 (xiàng)
 - `w-像-xiang4` 像 (xiàng)
 - `w-相信-xiang1xin4` 相信 (xiāngxìn)
 - `w-信-xin4` 信 (xìn)
 - `w-行-hang2` 行 (háng)
 - `w-需要-xu1yao4` 需要 (xūyào)
-- `w-一般-yi1ban1` 一般 (yībān)
-- `w-一边-yi1bian1` 一边 (yībiān)
-- `w-一定-yi1ding4` 一定 (yīdìng)
 - `w-应该-ying1gai1` 应该 (yīnggāi)
-- `w-以上-yi3shang4` 以上 (yǐshàng)
-- `w-以外-yi3wai4` 以外 (yǐwài)
 - `w-以为-yi3wei2` 以为 (yǐwéi)
-- `w-以下-yi3xia4` 以下 (yǐxià)
 - `w-一样-yi1yang4` 一样 (yīyàng)
 - `w-用-yong4` 用 (yòng)
-- `w-又-you4` 又 (yòu)
-- `w-有关-you3guan1` 有关 (yǒuguān)
 - `w-有名-you3ming2` 有名 (yǒumíng)
 - `w-有用-you3yong4` 有用 (yǒuyòng)
 - `w-遇到-yu4dao4` 遇到 (yùdào)
-- `w-越-yue4` 越 (yuè)
 - `w-怎么办-zen3me5ban4` 怎么办 (zěnmebàn)
 - `w-怎样-zen3yang4` 怎样 (zěnyàng)
 - `w-长-zhang3` 长 (zhǎng)
 - `w-只-zhi1-2` 只 (zhī)
-- `w-只能-zhi3neng2` 只能 (zhǐnéng)
-- `w-只是-zhi3shi4` 只是 (zhǐshì)
-- `w-只要-zhi3yao4` 只要 (zhǐyào)
-- `w-只有-zhi3you3` 只有 (zhǐyǒu)
 - `w-重要-zhong4yao4` 重要 (zhòngyào)
 - `w-主要-zhu3yao4` 主要 (zhǔyào)
-- `w-总-zong3` 总 (zǒng)
-- `w-总是-zong3shi4` 总是 (zǒngshì)
-- `w-最好-zui4hao3` 最好 (zuìhǎo)
 
 ## hsk1-mock-01
 
