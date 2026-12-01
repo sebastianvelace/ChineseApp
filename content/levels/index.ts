@@ -6,6 +6,10 @@ import hsk2Curriculum from "./hsk2-2025/curriculum.json";
 import hsk2Dialogues from "./hsk2-2025/dialogues.json";
 import hsk2Readings from "./hsk2-2025/readings.json";
 import hsk2Sentences from "./hsk2-2025/sentences.json";
+import hsk3Curriculum from "./hsk3-2025/curriculum.json";
+import hsk3Dialogues from "./hsk3-2025/dialogues.json";
+import hsk3Readings from "./hsk3-2025/readings.json";
+import hsk3Sentences from "./hsk3-2025/sentences.json";
 import ever25Curriculum from "./everyday-2025/curriculum.json";
 import ever25Dialogues from "./everyday-2025/dialogues.json";
 import ever25Readings from "./everyday-2025/readings.json";
@@ -26,6 +30,7 @@ import hsk1Sentences from "./hsk1/sentences.json";
 export const levels = [
   { curriculum: hsk25Curriculum, ...hsk25Dialogues, ...hsk25Readings, ...hsk25Sentences },
   { curriculum: hsk2Curriculum, ...hsk2Dialogues, ...hsk2Readings, ...hsk2Sentences },
+  { curriculum: hsk3Curriculum, ...hsk3Dialogues, ...hsk3Readings, ...hsk3Sentences },
   { curriculum: ever25Curriculum, ...ever25Dialogues, ...ever25Readings, ...ever25Sentences },
   { curriculum: situationsCurriculum, ...situationsDialogues, ...situationsReadings, ...situationsSentences },
   { curriculum: hsk1Curriculum, ...hsk1Dialogues, ...hsk1Readings, ...hsk1Sentences },

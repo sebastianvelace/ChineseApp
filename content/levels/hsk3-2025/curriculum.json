@@ -1,0 +1,1006 @@
+{
+  "id": "hsk3-2025",
+  "trackId": "hsk",
+  "hskLevel": 3,
+  "title": {
+    "en": "HSK 3 · 2025",
+    "es": "HSK 3 · 2025"
+  },
+  "wordCount": 507,
+  "units": [
+    {
+      "id": "h3-u01",
+      "slug": "topic-30",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 30,
+      "title": {
+        "es": "La vida en la escuela",
+        "en": "School life"
+      },
+      "icon": "🏫",
+      "color": "blue",
+      "themes": [
+        "school",
+        "study",
+        "general"
+      ],
+      "requiresUnitId": "h2-u11",
+      "teacherTalk": {
+        "id": "h3-u01-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "班级 es la clase como grupo y 年级 es el curso: 初中二年级 es segundo de secundaria. Para hablar de la escuela se usa 学期 («semestre») y 放假 («empezar vacaciones»).",
+          "en": "班级 is the class as a group and 年级 is the school year: 初中二年级 is year two of middle school. To talk about school use 学期 («term») and 放假 («to start a holiday»)."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u01-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-01-s1",
+          "read3-01-s2",
+          "read3-01-s3",
+          "read3-01-s4",
+          "read3-01-s5",
+          "read3-01-s6",
+          "read3-01-s7"
+        ],
+        "dialogueId": "h3-u01-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u01-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Clase y curso",
+            "en": "Class and year"
+          },
+          "targetWordIds": [
+            "w-班级-ban1ji2",
+            "w-初中-chu1zhong1",
+            "w-年级-nian2ji2",
+            "w-校长-xiao4zhang3",
+            "w-学期-xue2qi1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u01-l1-use",
+            "title": {
+              "es": "班级 y 年级",
+              "en": "班级 and 年级"
+            },
+            "body": {
+              "es": "班级 es el grupo de alumnos y 年级 es el curso al que van. Se dice 初中二年级 para «segundo de secundaria».",
+              "en": "班级 is the group of students and 年级 is the year they are in. Say 初中二年级 for «year two of middle school»."
+            },
+            "pattern": "初中 / 小学 + number + 年级"
+          },
+          "sentenceIds": [
+            "h3-u01-l1-s1",
+            "h3-u01-l1-s2",
+            "h3-u01-l1-s3",
+            "h3-u01-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u01-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Llegar y salir",
+            "en": "Arriving and leaving"
+          },
+          "targetWordIds": [
+            "w-迟到-chi2dao4",
+            "w-放学-fang4xue2",
+            "w-放假-fang4jia4",
+            "w-作业-zuo4ye4",
+            "w-黑板-hei1ban3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u01-l2-use",
+            "title": {
+              "es": "放假 y 放学",
+              "en": "放假 and 放学"
+            },
+            "body": {
+              "es": "放学 es salir de la escuela al terminar el día; 放假 es empezar las vacaciones.",
+              "en": "放学 is leaving school at the end of the day; 放假 is starting a holiday."
+            },
+            "pattern": "放学 / 放假"
+          },
+          "sentenceIds": [
+            "h3-u01-l2-s1",
+            "h3-u01-l2-s2",
+            "h3-u01-l2-s3",
+            "h3-u01-l2-s4",
+            "h3-u01-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u01-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Libros y alumnos",
+            "en": "Books and students"
+          },
+          "targetWordIds": [
+            "w-课本-ke4ben3",
+            "w-课文-ke4wen2",
+            "w-男生-nan2sheng1",
+            "w-女生-nv3sheng1",
+            "w-校园-xiao4yuan2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u01-l3-use",
+            "title": {
+              "es": "男生 y 女生",
+              "en": "男生 and 女生"
+            },
+            "body": {
+              "es": "男生 y 女生 son «chico» y «chica» en la escuela. 课本 es el libro de texto y 课文 es el texto de una lección.",
+              "en": "男生 and 女生 mean «boy» and «girl» at school. 课本 is the textbook and 课文 is the text of a lesson."
+            },
+            "pattern": "男生 / 女生"
+          },
+          "sentenceIds": [
+            "h3-u01-l3-s1",
+            "h3-u01-l3-s2",
+            "h3-u01-l3-s3",
+            "h3-u01-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u01-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Apuntes y diccionarios",
+            "en": "Notes and dictionaries"
+          },
+          "targetWordIds": [
+            "w-笔记-bi3ji4",
+            "w-笔记本-bi3ji4ben3",
+            "w-铅笔-qian1bi3",
+            "w-词典-ci2dian3",
+            "w-字典-zi4dian3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u01-l4-use",
+            "title": {
+              "es": "词典 y 字典",
+              "en": "词典 and 字典"
+            },
+            "body": {
+              "es": "字典 explica caracteres y 词典 explica palabras. 笔记 son los apuntes y 笔记本 es el cuaderno donde se escriben.",
+              "en": "字典 explains characters and 词典 explains words. 笔记 are notes and 笔记本 is the notebook you write them in."
+            },
+            "pattern": "在 + 笔记本 + 上 + 写"
+          },
+          "sentenceIds": [
+            "h3-u01-l4-s1",
+            "h3-u01-l4-s2",
+            "h3-u01-l4-s3",
+            "h3-u01-l4-s4",
+            "h3-u01-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u01-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Frases y páginas",
+            "en": "Sentences and pages"
+          },
+          "targetWordIds": [
+            "w-句-ju4",
+            "w-句子-ju4zi5",
+            "w-页-ye4",
+            "w-纸-zhi3",
+            "w-数学-shu4xue2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u01-l5-use",
+            "title": {
+              "es": "Repetir número y clasificador",
+              "en": "Repeating number and measure word"
+            },
+            "body": {
+              "es": "Número + clasificador repetido (一句一句, 一个一个) dice «uno por uno». Va delante del verbo y marca que la acción se hace por partes.",
+              "en": "A repeated number + measure word (一句一句, 一个一个) means «one by one». It goes before the verb and shows the action is done piece by piece."
+            },
+            "pattern": "number + measure word + number + measure word + verb"
+          },
+          "sentenceIds": [
+            "h3-u01-l5-s1",
+            "h3-u01-l5-s2",
+            "h3-u01-l5-s3",
+            "h3-u01-l5-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-3.1.1-3"
+        }
+      ]
+    },
+    {
+      "id": "h3-u02",
+      "slug": "topic-31",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 31,
+      "title": {
+        "es": "Estudiar con método",
+        "en": "Studying with method"
+      },
+      "icon": "📚",
+      "color": "blue",
+      "themes": [
+        "study",
+        "general",
+        "school"
+      ],
+      "requiresUnitId": "h3-u01",
+      "teacherTalk": {
+        "id": "h3-u02-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para decir que algo se puede o no se puede hacer, el chino pone 得 o 不 dentro del verbo: 听得懂 (se entiende al oír) y 听不懂 (no se entiende).",
+          "en": "To say something can or cannot be done, Chinese puts 得 or 不 inside the verb: 听得懂 (can follow by ear) and 听不懂 (cannot follow)."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u02-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-02-s1",
+          "read3-02-s2",
+          "read3-02-s3",
+          "read3-02-s4",
+          "read3-02-s5",
+          "read3-02-s6",
+          "read3-02-s7"
+        ],
+        "dialogueId": "h3-u02-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u02-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Notas y práctica",
+            "en": "Grades and practice"
+          },
+          "targetWordIds": [
+            "w-成绩-cheng2ji4",
+            "w-复习-fu4xi2",
+            "w-练习-lian4xi2",
+            "w-练-lian4",
+            "w-提高-ti2gao1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u02-l1-use",
+            "title": {
+              "es": "Frase verbo + 得 + complemento",
+              "en": "Verb + 得 + complement phrase"
+            },
+            "body": {
+              "es": "Un verbo con 得 y un adjetivo forma una frase que dice cómo se hace la acción o cuánto: 练得很好, 提高得很快. Funciona como predicado.",
+              "en": "A verb with 得 and an adjective forms a phrase that says how or how much the action is done: 练得很好, 提高得很快. It works as a predicate."
+            },
+            "pattern": "verb + 得 + 很 + adjective"
+          },
+          "sentenceIds": [
+            "h3-u02-l1-s1",
+            "h3-u02-l1-s2",
+            "h3-u02-l1-s3",
+            "h3-u02-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-3.1.1-2"
+        },
+        {
+          "id": "h3-u02-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Entender",
+            "en": "Understanding"
+          },
+          "targetWordIds": [
+            "w-懂得-dong3de5",
+            "w-明白-ming2bai5",
+            "w-了解-liao3jie3",
+            "w-认得-ren4de5",
+            "w-记-ji4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u02-l2-use",
+            "title": {
+              "es": "Complemento potencial: 得 / 不",
+              "en": "Potential complement: 得 / 不"
+            },
+            "body": {
+              "es": "Verbo + 得 + resultado dice que se puede lograr (听得懂); verbo + 不 + resultado dice que no se puede (听不懂). Se usa mucho con 懂, 到, 见.",
+              "en": "Verb + 得 + result says it can be done (听得懂); verb + 不 + result says it cannot (听不懂). It is common with 懂, 到, 见."
+            },
+            "pattern": "verb + 得 + result"
+          },
+          "sentenceIds": [
+            "h3-u02-l2-s1",
+            "h3-u02-l2-s2",
+            "h3-u02-l2-s3",
+            "h3-u02-l2-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-5.3.3-1"
+        },
+        {
+          "id": "h3-u02-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Responder y explicar",
+            "en": "Answering and explaining"
+          },
+          "targetWordIds": [
+            "w-回答-hui2da2",
+            "w-讲-jiang3",
+            "w-对话-dui4hua4",
+            "w-查-cha2",
+            "w-水平-shui3ping2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u02-l3-use",
+            "title": {
+              "es": "讲 y 说",
+              "en": "讲 and 说"
+            },
+            "body": {
+              "es": "讲 es contar o explicar con detalle; 说 es decir algo. 水平 es el nivel de alguien: 汉语水平.",
+              "en": "讲 is to tell or explain at length; 说 is simply to say. 水平 is someone's level: 汉语水平."
+            },
+            "pattern": "讲 + topic"
+          },
+          "sentenceIds": [
+            "h3-u02-l3-s1",
+            "h3-u02-l3-s2",
+            "h3-u02-l3-s3",
+            "h3-u02-l3-s4",
+            "h3-u02-l3-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u02-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Fácil y difícil",
+            "en": "Easy and hard"
+          },
+          "targetWordIds": [
+            "w-难-nan2",
+            "w-难题-nan2ti2",
+            "w-容易-rong2yi4",
+            "w-努力-nu3li4",
+            "w-外语-wai4yu3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u02-l4-use",
+            "title": {
+              "es": "难 y 容易",
+              "en": "难 and 容易"
+            },
+            "body": {
+              "es": "难 es difícil y 容易 es fácil. 难题 es un problema difícil. 努力 se dice de quien se esfuerza.",
+              "en": "难 is hard and 容易 is easy. 难题 is a hard problem. 努力 describes someone who makes an effort."
+            },
+            "pattern": "很 + 难 / 容易"
+          },
+          "sentenceIds": [
+            "h3-u02-l4-s1",
+            "h3-u02-l4-s2",
+            "h3-u02-l4-s3",
+            "h3-u02-l4-s4",
+            "h3-u02-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u02-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Lenguas y bibliotecas",
+            "en": "Languages and libraries"
+          },
+          "targetWordIds": [
+            "w-语言-yu3yan2",
+            "w-历史-li4shi3",
+            "w-留学-liu2xue2",
+            "w-留学生-liu2xue2sheng1",
+            "w-图书馆-tu2shu1guan3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u02-l5-use",
+            "title": {
+              "es": "留学",
+              "en": "留学"
+            },
+            "body": {
+              "es": "留学 es estudiar en el extranjero y 留学生 es el estudiante que lo hace.",
+              "en": "留学 is to study abroad and 留学生 is a student who does it."
+            },
+            "pattern": "去 + country + 留学"
+          },
+          "sentenceIds": [
+            "h3-u02-l5-s1",
+            "h3-u02-l5-s2",
+            "h3-u02-l5-s3",
+            "h3-u02-l5-s4",
+            "h3-u02-l5-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "h3-u03",
+      "slug": "topic-32",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 32,
+      "title": {
+        "es": "La casa y los muebles",
+        "en": "The home and its furniture"
+      },
+      "icon": "🏠",
+      "color": "blue",
+      "themes": [
+        "home",
+        "general"
+      ],
+      "requiresUnitId": "h3-u02",
+      "teacherTalk": {
+        "id": "h3-u03-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Con 把 se dice qué se hace con un objeto y dónde queda: 把箱子搬到二楼. El objeto ya es conocido para quien habla y para quien escucha.",
+          "en": "With 把 you say what you do to an object and where it ends up: 把箱子搬到二楼. The object is already known to both speaker and listener."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u03-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-03-s1",
+          "read3-03-s2",
+          "read3-03-s3",
+          "read3-03-s4",
+          "read3-03-s5",
+          "read3-03-s6",
+          "read3-03-s7"
+        ],
+        "dialogueId": "h3-u03-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u03-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Mudarse",
+            "en": "Moving house"
+          },
+          "targetWordIds": [
+            "w-搬-ban1",
+            "w-搬家-ban1jia1",
+            "w-房子-fang2zi5",
+            "w-屋子-wu1zi5",
+            "w-室-shi4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u03-l1-use",
+            "title": {
+              "es": "房子 y 屋子",
+              "en": "房子 and 屋子"
+            },
+            "body": {
+              "es": "房子 es el edificio o la casa entera; 屋子 es cada habitación. 室 aparece en palabras como 教室.",
+              "en": "房子 is the whole house or building; 屋子 is a single room. 室 appears in words like 教室."
+            },
+            "pattern": "一个房子 / 一个屋子"
+          },
+          "sentenceIds": [
+            "h3-u03-l1-s1",
+            "h3-u03-l1-s2",
+            "h3-u03-l1-s3",
+            "h3-u03-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u03-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Muebles y aparatos",
+            "en": "Furniture and appliances"
+          },
+          "targetWordIds": [
+            "w-沙发-sha1fa1",
+            "w-灯-deng1",
+            "w-空调-kong1tiao2",
+            "w-冰箱-bing1xiang1",
+            "w-箱子-xiang1zi5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u03-l2-use",
+            "title": {
+              "es": "Cosas de la casa",
+              "en": "Things at home"
+            },
+            "body": {
+              "es": "沙发 es una palabra prestada (sofá). 灯 es la luz o la lámpara, 空调 el aire acondicionado y 冰箱 el refrigerador.",
+              "en": "沙发 is a loanword (sofa). 灯 is the light or lamp, 空调 the air conditioner and 冰箱 the refrigerator."
+            },
+            "pattern": "开 / 关 + 灯 / 空调"
+          },
+          "sentenceIds": [
+            "h3-u03-l2-s1",
+            "h3-u03-l2-s2",
+            "h3-u03-l2-s3",
+            "h3-u03-l2-s4",
+            "h3-u03-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u03-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Poner y llevar",
+            "en": "Putting and carrying"
+          },
+          "targetWordIds": [
+            "w-楼梯-lou2ti1",
+            "w-层-ceng2",
+            "w-放-fang4",
+            "w-关-guan1",
+            "w-刷-shua1",
+            "w-把-ba3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u03-l3-use",
+            "title": {
+              "es": "把 + objeto + verbo + 在 / 到 + lugar",
+              "en": "把 + object + verb + 在 / 到 + place"
+            },
+            "body": {
+              "es": "把 saca el objeto delante del verbo para decir dónde acaba: 把书放在桌子上. El verbo lleva 在 o 到 y el lugar detrás.",
+              "en": "把 moves the object before the verb to say where it ends up: 把书放在桌子上. The verb takes 在 or 到 and the place after it."
+            },
+            "pattern": "subject + 把 + object + verb + 在 / 到 + place"
+          },
+          "sentenceIds": [
+            "h3-u03-l3-s1",
+            "h3-u03-l3-s2",
+            "h3-u03-l3-s3"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.2.1-1"
+        },
+        {
+          "id": "h3-u03-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Limpiar",
+            "en": "Cleaning"
+          },
+          "targetWordIds": [
+            "w-打扫-da3sao3",
+            "w-扫-sao3",
+            "w-干净-gan1jing4",
+            "w-脏-zang1",
+            "w-洗衣机-xi3yi1ji1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u03-l4-use",
+            "title": {
+              "es": "干净 y 脏",
+              "en": "干净 and 脏"
+            },
+            "body": {
+              "es": "干净 es limpio y 脏 es sucio. Para limpiar se usa 打扫 (la casa) y 扫 (barrer).",
+              "en": "干净 is clean and 脏 is dirty. To clean use 打扫 (the house) and 扫 (to sweep)."
+            },
+            "pattern": "打扫 + place"
+          },
+          "sentenceIds": [
+            "h3-u03-l4-s1",
+            "h3-u03-l4-s2",
+            "h3-u03-l4-s3",
+            "h3-u03-l4-s4",
+            "h3-u03-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u03-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Baño y jardín",
+            "en": "Bathroom and garden"
+          },
+          "targetWordIds": [
+            "w-洗澡-xi3zao3",
+            "w-牙刷-ya2shua1",
+            "w-卫生间-wei4sheng1jian1",
+            "w-花园-hua1yuan2",
+            "w-养-yang3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u03-l5-use",
+            "title": {
+              "es": "洗澡 y 刷牙",
+              "en": "洗澡 and 刷牙"
+            },
+            "body": {
+              "es": "洗澡 es bañarse o ducharse. 牙刷 es el cepillo de dientes. 养 sirve para criar animales y plantas.",
+              "en": "洗澡 is to take a bath or shower. 牙刷 is the toothbrush. 养 is used for raising animals and plants."
+            },
+            "pattern": "养 + animal / plant"
+          },
+          "sentenceIds": [
+            "h3-u03-l5-s1",
+            "h3-u03-l5-s2",
+            "h3-u03-l5-s3",
+            "h3-u03-l5-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "h3-u04",
+      "slug": "topic-33",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 33,
+      "title": {
+        "es": "Comer y beber",
+        "en": "Eating and drinking"
+      },
+      "icon": "🍜",
+      "color": "blue",
+      "themes": [
+        "food",
+        "general"
+      ],
+      "requiresUnitId": "h3-u03",
+      "teacherTalk": {
+        "id": "h3-u04-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Al pedir se usa 点 y un clasificador de recipiente: 一碗, 一瓶, 一杯. Para describir el punto justo de algo se dice 不A不B: 不冷不热.",
+          "en": "When ordering use 点 and a container measure word: 一碗, 一瓶, 一杯. To describe the right amount say 不A不B: 不冷不热."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u04-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-04-s1",
+          "read3-04-s2",
+          "read3-04-s3",
+          "read3-04-s4",
+          "read3-04-s5",
+          "read3-04-s6",
+          "read3-04-s7",
+          "read3-04-s8"
+        ],
+        "dialogueId": "h3-u04-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u04-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "En el restaurante",
+            "en": "At the restaurant"
+          },
+          "targetWordIds": [
+            "w-菜单-cai4dan1",
+            "w-尝-chang2",
+            "w-蛋糕-dan4gao1",
+            "w-冰激凌-bing1ji1ling2",
+            "w-冰-bing1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u04-l1-use",
+            "title": {
+              "es": "尝",
+              "en": "尝"
+            },
+            "body": {
+              "es": "尝 es probar un sabor: 你尝一下. Va con 一下 para suavizar la invitación.",
+              "en": "尝 is to taste: 你尝一下. It goes with 一下 to soften the invitation."
+            },
+            "pattern": "尝 + 一下 + food"
+          },
+          "sentenceIds": [
+            "h3-u04-l1-s1",
+            "h3-u04-l1-s2",
+            "h3-u04-l1-s3",
+            "h3-u04-l1-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u04-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Hambre, sed y sabor",
+            "en": "Hunger, thirst and taste"
+          },
+          "targetWordIds": [
+            "w-饿-e4",
+            "w-饱-bao3",
+            "w-渴-ke3",
+            "w-甜-tian2",
+            "w-新鲜-xin1xian1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u04-l2-use",
+            "title": {
+              "es": "不A不B",
+              "en": "不A不B"
+            },
+            "body": {
+              "es": "不 + adjetivo + 不 + adjetivo opuesto dice «ni muy… ni muy…», es decir, el punto justo: 不大不小, 不冷不热.",
+              "en": "不 + adjective + 不 + opposite adjective says «neither too … nor too …», the right amount: 不大不小, 不冷不热."
+            },
+            "pattern": "不 + A + 不 + B (A and B opposite)"
+          },
+          "sentenceIds": [
+            "h3-u04-l2-s1",
+            "h3-u04-l2-s2",
+            "h3-u04-l2-s3",
+            "h3-u04-l2-s4",
+            "h3-u04-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-3.2.1-1"
+        },
+        {
+          "id": "h3-u04-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Aves, frutas y dulces",
+            "en": "Chicken, fruit and sweets"
+          },
+          "targetWordIds": [
+            "w-鸡-ji1",
+            "w-西瓜-xi1gua1",
+            "w-香蕉-xiang1jiao1",
+            "w-糖-tang2",
+            "w-方便面-fang1bian4mian4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u04-l3-use",
+            "title": {
+              "es": "Frutas",
+              "en": "Fruit"
+            },
+            "body": {
+              "es": "西瓜 es sandía y 香蕉 es plátano. 糖 significa azúcar o caramelo, según el contexto.",
+              "en": "西瓜 is watermelon and 香蕉 is banana. 糖 means sugar or candy, depending on the context."
+            },
+            "pattern": "吃 + fruit"
+          },
+          "sentenceIds": [
+            "h3-u04-l3-s1",
+            "h3-u04-l3-s2",
+            "h3-u04-l3-s3",
+            "h3-u04-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u04-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Vajilla",
+            "en": "Tableware"
+          },
+          "targetWordIds": [
+            "w-碗-wan3",
+            "w-盘子-pan2zi5",
+            "w-筷子-kuai4zi5",
+            "w-勺子-shao2zi5",
+            "w-瓶子-ping2zi5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u04-l4-use",
+            "title": {
+              "es": "Clasificadores prestados: 碗, 盘",
+              "en": "Borrowed measure words: 碗, 盘"
+            },
+            "body": {
+              "es": "Algunos recipientes se usan como clasificador de lo que contienen: 一碗米饭 (un tazón de arroz), 一盘菜 (un plato de comida).",
+              "en": "Some containers serve as measure words for what they hold: 一碗米饭 (a bowl of rice), 一盘菜 (a plate of food)."
+            },
+            "pattern": "number + 碗 / 盘 + food"
+          },
+          "sentenceIds": [
+            "h3-u04-l4-s1",
+            "h3-u04-l4-s2",
+            "h3-u04-l4-s3",
+            "h3-u04-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.4.1-2"
+        },
+        {
+          "id": "h3-u04-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Bebidas y comida a domicilio",
+            "en": "Drinks and delivery"
+          },
+          "targetWordIds": [
+            "w-饮料-yin3liao4",
+            "w-矿泉水-kuang4quan2shui3",
+            "w-啤酒-pi2jiu3",
+            "w-酒-jiu3",
+            "w-外卖-wai4mai4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u04-l5-use",
+            "title": {
+              "es": "酒 y 啤酒",
+              "en": "酒 and 啤酒"
+            },
+            "body": {
+              "es": "酒 es cualquier bebida alcohólica y 啤酒 es la cerveza. 外卖 es la comida que te llevan a casa.",
+              "en": "酒 is any alcoholic drink and 啤酒 is beer. 外卖 is takeaway food delivered to you."
+            },
+            "pattern": "点 + 外卖"
+          },
+          "sentenceIds": [
+            "h3-u04-l5-s1",
+            "h3-u04-l5-s2",
+            "h3-u04-l5-s3",
+            "h3-u04-l5-s4",
+            "h3-u04-l5-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
+    }
+  ]
+}

@@ -10777,7 +10777,70 @@
       "id": "g25-3-2.4.1-2",
       "level": 3,
       "section": "2.4.1",
-      "officialText": "（2）借用名量词：碗、盘"
+      "officialText": "（2）借用名量词：碗、盘",
+      "title": {
+        "es": "Clasificadores prestados: 碗, 盘",
+        "en": "Borrowed measure words: 碗, 盘"
+      },
+      "explanation": {
+        "es": "Algunos recipientes se usan como clasificador de lo que contienen: 一碗米饭 (un tazón de arroz), 一盘菜 (un plato de comida).",
+        "en": "Some containers serve as measure words for what they hold: 一碗米饭 (a bowl of rice), 一盘菜 (a plate of food)."
+      },
+      "commonErrors": [
+        {
+          "es": "No uses 个 con comida servida: 一个米饭 no suena natural.",
+          "en": "Do not use 个 for served food: 一个米饭 does not sound natural."
+        }
+      ],
+      "patterns": [
+        "number + 碗 / 盘 + food"
+      ],
+      "examples": [
+        "g25-3-2.4.1-2-example-1",
+        "g25-3-2.4.1-2-example-2",
+        "g25-3-2.4.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u04-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.1-2-example-1",
+          "blankAt": 4,
+          "options": [
+            "碗",
+            "杯",
+            "个"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.1-2-example-2",
+          "blankAt": 4,
+          "options": [
+            "个",
+            "碗",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.4.1-2-example-3",
+          "blankAt": 4,
+          "options": [
+            "很",
+            "也",
+            "碗"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.4.1-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.4.2-1",
@@ -10897,19 +10960,208 @@
       "id": "g25-3-3.1.1-2",
       "level": 3,
       "section": "3.1.1",
-      "officialText": "动补短语2"
+      "officialText": "动补短语2",
+      "title": {
+        "es": "Frase verbo + 得 + complemento",
+        "en": "Verb + 得 + complement phrase"
+      },
+      "explanation": {
+        "es": "Un verbo con 得 y un adjetivo forma una frase que dice cómo se hace la acción o cuánto: 练得很好, 提高得很快. Funciona como predicado.",
+        "en": "A verb with 得 and an adjective forms a phrase that says how or how much the action is done: 练得很好, 提高得很快. It works as a predicate."
+      },
+      "commonErrors": [
+        {
+          "es": "No olvides 很 delante del adjetivo: 他练得好 compara, no describe.",
+          "en": "Do not drop 很 before the adjective: 他练得好 compares rather than describes."
+        }
+      ],
+      "patterns": [
+        "verb + 得 + 很 + adjective"
+      ],
+      "examples": [
+        "g25-3-3.1.1-2-example-1",
+        "g25-3-3.1.1-2-example-2",
+        "g25-3-3.1.1-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u02-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.1.1-2-example-1",
+          "blankAt": 2,
+          "options": [
+            "得",
+            "的",
+            "地"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.1.1-2-example-2",
+          "blankAt": 2,
+          "options": [
+            "地",
+            "得",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.1.1-2-example-3",
+          "blankAt": 4,
+          "options": [
+            "都",
+            "不",
+            "得"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-3.1.1-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-3.1.1-3",
       "level": 3,
       "section": "3.1.1",
-      "officialText": "数量重叠：数词+量词+数词+量词"
+      "officialText": "数量重叠：数词+量词+数词+量词",
+      "title": {
+        "es": "Repetir número y clasificador",
+        "en": "Repeating number and measure word"
+      },
+      "explanation": {
+        "es": "Número + clasificador repetido (一句一句, 一个一个) dice «uno por uno». Va delante del verbo y marca que la acción se hace por partes.",
+        "en": "A repeated number + measure word (一句一句, 一个一个) means «one by one». It goes before the verb and shows the action is done piece by piece."
+      },
+      "commonErrors": [
+        {
+          "es": "No cambies el número en la segunda parte: 一句两句 dice otra cosa.",
+          "en": "Do not change the number in the second half: 一句两句 means something else."
+        }
+      ],
+      "patterns": [
+        "number + measure word + number + measure word + verb"
+      ],
+      "examples": [
+        "g25-3-3.1.1-3-example-1",
+        "g25-3-3.1.1-3-example-2",
+        "g25-3-3.1.1-3-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u01-l5"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.1.1-3-example-1",
+          "blankAt": 1,
+          "options": [
+            "一",
+            "两",
+            "三"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.1.1-3-example-2",
+          "blankAt": 1,
+          "options": [
+            "三",
+            "一",
+            "每"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.1.1-3-example-3",
+          "blankAt": 2,
+          "options": [
+            "每",
+            "很",
+            "一"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-3.1.1-3-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-3.2.1-1",
       "level": 3,
       "section": "3.2.1",
-      "officialText": "不A 不 B"
+      "officialText": "不A 不 B",
+      "title": {
+        "es": "不A不B",
+        "en": "不A不B"
+      },
+      "explanation": {
+        "es": "不 + adjetivo + 不 + adjetivo opuesto dice «ni muy… ni muy…», es decir, el punto justo: 不大不小, 不冷不热.",
+        "en": "不 + adjective + 不 + opposite adjective says «neither too … nor too …», the right amount: 不大不小, 不冷不热."
+      },
+      "commonErrors": [
+        {
+          "es": "A y B deben ser opuestos: 不大不好 no se dice.",
+          "en": "A and B must be opposites: 不大不好 is not said."
+        }
+      ],
+      "patterns": [
+        "不 + A + 不 + B (A and B opposite)"
+      ],
+      "examples": [
+        "g25-3-3.2.1-1-example-1",
+        "g25-3-3.2.1-1-example-2",
+        "g25-3-3.2.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u04-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.1-1-example-1",
+          "blankAt": 3,
+          "options": [
+            "大",
+            "高",
+            "长"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.1-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "长",
+            "冷",
+            "快"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-3.2.1-1-example-3",
+          "blankAt": 4,
+          "options": [
+            "快",
+            "也",
+            "多"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-3.2.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-3.2.2-1",
@@ -11065,7 +11317,71 @@
       "id": "g25-3-5.3.3-1",
       "level": 3,
       "section": "5.3.3",
-      "officialText": "动词+得/不+动词/形容词"
+      "officialText": "动词+得/不+动词/形容词",
+      "title": {
+        "es": "Complemento potencial: 得 / 不",
+        "en": "Potential complement: 得 / 不"
+      },
+      "explanation": {
+        "es": "Verbo + 得 + resultado dice que se puede lograr (听得懂); verbo + 不 + resultado dice que no se puede (听不懂). Se usa mucho con 懂, 到, 见.",
+        "en": "Verb + 得 + result says it can be done (听得懂); verb + 不 + result says it cannot (听不懂). It is common with 懂, 到, 见."
+      },
+      "commonErrors": [
+        {
+          "es": "Para la forma negativa no uses 没: 听不懂, no 没听得懂.",
+          "en": "For the negative do not use 没: 听不懂, not 没听得懂."
+        }
+      ],
+      "patterns": [
+        "verb + 得 + result",
+        "verb + 不 + result"
+      ],
+      "examples": [
+        "g25-3-5.3.3-1-example-1",
+        "g25-3-5.3.3-1-example-2",
+        "g25-3-5.3.3-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u02-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.3-1-example-1",
+          "blankAt": 2,
+          "options": [
+            "得",
+            "很",
+            "也"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.3-1-example-2",
+          "blankAt": 4,
+          "options": [
+            "也",
+            "不",
+            "都"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.3.3-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "都",
+            "在",
+            "不"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-5.3.3-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-5.3.4-1",
@@ -11101,7 +11417,70 @@
       "id": "g25-3-6.2.1-1",
       "level": 3,
       "section": "6.2.1",
-      "officialText": "（1）主语+把+宾语+动词+在/到+处所"
+      "officialText": "（1）主语+把+宾语+动词+在/到+处所",
+      "title": {
+        "es": "把 + objeto + verbo + 在 / 到 + lugar",
+        "en": "把 + object + verb + 在 / 到 + place"
+      },
+      "explanation": {
+        "es": "把 saca el objeto delante del verbo para decir dónde acaba: 把书放在桌子上. El verbo lleva 在 o 到 y el lugar detrás.",
+        "en": "把 moves the object before the verb to say where it ends up: 把书放在桌子上. The verb takes 在 or 到 and the place after it."
+      },
+      "commonErrors": [
+        {
+          "es": "El verbo no puede ir solo: 把书放 está incompleto.",
+          "en": "The verb cannot stand alone: 把书放 is incomplete."
+        }
+      ],
+      "patterns": [
+        "subject + 把 + object + verb + 在 / 到 + place"
+      ],
+      "examples": [
+        "g25-3-6.2.1-1-example-1",
+        "g25-3-6.2.1-1-example-2",
+        "g25-3-6.2.1-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u03-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.1-1-example-1",
+          "blankAt": 1,
+          "options": [
+            "把",
+            "给",
+            "和"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.1-1-example-2",
+          "blankAt": 1,
+          "options": [
+            "在",
+            "把",
+            "和"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.1-1-example-3",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "也",
+            "把"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.2.1-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.2.1-2",

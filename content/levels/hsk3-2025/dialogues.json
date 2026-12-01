@@ -1,0 +1,1054 @@
+{
+  "dialogues": [
+    {
+      "id": "h3-u01-dialogue",
+      "unitId": "h3-u01",
+      "lines": [
+        {
+          "hanzi": "你是几年级的学生？",
+          "pinyin": "nǐ shì jǐ niánjí de xuésheng?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "几",
+              "wordId": "w-几-ji3",
+              "pinyin": "jǐ"
+            },
+            {
+              "kind": "word",
+              "text": "年级",
+              "wordId": "w-年级-nian2ji2",
+              "pinyin": "niánjí"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "学生",
+              "wordId": "w-学生-xue2sheng5",
+              "pinyin": "xuésheng"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Which year are you in?",
+            "es": "¿En qué curso estás?"
+          },
+          "review": "pending",
+          "id": "h3-u01-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我是初中二年级的。",
+          "pinyin": "wǒ shì chūzhōng èr niánjí de.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "初中",
+              "wordId": "w-初中-chu1zhong1",
+              "pinyin": "chūzhōng"
+            },
+            {
+              "kind": "word",
+              "text": "二",
+              "wordId": "w-二-er4",
+              "pinyin": "èr"
+            },
+            {
+              "kind": "word",
+              "text": "年级",
+              "wordId": "w-年级-nian2ji2",
+              "pinyin": "niánjí"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I am in the second year of middle school.",
+            "es": "Estoy en segundo de secundaria."
+          },
+          "review": "pending",
+          "id": "h3-u01-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "你们班有多少个学生？",
+          "pinyin": "nǐmen bān yǒu duōshao gè xuésheng?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你们",
+              "wordId": "w-你们-ni3men5",
+              "pinyin": "nǐmen"
+            },
+            {
+              "kind": "word",
+              "text": "班",
+              "wordId": "w-班-ban1",
+              "pinyin": "bān"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "多少",
+              "wordId": "w-多少-duo1shao5",
+              "pinyin": "duōshao"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "学生",
+              "wordId": "w-学生-xue2sheng5",
+              "pinyin": "xuésheng"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "How many students are in your class?",
+            "es": "¿Cuántos alumnos hay en tu clase?"
+          },
+          "review": "pending",
+          "id": "h3-u01-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "四十个，男生二十个，女生二十个。",
+          "pinyin": "sì shí gè, nánshēng èr shí gè, nǚshēng èr shí gè.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "四",
+              "wordId": "w-四-si4",
+              "pinyin": "sì"
+            },
+            {
+              "kind": "word",
+              "text": "十",
+              "wordId": "w-十-shi2",
+              "pinyin": "shí"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "男生",
+              "wordId": "w-男生-nan2sheng1",
+              "pinyin": "nánshēng"
+            },
+            {
+              "kind": "word",
+              "text": "二",
+              "wordId": "w-二-er4",
+              "pinyin": "èr"
+            },
+            {
+              "kind": "word",
+              "text": "十",
+              "wordId": "w-十-shi2",
+              "pinyin": "shí"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "女生",
+              "wordId": "w-女生-nv3sheng1",
+              "pinyin": "nǚshēng"
+            },
+            {
+              "kind": "word",
+              "text": "二",
+              "wordId": "w-二-er4",
+              "pinyin": "èr"
+            },
+            {
+              "kind": "word",
+              "text": "十",
+              "wordId": "w-十-shi2",
+              "pinyin": "shí"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Forty: twenty boys and twenty girls.",
+            "es": "Cuarenta: veinte chicos y veinte chicas."
+          },
+          "review": "pending",
+          "id": "h3-u01-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u02-dialogue",
+      "unitId": "h3-u02",
+      "lines": [
+        {
+          "hanzi": "你的汉语说得很好，你是怎么练习的？",
+          "pinyin": "nǐ de Hànyǔ shuō dé hěn hǎo, nǐ shì zěnme liànxí de?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "汉语",
+              "wordId": "w-汉语-han4yu3",
+              "pinyin": "Hànyǔ"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "wordId": "w-说-shuo1",
+              "pinyin": "shuō"
+            },
+            {
+              "kind": "word",
+              "text": "得",
+              "wordId": "w-得-de2",
+              "pinyin": "dé"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "wordId": "w-是-shi4",
+              "pinyin": "shì"
+            },
+            {
+              "kind": "word",
+              "text": "怎么",
+              "wordId": "w-怎么-zen3me5",
+              "pinyin": "zěnme"
+            },
+            {
+              "kind": "word",
+              "text": "练习",
+              "wordId": "w-练习-lian4xi2",
+              "pinyin": "liànxí"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "You speak Chinese very well; how do you practise?",
+            "es": "Hablas muy bien chino, ¿cómo practicas?"
+          },
+          "review": "pending",
+          "id": "h3-u02-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我每天听一个小时，也跟留学生一起练习。",
+          "pinyin": "wǒ měi tiān tīng yí gè xiǎoshí, yě gēn liúxuéshēng yìqǐ liànxí.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "每",
+              "wordId": "w-每-mei3",
+              "pinyin": "měi"
+            },
+            {
+              "kind": "word",
+              "text": "天",
+              "wordId": "w-天-tian1",
+              "pinyin": "tiān"
+            },
+            {
+              "kind": "word",
+              "text": "听",
+              "wordId": "w-听-ting1",
+              "pinyin": "tīng"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "小时",
+              "wordId": "w-小时-xiao3shi2",
+              "pinyin": "xiǎoshí"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "也",
+              "wordId": "w-也-ye3",
+              "pinyin": "yě"
+            },
+            {
+              "kind": "word",
+              "text": "跟",
+              "wordId": "w-跟-gen1",
+              "pinyin": "gēn"
+            },
+            {
+              "kind": "word",
+              "text": "留学生",
+              "wordId": "w-留学生-liu2xue2sheng1",
+              "pinyin": "liúxuéshēng"
+            },
+            {
+              "kind": "word",
+              "text": "一起",
+              "wordId": "w-一起-yi1qi3",
+              "pinyin": "yìqǐ"
+            },
+            {
+              "kind": "word",
+              "text": "练习",
+              "wordId": "w-练习-lian4xi2",
+              "pinyin": "liànxí"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I listen for an hour a day and also practise with international students.",
+            "es": "Escucho una hora al día y también practico con estudiantes extranjeros."
+          },
+          "review": "pending",
+          "id": "h3-u02-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "你听得懂吗？",
+          "pinyin": "nǐ tīng dé dǒng ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "听",
+              "wordId": "w-听-ting1",
+              "pinyin": "tīng"
+            },
+            {
+              "kind": "word",
+              "text": "得",
+              "wordId": "w-得-de2",
+              "pinyin": "dé"
+            },
+            {
+              "kind": "word",
+              "text": "懂",
+              "wordId": "w-懂-dong3",
+              "pinyin": "dǒng"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Can you follow?",
+            "es": "¿Lo entiendes?"
+          },
+          "review": "pending",
+          "id": "h3-u02-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "慢的听得懂，快的还听不懂。",
+          "pinyin": "màn de tīng dé dǒng, kuài de hái tīng bù dǒng.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "慢",
+              "wordId": "w-慢-man4",
+              "pinyin": "màn"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "听",
+              "wordId": "w-听-ting1",
+              "pinyin": "tīng"
+            },
+            {
+              "kind": "word",
+              "text": "得",
+              "wordId": "w-得-de2",
+              "pinyin": "dé"
+            },
+            {
+              "kind": "word",
+              "text": "懂",
+              "wordId": "w-懂-dong3",
+              "pinyin": "dǒng"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "快",
+              "wordId": "w-快-kuai4",
+              "pinyin": "kuài"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "wordId": "w-的-de5",
+              "pinyin": "de"
+            },
+            {
+              "kind": "word",
+              "text": "还",
+              "wordId": "w-还-hai2",
+              "pinyin": "hái"
+            },
+            {
+              "kind": "word",
+              "text": "听",
+              "wordId": "w-听-ting1",
+              "pinyin": "tīng"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "wordId": "w-不-bu4",
+              "pinyin": "bù"
+            },
+            {
+              "kind": "word",
+              "text": "懂",
+              "wordId": "w-懂-dong3",
+              "pinyin": "dǒng"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I can follow the slow ones, but not yet the fast ones.",
+            "es": "Lo lento lo entiendo; lo rápido todavía no."
+          },
+          "review": "pending",
+          "id": "h3-u02-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u03-dialogue",
+      "unitId": "h3-u03",
+      "lines": [
+        {
+          "hanzi": "你们搬家了吗？",
+          "pinyin": "nǐmen bānjiā le ma?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你们",
+              "wordId": "w-你们-ni3men5",
+              "pinyin": "nǐmen"
+            },
+            {
+              "kind": "word",
+              "text": "搬家",
+              "wordId": "w-搬家-ban1jia1",
+              "pinyin": "bānjiā"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "wordId": "w-吗-ma5",
+              "pinyin": "ma"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "Have you moved house?",
+            "es": "¿Ya se mudaron?"
+          },
+          "review": "pending",
+          "id": "h3-u03-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "搬了，新房子有三个屋子，还有一个花园。",
+          "pinyin": "bān le, xīn fángzi yǒu sān gè wūzi, hái yǒu yí gè huāyuán.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "搬",
+              "wordId": "w-搬-ban1",
+              "pinyin": "bān"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "新",
+              "wordId": "w-新-xin1",
+              "pinyin": "xīn"
+            },
+            {
+              "kind": "word",
+              "text": "房子",
+              "wordId": "w-房子-fang2zi5",
+              "pinyin": "fángzi"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "三",
+              "wordId": "w-三-san1",
+              "pinyin": "sān"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "屋子",
+              "wordId": "w-屋子-wu1zi5",
+              "pinyin": "wūzi"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "还",
+              "wordId": "w-还-hai2",
+              "pinyin": "hái"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "wordId": "w-有-you3",
+              "pinyin": "yǒu"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yí"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "wordId": "w-个-ge4",
+              "pinyin": "gè"
+            },
+            {
+              "kind": "word",
+              "text": "花园",
+              "wordId": "w-花园-hua1yuan2",
+              "pinyin": "huāyuán"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Yes, the new house has three rooms and a garden.",
+            "es": "Sí, la casa nueva tiene tres habitaciones y un jardín."
+          },
+          "review": "pending",
+          "id": "h3-u03-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "太好了！",
+          "pinyin": "tài hǎo le!",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "太",
+              "wordId": "w-太-tai4",
+              "pinyin": "tài"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "wordId": "w-好-hao3",
+              "pinyin": "hǎo"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "wordId": "w-了-le5",
+              "pinyin": "le"
+            },
+            {
+              "kind": "punct",
+              "text": "！"
+            }
+          ],
+          "translation": {
+            "en": "That is great!",
+            "es": "¡Qué bien!"
+          },
+          "review": "pending",
+          "id": "h3-u03-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "星期六来我家玩吧。",
+          "pinyin": "xīngqī liù lái wǒ jiā wán ba.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "星期",
+              "wordId": "w-星期-xing1qi1",
+              "pinyin": "xīngqī"
+            },
+            {
+              "kind": "word",
+              "text": "六",
+              "wordId": "w-六-liu4",
+              "pinyin": "liù"
+            },
+            {
+              "kind": "word",
+              "text": "来",
+              "wordId": "w-来-lai2",
+              "pinyin": "lái"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "wordId": "w-家-jia1",
+              "pinyin": "jiā"
+            },
+            {
+              "kind": "word",
+              "text": "玩",
+              "wordId": "w-玩-wan2",
+              "pinyin": "wán"
+            },
+            {
+              "kind": "word",
+              "text": "吧",
+              "wordId": "w-吧-ba5",
+              "pinyin": "ba"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Come to my place on Saturday.",
+            "es": "Ven a mi casa el sábado."
+          },
+          "review": "pending",
+          "id": "h3-u03-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "h3-u04-dialogue",
+      "unitId": "h3-u04",
+      "lines": [
+        {
+          "hanzi": "你想吃什么？",
+          "pinyin": "nǐ xiǎng chī shénme?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "wordId": "w-吃-chi1",
+              "pinyin": "chī"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "wordId": "w-什么-shen2me5",
+              "pinyin": "shénme"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "What would you like to eat?",
+            "es": "¿Qué quieres comer?"
+          },
+          "review": "pending",
+          "id": "h3-u04-dialogue-1",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "我很饿，请给我一碗面条。",
+          "pinyin": "wǒ hěn è, qǐng gěi wǒ yì wǎn miàn tiáo.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "wordId": "w-很-hen3",
+              "pinyin": "hěn"
+            },
+            {
+              "kind": "word",
+              "text": "饿",
+              "wordId": "w-饿-e4",
+              "pinyin": "è"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "请",
+              "wordId": "w-请-qing3",
+              "pinyin": "qǐng"
+            },
+            {
+              "kind": "word",
+              "text": "给",
+              "wordId": "w-给-gei3",
+              "pinyin": "gěi"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "wordId": "w-我-wo3",
+              "pinyin": "wǒ"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "wordId": "w-一-yi1",
+              "pinyin": "yì"
+            },
+            {
+              "kind": "word",
+              "text": "碗",
+              "wordId": "w-碗-wan3",
+              "pinyin": "wǎn"
+            },
+            {
+              "kind": "word",
+              "text": "面",
+              "wordId": "w-面-mian4",
+              "pinyin": "miàn"
+            },
+            {
+              "kind": "word",
+              "text": "条",
+              "wordId": "w-条-tiao2",
+              "pinyin": "tiáo"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "I am very hungry; please give me a bowl of noodles.",
+            "es": "Tengo mucha hambre; deme un tazón de fideos, por favor."
+          },
+          "review": "pending",
+          "id": "h3-u04-dialogue-2",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        },
+        {
+          "hanzi": "你想喝什么饮料？",
+          "pinyin": "nǐ xiǎng hē shénme yǐnliào?",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "你",
+              "wordId": "w-你-ni3",
+              "pinyin": "nǐ"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "wordId": "w-想-xiang3",
+              "pinyin": "xiǎng"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "wordId": "w-喝-he1",
+              "pinyin": "hē"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "wordId": "w-什么-shen2me5",
+              "pinyin": "shénme"
+            },
+            {
+              "kind": "word",
+              "text": "饮料",
+              "wordId": "w-饮料-yin3liao4",
+              "pinyin": "yǐnliào"
+            },
+            {
+              "kind": "punct",
+              "text": "？"
+            }
+          ],
+          "translation": {
+            "en": "What drink would you like?",
+            "es": "¿Qué bebida quieres?"
+          },
+          "review": "pending",
+          "id": "h3-u04-dialogue-3",
+          "level": "hsk3-2025",
+          "speaker": "A"
+        },
+        {
+          "hanzi": "矿泉水，谢谢。",
+          "pinyin": "kuàngquánshuǐ, xièxie.",
+          "tokens": [
+            {
+              "kind": "word",
+              "text": "矿泉水",
+              "wordId": "w-矿泉水-kuang4quan2shui3",
+              "pinyin": "kuàngquánshuǐ"
+            },
+            {
+              "kind": "punct",
+              "text": "，"
+            },
+            {
+              "kind": "word",
+              "text": "谢谢",
+              "wordId": "w-谢谢-xie4xie5",
+              "pinyin": "xièxie"
+            },
+            {
+              "kind": "punct",
+              "text": "。"
+            }
+          ],
+          "translation": {
+            "en": "Mineral water, thanks.",
+            "es": "Agua mineral, gracias."
+          },
+          "review": "pending",
+          "id": "h3-u04-dialogue-4",
+          "level": "hsk3-2025",
+          "speaker": "B"
+        }
+      ]
+    }
+  ]
+}

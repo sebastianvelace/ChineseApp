@@ -1645,6 +1645,280 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Reading check `read2-11` 他们每个星期去运动几次？ (choices: 三次 / 两次 / 一次)
 - Reading check `read2-25` 说话的人明年想做什么？ (choices: 去外国旅游 / 在家教书 / 再回北京工作)
 
+## h3-u01
+
+- `h3-u01-l1-s1` 我们班级有四十个学生。
+- `h3-u01-l1-s2` 他是初中二年级的学生。
+- `h3-u01-l1-s3` 校长今天跟我们说话。
+- `h3-u01-l1-s4` 新学期开始了。
+- `h3-u01-l2-s1` 我今天上课迟到了。
+- `h3-u01-l2-s2` 放学了，我们一起回家。
+- `h3-u01-l2-s3` 下个星期放假，你想去哪儿？
+- `h3-u01-l2-s4` 老师在黑板上写了作业。
+- `h3-u01-l2-s5` 今天的作业很多。
+- `h3-u01-l3-s1` 请打开你的课本。
+- `h3-u01-l3-s2` 这个课文很有意思。
+- `h3-u01-l3-s3` 我们班有二十个男生，十五个女生。
+- `h3-u01-l3-s4` 校园里的花很漂亮。
+- `h3-u01-l4-s1` 我在笔记本上写笔记。
+- `h3-u01-l4-s2` 这是我的铅笔。
+- `h3-u01-l4-s3` 请你看一下我的笔记。
+- `h3-u01-l4-s4` 我想买一本词典。
+- `h3-u01-l4-s5` 字典里有很多汉字。
+- `h3-u01-l5-s1` 这个句子很长。
+- `h3-u01-l5-s2` 请在纸上写汉字。
+- `h3-u01-l5-s3` 我的数学课本在这儿。
+- `h3-u01-l5-s4` 这一页有两个句子。
+- `g25-3-3.1.1-3-example-1` 请一句一句读。
+- `g25-3-3.1.1-3-example-2` 我一页一页看课本。
+- `g25-3-3.1.1-3-example-3` 同学们一个一个来。
+- `read3-01-s1` 我叫李明，是初中二年级的学生。
+- `read3-01-s2` 新学期开始了，我们班有四十个学生。
+- `read3-01-s3` 男生有二十个，女生也有二十个。
+- `read3-01-s4` 校长今天在校园里跟我们说话，他说新学期大家要好好学习。
+- `read3-01-s5` 我的课本、笔记本和铅笔都在书包里。
+- `read3-01-s6` 今天的作业不多，要写三个句子。
+- `read3-01-s7` 放学了，我和同学们一起回家。
+- `h3-u01-dialogue-1` 你是几年级的学生？
+- `h3-u01-dialogue-2` 我是初中二年级的。
+- `h3-u01-dialogue-3` 你们班有多少个学生？
+- `h3-u01-dialogue-4` 四十个，男生二十个，女生二十个。
+- `w-班级-ban1ji2` 班级 (bānjí)
+- `w-笔记-bi3ji4` 笔记 (bǐjì)
+- `w-笔记本-bi3ji4ben3` 笔记本 (bǐjìběn)
+- `w-迟到-chi2dao4` 迟到 (chídào)
+- `w-初中-chu1zhong1` 初中 (chūzhōng)
+- `w-词典-ci2dian3` 词典 (cídiǎn)
+- `w-放假-fang4jia4` 放假 (fàngjià)
+- `w-放学-fang4xue2` 放学 (fàngxué)
+- `w-黑板-hei1ban3` 黑板 (hēibǎn)
+- `w-句-ju4` 句 (jù)
+- `w-句子-ju4zi5` 句子 (jùzi)
+- `w-课本-ke4ben3` 课本 (kèběn)
+- `w-课文-ke4wen2` 课文 (kèwén)
+- `w-男生-nan2sheng1` 男生 (nánshēng)
+- `w-年级-nian2ji2` 年级 (niánjí)
+- `w-女生-nv3sheng1` 女生 (nǚshēng)
+- `w-铅笔-qian1bi3` 铅笔 (qiānbǐ)
+- `w-数学-shu4xue2` 数学 (shùxué)
+- `w-校园-xiao4yuan2` 校园 (xiàoyuán)
+- `w-校长-xiao4zhang3` 校长 (xiàozhǎng)
+- `w-学期-xue2qi1` 学期 (xuéqī)
+- `w-页-ye4` 页 (yè)
+- `w-纸-zhi3` 纸 (zhǐ)
+- `w-字典-zi4dian3` 字典 (zìdiǎn)
+- `w-作业-zuo4ye4` 作业 (zuòyè)
+- Grammar `g25-3-3.1.1-3` Repeating number and measure word (lesson h3-u01-l5)
+- Culture note `h3-u01-tt`
+
+## h3-u02
+
+- `h3-u02-l1-s1` 我的成绩很好。
+- `h3-u02-l1-s2` 请你复习课文。
+- `h3-u02-l1-s3` 我每天练习写汉字。
+- `h3-u02-l1-s4` 我想提高我的汉语。
+- `g25-3-3.1.1-2-example-1` 他练得很好。
+- `g25-3-3.1.1-2-example-2` 她复习得很快。
+- `g25-3-3.1.1-2-example-3` 我的成绩提高得很快。
+- `h3-u02-l2-s1` 我不明白这个句子。
+- `h3-u02-l2-s2` 你了解中国吗？
+- `h3-u02-l2-s3` 我认得这个字。
+- `h3-u02-l2-s4` 我记得他的名字。
+- `g25-3-5.3.3-1-example-1` 老师说得慢，我听得懂。
+- `g25-3-5.3.3-1-example-2` 这个句子我看不懂。
+- `g25-3-5.3.3-1-example-3` 我听不懂这个句子。
+- `h3-u02-l3-s1` 请回答我的问题。
+- `h3-u02-l3-s2` 老师给我们讲课文。
+- `h3-u02-l3-s3` 我们练习汉语对话。
+- `h3-u02-l3-s4` 你可以查词典。
+- `h3-u02-l3-s5` 他的汉语水平很高。
+- `h3-u02-l4-s1` 这个题很难。
+- `h3-u02-l4-s2` 这是一个难题。
+- `h3-u02-l4-s3` 学汉语不太容易，要努力。
+- `h3-u02-l4-s4` 他很努力，汉语也说得很好。
+- `h3-u02-l4-s5` 我想学一门外语。
+- `h3-u02-l5-s1` 汉语是中国的语言。
+- `h3-u02-l5-s2` 我喜欢学中国历史。
+- `h3-u02-l5-s3` 他想去中国留学。
+- `h3-u02-l5-s4` 这个留学生是我的同学。
+- `h3-u02-l5-s5` 图书馆在学校里面。
+- `read3-02-s1` 我想去中国留学，所以每天都在努力学习汉语。
+- `read3-02-s2` 早上我去图书馆，在那儿复习课文，练习写汉字。
+- `read3-02-s3` 老师说，我的汉语水平提高得很快，成绩也很好。
+- `read3-02-s4` 有的句子很难，我看不懂的时候，就去查词典。
+- `read3-02-s5` 有一次，我不明白一个词的意思，就问中国同学。
+- `read3-02-s6` 他给我讲了一会儿，我听懂了。
+- `read3-02-s7` 学习汉语不容易，但是我觉得很有意思。
+- `h3-u02-dialogue-1` 你的汉语说得很好，你是怎么练习的？
+- `h3-u02-dialogue-2` 我每天听一个小时，也跟留学生一起练习。
+- `h3-u02-dialogue-3` 你听得懂吗？
+- `h3-u02-dialogue-4` 慢的听得懂，快的还听不懂。
+- `w-查-cha2` 查 (chá)
+- `w-成绩-cheng2ji4` 成绩 (chéngjì)
+- `w-懂得-dong3de5` 懂得 (dǒngde)
+- `w-对话-dui4hua4` 对话 (duìhuà)
+- `w-复习-fu4xi2` 复习 (fùxí)
+- `w-回答-hui2da2` 回答 (huídá)
+- `w-记-ji4` 记 (jì)
+- `w-讲-jiang3` 讲 (jiǎng)
+- `w-练-lian4` 练 (liàn)
+- `w-练习-lian4xi2` 练习 (liànxí)
+- `w-了解-liao3jie3` 了解 (liǎojiě)
+- `w-历史-li4shi3` 历史 (lìshǐ)
+- `w-留学-liu2xue2` 留学 (liúxué)
+- `w-留学生-liu2xue2sheng1` 留学生 (liúxuéshēng)
+- `w-明白-ming2bai5` 明白 (míngbai)
+- `w-难-nan2` 难 (nán)
+- `w-难题-nan2ti2` 难题 (nántí)
+- `w-努力-nu3li4` 努力 (nǔlì)
+- `w-认得-ren4de5` 认得 (rènde)
+- `w-容易-rong2yi4` 容易 (róngyì)
+- `w-水平-shui3ping2` 水平 (shuǐpíng)
+- `w-提高-ti2gao1` 提高 (tígāo)
+- `w-图书馆-tu2shu1guan3` 图书馆 (túshūguǎn)
+- `w-外语-wai4yu3` 外语 (wàiyǔ)
+- `w-语言-yu3yan2` 语言 (yǔyán)
+- Grammar `g25-3-3.1.1-2` Verb + 得 + complement phrase (lesson h3-u02-l1)
+- Grammar `g25-3-5.3.3-1` Potential complement: 得 / 不 (lesson h3-u02-l2)
+- Culture note `h3-u02-tt`
+
+## h3-u03
+
+- `h3-u03-l1-s1` 我们下个月搬家。
+- `h3-u03-l1-s2` 这个房子很大，有三个屋子。
+- `h3-u03-l1-s3` 新房子离学校很近。
+- `h3-u03-l1-s4` 搬家的时候，妈妈很忙。
+- `h3-u03-l2-s1` 屋子里有一个沙发。
+- `h3-u03-l2-s2` 桌子上有一个灯。
+- `h3-u03-l2-s3` 今天很热，我们开空调吧。
+- `h3-u03-l2-s4` 冰箱里有水和苹果。
+- `h3-u03-l2-s5` 箱子里有我的衣服。
+- `h3-u03-l3-s1` 楼梯在屋子的左边。
+- `h3-u03-l3-s2` 我家住在二层。
+- `h3-u03-l3-s3` 请把门关上。
+- `g25-3-6.2.1-1-example-1` 请把书放在桌子上。
+- `g25-3-6.2.1-1-example-2` 我把箱子搬到二楼。
+- `g25-3-6.2.1-1-example-3` 他把衣服放在沙发上。
+- `h3-u03-l4-s1` 星期六我打扫屋子。
+- `h3-u03-l4-s2` 屋子很干净。
+- `h3-u03-l4-s3` 这件衣服很脏，要洗一下。
+- `h3-u03-l4-s4` 洗衣机在屋子里。
+- `h3-u03-l4-s5` 我在扫地。
+- `h3-u03-l5-s1` 我每天晚上洗澡。
+- `h3-u03-l5-s2` 卫生间在那边。
+- `h3-u03-l5-s3` 房子后面有一个花园。
+- `h3-u03-l5-s4` 我家养了一条小狗。
+- `read3-03-s1` 上个月我们搬家了，新房子在二层。
+- `read3-03-s2` 屋子里有沙发、冰箱和空调，房子后面还有一个花园。
+- `read3-03-s3` 搬家的时候，爸爸把箱子搬到屋子里，我把书放在桌子上。
+- `read3-03-s4` 妈妈在打扫屋子，她说新房子要干净。
+- `read3-03-s5` 我去洗澡，洗完看了一会儿电视。
+- `read3-03-s6` 晚上我们在花园里坐了很长时间。
+- `read3-03-s7` 我很喜欢新家。
+- `h3-u03-dialogue-1` 你们搬家了吗？
+- `h3-u03-dialogue-2` 搬了，新房子有三个屋子，还有一个花园。
+- `h3-u03-dialogue-3` 太好了！
+- `h3-u03-dialogue-4` 星期六来我家玩吧。
+- `w-把-ba3` 把 (bǎ)
+- `w-搬-ban1` 搬 (bān)
+- `w-搬家-ban1jia1` 搬家 (bānjiā)
+- `w-冰箱-bing1xiang1` 冰箱 (bīngxiāng)
+- `w-层-ceng2` 层 (céng)
+- `w-打扫-da3sao3` 打扫 (dǎsǎo)
+- `w-灯-deng1` 灯 (dēng)
+- `w-放-fang4` 放 (fàng)
+- `w-房子-fang2zi5` 房子 (fángzi)
+- `w-干净-gan1jing4` 干净 (gānjìng)
+- `w-关-guan1` 关 (guān)
+- `w-花园-hua1yuan2` 花园 (huāyuán)
+- `w-空调-kong1tiao2` 空调 (kōngtiáo)
+- `w-楼梯-lou2ti1` 楼梯 (lóutī)
+- `w-扫-sao3` 扫 (sǎo)
+- `w-沙发-sha1fa1` 沙发 (shāfā)
+- `w-室-shi4` 室 (shì)
+- `w-刷-shua1` 刷 (shuā)
+- `w-卫生间-wei4sheng1jian1` 卫生间 (wèishēngjiān)
+- `w-屋子-wu1zi5` 屋子 (wūzi)
+- `w-箱子-xiang1zi5` 箱子 (xiāngzi)
+- `w-洗衣机-xi3yi1ji1` 洗衣机 (xǐyījī)
+- `w-洗澡-xi3zao3` 洗澡 (xǐzǎo)
+- `w-养-yang3` 养 (yǎng)
+- `w-牙刷-ya2shua1` 牙刷 (yáshuā)
+- `w-脏-zang1` 脏 (zāng)
+- Grammar `g25-3-6.2.1-1` 把 + object + verb + 在 / 到 + place (lesson h3-u03-l3)
+- Culture note `h3-u03-tt`
+
+## h3-u04
+
+- `h3-u04-l1-s1` 请给我看一下菜单。
+- `h3-u04-l1-s2` 你尝一下这个蛋糕。
+- `h3-u04-l1-s3` 我想吃冰激凌。
+- `h3-u04-l1-s4` 这杯水里有冰。
+- `h3-u04-l2-s1` 我很饿，想吃饭。
+- `h3-u04-l2-s2` 我吃饱了。
+- `h3-u04-l2-s3` 我很渴，想喝水。
+- `h3-u04-l2-s4` 这个蛋糕很甜。
+- `h3-u04-l2-s5` 这里的菜很新鲜。
+- `g25-3-3.2.1-1-example-1` 这个房子不大不小。
+- `g25-3-3.2.1-1-example-2` 这杯茶不冷不热，很好喝。
+- `g25-3-3.2.1-1-example-3` 你吃得不多不少，很好。
+- `h3-u04-l3-s1` 我喜欢吃鸡。
+- `h3-u04-l3-s2` 我喜欢吃西瓜和香蕉。
+- `h3-u04-l3-s3` 你吃糖吗？
+- `h3-u04-l3-s4` 我今天晚上吃方便面。
+- `h3-u04-l4-s1` 桌子上有一个盘子。
+- `h3-u04-l4-s2` 筷子在桌子上。
+- `h3-u04-l4-s3` 请给我一个勺子。
+- `h3-u04-l4-s4` 这个瓶子里有水。
+- `g25-3-2.4.1-2-example-1` 我吃了两碗米饭。
+- `g25-3-2.4.1-2-example-2` 请给我一碗面条。
+- `g25-3-2.4.1-2-example-3` 他喝了三碗茶。
+- `h3-u04-l5-s1` 你想喝什么饮料？
+- `h3-u04-l5-s2` 我喝矿泉水。
+- `h3-u04-l5-s3` 他不喝酒。
+- `h3-u04-l5-s4` 我们喝啤酒吧。
+- `h3-u04-l5-s5` 我们点外卖吧。
+- `read3-04-s1` 今天晚上我和朋友去饭馆吃饭。
+- `read3-04-s2` 我们很饿，看了一下菜单。
+- `read3-04-s3` 我点了一碗米饭和一些鱼，朋友点了一碗面条。
+- `read3-04-s4` 朋友不喝酒，他要了矿泉水。
+- `read3-04-s5` 饭很好吃，菜也很新鲜。
+- `read3-04-s6` 我吃饱了，还想吃一个冰激凌。
+- `read3-04-s7` 冰激凌很甜，我很喜欢。
+- `read3-04-s8` 吃完饭，我们喝了一杯茶。
+- `h3-u04-dialogue-1` 你想吃什么？
+- `h3-u04-dialogue-2` 我很饿，请给我一碗面条。
+- `h3-u04-dialogue-3` 你想喝什么饮料？
+- `h3-u04-dialogue-4` 矿泉水，谢谢。
+- `w-饱-bao3` 饱 (bǎo)
+- `w-冰-bing1` 冰 (bīng)
+- `w-冰激凌-bing1ji1ling2` 冰激凌 (bīngjīlíng)
+- `w-菜单-cai4dan1` 菜单 (càidān)
+- `w-尝-chang2` 尝 (cháng)
+- `w-蛋糕-dan4gao1` 蛋糕 (dàngāo)
+- `w-饿-e4` 饿 (è)
+- `w-方便面-fang1bian4mian4` 方便面 (fāngbiànmiàn)
+- `w-鸡-ji1` 鸡 (jī)
+- `w-酒-jiu3` 酒 (jiǔ)
+- `w-渴-ke3` 渴 (kě)
+- `w-筷子-kuai4zi5` 筷子 (kuàizi)
+- `w-矿泉水-kuang4quan2shui3` 矿泉水 (kuàngquánshuǐ)
+- `w-盘子-pan2zi5` 盘子 (pánzi)
+- `w-啤酒-pi2jiu3` 啤酒 (píjiǔ)
+- `w-瓶子-ping2zi5` 瓶子 (píngzi)
+- `w-勺子-shao2zi5` 勺子 (sháozi)
+- `w-糖-tang2` 糖 (táng)
+- `w-甜-tian2` 甜 (tián)
+- `w-外卖-wai4mai4` 外卖 (wàimài)
+- `w-碗-wan3` 碗 (wǎn)
+- `w-香蕉-xiang1jiao1` 香蕉 (xiāngjiāo)
+- `w-西瓜-xi1gua1` 西瓜 (xīguā)
+- `w-新鲜-xin1xian1` 新鲜 (xīnxiān)
+- `w-饮料-yin3liao4` 饮料 (yǐnliào)
+- Grammar `g25-3-2.4.1-2` Borrowed measure words: 碗, 盘 (lesson h3-u04-l4)
+- Grammar `g25-3-3.2.1-1` 不A不B (lesson h3-u04-l2)
+- Culture note `h3-u04-tt`
+
 ## ev3-u01
 
 - `ev3-u01-practice-1` 您好。您是老师吗？
@@ -2095,16 +2369,11 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-安静-an1jing4` 安静 (ānjìng)
 - `w-安全-an1quan2` 安全 (ānquán)
 - `w-阿姨-a1yi2` 阿姨 (āyí)
-- `w-把-ba3` 把 (bǎ)
 - `w-办-ban4` 办 (bàn)
-- `w-搬-ban1` 搬 (bān)
 - `w-办法-ban4fa3` 办法 (bànfǎ)
 - `w-办公室-ban4gong1shi4` 办公室 (bàngōngshì)
 - `w-帮助-bang1zhu4` 帮助 (bāngzhù)
-- `w-班级-ban1ji2` 班级 (bānjí)
-- `w-搬家-ban1jia1` 搬家 (bānjiā)
 - `w-半天-ban4tian1` 半天 (bàntiān)
-- `w-饱-bao3` 饱 (bǎo)
 - `w-报纸-bao4zhi3` 报纸 (bàozhǐ)
 - `w-被-bei4` 被 (bèi)
 - `w-北-bei3` 北 (běi)
@@ -2116,14 +2385,9 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-表演-biao3yan3` 表演 (biǎoyǎn)
 - `w-别的-bie2de5` 别的 (biéde)
 - `w-别人-bie2ren5` 别人 (biéren)
-- `w-笔记-bi3ji4` 笔记 (bǐjì)
 - `w-比较-bi3jiao4` 比较 (bǐjiào)
-- `w-笔记本-bi3ji4ben3` 笔记本 (bǐjìběn)
-- `w-冰-bing1` 冰 (bīng)
-- `w-冰激凌-bing1ji1ling2` 冰激凌 (bīngjīlíng)
 - `w-病人-bing4ren2` 病人 (bìngrén)
 - `w-宾馆-bin1guan3` 宾馆 (bīnguǎn)
-- `w-冰箱-bing1xiang1` 冰箱 (bīngxiāng)
 - `w-比如-bi3ru2` 比如 (bǐrú)
 - `w-比赛-bi3sai4` 比赛 (bǐsài)
 - `w-必须-bi4xu1` 必须 (bìxū)
@@ -2134,40 +2398,30 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-不行-bu4xing2` 不行 (bùxíng)
 - `w-不用-bu4yong4` 不用 (bùyòng)
 - `w-才-cai2` 才 (cái)
-- `w-菜单-cai4dan1` 菜单 (càidān)
 - `w-参加-can1jia1` 参加 (cānjiā)
 - `w-草-cao3` 草 (cǎo)
 - `w-草地-cao3di4` 草地 (cǎodì)
-- `w-层-ceng2` 层 (céng)
-- `w-查-cha2` 查 (chá)
 - `w-差-cha4` 差 (chà)
 - `w-差不多-cha4bu5duo1` 差不多 (chàbuduō)
-- `w-尝-chang2` 尝 (cháng)
 - `w-常-chang2` 常 (cháng)
 - `w-常见-chang2jian4` 常见 (chángjiàn)
 - `w-常用-chang2yong4` 常用 (chángyòng)
 - `w-常常-chang2chang2` 常常 (chángcháng)
-- `w-成绩-cheng2ji4` 成绩 (chéngjì)
 - `w-城市-cheng2shi4` 城市 (chéngshì)
 - `w-衬衫-chen4shan1` 衬衫 (chènshān)
-- `w-迟到-chi2dao4` 迟到 (chídào)
 - `w-船-chuan2` 船 (chuán)
 - `w-出发-chu1fa1` 出发 (chūfā)
 - `w-除了-chu2le5` 除了 (chúle)
 - `w-春天-chun1tian1` 春天 (chūntiān)
 - `w-出生-chu1sheng1` 出生 (chūshēng)
 - `w-出院-chu1yuan4` 出院 (chūyuàn)
-- `w-初中-chu1zhong1` 初中 (chūzhōng)
-- `w-词典-ci2dian3` 词典 (cídiǎn)
 - `w-聪明-cong1ming5` 聪明 (cōngming)
 - `w-大概-da4gai4` 大概 (dàgài)
 - `w-带-dai4` 带 (dài)
-- `w-蛋糕-dan4gao1` 蛋糕 (dàngāo)
 - `w-当然-dang1ran2` 当然 (dāngrán)
 - `w-担心-dan1xin1` 担心 (dānxīn)
 - `w-到处-dao4chu4` 到处 (dàochù)
 - `w-大人-da4ren5` 大人 (dàren)
-- `w-打扫-da3sao3` 打扫 (dǎsǎo)
 - `w-打算-da3suan4` 打算 (dǎsuàn)
 - `w-大小-da4xiao3` 大小 (dàxiǎo)
 - `w-大熊猫-da4xiong2mao1` 大熊猫 (dàxióngmāo)
@@ -2177,7 +2431,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-得分-de2fen1` 得分 (défēn)
 - `w-的话-de5hua4` 的话 (dehuà)
 - `w-得-dei3` 得 (děi)
-- `w-灯-deng1` 灯 (dēng)
 - `w-地-de5-2` 地 (de)
 - `w-电-dian4` 电 (diàn)
 - `w-电梯-dian4ti1` 电梯 (diàntī)
@@ -2188,7 +2441,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-丢-diu1` 丢 (diū)
 - `w-东-dong1` 东 (dōng)
 - `w-东北-dong1bei3` 东北 (dōngběi)
-- `w-懂得-dong3de5` 懂得 (dǒngde)
 - `w-东方-dong1fang1` 东方 (dōngfāng)
 - `w-东南-dong1nan2` 东南 (dōngnán)
 - `w-冬天-dong1tian1` 冬天 (dōngtiān)
@@ -2198,21 +2450,14 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-短-duan3` 短 (duǎn)
 - `w-短裤-duan3ku4` 短裤 (duǎnkù)
 - `w-锻炼-duan4lian4` 锻炼 (duànliàn)
-- `w-对话-dui4hua4` 对话 (duìhuà)
-- `w-饿-e4` 饿 (è)
 - `w-耳朵-er3duo5` 耳朵 (ěrduo)
 - `w-耳机-er3ji1` 耳机 (ěrjī)
 - `w-而且-er2qie3` 而且 (érqiě)
 - `w-发-fa1` 发 (fā)
-- `w-放-fang4` 放 (fàng)
 - `w-方便-fang1bian4` 方便 (fāngbiàn)
-- `w-方便面-fang1bian4mian4` 方便面 (fāngbiànmiàn)
 - `w-方法-fang1fa3` 方法 (fāngfǎ)
-- `w-放假-fang4jia4` 放假 (fàngjià)
 - `w-方向-fang1xiang4` 方向 (fāngxiàng)
 - `w-放心-fang4xin1` 放心 (fàngxīn)
-- `w-放学-fang4xue2` 放学 (fàngxué)
-- `w-房子-fang2zi5` 房子 (fángzi)
 - `w-发烧-fa1shao1` 发烧 (fāshāo)
 - `w-发生-fa1sheng1` 发生 (fāshēng)
 - `w-发现-fa1xian4` 发现 (fāxiàn)
@@ -2223,7 +2468,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-附近-fu4jin4` 附近 (fùjìn)
 - `w-夫妻-fu1qi1` 夫妻 (fūqī)
 - `w-服务-fu2wu4` 服务 (fúwù)
-- `w-复习-fu4xi2` 复习 (fùxí)
 - `w-该-gai1` 该 (gāi)
 - `w-干-gan1` 干 (gān)
 - `w-感兴趣-gan3xing4qu4` 感兴趣 (gǎnxìngqù)
@@ -2231,7 +2475,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-刚-gang1` 刚 (gāng)
 - `w-刚才-gang1cai2` 刚才 (gāngcái)
 - `w-刚刚-gang1gang5` 刚刚 (gānggang)
-- `w-干净-gan1jing4` 干净 (gānjìng)
 - `w-感冒-gan3mao4` 感冒 (gǎnmào)
 - `w-高铁-gao1tie3` 高铁 (gāotiě)
 - `w-更-geng4` 更 (gèng)
@@ -2240,7 +2483,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-公园-gong1yuan2` 公园 (gōngyuán)
 - `w-工作日-gong1zuo4ri4` 工作日 (gōngzuòrì)
 - `w-刮-gua1` 刮 (guā)
-- `w-关-guan1` 关 (guān)
 - `w-关机-guan1ji1` 关机 (guānjī)
 - `w-关系-guan1xi5` 关系 (guānxi)
 - `w-关心-guan1xin1` 关心 (guānxīn)
@@ -2257,7 +2499,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-号码-hao4ma3` 号码 (hàomǎ)
 - `w-好像-hao3xiang4` 好像 (hǎoxiàng)
 - `w-河-he2` 河 (hé)
-- `w-黑板-hei1ban3` 黑板 (hēibǎn)
 - `w-合适-he2shi4` 合适 (héshì)
 - `w-红绿灯-hong2lv4deng1` 红绿灯 (hónglǜdēng)
 - `w-后来-hou4lai2` 后来 (hòulái)
@@ -2269,23 +2510,18 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-黄色-huang2se4` 黄色 (huángsè)
 - `w-环境-huan2jing4` 环境 (huánjìng)
 - `w-欢迎-huan1ying2` 欢迎 (huānyíng)
-- `w-花园-hua1yuan2` 花园 (huāyuán)
 - `w-会-hui4-2` 会 (huì)
-- `w-回答-hui2da2` 回答 (huídá)
 - `w-会议-hui4yi4` 会议 (huìyì)
 - `w-或-huo4` 或 (huò)
 - `w-或者-huo4zhe3` 或者 (huòzhě)
 - `w-护照-hu4zhao4` 护照 (hùzhào)
 - `w-极-ji2` 极 (jí)
 - `w-急-ji2` 急 (jí)
-- `w-记-ji4` 记 (jì)
 - `w-季-ji4` 季 (jì)
-- `w-鸡-ji1` 鸡 (jī)
 - `w-加-jia1` 加 (jiā)
 - `w-检查-jian3cha2` 检查 (jiǎnchá)
 - `w-坚持-jian1chi2` 坚持 (jiānchí)
 - `w-简单-jian3dan1` 简单 (jiǎndān)
-- `w-讲-jiang3` 讲 (jiǎng)
 - `w-健康-jian4kang1` 健康 (jiànkāng)
 - `w-见面-jian4mian4` 见面 (jiànmiàn)
 - `w-检票-jian3piao4` 检票 (jiǎnpiào)
@@ -2309,10 +2545,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-经理-jing1li3` 经理 (jīnglǐ)
 - `w-旧-jiu4` 旧 (jiù)
 - `w-久-jiu3` 久 (jiǔ)
-- `w-酒-jiu3` 酒 (jiǔ)
-- `w-句-ju4` 句 (jù)
 - `w-决定-jue2ding4` 决定 (juédìng)
-- `w-句子-ju4zi5` 句子 (jùzi)
 - `w-卡-ka3` 卡 (kǎ)
 - `w-开花-kai1hua1` 开花 (kāihuā)
 - `w-开会-kai1hui4` 开会 (kāihuì)
@@ -2321,35 +2554,22 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-看来-kan4lai5` 看来 (kànlai)
 - `w-刻-ke4` 刻 (kè)
 - `w-可-ke3` 可 (kě)
-- `w-渴-ke3` 渴 (kě)
 - `w-可爱-ke3ai4` 可爱 (kěài)
-- `w-课本-ke4ben3` 课本 (kèběn)
 - `w-客人-ke4ren2` 客人 (kèrén)
 - `w-可是-ke3shi4` 可是 (kěshì)
-- `w-课文-ke4wen2` 课文 (kèwén)
-- `w-空调-kong1tiao2` 空调 (kōngtiáo)
 - `w-哭-ku1` 哭 (kū)
-- `w-筷子-kuai4zi5` 筷子 (kuàizi)
-- `w-矿泉水-kuang4quan2shui3` 矿泉水 (kuàngquánshuǐ)
 - `w-来自-lai2zi4` 来自 (láizì)
 - `w-蓝-lan2` 蓝 (lán)
 - `w-老-lao3` 老 (lǎo)
 - `w-老人-lao3ren2` 老人 (lǎorén)
-- `w-练-lian4` 练 (liàn)
 - `w-脸-lian3` 脸 (liǎn)
 - `w-辆-liang4` 辆 (liàng)
 - `w-凉快-liang2kuai5` 凉快 (liángkuai)
-- `w-练习-lian4xi2` 练习 (liànxí)
 - `w-聊-liao2` 聊 (liáo)
-- `w-了解-liao3jie3` 了解 (liǎojiě)
 - `w-聊天儿-liao2tian1r` 聊天儿 (liáotiānr)
 - `w-离开-li2kai1` 离开 (líkāi)
 - `w-邻居-lin2ju1` 邻居 (línjū)
-- `w-历史-li4shi3` 历史 (lìshǐ)
-- `w-留学-liu2xue2` 留学 (liúxué)
-- `w-留学生-liu2xue2sheng1` 留学生 (liúxuéshēng)
 - `w-礼物-li3wu4` 礼物 (lǐwù)
-- `w-楼梯-lou2ti1` 楼梯 (lóutī)
 - `w-路边-lu4bian1` 路边 (lùbiān)
 - `w-路口-lu4kou3` 路口 (lùkǒu)
 - `w-马-ma3` 马 (mǎ)
@@ -2358,35 +2578,24 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-马上-ma3shang4` 马上 (mǎshàng)
 - `w-米-mi3` 米 (mǐ)
 - `w-面前-mian4qian2` 面前 (miànqián)
-- `w-明白-ming2bai5` 明白 (míngbai)
 - `w-名单-ming2dan1` 名单 (míngdān)
 - `w-名人-ming2ren2` 名人 (míngrén)
 - `w-南-nan2` 南 (nán)
-- `w-难-nan2` 难 (nán)
 - `w-南方-nan2fang1` 南方 (nánfāng)
 - `w-难过-nan2guo4` 难过 (nánguò)
 - `w-难看-nan2kan4` 难看 (nánkàn)
 - `w-男人-nan2ren2` 男人 (nánrén)
-- `w-男生-nan2sheng1` 男生 (nánshēng)
-- `w-难题-nan2ti2` 难题 (nántí)
 - `w-难听-nan2ting1` 难听 (nántīng)
-- `w-年级-nian2ji2` 年级 (niánjí)
 - `w-年轻-nian2qing1` 年轻 (niánqīng)
 - `w-牛-niu2` 牛 (niú)
-- `w-努力-nu3li4` 努力 (nǔlì)
 - `w-女人-nv3ren2` 女人 (nǚrén)
-- `w-女生-nv3sheng1` 女生 (nǚshēng)
 - `w-爬-pa2` 爬 (pá)
 - `w-怕-pa4` 怕 (pà)
 - `w-拍照-pai1zhao4` 拍照 (pāizhào)
 - `w-胖-pang4` 胖 (pàng)
-- `w-盘子-pan2zi5` 盘子 (pánzi)
-- `w-啤酒-pi2jiu3` 啤酒 (píjiǔ)
 - `w-平时-ping2shi2` 平时 (píngshí)
-- `w-瓶子-ping2zi5` 瓶子 (píngzi)
 - `w-骑-qi2` 骑 (qí)
 - `w-起-qi3` 起 (qǐ)
-- `w-铅笔-qian1bi3` 铅笔 (qiānbǐ)
 - `w-前年-qian2nian2` 前年 (qiánnián)
 - `w-前天-qian2tian1` 前天 (qiántiān)
 - `w-汽车-qi4che1` 汽车 (qìchē)
@@ -2401,18 +2610,13 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-秋天-qiu1tian1` 秋天 (qiūtiān)
 - `w-裙子-qun2zi5` 裙子 (qúnzi)
 - `w-然后-ran2hou4` 然后 (ránhòu)
-- `w-认得-ren4de5` 认得 (rènde)
 - `w-认为-ren4wei2` 认为 (rènwéi)
 - `w-认真-ren4zhen1` 认真 (rènzhēn)
 - `w-热情-re4qing2` 热情 (rèqíng)
-- `w-容易-rong2yi4` 容易 (róngyì)
 - `w-如果-ru2guo3` 如果 (rúguǒ)
 - `w-伞-san3` 伞 (sǎn)
-- `w-扫-sao3` 扫 (sǎo)
-- `w-沙发-sha1fa1` 沙发 (shāfā)
 - `w-山-shan1` 山 (shān)
 - `w-上衣-shang4yi1` 上衣 (shàngyī)
-- `w-勺子-shao2zi5` 勺子 (sháozi)
 - `w-身边-shen1bian1` 身边 (shēnbiān)
 - `w-声-sheng1` 声 (shēng)
 - `w-身高-shen1gao1` 身高 (shēngāo)
@@ -2421,7 +2625,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-声音-sheng1yin1` 声音 (shēngyīn)
 - `w-市-shi4` 市 (shì)
 - `w-试-shi4` 试 (shì)
-- `w-室-shi4` 室 (shì)
 - `w-世界-shi4jie4` 世界 (shìjiè)
 - `w-受-shou4` 受 (shòu)
 - `w-瘦-shou4` 瘦 (shòu)
@@ -2429,19 +2632,13 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-受到-shou4dao4` 受到 (shòudào)
 - `w-收到-shou1dao4` 收到 (shōudào)
 - `w-树-shu4` 树 (shù)
-- `w-刷-shua1` 刷 (shuā)
 - `w-双-shuang1` 双 (shuāng)
-- `w-水平-shui3ping2` 水平 (shuǐpíng)
 - `w-叔叔-shu1shu5` 叔叔 (shūshu)
-- `w-数学-shu4xue2` 数学 (shùxué)
 - `w-四季-si4ji4` 四季 (sìjì)
 - `w-司机-si1ji1` 司机 (sījī)
 - `w-太阳-tai4yang5` 太阳 (tàiyang)
-- `w-糖-tang2` 糖 (táng)
 - `w-特别-te4bie2` 特别 (tèbié)
-- `w-甜-tian2` 甜 (tián)
 - `w-跳-tiao4` 跳 (tiào)
-- `w-提高-ti2gao1` 提高 (tígāo)
 - `w-挺-ting3` 挺 (tǐng)
 - `w-听说-ting1shuo1` 听说 (tīngshuō)
 - `w-体育-ti3yu4` 体育 (tǐyù)
@@ -2451,11 +2648,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-头发-tou2fa5` 头发 (tóufa)
 - `w-腿-tui3` 腿 (tuǐ)
 - `w-突然-tu1ran2` 突然 (tūrán)
-- `w-图书馆-tu2shu1guan3` 图书馆 (túshūguǎn)
 - `w-外地-wai4di4` 外地 (wàidì)
-- `w-外卖-wai4mai4` 外卖 (wàimài)
-- `w-外语-wai4yu3` 外语 (wàiyǔ)
-- `w-碗-wan3` 碗 (wǎn)
 - `w-完成-wan2cheng2` 完成 (wánchéng)
 - `w-晚点-wan3dian3` 晚点 (wǎndiǎn)
 - `w-忘记-wang4ji4` 忘记 (wàngjì)
@@ -2464,27 +2657,20 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-晚会-wan3hui4` 晚会 (wǎnhuì)
 - `w-为-wei2` 为 (wéi)
 - `w-为了-wei4le5` 为了 (wèile)
-- `w-卫生间-wei4sheng1jian1` 卫生间 (wèishēngjiān)
 - `w-文化-wen2hua4` 文化 (wénhuà)
-- `w-屋子-wu1zi5` 屋子 (wūzi)
 - `w-西-xi1` 西 (xī)
 - `w-喜爱-xi3ai4` 喜爱 (xǐài)
 - `w-先-xian1` 先 (xiān)
 - `w-向-xiang4` 向 (xiàng)
 - `w-像-xiang4` 像 (xiàng)
 - `w-相机-xiang4ji1` 相机 (xiàngjī)
-- `w-香蕉-xiang1jiao1` 香蕉 (xiāngjiāo)
 - `w-相信-xiang1xin4` 相信 (xiāngxìn)
-- `w-箱子-xiang1zi5` 箱子 (xiāngzi)
 - `w-小区-xiao3qu1` 小区 (xiǎoqū)
 - `w-小心-xiao3xin1` 小心 (xiǎoxīn)
-- `w-校园-xiao4yuan2` 校园 (xiàoyuán)
-- `w-校长-xiao4zhang3` 校长 (xiàozhǎng)
 - `w-夏天-xia4tian1` 夏天 (xiàtiān)
 - `w-西北-xi1bei3` 西北 (xīběi)
 - `w-鞋-xie2` 鞋 (xié)
 - `w-西方-xi1fang1` 西方 (xīfāng)
-- `w-西瓜-xi1gua1` 西瓜 (xīguā)
 - `w-习惯-xi2guan4` 习惯 (xíguàn)
 - `w-信-xin4` 信 (xìn)
 - `w-西南-xi1nan2` 西南 (xīnán)
@@ -2494,20 +2680,13 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-心里-xin1li5` 心里 (xīnli)
 - `w-新年-xin1nian2` 新年 (xīnnián)
 - `w-新闻-xin1wen2` 新闻 (xīnwén)
-- `w-新鲜-xin1xian1` 新鲜 (xīnxiān)
 - `w-信用卡-xin4yong4ka3` 信用卡 (xìnyòngkǎ)
 - `w-休假-xiu1jia4` 休假 (xiūjià)
-- `w-洗衣机-xi3yi1ji1` 洗衣机 (xǐyījī)
-- `w-洗澡-xi3zao3` 洗澡 (xǐzǎo)
 - `w-选择-xuan3ze2` 选择 (xuǎnzé)
-- `w-学期-xue2qi1` 学期 (xuéqī)
 - `w-需要-xu1yao4` 需要 (xūyào)
 - `w-牙-ya2` 牙 (yá)
 - `w-羊-yang2` 羊 (yáng)
-- `w-养-yang3` 养 (yǎng)
 - `w-要求-yao1qiu2` 要求 (yāoqiú)
-- `w-牙刷-ya2shua1` 牙刷 (yáshuā)
-- `w-页-ye4` 页 (yè)
 - `w-一般-yi1ban1` 一般 (yībān)
 - `w-一边-yi1bian1` 一边 (yībiān)
 - `w-一定-yi1ding4` 一定 (yīdìng)
@@ -2518,7 +2697,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-影响-ying3xiang3` 影响 (yǐngxiǎng)
 - `w-银行-yin2hang2` 银行 (yínháng)
 - `w-银行卡-yin2hang2ka3` 银行卡 (yínhángkǎ)
-- `w-饮料-yin3liao4` 饮料 (yǐnliào)
 - `w-音乐-yin1yue4` 音乐 (yīnyuè)
 - `w-以前-yi3qian2` 以前 (yǐqián)
 - `w-以上-yi3shang4` 以上 (yǐshàng)
@@ -2546,9 +2724,7 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-羽毛球-yu3mao2qiu2` 羽毛球 (yǔmáoqiú)
 - `w-运动会-yun4dong4hui4` 运动会 (yùndònghuì)
 - `w-运动员-yun4dong4yuan2` 运动员 (yùndòngyuán)
-- `w-语言-yu3yan2` 语言 (yǔyán)
 - `w-雨衣-yu3yi1` 雨衣 (yǔyī)
-- `w-脏-zang1` 脏 (zāng)
 - `w-咱们-zan2men5` 咱们 (zánmen)
 - `w-怎么办-zen3me5ban4` 怎么办 (zěnmebàn)
 - `w-怎样-zen3yang4` 怎样 (zěnyàng)
@@ -2561,7 +2737,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-照片-zhao4pian4` 照片 (zhàopiàn)
 - `w-照相-zhao4xiang4` 照相 (zhàoxiàng)
 - `w-只-zhi1-2` 只 (zhī)
-- `w-纸-zhi3` 纸 (zhǐ)
 - `w-只能-zhi3neng2` 只能 (zhǐnéng)
 - `w-直到-zhi2dao4` 直到 (zhídào)
 - `w-只是-zhi3shi4` 只是 (zhǐshì)
@@ -2577,7 +2752,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-注意-zhu4yi4` 注意 (zhùyì)
 - `w-住院-zhu4yuan4` 住院 (zhùyuàn)
 - `w-子-zi5` 子 (zi)
-- `w-字典-zi4dian3` 字典 (zìdiǎn)
 - `w-自行车-zi4xing2che1` 自行车 (zìxíngchē)
 - `w-总-zong3` 总 (zǒng)
 - `w-总是-zong3shi4` 总是 (zǒngshì)
@@ -2586,7 +2760,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-最后-zui4hou4` 最后 (zuìhòu)
 - `w-最近-zui4jin4` 最近 (zuìjìn)
 - `w-做客-zuo4ke4` 做客 (zuòkè)
-- `w-作业-zuo4ye4` 作业 (zuòyè)
 
 ## hsk1-mock-01
 

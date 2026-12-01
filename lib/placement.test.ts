@@ -5,6 +5,7 @@ import { knownPrefix, LEVEL_GATE_COUNT, LEVEL_GATE_PASS, levelGatePassed, levelG
 
 const hsk1Units = trackById("hsk")!.levels[0]!.units;
 const hsk2Units = trackById("hsk")!.levels[1]!.units;
+const hsk3Units = trackById("hsk")!.levels[2]?.units ?? [];
 
 test("each unit asks four meaning questions with four distinct options", () => {
   const questions = placementQuestions(hsk1Units[1]!, hsk1Units.slice(0, 1));
@@ -25,12 +26,12 @@ test("placement stops at the first unknown unit", () => {
   assert.deepEqual(knownPrefix(hsk1Units, scores).map((unit) => unit.id), [hsk1Units[0]!.id, hsk1Units[1]!.id]);
 });
 
-test("HSK placement spans all 29 units across HSK 1 and HSK 2 and provides an 8-question level gate", () => {
+test("HSK placement spans every unit of every HSK level and provides an 8-question level gate", () => {
   const allHsk = placementUnits("hsk");
-  assert.equal(allHsk.length, 29);
+  assert.equal(allHsk.length, hsk1Units.length + hsk2Units.length + hsk3Units.length);
   assert.equal(allHsk[0]!.id, "h25-u01");
   assert.equal(allHsk[18]!.id, "h2-u01");
-  assert.equal(placementUnits("hsk", 2).length, 11);
+  assert.equal(placementUnits("hsk", 2).length, hsk2Units.length + hsk3Units.length);
 
   const hsk2Questions = placementQuestions(hsk2Units[0]!, hsk1Units);
   assert.equal(hsk2Questions.length, 4);
