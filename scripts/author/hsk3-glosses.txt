@@ -1,0 +1,507 @@
+点|hora en punto; punto (en horas)|o'clock; point (in time expressions)|m|time
+分|céntimo; minuto|cent; minute (as part of an hour)|m|time
+回|volver; regresar|to return; to go back|v|general
+家|clasificador de familias y comercios|measure word for families and shops|mw|general
+有些|algunos; un poco|some; somewhat|adv|general
+头|primero; jefe|first; chief|adj|general
+一会儿|un momento (enseguida)|a moment; soon|adv|time
+矮|bajo (de estatura)|short (of height)|adj|body
+爱人|esposo o esposa|spouse|n|family
+安静|tranquilo; callado|quiet; peaceful|adj|general
+安全|seguro; seguridad|safe; safety|adj|general
+阿姨|tía; señora (trato cariñoso)|aunt; auntie (polite address)|n|people
+把|preposición que mueve el objeto antes del verbo|preposition that places the object before the verb|prep|general
+办|hacer; gestionar|to handle; to do|v|work
+搬|mover; mudar|to move (something heavy); to carry|v|home
+办法|método; forma de resolver|way; method|n|general
+办公室|oficina|office|n|work
+帮助|ayudar; ayuda|to help; help|v|general
+班级|clase; grupo escolar|class; grade|n|school
+搬家|mudarse de casa|to move house|v|home
+半天|medio día; mucho tiempo|half a day; a long time|n|time
+饱|lleno (de comer)|full (after eating)|adj|food
+报纸|periódico|newspaper|n|leisure
+被|preposición de pasiva (por)|preposition marking the passive (by)|prep|general
+北|norte|north|n|places
+北方|norte; región del norte|north; the northern region|n|places
+变|cambiar; volverse|to change; to become|v|general
+遍|vez (de principio a fin)|time (a whole run-through)|m|general
+变成|convertirse en|to turn into|v|general
+变化|cambio|change|n|general
+表演|actuar; espectáculo|to perform; performance|v|leisure
+别的|otro; otras cosas|other; else|pron|general
+别人|otras personas|other people|pron|people
+笔记|apuntes|notes|n|study
+比较|bastante; comparar|fairly; to compare|adv|general
+笔记本|cuaderno; computadora portátil|notebook; laptop|n|study
+冰|hielo|ice|n|food
+冰激凌|helado|ice cream|n|food
+病人|paciente; enfermo|patient; sick person|n|health
+宾馆|hotel|guesthouse; hotel|n|travel
+冰箱|refrigerador|refrigerator|n|home
+比如|por ejemplo|for example|v|general
+比赛|competición; competir|competition; to compete|n|sport
+必须|deber; tener que|must; have to|adv|general
+不同|diferente|different|adj|general
+不但|no solo|not only|conj|general
+不见|no ver; desaparecer|not to see; to be missing|v|general
+不久|poco después; pronto|soon; not long|adv|time
+不行|no sirve; no se puede|not good; not allowed|adj|general
+不用|no hace falta|no need|adv|general
+才|solo entonces; apenas|only then; just|adv|general
+菜单|menú|menu|n|food
+参加|participar; asistir|to take part in; to attend|v|general
+草|hierba|grass|n|nature
+草地|césped; pradera|lawn; meadow|n|nature
+层|piso; capa|storey; layer|mw|home
+查|consultar; revisar|to check; to look up|v|study
+差|faltar; malo|to lack; poor|adj|general
+差不多|casi; más o menos|almost; about the same|adj|general
+尝|probar (comida)|to taste|v|food
+常|a menudo|often|adv|general
+常见|frecuente; común|common; often seen|adj|general
+常用|de uso común|in common use|adj|general
+常常|con frecuencia|frequently|adv|general
+成绩|calificación; resultado|grade; result|n|study
+城市|ciudad|city|n|city
+衬衫|camisa|shirt|n|shopping
+迟到|llegar tarde|to be late|v|school
+船|barco|boat; ship|n|transport
+出发|salir; partir|to set out|v|travel
+除了|excepto; además de|apart from; besides|prep|general
+春天|primavera|spring|n|weather
+出生|nacer|to be born|v|past
+出院|salir del hospital|to leave hospital|v|health
+初中|secundaria básica|junior high school|n|school
+词典|diccionario|dictionary|n|study
+聪明|inteligente|clever; smart|adj|general
+大概|probablemente; más o menos|probably; roughly|adv|general
+带|llevar; traer|to bring; to take along|v|general
+蛋糕|pastel|cake|n|food
+当然|por supuesto|of course|adv|general
+担心|preocuparse|to worry|v|emotion
+到处|por todas partes|everywhere|adv|places
+大人|adulto|adult|n|people
+打扫|limpiar; barrer|to clean; to sweep|v|home
+打算|pensar; planear|to plan; to intend|v|plans
+大小|tamaño|size|n|general
+大熊猫|panda gigante|giant panda|n|nature
+大衣|abrigo|overcoat|n|shopping
+得|obtener|to get; to obtain|v|general
+得到|conseguir; recibir|to get; to receive|v|general
+得分|anotar; puntuación|to score; score|v|sport
+的话|si (al final de la condición)|if (after a condition)|aux|general
+得|deber; tener que|to have to; must|v|general
+灯|luz; lámpara|light; lamp|n|home
+地|partícula que forma adverbios|particle that forms adverbs|aux|general
+电|electricidad|electricity|n|tech
+电梯|ascensor|elevator|n|city
+电子书|libro electrónico|e-book|n|tech
+地点|lugar; sitio|place; location|n|places
+地方|lugar; sitio|place; space|n|places
+地图|mapa|map|n|travel
+丢|perder; tirar|to lose; to throw away|v|general
+东|este|east|n|places
+东北|noreste; nordeste de China|northeast|n|places
+懂得|saber; entender|to know; to understand|v|study
+东方|oriente|the East; the Orient|n|places
+东南|sureste|southeast|n|places
+冬天|invierno|winter|n|weather
+动物|animal|animal|n|nature
+动物园|zoológico|zoo|n|nature
+段|tramo; trecho; pasaje|section; stretch|mw|general
+短|corto|short (in length)|adj|general
+短裤|pantalón corto|shorts|n|shopping
+锻炼|hacer ejercicio; entrenar|to exercise; to train|v|sport
+对话|diálogo; conversar|dialogue; to talk|n|study
+饿|tener hambre|hungry|adj|food
+耳朵|oreja|ear|n|body
+耳机|auriculares|earphones|n|tech
+而且|además|moreover|conj|general
+发|enviar; emitir|to send; to issue|v|tech
+放|poner; dejar|to put; to place|v|home
+方便|cómodo; práctico|convenient|adj|general
+方便面|fideos instantáneos|instant noodles|n|food
+方法|método|method|n|general
+放假|tener vacaciones|to have a holiday|v|school
+方向|dirección|direction|n|city
+放心|quedarse tranquilo|to set one's mind at rest|v|emotion
+放学|salir de la escuela|to finish school for the day|v|school
+房子|casa; edificio|house; building|n|home
+发烧|tener fiebre|to have a fever|v|health
+发生|ocurrir; suceder|to happen; to occur|v|general
+发现|descubrir|to discover; to find|v|general
+发展|desarrollarse; desarrollo|to develop; development|v|general
+风|viento|wind|n|weather
+封|clasificador de cartas|measure word for letters|mw|general
+分开|separar; separarse|to separate|v|general
+附近|cerca; alrededores|nearby; vicinity|n|city
+夫妻|matrimonio; esposos|married couple|n|family
+服务|servicio; atender|service; to serve|v|work
+复习|repasar|to review|v|study
+该|deber; convenir|ought to; should|v|general
+干|seco|dry|adj|general
+感兴趣|interesarse|to be interested|v|emotion
+感到|sentir|to feel|v|emotion
+刚|justo ahora; apenas|just; only just|adv|time
+刚才|hace un momento|a moment ago|n|time
+刚刚|hace un momento; justo ahora|just now; just|adv|time
+干净|limpio|clean|adj|home
+感冒|resfriado; resfriarse|a cold; to catch a cold|n|health
+高铁|tren de alta velocidad|high-speed rail|n|transport
+更|más (todavía)|even more|adv|general
+根据|según; basarse en|according to; to base on|prep|general
+公斤|kilogramo|kilogram|m|shopping
+公园|parque|park|n|city
+工作日|día laborable|working day|n|dates
+刮|soplar (viento); raspar|to blow (of wind); to scrape|v|weather
+关|cerrar; apagar|to close; to turn off|v|home
+关机|apagar (un aparato)|to shut down; to turn off|v|tech
+关系|relación|relationship; relation|n|people
+关心|preocuparse por; interesarse|to care about|v|emotion
+关于|acerca de|about; concerning|prep|general
+关注|prestar atención|to pay attention to; to follow|v|general
+国家|país; nación|country; nation|n|places
+过节|celebrar una fiesta|to celebrate a holiday|v|dates
+过去|pasado|the past|n|past
+故事|cuento; historia|story|n|leisure
+海|mar|sea|n|nature
+害怕|tener miedo|to be afraid|v|emotion
+好多|muchos; muchísimos|a great many|num|general
+好久|mucho tiempo|a long time|adj|time
+号码|número|number|n|phone
+好像|parecer; como si|to seem; as if|adv|opinion
+河|río|river|n|nature
+黑板|pizarra|blackboard|n|school
+合适|adecuado; apropiado|suitable|adj|general
+红绿灯|semáforo|traffic light|n|city
+后来|más tarde; después|afterwards; later|n|past
+后年|pasado mañana (año)|the year after next|n|dates
+后天|pasado mañana|the day after tomorrow|n|dates
+画家|pintor|painter|n|people
+还|todavía; además|still; in addition|adv|general
+换|cambiar; intercambiar|to change; to exchange|v|shopping
+黄色|amarillo|yellow|n|shopping
+环境|entorno; medio ambiente|environment; surroundings|n|nature
+欢迎|dar la bienvenida|to welcome|v|general
+花园|jardín|garden|n|home
+会|saber hacer bien; dominar|to be good at; can|v|general
+回答|responder; respuesta|to answer; answer|v|study
+会议|reunión; conferencia|meeting; conference|n|work
+或|o|or|conj|general
+或者|o (en afirmaciones)|or (in statements)|conj|general
+护照|pasaporte|passport|n|travel
+极|extremadamente|extremely|adv|general
+急|ansioso; urgente|anxious; urgent|adj|emotion
+记|recordar; anotar|to remember; to note down|v|study
+季|estación; temporada|season|n|time
+鸡|gallina; pollo|chicken|n|food
+加|añadir; sumar|to add|v|general
+检查|revisar; examen médico|to check; check-up|v|health
+坚持|persistir; mantenerse|to persist; to insist on|v|general
+简单|sencillo; simple|simple; easy|adj|general
+讲|contar; hablar de|to tell; to speak|v|study
+健康|saludable; salud|healthy; health|adj|health
+见面|verse; encontrarse|to meet; to see each other|v|people
+检票|revisar billetes|to check tickets|v|travel
+角|jiao (décima de yuan)|jiao (a tenth of a yuan)|m|shopping
+脚|pie|foot|n|body
+假期|vacaciones|holiday; vacation|n|dates
+节|fiesta; clase|festival; class period|n|dates
+借|pedir prestado; prestar|to borrow; to lend|v|general
+接|recibir; recoger|to receive; to pick up|v|general
+街|calle|street|n|city
+结婚|casarse|to get married|v|family
+解决|resolver|to solve|v|general
+姐妹|hermanas|sisters|n|family
+节目|programa|programme; show|n|leisure
+节日|día festivo|festival; holiday|n|dates
+结束|terminar|to end; to finish|v|general
+几乎|casi|almost|adv|general
+机会|oportunidad|opportunity; chance|n|general
+季节|estación del año|season|n|time
+斤|jin (medio kilo)|jin (half a kilogram)|m|shopping
+经过|pasar por; a través de|to pass through; by way of|v|general
+经理|gerente|manager|n|work
+旧|viejo; usado|old; used|adj|general
+久|largo tiempo|for a long time|adj|time
+酒|licor; bebida alcohólica|alcohol; liquor|n|food
+句|oración; clasificador de frases|sentence; measure word for sentences|mw|study
+决定|decidir; decisión|to decide; decision|v|plans
+句子|oración; frase|sentence|n|study
+卡|tarjeta|card|n|shopping
+开花|florecer|to bloom|v|nature
+开会|tener una reunión|to hold a meeting|v|work
+开机|encender (un aparato)|to turn on; to boot up|v|tech
+开心|contento; alegre|happy; joyful|adj|emotion
+看来|parece que|it seems that|v|opinion
+刻|cuarto de hora|quarter of an hour|m|time
+可|pero; sí que (énfasis)|but; indeed (for emphasis)|adv|general
+渴|tener sed|thirsty|adj|food
+可爱|adorable|cute; lovely|adj|general
+课本|libro de texto|textbook|n|school
+客人|invitado; cliente|guest; customer|n|people
+可是|pero|but; however|conj|general
+课文|texto de la lección|text of a lesson|n|study
+空调|aire acondicionado|air conditioner|n|home
+哭|llorar|to cry|v|emotion
+筷子|palillos|chopsticks|n|food
+矿泉水|agua mineral|mineral water|n|food
+来自|venir de|to come from|v|places
+蓝|azul|blue|adj|shopping
+老|viejo; siempre|old; always|adj|people
+老人|anciano|old person|n|people
+练|practicar|to practise|v|study
+脸|cara|face|n|body
+辆|clasificador de vehículos|measure word for vehicles|mw|transport
+凉快|fresco (temperatura)|pleasantly cool|adj|weather
+练习|practicar; ejercicio|to practise; exercise|v|study
+聊|charlar|to chat|v|leisure
+了解|conocer a fondo; entender|to understand; to know about|v|study
+聊天儿|charlar|to chat|v|leisure
+离开|irse; dejar|to leave|v|travel
+邻居|vecino|neighbour|n|people
+历史|historia|history|n|study
+留学|estudiar en el extranjero|to study abroad|v|study
+留学生|estudiante extranjero|international student|n|study
+礼物|regalo|gift; present|n|shopping
+楼梯|escalera|stairs|n|home
+路边|borde del camino|roadside|n|city
+路口|cruce|intersection|n|city
+马|caballo|horse|n|nature
+马路|calle; carretera|road; street|n|city
+满意|satisfecho|satisfied|v|emotion
+毛|mao (décima de yuan); pelo|mao (a tenth of a yuan); fur|n|shopping
+马上|enseguida|right away|adv|time
+米|metro|metre|n|numbers
+面前|delante de|in front of|n|places
+明白|entender; claro|to understand; clear|adj|study
+名单|lista de nombres|list of names|n|work
+名人|celebridad|celebrity|n|people
+南|sur|south|n|places
+难|difícil|difficult|adj|study
+南方|sur; región del sur|south; the southern region|n|places
+难过|triste|sad|adj|emotion
+难看|feo|ugly|adj|general
+男人|hombre|man|n|people
+男生|chico; estudiante varón|boy; male student|n|school
+难题|problema difícil|hard problem|n|study
+难听|desagradable al oído|unpleasant to hear|adj|general
+年级|curso; grado|school year; grade|n|school
+年轻|joven|young|adj|people
+牛|vaca; buey|cow; ox|n|nature
+努力|esforzado; esforzarse|hard-working; to make an effort|adj|study
+女人|mujer|woman|n|people
+女生|chica; estudiante mujer|girl; female student|n|school
+爬|trepar; escalar|to climb; to crawl|v|sport
+怕|temer; miedo|to fear; afraid|adv|emotion
+拍照|tomar fotos|to take photos|v|leisure
+胖|gordo; robusto|fat; plump|adj|body
+盘子|plato|plate|n|food
+啤酒|cerveza|beer|n|food
+平时|normalmente; en días comunes|usually; ordinarily|n|time
+瓶子|botella|bottle|n|food
+骑|montar; ir en (bici)|to ride|v|transport
+起|levantarse; empezar|to rise; to start|v|general
+铅笔|lápiz|pencil|n|study
+前年|hace dos años|the year before last|n|dates
+前天|anteayer|the day before yesterday|n|dates
+汽车|automóvil|car; automobile|n|transport
+起飞|despegar|to take off|v|travel
+奇怪|extraño|strange|adj|general
+清楚|claro; entender bien|clear; to know well|adj|general
+请假|pedir permiso|to ask for leave|v|work
+请客|invitar (pagar)|to treat; to host|v|people
+其实|en realidad|actually|adv|opinion
+其他|otros|other; the rest|pron|general
+球场|campo; cancha|court; pitch|n|sport
+秋天|otoño|autumn|n|weather
+裙子|falda; vestido|skirt; dress|n|shopping
+然后|luego; después|then; afterwards|conj|general
+认得|reconocer; conocer|to recognize; to know (a person or character)|v|study
+认为|considerar; opinar|to think; to consider|v|opinion
+认真|serio; con seriedad|serious; conscientious|adj|general
+热情|cálido; amable|warm; enthusiastic|adj|people
+容易|fácil|easy|adj|study
+如果|si|if|conj|general
+伞|paraguas|umbrella|n|weather
+扫|barrer|to sweep|v|home
+沙发|sofá|sofa|n|home
+山|montaña|mountain|n|nature
+上衣|prenda superior|upper garment; jacket|n|shopping
+勺子|cuchara|spoon|n|food
+身边|a tu lado|at one's side|n|places
+声|sonido; clasificador de sonidos|sound; measure word for sounds|m|general
+身高|estatura|height (of a person)|n|body
+生活|vida; vivir|life; to live|n|general
+生气|enfadarse|to get angry|v|emotion
+声音|voz; sonido|voice; sound|n|general
+市|ciudad; mercado|city; market|n|city
+试|probar; intentar|to try|v|general
+室|sala; cuarto|room|n|home
+世界|mundo|world|n|places
+受|recibir; sufrir|to receive; to suffer|v|general
+瘦|delgado|thin|adj|body
+收|recibir; guardar|to receive; to put away|v|general
+受到|recibir (un efecto)|to receive; to be subjected to|v|general
+收到|recibir (algo enviado)|to receive (something sent)|v|general
+树|árbol|tree|n|nature
+刷|cepillar; pasar (tarjeta)|to brush; to swipe|v|home
+双|par; clasificador de pares|pair; measure word for pairs|mw|shopping
+水平|nivel|level; standard|n|study
+叔叔|tío (hermano del padre); señor|uncle; mister|n|family
+数学|matemáticas|mathematics|n|study
+四季|las cuatro estaciones|the four seasons|n|time
+司机|conductor|driver|n|work
+太阳|sol|sun|n|weather
+糖|azúcar; caramelo|sugar; candy|n|food
+特别|especial; especialmente|special; especially|adv|general
+甜|dulce|sweet|adj|food
+跳|saltar; bailar|to jump|v|sport
+提高|mejorar; elevar|to improve; to raise|v|study
+挺|bastante|quite; rather|adv|general
+听说|oír decir|to hear (it said)|v|general
+体育|educación física; deporte|physical education; sports|n|sport
+体育馆|gimnasio; pabellón|gymnasium; stadium|n|sport
+同事|colega|colleague|n|work
+同意|estar de acuerdo|to agree|v|opinion
+头发|cabello|hair|n|body
+腿|pierna|leg|n|body
+突然|de repente|suddenly|adj|general
+图书馆|biblioteca|library|n|study
+外地|otro lugar; provincia|other places; outside the area|n|places
+外卖|comida a domicilio|takeaway; food delivery|n|food
+外语|idioma extranjero|foreign language|n|study
+碗|tazón; cuenco|bowl|n|food
+完成|completar|to complete|v|work
+晚点|llegar con retraso|to be late (of transport)|v|transport
+忘记|olvidar|to forget|v|past
+网球|tenis|tennis|n|sport
+网站|sitio web|website|n|tech
+晚会|fiesta de noche; gala|evening party|n|leisure
+为|ser; hacer|to be; to act as|v|general
+为了|para; con el fin de|in order to; for|prep|general
+卫生间|baño|restroom|n|home
+文化|cultura|culture|n|culture
+屋子|habitación; cuarto|room|n|home
+西|oeste|west|n|places
+喜爱|amar; gustar|to be fond of|v|emotion
+先|primero|first|adv|time
+向|hacia|toward|prep|general
+像|parecerse a; como|to resemble; like|v|general
+相机|cámara de fotos|camera|n|tech
+香蕉|plátano|banana|n|food
+相信|creer; confiar|to believe; to trust|v|opinion
+箱子|caja; maleta|box; case|n|home
+小区|urbanización|residential compound|n|city
+小心|tener cuidado|careful; to be careful|v|general
+校园|campus|campus|n|school
+校长|director de escuela|principal; head teacher|n|school
+夏天|verano|summer|n|weather
+西北|noroeste|northwest|n|places
+鞋|zapato|shoe|n|shopping
+西方|occidente|the West|n|places
+西瓜|sandía|watermelon|n|food
+习惯|costumbre; acostumbrarse|habit; to get used to|n|general
+信|creer; carta|to believe; letter|v|general
+西南|suroeste|southwest|n|places
+行|hilera; fila|row; line|m|general
+行李|equipaje|luggage|n|travel
+兴趣|interés; afición|interest|n|leisure
+心里|en el corazón; por dentro|in one's heart; inside|n|emotion
+新年|Año Nuevo|New Year|n|dates
+新闻|noticias|news|n|leisure
+新鲜|fresco|fresh|adj|food
+信用卡|tarjeta de crédito|credit card|n|shopping
+休假|tomar vacaciones|to take leave|v|work
+洗衣机|lavadora|washing machine|n|home
+洗澡|bañarse|to take a bath|v|home
+选|elegir|to choose|v|general
+选择|elegir; elección|to choose; choice|v|general
+学期|semestre|term; semester|n|school
+需要|necesitar|to need|v|general
+牙|diente|tooth|n|body
+羊|oveja; cabra|sheep; goat|n|nature
+养|criar; mantener|to raise; to keep (a pet)|v|home
+要求|pedir; exigir; requisito|to ask for; request|v|work
+牙刷|cepillo de dientes|toothbrush|n|home
+页|página|page|mw|study
+一般|normal; por lo general|ordinary; generally|adj|general
+一边|mientras (a la vez)|at the same time|adv|general
+一定|seguro; sin falta|certainly; must|adv|opinion
+一共|en total|altogether|adv|shopping
+以后|después; en adelante|afterwards; later|n|time
+一块儿|juntos|together|adv|people
+应该|deber; debería|should; ought to|v|general
+影响|influir; influencia|to influence; influence|v|general
+银行|banco|bank|n|city
+银行卡|tarjeta bancaria|bank card|n|shopping
+饮料|bebida|drink; beverage|n|food
+音乐|música|music|n|leisure
+以前|antes|before; in the past|n|past
+以上|más de; arriba|above; more than|n|general
+以外|fuera de; aparte|outside; apart from|n|general
+以为|creer (erróneamente)|to assume (wrongly)|v|opinion
+以下|menos de; abajo|below; the following|n|general
+一样|igual|same; alike|adj|general
+一直|siempre; todo el tiempo|always; all along|adv|time
+用|usar|to use|v|general
+又|otra vez; además|again; also|adv|general
+有关|relacionado con|related to|v|general
+邮件|correo; mensaje|mail; email|n|tech
+游客|turista|tourist|n|travel
+有名|famoso|famous|adj|general
+游戏|juego|game|n|leisure
+邮箱|buzón; correo electrónico|mailbox; email account|n|tech
+有用|útil|useful|v|general
+园|jardín; parque|garden; park|n|city
+员|miembro; empleado|member; staff|suffix|people
+愿意|estar dispuesto|to be willing|v|general
+遇到|encontrarse con|to run into; to meet|v|general
+越|cada vez más (越……越)|more and more (越…越…)|adv|general
+月亮|luna|moon|n|nature
+遇见|encontrar por casualidad|to meet by chance|v|people
+羽毛球|bádminton|badminton|n|sport
+运动会|competición deportiva|sports meet|n|sport
+运动员|deportista|athlete|n|sport
+语言|lengua; idioma|language|n|study
+雨衣|impermeable|raincoat|n|weather
+脏|sucio|dirty|adj|home
+咱们|nosotros (incluye al oyente)|we; us (including the listener)|pron|people
+怎么办|¿qué hacemos?|what to do|phrase|general
+怎样|cómo|how|pron|general
+站|estación; parada|station; stop|n|transport
+长|crecer; mayor|to grow; elder|adj|general
+张|clasificador de objetos planos|measure word for flat objects|mw|general
+照|iluminar; fotografiar|to shine; to photograph|v|leisure
+照顾|cuidar|to look after|v|family
+着急|preocuparse; impacientarse|to worry; to be anxious|v|emotion
+照片|foto|photo|n|leisure
+照相|sacar fotos|to take a picture|v|leisure
+只|clasificador de animales|measure word for animals|mw|general
+纸|papel|paper|n|study
+只能|solo poder|can only|v|general
+直到|hasta que|until|v|time
+只是|solo; pero|only; but|adv|general
+只要|con tal de que|as long as|conj|general
+只有|solo si|only if|conj|general
+种|clase; tipo|kind; type|mw|general
+中|centro; dentro|middle; within|n|places
+中间|en medio|middle|n|places
+重要|importante|important|adj|general
+终于|por fin|finally|adv|time
+周末|fin de semana|weekend|n|dates
+主要|principal|main|adj|general
+注意|prestar atención|to pay attention|v|general
+住院|estar hospitalizado|to be in hospital|v|health
+子|sufijo nominal|noun suffix|suffix|general
+字典|diccionario de caracteres|character dictionary|n|study
+自行车|bicicleta|bicycle|n|transport
+总|siempre; al final|always; in the end|adv|general
+总是|siempre|always|adv|general
+嘴|boca|mouth|n|body
+最好|lo mejor es; mejor|had better; best|adv|opinion
+最后|al final; último|finally; last|n|time
+最近|últimamente|recently|n|time
+做客|ir de visita|to be a guest|v|people
+作业|tarea|homework|n|school
