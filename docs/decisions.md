@@ -28,6 +28,13 @@ Choices made where the plan left room. Newest phase first.
 - **Mastered.** One FSRS card at 21 days of stability or three consecutive successful reviews, including Hard, Good and Easy, qualifies a syllabus row. Reversing the latest outcome breaks the review streak. Initial lesson grades are excluded. A course review that logged the same attempt for three card types counts once. The ring is mastered / official total. The three supporting figures report learned, unmastered words already seen or learned, and unseen words. The learned count can overlap the in-review count.
 - **Breakdown.** Counts and word actions use the active path's units. The primary syllabus entry decides the unit if a variant is introduced elsewhere. The app reuses the existing lesson and single-word practice routes. New level cards appear when lessons for those levels are published. All numbers are derived from the saved progress. There is no new persisted field.
 
+## Phase 4 (HSK 3), part 1: vocabulary
+
+- **Words.** The 507 rows of the 2025 HSK 3 list are in the lexicon (`scripts/author/hsk3-lexicon.mjs`, glosses in `hsk3-glosses.txt`). 504 are new entries and 3 are support words that gain the HSK 3 tag. Rows that repeat an HSK 1 or 2 spelling with another sense (点, 分, 回, 家, 头, 才, 得, 过去, 站, 只…) are separate entries with a `-2` style id, as in HSK 2, and each is taught once. Pinyin and traditional forms come from the vendored GF0025 table. The overrides cover the rows it cannot tell apart: 得 (děi, row 94), 长 (zhǎng), 行 (háng).
+- **Reading bug fixed on the way.** The syllable builder stripped the first `r` of a numbered syllable (人 became `en5`). It only removed the marker of an erhua syllable before; the generator now cuts only a trailing `r`.
+- **Segmentation by level.** Adding HSK 3 words changed how existing HSK 1 and 2 sentences segment (好多, 只要, 听说, 最后). The linguistic validator and the HSK 2 generators now segment each file with the words of its own level and below, never above. HSK 1 files and the Everyday routes use level 2 because some support words they teach (后面, 前面, 下面) are tagged HSK 2.
+- **Still open.** All 96 HSK 3 grammar points are stubs, no HSK 3 unit exists yet, and none of the 507 words is taught (coverage 3/507).
+
 ## Phase 3 (HSK 2), part 2: course content
 
 - **Shape.** HSK 2 is a second level (`hsk2-2025`) of the `hsk` track, in 11 units of 4 lessons (order 19–29), and unit 1 requires the last HSK 1 unit. It is built by `scripts/author/hsk2-course.mjs` from the authoring files `hsk2-units*.mjs` (hanzi, Spanish and English by hand; tokens, pinyin and ids generated). Nothing in these files is reviewed by a native speaker: every row is `review: "pending"`.
