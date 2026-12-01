@@ -10799,7 +10799,70 @@
       "id": "g25-3-2.2.2-2",
       "level": 3,
       "section": "2.2.2",
-      "officialText": "动补式离合词：离开、完成、分开"
+      "officialText": "动补式离合词：离开、完成、分开",
+      "title": {
+        "es": "Verbos con complemento: 离开, 完成, 分开",
+        "en": "Verb-complement words: 离开, 完成, 分开"
+      },
+      "explanation": {
+        "es": "离开, 完成 y 分开 ya llevan el resultado dentro (verbo + complemento). El objeto va detrás y 了 se pega al verbo: 完成了作业, 离开了北京.",
+        "en": "离开, 完成 and 分开 already hold their result inside (verb + complement). The object comes after and 了 attaches to the verb: 完成了作业, 离开了北京."
+      },
+      "commonErrors": [
+        {
+          "es": "No añadas otro complemento: 完成好 es redundante.",
+          "en": "Do not add another complement: 完成好 is redundant."
+        }
+      ],
+      "patterns": [
+        "verb-complement word + 了 + object"
+      ],
+      "examples": [
+        "g25-3-2.2.2-2-example-1",
+        "g25-3-2.2.2-2-example-2",
+        "g25-3-2.2.2-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u09-l4"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.2.2-2-example-1",
+          "blankAt": 1,
+          "options": [
+            "离开",
+            "回来",
+            "出去"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.2.2-2-example-2",
+          "blankAt": 1,
+          "options": [
+            "出去",
+            "完成",
+            "现在"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-2.2.2-2-example-3",
+          "blankAt": 2,
+          "options": [
+            "现在",
+            "今天",
+            "完成"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-2.2.2-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-2.3.1-1",
@@ -11607,7 +11670,70 @@
       "id": "g25-3-5.2-1",
       "level": 3,
       "section": "5.2",
-      "officialText": "多项定语"
+      "officialText": "多项定语",
+      "title": {
+        "es": "Varios atributos delante del nombre",
+        "en": "Several modifiers before a noun"
+      },
+      "explanation": {
+        "es": "Delante de un nombre pueden ir varios atributos en este orden: quién lo posee, 这/那 + clasificador, cómo es y el nombre: 我朋友的那本新书.",
+        "en": "Several modifiers can stand before a noun in this order: the owner, 这/那 + measure word, what it is like, then the noun: 我朋友的那本新书."
+      },
+      "commonErrors": [
+        {
+          "es": "Respeta el orden: 新的我那本书 es incorrecto.",
+          "en": "Keep the order: 新的我那本书 is wrong."
+        }
+      ],
+      "patterns": [
+        "owner + 的 + 这 / 那 + measure word + adjective + noun"
+      ],
+      "examples": [
+        "g25-3-5.2-1-example-1",
+        "g25-3-5.2-1-example-2",
+        "g25-3-5.2-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u10-l1"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.2-1-example-1",
+          "blankAt": 5,
+          "options": [
+            "那",
+            "哪",
+            "小"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.2-1-example-2",
+          "blankAt": 9,
+          "options": [
+            "哪",
+            "故事",
+            "小"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-5.2-1-example-3",
+          "blankAt": 7,
+          "options": [
+            "小",
+            "也",
+            "新"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-5.2-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-5.3.1-1",
@@ -11980,25 +12106,277 @@
       "id": "g25-3-6.2.4-4",
       "level": 3,
       "section": "6.2.4",
-      "officialText": "（4）A不比B+形容词"
+      "officialText": "（4）A不比B+形容词",
+      "title": {
+        "es": "A不比B + adjetivo",
+        "en": "A不比B + adjective"
+      },
+      "explanation": {
+        "es": "A不比B + adjetivo dice que A no supera a B en esa cualidad; suele implicar que son parecidos: 我不比他矮. No es lo mismo que 没有.",
+        "en": "A不比B + adjective says A does not exceed B in that quality, often implying they are similar: 我不比他矮. It is not the same as 没有."
+      },
+      "commonErrors": [
+        {
+          "es": "不比 no significa «menos que»: para eso usa 没有.",
+          "en": "不比 does not mean «less than»: use 没有 for that."
+        }
+      ],
+      "patterns": [
+        "A + 不比 + B + adjective"
+      ],
+      "examples": [
+        "g25-3-6.2.4-4-example-1",
+        "g25-3-6.2.4-4-example-2",
+        "g25-3-6.2.4-4-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u11-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-4-example-1",
+          "blankAt": 1,
+          "options": [
+            "不",
+            "没",
+            "别"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-4-example-2",
+          "blankAt": 1,
+          "options": [
+            "别",
+            "不",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-4-example-3",
+          "blankAt": 1,
+          "options": [
+            "很",
+            "也",
+            "不"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.2.4-4-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.2.4-5",
       "level": 3,
       "section": "6.2.4",
-      "officialText": "（5）A比B+多/少/早/晚+动词+数量短语"
+      "officialText": "（5）A比B+多/少/早/晚+动词+数量短语",
+      "title": {
+        "es": "比 + 多 / 少 / 早 / 晚 + verbo + cantidad",
+        "en": "比 + 多 / 少 / 早 / 晚 + verb + amount"
+      },
+      "explanation": {
+        "es": "A比B + 多, 少, 早 o 晚 + verbo + cantidad dice cuánto más, menos, antes o después hace A: 他比我多跑了五分钟.",
+        "en": "A比B + 多, 少, 早 or 晚 + verb + amount says how much more, less, earlier or later A does: 他比我多跑了五分钟."
+      },
+      "commonErrors": [
+        {
+          "es": "La cantidad va al final: 他比我多五分钟跑 es incorrecto.",
+          "en": "The amount comes last: 他比我多五分钟跑 is wrong."
+        }
+      ],
+      "patterns": [
+        "A + 比 + B + 多 / 少 / 早 / 晚 + verb + 了 + amount"
+      ],
+      "examples": [
+        "g25-3-6.2.4-5-example-1",
+        "g25-3-6.2.4-5-example-2",
+        "g25-3-6.2.4-5-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u11-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-5-example-1",
+          "blankAt": 3,
+          "options": [
+            "多",
+            "晚",
+            "大"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-5-example-2",
+          "blankAt": 3,
+          "options": [
+            "大",
+            "早",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.4-5-example-3",
+          "blankAt": 4,
+          "options": [
+            "很",
+            "也",
+            "少"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.2.4-5-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.2.5-1",
       "level": 3,
       "section": "6.2.5",
-      "officialText": "（1）表示出现：处所词+动词+趋向补语/结果补语+动态助词（了）+数量短语+人/物"
+      "officialText": "（1）表示出现：处所词+动词+趋向补语/结果补语+动态助词（了）+数量短语+人/物",
+      "title": {
+        "es": "Aparición: lugar + verbo + 了 + cantidad + nombre",
+        "en": "Appearance: place + verb + 了 + number + noun"
+      },
+      "explanation": {
+        "es": "Para decir que algo aparece o llega a un lugar, el lugar va primero y lo que aparece al final: 河里游来了一条鱼.",
+        "en": "To say something appears or arrives at a place, the place comes first and what appears comes last: 河里游来了一条鱼."
+      },
+      "commonErrors": [
+        {
+          "es": "No pongas lo que aparece primero: 一条鱼游来了河里 es incorrecto.",
+          "en": "Do not put what appears first: 一条鱼游来了河里 is wrong."
+        }
+      ],
+      "patterns": [
+        "place + verb + 来 / 出 + 了 + number + noun"
+      ],
+      "examples": [
+        "g25-3-6.2.5-1-example-1",
+        "g25-3-6.2.5-1-example-2",
+        "g25-3-6.2.5-1-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u12-l2"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.5-1-example-1",
+          "blankAt": 4,
+          "options": [
+            "了",
+            "过",
+            "着"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.5-1-example-2",
+          "blankAt": 3,
+          "options": [
+            "着",
+            "了",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.5-1-example-3",
+          "blankAt": 2,
+          "options": [
+            "很",
+            "也",
+            "了"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.2.5-1-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.2.5-2",
       "level": 3,
       "section": "6.2.5",
-      "officialText": "（2）表示消失：处所词+动词+结果补语+动态助词（了）+数量短语+人/物"
+      "officialText": "（2）表示消失：处所词+动词+结果补语+动态助词（了）+数量短语+人/物",
+      "title": {
+        "es": "Desaparición: lugar + verbo + 了 + cantidad + nombre",
+        "en": "Disappearance: place + verb + 了 + number + noun"
+      },
+      "explanation": {
+        "es": "Para decir que algo falta o se va de un lugar se usa el mismo orden: 桌子上少了一本书. El lugar va primero y lo que falta al final.",
+        "en": "To say something is missing or has left a place the same order is used: 桌子上少了一本书. The place comes first and what is missing comes last."
+      },
+      "commonErrors": [
+        {
+          "es": "No añadas 有: 桌子上有少了一本书 es incorrecto.",
+          "en": "Do not add 有: 桌子上有少了一本书 is wrong."
+        }
+      ],
+      "patterns": [
+        "place + verb + 了 + number + noun"
+      ],
+      "examples": [
+        "g25-3-6.2.5-2-example-1",
+        "g25-3-6.2.5-2-example-2",
+        "g25-3-6.2.5-2-example-3"
+      ],
+      "taughtIn": {
+        "hsk": "h3-u12-l3"
+      },
+      "review": "pending",
+      "contrastWith": [],
+      "exercises": [
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.5-2-example-1",
+          "blankAt": 3,
+          "options": [
+            "了",
+            "过",
+            "着"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.5-2-example-2",
+          "blankAt": 3,
+          "options": [
+            "着",
+            "了",
+            "很"
+          ]
+        },
+        {
+          "type": "cloze",
+          "sentenceId": "g25-3-6.2.5-2-example-3",
+          "blankAt": 6,
+          "options": [
+            "很",
+            "也",
+            "了"
+          ]
+        },
+        {
+          "type": "order",
+          "sentenceId": "g25-3-6.2.5-2-example-2"
+        }
+      ]
     },
     {
       "id": "g25-3-6.2.6-1",

@@ -2007,6 +2007,977 @@
           "grammarPointId": "g25-3-5.3.5-1"
         }
       ]
+    },
+    {
+      "id": "h3-u09",
+      "slug": "topic-38",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 38,
+      "title": {
+        "es": "Viajes, trabajo y aparatos",
+        "en": "Travel, work and gadgets"
+      },
+      "icon": "🧳",
+      "color": "blue",
+      "themes": [
+        "travel",
+        "work",
+        "tech",
+        "phone",
+        "general"
+      ],
+      "requiresUnitId": "h3-u08",
+      "teacherTalk": {
+        "id": "h3-u09-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "En una oficina o en un hotel se oyen mucho 请 y 麻烦: 请给我看一下 es la forma cortés de pedir. Verbos como 完成 y 离开 ya llevan su resultado dentro.",
+          "en": "In an office or a hotel you often hear 请: 请给我看一下 is the polite way to ask. Verbs such as 完成 and 离开 already carry their result inside."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u09-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-09-s1",
+          "read3-09-s2",
+          "read3-09-s3",
+          "read3-09-s4",
+          "read3-09-s5",
+          "read3-09-s6",
+          "read3-09-s7"
+        ],
+        "dialogueId": "h3-u09-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u09-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "En el hotel",
+            "en": "At the hotel"
+          },
+          "targetWordIds": [
+            "w-宾馆-bin1guan3",
+            "w-护照-hu4zhao4",
+            "w-游客-you2ke4",
+            "w-地图-di4tu2",
+            "w-号码-hao4ma3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u09-l1-use",
+            "title": {
+              "es": "号码",
+              "en": "号码"
+            },
+            "body": {
+              "es": "号码 es un número de identificación: 手机号码, 护照号码. 游客 es el turista y 地图 el mapa.",
+              "en": "号码 is an identifying number: 手机号码, 护照号码. 游客 is a tourist and 地图 a map."
+            },
+            "pattern": "手机号码 / 护照号码"
+          },
+          "sentenceIds": [
+            "h3-u09-l1-s1",
+            "h3-u09-l1-s2",
+            "h3-u09-l1-s3",
+            "h3-u09-l1-s4",
+            "h3-u09-l1-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u09-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "En la oficina",
+            "en": "At the office"
+          },
+          "targetWordIds": [
+            "w-办公室-ban4gong1shi4",
+            "w-经理-jing1li3",
+            "w-同事-tong2shi4",
+            "w-司机-si1ji1",
+            "w-会议-hui4yi4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u09-l2-use",
+            "title": {
+              "es": "同事",
+              "en": "同事"
+            },
+            "body": {
+              "es": "同事 es un colega de trabajo. 经理 es el gerente y 司机 el conductor. 会议 es una reunión formal.",
+              "en": "同事 is a work colleague. 经理 is the manager and 司机 the driver. 会议 is a formal meeting."
+            },
+            "pattern": "在 + 办公室 + 工作"
+          },
+          "sentenceIds": [
+            "h3-u09-l2-s1",
+            "h3-u09-l2-s2",
+            "h3-u09-l2-s3",
+            "h3-u09-l2-s4",
+            "h3-u09-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u09-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Reuniones y permisos",
+            "en": "Meetings and leave"
+          },
+          "targetWordIds": [
+            "w-开会-kai1hui4",
+            "w-名单-ming2dan1",
+            "w-请假-qing3jia4",
+            "w-休假-xiu1jia4",
+            "w-办-ban4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u09-l3-use",
+            "title": {
+              "es": "请假 y 休假",
+              "en": "请假 and 休假"
+            },
+            "body": {
+              "es": "请假 es pedir permiso para faltar; 休假 es tomar vacaciones. 办 significa gestionar o hacer un trámite.",
+              "en": "请假 is to ask for leave; 休假 is to take a holiday. 办 means to handle or arrange something."
+            },
+            "pattern": "请 + 一天 + 假"
+          },
+          "sentenceIds": [
+            "h3-u09-l3-s1",
+            "h3-u09-l3-s2",
+            "h3-u09-l3-s3",
+            "h3-u09-l3-s4",
+            "h3-u09-l3-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u09-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Servicio y tareas",
+            "en": "Service and tasks"
+          },
+          "targetWordIds": [
+            "w-服务-fu2wu4",
+            "w-完成-wan2cheng2",
+            "w-要求-yao1qiu2",
+            "w-电-dian4",
+            "w-发-fa1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u09-l4-use",
+            "title": {
+              "es": "Verbos con complemento: 离开, 完成, 分开",
+              "en": "Verb-complement words: 离开, 完成, 分开"
+            },
+            "body": {
+              "es": "离开, 完成 y 分开 ya llevan el resultado dentro (verbo + complemento). El objeto va detrás y 了 se pega al verbo: 完成了作业, 离开了北京.",
+              "en": "离开, 完成 and 分开 already hold their result inside (verb + complement). The object comes after and 了 attaches to the verb: 完成了作业, 离开了北京."
+            },
+            "pattern": "verb-complement word + 了 + object"
+          },
+          "sentenceIds": [
+            "h3-u09-l4-s1",
+            "h3-u09-l4-s2",
+            "h3-u09-l4-s3",
+            "h3-u09-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-2.2.2-2"
+        },
+        {
+          "id": "h3-u09-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Aparatos y la red",
+            "en": "Gadgets and the web"
+          },
+          "targetWordIds": [
+            "w-开机-kai1ji1",
+            "w-关机-guan1ji1",
+            "w-耳机-er3ji1",
+            "w-相机-xiang4ji1",
+            "w-网站-wang3zhan4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u09-l5-use",
+            "title": {
+              "es": "开机 y 关机",
+              "en": "开机 and 关机"
+            },
+            "body": {
+              "es": "开机 es encender un aparato y 关机 es apagarlo. 网站 es un sitio de internet.",
+              "en": "开机 is to switch a device on and 关机 to switch it off. 网站 is a website."
+            },
+            "pattern": "开机 / 关机"
+          },
+          "sentenceIds": [
+            "h3-u09-l5-s1",
+            "h3-u09-l5-s2",
+            "h3-u09-l5-s3",
+            "h3-u09-l5-s4",
+            "h3-u09-l5-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "h3-u10",
+      "slug": "topic-39",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 39,
+      "title": {
+        "es": "Ocio y medios",
+        "en": "Leisure and media"
+      },
+      "icon": "🎵",
+      "color": "blue",
+      "themes": [
+        "leisure",
+        "tech",
+        "sport",
+        "general"
+      ],
+      "requiresUnitId": "h3-u09",
+      "teacherTalk": {
+        "id": "h3-u10-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "兴趣 es la afición y se dice 我的兴趣是……. Para chatear o charlar se usa 聊 o 聊天儿; para fotos, 拍照 y 照相.",
+          "en": "兴趣 is a hobby and you say 我的兴趣是 …. To chat use 聊 or 聊天儿; for photos, 拍照 and 照相."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u10-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-10-s1",
+          "read3-10-s2",
+          "read3-10-s3",
+          "read3-10-s4",
+          "read3-10-s5",
+          "read3-10-s6",
+          "read3-10-s7"
+        ],
+        "dialogueId": "h3-u10-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u10-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Noticias y lecturas",
+            "en": "News and reading"
+          },
+          "targetWordIds": [
+            "w-报纸-bao4zhi3",
+            "w-新闻-xin1wen2",
+            "w-节目-jie2mu4",
+            "w-故事-gu4shi5",
+            "w-电子书-dian4zi3shu1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u10-l1-use",
+            "title": {
+              "es": "Varios atributos delante del nombre",
+              "en": "Several modifiers before a noun"
+            },
+            "body": {
+              "es": "Delante de un nombre pueden ir varios atributos en este orden: quién lo posee, 这/那 + clasificador, cómo es y el nombre: 我朋友的那本新书.",
+              "en": "Several modifiers can stand before a noun in this order: the owner, 这/那 + measure word, what it is like, then the noun: 我朋友的那本新书."
+            },
+            "pattern": "owner + 的 + 这 / 那 + measure word + adjective + noun"
+          },
+          "sentenceIds": [
+            "h3-u10-l1-s1",
+            "h3-u10-l1-s2",
+            "h3-u10-l1-s3",
+            "h3-u10-l1-s4",
+            "h3-u10-l1-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-5.2-1"
+        },
+        {
+          "id": "h3-u10-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Correo, música y juegos",
+            "en": "Email, music and games"
+          },
+          "targetWordIds": [
+            "w-邮件-you2jian4",
+            "w-邮箱-you2xiang1",
+            "w-音乐-yin1yue4",
+            "w-游戏-you2xi4",
+            "w-表演-biao3yan3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u10-l2-use",
+            "title": {
+              "es": "邮件 y 邮箱",
+              "en": "邮件 and 邮箱"
+            },
+            "body": {
+              "es": "邮件 es el mensaje de correo y 邮箱 es el buzón donde se guarda. 表演 es actuar o interpretar.",
+              "en": "邮件 is an email message and 邮箱 is the mailbox where it is kept. 表演 is to perform."
+            },
+            "pattern": "发 + 邮件"
+          },
+          "sentenceIds": [
+            "h3-u10-l2-s1",
+            "h3-u10-l2-s2",
+            "h3-u10-l2-s3",
+            "h3-u10-l2-s4",
+            "h3-u10-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u10-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Charlar y fiestas",
+            "en": "Chatting and parties"
+          },
+          "targetWordIds": [
+            "w-聊-liao2",
+            "w-聊天儿-liao2tian1r",
+            "w-晚会-wan3hui4",
+            "w-兴趣-xing4qu4",
+            "w-拍照-pai1zhao4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u10-l3-use",
+            "title": {
+              "es": "聊天儿",
+              "en": "聊天儿"
+            },
+            "body": {
+              "es": "聊 y 聊天儿 significan charlar. 晚会 es una fiesta o gala de noche y 兴趣 es una afición.",
+              "en": "聊 and 聊天儿 both mean to chat. 晚会 is an evening party or gala and 兴趣 is an interest."
+            },
+            "pattern": "我的兴趣是 + …"
+          },
+          "sentenceIds": [
+            "h3-u10-l3-s1",
+            "h3-u10-l3-s2",
+            "h3-u10-l3-s3",
+            "h3-u10-l3-s4",
+            "h3-u10-l3-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u10-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Fotos y movimiento",
+            "en": "Photos and movement"
+          },
+          "targetWordIds": [
+            "w-照-zhao4",
+            "w-照片-zhao4pian4",
+            "w-照相-zhao4xiang4",
+            "w-爬-pa2",
+            "w-跳-tiao4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u10-l4-use",
+            "title": {
+              "es": "照",
+              "en": "照"
+            },
+            "body": {
+              "es": "照 forma 照片 (foto) y 照相 (sacar fotos). 爬 es trepar y 跳 es saltar.",
+              "en": "照 forms 照片 (photo) and 照相 (to take photos). 爬 is to climb and 跳 is to jump."
+            },
+            "pattern": "照 + 照片 / 照相"
+          },
+          "sentenceIds": [
+            "h3-u10-l4-s1",
+            "h3-u10-l4-s2",
+            "h3-u10-l4-s3",
+            "h3-u10-l4-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "h3-u11",
+      "slug": "topic-40",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 40,
+      "title": {
+        "es": "Deporte y cuerpo",
+        "en": "Sport and the body"
+      },
+      "icon": "🏃",
+      "color": "blue",
+      "themes": [
+        "sport",
+        "body",
+        "health",
+        "general"
+      ],
+      "requiresUnitId": "h3-u10",
+      "teacherTalk": {
+        "id": "h3-u11-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para comparar con cantidades se usa 比 con 多, 少, 早 o 晚: 他比我多跑了五分钟. Para decir que no supera a otro, 不比: 我不比他矮.",
+          "en": "To compare with amounts use 比 with 多, 少, 早 or 晚: 他比我多跑了五分钟. To say someone does not exceed another use 不比: 我不比他矮."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u11-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-11-s1",
+          "read3-11-s2",
+          "read3-11-s3",
+          "read3-11-s4",
+          "read3-11-s5",
+          "read3-11-s6",
+          "read3-11-s7",
+          "read3-11-s8"
+        ],
+        "dialogueId": "h3-u11-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u11-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Instalaciones y deportes",
+            "en": "Venues and sports"
+          },
+          "targetWordIds": [
+            "w-体育-ti3yu4",
+            "w-体育馆-ti3yu4guan3",
+            "w-球场-qiu2chang3",
+            "w-网球-wang3qiu2",
+            "w-羽毛球-yu3mao2qiu2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u11-l1-use",
+            "title": {
+              "es": "体育",
+              "en": "体育"
+            },
+            "body": {
+              "es": "体育 es el deporte como materia o actividad. 体育馆 es el pabellón y 球场 el campo.",
+              "en": "体育 is sport as a subject or activity. 体育馆 is the sports hall and 球场 the court."
+            },
+            "pattern": "打 + 网球 / 羽毛球"
+          },
+          "sentenceIds": [
+            "h3-u11-l1-s1",
+            "h3-u11-l1-s2",
+            "h3-u11-l1-s3",
+            "h3-u11-l1-s4",
+            "h3-u11-l1-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u11-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Competiciones",
+            "en": "Competitions"
+          },
+          "targetWordIds": [
+            "w-比赛-bi3sai4",
+            "w-得分-de2fen1",
+            "w-锻炼-duan4lian4",
+            "w-运动会-yun4dong4hui4",
+            "w-运动员-yun4dong4yuan2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u11-l2-use",
+            "title": {
+              "es": "比 + 多 / 少 / 早 / 晚 + verbo + cantidad",
+              "en": "比 + 多 / 少 / 早 / 晚 + verb + amount"
+            },
+            "body": {
+              "es": "A比B + 多, 少, 早 o 晚 + verbo + cantidad dice cuánto más, menos, antes o después hace A: 他比我多跑了五分钟.",
+              "en": "A比B + 多, 少, 早 or 晚 + verb + amount says how much more, less, earlier or later A does: 他比我多跑了五分钟."
+            },
+            "pattern": "A + 比 + B + 多 / 少 / 早 / 晚 + verb + 了 + amount"
+          },
+          "sentenceIds": [
+            "h3-u11-l2-s1",
+            "h3-u11-l2-s2",
+            "h3-u11-l2-s3",
+            "h3-u11-l2-s4",
+            "h3-u11-l2-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.2.4-5"
+        },
+        {
+          "id": "h3-u11-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Estatura y complexión",
+            "en": "Height and build"
+          },
+          "targetWordIds": [
+            "w-矮-ai3",
+            "w-胖-pang4",
+            "w-瘦-shou4",
+            "w-身高-shen1gao1",
+            "w-头发-tou2fa5",
+            "w-米-mi3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u11-l3-use",
+            "title": {
+              "es": "A不比B + adjetivo",
+              "en": "A不比B + adjective"
+            },
+            "body": {
+              "es": "A不比B + adjetivo dice que A no supera a B en esa cualidad; suele implicar que son parecidos: 我不比他矮. No es lo mismo que 没有.",
+              "en": "A不比B + adjective says A does not exceed B in that quality, often implying they are similar: 我不比他矮. It is not the same as 没有."
+            },
+            "pattern": "A + 不比 + B + adjective"
+          },
+          "sentenceIds": [
+            "h3-u11-l3-s1",
+            "h3-u11-l3-s2",
+            "h3-u11-l3-s3",
+            "h3-u11-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.2.4-4"
+        },
+        {
+          "id": "h3-u11-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Partes de la cara",
+            "en": "Parts of the face"
+          },
+          "targetWordIds": [
+            "w-耳朵-er3duo5",
+            "w-嘴-zui3",
+            "w-脸-lian3",
+            "w-牙-ya2",
+            "w-脚-jiao3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u11-l4-use",
+            "title": {
+              "es": "Partes del cuerpo",
+              "en": "Body parts"
+            },
+            "body": {
+              "es": "耳朵 es la oreja, 嘴 la boca, 脸 la cara, 牙 el diente y 脚 el pie. Con 疼 se dice dónde duele: 牙疼.",
+              "en": "耳朵 is the ear, 嘴 the mouth, 脸 the face, 牙 the tooth and 脚 the foot. With 疼 you say where it hurts: 牙疼."
+            },
+            "pattern": "body part + 疼"
+          },
+          "sentenceIds": [
+            "h3-u11-l4-s1",
+            "h3-u11-l4-s2",
+            "h3-u11-l4-s3",
+            "h3-u11-l4-s4",
+            "h3-u11-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u11-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Enfermar y curarse",
+            "en": "Falling ill and recovering"
+          },
+          "targetWordIds": [
+            "w-腿-tui3",
+            "w-病人-bing4ren2",
+            "w-出院-chu1yuan4",
+            "w-发烧-fa1shao1",
+            "w-感冒-gan3mao4"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u11-l5-use",
+            "title": {
+              "es": "感冒 y 发烧",
+              "en": "感冒 and 发烧"
+            },
+            "body": {
+              "es": "感冒 es resfriarse o el resfriado; 发烧 es tener fiebre. 出院 es salir del hospital.",
+              "en": "感冒 is to catch a cold or the cold itself; 发烧 is to have a fever. 出院 is to leave hospital."
+            },
+            "pattern": "感冒了 / 发烧了"
+          },
+          "sentenceIds": [
+            "h3-u11-l5-s1",
+            "h3-u11-l5-s2",
+            "h3-u11-l5-s3",
+            "h3-u11-l5-s4",
+            "h3-u11-l5-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "h3-u12",
+      "slug": "topic-41",
+      "trackId": "hsk",
+      "levelId": "hsk3-2025",
+      "order": 41,
+      "title": {
+        "es": "Naturaleza, salud y decisiones",
+        "en": "Nature, health and decisions"
+      },
+      "icon": "🐼",
+      "color": "blue",
+      "themes": [
+        "nature",
+        "health",
+        "plans",
+        "culture",
+        "numbers",
+        "family",
+        "general"
+      ],
+      "requiresUnitId": "h3-u11",
+      "teacherTalk": {
+        "id": "h3-u12-tt",
+        "kind": "teacherTalk",
+        "title": {
+          "es": "Nota de uso",
+          "en": "A note on usage"
+        },
+        "body": {
+          "es": "Para describir que algo aparece o falta en un lugar, el lugar va primero: 河里游来了一条鱼, 桌子上少了一本书. 打算 y 决定 expresan planes y decisiones.",
+          "en": "To describe something appearing or missing at a place, the place comes first: 河里游来了一条鱼, 桌子上少了一本书. 打算 and 决定 express plans and decisions."
+        },
+        "checks": [],
+        "estimatedMinutes": 2,
+        "review": "pending"
+      },
+      "review": {
+        "id": "h3-u12-rv",
+        "kind": "review",
+        "title": {
+          "en": "Review in context",
+          "es": "Repaso en contexto"
+        },
+        "sentenceIds": [
+          "read3-12-s1",
+          "read3-12-s2",
+          "read3-12-s3",
+          "read3-12-s4",
+          "read3-12-s5",
+          "read3-12-s6",
+          "read3-12-s7"
+        ],
+        "dialogueId": "h3-u12-dialogue",
+        "estimatedMinutes": 5
+      },
+      "lessons": [
+        {
+          "id": "h3-u12-l1",
+          "kind": "lesson",
+          "order": 1,
+          "presentation": "standard",
+          "title": {
+            "es": "Campo y montaña",
+            "en": "Countryside and mountains"
+          },
+          "targetWordIds": [
+            "w-草-cao3",
+            "w-草地-cao3di4",
+            "w-树-shu4",
+            "w-山-shan1",
+            "w-河-he2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u12-l1-use",
+            "title": {
+              "es": "Paisaje",
+              "en": "Landscape"
+            },
+            "body": {
+              "es": "草 es hierba y 草地 es un prado. 山 es la montaña, 河 el río y 树 el árbol.",
+              "en": "草 is grass and 草地 is a lawn or meadow. 山 is a mountain, 河 a river and 树 a tree."
+            },
+            "pattern": "山上 / 河里 / 草地上"
+          },
+          "sentenceIds": [
+            "h3-u12-l1-s1",
+            "h3-u12-l1-s2",
+            "h3-u12-l1-s3",
+            "h3-u12-l1-s4",
+            "h3-u12-l1-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u12-l2",
+          "kind": "lesson",
+          "order": 2,
+          "presentation": "standard",
+          "title": {
+            "es": "Mar y zoológico",
+            "en": "Sea and zoo"
+          },
+          "targetWordIds": [
+            "w-海-hai3",
+            "w-环境-huan2jing4",
+            "w-开花-kai1hua1",
+            "w-动物-dong4wu4",
+            "w-动物园-dong4wu4yuan2"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u12-l2-use",
+            "title": {
+              "es": "Aparición: lugar + verbo + 了 + cantidad + nombre",
+              "en": "Appearance: place + verb + 了 + number + noun"
+            },
+            "body": {
+              "es": "Para decir que algo aparece o llega a un lugar, el lugar va primero y lo que aparece al final: 河里游来了一条鱼.",
+              "en": "To say something appears or arrives at a place, the place comes first and what appears comes last: 河里游来了一条鱼."
+            },
+            "pattern": "place + verb + 来 / 出 + 了 + number + noun"
+          },
+          "sentenceIds": [
+            "h3-u12-l2-s1",
+            "h3-u12-l2-s2",
+            "h3-u12-l2-s3",
+            "h3-u12-l2-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.2.5-1"
+        },
+        {
+          "id": "h3-u12-l3",
+          "kind": "lesson",
+          "order": 3,
+          "presentation": "standard",
+          "title": {
+            "es": "Animales y salud",
+            "en": "Animals and health"
+          },
+          "targetWordIds": [
+            "w-大熊猫-da4xiong2mao1",
+            "w-马-ma3",
+            "w-牛-niu2",
+            "w-羊-yang2",
+            "w-健康-jian4kang1"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u12-l3-use",
+            "title": {
+              "es": "Desaparición: lugar + verbo + 了 + cantidad + nombre",
+              "en": "Disappearance: place + verb + 了 + number + noun"
+            },
+            "body": {
+              "es": "Para decir que algo falta o se va de un lugar se usa el mismo orden: 桌子上少了一本书. El lugar va primero y lo que falta al final.",
+              "en": "To say something is missing or has left a place the same order is used: 桌子上少了一本书. The place comes first and what is missing comes last."
+            },
+            "pattern": "place + verb + 了 + number + noun"
+          },
+          "sentenceIds": [
+            "h3-u12-l3-s1",
+            "h3-u12-l3-s2",
+            "h3-u12-l3-s3",
+            "h3-u12-l3-s4"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5,
+          "grammarPointId": "g25-3-6.2.5-2"
+        },
+        {
+          "id": "h3-u12-l4",
+          "kind": "lesson",
+          "order": 4,
+          "presentation": "standard",
+          "title": {
+            "es": "Médico y cultura",
+            "en": "Doctor and culture"
+          },
+          "targetWordIds": [
+            "w-检查-jian3cha2",
+            "w-住院-zhu4yuan4",
+            "w-文化-wen2hua4",
+            "w-照顾-zhao4gu5"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u12-l4-use",
+            "title": {
+              "es": "检查 y 住院",
+              "en": "检查 and 住院"
+            },
+            "body": {
+              "es": "检查 es revisar o hacerse un chequeo; 住院 es estar ingresado. 米 es el metro y 文化 la cultura.",
+              "en": "检查 is to check or have a check-up; 住院 is to be in hospital. 米 is the metre and 文化 is culture."
+            },
+            "pattern": "去医院 + 检查"
+          },
+          "sentenceIds": [
+            "h3-u12-l4-s1",
+            "h3-u12-l4-s2",
+            "h3-u12-l4-s3",
+            "h3-u12-l4-s4",
+            "h3-u12-l4-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        },
+        {
+          "id": "h3-u12-l5",
+          "kind": "lesson",
+          "order": 5,
+          "presentation": "standard",
+          "title": {
+            "es": "Planes y decisiones",
+            "en": "Plans and decisions"
+          },
+          "targetWordIds": [
+            "w-打算-da3suan4",
+            "w-决定-jue2ding4",
+            "w-选-xuan3",
+            "w-选择-xuan3ze2",
+            "w-影响-ying3xiang3"
+          ],
+          "supportTargetIds": [],
+          "grammar": {
+            "id": "h3-u12-l5-use",
+            "title": {
+              "es": "打算 y 决定",
+              "en": "打算 and 决定"
+            },
+            "body": {
+              "es": "打算 es tener pensado hacer algo y 决定 es haberlo decidido. 选 y 选择 significan elegir; 影响 es influir.",
+              "en": "打算 is to plan to do something and 决定 is to have decided it. 选 and 选择 mean to choose; 影响 is to influence."
+            },
+            "pattern": "打算 / 决定 + verb"
+          },
+          "sentenceIds": [
+            "h3-u12-l5-s1",
+            "h3-u12-l5-s2",
+            "h3-u12-l5-s3",
+            "h3-u12-l5-s4",
+            "h3-u12-l5-s5"
+          ],
+          "writing": [],
+          "estimatedMinutes": 5
+        }
+      ]
     }
   ]
 }

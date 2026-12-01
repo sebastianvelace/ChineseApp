@@ -2213,6 +2213,275 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - Grammar `g25-3-5.3.5-1` How long since … (lesson h3-u08-l5)
 - Culture note `h3-u08-tt`
 
+## h3-u09
+
+- `h3-u09-l1-s1` 我们住在宾馆里。
+- `h3-u09-l1-s2` 请给我看一下你的护照。
+- `h3-u09-l1-s3` 这个地方有很多游客。
+- `h3-u09-l1-s4` 这是北京的地图。
+- `h3-u09-l1-s5` 你的手机号码是多少？
+- `h3-u09-l2-s1` 他在办公室工作。
+- `h3-u09-l2-s2` 经理今天不在。
+- `h3-u09-l2-s3` 我的同事很好。
+- `h3-u09-l2-s4` 他是出租车司机。
+- `h3-u09-l2-s5` 下午有一个会议。
+- `h3-u09-l3-s1` 经理在开会。
+- `h3-u09-l3-s2` 请看一下名单。
+- `h3-u09-l3-s3` 他今天请假了。
+- `h3-u09-l3-s4` 我下个月休假。
+- `h3-u09-l3-s5` 这件事我来办。
+- `h3-u09-l4-s1` 这里的服务很好。
+- `h3-u09-l4-s2` 经理的要求很高。
+- `h3-u09-l4-s3` 今天没有电了。
+- `h3-u09-l4-s4` 请把名单发给我。
+- `g25-3-2.2.2-2-example-1` 他离开了办公室。
+- `g25-3-2.2.2-2-example-2` 我完成了今天的作业。
+- `g25-3-2.2.2-2-example-3` 请你完成这个句子。
+- `h3-u09-l5-s1` 手机开机了。
+- `h3-u09-l5-s2` 请关机。
+- `h3-u09-l5-s3` 我的耳机坏了。
+- `h3-u09-l5-s4` 这个相机很好。
+- `h3-u09-l5-s5` 我在网站上看了地图。
+- `read3-09-s1` 我是一名游客，来北京玩。
+- `read3-09-s2` 我住在一个宾馆里，宾馆的服务很好。
+- `read3-09-s3` 经理给我看了地图。
+- `read3-09-s4` 我的同事在北京工作，他的办公室离宾馆不远。
+- `read3-09-s5` 他今天请假了，和我一起去玩。
+- `read3-09-s6` 我的相机在包里，我忘了开机。
+- `read3-09-s7` 晚上我在宾馆里上网。
+- `h3-u09-dialogue-1` 您好，请给我看一下护照。
+- `h3-u09-dialogue-2` 好的，这是我的护照。
+- `h3-u09-dialogue-3` 您住几天？
+- `h3-u09-dialogue-4` 住三天。
+- `w-办-ban4` 办 (bàn)
+- `w-办公室-ban4gong1shi4` 办公室 (bàngōngshì)
+- `w-宾馆-bin1guan3` 宾馆 (bīnguǎn)
+- `w-电-dian4` 电 (diàn)
+- `w-地图-di4tu2` 地图 (dìtú)
+- `w-耳机-er3ji1` 耳机 (ěrjī)
+- `w-发-fa1` 发 (fā)
+- `w-服务-fu2wu4` 服务 (fúwù)
+- `w-关机-guan1ji1` 关机 (guānjī)
+- `w-号码-hao4ma3` 号码 (hàomǎ)
+- `w-会议-hui4yi4` 会议 (huìyì)
+- `w-护照-hu4zhao4` 护照 (hùzhào)
+- `w-经理-jing1li3` 经理 (jīnglǐ)
+- `w-开会-kai1hui4` 开会 (kāihuì)
+- `w-开机-kai1ji1` 开机 (kāijī)
+- `w-名单-ming2dan1` 名单 (míngdān)
+- `w-请假-qing3jia4` 请假 (qǐngjià)
+- `w-司机-si1ji1` 司机 (sījī)
+- `w-同事-tong2shi4` 同事 (tóngshì)
+- `w-完成-wan2cheng2` 完成 (wánchéng)
+- `w-网站-wang3zhan4` 网站 (wǎngzhàn)
+- `w-相机-xiang4ji1` 相机 (xiàngjī)
+- `w-休假-xiu1jia4` 休假 (xiūjià)
+- `w-要求-yao1qiu2` 要求 (yāoqiú)
+- `w-游客-you2ke4` 游客 (yóukè)
+- Grammar `g25-3-2.2.2-2` Verb-complement words: 离开, 完成, 分开 (lesson h3-u09-l4)
+- Culture note `h3-u09-tt`
+
+## h3-u10
+
+- `h3-u10-l1-s1` 我每天看报纸。
+- `h3-u10-l1-s2` 新闻里说明天下雨。
+- `h3-u10-l1-s3` 这个节目很有意思。
+- `h3-u10-l1-s4` 他给我讲了一个故事。
+- `h3-u10-l1-s5` 我的电子书里有很多书。
+- `g25-3-5.2-1-example-1` 这是我朋友的那本新书。
+- `g25-3-5.2-1-example-2` 我喜欢她写的那个很有意思的故事。
+- `g25-3-5.2-1-example-3` 他有一个很大的新相机。
+- `h3-u10-l2-s1` 我给你发了邮件。
+- `h3-u10-l2-s2` 请告诉我你的邮箱。
+- `h3-u10-l2-s3` 我喜欢听音乐。
+- `h3-u10-l2-s4` 他爱玩游戏。
+- `h3-u10-l2-s5` 孩子们在表演。
+- `h3-u10-l3-s1` 我们聊了一会儿。
+- `h3-u10-l3-s2` 你想聊天儿吗？
+- `h3-u10-l3-s3` 今天晚上有一个晚会。
+- `h3-u10-l3-s4` 我的兴趣是音乐。
+- `h3-u10-l3-s5` 我们去公园拍照吧。
+- `h3-u10-l4-s1` 你的照片很好看。
+- `h3-u10-l4-s2` 我们照相吧。
+- `h3-u10-l4-s3` 孩子在爬。
+- `h3-u10-l4-s4` 他跳得很高。
+- `read3-10-s1` 我有很多兴趣：听音乐、看新闻、聊天儿和拍照。
+- `read3-10-s2` 每天早上我先看一会儿报纸，再看电子书。
+- `read3-10-s3` 晚上我喜欢听音乐，有时候也玩游戏。
+- `read3-10-s4` 周末我们在公园里聊天儿，照很多照片。
+- `read3-10-s5` 照相的时候，大家都笑了。
+- `read3-10-s6` 有一个晚会，我们在晚会上表演。
+- `read3-10-s7` 我给朋友发了邮件，把照片也发给他。
+- `h3-u10-dialogue-1` 你有什么兴趣？
+- `h3-u10-dialogue-2` 我喜欢听音乐，也喜欢拍照。
+- `h3-u10-dialogue-3` 我们去公园拍照吧。
+- `h3-u10-dialogue-4` 好啊！
+- `w-报纸-bao4zhi3` 报纸 (bàozhǐ)
+- `w-表演-biao3yan3` 表演 (biǎoyǎn)
+- `w-电子书-dian4zi3shu1` 电子书 (diànzǐshū)
+- `w-故事-gu4shi5` 故事 (gùshi)
+- `w-节目-jie2mu4` 节目 (jiémù)
+- `w-聊-liao2` 聊 (liáo)
+- `w-聊天儿-liao2tian1r` 聊天儿 (liáotiānr)
+- `w-爬-pa2` 爬 (pá)
+- `w-拍照-pai1zhao4` 拍照 (pāizhào)
+- `w-跳-tiao4` 跳 (tiào)
+- `w-晚会-wan3hui4` 晚会 (wǎnhuì)
+- `w-兴趣-xing4qu4` 兴趣 (xìngqù)
+- `w-新闻-xin1wen2` 新闻 (xīnwén)
+- `w-音乐-yin1yue4` 音乐 (yīnyuè)
+- `w-邮件-you2jian4` 邮件 (yóujiàn)
+- `w-游戏-you2xi4` 游戏 (yóuxì)
+- `w-邮箱-you2xiang1` 邮箱 (yóuxiāng)
+- `w-照-zhao4` 照 (zhào)
+- `w-照片-zhao4pian4` 照片 (zhàopiàn)
+- `w-照相-zhao4xiang4` 照相 (zhàoxiàng)
+- Grammar `g25-3-5.2-1` Several modifiers before a noun (lesson h3-u10-l1)
+- Culture note `h3-u10-tt`
+
+## h3-u11
+
+- `h3-u11-l1-s1` 我喜欢体育。
+- `h3-u11-l1-s2` 体育馆里有很多人。
+- `h3-u11-l1-s3` 球场在体育馆旁边。
+- `h3-u11-l1-s4` 我会打网球。
+- `h3-u11-l1-s5` 他喜欢打羽毛球。
+- `h3-u11-l2-s1` 今天有一个比赛。
+- `h3-u11-l2-s2` 他得了十分。
+- `h3-u11-l2-s3` 我每天锻炼一个小时。
+- `h3-u11-l2-s4` 学校的运动会在周末。
+- `h3-u11-l2-s5` 他是一个运动员。
+- `g25-3-6.2.4-5-example-1` 他比我多跑了五分钟。
+- `g25-3-6.2.4-5-example-2` 我比他早到了十分钟。
+- `g25-3-6.2.4-5-example-3` 今天他比我少吃了一碗饭。
+- `h3-u11-l3-s1` 我的身高一米七。
+- `h3-u11-l3-s2` 他很胖，我很瘦。
+- `h3-u11-l3-s3` 她的头发很长。
+- `h3-u11-l3-s4` 弟弟比我矮。
+- `g25-3-6.2.4-4-example-1` 我不比他矮。
+- `g25-3-6.2.4-4-example-2` 他不比我胖。
+- `g25-3-6.2.4-4-example-3` 她不比我高。
+- `h3-u11-l4-s1` 他的耳朵很大。
+- `h3-u11-l4-s2` 她的嘴很小。
+- `h3-u11-l4-s3` 我的脸很脏，我去洗一下。
+- `h3-u11-l4-s4` 我的牙很疼。
+- `h3-u11-l4-s5` 他的脚疼。
+- `h3-u11-l5-s1` 我的腿很疼。
+- `h3-u11-l5-s2` 病人在医院里。
+- `h3-u11-l5-s3` 他明天出院。
+- `h3-u11-l5-s4` 我发烧了。
+- `h3-u11-l5-s5` 我感冒了，不想吃饭。
+- `read3-11-s1` 星期六学校有运动会，我们都去了体育馆。
+- `read3-11-s2` 球场上有很多运动员，大家都在锻炼。
+- `read3-11-s3` 我的朋友打网球，他比我多练了半年。
+- `read3-11-s4` 他的身高不比我高，但是打得很好。
+- `read3-11-s5` 比赛的时候，他得了很多分。
+- `read3-11-s6` 比赛以后，他的脚很疼。
+- `read3-11-s7` 第二天，他感冒了，还发烧，就去医院了。
+- `read3-11-s8` 他在医院里住了三天，出院的时候我去看他。
+- `h3-u11-dialogue-1` 你怎么了？
+- `h3-u11-dialogue-2` 我感冒了，还发烧。
+- `h3-u11-dialogue-3` 你的腿也疼吗？
+- `h3-u11-dialogue-4` 我的腿不疼，头疼。
+- `w-矮-ai3` 矮 (ǎi)
+- `w-病人-bing4ren2` 病人 (bìngrén)
+- `w-比赛-bi3sai4` 比赛 (bǐsài)
+- `w-出院-chu1yuan4` 出院 (chūyuàn)
+- `w-得分-de2fen1` 得分 (défēn)
+- `w-锻炼-duan4lian4` 锻炼 (duànliàn)
+- `w-耳朵-er3duo5` 耳朵 (ěrduo)
+- `w-发烧-fa1shao1` 发烧 (fāshāo)
+- `w-感冒-gan3mao4` 感冒 (gǎnmào)
+- `w-脚-jiao3` 脚 (jiǎo)
+- `w-脸-lian3` 脸 (liǎn)
+- `w-米-mi3` 米 (mǐ)
+- `w-胖-pang4` 胖 (pàng)
+- `w-球场-qiu2chang3` 球场 (qiúchǎng)
+- `w-身高-shen1gao1` 身高 (shēngāo)
+- `w-瘦-shou4` 瘦 (shòu)
+- `w-体育-ti3yu4` 体育 (tǐyù)
+- `w-体育馆-ti3yu4guan3` 体育馆 (tǐyùguǎn)
+- `w-头发-tou2fa5` 头发 (tóufa)
+- `w-腿-tui3` 腿 (tuǐ)
+- `w-网球-wang3qiu2` 网球 (wǎngqiú)
+- `w-牙-ya2` 牙 (yá)
+- `w-羽毛球-yu3mao2qiu2` 羽毛球 (yǔmáoqiú)
+- `w-运动会-yun4dong4hui4` 运动会 (yùndònghuì)
+- `w-运动员-yun4dong4yuan2` 运动员 (yùndòngyuán)
+- `w-嘴-zui3` 嘴 (zuǐ)
+- Grammar `g25-3-6.2.4-4` A不比B + adjective (lesson h3-u11-l3)
+- Grammar `g25-3-6.2.4-5` 比 + 多 / 少 / 早 / 晚 + verb + amount (lesson h3-u11-l2)
+- Culture note `h3-u11-tt`
+
+## h3-u12
+
+- `h3-u12-l1-s1` 草地上有很多花。
+- `h3-u12-l1-s2` 山很高。
+- `h3-u12-l1-s3` 山上有很多树。
+- `h3-u12-l1-s4` 河很长。
+- `h3-u12-l1-s5` 学校旁边有一条河。
+- `h3-u12-l2-s1` 我想看海。
+- `h3-u12-l2-s2` 这里的环境很好。
+- `h3-u12-l2-s3` 春天到了，树开花了。
+- `h3-u12-l2-s4` 动物园里有很多动物。
+- `g25-3-6.2.5-1-example-1` 河里游来了一条鱼。
+- `g25-3-6.2.5-1-example-2` 路上开来了一辆汽车。
+- `g25-3-6.2.5-1-example-3` 门口来了两个孩子。
+- `h3-u12-l3-s1` 大熊猫在动物园里。
+- `h3-u12-l3-s2` 马跑得很快。
+- `h3-u12-l3-s3` 牛和羊都在草地上。
+- `h3-u12-l3-s4` 他身体很健康。
+- `g25-3-6.2.5-2-example-1` 桌子上少了一本书。
+- `g25-3-6.2.5-2-example-2` 家里走了两个朋友。
+- `g25-3-6.2.5-2-example-3` 他的钱包里少了十块钱。
+- `h3-u12-l4-s1` 我去医院检查身体。
+- `h3-u12-l4-s2` 他住院了。
+- `h3-u12-l4-s3` 这个房子有一百米。
+- `h3-u12-l4-s4` 中国的文化很有意思。
+- `h3-u12-l4-s5` 妈妈照顾弟弟。
+- `h3-u12-l5-s1` 你打算做什么？
+- `h3-u12-l5-s2` 我决定去北京。
+- `h3-u12-l5-s3` 我选这个。
+- `h3-u12-l5-s4` 你可以选择。
+- `h3-u12-l5-s5` 雨会影响比赛。
+- `read3-12-s1` 周末我决定去动物园。
+- `read3-12-s2` 动物园在河的旁边，环境很好，到处都有树和草。
+- `read3-12-s3` 里面有很多动物：马、牛、羊，还有大熊猫。
+- `read3-12-s4` 大熊猫在草地上吃东西，很多游客在拍照。
+- `read3-12-s5` 我走了很久，有点儿累，就在树下坐了一会儿。
+- `read3-12-s6` 我知道动物园里的人很照顾动物，动物都很健康。
+- `read3-12-s7` 我选了一个小大熊猫，买回家了。
+- `h3-u12-dialogue-1` 周末你打算做什么？
+- `h3-u12-dialogue-2` 我想去动物园看大熊猫。
+- `h3-u12-dialogue-3` 动物园在哪儿？
+- `h3-u12-dialogue-4` 在河的旁边。
+- `w-草-cao3` 草 (cǎo)
+- `w-草地-cao3di4` 草地 (cǎodì)
+- `w-打算-da3suan4` 打算 (dǎsuàn)
+- `w-大熊猫-da4xiong2mao1` 大熊猫 (dàxióngmāo)
+- `w-动物-dong4wu4` 动物 (dòngwù)
+- `w-动物园-dong4wu4yuan2` 动物园 (dòngwùyuán)
+- `w-海-hai3` 海 (hǎi)
+- `w-河-he2` 河 (hé)
+- `w-环境-huan2jing4` 环境 (huánjìng)
+- `w-检查-jian3cha2` 检查 (jiǎnchá)
+- `w-健康-jian4kang1` 健康 (jiànkāng)
+- `w-决定-jue2ding4` 决定 (juédìng)
+- `w-开花-kai1hua1` 开花 (kāihuā)
+- `w-马-ma3` 马 (mǎ)
+- `w-牛-niu2` 牛 (niú)
+- `w-山-shan1` 山 (shān)
+- `w-树-shu4` 树 (shù)
+- `w-文化-wen2hua4` 文化 (wénhuà)
+- `w-选择-xuan3ze2` 选择 (xuǎnzé)
+- `w-羊-yang2` 羊 (yáng)
+- `w-影响-ying3xiang3` 影响 (yǐngxiǎng)
+- `w-照顾-zhao4gu5` 照顾 (zhàogu)
+- `w-住院-zhu4yuan4` 住院 (zhùyuàn)
+- Grammar `g25-3-6.2.5-1` Appearance: place + verb + 了 + number + noun (lesson h3-u12-l2)
+- Grammar `g25-3-6.2.5-2` Disappearance: place + verb + 了 + number + noun (lesson h3-u12-l3)
+- Culture note `h3-u12-tt`
+
 ## ev3-u01
 
 - `ev3-u01-practice-1` 您好。您是老师吗？
@@ -2655,29 +2924,21 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-家-jia1-2` 家 (jiā)
 - `w-有些-you3xie1-2` 有些 (yǒuxiē)
 - `w-头-tou2-2` 头 (tóu)
-- `w-矮-ai3` 矮 (ǎi)
 - `w-爱人-ai4ren5` 爱人 (àiren)
 - `w-安静-an1jing4` 安静 (ānjìng)
 - `w-安全-an1quan2` 安全 (ānquán)
 - `w-阿姨-a1yi2` 阿姨 (āyí)
-- `w-办-ban4` 办 (bàn)
 - `w-办法-ban4fa3` 办法 (bànfǎ)
-- `w-办公室-ban4gong1shi4` 办公室 (bàngōngshì)
 - `w-帮助-bang1zhu4` 帮助 (bāngzhù)
-- `w-报纸-bao4zhi3` 报纸 (bàozhǐ)
 - `w-被-bei4` 被 (bèi)
 - `w-变-bian4` 变 (biàn)
 - `w-遍-bian4` 遍 (biàn)
 - `w-变成-bian4cheng2` 变成 (biànchéng)
 - `w-变化-bian4hua4` 变化 (biànhuà)
-- `w-表演-biao3yan3` 表演 (biǎoyǎn)
 - `w-别的-bie2de5` 别的 (biéde)
 - `w-别人-bie2ren5` 别人 (biéren)
 - `w-比较-bi3jiao4` 比较 (bǐjiào)
-- `w-病人-bing4ren2` 病人 (bìngrén)
-- `w-宾馆-bin1guan3` 宾馆 (bīnguǎn)
 - `w-比如-bi3ru2` 比如 (bǐrú)
-- `w-比赛-bi3sai4` 比赛 (bǐsài)
 - `w-必须-bi4xu1` 必须 (bìxū)
 - `w-不同-bu4tong2` 不同 (bùtóng)
 - `w-不但-bu4dan4` 不但 (bùdàn)
@@ -2686,8 +2947,6 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-不用-bu4yong4` 不用 (bùyòng)
 - `w-才-cai2` 才 (cái)
 - `w-参加-can1jia1` 参加 (cānjiā)
-- `w-草-cao3` 草 (cǎo)
-- `w-草地-cao3di4` 草地 (cǎodì)
 - `w-差-cha4` 差 (chà)
 - `w-差不多-cha4bu5duo1` 差不多 (chàbuduō)
 - `w-常-chang2` 常 (cháng)
@@ -2696,107 +2955,74 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-常常-chang2chang2` 常常 (chángcháng)
 - `w-衬衫-chen4shan1` 衬衫 (chènshān)
 - `w-除了-chu2le5` 除了 (chúle)
-- `w-出院-chu1yuan4` 出院 (chūyuàn)
 - `w-聪明-cong1ming5` 聪明 (cōngming)
 - `w-大概-da4gai4` 大概 (dàgài)
 - `w-带-dai4` 带 (dài)
 - `w-当然-dang1ran2` 当然 (dāngrán)
 - `w-担心-dan1xin1` 担心 (dānxīn)
 - `w-大人-da4ren5` 大人 (dàren)
-- `w-打算-da3suan4` 打算 (dǎsuàn)
 - `w-大小-da4xiao3` 大小 (dàxiǎo)
-- `w-大熊猫-da4xiong2mao1` 大熊猫 (dàxióngmāo)
 - `w-大衣-da4yi1` 大衣 (dàyī)
 - `w-得-de2-2` 得 (dé)
 - `w-得到-de2dao4` 得到 (dédào)
-- `w-得分-de2fen1` 得分 (défēn)
 - `w-的话-de5hua4` 的话 (dehuà)
 - `w-得-dei3` 得 (děi)
 - `w-地-de5-2` 地 (de)
-- `w-电-dian4` 电 (diàn)
-- `w-电子书-dian4zi3shu1` 电子书 (diànzǐshū)
-- `w-地图-di4tu2` 地图 (dìtú)
 - `w-丢-diu1` 丢 (diū)
-- `w-动物-dong4wu4` 动物 (dòngwù)
-- `w-动物园-dong4wu4yuan2` 动物园 (dòngwùyuán)
 - `w-段-duan4` 段 (duàn)
 - `w-短-duan3` 短 (duǎn)
 - `w-短裤-duan3ku4` 短裤 (duǎnkù)
-- `w-锻炼-duan4lian4` 锻炼 (duànliàn)
-- `w-耳朵-er3duo5` 耳朵 (ěrduo)
-- `w-耳机-er3ji1` 耳机 (ěrjī)
 - `w-而且-er2qie3` 而且 (érqiě)
-- `w-发-fa1` 发 (fā)
 - `w-方便-fang1bian4` 方便 (fāngbiàn)
 - `w-方法-fang1fa3` 方法 (fāngfǎ)
 - `w-放心-fang4xin1` 放心 (fàngxīn)
-- `w-发烧-fa1shao1` 发烧 (fāshāo)
 - `w-发生-fa1sheng1` 发生 (fāshēng)
 - `w-发现-fa1xian4` 发现 (fāxiàn)
 - `w-发展-fa1zhan3` 发展 (fāzhǎn)
 - `w-封-feng1` 封 (fēng)
 - `w-分开-fen1kai1` 分开 (fēnkāi)
 - `w-夫妻-fu1qi1` 夫妻 (fūqī)
-- `w-服务-fu2wu4` 服务 (fúwù)
 - `w-该-gai1` 该 (gāi)
 - `w-干-gan1` 干 (gān)
 - `w-感兴趣-gan3xing4qu4` 感兴趣 (gǎnxìngqù)
 - `w-感到-gan3dao4` 感到 (gǎndào)
-- `w-感冒-gan3mao4` 感冒 (gǎnmào)
 - `w-更-geng4` 更 (gèng)
 - `w-根据-gen1ju4` 根据 (gēnjù)
 - `w-公斤-gong1jin1` 公斤 (gōngjīn)
-- `w-关机-guan1ji1` 关机 (guānjī)
 - `w-关系-guan1xi5` 关系 (guānxi)
 - `w-关心-guan1xin1` 关心 (guānxīn)
 - `w-关于-guan1yu2` 关于 (guānyú)
 - `w-关注-guan1zhu4` 关注 (guānzhù)
-- `w-故事-gu4shi5` 故事 (gùshi)
-- `w-海-hai3` 海 (hǎi)
 - `w-害怕-hai4pa4` 害怕 (hàipà)
 - `w-好多-hao3duo1` 好多 (hǎoduō)
-- `w-号码-hao4ma3` 号码 (hàomǎ)
 - `w-好像-hao3xiang4` 好像 (hǎoxiàng)
-- `w-河-he2` 河 (hé)
 - `w-合适-he2shi4` 合适 (héshì)
 - `w-画家-hua4jia1` 画家 (huàjiā)
 - `w-还-hai2-2` 还 (hái)
 - `w-换-huan4` 换 (huàn)
 - `w-黄色-huang2se4` 黄色 (huángsè)
-- `w-环境-huan2jing4` 环境 (huánjìng)
 - `w-欢迎-huan1ying2` 欢迎 (huānyíng)
 - `w-会-hui4-2` 会 (huì)
-- `w-会议-hui4yi4` 会议 (huìyì)
 - `w-或-huo4` 或 (huò)
 - `w-或者-huo4zhe3` 或者 (huòzhě)
-- `w-护照-hu4zhao4` 护照 (hùzhào)
 - `w-极-ji2` 极 (jí)
 - `w-急-ji2` 急 (jí)
 - `w-加-jia1` 加 (jiā)
-- `w-检查-jian3cha2` 检查 (jiǎnchá)
 - `w-坚持-jian1chi2` 坚持 (jiānchí)
 - `w-简单-jian3dan1` 简单 (jiǎndān)
-- `w-健康-jian4kang1` 健康 (jiànkāng)
 - `w-见面-jian4mian4` 见面 (jiànmiàn)
-- `w-脚-jiao3` 脚 (jiǎo)
 - `w-借-jie4` 借 (jiè)
 - `w-接-jie1` 接 (jiē)
 - `w-结婚-jie2hun1` 结婚 (jiéhūn)
 - `w-解决-jie3jue2` 解决 (jiějué)
 - `w-姐妹-jie3mei4` 姐妹 (jiěmèi)
-- `w-节目-jie2mu4` 节目 (jiémù)
 - `w-结束-jie2shu4` 结束 (jiéshù)
 - `w-几乎-ji1hu1` 几乎 (jīhū)
 - `w-机会-ji1hui4` 机会 (jīhuì)
 - `w-斤-jin1` 斤 (jīn)
 - `w-经过-jing1guo4` 经过 (jīngguò)
-- `w-经理-jing1li3` 经理 (jīnglǐ)
 - `w-旧-jiu4` 旧 (jiù)
-- `w-决定-jue2ding4` 决定 (juédìng)
 - `w-卡-ka3` 卡 (kǎ)
-- `w-开花-kai1hua1` 开花 (kāihuā)
-- `w-开会-kai1hui4` 开会 (kāihuì)
-- `w-开机-kai1ji1` 开机 (kāijī)
 - `w-开心-kai1xin1` 开心 (kāixīn)
 - `w-看来-kan4lai5` 看来 (kànlai)
 - `w-可-ke3` 可 (kě)
@@ -2807,105 +3033,67 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-蓝-lan2` 蓝 (lán)
 - `w-老-lao3` 老 (lǎo)
 - `w-老人-lao3ren2` 老人 (lǎorén)
-- `w-脸-lian3` 脸 (liǎn)
-- `w-聊-liao2` 聊 (liáo)
-- `w-聊天儿-liao2tian1r` 聊天儿 (liáotiānr)
 - `w-邻居-lin2ju1` 邻居 (línjū)
 - `w-礼物-li3wu4` 礼物 (lǐwù)
-- `w-马-ma3` 马 (mǎ)
 - `w-满意-man3yi4` 满意 (mǎnyì)
-- `w-米-mi3` 米 (mǐ)
-- `w-名单-ming2dan1` 名单 (míngdān)
 - `w-名人-ming2ren2` 名人 (míngrén)
 - `w-难过-nan2guo4` 难过 (nánguò)
 - `w-难看-nan2kan4` 难看 (nánkàn)
 - `w-男人-nan2ren2` 男人 (nánrén)
 - `w-难听-nan2ting1` 难听 (nántīng)
 - `w-年轻-nian2qing1` 年轻 (niánqīng)
-- `w-牛-niu2` 牛 (niú)
 - `w-女人-nv3ren2` 女人 (nǚrén)
-- `w-爬-pa2` 爬 (pá)
 - `w-怕-pa4` 怕 (pà)
-- `w-拍照-pai1zhao4` 拍照 (pāizhào)
-- `w-胖-pang4` 胖 (pàng)
 - `w-起-qi3` 起 (qǐ)
 - `w-奇怪-qi2guai4` 奇怪 (qíguài)
 - `w-清楚-qing1chu5` 清楚 (qīngchu)
-- `w-请假-qing3jia4` 请假 (qǐngjià)
 - `w-请客-qing3ke4` 请客 (qǐngkè)
 - `w-其实-qi2shi2` 其实 (qíshí)
 - `w-其他-qi2ta1` 其他 (qítā)
-- `w-球场-qiu2chang3` 球场 (qiúchǎng)
 - `w-裙子-qun2zi5` 裙子 (qúnzi)
 - `w-然后-ran2hou4` 然后 (ránhòu)
 - `w-认为-ren4wei2` 认为 (rènwéi)
 - `w-认真-ren4zhen1` 认真 (rènzhēn)
 - `w-热情-re4qing2` 热情 (rèqíng)
 - `w-如果-ru2guo3` 如果 (rúguǒ)
-- `w-山-shan1` 山 (shān)
 - `w-上衣-shang4yi1` 上衣 (shàngyī)
 - `w-声-sheng1` 声 (shēng)
-- `w-身高-shen1gao1` 身高 (shēngāo)
 - `w-生活-sheng1huo2` 生活 (shēnghuó)
 - `w-生气-sheng1qi4` 生气 (shēngqì)
 - `w-声音-sheng1yin1` 声音 (shēngyīn)
 - `w-试-shi4` 试 (shì)
 - `w-受-shou4` 受 (shòu)
-- `w-瘦-shou4` 瘦 (shòu)
 - `w-收-shou1` 收 (shōu)
 - `w-受到-shou4dao4` 受到 (shòudào)
 - `w-收到-shou1dao4` 收到 (shōudào)
-- `w-树-shu4` 树 (shù)
 - `w-双-shuang1` 双 (shuāng)
 - `w-叔叔-shu1shu5` 叔叔 (shūshu)
-- `w-司机-si1ji1` 司机 (sījī)
 - `w-特别-te4bie2` 特别 (tèbié)
-- `w-跳-tiao4` 跳 (tiào)
 - `w-挺-ting3` 挺 (tǐng)
 - `w-听说-ting1shuo1` 听说 (tīngshuō)
-- `w-体育-ti3yu4` 体育 (tǐyù)
-- `w-体育馆-ti3yu4guan3` 体育馆 (tǐyùguǎn)
-- `w-同事-tong2shi4` 同事 (tóngshì)
 - `w-同意-tong2yi4` 同意 (tóngyì)
-- `w-头发-tou2fa5` 头发 (tóufa)
-- `w-腿-tui3` 腿 (tuǐ)
 - `w-突然-tu1ran2` 突然 (tūrán)
-- `w-完成-wan2cheng2` 完成 (wánchéng)
-- `w-网球-wang3qiu2` 网球 (wǎngqiú)
-- `w-网站-wang3zhan4` 网站 (wǎngzhàn)
-- `w-晚会-wan3hui4` 晚会 (wǎnhuì)
 - `w-为-wei2` 为 (wéi)
 - `w-为了-wei4le5` 为了 (wèile)
-- `w-文化-wen2hua4` 文化 (wénhuà)
 - `w-喜爱-xi3ai4` 喜爱 (xǐài)
 - `w-向-xiang4` 向 (xiàng)
 - `w-像-xiang4` 像 (xiàng)
-- `w-相机-xiang4ji1` 相机 (xiàngjī)
 - `w-相信-xiang1xin4` 相信 (xiāngxìn)
 - `w-小心-xiao3xin1` 小心 (xiǎoxīn)
 - `w-鞋-xie2` 鞋 (xié)
 - `w-习惯-xi2guan4` 习惯 (xíguàn)
 - `w-信-xin4` 信 (xìn)
 - `w-行-hang2` 行 (háng)
-- `w-兴趣-xing4qu4` 兴趣 (xìngqù)
 - `w-心里-xin1li5` 心里 (xīnli)
-- `w-新闻-xin1wen2` 新闻 (xīnwén)
 - `w-信用卡-xin4yong4ka3` 信用卡 (xìnyòngkǎ)
-- `w-休假-xiu1jia4` 休假 (xiūjià)
-- `w-选择-xuan3ze2` 选择 (xuǎnzé)
 - `w-需要-xu1yao4` 需要 (xūyào)
-- `w-牙-ya2` 牙 (yá)
-- `w-羊-yang2` 羊 (yáng)
-- `w-要求-yao1qiu2` 要求 (yāoqiú)
 - `w-一般-yi1ban1` 一般 (yībān)
 - `w-一边-yi1bian1` 一边 (yībiān)
 - `w-一定-yi1ding4` 一定 (yīdìng)
 - `w-一共-yi1gong4` 一共 (yīgòng)
 - `w-一块儿-yi1kuai4r` 一块儿 (yīkuàir)
 - `w-应该-ying1gai1` 应该 (yīnggāi)
-- `w-影响-ying3xiang3` 影响 (yǐngxiǎng)
 - `w-银行卡-yin2hang2ka3` 银行卡 (yínhángkǎ)
-- `w-音乐-yin1yue4` 音乐 (yīnyuè)
 - `w-以上-yi3shang4` 以上 (yǐshàng)
 - `w-以外-yi3wai4` 以外 (yǐwài)
 - `w-以为-yi3wei2` 以为 (yǐwéi)
@@ -2914,30 +3102,19 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-用-yong4` 用 (yòng)
 - `w-又-you4` 又 (yòu)
 - `w-有关-you3guan1` 有关 (yǒuguān)
-- `w-邮件-you2jian4` 邮件 (yóujiàn)
-- `w-游客-you2ke4` 游客 (yóukè)
 - `w-有名-you3ming2` 有名 (yǒumíng)
-- `w-游戏-you2xi4` 游戏 (yóuxì)
-- `w-邮箱-you2xiang1` 邮箱 (yóuxiāng)
 - `w-有用-you3yong4` 有用 (yǒuyòng)
 - `w-员-yuan2` 员 (yuán)
 - `w-愿意-yuan4yi4` 愿意 (yuànyì)
 - `w-遇到-yu4dao4` 遇到 (yùdào)
 - `w-越-yue4` 越 (yuè)
 - `w-遇见-yu4jian4` 遇见 (yùjiàn)
-- `w-羽毛球-yu3mao2qiu2` 羽毛球 (yǔmáoqiú)
-- `w-运动会-yun4dong4hui4` 运动会 (yùndònghuì)
-- `w-运动员-yun4dong4yuan2` 运动员 (yùndòngyuán)
 - `w-咱们-zan2men5` 咱们 (zánmen)
 - `w-怎么办-zen3me5ban4` 怎么办 (zěnmebàn)
 - `w-怎样-zen3yang4` 怎样 (zěnyàng)
 - `w-长-zhang3` 长 (zhǎng)
 - `w-张-zhang1` 张 (zhāng)
-- `w-照-zhao4` 照 (zhào)
-- `w-照顾-zhao4gu5` 照顾 (zhàogu)
 - `w-着急-zhao2ji2` 着急 (zháojí)
-- `w-照片-zhao4pian4` 照片 (zhàopiàn)
-- `w-照相-zhao4xiang4` 照相 (zhàoxiàng)
 - `w-只-zhi1-2` 只 (zhī)
 - `w-只能-zhi3neng2` 只能 (zhǐnéng)
 - `w-只是-zhi3shi4` 只是 (zhǐshì)
@@ -2947,11 +3124,9 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `w-重要-zhong4yao4` 重要 (zhòngyào)
 - `w-主要-zhu3yao4` 主要 (zhǔyào)
 - `w-注意-zhu4yi4` 注意 (zhùyì)
-- `w-住院-zhu4yuan4` 住院 (zhùyuàn)
 - `w-子-zi5` 子 (zi)
 - `w-总-zong3` 总 (zǒng)
 - `w-总是-zong3shi4` 总是 (zǒngshì)
-- `w-嘴-zui3` 嘴 (zuǐ)
 - `w-最好-zui4hao3` 最好 (zuìhǎo)
 - `w-做客-zuo4ke4` 做客 (zuòkè)
 

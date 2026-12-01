@@ -11540,6 +11540,5224 @@
         "es": "Hace media hora que salió."
       },
       "review": "pending"
+    },
+    {
+      "id": "h3-u09-l1-s1",
+      "hanzi": "我们住在宾馆里。",
+      "pinyin": "wǒmen zhù zài bīnguǎn lǐ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "住",
+          "wordId": "w-住-zhu4",
+          "pinyin": "zhù"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "宾馆",
+          "wordId": "w-宾馆-bin1guan3",
+          "pinyin": "bīnguǎn"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "We are staying at a hotel.",
+        "es": "Nos alojamos en un hotel."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l1-s2",
+      "hanzi": "请给我看一下你的护照。",
+      "pinyin": "qǐng gěi wǒ kàn yíxià nǐ de hùzhào.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "请",
+          "wordId": "w-请-qing3",
+          "pinyin": "qǐng"
+        },
+        {
+          "kind": "word",
+          "text": "给",
+          "wordId": "w-给-gei3",
+          "pinyin": "gěi"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "wordId": "w-看-kan4",
+          "pinyin": "kàn"
+        },
+        {
+          "kind": "word",
+          "text": "一下",
+          "wordId": "w-一下-yi1xia4",
+          "pinyin": "yíxià"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "护照",
+          "wordId": "w-护照-hu4zhao4",
+          "pinyin": "hùzhào"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Please show me your passport.",
+        "es": "Muéstreme su pasaporte, por favor."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l1-s3",
+      "hanzi": "这个地方有很多游客。",
+      "pinyin": "zhège dìfang yǒu hěn duō yóukè.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这个",
+          "wordId": "w-这个-zhe4ge5",
+          "pinyin": "zhège"
+        },
+        {
+          "kind": "word",
+          "text": "地方",
+          "wordId": "w-地方-di4fang5",
+          "pinyin": "dìfang"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "多",
+          "wordId": "w-多-duo1",
+          "pinyin": "duō"
+        },
+        {
+          "kind": "word",
+          "text": "游客",
+          "wordId": "w-游客-you2ke4",
+          "pinyin": "yóukè"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "This place has many tourists.",
+        "es": "En este lugar hay muchos turistas."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l1-s4",
+      "hanzi": "这是北京的地图。",
+      "pinyin": "zhè shì Běijīng de dìtú.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这",
+          "wordId": "w-这-zhe4",
+          "pinyin": "zhè"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "北京",
+          "wordId": "w-北京-bei3jing1",
+          "pinyin": "Běijīng"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "地图",
+          "wordId": "w-地图-di4tu2",
+          "pinyin": "dìtú"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "This is a map of Beijing.",
+        "es": "Este es el mapa de Pekín."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l1-s5",
+      "hanzi": "你的手机号码是多少？",
+      "pinyin": "nǐ de shǒujī hàomǎ shì duōshao?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "手机",
+          "wordId": "w-手机-shou3ji1",
+          "pinyin": "shǒujī"
+        },
+        {
+          "kind": "word",
+          "text": "号码",
+          "wordId": "w-号码-hao4ma3",
+          "pinyin": "hàomǎ"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "多少",
+          "wordId": "w-多少-duo1shao5",
+          "pinyin": "duōshao"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "What is your phone number?",
+        "es": "¿Cuál es tu número de celular?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l2-s1",
+      "hanzi": "他在办公室工作。",
+      "pinyin": "tā zài bàngōngshì gōngzuò.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "办公室",
+          "wordId": "w-办公室-ban4gong1shi4",
+          "pinyin": "bàngōngshì"
+        },
+        {
+          "kind": "word",
+          "text": "工作",
+          "wordId": "w-工作-gong1zuo4",
+          "pinyin": "gōngzuò"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He works in the office.",
+        "es": "Trabaja en la oficina."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l2-s2",
+      "hanzi": "经理今天不在。",
+      "pinyin": "jīnglǐ jīntiān bú zài.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "经理",
+          "wordId": "w-经理-jing1li3",
+          "pinyin": "jīnglǐ"
+        },
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "不",
+          "wordId": "w-不-bu4",
+          "pinyin": "bú"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The manager is not in today.",
+        "es": "Hoy el gerente no está."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l2-s3",
+      "hanzi": "我的同事很好。",
+      "pinyin": "wǒ de tóngshì hěn hǎo.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "同事",
+          "wordId": "w-同事-tong2shi4",
+          "pinyin": "tóngshì"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "My colleagues are very nice.",
+        "es": "Mis colegas son muy buenos."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l2-s4",
+      "hanzi": "他是出租车司机。",
+      "pinyin": "tā shì chūzūchē sījī.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "出租车",
+          "wordId": "w-出租车-chu1zu1che1",
+          "pinyin": "chūzūchē"
+        },
+        {
+          "kind": "word",
+          "text": "司机",
+          "wordId": "w-司机-si1ji1",
+          "pinyin": "sījī"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He is a taxi driver.",
+        "es": "Es taxista."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l2-s5",
+      "hanzi": "下午有一个会议。",
+      "pinyin": "xiàwǔ yǒu yí gè huìyì.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "下午",
+          "wordId": "w-下午-xia4wu3",
+          "pinyin": "xiàwǔ"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "会议",
+          "wordId": "w-会议-hui4yi4",
+          "pinyin": "huìyì"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "There is a meeting this afternoon.",
+        "es": "Por la tarde hay una reunión."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l3-s1",
+      "hanzi": "经理在开会。",
+      "pinyin": "jīnglǐ zài kāihuì.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "经理",
+          "wordId": "w-经理-jing1li3",
+          "pinyin": "jīnglǐ"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "开会",
+          "wordId": "w-开会-kai1hui4",
+          "pinyin": "kāihuì"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The manager is in a meeting.",
+        "es": "El gerente está en una reunión."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l3-s2",
+      "hanzi": "请看一下名单。",
+      "pinyin": "qǐng kàn yíxià míngdān.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "请",
+          "wordId": "w-请-qing3",
+          "pinyin": "qǐng"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "wordId": "w-看-kan4",
+          "pinyin": "kàn"
+        },
+        {
+          "kind": "word",
+          "text": "一下",
+          "wordId": "w-一下-yi1xia4",
+          "pinyin": "yíxià"
+        },
+        {
+          "kind": "word",
+          "text": "名单",
+          "wordId": "w-名单-ming2dan1",
+          "pinyin": "míngdān"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Please take a look at the list.",
+        "es": "Mire la lista, por favor."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l3-s3",
+      "hanzi": "他今天请假了。",
+      "pinyin": "tā jīntiān qǐngjià le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "请假",
+          "wordId": "w-请假-qing3jia4",
+          "pinyin": "qǐngjià"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He asked for leave today.",
+        "es": "Hoy pidió permiso."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l3-s4",
+      "hanzi": "我下个月休假。",
+      "pinyin": "wǒ xià gè yuè xiūjià.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "下",
+          "wordId": "w-下-xia4",
+          "pinyin": "xià"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "月",
+          "wordId": "w-月-yue4",
+          "pinyin": "yuè"
+        },
+        {
+          "kind": "word",
+          "text": "休假",
+          "wordId": "w-休假-xiu1jia4",
+          "pinyin": "xiūjià"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I am taking leave next month.",
+        "es": "El mes que viene tomo vacaciones."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l3-s5",
+      "hanzi": "这件事我来办。",
+      "pinyin": "zhè jiàn shì wǒ lái bàn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这",
+          "wordId": "w-这-zhe4",
+          "pinyin": "zhè"
+        },
+        {
+          "kind": "word",
+          "text": "件",
+          "wordId": "w-件-jian4",
+          "pinyin": "jiàn"
+        },
+        {
+          "kind": "word",
+          "text": "事",
+          "wordId": "w-事-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "来",
+          "wordId": "w-来-lai2",
+          "pinyin": "lái"
+        },
+        {
+          "kind": "word",
+          "text": "办",
+          "wordId": "w-办-ban4",
+          "pinyin": "bàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I will take care of this matter.",
+        "es": "Yo me encargo de este asunto."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l4-s1",
+      "hanzi": "这里的服务很好。",
+      "pinyin": "zhèlǐ de fúwù hěn hǎo.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这里",
+          "wordId": "w-这里-zhe4li3",
+          "pinyin": "zhèlǐ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "服务",
+          "wordId": "w-服务-fu2wu4",
+          "pinyin": "fúwù"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The service here is very good.",
+        "es": "El servicio de aquí es muy bueno."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l4-s2",
+      "hanzi": "经理的要求很高。",
+      "pinyin": "jīnglǐ de yāoqiú hěn gāo.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "经理",
+          "wordId": "w-经理-jing1li3",
+          "pinyin": "jīnglǐ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "要求",
+          "wordId": "w-要求-yao1qiu2",
+          "pinyin": "yāoqiú"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "support",
+          "text": "高",
+          "supportId": "w-高-gao1",
+          "pinyin": "gāo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The manager's requirements are high.",
+        "es": "Las exigencias del gerente son altas."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l4-s3",
+      "hanzi": "今天没有电了。",
+      "pinyin": "jīntiān méiyǒu diàn le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "没有",
+          "wordId": "w-没有-mei2you3",
+          "pinyin": "méiyǒu"
+        },
+        {
+          "kind": "word",
+          "text": "电",
+          "wordId": "w-电-dian4",
+          "pinyin": "diàn"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "There is no power today.",
+        "es": "Hoy no hay electricidad."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l4-s4",
+      "hanzi": "请把名单发给我。",
+      "pinyin": "qǐng bǎ míngdān fā gěi wǒ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "请",
+          "wordId": "w-请-qing3",
+          "pinyin": "qǐng"
+        },
+        {
+          "kind": "word",
+          "text": "把",
+          "wordId": "w-把-ba3",
+          "pinyin": "bǎ"
+        },
+        {
+          "kind": "word",
+          "text": "名单",
+          "wordId": "w-名单-ming2dan1",
+          "pinyin": "míngdān"
+        },
+        {
+          "kind": "word",
+          "text": "发",
+          "wordId": "w-发-fa1",
+          "pinyin": "fā"
+        },
+        {
+          "kind": "word",
+          "text": "给",
+          "wordId": "w-给-gei3",
+          "pinyin": "gěi"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Please send me the list.",
+        "es": "Envíame la lista, por favor."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-2.2.2-2-example-1",
+      "hanzi": "他离开了办公室。",
+      "pinyin": "tā líkāi le bàngōngshì.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "离开",
+          "wordId": "w-离开-li2kai1",
+          "pinyin": "líkāi"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "办公室",
+          "wordId": "w-办公室-ban4gong1shi4",
+          "pinyin": "bàngōngshì"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He left the office.",
+        "es": "Salió de la oficina."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-2.2.2-2-example-2",
+      "hanzi": "我完成了今天的作业。",
+      "pinyin": "wǒ wánchéng le jīntiān de zuòyè.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "完成",
+          "wordId": "w-完成-wan2cheng2",
+          "pinyin": "wánchéng"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "作业",
+          "wordId": "w-作业-zuo4ye4",
+          "pinyin": "zuòyè"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I finished today's homework.",
+        "es": "Terminé la tarea de hoy."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-2.2.2-2-example-3",
+      "hanzi": "请你完成这个句子。",
+      "pinyin": "qǐng nǐ wánchéng zhège jùzi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "请",
+          "wordId": "w-请-qing3",
+          "pinyin": "qǐng"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "完成",
+          "wordId": "w-完成-wan2cheng2",
+          "pinyin": "wánchéng"
+        },
+        {
+          "kind": "word",
+          "text": "这个",
+          "wordId": "w-这个-zhe4ge5",
+          "pinyin": "zhège"
+        },
+        {
+          "kind": "word",
+          "text": "句子",
+          "wordId": "w-句子-ju4zi5",
+          "pinyin": "jùzi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Please complete this sentence.",
+        "es": "Completa esta oración, por favor."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l5-s1",
+      "hanzi": "手机开机了。",
+      "pinyin": "shǒujī kāijī le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "手机",
+          "wordId": "w-手机-shou3ji1",
+          "pinyin": "shǒujī"
+        },
+        {
+          "kind": "word",
+          "text": "开机",
+          "wordId": "w-开机-kai1ji1",
+          "pinyin": "kāijī"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The phone has been switched on.",
+        "es": "El celular ya está encendido."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l5-s2",
+      "hanzi": "请关机。",
+      "pinyin": "qǐng guānjī.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "请",
+          "wordId": "w-请-qing3",
+          "pinyin": "qǐng"
+        },
+        {
+          "kind": "word",
+          "text": "关机",
+          "wordId": "w-关机-guan1ji1",
+          "pinyin": "guānjī"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Please switch it off.",
+        "es": "Apague el aparato, por favor."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l5-s3",
+      "hanzi": "我的耳机坏了。",
+      "pinyin": "wǒ de ěrjī huài le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "耳机",
+          "wordId": "w-耳机-er3ji1",
+          "pinyin": "ěrjī"
+        },
+        {
+          "kind": "word",
+          "text": "坏",
+          "wordId": "w-坏-huai4",
+          "pinyin": "huài"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "My earphones are broken.",
+        "es": "Mis auriculares están rotos."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l5-s4",
+      "hanzi": "这个相机很好。",
+      "pinyin": "zhège xiàngjī hěn hǎo.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这个",
+          "wordId": "w-这个-zhe4ge5",
+          "pinyin": "zhège"
+        },
+        {
+          "kind": "word",
+          "text": "相机",
+          "wordId": "w-相机-xiang4ji1",
+          "pinyin": "xiàngjī"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "This camera is very good.",
+        "es": "Esta cámara es muy buena."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u09-l5-s5",
+      "hanzi": "我在网站上看了地图。",
+      "pinyin": "wǒ zài wǎngzhàn shàng kàn le dìtú.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "网站",
+          "wordId": "w-网站-wang3zhan4",
+          "pinyin": "wǎngzhàn"
+        },
+        {
+          "kind": "word",
+          "text": "上",
+          "wordId": "w-上-shang4",
+          "pinyin": "shàng"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "wordId": "w-看-kan4",
+          "pinyin": "kàn"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "地图",
+          "wordId": "w-地图-di4tu2",
+          "pinyin": "dìtú"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I looked at the map on the website.",
+        "es": "Miré el mapa en el sitio web."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l1-s1",
+      "hanzi": "我每天看报纸。",
+      "pinyin": "wǒ měi tiān kàn bàozhǐ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "每",
+          "wordId": "w-每-mei3",
+          "pinyin": "měi"
+        },
+        {
+          "kind": "word",
+          "text": "天",
+          "wordId": "w-天-tian1",
+          "pinyin": "tiān"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "wordId": "w-看-kan4",
+          "pinyin": "kàn"
+        },
+        {
+          "kind": "word",
+          "text": "报纸",
+          "wordId": "w-报纸-bao4zhi3",
+          "pinyin": "bàozhǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I read the newspaper every day.",
+        "es": "Leo el periódico todos los días."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l1-s2",
+      "hanzi": "新闻里说明天下雨。",
+      "pinyin": "xīnwén lǐ shuō míngtiān xiàyǔ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "新闻",
+          "wordId": "w-新闻-xin1wen2",
+          "pinyin": "xīnwén"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "word",
+          "text": "说",
+          "wordId": "w-说-shuo1",
+          "pinyin": "shuō"
+        },
+        {
+          "kind": "word",
+          "text": "明天",
+          "wordId": "w-明天-ming2tian1",
+          "pinyin": "míngtiān"
+        },
+        {
+          "kind": "word",
+          "text": "下雨",
+          "wordId": "w-下雨-xia4yu3",
+          "pinyin": "xiàyǔ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The news says it will rain tomorrow.",
+        "es": "Las noticias dicen que mañana lloverá."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l1-s3",
+      "hanzi": "这个节目很有意思。",
+      "pinyin": "zhège jiémù hěn yǒuyìsi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这个",
+          "wordId": "w-这个-zhe4ge5",
+          "pinyin": "zhège"
+        },
+        {
+          "kind": "word",
+          "text": "节目",
+          "wordId": "w-节目-jie2mu4",
+          "pinyin": "jiémù"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "有意思",
+          "wordId": "w-有意思-you3yi4si5",
+          "pinyin": "yǒuyìsi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "This programme is a lot of fun.",
+        "es": "Este programa es muy interesante."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l1-s4",
+      "hanzi": "他给我讲了一个故事。",
+      "pinyin": "tā gěi wǒ jiǎng le yí gè gùshi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "给",
+          "wordId": "w-给-gei3",
+          "pinyin": "gěi"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "讲",
+          "wordId": "w-讲-jiang3",
+          "pinyin": "jiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "故事",
+          "wordId": "w-故事-gu4shi5",
+          "pinyin": "gùshi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He told me a story.",
+        "es": "Me contó un cuento."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l1-s5",
+      "hanzi": "我的电子书里有很多书。",
+      "pinyin": "wǒ de diànzǐshū lǐ yǒu hěn duō shū.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "电子书",
+          "wordId": "w-电子书-dian4zi3shu1",
+          "pinyin": "diànzǐshū"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "多",
+          "wordId": "w-多-duo1",
+          "pinyin": "duō"
+        },
+        {
+          "kind": "word",
+          "text": "书",
+          "wordId": "w-书-shu1",
+          "pinyin": "shū"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "My e-reader holds many books.",
+        "es": "En mi libro electrónico hay muchos libros."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-5.2-1-example-1",
+      "hanzi": "这是我朋友的那本新书。",
+      "pinyin": "zhè shì wǒ péngyou de nà běn xīn shū.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这",
+          "wordId": "w-这-zhe4",
+          "pinyin": "zhè"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "朋友",
+          "wordId": "w-朋友-peng2you5",
+          "pinyin": "péngyou"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "那",
+          "wordId": "w-那-na4",
+          "pinyin": "nà"
+        },
+        {
+          "kind": "word",
+          "text": "本",
+          "wordId": "w-本-ben3",
+          "pinyin": "běn"
+        },
+        {
+          "kind": "word",
+          "text": "新",
+          "wordId": "w-新-xin1",
+          "pinyin": "xīn"
+        },
+        {
+          "kind": "word",
+          "text": "书",
+          "wordId": "w-书-shu1",
+          "pinyin": "shū"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "This is that new book of my friend's.",
+        "es": "Este es aquel libro nuevo de mi amigo."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-5.2-1-example-2",
+      "hanzi": "我喜欢她写的那个很有意思的故事。",
+      "pinyin": "wǒ xǐhuan tā xiě de nàge hěn yǒuyìsi de gùshi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "喜欢",
+          "wordId": "w-喜欢-xi3huan5",
+          "pinyin": "xǐhuan"
+        },
+        {
+          "kind": "word",
+          "text": "她",
+          "wordId": "w-她-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "写",
+          "wordId": "w-写-xie3",
+          "pinyin": "xiě"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "那个",
+          "wordId": "w-那个-na4ge5",
+          "pinyin": "nàge"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "有意思",
+          "wordId": "w-有意思-you3yi4si5",
+          "pinyin": "yǒuyìsi"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "故事",
+          "wordId": "w-故事-gu4shi5",
+          "pinyin": "gùshi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I like that very interesting story she wrote.",
+        "es": "Me gusta aquel cuento tan interesante que ella escribió."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-5.2-1-example-3",
+      "hanzi": "他有一个很大的新相机。",
+      "pinyin": "tā yǒu yí gè hěn dà de xīn xiàngjī.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "大",
+          "wordId": "w-大-da4",
+          "pinyin": "dà"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "新",
+          "wordId": "w-新-xin1",
+          "pinyin": "xīn"
+        },
+        {
+          "kind": "word",
+          "text": "相机",
+          "wordId": "w-相机-xiang4ji1",
+          "pinyin": "xiàngjī"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He has a very big new camera.",
+        "es": "Tiene una cámara nueva y muy grande."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l2-s1",
+      "hanzi": "我给你发了邮件。",
+      "pinyin": "wǒ gěi nǐ fā le yóujiàn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "给",
+          "wordId": "w-给-gei3",
+          "pinyin": "gěi"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "发",
+          "wordId": "w-发-fa1",
+          "pinyin": "fā"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "邮件",
+          "wordId": "w-邮件-you2jian4",
+          "pinyin": "yóujiàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I sent you an email.",
+        "es": "Te envié un correo."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l2-s2",
+      "hanzi": "请告诉我你的邮箱。",
+      "pinyin": "qǐng gàosu wǒ nǐ de yóuxiāng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "请",
+          "wordId": "w-请-qing3",
+          "pinyin": "qǐng"
+        },
+        {
+          "kind": "word",
+          "text": "告诉",
+          "wordId": "w-告诉-gao4su5",
+          "pinyin": "gàosu"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "邮箱",
+          "wordId": "w-邮箱-you2xiang1",
+          "pinyin": "yóuxiāng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Please tell me your email address.",
+        "es": "Dime tu correo electrónico, por favor."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l2-s3",
+      "hanzi": "我喜欢听音乐。",
+      "pinyin": "wǒ xǐhuan tīng yīnyuè.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "喜欢",
+          "wordId": "w-喜欢-xi3huan5",
+          "pinyin": "xǐhuan"
+        },
+        {
+          "kind": "word",
+          "text": "听",
+          "wordId": "w-听-ting1",
+          "pinyin": "tīng"
+        },
+        {
+          "kind": "word",
+          "text": "音乐",
+          "wordId": "w-音乐-yin1yue4",
+          "pinyin": "yīnyuè"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I like listening to music.",
+        "es": "Me gusta escuchar música."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l2-s4",
+      "hanzi": "他爱玩游戏。",
+      "pinyin": "tā ài wán yóuxì.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "爱",
+          "wordId": "w-爱-ai4",
+          "pinyin": "ài"
+        },
+        {
+          "kind": "word",
+          "text": "玩",
+          "wordId": "w-玩-wan2",
+          "pinyin": "wán"
+        },
+        {
+          "kind": "word",
+          "text": "游戏",
+          "wordId": "w-游戏-you2xi4",
+          "pinyin": "yóuxì"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He loves playing games.",
+        "es": "Le encanta jugar."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l2-s5",
+      "hanzi": "孩子们在表演。",
+      "pinyin": "háizi men zài biǎoyǎn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "孩子",
+          "wordId": "w-孩子-hai2zi5",
+          "pinyin": "háizi"
+        },
+        {
+          "kind": "word",
+          "text": "们",
+          "wordId": "w-们-men5",
+          "pinyin": "men"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "表演",
+          "wordId": "w-表演-biao3yan3",
+          "pinyin": "biǎoyǎn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The children are performing.",
+        "es": "Los niños están actuando."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l3-s1",
+      "hanzi": "我们聊了一会儿。",
+      "pinyin": "wǒmen liáo le yíhuìr.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "聊",
+          "wordId": "w-聊-liao2",
+          "pinyin": "liáo"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "一会儿",
+          "wordId": "w-一会儿-yi1hui4r-2",
+          "pinyin": "yíhuìr"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "We chatted for a while.",
+        "es": "Charlamos un rato."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l3-s2",
+      "hanzi": "你想聊天儿吗？",
+      "pinyin": "nǐ xiǎng liáotiānr ma?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "聊天儿",
+          "wordId": "w-聊天儿-liao2tian1r",
+          "pinyin": "liáotiānr"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "wordId": "w-吗-ma5",
+          "pinyin": "ma"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Do you want to chat?",
+        "es": "¿Quieres charlar?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l3-s3",
+      "hanzi": "今天晚上有一个晚会。",
+      "pinyin": "jīntiān wǎnshang yǒu yí gè wǎnhuì.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "晚上",
+          "wordId": "w-晚上-wan3shang5",
+          "pinyin": "wǎnshang"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "晚会",
+          "wordId": "w-晚会-wan3hui4",
+          "pinyin": "wǎnhuì"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "There is a party this evening.",
+        "es": "Esta noche hay una fiesta."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l3-s4",
+      "hanzi": "我的兴趣是音乐。",
+      "pinyin": "wǒ de xìngqù shì yīnyuè.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "兴趣",
+          "wordId": "w-兴趣-xing4qu4",
+          "pinyin": "xìngqù"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "音乐",
+          "wordId": "w-音乐-yin1yue4",
+          "pinyin": "yīnyuè"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "My hobby is music.",
+        "es": "Mi afición es la música."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l3-s5",
+      "hanzi": "我们去公园拍照吧。",
+      "pinyin": "wǒmen qù gōngyuán pāizhào ba.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "公园",
+          "wordId": "w-公园-gong1yuan2",
+          "pinyin": "gōngyuán"
+        },
+        {
+          "kind": "word",
+          "text": "拍照",
+          "wordId": "w-拍照-pai1zhao4",
+          "pinyin": "pāizhào"
+        },
+        {
+          "kind": "word",
+          "text": "吧",
+          "wordId": "w-吧-ba5",
+          "pinyin": "ba"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Let's go to the park to take photos.",
+        "es": "Vamos a hacer fotos al parque."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l4-s1",
+      "hanzi": "你的照片很好看。",
+      "pinyin": "nǐ de zhàopiàn hěn hǎokàn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "照片",
+          "wordId": "w-照片-zhao4pian4",
+          "pinyin": "zhàopiàn"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "好看",
+          "wordId": "w-好看-hao3kan4",
+          "pinyin": "hǎokàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Your photo looks great.",
+        "es": "Tu foto es muy bonita."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l4-s2",
+      "hanzi": "我们照相吧。",
+      "pinyin": "wǒmen zhàoxiàng ba.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我们",
+          "wordId": "w-我们-wo3men5",
+          "pinyin": "wǒmen"
+        },
+        {
+          "kind": "word",
+          "text": "照相",
+          "wordId": "w-照相-zhao4xiang4",
+          "pinyin": "zhàoxiàng"
+        },
+        {
+          "kind": "word",
+          "text": "吧",
+          "wordId": "w-吧-ba5",
+          "pinyin": "ba"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Let's take a picture.",
+        "es": "Hagamos una foto."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l4-s3",
+      "hanzi": "孩子在爬。",
+      "pinyin": "háizi zài pá.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "孩子",
+          "wordId": "w-孩子-hai2zi5",
+          "pinyin": "háizi"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "爬",
+          "wordId": "w-爬-pa2",
+          "pinyin": "pá"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The child is climbing.",
+        "es": "El niño está trepando."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u10-l4-s4",
+      "hanzi": "他跳得很高。",
+      "pinyin": "tā tiào dé hěn gāo.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "跳",
+          "wordId": "w-跳-tiao4",
+          "pinyin": "tiào"
+        },
+        {
+          "kind": "word",
+          "text": "得",
+          "wordId": "w-得-de2",
+          "pinyin": "dé"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "support",
+          "text": "高",
+          "supportId": "w-高-gao1",
+          "pinyin": "gāo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He jumps very high.",
+        "es": "Salta muy alto."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l1-s1",
+      "hanzi": "我喜欢体育。",
+      "pinyin": "wǒ xǐhuan tǐyù.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "喜欢",
+          "wordId": "w-喜欢-xi3huan5",
+          "pinyin": "xǐhuan"
+        },
+        {
+          "kind": "word",
+          "text": "体育",
+          "wordId": "w-体育-ti3yu4",
+          "pinyin": "tǐyù"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I like sport.",
+        "es": "Me gusta el deporte."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l1-s2",
+      "hanzi": "体育馆里有很多人。",
+      "pinyin": "tǐyùguǎn lǐ yǒu hěn duō rén.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "体育馆",
+          "wordId": "w-体育馆-ti3yu4guan3",
+          "pinyin": "tǐyùguǎn"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "多",
+          "wordId": "w-多-duo1",
+          "pinyin": "duō"
+        },
+        {
+          "kind": "word",
+          "text": "人",
+          "wordId": "w-人-ren2",
+          "pinyin": "rén"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "There are many people in the sports hall.",
+        "es": "En el pabellón hay mucha gente."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l1-s3",
+      "hanzi": "球场在体育馆旁边。",
+      "pinyin": "qiúchǎng zài tǐyùguǎn pángbiān.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "球场",
+          "wordId": "w-球场-qiu2chang3",
+          "pinyin": "qiúchǎng"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "体育馆",
+          "wordId": "w-体育馆-ti3yu4guan3",
+          "pinyin": "tǐyùguǎn"
+        },
+        {
+          "kind": "word",
+          "text": "旁边",
+          "wordId": "w-旁边-pang2bian1",
+          "pinyin": "pángbiān"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The court is next to the sports hall.",
+        "es": "La cancha está junto al pabellón."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l1-s4",
+      "hanzi": "我会打网球。",
+      "pinyin": "wǒ huì dǎ wǎngqiú.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "会",
+          "wordId": "w-会-hui4",
+          "pinyin": "huì"
+        },
+        {
+          "kind": "word",
+          "text": "打",
+          "wordId": "w-打-da3",
+          "pinyin": "dǎ"
+        },
+        {
+          "kind": "word",
+          "text": "网球",
+          "wordId": "w-网球-wang3qiu2",
+          "pinyin": "wǎngqiú"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I can play tennis.",
+        "es": "Sé jugar al tenis."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l1-s5",
+      "hanzi": "他喜欢打羽毛球。",
+      "pinyin": "tā xǐhuan dǎ yǔmáoqiú.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "喜欢",
+          "wordId": "w-喜欢-xi3huan5",
+          "pinyin": "xǐhuan"
+        },
+        {
+          "kind": "word",
+          "text": "打",
+          "wordId": "w-打-da3",
+          "pinyin": "dǎ"
+        },
+        {
+          "kind": "word",
+          "text": "羽毛球",
+          "wordId": "w-羽毛球-yu3mao2qiu2",
+          "pinyin": "yǔmáoqiú"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He likes playing badminton.",
+        "es": "Le gusta jugar al bádminton."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l2-s1",
+      "hanzi": "今天有一个比赛。",
+      "pinyin": "jīntiān yǒu yí gè bǐsài.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "比赛",
+          "wordId": "w-比赛-bi3sai4",
+          "pinyin": "bǐsài"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "There is a match today.",
+        "es": "Hoy hay una competición."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l2-s2",
+      "hanzi": "他得了十分。",
+      "pinyin": "tā dé le shí fēn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "得",
+          "wordId": "w-得-de2",
+          "pinyin": "dé"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "十",
+          "wordId": "w-十-shi2",
+          "pinyin": "shí"
+        },
+        {
+          "kind": "word",
+          "text": "分",
+          "wordId": "w-分-fen1-2",
+          "pinyin": "fēn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He scored ten points.",
+        "es": "Anotó diez puntos."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l2-s3",
+      "hanzi": "我每天锻炼一个小时。",
+      "pinyin": "wǒ měi tiān duànliàn yí gè xiǎoshí.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "每",
+          "wordId": "w-每-mei3",
+          "pinyin": "měi"
+        },
+        {
+          "kind": "word",
+          "text": "天",
+          "wordId": "w-天-tian1",
+          "pinyin": "tiān"
+        },
+        {
+          "kind": "word",
+          "text": "锻炼",
+          "wordId": "w-锻炼-duan4lian4",
+          "pinyin": "duànliàn"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "小时",
+          "wordId": "w-小时-xiao3shi2",
+          "pinyin": "xiǎoshí"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I exercise for an hour every day.",
+        "es": "Hago ejercicio una hora al día."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l2-s4",
+      "hanzi": "学校的运动会在周末。",
+      "pinyin": "xuéxiào de yùndònghuì zài zhōumò.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "学校",
+          "wordId": "w-学校-xue2xiao4",
+          "pinyin": "xuéxiào"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "运动会",
+          "wordId": "w-运动会-yun4dong4hui4",
+          "pinyin": "yùndònghuì"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "周末",
+          "wordId": "w-周末-zhou1mo4",
+          "pinyin": "zhōumò"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The school sports meet is at the weekend.",
+        "es": "La competición deportiva de la escuela es el fin de semana."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l2-s5",
+      "hanzi": "他是一个运动员。",
+      "pinyin": "tā shì yí gè yùndòngyuán.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "wordId": "w-是-shi4",
+          "pinyin": "shì"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "运动员",
+          "wordId": "w-运动员-yun4dong4yuan2",
+          "pinyin": "yùndòngyuán"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He is an athlete.",
+        "es": "Es deportista."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.4-5-example-1",
+      "hanzi": "他比我多跑了五分钟。",
+      "pinyin": "tā bǐ wǒ duō pǎo le wǔ fēnzhōng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "support",
+          "text": "比",
+          "supportId": "w-比-bi3",
+          "pinyin": "bǐ"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "多",
+          "wordId": "w-多-duo1",
+          "pinyin": "duō"
+        },
+        {
+          "kind": "word",
+          "text": "跑",
+          "wordId": "w-跑-pao3",
+          "pinyin": "pǎo"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "五",
+          "wordId": "w-五-wu3",
+          "pinyin": "wǔ"
+        },
+        {
+          "kind": "word",
+          "text": "分钟",
+          "wordId": "w-分钟-fen1zhong1",
+          "pinyin": "fēnzhōng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He ran five minutes longer than I did.",
+        "es": "Corrió cinco minutos más que yo."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.4-5-example-2",
+      "hanzi": "我比他早到了十分钟。",
+      "pinyin": "wǒ bǐ tā zǎo dào le shí fēnzhōng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "support",
+          "text": "比",
+          "supportId": "w-比-bi3",
+          "pinyin": "bǐ"
+        },
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "早",
+          "wordId": "w-早-zao3",
+          "pinyin": "zǎo"
+        },
+        {
+          "kind": "word",
+          "text": "到",
+          "wordId": "w-到-dao4",
+          "pinyin": "dào"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "十",
+          "wordId": "w-十-shi2",
+          "pinyin": "shí"
+        },
+        {
+          "kind": "word",
+          "text": "分钟",
+          "wordId": "w-分钟-fen1zhong1",
+          "pinyin": "fēnzhōng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I arrived ten minutes earlier than he did.",
+        "es": "Llegué diez minutos antes que él."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.4-5-example-3",
+      "hanzi": "今天他比我少吃了一碗饭。",
+      "pinyin": "jīntiān tā bǐ wǒ shǎo chī le yì wǎn fàn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "今天",
+          "wordId": "w-今天-jin1tian1",
+          "pinyin": "jīntiān"
+        },
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "support",
+          "text": "比",
+          "supportId": "w-比-bi3",
+          "pinyin": "bǐ"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "少",
+          "wordId": "w-少-shao3",
+          "pinyin": "shǎo"
+        },
+        {
+          "kind": "word",
+          "text": "吃",
+          "wordId": "w-吃-chi1",
+          "pinyin": "chī"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yì"
+        },
+        {
+          "kind": "word",
+          "text": "碗",
+          "wordId": "w-碗-wan3",
+          "pinyin": "wǎn"
+        },
+        {
+          "kind": "word",
+          "text": "饭",
+          "wordId": "w-饭-fan4",
+          "pinyin": "fàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Today he ate one bowl of rice fewer than I did.",
+        "es": "Hoy comió un tazón de arroz menos que yo."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l3-s1",
+      "hanzi": "我的身高一米七。",
+      "pinyin": "wǒ de shēngāo yì mǐ qī.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "身高",
+          "wordId": "w-身高-shen1gao1",
+          "pinyin": "shēngāo"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yì"
+        },
+        {
+          "kind": "word",
+          "text": "米",
+          "wordId": "w-米-mi3",
+          "pinyin": "mǐ"
+        },
+        {
+          "kind": "word",
+          "text": "七",
+          "wordId": "w-七-qi1",
+          "pinyin": "qī"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I am one metre seventy tall.",
+        "es": "Mido un metro setenta."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l3-s2",
+      "hanzi": "他很胖，我很瘦。",
+      "pinyin": "tā hěn pàng, wǒ hěn shòu.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "胖",
+          "wordId": "w-胖-pang4",
+          "pinyin": "pàng"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "瘦",
+          "wordId": "w-瘦-shou4",
+          "pinyin": "shòu"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He is heavy and I am thin.",
+        "es": "Él es gordo y yo soy delgado."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l3-s3",
+      "hanzi": "她的头发很长。",
+      "pinyin": "tā de tóufa hěn cháng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "她",
+          "wordId": "w-她-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "头发",
+          "wordId": "w-头发-tou2fa5",
+          "pinyin": "tóufa"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "support",
+          "text": "长",
+          "supportId": "w-长-chang2",
+          "pinyin": "cháng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Her hair is very long.",
+        "es": "Tiene el pelo muy largo."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l3-s4",
+      "hanzi": "弟弟比我矮。",
+      "pinyin": "dìdi bǐ wǒ ǎi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "弟弟",
+          "wordId": "w-弟弟-di4di5",
+          "pinyin": "dìdi"
+        },
+        {
+          "kind": "support",
+          "text": "比",
+          "supportId": "w-比-bi3",
+          "pinyin": "bǐ"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "矮",
+          "wordId": "w-矮-ai3",
+          "pinyin": "ǎi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "My younger brother is shorter than I am.",
+        "es": "Mi hermano menor es más bajo que yo."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.4-4-example-1",
+      "hanzi": "我不比他矮。",
+      "pinyin": "wǒ bù bǐ tā ǎi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "不",
+          "wordId": "w-不-bu4",
+          "pinyin": "bù"
+        },
+        {
+          "kind": "support",
+          "text": "比",
+          "supportId": "w-比-bi3",
+          "pinyin": "bǐ"
+        },
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "矮",
+          "wordId": "w-矮-ai3",
+          "pinyin": "ǎi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I am not shorter than he is.",
+        "es": "No soy más bajo que él."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.4-4-example-2",
+      "hanzi": "他不比我胖。",
+      "pinyin": "tā bù bǐ wǒ pàng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "不",
+          "wordId": "w-不-bu4",
+          "pinyin": "bù"
+        },
+        {
+          "kind": "support",
+          "text": "比",
+          "supportId": "w-比-bi3",
+          "pinyin": "bǐ"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "胖",
+          "wordId": "w-胖-pang4",
+          "pinyin": "pàng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He is not fatter than I am.",
+        "es": "No está más gordo que yo."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.4-4-example-3",
+      "hanzi": "她不比我高。",
+      "pinyin": "tā bù bǐ wǒ gāo.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "她",
+          "wordId": "w-她-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "不",
+          "wordId": "w-不-bu4",
+          "pinyin": "bù"
+        },
+        {
+          "kind": "support",
+          "text": "比",
+          "supportId": "w-比-bi3",
+          "pinyin": "bǐ"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "support",
+          "text": "高",
+          "supportId": "w-高-gao1",
+          "pinyin": "gāo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "She is not taller than I am.",
+        "es": "No es más alta que yo."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l4-s1",
+      "hanzi": "他的耳朵很大。",
+      "pinyin": "tā de ěrduo hěn dà.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "耳朵",
+          "wordId": "w-耳朵-er3duo5",
+          "pinyin": "ěrduo"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "大",
+          "wordId": "w-大-da4",
+          "pinyin": "dà"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "His ears are big.",
+        "es": "Tiene las orejas grandes."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l4-s2",
+      "hanzi": "她的嘴很小。",
+      "pinyin": "tā de zuǐ hěn xiǎo.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "她",
+          "wordId": "w-她-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "嘴",
+          "wordId": "w-嘴-zui3",
+          "pinyin": "zuǐ"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "小",
+          "wordId": "w-小-xiao3",
+          "pinyin": "xiǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Her mouth is small.",
+        "es": "Tiene la boca pequeña."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l4-s3",
+      "hanzi": "我的脸很脏，我去洗一下。",
+      "pinyin": "wǒ de liǎn hěn zāng, wǒ qù xǐ yíxià.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "脸",
+          "wordId": "w-脸-lian3",
+          "pinyin": "liǎn"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "脏",
+          "wordId": "w-脏-zang1",
+          "pinyin": "zāng"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "洗",
+          "wordId": "w-洗-xi3",
+          "pinyin": "xǐ"
+        },
+        {
+          "kind": "word",
+          "text": "一下",
+          "wordId": "w-一下-yi1xia4",
+          "pinyin": "yíxià"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "My face is dirty; I will go and wash it.",
+        "es": "Tengo la cara sucia; voy a lavarme."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l4-s4",
+      "hanzi": "我的牙很疼。",
+      "pinyin": "wǒ de yá hěn téng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "牙",
+          "wordId": "w-牙-ya2",
+          "pinyin": "yá"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "疼",
+          "wordId": "w-疼-teng2",
+          "pinyin": "téng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "My tooth hurts a lot.",
+        "es": "Me duele mucho un diente."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l4-s5",
+      "hanzi": "他的脚疼。",
+      "pinyin": "tā de jiǎo téng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "脚",
+          "wordId": "w-脚-jiao3",
+          "pinyin": "jiǎo"
+        },
+        {
+          "kind": "word",
+          "text": "疼",
+          "wordId": "w-疼-teng2",
+          "pinyin": "téng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "His foot hurts.",
+        "es": "Le duele el pie."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l5-s1",
+      "hanzi": "我的腿很疼。",
+      "pinyin": "wǒ de tuǐ hěn téng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "腿",
+          "wordId": "w-腿-tui3",
+          "pinyin": "tuǐ"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "疼",
+          "wordId": "w-疼-teng2",
+          "pinyin": "téng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "My leg hurts a lot.",
+        "es": "Me duele mucho la pierna."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l5-s2",
+      "hanzi": "病人在医院里。",
+      "pinyin": "bìngrén zài yīyuàn lǐ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "病人",
+          "wordId": "w-病人-bing4ren2",
+          "pinyin": "bìngrén"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "医院",
+          "wordId": "w-医院-yi1yuan4",
+          "pinyin": "yīyuàn"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The patient is in the hospital.",
+        "es": "El paciente está en el hospital."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l5-s3",
+      "hanzi": "他明天出院。",
+      "pinyin": "tā míngtiān chūyuàn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "明天",
+          "wordId": "w-明天-ming2tian1",
+          "pinyin": "míngtiān"
+        },
+        {
+          "kind": "word",
+          "text": "出院",
+          "wordId": "w-出院-chu1yuan4",
+          "pinyin": "chūyuàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He leaves hospital tomorrow.",
+        "es": "Mañana sale del hospital."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l5-s4",
+      "hanzi": "我发烧了。",
+      "pinyin": "wǒ fāshāo le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "发烧",
+          "wordId": "w-发烧-fa1shao1",
+          "pinyin": "fāshāo"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I have a fever.",
+        "es": "Tengo fiebre."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u11-l5-s5",
+      "hanzi": "我感冒了，不想吃饭。",
+      "pinyin": "wǒ gǎnmào le, bù xiǎng chīfàn.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "感冒",
+          "wordId": "w-感冒-gan3mao4",
+          "pinyin": "gǎnmào"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "不",
+          "wordId": "w-不-bu4",
+          "pinyin": "bù"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "support",
+          "text": "吃饭",
+          "supportId": "w-吃饭-chi1fan4",
+          "pinyin": "chīfàn"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I have a cold and do not want to eat.",
+        "es": "Estoy resfriado y no quiero comer."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l1-s1",
+      "hanzi": "草地上有很多花。",
+      "pinyin": "cǎodì shàng yǒu hěn duō huā.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "草地",
+          "wordId": "w-草地-cao3di4",
+          "pinyin": "cǎodì"
+        },
+        {
+          "kind": "word",
+          "text": "上",
+          "wordId": "w-上-shang4",
+          "pinyin": "shàng"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "多",
+          "wordId": "w-多-duo1",
+          "pinyin": "duō"
+        },
+        {
+          "kind": "word",
+          "text": "花",
+          "wordId": "w-花-hua1",
+          "pinyin": "huā"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "There are many flowers on the meadow.",
+        "es": "En el prado hay muchas flores."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l1-s2",
+      "hanzi": "山很高。",
+      "pinyin": "shān hěn gāo.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "山",
+          "wordId": "w-山-shan1",
+          "pinyin": "shān"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "support",
+          "text": "高",
+          "supportId": "w-高-gao1",
+          "pinyin": "gāo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The mountain is very high.",
+        "es": "La montaña es muy alta."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l1-s3",
+      "hanzi": "山上有很多树。",
+      "pinyin": "shān shàng yǒu hěn duō shù.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "山",
+          "wordId": "w-山-shan1",
+          "pinyin": "shān"
+        },
+        {
+          "kind": "word",
+          "text": "上",
+          "wordId": "w-上-shang4",
+          "pinyin": "shàng"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "多",
+          "wordId": "w-多-duo1",
+          "pinyin": "duō"
+        },
+        {
+          "kind": "word",
+          "text": "树",
+          "wordId": "w-树-shu4",
+          "pinyin": "shù"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "There are many trees on the mountain.",
+        "es": "En la montaña hay muchos árboles."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l1-s4",
+      "hanzi": "河很长。",
+      "pinyin": "hé hěn cháng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "河",
+          "wordId": "w-河-he2",
+          "pinyin": "hé"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "support",
+          "text": "长",
+          "supportId": "w-长-chang2",
+          "pinyin": "cháng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The river is very long.",
+        "es": "El río es muy largo."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l1-s5",
+      "hanzi": "学校旁边有一条河。",
+      "pinyin": "xuéxiào pángbiān yǒu yì tiáo hé.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "学校",
+          "wordId": "w-学校-xue2xiao4",
+          "pinyin": "xuéxiào"
+        },
+        {
+          "kind": "word",
+          "text": "旁边",
+          "wordId": "w-旁边-pang2bian1",
+          "pinyin": "pángbiān"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yì"
+        },
+        {
+          "kind": "word",
+          "text": "条",
+          "wordId": "w-条-tiao2",
+          "pinyin": "tiáo"
+        },
+        {
+          "kind": "word",
+          "text": "河",
+          "wordId": "w-河-he2",
+          "pinyin": "hé"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "There is a river next to the school.",
+        "es": "Junto a la escuela hay un río."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l2-s1",
+      "hanzi": "我想看海。",
+      "pinyin": "wǒ xiǎng kàn hǎi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "想",
+          "wordId": "w-想-xiang3",
+          "pinyin": "xiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "wordId": "w-看-kan4",
+          "pinyin": "kàn"
+        },
+        {
+          "kind": "word",
+          "text": "海",
+          "wordId": "w-海-hai3",
+          "pinyin": "hǎi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I want to see the sea.",
+        "es": "Quiero ver el mar."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l2-s2",
+      "hanzi": "这里的环境很好。",
+      "pinyin": "zhèlǐ de huánjìng hěn hǎo.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这里",
+          "wordId": "w-这里-zhe4li3",
+          "pinyin": "zhèlǐ"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "环境",
+          "wordId": "w-环境-huan2jing4",
+          "pinyin": "huánjìng"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "wordId": "w-好-hao3",
+          "pinyin": "hǎo"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The environment here is very good.",
+        "es": "El entorno de aquí es muy bonito."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l2-s3",
+      "hanzi": "春天到了，树开花了。",
+      "pinyin": "chūntiān dào le, shù kāihuā le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "春天",
+          "wordId": "w-春天-chun1tian1",
+          "pinyin": "chūntiān"
+        },
+        {
+          "kind": "word",
+          "text": "到",
+          "wordId": "w-到-dao4",
+          "pinyin": "dào"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "，"
+        },
+        {
+          "kind": "word",
+          "text": "树",
+          "wordId": "w-树-shu4",
+          "pinyin": "shù"
+        },
+        {
+          "kind": "word",
+          "text": "开花",
+          "wordId": "w-开花-kai1hua1",
+          "pinyin": "kāihuā"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Spring has come and the trees are in bloom.",
+        "es": "Llegó la primavera y los árboles florecieron."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l2-s4",
+      "hanzi": "动物园里有很多动物。",
+      "pinyin": "dòngwùyuán lǐ yǒu hěn duō dòngwù.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "动物园",
+          "wordId": "w-动物园-dong4wu4yuan2",
+          "pinyin": "dòngwùyuán"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "多",
+          "wordId": "w-多-duo1",
+          "pinyin": "duō"
+        },
+        {
+          "kind": "word",
+          "text": "动物",
+          "wordId": "w-动物-dong4wu4",
+          "pinyin": "dòngwù"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "There are many animals in the zoo.",
+        "es": "En el zoológico hay muchos animales."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.5-1-example-1",
+      "hanzi": "河里游来了一条鱼。",
+      "pinyin": "hé lǐ yóu lái le yì tiáo yú.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "河",
+          "wordId": "w-河-he2",
+          "pinyin": "hé"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "word",
+          "text": "游",
+          "wordId": "w-游-you2",
+          "pinyin": "yóu"
+        },
+        {
+          "kind": "word",
+          "text": "来",
+          "wordId": "w-来-lai2",
+          "pinyin": "lái"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yì"
+        },
+        {
+          "kind": "word",
+          "text": "条",
+          "wordId": "w-条-tiao2",
+          "pinyin": "tiáo"
+        },
+        {
+          "kind": "word",
+          "text": "鱼",
+          "wordId": "w-鱼-yu2",
+          "pinyin": "yú"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "A fish swam up in the river.",
+        "es": "Por el río llegó nadando un pez."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.5-1-example-2",
+      "hanzi": "路上开来了一辆汽车。",
+      "pinyin": "lùshang kāi lái le yí liàng qìchē.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "路上",
+          "wordId": "w-路上-lu4shang5",
+          "pinyin": "lùshang"
+        },
+        {
+          "kind": "word",
+          "text": "开",
+          "wordId": "w-开-kai1",
+          "pinyin": "kāi"
+        },
+        {
+          "kind": "word",
+          "text": "来",
+          "wordId": "w-来-lai2",
+          "pinyin": "lái"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yí"
+        },
+        {
+          "kind": "word",
+          "text": "辆",
+          "wordId": "w-辆-liang4",
+          "pinyin": "liàng"
+        },
+        {
+          "kind": "word",
+          "text": "汽车",
+          "wordId": "w-汽车-qi4che1",
+          "pinyin": "qìchē"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "A car drove up along the road.",
+        "es": "Por la carretera llegó un coche."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.5-1-example-3",
+      "hanzi": "门口来了两个孩子。",
+      "pinyin": "ménkǒu lái le liǎng gè háizi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "门口",
+          "wordId": "w-门口-men2kou3",
+          "pinyin": "ménkǒu"
+        },
+        {
+          "kind": "word",
+          "text": "来",
+          "wordId": "w-来-lai2",
+          "pinyin": "lái"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "两",
+          "wordId": "w-两-liang3",
+          "pinyin": "liǎng"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "孩子",
+          "wordId": "w-孩子-hai2zi5",
+          "pinyin": "háizi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Two children arrived at the door.",
+        "es": "A la puerta llegaron dos niños."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l3-s1",
+      "hanzi": "大熊猫在动物园里。",
+      "pinyin": "dàxióngmāo zài dòngwùyuán lǐ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "大熊猫",
+          "wordId": "w-大熊猫-da4xiong2mao1",
+          "pinyin": "dàxióngmāo"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "动物园",
+          "wordId": "w-动物园-dong4wu4yuan2",
+          "pinyin": "dòngwùyuán"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The panda is in the zoo.",
+        "es": "El panda está en el zoológico."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l3-s2",
+      "hanzi": "马跑得很快。",
+      "pinyin": "mǎ pǎo dé hěn kuài.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "马",
+          "wordId": "w-马-ma3",
+          "pinyin": "mǎ"
+        },
+        {
+          "kind": "word",
+          "text": "跑",
+          "wordId": "w-跑-pao3",
+          "pinyin": "pǎo"
+        },
+        {
+          "kind": "word",
+          "text": "得",
+          "wordId": "w-得-de2",
+          "pinyin": "dé"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "快",
+          "wordId": "w-快-kuai4",
+          "pinyin": "kuài"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Horses run very fast.",
+        "es": "El caballo corre muy rápido."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l3-s3",
+      "hanzi": "牛和羊都在草地上。",
+      "pinyin": "niú hé yáng dōu zài cǎodì shàng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "牛",
+          "wordId": "w-牛-niu2",
+          "pinyin": "niú"
+        },
+        {
+          "kind": "word",
+          "text": "和",
+          "wordId": "w-和-he2",
+          "pinyin": "hé"
+        },
+        {
+          "kind": "word",
+          "text": "羊",
+          "wordId": "w-羊-yang2",
+          "pinyin": "yáng"
+        },
+        {
+          "kind": "word",
+          "text": "都",
+          "wordId": "w-都-dou1",
+          "pinyin": "dōu"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "wordId": "w-在-zai4",
+          "pinyin": "zài"
+        },
+        {
+          "kind": "word",
+          "text": "草地",
+          "wordId": "w-草地-cao3di4",
+          "pinyin": "cǎodì"
+        },
+        {
+          "kind": "word",
+          "text": "上",
+          "wordId": "w-上-shang4",
+          "pinyin": "shàng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The cows and sheep are on the meadow.",
+        "es": "Las vacas y las ovejas están en el prado."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l3-s4",
+      "hanzi": "他身体很健康。",
+      "pinyin": "tā shēntǐ hěn jiànkāng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "身体",
+          "wordId": "w-身体-shen1ti3",
+          "pinyin": "shēntǐ"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "健康",
+          "wordId": "w-健康-jian4kang1",
+          "pinyin": "jiànkāng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He is in very good health.",
+        "es": "Tiene muy buena salud."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.5-2-example-1",
+      "hanzi": "桌子上少了一本书。",
+      "pinyin": "zhuōzi shàng shǎo le yì běn shū.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "桌子",
+          "wordId": "w-桌子-zhuo1zi5",
+          "pinyin": "zhuōzi"
+        },
+        {
+          "kind": "word",
+          "text": "上",
+          "wordId": "w-上-shang4",
+          "pinyin": "shàng"
+        },
+        {
+          "kind": "word",
+          "text": "少",
+          "wordId": "w-少-shao3",
+          "pinyin": "shǎo"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yì"
+        },
+        {
+          "kind": "word",
+          "text": "本",
+          "wordId": "w-本-ben3",
+          "pinyin": "běn"
+        },
+        {
+          "kind": "word",
+          "text": "书",
+          "wordId": "w-书-shu1",
+          "pinyin": "shū"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "One book is missing from the table.",
+        "es": "En la mesa falta un libro."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.5-2-example-2",
+      "hanzi": "家里走了两个朋友。",
+      "pinyin": "jiā lǐ zǒu le liǎng gè péngyou.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "家",
+          "wordId": "w-家-jia1",
+          "pinyin": "jiā"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "support",
+          "text": "走",
+          "supportId": "w-走-zou3",
+          "pinyin": "zǒu"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "两",
+          "wordId": "w-两-liang3",
+          "pinyin": "liǎng"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "wordId": "w-个-ge4",
+          "pinyin": "gè"
+        },
+        {
+          "kind": "word",
+          "text": "朋友",
+          "wordId": "w-朋友-peng2you5",
+          "pinyin": "péngyou"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Two friends left the house.",
+        "es": "De la casa se fueron dos amigos."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "g25-3-6.2.5-2-example-3",
+      "hanzi": "他的钱包里少了十块钱。",
+      "pinyin": "tā de qián bāo lǐ shǎo le shí kuài qián.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "钱",
+          "wordId": "w-钱-qian2",
+          "pinyin": "qián"
+        },
+        {
+          "kind": "word",
+          "text": "包",
+          "wordId": "w-包-bao1",
+          "pinyin": "bāo"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "wordId": "w-里-li3",
+          "pinyin": "lǐ"
+        },
+        {
+          "kind": "word",
+          "text": "少",
+          "wordId": "w-少-shao3",
+          "pinyin": "shǎo"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "word",
+          "text": "十",
+          "wordId": "w-十-shi2",
+          "pinyin": "shí"
+        },
+        {
+          "kind": "word",
+          "text": "块",
+          "wordId": "w-块-kuai4",
+          "pinyin": "kuài"
+        },
+        {
+          "kind": "word",
+          "text": "钱",
+          "wordId": "w-钱-qian2",
+          "pinyin": "qián"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Ten yuan is missing from his wallet.",
+        "es": "En su cartera faltan diez yuanes."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l4-s1",
+      "hanzi": "我去医院检查身体。",
+      "pinyin": "wǒ qù yīyuàn jiǎnchá shēntǐ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "医院",
+          "wordId": "w-医院-yi1yuan4",
+          "pinyin": "yīyuàn"
+        },
+        {
+          "kind": "word",
+          "text": "检查",
+          "wordId": "w-检查-jian3cha2",
+          "pinyin": "jiǎnchá"
+        },
+        {
+          "kind": "word",
+          "text": "身体",
+          "wordId": "w-身体-shen1ti3",
+          "pinyin": "shēntǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I am going to the hospital for a check-up.",
+        "es": "Voy al hospital a hacerme un chequeo."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l4-s2",
+      "hanzi": "他住院了。",
+      "pinyin": "tā zhùyuàn le.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "他",
+          "wordId": "w-他-ta1",
+          "pinyin": "tā"
+        },
+        {
+          "kind": "word",
+          "text": "住院",
+          "wordId": "w-住院-zhu4yuan4",
+          "pinyin": "zhùyuàn"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "wordId": "w-了-le5",
+          "pinyin": "le"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "He is in hospital.",
+        "es": "Está hospitalizado."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l4-s3",
+      "hanzi": "这个房子有一百米。",
+      "pinyin": "zhège fángzi yǒu yī bǎi mǐ.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "这个",
+          "wordId": "w-这个-zhe4ge5",
+          "pinyin": "zhège"
+        },
+        {
+          "kind": "word",
+          "text": "房子",
+          "wordId": "w-房子-fang2zi5",
+          "pinyin": "fángzi"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "wordId": "w-有-you3",
+          "pinyin": "yǒu"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "wordId": "w-一-yi1",
+          "pinyin": "yī"
+        },
+        {
+          "kind": "word",
+          "text": "百",
+          "wordId": "w-百-bai3",
+          "pinyin": "bǎi"
+        },
+        {
+          "kind": "word",
+          "text": "米",
+          "wordId": "w-米-mi3",
+          "pinyin": "mǐ"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "This house is a hundred metres long.",
+        "es": "Esta casa mide cien metros."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l4-s4",
+      "hanzi": "中国的文化很有意思。",
+      "pinyin": "Zhōngguó de wénhuà hěn yǒuyìsi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "中国",
+          "wordId": "w-中国-zhong1guo2",
+          "pinyin": "Zhōngguó"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "wordId": "w-的-de5",
+          "pinyin": "de"
+        },
+        {
+          "kind": "word",
+          "text": "文化",
+          "wordId": "w-文化-wen2hua4",
+          "pinyin": "wénhuà"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "wordId": "w-很-hen3",
+          "pinyin": "hěn"
+        },
+        {
+          "kind": "word",
+          "text": "有意思",
+          "wordId": "w-有意思-you3yi4si5",
+          "pinyin": "yǒuyìsi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Chinese culture is very interesting.",
+        "es": "La cultura china es muy interesante."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l4-s5",
+      "hanzi": "妈妈照顾弟弟。",
+      "pinyin": "māma zhàogu dìdi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "妈妈",
+          "wordId": "w-妈妈-ma1ma5",
+          "pinyin": "māma"
+        },
+        {
+          "kind": "word",
+          "text": "照顾",
+          "wordId": "w-照顾-zhao4gu5",
+          "pinyin": "zhàogu"
+        },
+        {
+          "kind": "word",
+          "text": "弟弟",
+          "wordId": "w-弟弟-di4di5",
+          "pinyin": "dìdi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "Mom looks after my younger brother.",
+        "es": "Mi mamá cuida a mi hermano menor."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l5-s1",
+      "hanzi": "你打算做什么？",
+      "pinyin": "nǐ dǎsuàn zuò shénme?",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "打算",
+          "wordId": "w-打算-da3suan4",
+          "pinyin": "dǎsuàn"
+        },
+        {
+          "kind": "word",
+          "text": "做",
+          "wordId": "w-做-zuo4",
+          "pinyin": "zuò"
+        },
+        {
+          "kind": "word",
+          "text": "什么",
+          "wordId": "w-什么-shen2me5",
+          "pinyin": "shénme"
+        },
+        {
+          "kind": "punct",
+          "text": "？"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "What do you plan to do?",
+        "es": "¿Qué piensas hacer?"
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l5-s2",
+      "hanzi": "我决定去北京。",
+      "pinyin": "wǒ juédìng qù Běijīng.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "决定",
+          "wordId": "w-决定-jue2ding4",
+          "pinyin": "juédìng"
+        },
+        {
+          "kind": "word",
+          "text": "去",
+          "wordId": "w-去-qu4",
+          "pinyin": "qù"
+        },
+        {
+          "kind": "word",
+          "text": "北京",
+          "wordId": "w-北京-bei3jing1",
+          "pinyin": "Běijīng"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I have decided to go to Beijing.",
+        "es": "Decidí ir a Pekín."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l5-s3",
+      "hanzi": "我选这个。",
+      "pinyin": "wǒ xuǎn zhège.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "support",
+          "text": "选",
+          "supportId": "w-选-xuan3",
+          "pinyin": "xuǎn"
+        },
+        {
+          "kind": "word",
+          "text": "这个",
+          "wordId": "w-这个-zhe4ge5",
+          "pinyin": "zhège"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I choose this one.",
+        "es": "Elijo este."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l5-s4",
+      "hanzi": "你可以选择。",
+      "pinyin": "nǐ kěyǐ xuǎnzé.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "你",
+          "wordId": "w-你-ni3",
+          "pinyin": "nǐ"
+        },
+        {
+          "kind": "word",
+          "text": "可以",
+          "wordId": "w-可以-ke3yi3",
+          "pinyin": "kěyǐ"
+        },
+        {
+          "kind": "word",
+          "text": "选择",
+          "wordId": "w-选择-xuan3ze2",
+          "pinyin": "xuǎnzé"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "You can choose.",
+        "es": "Puedes elegir."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u12-l5-s5",
+      "hanzi": "雨会影响比赛。",
+      "pinyin": "yǔ huì yǐngxiǎng bǐsài.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "雨",
+          "wordId": "w-雨-yu3",
+          "pinyin": "yǔ"
+        },
+        {
+          "kind": "word",
+          "text": "会",
+          "wordId": "w-会-hui4",
+          "pinyin": "huì"
+        },
+        {
+          "kind": "word",
+          "text": "影响",
+          "wordId": "w-影响-ying3xiang3",
+          "pinyin": "yǐngxiǎng"
+        },
+        {
+          "kind": "word",
+          "text": "比赛",
+          "wordId": "w-比赛-bi3sai4",
+          "pinyin": "bǐsài"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "The rain will affect the match.",
+        "es": "La lluvia afectará al partido."
+      },
+      "review": "pending"
     }
   ]
 }
