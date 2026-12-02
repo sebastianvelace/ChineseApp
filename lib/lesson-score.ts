@@ -34,7 +34,13 @@ function withoutPunctuation(text: string): string {
  * attempt at a new skill, so they are reported apart and never count toward passing.
  */
 export function isScored(item: { type: string }): boolean {
-  return item.type !== "stroke" && item.type !== "tone" && item.type !== "write-sentence" && isGraded(item as ExerciseItem);
+  return (
+    item.type !== "stroke" &&
+    item.type !== "tone" &&
+    item.type !== "write-sentence" &&
+    item.type !== "describe-image" &&
+    isGraded(item as ExerciseItem)
+  );
 }
 
 export type FirstTry = { item: ExerciseItem; result: boolean | "assisted" | "skipped" };
@@ -42,7 +48,14 @@ export type FirstTry = { item: ExerciseItem; result: boolean | "assisted" | "ski
 /** Pass score over the scored first tries, plus the strokes and tones reported separately. */
 export function lessonScore(firstTries: readonly FirstTry[]) {
   const scored = firstTries.filter((row) => isScored(row.item));
-  const practice = firstTries.filter((row) => (row.item.type === "stroke" || row.item.type === "tone" || row.item.type === "write-sentence") && isGraded(row.item));
+  const practice = firstTries.filter(
+    (row) =>
+      (row.item.type === "stroke" ||
+        row.item.type === "tone" ||
+        row.item.type === "write-sentence" ||
+        row.item.type === "describe-image") &&
+      isGraded(row.item),
+  );
   const correct = scored.filter((row) => row.result === true).length;
   return {
     correct,

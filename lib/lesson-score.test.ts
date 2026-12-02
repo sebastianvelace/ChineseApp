@@ -65,15 +65,17 @@ test("strokes and tones stay out of the pass score and are tallied apart", () =>
   assert.equal(lessonScore([{ item: { type: "stroke", char: "好", itemId: "a" }, result: "assisted" }]).ratio, 1);
 });
 
-test("HSK 2 write-sentence stays out of the pass score while component counts toward passing", () => {
+test("HSK 2 write-sentence and HSK 3 describe-image stay out of the pass score while component counts toward passing", () => {
   const comp: ExerciseItem = { type: "component", char: "好", itemId: "a", pattern: "____ + 子", answer: "女", options: ["女", "亻", "口", "木"] };
   const write: ExerciseItem = { type: "write-sentence", sentenceId: "h2-u01-l3-s1", char: "间", charPinyin: "jiān", itemId: "a", blankAt: 2, charIndex: 2 };
+  const describe: ExerciseItem = { type: "describe-image", itemId: "w-安静-an1jing4", sentenceId: "h3-u19-l5-s1", picture: "🤫" };
   const score = lessonScore([
     { item: comp, result: true },
     { item: write, result: "skipped" },
+    { item: describe, result: false },
   ]);
   assert.equal(score.graded, 1);
   assert.equal(score.correct, 1);
   assert.equal(score.ratio, 1);
-  assert.deepEqual(score.practice, { done: 0, total: 1 });
+  assert.deepEqual(score.practice, { done: 0, total: 2 });
 });

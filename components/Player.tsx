@@ -18,6 +18,7 @@ import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { toneless } from "@/lib/pinyin";
 import { shuffle } from "@/lib/shuffle";
+import { evaluateDescribeSentence, rubricPassed } from "@/lib/writing-rubric";
 import type { ExerciseItem, Lesson, Locale } from "@/lib/types";
 import { isGraded } from "@/lib/types";
 
@@ -328,6 +329,7 @@ export function Player({
           current.item.type === "teach-set" ||
           current.item.type === "stroke" ||
           current.item.type === "write-sentence" ||
+          current.item.type === "describe-image" ||
           current.item.type === "match"
         ? false
         : selected !== null;
@@ -396,11 +398,11 @@ export function Player({
           <button type="button" className="btn-primary" onClick={skipUnplayable}>
             {t("lesson.continue")}
           </button>
-        ) : current.item.type === "teach" || current.item.type === "teach-set" || current.item.type === "line" || ((current.item.type === "stroke" || current.item.type === "write-sentence" || current.item.type === "match") && checked) ? (
+        ) : current.item.type === "teach" || current.item.type === "teach-set" || current.item.type === "line" || ((current.item.type === "stroke" || current.item.type === "write-sentence" || current.item.type === "describe-image" || current.item.type === "match") && checked) ? (
           <button className="btn-primary" onClick={onContinue}>
             {t("lesson.continue")}
           </button>
-        ) : current.item.type === "stroke" || current.item.type === "write-sentence" || current.item.type === "match" ? null : checked ? (
+        ) : current.item.type === "stroke" || current.item.type === "write-sentence" || current.item.type === "describe-image" || current.item.type === "match" ? null : checked ? (
           <button className="btn-primary" onClick={onContinue}>
             {t("lesson.continue")}
           </button>
@@ -693,6 +695,20 @@ function Card({
     );
   }
 
+  if (item.type === "describe-image") {
+    return (
+      <DescribeImageCard
+        itemId={item.itemId}
+        sentenceId={item.sentenceId}
+        picture={item.picture}
+        locale={locale}
+        showPinyin={showPinyin}
+        disabled={!!checked}
+        onDone={(ok, answer, how) => onResolved(ok, answer, how)}
+      />
+    );
+  }
+
   if (item.type === "match") {
     return <MatchBoard itemIds={item.itemIds} locale={locale} disabled={!!checked} onDone={(ok) => onResolved(ok, "")} />;
   }
@@ -728,6 +744,124 @@ function Card({
           </button>
         ))}
       </div>
+    </div>
+  );
+}
+
+function DescribeImageCard({
+  itemId,
+  sentenceId,
+  picture,
+  locale,
+  showPinyin,
+  disabled,
+  onDone,
+}: {
+  itemId: string;
+  sentenceId: string;
+  picture: string;
+  locale: Locale;
+  showPinyin: boolean;
+  disabled: boolean;
+  onDone: (ok: boolean, answer: string, how?: "skipped") => void;
+}) {
+  const t = useT();
+  const word = getLearnable(itemId);
+  const sentence = getSentence(sentenceId);
+  const [draft, setDraft] = useState("");
+  const [stage, setStage] = useState<"write" | "rubric">("write");
+  const [selfOk, setSelfOk] = useState(false);
+
+  if (!word || !sentence) return null;
+  const auto = evaluateDescribeSentence(draft, word.hanzi);
+  const canPass = rubricPassed(auto, selfOk);
+
+  return (
+    <div className="flex flex-col gap-4">
+      <div className="rounded-2xl bg-surface p-5 text-center shadow-card">
+        <p className="text-sm font-semibold text-muted">{t("describeImage.prompt")}</p>
+        <p className="mt-3 text-5xl leading-none" aria-hidden>
+          {picture}
+        </p>
+        <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
+          <span className="font-[family-name:var(--font-hanzi)] text-3xl font-medium" lang="zh-CN">
+            {word.hanzi}
+          </span>
+          {showPinyin ? <span className="text-base text-muted">{word.pinyin}</span> : null}
+          <span className="text-base text-muted">· {word.gloss[locale]}</span>
+          <SpeechButton text={word.hanzi} />
+        </div>
+      </div>
+
+      <textarea
+        rows={3}
+        lang="zh-CN"
+        value={draft}
+        disabled={disabled || stage === "rubric"}
+        placeholder={t("describeImage.placeholder")}
+        aria-label={t("describeImage.prompt")}
+        onChange={(event) => setDraft(event.target.value)}
+        className="w-full rounded-2xl border-2 border-line bg-surface p-4 font-[family-name:var(--font-hanzi)] text-xl focus:border-secondary focus:outline-none disabled:opacity-80"
+      />
+
+      {stage === "write" && !disabled ? (
+        <div className="flex flex-col gap-2 sm:flex-row">
+          <button type="button" className="btn-primary flex-1" disabled={draft.trim().length === 0} onClick={() => setStage("rubric")}>
+            {t("describeImage.check")}
+          </button>
+          <button type="button" className="btn-ghost" onClick={() => onDone(false, sentence.hanzi, "skipped")}>
+            {t("stroke.skip")}
+          </button>
+        </div>
+      ) : null}
+
+      {stage === "rubric" ? (
+        <div className="rounded-2xl bg-surface p-4 shadow-card">
+          <p className="text-sm font-semibold uppercase tracking-wide text-muted">{t("describeImage.rubricTitle")}</p>
+          <ul className="mt-2 flex flex-col gap-2 text-sm">
+            <li className={auto.usesWord ? "text-success" : "text-danger"}>
+              {auto.usesWord ? "✓ " : "✗ "}
+              {t("describeImage.ruleWord", { word: word.hanzi })}
+            </li>
+            <li className={auto.completeSentence ? "text-success" : "text-danger"}>
+              {auto.completeSentence ? "✓ " : "✗ "}
+              {t("describeImage.ruleSentence")}
+            </li>
+            <li>
+              <label className="flex cursor-pointer items-center gap-2 text-base font-medium text-ink">
+                <input
+                  type="checkbox"
+                  checked={selfOk}
+                  disabled={disabled}
+                  onChange={(event) => setSelfOk(event.target.checked)}
+                  className="h-4 w-4 accent-secondary"
+                />
+                <span>{t("describeImage.ruleMeaning")}</span>
+              </label>
+            </li>
+          </ul>
+          <div className="mt-4 rounded-xl bg-paper-sunken p-3">
+            <p className="text-xs font-semibold uppercase tracking-wide text-muted">{t("describeImage.modelLabel")}</p>
+            <div className="mt-1 flex items-center gap-2">
+              <p className="font-[family-name:var(--font-hanzi)] text-xl" lang="zh-CN">
+                {sentence.hanzi}
+              </p>
+              <SpeechButton text={sentence.hanzi} />
+            </div>
+            <p className="mt-1 text-sm text-muted">{sentence.translation[locale]}</p>
+          </div>
+          {!disabled ? (
+            <div className="mt-4 flex flex-col gap-2 sm:flex-row">
+              <button type="button" className="btn-primary flex-1" disabled={!canPass} onClick={() => onDone(true, sentence.hanzi)}>
+                {t("describeImage.pass")}
+              </button>
+              <button type="button" className="btn-ghost" onClick={() => onDone(false, sentence.hanzi)}>
+                {t("describeImage.retry")}
+              </button>
+            </div>
+          ) : null}
+        </div>
+      ) : null}
     </div>
   );
 }

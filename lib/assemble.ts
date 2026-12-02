@@ -282,8 +282,8 @@ export function assembleLesson(lessonId: string, seenWordIds: readonly string[] 
   for (const id of [lesson.grammarPointId, ...(lesson.extraGrammarPointIds ?? [])]) if (id) items.push(...assembleGrammarPoint(id));
   items.push(...radicalItems(lesson.id, targets));
   if (lesson.writing) {
-    if (unit?.levelId === "hsk2-2025") {
-      items.push(...hsk2WritingItems(lesson, pool));
+    if (unit?.levelId === "hsk2-2025" || unit?.levelId === "hsk3-2025") {
+      items.push(...contextWritingItems(lesson, pool));
     } else {
       for (const char of lesson.writing) {
         if (!hasStroke(char)) continue;
@@ -295,6 +295,8 @@ export function assembleLesson(lessonId: string, seenWordIds: readonly string[] 
     const stroke = strokeTarget(targets);
     if (stroke) items.push({ type: "stroke", char: stroke.char, itemId: stroke.itemId });
   }
+  const describe = unit ? describeImageItem(unit, lesson) : null;
+  if (describe) items.push(describe);
   return items;
 }
 
@@ -404,20 +406,54 @@ function writeSentenceItem(char: string, lesson: Lesson, itemId: string | undefi
   return null;
 }
 
-function hsk2WritingItems(lesson: Lesson, pool: string[]): ExerciseItem[] {
+function contextWritingItems(lesson: Lesson, pool: string[]): ExerciseItem[] {
   const items: ExerciseItem[] = [];
   const preferredPool = [...lesson.targetWordIds, ...lesson.supportTargetIds, ...pool];
   for (const char of lesson.writing ?? []) {
     if (!hasStroke(char)) continue;
     const itemId = preferredPool.find((id) => getLearnable(id)?.hanzi.includes(char));
-    if (itemId) {
-      const comp = componentItem(char, itemId, `${lesson.id}:comp:${char}`);
+    const write = writeSentenceItem(char, lesson, itemId);
+    const noteItemId = itemId ?? (write?.type === "write-sentence" ? write.itemId : undefined);
+    if (noteItemId) {
+      const comp = componentItem(char, noteItemId, `${lesson.id}:comp:${char}`);
       if (comp) items.push(comp);
     }
-    const write = writeSentenceItem(char, lesson, itemId);
     items.push(write ?? (itemId ? { type: "stroke", char, itemId } : { type: "stroke", char }));
   }
   return items;
+}
+
+const HSK3_DESCRIBE_SCENES: Record<string, { itemId: string; sentenceId: string; picture: string }> = {
+  "h3-u01-l5": { itemId: "w-课本-ke4ben3", sentenceId: "h3-u01-l5-s3", picture: "📘" },
+  "h3-u02-l5": { itemId: "w-图书馆-tu2shu1guan3", sentenceId: "h3-u02-l5-s5", picture: "🏛️" },
+  "h3-u03-l5": { itemId: "w-洗澡-xi3zao3", sentenceId: "h3-u03-l5-s1", picture: "🛁" },
+  "h3-u04-l5": { itemId: "w-饮料-yin3liao4", sentenceId: "h3-u04-l5-s1", picture: "🥤" },
+  "h3-u05-l5": { itemId: "w-以后-yi3hou4", sentenceId: "h3-u05-l5-s1", picture: "⏰" },
+  "h3-u06-l5": { itemId: "w-月亮-yue4liang5", sentenceId: "h3-u06-l5-s5", picture: "🌕" },
+  "h3-u07-l5": { itemId: "w-国家-guo2jia1", sentenceId: "h3-u07-l5-s1", picture: "🗺️" },
+  "h3-u08-l5": { itemId: "w-行李-xing2li5", sentenceId: "h3-u08-l5-s4", picture: "🧳" },
+  "h3-u09-l5": { itemId: "w-相机-xiang4ji1", sentenceId: "h3-u09-l5-s4", picture: "📷" },
+  "h3-u10-l4": { itemId: "w-照片-zhao4pian4", sentenceId: "h3-u10-l4-s1", picture: "📸" },
+  "h3-u11-l5": { itemId: "w-发烧-fa1shao1", sentenceId: "h3-u11-l5-s4", picture: "🤒" },
+  "h3-u12-l5": { itemId: "w-比赛-bi3sai4", sentenceId: "h3-u12-l5-s5", picture: "⚽" },
+  "h3-u13-l5": { itemId: "w-画家-hua4jia1", sentenceId: "h3-u13-l5-s1", picture: "🧑‍🎨" },
+  "h3-u14-l5": { itemId: "w-邮件-you2jian4", sentenceId: "h3-u14-l5-s1", picture: "✉️" },
+  "h3-u15-l5": { itemId: "w-好像-hao3xiang4", sentenceId: "h3-u15-l5-s2", picture: "🌧️" },
+  "h3-u16-l5": { itemId: "w-不见-bu4jian4", sentenceId: "h3-u16-l5-s3", picture: "📱" },
+  "h3-u17-l5": { itemId: "w-水果-shui3guo3", sentenceId: "h3-u17-l5-s3", picture: "🍎" },
+  "h3-u18-l5": { itemId: "w-银行-yin2hang2", sentenceId: "h3-u18-l5-s4", picture: "🏦" },
+  "h3-u19-l5": { itemId: "w-安静-an1jing4", sentenceId: "h3-u19-l5-s1", picture: "🤫" },
+  "h3-u20-l4": { itemId: "w-生活-sheng1huo2", sentenceId: "h3-u20-l4-s1", picture: "🏙️" },
+  "h3-u21-l3": { itemId: "w-鸟-niao3", sentenceId: "h3-u21-l3-s4", picture: "🐦" },
+  "h3-u22-l4": { itemId: "w-教室-jiao4shi4", sentenceId: "h3-u22-l4-s3", picture: "🏫" },
+};
+
+function describeImageItem(unit: Unit, lesson: Lesson): ExerciseItem | null {
+  if (unit.levelId !== "hsk3-2025") return null;
+  if (unit.lessons[unit.lessons.length - 1]?.id !== lesson.id) return null;
+  const scene = HSK3_DESCRIBE_SCENES[lesson.id];
+  if (!scene || !getSentence(scene.sentenceId) || !getLearnable(scene.itemId)) return null;
+  return { type: "describe-image", ...scene };
 }
 
 export function assembleReview(unit: Unit, review: Review): ExerciseItem[] {

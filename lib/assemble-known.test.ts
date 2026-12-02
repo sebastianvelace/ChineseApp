@@ -36,6 +36,8 @@ function hanziShown(item: ExerciseItem): string[] {
     case "line":
     case "write-sentence":
       return sentence(item.sentenceId);
+    case "describe-image":
+      return [of(item.itemId), ...sentence(item.sentenceId)];
   }
 }
 

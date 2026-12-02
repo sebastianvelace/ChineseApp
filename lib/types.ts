@@ -155,6 +155,12 @@ export type WriteSentenceItem = {
   charIndex: number;
 };
 export type MatchItem = { type: "match"; itemIds: string[] };
+export type DescribeImageItem = {
+  type: "describe-image";
+  itemId: string;
+  sentenceId: string;
+  picture: string;
+};
 
 export type ExerciseItem =
   | TeachItem
@@ -170,6 +176,7 @@ export type ExerciseItem =
   | ComponentItem
   | StrokeItem
   | WriteSentenceItem
+  | DescribeImageItem
   | MatchItem;
 
 export function isGraded(item: ExerciseItem): boolean {
@@ -184,6 +191,7 @@ export function isGraded(item: ExerciseItem): boolean {
     item.type === "component" ||
     item.type === "stroke" ||
     item.type === "write-sentence" ||
+    item.type === "describe-image" ||
     item.type === "match"
   );
 }

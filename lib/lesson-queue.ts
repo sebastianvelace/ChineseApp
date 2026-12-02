@@ -25,6 +25,8 @@ export function itemKey(item: ExerciseItem): string {
       return `stroke:${item.itemId}:${item.char}`;
     case "write-sentence":
       return `write-sentence:${item.sentenceId}:${item.blankAt}:${item.charIndex}`;
+    case "describe-image":
+      return `describe-image:${item.itemId}:${item.sentenceId}`;
     case "teach-set":
     case "match":
       return `${item.type}:${item.itemIds.join(",")}`;
