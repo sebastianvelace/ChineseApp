@@ -256,6 +256,9 @@ test("HSK 3 (hsk3-2025) teaches all 507 syllabus entries in 22 units with readin
 
   const points = allGrammarPoints().filter(({ level }) => level === 3);
   assert.equal(points.length, 96);
+  const hsk3Handwriting = readFileSync("data/official/hsk2025/handwriting-L3.txt", "utf8").trim().split(/\s+/);
+  const hsk3Writing = new Set(active.flatMap((lesson) => lesson.writing ?? []));
+  assert.deepEqual([...hsk3Writing].sort(), [...hsk3Handwriting].sort());
   for (const point of points) {
     const lesson = active.find(({ id }) => id === point.taughtIn?.hsk);
     assert.ok(lesson, `${point.id} missing taughtIn.hsk`);

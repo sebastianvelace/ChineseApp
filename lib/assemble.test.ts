@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 import { assembleLesson, assembleUnitTest, distractorTiles, pinyinChoices } from "./assemble";
 import { allUnits, contentTokens, exampleSentence, findLesson, getLearnable, getSentence, keepsCards } from "./content";
@@ -235,4 +236,47 @@ test("HSK 2 writing lessons emit component completion and sentence pinyin writin
       assert.equal([...token.text][w.charIndex], w.char, `${lesson.id}:${w.sentenceId}`);
     }
   }
+});
+
+test("HSK 3 writing lessons cover all 150 handwriting characters without stroke fallback and end each unit with describe-image", () => {
+  const expectedChars = readFileSync("data/official/hsk2025/handwriting-L3.txt", "utf8").trim().split(/\s+/);
+  const hsk3Units = allUnits().filter((unit) => unit.levelId === "hsk3-2025");
+  const written = new Set<string>();
+  let describeCount = 0;
+
+  for (const unit of hsk3Units) {
+    const lastId = unit.lessons[unit.lessons.length - 1]!.id;
+    for (const lesson of unit.lessons) {
+      const items = assembleLesson(lesson.id, []);
+      const comps = items.filter((item) => item.type === "component");
+      const writes = items.filter((item) => item.type === "write-sentence");
+      const describes = items.filter((item) => item.type === "describe-image");
+      assert.equal(writes.length, lesson.writing?.length ?? 0, `${lesson.id} should emit write-sentence for every assigned char`);
+      for (const c of comps) {
+        assert.equal(new Set(c.options).size, 4, `${lesson.id}:${c.char}`);
+        assert.ok(c.options.includes(c.answer), `${lesson.id}:${c.char}`);
+      }
+      for (const w of writes) {
+        written.add(w.char);
+        assert.ok(w.charPinyin.length > 0, `${lesson.id}:${w.char}`);
+        const token = contentTokens(getSentence(w.sentenceId)!)[w.blankAt];
+        assert.ok(token, `${lesson.id}:${w.sentenceId}`);
+        assert.equal([...token.text][w.charIndex], w.char, `${lesson.id}:${w.sentenceId}`);
+      }
+      if (lesson.id === lastId) {
+        assert.equal(describes.length, 1, `${lesson.id} should include describe-image`);
+        const d = describes[0]!;
+        const word = getLearnable(d.itemId);
+        const sent = getSentence(d.sentenceId);
+        assert.ok(word && sent && sent.hanzi.includes(word.hanzi), `${lesson.id} describe-image mismatch`);
+        assert.ok(d.picture.length > 0, `${lesson.id} picture`);
+        describeCount += 1;
+      } else {
+        assert.equal(describes.length, 0, lesson.id);
+      }
+    }
+  }
+
+  assert.equal(describeCount, 22);
+  assert.deepEqual([...written].sort(), [...expectedChars].sort());
 });
