@@ -1,0 +1,2250 @@
+{
+  "exams": [
+    {
+      "id": "hsk3-oral-01",
+      "hskLevel": 3,
+      "title": {
+        "en": "HSK 3 Speaking Mock",
+        "es": "Simulacro oral de HSK 3"
+      },
+      "estimatedMinutes": 15,
+      "items": [
+        {
+          "id": "hsk3-oral-01-r1",
+          "part": "repeat",
+          "recordSeconds": 10,
+          "transcript": {
+            "hanzi": "我在图书馆借了一本关于历史的书。",
+            "pinyin": "wǒ zài túshūguǎn jiè le yì běn guānyú lìshǐ de shū.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "我",
+                "wordId": "w-我-wo3",
+                "pinyin": "wǒ"
+              },
+              {
+                "kind": "word",
+                "text": "在",
+                "wordId": "w-在-zai4",
+                "pinyin": "zài"
+              },
+              {
+                "kind": "word",
+                "text": "图书馆",
+                "wordId": "w-图书馆-tu2shu1guan3",
+                "pinyin": "túshūguǎn"
+              },
+              {
+                "kind": "word",
+                "text": "借",
+                "wordId": "w-借-jie4",
+                "pinyin": "jiè"
+              },
+              {
+                "kind": "word",
+                "text": "了",
+                "wordId": "w-了-le5",
+                "pinyin": "le"
+              },
+              {
+                "kind": "word",
+                "text": "一",
+                "wordId": "w-一-yi1",
+                "pinyin": "yì"
+              },
+              {
+                "kind": "word",
+                "text": "本",
+                "wordId": "w-本-ben3",
+                "pinyin": "běn"
+              },
+              {
+                "kind": "word",
+                "text": "关于",
+                "wordId": "w-关于-guan1yu2",
+                "pinyin": "guānyú"
+              },
+              {
+                "kind": "word",
+                "text": "历史",
+                "wordId": "w-历史-li4shi3",
+                "pinyin": "lìshǐ"
+              },
+              {
+                "kind": "word",
+                "text": "的",
+                "wordId": "w-的-de5",
+                "pinyin": "de"
+              },
+              {
+                "kind": "word",
+                "text": "书",
+                "wordId": "w-书-shu1",
+                "pinyin": "shū"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 1,
+          "grammarIds": [
+            "g25-3-2.6.1-1"
+          ],
+          "wordIds": [
+            "w-我-wo3",
+            "w-在-zai4",
+            "w-图书馆-tu2shu1guan3",
+            "w-借-jie4",
+            "w-了-le5",
+            "w-一-yi1",
+            "w-本-ben3",
+            "w-关于-guan1yu2",
+            "w-历史-li4shi3",
+            "w-的-de5",
+            "w-书-shu1"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-r2",
+          "part": "repeat",
+          "recordSeconds": 10,
+          "transcript": {
+            "hanzi": "如果明天天气好，我们就一块儿去爬山。",
+            "pinyin": "rúguǒ míngtiān tiānqì hǎo, wǒmen jiù yíkuàir qù pá shān.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "如果",
+                "wordId": "w-如果-ru2guo3",
+                "pinyin": "rúguǒ"
+              },
+              {
+                "kind": "word",
+                "text": "明天",
+                "wordId": "w-明天-ming2tian1",
+                "pinyin": "míngtiān"
+              },
+              {
+                "kind": "word",
+                "text": "天气",
+                "wordId": "w-天气-tian1qi4",
+                "pinyin": "tiānqì"
+              },
+              {
+                "kind": "word",
+                "text": "好",
+                "wordId": "w-好-hao3",
+                "pinyin": "hǎo"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "我们",
+                "wordId": "w-我们-wo3men5",
+                "pinyin": "wǒmen"
+              },
+              {
+                "kind": "support",
+                "text": "就",
+                "supportId": "w-就-jiu4",
+                "pinyin": "jiù"
+              },
+              {
+                "kind": "word",
+                "text": "一块儿",
+                "wordId": "w-一块儿-yi1kuai4r",
+                "pinyin": "yíkuàir"
+              },
+              {
+                "kind": "word",
+                "text": "去",
+                "wordId": "w-去-qu4",
+                "pinyin": "qù"
+              },
+              {
+                "kind": "word",
+                "text": "爬",
+                "wordId": "w-爬-pa2",
+                "pinyin": "pá"
+              },
+              {
+                "kind": "word",
+                "text": "山",
+                "wordId": "w-山-shan1",
+                "pinyin": "shān"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 2,
+          "grammarIds": [
+            "g25-3-6.3.6-1",
+            "g25-3-2.5.2-1"
+          ],
+          "wordIds": [
+            "w-如果-ru2guo3",
+            "w-明天-ming2tian1",
+            "w-天气-tian1qi4",
+            "w-好-hao3",
+            "w-我们-wo3men5",
+            "w-就-jiu4",
+            "w-一块儿-yi1kuai4r",
+            "w-去-qu4",
+            "w-爬-pa2",
+            "w-山-shan1"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-r3",
+          "part": "repeat",
+          "recordSeconds": 10,
+          "transcript": {
+            "hanzi": "他把大箱子放进出租车里面了。",
+            "pinyin": "tā bǎ dà xiāngzi fàng jìn chūzūchē lǐmiàn le.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "他",
+                "wordId": "w-他-ta1",
+                "pinyin": "tā"
+              },
+              {
+                "kind": "word",
+                "text": "把",
+                "wordId": "w-把-ba3",
+                "pinyin": "bǎ"
+              },
+              {
+                "kind": "word",
+                "text": "大",
+                "wordId": "w-大-da4",
+                "pinyin": "dà"
+              },
+              {
+                "kind": "word",
+                "text": "箱子",
+                "wordId": "w-箱子-xiang1zi5",
+                "pinyin": "xiāngzi"
+              },
+              {
+                "kind": "word",
+                "text": "放",
+                "wordId": "w-放-fang4",
+                "pinyin": "fàng"
+              },
+              {
+                "kind": "word",
+                "text": "进",
+                "wordId": "w-进-jin4",
+                "pinyin": "jìn"
+              },
+              {
+                "kind": "word",
+                "text": "出租车",
+                "wordId": "w-出租车-chu1zu1che1",
+                "pinyin": "chūzūchē"
+              },
+              {
+                "kind": "word",
+                "text": "里面",
+                "wordId": "w-里面-li3mian4",
+                "pinyin": "lǐmiàn"
+              },
+              {
+                "kind": "word",
+                "text": "了",
+                "wordId": "w-了-le5",
+                "pinyin": "le"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 2,
+          "grammarIds": [
+            "g25-3-6.2.1-1"
+          ],
+          "wordIds": [
+            "w-他-ta1",
+            "w-把-ba3",
+            "w-大-da4",
+            "w-箱子-xiang1zi5",
+            "w-放-fang4",
+            "w-进-jin4",
+            "w-出租车-chu1zu1che1",
+            "w-里面-li3mian4",
+            "w-了-le5"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-r4",
+          "part": "repeat",
+          "recordSeconds": 10,
+          "transcript": {
+            "hanzi": "这个数学难题太难了，我听不懂。",
+            "pinyin": "zhège shùxué nántí tài nán le, wǒ tīng bù dǒng.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "这个",
+                "wordId": "w-这个-zhe4ge5",
+                "pinyin": "zhège"
+              },
+              {
+                "kind": "word",
+                "text": "数学",
+                "wordId": "w-数学-shu4xue2",
+                "pinyin": "shùxué"
+              },
+              {
+                "kind": "word",
+                "text": "难题",
+                "wordId": "w-难题-nan2ti2",
+                "pinyin": "nántí"
+              },
+              {
+                "kind": "word",
+                "text": "太",
+                "wordId": "w-太-tai4",
+                "pinyin": "tài"
+              },
+              {
+                "kind": "word",
+                "text": "难",
+                "wordId": "w-难-nan2",
+                "pinyin": "nán"
+              },
+              {
+                "kind": "word",
+                "text": "了",
+                "wordId": "w-了-le5",
+                "pinyin": "le"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "我",
+                "wordId": "w-我-wo3",
+                "pinyin": "wǒ"
+              },
+              {
+                "kind": "word",
+                "text": "听",
+                "wordId": "w-听-ting1",
+                "pinyin": "tīng"
+              },
+              {
+                "kind": "word",
+                "text": "不",
+                "wordId": "w-不-bu4",
+                "pinyin": "bù"
+              },
+              {
+                "kind": "word",
+                "text": "懂",
+                "wordId": "w-懂-dong3",
+                "pinyin": "dǒng"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 2,
+          "grammarIds": [],
+          "wordIds": [
+            "w-这个-zhe4ge5",
+            "w-数学-shu4xue2",
+            "w-难题-nan2ti2",
+            "w-太-tai4",
+            "w-难-nan2",
+            "w-了-le5",
+            "w-我-wo3",
+            "w-听-ting1",
+            "w-不-bu4",
+            "w-懂-dong3"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-r5",
+          "part": "repeat",
+          "recordSeconds": 10,
+          "transcript": {
+            "hanzi": "爷爷每天早上都会在公园里锻炼半个小时。",
+            "pinyin": "yéye měi tiān zǎoshang dōu huì zài gōngyuán lǐ duànliàn bàn gè xiǎoshí.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "爷爷",
+                "wordId": "w-爷爷-ye2ye5",
+                "pinyin": "yéye"
+              },
+              {
+                "kind": "word",
+                "text": "每",
+                "wordId": "w-每-mei3",
+                "pinyin": "měi"
+              },
+              {
+                "kind": "word",
+                "text": "天",
+                "wordId": "w-天-tian1",
+                "pinyin": "tiān"
+              },
+              {
+                "kind": "word",
+                "text": "早上",
+                "wordId": "w-早上-zao3shang5",
+                "pinyin": "zǎoshang"
+              },
+              {
+                "kind": "word",
+                "text": "都",
+                "wordId": "w-都-dou1",
+                "pinyin": "dōu"
+              },
+              {
+                "kind": "word",
+                "text": "会",
+                "wordId": "w-会-hui4",
+                "pinyin": "huì"
+              },
+              {
+                "kind": "word",
+                "text": "在",
+                "wordId": "w-在-zai4",
+                "pinyin": "zài"
+              },
+              {
+                "kind": "word",
+                "text": "公园",
+                "wordId": "w-公园-gong1yuan2",
+                "pinyin": "gōngyuán"
+              },
+              {
+                "kind": "word",
+                "text": "里",
+                "wordId": "w-里-li3",
+                "pinyin": "lǐ"
+              },
+              {
+                "kind": "word",
+                "text": "锻炼",
+                "wordId": "w-锻炼-duan4lian4",
+                "pinyin": "duànliàn"
+              },
+              {
+                "kind": "word",
+                "text": "半",
+                "wordId": "w-半-ban4",
+                "pinyin": "bàn"
+              },
+              {
+                "kind": "word",
+                "text": "个",
+                "wordId": "w-个-ge4",
+                "pinyin": "gè"
+              },
+              {
+                "kind": "word",
+                "text": "小时",
+                "wordId": "w-小时-xiao3shi2",
+                "pinyin": "xiǎoshí"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 1,
+          "grammarIds": [],
+          "wordIds": [
+            "w-爷爷-ye2ye5",
+            "w-每-mei3",
+            "w-天-tian1",
+            "w-早上-zao3shang5",
+            "w-都-dou1",
+            "w-会-hui4",
+            "w-在-zai4",
+            "w-公园-gong1yuan2",
+            "w-里-li3",
+            "w-锻炼-duan4lian4",
+            "w-半-ban4",
+            "w-个-ge4",
+            "w-小时-xiao3shi2"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-r6",
+          "part": "repeat",
+          "recordSeconds": 10,
+          "transcript": {
+            "hanzi": "我的电脑刚刚换好了，现在很好用。",
+            "pinyin": "wǒ de diànnǎo gānggang huàn hǎo le, xiànzài hěn hǎo yòng.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "我",
+                "wordId": "w-我-wo3",
+                "pinyin": "wǒ"
+              },
+              {
+                "kind": "word",
+                "text": "的",
+                "wordId": "w-的-de5",
+                "pinyin": "de"
+              },
+              {
+                "kind": "word",
+                "text": "电脑",
+                "wordId": "w-电脑-dian4nao3",
+                "pinyin": "diànnǎo"
+              },
+              {
+                "kind": "word",
+                "text": "刚刚",
+                "wordId": "w-刚刚-gang1gang5",
+                "pinyin": "gānggang"
+              },
+              {
+                "kind": "word",
+                "text": "换",
+                "wordId": "w-换-huan4",
+                "pinyin": "huàn"
+              },
+              {
+                "kind": "word",
+                "text": "好",
+                "wordId": "w-好-hao3",
+                "pinyin": "hǎo"
+              },
+              {
+                "kind": "word",
+                "text": "了",
+                "wordId": "w-了-le5",
+                "pinyin": "le"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "现在",
+                "wordId": "w-现在-xian4zai4",
+                "pinyin": "xiànzài"
+              },
+              {
+                "kind": "word",
+                "text": "很",
+                "wordId": "w-很-hen3",
+                "pinyin": "hěn"
+              },
+              {
+                "kind": "word",
+                "text": "好",
+                "wordId": "w-好-hao3",
+                "pinyin": "hǎo"
+              },
+              {
+                "kind": "word",
+                "text": "用",
+                "wordId": "w-用-yong4",
+                "pinyin": "yòng"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 2,
+          "grammarIds": [
+            "g25-3-2.5.3-1"
+          ],
+          "wordIds": [
+            "w-我-wo3",
+            "w-的-de5",
+            "w-电脑-dian4nao3",
+            "w-刚刚-gang1gang5",
+            "w-换-huan4",
+            "w-好-hao3",
+            "w-了-le5",
+            "w-现在-xian4zai4",
+            "w-很-hen3",
+            "w-用-yong4"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-r7",
+          "part": "repeat",
+          "recordSeconds": 10,
+          "transcript": {
+            "hanzi": "秋天天气越来越凉快，我们去公园看树吧。",
+            "pinyin": "qiūtiān tiānqì yuè lái yuè liángkuai, wǒmen qù gōngyuán kàn shù ba.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "秋天",
+                "wordId": "w-秋天-qiu1tian1",
+                "pinyin": "qiūtiān"
+              },
+              {
+                "kind": "word",
+                "text": "天气",
+                "wordId": "w-天气-tian1qi4",
+                "pinyin": "tiānqì"
+              },
+              {
+                "kind": "word",
+                "text": "越",
+                "wordId": "w-越-yue4",
+                "pinyin": "yuè"
+              },
+              {
+                "kind": "word",
+                "text": "来",
+                "wordId": "w-来-lai2",
+                "pinyin": "lái"
+              },
+              {
+                "kind": "word",
+                "text": "越",
+                "wordId": "w-越-yue4",
+                "pinyin": "yuè"
+              },
+              {
+                "kind": "word",
+                "text": "凉快",
+                "wordId": "w-凉快-liang2kuai5",
+                "pinyin": "liángkuai"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "我们",
+                "wordId": "w-我们-wo3men5",
+                "pinyin": "wǒmen"
+              },
+              {
+                "kind": "word",
+                "text": "去",
+                "wordId": "w-去-qu4",
+                "pinyin": "qù"
+              },
+              {
+                "kind": "word",
+                "text": "公园",
+                "wordId": "w-公园-gong1yuan2",
+                "pinyin": "gōngyuán"
+              },
+              {
+                "kind": "word",
+                "text": "看",
+                "wordId": "w-看-kan4",
+                "pinyin": "kàn"
+              },
+              {
+                "kind": "word",
+                "text": "树",
+                "wordId": "w-树-shu4",
+                "pinyin": "shù"
+              },
+              {
+                "kind": "word",
+                "text": "吧",
+                "wordId": "w-吧-ba5",
+                "pinyin": "ba"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 2,
+          "grammarIds": [
+            "g25-3-3.2.2-4"
+          ],
+          "wordIds": [
+            "w-秋天-qiu1tian1",
+            "w-天气-tian1qi4",
+            "w-越-yue4",
+            "w-来-lai2",
+            "w-凉快-liang2kuai5",
+            "w-我们-wo3men5",
+            "w-去-qu4",
+            "w-公园-gong1yuan2",
+            "w-看-kan4",
+            "w-树-shu4",
+            "w-吧-ba5"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-r8",
+          "part": "repeat",
+          "recordSeconds": 10,
+          "transcript": {
+            "hanzi": "除了汉语以外，她还会说一种外语。",
+            "pinyin": "chúle Hànyǔ yǐwài, tā hái huì shuō yì zhǒng wàiyǔ.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "除了",
+                "wordId": "w-除了-chu2le5",
+                "pinyin": "chúle"
+              },
+              {
+                "kind": "word",
+                "text": "汉语",
+                "wordId": "w-汉语-han4yu3",
+                "pinyin": "Hànyǔ"
+              },
+              {
+                "kind": "word",
+                "text": "以外",
+                "wordId": "w-以外-yi3wai4",
+                "pinyin": "yǐwài"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "她",
+                "wordId": "w-她-ta1",
+                "pinyin": "tā"
+              },
+              {
+                "kind": "word",
+                "text": "还",
+                "wordId": "w-还-hai2",
+                "pinyin": "hái"
+              },
+              {
+                "kind": "word",
+                "text": "会",
+                "wordId": "w-会-hui4",
+                "pinyin": "huì"
+              },
+              {
+                "kind": "word",
+                "text": "说",
+                "wordId": "w-说-shuo1",
+                "pinyin": "shuō"
+              },
+              {
+                "kind": "word",
+                "text": "一",
+                "wordId": "w-一-yi1",
+                "pinyin": "yì"
+              },
+              {
+                "kind": "word",
+                "text": "种",
+                "wordId": "w-种-zhong3",
+                "pinyin": "zhǒng"
+              },
+              {
+                "kind": "word",
+                "text": "外语",
+                "wordId": "w-外语-wai4yu3",
+                "pinyin": "wàiyǔ"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 3,
+          "grammarIds": [
+            "g25-3-4-1"
+          ],
+          "wordIds": [
+            "w-除了-chu2le5",
+            "w-汉语-han4yu3",
+            "w-以外-yi3wai4",
+            "w-她-ta1",
+            "w-还-hai2",
+            "w-会-hui4",
+            "w-说-shuo1",
+            "w-一-yi1",
+            "w-种-zhong3",
+            "w-外语-wai4yu3"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-d1",
+          "part": "describe",
+          "recordSeconds": 15,
+          "picture": "📚🤫🏫",
+          "sceneHint": {
+            "en": "Students studying quietly inside a library",
+            "es": "Estudiantes repasando en silencio dentro de una biblioteca"
+          },
+          "keywords": [
+            "图书馆",
+            "安静",
+            "复习"
+          ],
+          "model": {
+            "hanzi": "同学们正在图书馆里安静地复习课文，准备明天的考试。",
+            "pinyin": "tóngxué men zhèngzài túshūguǎn lǐ ānjìng dì fùxí kèwén, zhǔnbèi míngtiān de kǎoshì.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "同学",
+                "wordId": "w-同学-tong2xue2",
+                "pinyin": "tóngxué"
+              },
+              {
+                "kind": "word",
+                "text": "们",
+                "wordId": "w-们-men5",
+                "pinyin": "men"
+              },
+              {
+                "kind": "word",
+                "text": "正在",
+                "wordId": "w-正在-zheng4zai4",
+                "pinyin": "zhèngzài"
+              },
+              {
+                "kind": "word",
+                "text": "图书馆",
+                "wordId": "w-图书馆-tu2shu1guan3",
+                "pinyin": "túshūguǎn"
+              },
+              {
+                "kind": "word",
+                "text": "里",
+                "wordId": "w-里-li3",
+                "pinyin": "lǐ"
+              },
+              {
+                "kind": "word",
+                "text": "安静",
+                "wordId": "w-安静-an1jing4",
+                "pinyin": "ānjìng"
+              },
+              {
+                "kind": "support",
+                "text": "地",
+                "supportId": "w-地-di4",
+                "pinyin": "dì"
+              },
+              {
+                "kind": "word",
+                "text": "复习",
+                "wordId": "w-复习-fu4xi2",
+                "pinyin": "fùxí"
+              },
+              {
+                "kind": "word",
+                "text": "课文",
+                "wordId": "w-课文-ke4wen2",
+                "pinyin": "kèwén"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "准备",
+                "wordId": "w-准备-zhun3bei4",
+                "pinyin": "zhǔnbèi"
+              },
+              {
+                "kind": "word",
+                "text": "明天",
+                "wordId": "w-明天-ming2tian1",
+                "pinyin": "míngtiān"
+              },
+              {
+                "kind": "word",
+                "text": "的",
+                "wordId": "w-的-de5",
+                "pinyin": "de"
+              },
+              {
+                "kind": "word",
+                "text": "考试",
+                "wordId": "w-考试-kao3shi4",
+                "pinyin": "kǎoshì"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 2,
+          "grammarIds": [],
+          "wordIds": [
+            "w-同学-tong2xue2",
+            "w-们-men5",
+            "w-正在-zheng4zai4",
+            "w-图书馆-tu2shu1guan3",
+            "w-里-li3",
+            "w-安静-an1jing4",
+            "w-地-di4",
+            "w-复习-fu4xi2",
+            "w-课文-ke4wen2",
+            "w-准备-zhun3bei4",
+            "w-明天-ming2tian1",
+            "w-的-de5",
+            "w-考试-kao3shi4"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-d2",
+          "part": "describe",
+          "recordSeconds": 15,
+          "picture": "🧳🛫🕒",
+          "sceneHint": {
+            "en": "A traveller checking tickets and luggage before a flight",
+            "es": "Un viajero revisando los boletos y el equipaje antes del vuelo"
+          },
+          "keywords": [
+            "机场",
+            "行李",
+            "起飞"
+          ],
+          "model": {
+            "hanzi": "他带着行李来到机场检票，准备坐上午十点起飞的飞机。",
+            "pinyin": "tā dài zhe xíngli lái dào jīchǎng jiǎnpiào, zhǔnbèi zuò shàngwǔ shí diǎn qǐfēi de fēijī.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "他",
+                "wordId": "w-他-ta1",
+                "pinyin": "tā"
+              },
+              {
+                "kind": "word",
+                "text": "带",
+                "wordId": "w-带-dai4",
+                "pinyin": "dài"
+              },
+              {
+                "kind": "word",
+                "text": "着",
+                "wordId": "w-着-zhe5",
+                "pinyin": "zhe"
+              },
+              {
+                "kind": "word",
+                "text": "行李",
+                "wordId": "w-行李-xing2li5",
+                "pinyin": "xíngli"
+              },
+              {
+                "kind": "word",
+                "text": "来",
+                "wordId": "w-来-lai2",
+                "pinyin": "lái"
+              },
+              {
+                "kind": "word",
+                "text": "到",
+                "wordId": "w-到-dao4",
+                "pinyin": "dào"
+              },
+              {
+                "kind": "word",
+                "text": "机场",
+                "wordId": "w-机场-ji1chang3",
+                "pinyin": "jīchǎng"
+              },
+              {
+                "kind": "word",
+                "text": "检票",
+                "wordId": "w-检票-jian3piao4",
+                "pinyin": "jiǎnpiào"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "准备",
+                "wordId": "w-准备-zhun3bei4",
+                "pinyin": "zhǔnbèi"
+              },
+              {
+                "kind": "word",
+                "text": "坐",
+                "wordId": "w-坐-zuo4",
+                "pinyin": "zuò"
+              },
+              {
+                "kind": "word",
+                "text": "上午",
+                "wordId": "w-上午-shang4wu3",
+                "pinyin": "shàngwǔ"
+              },
+              {
+                "kind": "word",
+                "text": "十",
+                "wordId": "w-十-shi2",
+                "pinyin": "shí"
+              },
+              {
+                "kind": "word",
+                "text": "点",
+                "wordId": "w-点-dian3",
+                "pinyin": "diǎn"
+              },
+              {
+                "kind": "word",
+                "text": "起飞",
+                "wordId": "w-起飞-qi3fei1",
+                "pinyin": "qǐfēi"
+              },
+              {
+                "kind": "word",
+                "text": "的",
+                "wordId": "w-的-de5",
+                "pinyin": "de"
+              },
+              {
+                "kind": "word",
+                "text": "飞机",
+                "wordId": "w-飞机-fei1ji1",
+                "pinyin": "fēijī"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 2,
+          "grammarIds": [],
+          "wordIds": [
+            "w-他-ta1",
+            "w-带-dai4",
+            "w-着-zhe5",
+            "w-行李-xing2li5",
+            "w-来-lai2",
+            "w-到-dao4",
+            "w-机场-ji1chang3",
+            "w-检票-jian3piao4",
+            "w-准备-zhun3bei4",
+            "w-坐-zuo4",
+            "w-上午-shang4wu3",
+            "w-十-shi2",
+            "w-点-dian3",
+            "w-起飞-qi3fei1",
+            "w-的-de5",
+            "w-飞机-fei1ji1"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-d3",
+          "part": "describe",
+          "recordSeconds": 15,
+          "picture": "🌧️☂️🚲",
+          "sceneHint": {
+            "en": "Walking home with an umbrella on a rainy afternoon",
+            "es": "Alguien caminando con paraguas en una tarde de lluvia"
+          },
+          "keywords": [
+            "下雨",
+            "伞",
+            "回家"
+          ],
+          "model": {
+            "hanzi": "下午突然下起了大雨，她拿着一把伞慢慢走回家。",
+            "pinyin": "xiàwǔ tūrán xià qǐ le dà yǔ, tā ná zhe yì bǎ sǎn màn màn zǒu huí jiā.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "下午",
+                "wordId": "w-下午-xia4wu3",
+                "pinyin": "xiàwǔ"
+              },
+              {
+                "kind": "word",
+                "text": "突然",
+                "wordId": "w-突然-tu1ran2",
+                "pinyin": "tūrán"
+              },
+              {
+                "kind": "word",
+                "text": "下",
+                "wordId": "w-下-xia4",
+                "pinyin": "xià"
+              },
+              {
+                "kind": "word",
+                "text": "起",
+                "wordId": "w-起-qi3",
+                "pinyin": "qǐ"
+              },
+              {
+                "kind": "word",
+                "text": "了",
+                "wordId": "w-了-le5",
+                "pinyin": "le"
+              },
+              {
+                "kind": "word",
+                "text": "大",
+                "wordId": "w-大-da4",
+                "pinyin": "dà"
+              },
+              {
+                "kind": "word",
+                "text": "雨",
+                "wordId": "w-雨-yu3",
+                "pinyin": "yǔ"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "她",
+                "wordId": "w-她-ta1",
+                "pinyin": "tā"
+              },
+              {
+                "kind": "word",
+                "text": "拿",
+                "wordId": "w-拿-na2",
+                "pinyin": "ná"
+              },
+              {
+                "kind": "word",
+                "text": "着",
+                "wordId": "w-着-zhe5",
+                "pinyin": "zhe"
+              },
+              {
+                "kind": "word",
+                "text": "一",
+                "wordId": "w-一-yi1",
+                "pinyin": "yì"
+              },
+              {
+                "kind": "word",
+                "text": "把",
+                "wordId": "w-把-ba3",
+                "pinyin": "bǎ"
+              },
+              {
+                "kind": "word",
+                "text": "伞",
+                "wordId": "w-伞-san3",
+                "pinyin": "sǎn"
+              },
+              {
+                "kind": "word",
+                "text": "慢",
+                "wordId": "w-慢-man4",
+                "pinyin": "màn"
+              },
+              {
+                "kind": "word",
+                "text": "慢",
+                "wordId": "w-慢-man4",
+                "pinyin": "màn"
+              },
+              {
+                "kind": "support",
+                "text": "走",
+                "supportId": "w-走-zou3",
+                "pinyin": "zǒu"
+              },
+              {
+                "kind": "word",
+                "text": "回",
+                "wordId": "w-回-hui2",
+                "pinyin": "huí"
+              },
+              {
+                "kind": "word",
+                "text": "家",
+                "wordId": "w-家-jia1",
+                "pinyin": "jiā"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 2,
+          "grammarIds": [
+            "g25-3-5.3.2-1"
+          ],
+          "wordIds": [
+            "w-下午-xia4wu3",
+            "w-突然-tu1ran2",
+            "w-下-xia4",
+            "w-起-qi3",
+            "w-了-le5",
+            "w-大-da4",
+            "w-雨-yu3",
+            "w-她-ta1",
+            "w-拿-na2",
+            "w-着-zhe5",
+            "w-一-yi1",
+            "w-把-ba3",
+            "w-伞-san3",
+            "w-慢-man4",
+            "w-走-zou3",
+            "w-回-hui2",
+            "w-家-jia1"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-d4",
+          "part": "describe",
+          "recordSeconds": 15,
+          "picture": "🍜🥢🥤",
+          "sceneHint": {
+            "en": "Two friends ordering noodles and cold drinks at a restaurant",
+            "es": "Dos amigos pidiendo fideos y bebidas en un restaurante"
+          },
+          "keywords": [
+            "饭馆",
+            "碗",
+            "饮料"
+          ],
+          "model": {
+            "hanzi": "两个朋友在饭馆里点了两碗热面条和一杯冰饮料。",
+            "pinyin": "liǎng gè péngyou zài fànguǎn lǐ diǎn le liǎng wǎn rè miàn tiáo hé yì bēi bīng yǐnliào.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "两",
+                "wordId": "w-两-liang3",
+                "pinyin": "liǎng"
+              },
+              {
+                "kind": "word",
+                "text": "个",
+                "wordId": "w-个-ge4",
+                "pinyin": "gè"
+              },
+              {
+                "kind": "word",
+                "text": "朋友",
+                "wordId": "w-朋友-peng2you5",
+                "pinyin": "péngyou"
+              },
+              {
+                "kind": "word",
+                "text": "在",
+                "wordId": "w-在-zai4",
+                "pinyin": "zài"
+              },
+              {
+                "kind": "word",
+                "text": "饭馆",
+                "wordId": "w-饭馆-fan4guan3",
+                "pinyin": "fànguǎn"
+              },
+              {
+                "kind": "word",
+                "text": "里",
+                "wordId": "w-里-li3",
+                "pinyin": "lǐ"
+              },
+              {
+                "kind": "word",
+                "text": "点",
+                "wordId": "w-点-dian3",
+                "pinyin": "diǎn"
+              },
+              {
+                "kind": "word",
+                "text": "了",
+                "wordId": "w-了-le5",
+                "pinyin": "le"
+              },
+              {
+                "kind": "word",
+                "text": "两",
+                "wordId": "w-两-liang3",
+                "pinyin": "liǎng"
+              },
+              {
+                "kind": "word",
+                "text": "碗",
+                "wordId": "w-碗-wan3",
+                "pinyin": "wǎn"
+              },
+              {
+                "kind": "word",
+                "text": "热",
+                "wordId": "w-热-re4",
+                "pinyin": "rè"
+              },
+              {
+                "kind": "word",
+                "text": "面",
+                "wordId": "w-面-mian4",
+                "pinyin": "miàn"
+              },
+              {
+                "kind": "word",
+                "text": "条",
+                "wordId": "w-条-tiao2",
+                "pinyin": "tiáo"
+              },
+              {
+                "kind": "word",
+                "text": "和",
+                "wordId": "w-和-he2",
+                "pinyin": "hé"
+              },
+              {
+                "kind": "word",
+                "text": "一",
+                "wordId": "w-一-yi1",
+                "pinyin": "yì"
+              },
+              {
+                "kind": "support",
+                "text": "杯",
+                "supportId": "w-杯-bei1",
+                "pinyin": "bēi"
+              },
+              {
+                "kind": "word",
+                "text": "冰",
+                "wordId": "w-冰-bing1",
+                "pinyin": "bīng"
+              },
+              {
+                "kind": "word",
+                "text": "饮料",
+                "wordId": "w-饮料-yin3liao4",
+                "pinyin": "yǐnliào"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 1,
+          "grammarIds": [
+            "g25-3-2.4.1-2"
+          ],
+          "wordIds": [
+            "w-两-liang3",
+            "w-个-ge4",
+            "w-朋友-peng2you5",
+            "w-在-zai4",
+            "w-饭馆-fan4guan3",
+            "w-里-li3",
+            "w-点-dian3",
+            "w-了-le5",
+            "w-碗-wan3",
+            "w-热-re4",
+            "w-面-mian4",
+            "w-条-tiao2",
+            "w-和-he2",
+            "w-一-yi1",
+            "w-杯-bei1",
+            "w-冰-bing1",
+            "w-饮料-yin3liao4"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-d5",
+          "part": "describe",
+          "recordSeconds": 15,
+          "picture": "🐕🌳🏃",
+          "sceneHint": {
+            "en": "Running with a pet dog beside trees in a park",
+            "es": "Corriendo con un perro junto a los árboles en un parque"
+          },
+          "keywords": [
+            "小狗",
+            "树",
+            "跑步"
+          ],
+          "model": {
+            "hanzi": "公园里有很多高大的树，他每天早上带着小狗在树旁边跑步。",
+            "pinyin": "gōngyuán lǐ yǒu hěn duō gāo dà de shù, tā měi tiān zǎoshang dài zhe xiǎo gǒu zài shù pángbiān pǎobù.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "公园",
+                "wordId": "w-公园-gong1yuan2",
+                "pinyin": "gōngyuán"
+              },
+              {
+                "kind": "word",
+                "text": "里",
+                "wordId": "w-里-li3",
+                "pinyin": "lǐ"
+              },
+              {
+                "kind": "word",
+                "text": "有",
+                "wordId": "w-有-you3",
+                "pinyin": "yǒu"
+              },
+              {
+                "kind": "word",
+                "text": "很",
+                "wordId": "w-很-hen3",
+                "pinyin": "hěn"
+              },
+              {
+                "kind": "word",
+                "text": "多",
+                "wordId": "w-多-duo1",
+                "pinyin": "duō"
+              },
+              {
+                "kind": "support",
+                "text": "高",
+                "supportId": "w-高-gao1",
+                "pinyin": "gāo"
+              },
+              {
+                "kind": "word",
+                "text": "大",
+                "wordId": "w-大-da4",
+                "pinyin": "dà"
+              },
+              {
+                "kind": "word",
+                "text": "的",
+                "wordId": "w-的-de5",
+                "pinyin": "de"
+              },
+              {
+                "kind": "word",
+                "text": "树",
+                "wordId": "w-树-shu4",
+                "pinyin": "shù"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "他",
+                "wordId": "w-他-ta1",
+                "pinyin": "tā"
+              },
+              {
+                "kind": "word",
+                "text": "每",
+                "wordId": "w-每-mei3",
+                "pinyin": "měi"
+              },
+              {
+                "kind": "word",
+                "text": "天",
+                "wordId": "w-天-tian1",
+                "pinyin": "tiān"
+              },
+              {
+                "kind": "word",
+                "text": "早上",
+                "wordId": "w-早上-zao3shang5",
+                "pinyin": "zǎoshang"
+              },
+              {
+                "kind": "word",
+                "text": "带",
+                "wordId": "w-带-dai4",
+                "pinyin": "dài"
+              },
+              {
+                "kind": "word",
+                "text": "着",
+                "wordId": "w-着-zhe5",
+                "pinyin": "zhe"
+              },
+              {
+                "kind": "support",
+                "text": "小狗",
+                "supportId": "w-小狗-xiao3gou3",
+                "pinyin": "xiǎo gǒu"
+              },
+              {
+                "kind": "word",
+                "text": "在",
+                "wordId": "w-在-zai4",
+                "pinyin": "zài"
+              },
+              {
+                "kind": "word",
+                "text": "树",
+                "wordId": "w-树-shu4",
+                "pinyin": "shù"
+              },
+              {
+                "kind": "word",
+                "text": "旁边",
+                "wordId": "w-旁边-pang2bian1",
+                "pinyin": "pángbiān"
+              },
+              {
+                "kind": "word",
+                "text": "跑步",
+                "wordId": "w-跑步-pao3bu4",
+                "pinyin": "pǎobù"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 2,
+          "grammarIds": [],
+          "wordIds": [
+            "w-公园-gong1yuan2",
+            "w-里-li3",
+            "w-有-you3",
+            "w-很-hen3",
+            "w-多-duo1",
+            "w-高-gao1",
+            "w-大-da4",
+            "w-的-de5",
+            "w-树-shu4",
+            "w-他-ta1",
+            "w-每-mei3",
+            "w-天-tian1",
+            "w-早上-zao3shang5",
+            "w-带-dai4",
+            "w-着-zhe5",
+            "w-小狗-xiao3gou3",
+            "w-在-zai4",
+            "w-旁边-pang2bian1",
+            "w-跑步-pao3bu4"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-q1",
+          "part": "respond",
+          "prepSeconds": 180,
+          "recordSeconds": 90,
+          "question": {
+            "hanzi": "你平时周末喜欢做什么运动或者休息？为什么？",
+            "pinyin": "nǐ píngshí zhōumò xǐhuan zuò shénme yùndòng huòzhě xiūxi? wèishénme?",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "你",
+                "wordId": "w-你-ni3",
+                "pinyin": "nǐ"
+              },
+              {
+                "kind": "word",
+                "text": "平时",
+                "wordId": "w-平时-ping2shi2",
+                "pinyin": "píngshí"
+              },
+              {
+                "kind": "word",
+                "text": "周末",
+                "wordId": "w-周末-zhou1mo4",
+                "pinyin": "zhōumò"
+              },
+              {
+                "kind": "word",
+                "text": "喜欢",
+                "wordId": "w-喜欢-xi3huan5",
+                "pinyin": "xǐhuan"
+              },
+              {
+                "kind": "word",
+                "text": "做",
+                "wordId": "w-做-zuo4",
+                "pinyin": "zuò"
+              },
+              {
+                "kind": "word",
+                "text": "什么",
+                "wordId": "w-什么-shen2me5",
+                "pinyin": "shénme"
+              },
+              {
+                "kind": "word",
+                "text": "运动",
+                "wordId": "w-运动-yun4dong4",
+                "pinyin": "yùndòng"
+              },
+              {
+                "kind": "word",
+                "text": "或者",
+                "wordId": "w-或者-huo4zhe3",
+                "pinyin": "huòzhě"
+              },
+              {
+                "kind": "word",
+                "text": "休息",
+                "wordId": "w-休息-xiu1xi5",
+                "pinyin": "xiūxi"
+              },
+              {
+                "kind": "punct",
+                "text": "？"
+              },
+              {
+                "kind": "word",
+                "text": "为什么",
+                "wordId": "w-为什么-wei4shen2me5",
+                "pinyin": "wèishénme"
+              },
+              {
+                "kind": "punct",
+                "text": "？"
+              }
+            ]
+          },
+          "model": {
+            "hanzi": "我平时周末喜欢跟朋友一块儿去公园跑步或者在图书馆看书。这样不但可以休息，而且对身体健康很有帮助。",
+            "pinyin": "wǒ píngshí zhōumò xǐhuan gēn péngyou yíkuàir qù gōngyuán pǎobù huòzhě zài túshūguǎn kàn shū. zhèyàng búdàn kěyǐ xiūxi, érqiě duì shēntǐ jiànkāng hěn yǒu bāngzhù.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "我",
+                "wordId": "w-我-wo3",
+                "pinyin": "wǒ"
+              },
+              {
+                "kind": "word",
+                "text": "平时",
+                "wordId": "w-平时-ping2shi2",
+                "pinyin": "píngshí"
+              },
+              {
+                "kind": "word",
+                "text": "周末",
+                "wordId": "w-周末-zhou1mo4",
+                "pinyin": "zhōumò"
+              },
+              {
+                "kind": "word",
+                "text": "喜欢",
+                "wordId": "w-喜欢-xi3huan5",
+                "pinyin": "xǐhuan"
+              },
+              {
+                "kind": "word",
+                "text": "跟",
+                "wordId": "w-跟-gen1",
+                "pinyin": "gēn"
+              },
+              {
+                "kind": "word",
+                "text": "朋友",
+                "wordId": "w-朋友-peng2you5",
+                "pinyin": "péngyou"
+              },
+              {
+                "kind": "word",
+                "text": "一块儿",
+                "wordId": "w-一块儿-yi1kuai4r",
+                "pinyin": "yíkuàir"
+              },
+              {
+                "kind": "word",
+                "text": "去",
+                "wordId": "w-去-qu4",
+                "pinyin": "qù"
+              },
+              {
+                "kind": "word",
+                "text": "公园",
+                "wordId": "w-公园-gong1yuan2",
+                "pinyin": "gōngyuán"
+              },
+              {
+                "kind": "word",
+                "text": "跑步",
+                "wordId": "w-跑步-pao3bu4",
+                "pinyin": "pǎobù"
+              },
+              {
+                "kind": "word",
+                "text": "或者",
+                "wordId": "w-或者-huo4zhe3",
+                "pinyin": "huòzhě"
+              },
+              {
+                "kind": "word",
+                "text": "在",
+                "wordId": "w-在-zai4",
+                "pinyin": "zài"
+              },
+              {
+                "kind": "word",
+                "text": "图书馆",
+                "wordId": "w-图书馆-tu2shu1guan3",
+                "pinyin": "túshūguǎn"
+              },
+              {
+                "kind": "word",
+                "text": "看",
+                "wordId": "w-看-kan4",
+                "pinyin": "kàn"
+              },
+              {
+                "kind": "word",
+                "text": "书",
+                "wordId": "w-书-shu1",
+                "pinyin": "shū"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              },
+              {
+                "kind": "word",
+                "text": "这样",
+                "wordId": "w-这样-zhe4yang4",
+                "pinyin": "zhèyàng"
+              },
+              {
+                "kind": "word",
+                "text": "不但",
+                "wordId": "w-不但-bu4dan4",
+                "pinyin": "búdàn"
+              },
+              {
+                "kind": "word",
+                "text": "可以",
+                "wordId": "w-可以-ke3yi3",
+                "pinyin": "kěyǐ"
+              },
+              {
+                "kind": "word",
+                "text": "休息",
+                "wordId": "w-休息-xiu1xi5",
+                "pinyin": "xiūxi"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "而且",
+                "wordId": "w-而且-er2qie3",
+                "pinyin": "érqiě"
+              },
+              {
+                "kind": "word",
+                "text": "对",
+                "wordId": "w-对-dui4",
+                "pinyin": "duì"
+              },
+              {
+                "kind": "word",
+                "text": "身体",
+                "wordId": "w-身体-shen1ti3",
+                "pinyin": "shēntǐ"
+              },
+              {
+                "kind": "word",
+                "text": "健康",
+                "wordId": "w-健康-jian4kang1",
+                "pinyin": "jiànkāng"
+              },
+              {
+                "kind": "word",
+                "text": "很",
+                "wordId": "w-很-hen3",
+                "pinyin": "hěn"
+              },
+              {
+                "kind": "word",
+                "text": "有",
+                "wordId": "w-有-you3",
+                "pinyin": "yǒu"
+              },
+              {
+                "kind": "word",
+                "text": "帮助",
+                "wordId": "w-帮助-bang1zhu4",
+                "pinyin": "bāngzhù"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 2,
+          "grammarIds": [
+            "g25-3-6.3.4-1",
+            "g25-3-2.5.2-1"
+          ],
+          "wordIds": [
+            "w-你-ni3",
+            "w-平时-ping2shi2",
+            "w-周末-zhou1mo4",
+            "w-喜欢-xi3huan5",
+            "w-做-zuo4",
+            "w-什么-shen2me5",
+            "w-运动-yun4dong4",
+            "w-或者-huo4zhe3",
+            "w-休息-xiu1xi5",
+            "w-为什么-wei4shen2me5",
+            "w-我-wo3",
+            "w-跟-gen1",
+            "w-朋友-peng2you5",
+            "w-一块儿-yi1kuai4r",
+            "w-去-qu4",
+            "w-公园-gong1yuan2",
+            "w-跑步-pao3bu4",
+            "w-在-zai4",
+            "w-图书馆-tu2shu1guan3",
+            "w-看-kan4",
+            "w-书-shu1",
+            "w-这样-zhe4yang4",
+            "w-不但-bu4dan4",
+            "w-可以-ke3yi3",
+            "w-而且-er2qie3",
+            "w-对-dui4",
+            "w-身体-shen1ti3",
+            "w-健康-jian4kang1",
+            "w-很-hen3",
+            "w-有-you3",
+            "w-帮助-bang1zhu4"
+          ],
+          "review": "pending"
+        },
+        {
+          "id": "hsk3-oral-01-q2",
+          "part": "respond",
+          "prepSeconds": 180,
+          "recordSeconds": 90,
+          "question": {
+            "hanzi": "你觉得学习汉语最好的方法是什么？请说一说。",
+            "pinyin": "nǐ juéde xuéxí Hànyǔ zuìhǎo de fāngfǎ shì shénme? qǐng shuō yì shuō.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "你",
+                "wordId": "w-你-ni3",
+                "pinyin": "nǐ"
+              },
+              {
+                "kind": "word",
+                "text": "觉得",
+                "wordId": "w-觉得-jue2de5",
+                "pinyin": "juéde"
+              },
+              {
+                "kind": "word",
+                "text": "学习",
+                "wordId": "w-学习-xue2xi2",
+                "pinyin": "xuéxí"
+              },
+              {
+                "kind": "word",
+                "text": "汉语",
+                "wordId": "w-汉语-han4yu3",
+                "pinyin": "Hànyǔ"
+              },
+              {
+                "kind": "word",
+                "text": "最好",
+                "wordId": "w-最好-zui4hao3",
+                "pinyin": "zuìhǎo"
+              },
+              {
+                "kind": "word",
+                "text": "的",
+                "wordId": "w-的-de5",
+                "pinyin": "de"
+              },
+              {
+                "kind": "word",
+                "text": "方法",
+                "wordId": "w-方法-fang1fa3",
+                "pinyin": "fāngfǎ"
+              },
+              {
+                "kind": "word",
+                "text": "是",
+                "wordId": "w-是-shi4",
+                "pinyin": "shì"
+              },
+              {
+                "kind": "word",
+                "text": "什么",
+                "wordId": "w-什么-shen2me5",
+                "pinyin": "shénme"
+              },
+              {
+                "kind": "punct",
+                "text": "？"
+              },
+              {
+                "kind": "word",
+                "text": "请",
+                "wordId": "w-请-qing3",
+                "pinyin": "qǐng"
+              },
+              {
+                "kind": "word",
+                "text": "说",
+                "wordId": "w-说-shuo1",
+                "pinyin": "shuō"
+              },
+              {
+                "kind": "word",
+                "text": "一",
+                "wordId": "w-一-yi1",
+                "pinyin": "yì"
+              },
+              {
+                "kind": "word",
+                "text": "说",
+                "wordId": "w-说-shuo1",
+                "pinyin": "shuō"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "model": {
+            "hanzi": "对我来说，学好汉语最重要的是每天听对话、多练习说话，而且用新词写句子。只要坚持下去，汉语水平就会越来越高。",
+            "pinyin": "duì wǒ lái shuō, xué hǎo Hànyǔ zuì zhòngyào de shì měi tiān tīng duìhuà, duō liànxí shuōhuà, érqiě yòng xīn cí xiě jùzi. zhǐyào jiānchí xiàqù, Hànyǔ shuǐpíng jiù huì yuè lái yuè gāo.",
+            "tokens": [
+              {
+                "kind": "word",
+                "text": "对",
+                "wordId": "w-对-dui4",
+                "pinyin": "duì"
+              },
+              {
+                "kind": "word",
+                "text": "我",
+                "wordId": "w-我-wo3",
+                "pinyin": "wǒ"
+              },
+              {
+                "kind": "word",
+                "text": "来",
+                "wordId": "w-来-lai2",
+                "pinyin": "lái"
+              },
+              {
+                "kind": "word",
+                "text": "说",
+                "wordId": "w-说-shuo1",
+                "pinyin": "shuō"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "学",
+                "wordId": "w-学-xue2",
+                "pinyin": "xué"
+              },
+              {
+                "kind": "word",
+                "text": "好",
+                "wordId": "w-好-hao3",
+                "pinyin": "hǎo"
+              },
+              {
+                "kind": "word",
+                "text": "汉语",
+                "wordId": "w-汉语-han4yu3",
+                "pinyin": "Hànyǔ"
+              },
+              {
+                "kind": "word",
+                "text": "最",
+                "wordId": "w-最-zui4",
+                "pinyin": "zuì"
+              },
+              {
+                "kind": "word",
+                "text": "重要",
+                "wordId": "w-重要-zhong4yao4",
+                "pinyin": "zhòngyào"
+              },
+              {
+                "kind": "word",
+                "text": "的",
+                "wordId": "w-的-de5",
+                "pinyin": "de"
+              },
+              {
+                "kind": "word",
+                "text": "是",
+                "wordId": "w-是-shi4",
+                "pinyin": "shì"
+              },
+              {
+                "kind": "word",
+                "text": "每",
+                "wordId": "w-每-mei3",
+                "pinyin": "měi"
+              },
+              {
+                "kind": "word",
+                "text": "天",
+                "wordId": "w-天-tian1",
+                "pinyin": "tiān"
+              },
+              {
+                "kind": "word",
+                "text": "听",
+                "wordId": "w-听-ting1",
+                "pinyin": "tīng"
+              },
+              {
+                "kind": "word",
+                "text": "对话",
+                "wordId": "w-对话-dui4hua4",
+                "pinyin": "duìhuà"
+              },
+              {
+                "kind": "punct",
+                "text": "、"
+              },
+              {
+                "kind": "word",
+                "text": "多",
+                "wordId": "w-多-duo1",
+                "pinyin": "duō"
+              },
+              {
+                "kind": "word",
+                "text": "练习",
+                "wordId": "w-练习-lian4xi2",
+                "pinyin": "liànxí"
+              },
+              {
+                "kind": "word",
+                "text": "说话",
+                "wordId": "w-说话-shuo1hua4",
+                "pinyin": "shuōhuà"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "而且",
+                "wordId": "w-而且-er2qie3",
+                "pinyin": "érqiě"
+              },
+              {
+                "kind": "word",
+                "text": "用",
+                "wordId": "w-用-yong4",
+                "pinyin": "yòng"
+              },
+              {
+                "kind": "word",
+                "text": "新",
+                "wordId": "w-新-xin1",
+                "pinyin": "xīn"
+              },
+              {
+                "kind": "word",
+                "text": "词",
+                "wordId": "w-词-ci2",
+                "pinyin": "cí"
+              },
+              {
+                "kind": "word",
+                "text": "写",
+                "wordId": "w-写-xie3",
+                "pinyin": "xiě"
+              },
+              {
+                "kind": "word",
+                "text": "句子",
+                "wordId": "w-句子-ju4zi5",
+                "pinyin": "jùzi"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              },
+              {
+                "kind": "word",
+                "text": "只要",
+                "wordId": "w-只要-zhi3yao4",
+                "pinyin": "zhǐyào"
+              },
+              {
+                "kind": "word",
+                "text": "坚持",
+                "wordId": "w-坚持-jian1chi2",
+                "pinyin": "jiānchí"
+              },
+              {
+                "kind": "word",
+                "text": "下去",
+                "wordId": "w-下去-xia4qu4",
+                "pinyin": "xiàqù"
+              },
+              {
+                "kind": "punct",
+                "text": "，"
+              },
+              {
+                "kind": "word",
+                "text": "汉语",
+                "wordId": "w-汉语-han4yu3",
+                "pinyin": "Hànyǔ"
+              },
+              {
+                "kind": "word",
+                "text": "水平",
+                "wordId": "w-水平-shui3ping2",
+                "pinyin": "shuǐpíng"
+              },
+              {
+                "kind": "support",
+                "text": "就",
+                "supportId": "w-就-jiu4",
+                "pinyin": "jiù"
+              },
+              {
+                "kind": "word",
+                "text": "会",
+                "wordId": "w-会-hui4",
+                "pinyin": "huì"
+              },
+              {
+                "kind": "word",
+                "text": "越",
+                "wordId": "w-越-yue4",
+                "pinyin": "yuè"
+              },
+              {
+                "kind": "word",
+                "text": "来",
+                "wordId": "w-来-lai2",
+                "pinyin": "lái"
+              },
+              {
+                "kind": "word",
+                "text": "越",
+                "wordId": "w-越-yue4",
+                "pinyin": "yuè"
+              },
+              {
+                "kind": "support",
+                "text": "高",
+                "supportId": "w-高-gao1",
+                "pinyin": "gāo"
+              },
+              {
+                "kind": "punct",
+                "text": "。"
+              }
+            ]
+          },
+          "difficulty": 3,
+          "grammarIds": [
+            "g25-3-4-3",
+            "g25-3-6.3.7-2",
+            "g25-3-3.2.2-4"
+          ],
+          "wordIds": [
+            "w-你-ni3",
+            "w-觉得-jue2de5",
+            "w-学习-xue2xi2",
+            "w-汉语-han4yu3",
+            "w-最好-zui4hao3",
+            "w-的-de5",
+            "w-方法-fang1fa3",
+            "w-是-shi4",
+            "w-什么-shen2me5",
+            "w-请-qing3",
+            "w-说-shuo1",
+            "w-一-yi1",
+            "w-对-dui4",
+            "w-我-wo3",
+            "w-来-lai2",
+            "w-学-xue2",
+            "w-好-hao3",
+            "w-最-zui4",
+            "w-重要-zhong4yao4",
+            "w-每-mei3",
+            "w-天-tian1",
+            "w-听-ting1",
+            "w-对话-dui4hua4",
+            "w-多-duo1",
+            "w-练习-lian4xi2",
+            "w-说话-shuo1hua4",
+            "w-而且-er2qie3",
+            "w-用-yong4",
+            "w-新-xin1",
+            "w-词-ci2",
+            "w-写-xie3",
+            "w-句子-ju4zi5",
+            "w-只要-zhi3yao4",
+            "w-坚持-jian1chi2",
+            "w-下去-xia4qu4",
+            "w-水平-shui3ping2",
+            "w-就-jiu4",
+            "w-会-hui4",
+            "w-越-yue4",
+            "w-高-gao1"
+          ],
+          "review": "pending"
+        }
+      ]
+    }
+  ]
+}

@@ -17,6 +17,78 @@ const hsk2Counts = [
   ["write-word", 5],
 ];
 
+const hsk3Counts = [
+  ["listen-image", 6],
+  ["listen-text", 6],
+  ["listen-dialogue", 10],
+  ["listen-question", 8],
+  ["read-image", 6],
+  ["read-reply", 8],
+  ["read-gap", 8],
+  ["read-question", 8],
+  ["write-gap", 5],
+  ["write-word", 5],
+];
+
+function validateUpperMocks(exams, { level, counts, taught, vocabulary, glyphs, knownNames, errors }) {
+  const seenCues = new Set();
+  const seenWriting = new Set();
+  const expectedSections = counts.map(([type]) => type);
+  if (exams.length !== 3) errors.push(`HSK ${level} requires three complete mocks`);
+  for (const exam of exams) {
+    if (exam.hskLevel !== level) errors.push(`${exam.id} must declare hskLevel: ${level}`);
+    if (JSON.stringify(exam.sections.map(({ type }) => type)) !== JSON.stringify(expectedSections)) {
+      errors.push(`${exam.id} needs ten HSK ${level} sections in order`);
+    }
+    for (const [index, section] of exam.sections.entries()) {
+      const where = `${exam.id} ${section.type}`;
+      const expectedCount = counts[index]?.[1];
+      if (section.items.length !== expectedCount) errors.push(`${where} expects ${expectedCount} items, got ${section.items.length}`);
+      for (const item of section.items) {
+        if (!item.wordIds?.length) errors.push(`${where} requires non-empty wordIds`);
+        for (const id of item.wordIds ?? []) if (!vocabulary.has(id)) errors.push(`${where} uses an invalid word tag ${id}`);
+        if (!Array.isArray(item.grammarIds)) errors.push(`${where} requires grammarIds array`);
+        if (![1, 2, 3].includes(item.difficulty)) errors.push(`${where} requires difficulty 1..3`);
+
+        if (section.type.startsWith("write-")) {
+          if (!item.targetChar || [...item.targetChar].length !== 1 || !glyphs.get(item.targetChar)?.strokeData) {
+            errors.push(`${where} needs a single targetChar with strokeData, got ${item.targetChar}`);
+          }
+          if (!item.charPinyin?.trim()) errors.push(`${where} requires non-empty charPinyin`);
+          const writeKey = `${section.type}:${item.targetChar}:${item.prompt?.hanzi ?? item.wordIds?.[0] ?? ""}`;
+          if (seenWriting.has(writeKey)) errors.push(`${where} duplicates writing cue ${writeKey}`);
+          seenWriting.add(writeKey);
+          if (section.type === "write-gap") {
+            const token = item.prompt?.tokens?.filter(({ kind }) => kind !== "punct")[item.blankAt];
+            const char = token ? [...token.text][item.charIndex ?? -1] : undefined;
+            if (!item.prompt?.tokens?.length || char !== item.targetChar) errors.push(`${where} has invalid write-gap char position for ${item.targetChar}`);
+          } else if (!item.meaning?.en?.trim() || !item.meaning?.es?.trim()) {
+            errors.push(`${where} write-word requires bilingual meaning`);
+          }
+          checkTokens([item.prompt, item.question], knownNames, taught, where, errors);
+        } else {
+          const options = item.choices ?? [];
+          const cue = item.transcript ?? item.prompt;
+          if (!cue?.tokens?.length || seenCues.has(cue.hanzi) || !!item.transcript !== section.type.startsWith("listen-")) {
+            errors.push(`${where} has a missing or reused cue`);
+          } else {
+            seenCues.add(cue.hanzi);
+          }
+          if (options.length !== 3 || !Number.isInteger(item.answer) || !options[item.answer]) {
+            errors.push(`${where} requires 3 choices and a valid answer index`);
+          }
+          if (section.type === "read-gap") {
+            const token = cue?.tokens?.filter(({ kind }) => kind !== "punct")[item.blankAt];
+            if (token?.text !== options[item.answer]?.hanzi) errors.push(`${where} has an invalid gap`);
+          }
+          if (section.type === "read-question" && !item.question?.tokens?.length) errors.push(`${where} requires a question`);
+          checkTokens([cue, item.question, ...options], knownNames, taught, where, errors);
+        }
+      }
+    }
+  }
+}
+
 function checkTokens(texts, knownNames, taught, where, errors) {
   for (const text of texts) {
     for (const token of text?.tokens ?? []) {
@@ -76,61 +148,29 @@ export function examProblems({ files, curriculum, words, characters = [], names 
 
   const hsk2 = files["exams/hsk2-mocks.json"]?.exams;
   if (hsk2) {
-    const taught2 = taughtThrough(2);
-    const seenCues2 = new Set();
-    const seenWriting2 = new Set();
-    if (hsk2.length !== 3) errors.push("HSK 2 requires three complete mocks");
-    for (const exam of hsk2) {
-      if (exam.hskLevel !== 2) errors.push(`${exam.id} must declare hskLevel: 2`);
-      const expectedSections = hsk2Counts.map(([type]) => type);
-      if (JSON.stringify(exam.sections.map(({ type }) => type)) !== JSON.stringify(expectedSections)) {
-        errors.push(`${exam.id} needs ten HSK 2 sections in order`);
-      }
-      for (const [index, section] of exam.sections.entries()) {
-        const where = `${exam.id} ${section.type}`;
-        const expectedCount = hsk2Counts[index]?.[1];
-        if (section.items.length !== expectedCount) errors.push(`${where} expects ${expectedCount} items, got ${section.items.length}`);
-        for (const item of section.items) {
-          if (!item.wordIds?.length) errors.push(`${where} requires non-empty wordIds`);
-          for (const id of item.wordIds ?? []) if (!vocabulary.has(id)) errors.push(`${where} uses an invalid word tag ${id}`);
-          if (!Array.isArray(item.grammarIds)) errors.push(`${where} requires grammarIds array`);
-          if (![1, 2, 3].includes(item.difficulty)) errors.push(`${where} requires difficulty 1..3`);
+    validateUpperMocks(hsk2, { level: 2, counts: hsk2Counts, taught: taughtThrough(2), vocabulary, glyphs, knownNames, errors });
+  }
 
-          if (section.type.startsWith("write-")) {
-            if (!item.targetChar || [...item.targetChar].length !== 1 || !glyphs.get(item.targetChar)?.strokeData) {
-              errors.push(`${where} needs a single targetChar with strokeData, got ${item.targetChar}`);
-            }
-            if (!item.charPinyin?.trim()) errors.push(`${where} requires non-empty charPinyin`);
-            const writeKey = `${section.type}:${item.targetChar}:${item.prompt?.hanzi ?? item.wordIds?.[0] ?? ""}`;
-            if (seenWriting2.has(writeKey)) errors.push(`${where} duplicates writing cue ${writeKey}`);
-            seenWriting2.add(writeKey);
-            if (section.type === "write-gap") {
-              const token = item.prompt?.tokens?.filter(({ kind }) => kind !== "punct")[item.blankAt];
-              const char = token ? [...token.text][item.charIndex ?? -1] : undefined;
-              if (!item.prompt?.tokens?.length || char !== item.targetChar) errors.push(`${where} has invalid write-gap char position for ${item.targetChar}`);
-            } else if (!item.meaning?.en?.trim() || !item.meaning?.es?.trim()) {
-              errors.push(`${where} write-word requires bilingual meaning`);
-            }
-            checkTokens([item.prompt, item.question], knownNames, taught2, where, errors);
-          } else {
-            const options = item.choices ?? [];
-            const cue = item.transcript ?? item.prompt;
-            if (!cue?.tokens?.length || seenCues2.has(cue.hanzi) || !!item.transcript !== section.type.startsWith("listen-")) {
-              errors.push(`${where} has a missing or reused cue`);
-            } else {
-              seenCues2.add(cue.hanzi);
-            }
-            if (options.length !== 3 || !Number.isInteger(item.answer) || !options[item.answer]) {
-              errors.push(`${where} requires 3 choices and a valid answer index`);
-            }
-            if (section.type === "read-gap") {
-              const token = cue?.tokens?.filter(({ kind }) => kind !== "punct")[item.blankAt];
-              if (token?.text !== options[item.answer]?.hanzi) errors.push(`${where} has an invalid gap`);
-            }
-            if (section.type === "read-question" && !item.question?.tokens?.length) errors.push(`${where} requires a question`);
-            checkTokens([cue, item.question, ...options], knownNames, taught2, where, errors);
-          }
-        }
+  const hsk3 = files["exams/hsk3-mocks.json"]?.exams;
+  if (hsk3) {
+    validateUpperMocks(hsk3, { level: 3, counts: hsk3Counts, taught: taughtThrough(3), vocabulary, glyphs, knownNames, errors });
+  }
+
+  const oral3 = files["exams/hsk3-oral.json"]?.exams;
+  if (oral3) {
+    const taught3 = taughtThrough(3);
+    for (const exam of oral3) {
+      if (exam.hskLevel !== 3) errors.push(`${exam.id} oral must declare hskLevel: 3`);
+      if (exam.items.length !== 15) errors.push(`${exam.id} oral expects 15 items, got ${exam.items.length}`);
+      const partCounts = { repeat: 0, describe: 0, respond: 0 };
+      for (const item of exam.items) {
+        partCounts[item.part] = (partCounts[item.part] ?? 0) + 1;
+        if (!item.wordIds?.length) errors.push(`${exam.id}.${item.id} requires non-empty wordIds`);
+        for (const id of item.wordIds ?? []) if (!vocabulary.has(id)) errors.push(`${exam.id}.${item.id} uses invalid word ${id}`);
+        checkTokens([item.transcript, item.question, item.model], knownNames, taught3, `${exam.id}.${item.id}`, errors);
+      }
+      if (partCounts.repeat !== 8 || partCounts.describe !== 5 || partCounts.respond !== 2) {
+        errors.push(`${exam.id} expects 8 repeat, 5 describe, 2 respond items`);
       }
     }
   }

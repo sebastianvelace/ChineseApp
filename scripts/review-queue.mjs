@@ -69,7 +69,7 @@ const out = [
 for (const unit of [...units.map(({ id }) => id), "Unassigned"]) {
   if (queue.has(unit)) out.push(`## ${unit}`, "", ...queue.get(unit), "");
 }
-for (const file of ["exams/hsk1-mocks.json", "exams/hsk2-mocks.json"]) {
+for (const file of ["exams/hsk1-mocks.json", "exams/hsk2-mocks.json", "exams/hsk3-mocks.json"]) {
   for (const exam of model.files[file]?.exams ?? []) {
     out.push(`## ${exam.id}`, "");
     let number = 0;
@@ -89,5 +89,14 @@ for (const file of ["exams/hsk1-mocks.json", "exams/hsk2-mocks.json"]) {
     }
     out.push("");
   }
+}
+for (const exam of model.files["exams/hsk3-oral.json"]?.exams ?? []) {
+  out.push(`## ${exam.id}`, "");
+  for (const [index, item] of exam.items.entries()) {
+    if (item.review !== "pending") continue;
+    const text = item.transcript?.hanzi ?? item.question?.hanzi ?? item.model?.hanzi ?? "";
+    out.push(`- ${index + 1}. [${item.part}] ${text}`);
+  }
+  out.push("");
 }
 writeFileSync(new URL("../docs/review-queue.md", import.meta.url), out.join("\n"));
