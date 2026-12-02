@@ -1,19 +1,19 @@
 # Hanlu 汉路
 
-Mobile-first web app for learning Mandarin Chinese, in Spanish or English. It offers complete courses covering the **2025 HSK 1 (300 words) and HSK 2 (204 new words)** syllabi, plus an Everyday path, spaced repetition, writing practice, graded readings, and full mock exams. Progress stays on the device; no account is needed.
+Mobile-first web app for learning Mandarin Chinese, in Spanish or English. It offers complete courses covering the **2025 HSK 1 (300 words), HSK 2 (204 new words), and HSK 3 (507 new words)** syllabi, plus an Everyday path, spaced repetition, writing practice, graded readings, full mock exams, and oral practice. Progress stays on the device; no account is needed.
 
 Live: https://hanlu-alpha.vercel.app
 
 ## Features
 
 **Learn**
-- Two paths: **HSK** (the 2025 HSK 1 and HSK 2 levels, with an HSK 1 / HSK 2 selector and soft-lock placement gate into HSK 2) and **Everyday** (situations and conversations for real life first).
+- Two paths: **HSK** (2025 HSK 1, HSK 2, and HSK 3 levels, with a level selector, soft locks, and entry placement gates) and **Everyday** (situations and conversations for real life first).
 - Units shown as cards with their topics and a progress line. Each lesson opens with "what you'll learn" and ends with "what you learned".
-- Exercises: meaning, pinyin, tones (by ear, no tone marks on screen), sentence building with distractor tiles, fill in the blank, matching, radicals, character component completion, traced stroke order, and sentence-context character recall (`StrokePad`).
+- Exercises: meaning, pinyin, tones (by ear, no tone marks on screen), sentence building with distractor tiles, fill in the blank, matching, radicals, character component completion, traced stroke order, sentence-context character recall (`StrokePad`), and HSK 3 rubric-evaluated picture description (`describe-image`).
 - Missed questions come back in a review phase; a failed attempt shows the words you missed and a "review only my mistakes" drill.
-- Onboarding with a one-minute mini-lesson, an extended placement test covering HSK 1–2 (plus an 8-question HSK 2 entry check), and checks to skip a unit or a lesson with familiar words.
-- Mock exams: two HSK 1 mocks (40 questions: listening + reading) and three HSK 2 mocks (60 questions: listening + reading + free-grid / IME writing), timed or untimed, reading-only option, approximate 100-point section scores, and unit review recommendations feeding missed words into SRS.
-- Character composition notes (好 = 女 + 子) instead of forced radical hints.
+- Onboarding with a one-minute mini-lesson, an extended placement test covering HSK 1–3 (plus 8-question level gates into HSK 2 and HSK 3), and checks to skip a unit or a lesson with familiar words.
+- Mock exams: two HSK 1 mocks (40 questions), three HSK 2 mocks (60 questions), three HSK 3 mocks (70 questions: 30 listening + 30 reading + 10 free-grid / IME writing with slot-only pinyin), and one HSK 3 speaking mock (15 items with `MediaRecorder`, optional WebAudio YIN pitch analysis, model comparison, no-mic mode, and self-evaluation rubric).
+- Character composition notes (好 = 女 + 子) across all 250 HSK 1–3 handwriting glyphs.
 
 **Practice**
 - FSRS spaced repetition (`ts-fsrs`) with five card types: meaning, pinyin, characters, listening and writing from memory.
@@ -26,7 +26,7 @@ Live: https://hanlu-alpha.vercel.app
 - Situations: short real-life conversations where you pick your reply.
 
 **Read**
-- Graded HSK 1 (20+) and HSK 2 (25) readings (narratives, notices, notes, schedules, chats) with level filter and comprehension checks, validated at ≥98% known words per unit placement in both tracks.
+- Graded HSK 1 (20+), HSK 2 (25), and HSK 3 (42) readings (narratives, notices, notes, emails, schedules, service dialogues) with HSK 1/2/3 level filters and comprehension checks, validated at ≥98% known words per unit placement.
 - Pinyin above each word, simplified/traditional, word spacing, text size, sentence translation on tap, per-word card with strokes and "add to my review", and read-aloud with the current sentence highlighted (0.5×–1.5×).
 
 **Everywhere**
@@ -74,7 +74,7 @@ npm run validate:i1       # strict i+1 word introduction checks
 npm run validate:pinyin   # segmentation and sandhi pinyin checks
 npm run validate:themes   # unit & lesson theme tag checks
 npm run validate:sentences
-COVERAGE_STRICT=1 npm run coverage  # generates docs/coverage.md (strict through HSK 2)
+COVERAGE_STRICT=1 npm run coverage  # generates docs/coverage.md (strict through HSK 3)
 npm run content:index     # refresh after editing content IDs
 npm test                  # unit tests (node:test)
 npm run lint
