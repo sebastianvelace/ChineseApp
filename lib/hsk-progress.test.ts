@@ -92,3 +92,15 @@ test("variants share one syllabus row and support words and different readings a
   assert.deepEqual(new Set(mastered), new Set(["没（有）", "只"]));
   assert.equal(hskProgress({ ...state, cards: [card("sup-mei", 25)] }, 1).mastered, 1);
 });
+
+test("HSK 3 is published in progress rings with 507 syllabus rows across 22 units", () => {
+  assert.deepEqual(publishedHskLevels, [1, 2, 3]);
+  const base = emptyProgress();
+  const h3 = hskProgress(base, 3);
+  assert.equal(h3.total, 507);
+  assert.equal(h3.units.length, 22);
+  assert.equal(h3.learned, 0);
+  const afterU1 = passNode(base, "h3-u01-l1", "lesson", { ratio: 1, correct: 6, itemIds: ["w-班级-ban1ji2"] }, now);
+  const updated = hskProgress(afterU1, 3);
+  assert.ok(updated.learned >= 1);
+});

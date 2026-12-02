@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { getUnit, trackById } from "./content";
-import { lessonLockOrder, nextLessonStep, resumeTarget, unitLockReason } from "./unlock";
+import { activeHskLevelFor, lessonLockOrder, nextLessonStep, resumeTarget, unitLockReason } from "./unlock";
 
 const units = trackById("hsk")?.levels[0]?.units ?? [];
 
@@ -69,4 +69,16 @@ test("finishing HSK 2 continues to HSK 3 unit 1 when all levels of the HSK track
   assert.equal(resumeTarget(allHskUnits, passed)?.href, "/app/lesson/h3-u01-l1");
   const lastHsk2 = levels[1]!.units.at(-1)!;
   assert.deepEqual(nextLessonStep(lastHsk2, "h2-u11-l4", passed), { href: "/app/lesson/h3-u01-l1", kind: "lesson" });
+});
+
+test("activeHskLevelFor defaults to the highest unlocked HSK level and respects user tab choice", () => {
+  const levels = trackById("hsk")!.levels;
+  const hsk1Passed = Object.fromEntries(levels[0]!.units.flatMap((u) => u.lessons.map((l) => [l.id, { at: "t" }])));
+  const hsk2Passed = Object.fromEntries([...levels[0]!.units, ...levels[1]!.units].flatMap((u) => u.lessons.map((l) => [l.id, { at: "t" }])));
+
+  assert.equal(activeHskLevelFor({}), 1);
+  assert.equal(activeHskLevelFor(hsk1Passed), 2);
+  assert.equal(activeHskLevelFor(hsk2Passed), 3);
+  assert.equal(activeHskLevelFor(hsk2Passed, 1), 1);
+  assert.equal(activeHskLevelFor({}, 3), 3);
 });

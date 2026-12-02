@@ -117,3 +117,79 @@ test("failing the HSK 2 placement gate stops early without unlocking HSK 2", asy
   await page.getByRole("button", { name: "Back to Learn" }).click();
   await expect(page).toHaveURL(/\/app\/learn$/);
 });
+
+test("Learn switches to HSK 3, shows mock + oral cards and soft-lock, and placement?level=3 opens HSK 3", async ({ page }) => {
+  test.setTimeout(60_000);
+  await page.addInitScript(() => {
+    localStorage.setItem("hanlu-progress-v1", JSON.stringify({
+      schemaVersion: 3,
+      curriculumRev: 3,
+      onboarded: true,
+      locale: "en",
+      dailyGoal: 20,
+      track: "hsk",
+      passed: {},
+      seen: [],
+      cards: [],
+      xpEvents: [],
+    }));
+  });
+
+  await page.goto("/app/learn");
+  await expect(page.getByRole("button", { name: "HSK 3" })).toBeVisible();
+  await page.getByRole("button", { name: "HSK 3" }).click();
+  await expect(page.getByRole("button", { name: "HSK 3" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByRole("heading", { name: "HSK 3 mock exams" })).toBeVisible();
+  await expect(page.locator('a[href="/app/exam/hsk3-mock-01"]')).toBeVisible();
+  await expect(page.locator('a[href="/app/oral/hsk3-oral-01"]')).toBeVisible();
+  await expect(page.locator("[data-hsk3-softlock]")).toBeVisible();
+  await expect(page.locator('a[href="/app/unit/h3-u01"]')).toBeVisible();
+
+  await page.locator('[data-hsk3-softlock] a[href="/app/placement?level=3"]').click();
+  await expect(page).toHaveURL(/\/app\/placement\?level=3$/);
+  await expect(page.getByText("HSK 2 check for HSK 3")).toBeVisible();
+
+  const hskLevels = trackById("hsk")!.levels;
+  const gateUnits = [...hskLevels[0]!.units, ...hskLevels[1]!.units];
+  const gate = levelGateQuestions(gateUnits);
+  for (const q of gate) {
+    const label = getLearnable(q.itemId)!.gloss.en;
+    await page.getByRole("button", { name: label, exact: true }).click();
+  }
+
+  await expect(page.getByText(/Unit 30 of \d+/)).toBeVisible({ timeout: 10_000 });
+  await page.getByRole("button", { name: "Finish the test here" }).click();
+  await expect(page.getByText(/You already know 29 units/)).toBeVisible();
+
+  await page.getByRole("button", { name: "Start there" }).click();
+  await expect(page).toHaveURL(/\/app\/unit\/h3-u01$/);
+  await expect(page.locator("[data-lock-reason]")).toHaveCount(0);
+
+  await page.goto("/app/learn");
+  await expect(page.getByRole("button", { name: "HSK 3" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator("[data-hsk3-softlock]")).toHaveCount(0);
+});
+
+test("failing the HSK 3 placement gate stops early without unlocking HSK 3", async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem("hanlu-progress-v1", JSON.stringify({
+      schemaVersion: 3,
+      curriculumRev: 3,
+      onboarded: true,
+      locale: "en",
+      dailyGoal: 20,
+      track: "hsk",
+      passed: {},
+      seen: [],
+      cards: [],
+      xpEvents: [],
+    }));
+  });
+
+  await page.goto("/app/placement?level=3");
+  await expect(page.getByText("Question 1 of 8")).toBeVisible();
+  for (let i = 0; i < 3; i += 1) {
+    await page.getByRole("button", { name: "I don't know" }).click();
+  }
+  await expect(page.getByText("Finish HSK 2 first to open HSK 3")).toBeVisible({ timeout: 10_000 });
+});
