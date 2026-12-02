@@ -91,11 +91,44 @@ export default function LearnPage() {
           </button>
         </div>
       ) : null}
+      <AchievementBanner />
+      <section className="animate-enter mt-4 rounded-3xl bg-hero p-5 text-white shadow-raised" aria-labelledby="today-title">
+        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A9BBF5]">{t(firstTime ? "today.startKicker" : "today.kicker")}</p>
+        <h2 id="today-title" className="mt-2 text-2xl font-bold">{t(firstTime ? "today.startTitle" : "today.title")}</h2>
+        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-white/85">
+          <span><GoalLine /></span>
+          <span>{t("today.words", { count: counts.seen })}</span>
+        </div>
+        {due ? (
+          <Link href="/app/practice/session" onClick={(event) => openOffline(event, "/app/practice/session")} className="mt-4 flex min-h-12 items-center justify-between pressable rounded-2xl bg-secondary px-4 py-3 font-bold text-on-accent">
+            <span>{t("today.review")}</span>
+            <span className="text-sm">{t("today.reviewCount", { count: due })}</span>
+          </Link>
+        ) : next ? (
+          <Link
+            href={next.href}
+            className="pressable mt-4 block rounded-2xl bg-secondary px-4 py-3"
+            onClick={(event) => {
+              const id = next.href.split("/").filter(Boolean).pop() ?? "";
+              if (!canOpenOffline(id)) {
+                event.preventDefault();
+                setBlocked(true);
+                return;
+              }
+              openOffline(event, next.href);
+            }}
+          >
+            <span className="text-sm font-semibold text-on-accent/90">{t(firstTime ? "today.start" : "today.keepGoing")}</span>
+            <span className="mt-1 block text-lg font-bold text-on-accent">{nextLabel}</span>
+            {next.hanzi ? <span className="mt-1 block font-[family-name:var(--font-hanzi)] text-[22px] font-medium text-on-accent">{next.hanzi}</span> : null}
+          </Link>
+        ) : null}
+      </section>
       <div className="mt-4 grid grid-cols-2 gap-2" role="group" aria-label={t("track.choose")}>
-        <button type="button" aria-pressed={track === "hsk"} className={`min-h-11 rounded-full font-semibold ${track === "hsk" ? "bg-secondary text-on-accent" : "bg-surface"}`} onClick={() => setTrack("hsk")}>
+        <button type="button" aria-pressed={track === "hsk"} className={`min-h-11 rounded-full border font-semibold ${track === "hsk" ? "border-secondary bg-secondary text-on-accent" : "border-line bg-surface"}`} onClick={() => setTrack("hsk")}>
           {t("track.hsk")}
         </button>
-        <button type="button" aria-pressed={track === "everyday"} className={`min-h-11 rounded-full font-semibold ${track === "everyday" ? "bg-secondary text-on-accent" : "bg-surface"}`} onClick={() => setTrack("everyday")}>
+        <button type="button" aria-pressed={track === "everyday"} className={`min-h-11 rounded-full border font-semibold ${track === "everyday" ? "border-secondary bg-secondary text-on-accent" : "border-line bg-surface"}`} onClick={() => setTrack("everyday")}>
           {t("track.everyday")}
         </button>
       </div>
@@ -107,22 +140,13 @@ export default function LearnPage() {
               key={level}
               type="button"
               aria-pressed={activeHskLevel === level}
-              className={`min-h-10 rounded-full text-sm font-semibold ${activeHskLevel === level ? "bg-secondary-soft text-secondary-strong ring-2 ring-secondary/40" : "bg-surface text-muted"}`}
+              className={`min-h-10 rounded-full border text-sm font-semibold ${activeHskLevel === level ? "border-secondary bg-secondary-soft text-secondary-strong" : "border-line bg-surface text-muted"}`}
               onClick={() => setPickedLevel(level)}
             >
               {t("hsk.levelTab", { level })}
             </button>
           ))}
         </div>
-      ) : null}
-      {track === "hsk" && (mocks.length || orals.length) ? (
-        <section className="mt-4 rounded-2xl bg-surface p-4 shadow-card">
-          <h2 className="font-semibold">{activeHskLevel === 1 ? t("exam.mocks") : t("exam.mocksLevel", { level: activeHskLevel })}</h2>
-          <div className="mt-2 flex flex-wrap gap-2">
-            {mocks.map((exam) => <Link key={exam.id} href={`/app/exam/${exam.id}`} className="btn-ghost inline-flex">{exam.title[locale]}</Link>)}
-            {orals.map((oral) => <Link key={oral.id} href={`/app/oral/${oral.id}`} className="btn-ghost inline-flex">{oral.title[locale]}</Link>)}
-          </div>
-        </section>
       ) : null}
       {track === "hsk" && activeHskLevel === 2 && !hsk2Unlocked ? (
         <section className="mt-4 rounded-2xl border-2 border-dashed border-secondary/40 bg-surface p-4" data-hsk2-softlock>
@@ -152,6 +176,15 @@ export default function LearnPage() {
           </div>
         </section>
       ) : null}
+      {track === "hsk" && (mocks.length || orals.length) ? (
+        <section className="mt-4 rounded-2xl border border-line bg-surface p-4 shadow-card">
+          <h2 className="font-semibold">{activeHskLevel === 1 ? t("exam.mocks") : t("exam.mocksLevel", { level: activeHskLevel })}</h2>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {mocks.map((exam) => <Link key={exam.id} href={`/app/exam/${exam.id}`} className="btn-ghost inline-flex">{exam.title[locale]}</Link>)}
+            {orals.map((oral) => <Link key={oral.id} href={`/app/oral/${oral.id}`} className="btn-ghost inline-flex">{oral.title[locale]}</Link>)}
+          </div>
+        </section>
+      ) : null}
       {counts.skippableLessons > 0 ? (
         <p className="mt-3 rounded-2xl bg-secondary-soft px-4 py-3 text-sm text-secondary-strong" data-skippable>
           {t("learn.skippable", { count: counts.skippableLessons })}
@@ -166,41 +199,10 @@ export default function LearnPage() {
           </span>
         </Link>
       ) : null}
-      <AchievementBanner />
-      <section className="animate-enter mt-4 rounded-3xl bg-hero p-5 text-white shadow-raised" aria-labelledby="today-title">
-        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A9BBF5]">{t(firstTime ? "today.startKicker" : "today.kicker")}</p>
-        <h2 id="today-title" className="mt-2 text-2xl font-bold">{t(firstTime ? "today.startTitle" : "today.title")}</h2>
-        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-white/75">
-          <span><GoalLine /></span>
-          <span>{t("today.words", { count: counts.seen })}</span>
-        </div>
-        {due ? (
-          <Link href="/app/practice/session" onClick={(event) => openOffline(event, "/app/practice/session")} className="mt-4 flex min-h-12 items-center justify-between pressable rounded-2xl bg-secondary px-4 py-3 font-bold text-on-accent">
-            <span>{t("today.review")}</span>
-            <span className="text-sm">{t("today.reviewCount", { count: due })}</span>
-          </Link>
-        ) : next ? (
-          <Link
-            href={next.href}
-            className="pressable mt-4 block rounded-2xl bg-secondary px-4 py-3"
-            onClick={(event) => {
-              const id = next.href.split("/").filter(Boolean).pop() ?? "";
-              if (!canOpenOffline(id)) {
-                event.preventDefault();
-                setBlocked(true);
-                return;
-              }
-              openOffline(event, next.href);
-            }}
-          >
-            <span className="text-sm font-semibold text-secondary-soft">{t(firstTime ? "today.start" : "today.keepGoing")}</span>
-            <span className="mt-1 block text-lg font-bold">{nextLabel}</span>
-            {next.hanzi ? <span className="mt-1 block font-[family-name:var(--font-hanzi)] text-[22px] font-medium">{next.hanzi}</span> : null}
-          </Link>
-        ) : null}
-      </section>
-      <HskRings className="mt-4 grid gap-3" />
-      <DailyQuests />
+      <div className="mt-4 grid items-start gap-4 md:grid-cols-2">
+        <HskRings className="grid gap-3" />
+        <DailyQuests className="mt-0" />
+      </div>
       <section className="animate-enter mt-4 rounded-3xl border border-line bg-paper-sunken p-5" aria-labelledby="culture-title">
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-clay">{t("culture.kicker")}</p>
         <h2 id="culture-title" className="mt-2 font-[family-name:var(--font-hanzi)] text-3xl text-ink">{cultureFact.hanzi}</h2>

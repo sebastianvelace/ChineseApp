@@ -8,14 +8,14 @@ import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 
 /** Today's three quests, tied to things that teach (not just XP). */
-export function DailyQuests() {
+export function DailyQuests({ className = "mt-4" }: { className?: string } = {}) {
   const t = useT();
   // Same day as the goal ring and the header, so all of them show the same XP.
   const { state, today } = useProgress();
   const quests = dailyQuests(state, today);
   const done = quests.filter((quest) => quest.done).length;
   return (
-    <Card className="mt-4" aria-labelledby="quests-title">
+    <Card className={className} aria-labelledby="quests-title">
       <div className="flex items-baseline justify-between">
         <h2 id="quests-title" className="text-lg font-bold">
           {t("quests.title")}

@@ -40,8 +40,8 @@ export function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-full bg-paper text-ink">
       {/* Desktop: nav on the left, a readable centre column, progress on the right (xl). */}
-      <div className={wide && !hide ? `min-h-full w-full pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-10 lg:pl-56 ${rail ? "xl:pr-80" : ""}` : "mx-auto min-h-full w-full max-w-[480px]"}>
-        <div className={wide && !hide ? "mx-auto w-full max-w-[480px] lg:max-w-[640px]" : ""}>
+      <div className={wide && !hide ? `min-h-full w-full pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-10 lg:pl-56 ${rail ? "xl:pr-80" : ""}` : "mx-auto min-h-full w-full max-w-[480px] md:max-w-[700px] lg:max-w-[780px]"}>
+        <div className={wide && !hide ? "mx-auto w-full max-w-[480px] md:max-w-[680px] lg:max-w-[760px]" : ""}>
           {hide ? null : <GoalCelebration />}
           {saveError ? <p className="px-5 pt-4 text-base font-semibold text-danger">{t("error.save")}</p> : null}
           {online === false && !hide ? <p className="px-5 pt-4 text-base font-semibold text-muted">{t("offline.banner")}</p> : null}

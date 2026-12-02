@@ -25,7 +25,7 @@ export default function PracticePage() {
   const t = useT();
   const [query, setQuery] = useState("");
   if (!ready) return <LoadingRows />;
-  const resume = resumeHref(trackById(track)?.levels[0]?.units ?? [], passed);
+  const resume = resumeHref(trackById(track)?.levels.flatMap((level) => level.units) ?? [], passed);
   const words = [...seen].map((id) => getLearnable(id)).filter((item) => !!item);
   const filtered = words.filter((item) => {
     const q = query.trim().toLowerCase();
@@ -86,9 +86,9 @@ export default function PracticePage() {
       <ul className="mt-3 flex flex-col gap-2">
         {filtered.map((item) => (
           <li key={item.id}>
-            <Link href={`/app/word/${item.id}`} onClick={(event) => openOffline(event, `/app/word/${item.id}`)} className="flex items-baseline justify-between gap-3 rounded-2xl bg-surface px-4 py-3">
-              <span className="font-[family-name:var(--font-hanzi)] text-[22px] font-medium">{item.hanzi}</span>
-              <span className="text-base">
+            <Link href={`/app/word/${item.id}`} onClick={(event) => openOffline(event, `/app/word/${item.id}`)} className="flex items-baseline justify-between gap-3 rounded-2xl border border-line bg-surface px-4 py-3 hover:border-line-strong">
+              <span className="font-[family-name:var(--font-hanzi)] text-[22px] font-medium md:text-[26px]">{item.hanzi}</span>
+              <span className="text-base md:text-lg">
                 {pinyinFor(item.id) ? <span className="mr-2 text-lg text-muted">{item.pinyin}</span> : null}
                 {item.gloss[locale]}
               </span>

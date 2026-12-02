@@ -26,11 +26,17 @@ const FAQ = ["free", "account", "level", "offline", "data"] as const;
 function useReveal() {
   const root = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    const nodes = root.current?.querySelectorAll(".reveal") ?? [];
+    const nodes = [...(root.current?.querySelectorAll(".reveal") ?? [])];
     if (!("IntersectionObserver" in window)) {
       nodes.forEach((node) => node.classList.add("is-visible"));
       return;
     }
+    const revealVisible = () => {
+      const limit = window.innerHeight + 160;
+      for (const node of nodes) {
+        if (node.getBoundingClientRect().top <= limit) node.classList.add("is-visible");
+      }
+    };
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
@@ -39,10 +45,15 @@ function useReveal() {
           observer.unobserve(entry.target);
         }
       },
-      { rootMargin: "0px 0px -10% 0px", threshold: 0.12 },
+      { rootMargin: "160px 0px 160px 0px", threshold: 0.01 },
     );
     nodes.forEach((node) => observer.observe(node));
-    return () => observer.disconnect();
+    revealVisible();
+    window.addEventListener("scroll", revealVisible, { passive: true });
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("scroll", revealVisible);
+    };
   }, []);
   return root;
 }

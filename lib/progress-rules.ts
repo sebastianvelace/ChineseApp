@@ -9,7 +9,7 @@ import type { Grade } from "ts-fsrs";
 
 export type Locale = "en" | "es";
 export type Motive = "travel" | "work" | "hsk" | "culture";
-export type StartLevel = "new" | "some" | "hsk1";
+export type StartLevel = "new" | "some" | "hsk1" | "hsk2";
 /** Answers from onboarding, used to suggest a path and a starting point. */
 export type Profile = { motive: Motive | null; level: StartLevel | null };
 /** Reader display choices, kept with progress so they follow an export. */

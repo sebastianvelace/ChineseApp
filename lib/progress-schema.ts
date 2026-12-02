@@ -28,7 +28,7 @@ function normalizeReader(value: unknown): ProgressState["reader"] {
 function normalizeProfile(value: unknown): ProgressState["profile"] {
   const row = isRecord(value) ? value : {};
   const motive = ["travel", "work", "hsk", "culture"].includes(String(row.motive)) ? (row.motive as ProgressState["profile"]["motive"]) : null;
-  const level = ["new", "some", "hsk1"].includes(String(row.level)) ? (row.level as ProgressState["profile"]["level"]) : null;
+  const level = ["new", "some", "hsk1", "hsk2"].includes(String(row.level)) ? (row.level as ProgressState["profile"]["level"]) : null;
   return { motive, level };
 }
 

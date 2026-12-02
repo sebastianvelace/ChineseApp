@@ -12,9 +12,9 @@
   --color-surface: #ffffff;
   --color-hero: #1c1917;
   --color-ink: #1c1917;
-  --color-muted: #57534e;
-  --color-line: #e7e0d6;
-  --color-line-strong: #d6d3d1;
+  --color-muted: #44403c;
+  --color-line: #d6cec3;
+  --color-line-strong: #a8a29e;
   --color-primary: #e25b45;
   --color-primary-strong: #c84f3c;
   --color-primary-deep: #b13d2d;
@@ -44,16 +44,16 @@
     --color-paper-sunken: #1c1916;
     --color-surface: #221e1b;
     --color-hero: #2a2521;
-    --color-ink: #f2ece3;
-    --color-muted: #b4aa9f;
-    --color-line: #38322d;
-    --color-line-strong: #4a433c;
+    --color-ink: #f5f0e8;
+    --color-muted: #d6cdc3;
+    --color-line: #524942;
+    --color-line-strong: #6e635a;
     --color-primary: #f2826d;
     --color-primary-strong: #e8705a;
     --color-primary-deep: #f2826d;
     --color-secondary: #8da4f7;
     --color-secondary-strong: #b5c4fa;
-    --color-secondary-soft: #1f2a4d;
+    --color-secondary-soft: #24335c;
     --color-on-accent: #0b1538;
     --color-success: #4fc4a3;
     --color-danger: #f2879a;
@@ -122,12 +122,10 @@ body {
 }
 
 @layer components {
-  /* Materials: translucent layers that let content scroll underneath. */
+  /* Crisp elevated navigation surface without underlying text bleed. */
   .material-bar {
-    background: color-mix(in srgb, var(--color-surface) 72%, transparent);
-    backdrop-filter: blur(20px) saturate(180%);
-    -webkit-backdrop-filter: blur(20px) saturate(180%);
-    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--color-surface) 60%, transparent), 0 -1px 0 var(--color-line);
+    background: var(--color-surface);
+    box-shadow: 0 -1px 0 var(--color-line-strong);
   }
 
   .material-thick {
@@ -143,10 +141,14 @@ body {
 }
 
 .btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-height: 48px;
   width: 100%;
   border-radius: 14px;
   background: var(--color-secondary);
+  padding: 0 1rem;
   color: var(--color-on-accent);
   font-weight: 700;
   transition: transform 240ms var(--ease-spring), background-color 160ms ease, box-shadow 160ms ease;
@@ -158,7 +160,11 @@ body {
 }
 
 .btn-primary:disabled {
-  opacity: 0.45;
+  background: var(--color-line);
+  color: var(--color-ink);
+  opacity: 0.72;
+  cursor: not-allowed;
+  box-shadow: none;
 }
 
 /*
@@ -327,18 +333,23 @@ body {
   display: none;
 }
 
-/* Translucent header that lets the page scroll underneath. */
+/* Translucent header that keeps scrolled headings clear behind it. */
 .site-header {
-  background: color-mix(in srgb, var(--color-paper) 78%, transparent);
+  background: color-mix(in srgb, var(--color-paper) 94%, transparent);
   backdrop-filter: blur(18px) saturate(170%);
   -webkit-backdrop-filter: blur(18px) saturate(170%);
 }
 
 .btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-height: 48px;
   width: 100%;
   border-radius: 14px;
+  border: 1.5px solid var(--color-line);
   background: var(--color-surface);
+  padding: 0 1rem;
   color: var(--color-secondary);
   font-weight: 700;
 }
@@ -384,6 +395,13 @@ body {
 @media (min-width: 768px) {
   .choice-grid {
     grid-template-columns: 1fr 1fr;
+    gap: 0.875rem;
+  }
+
+  .btn-primary,
+  .btn-ghost {
+    min-height: 52px;
+    font-size: 1.0625rem;
   }
 }
 
@@ -537,10 +555,19 @@ body {
 .tile {
   min-height: 44px;
   border-radius: 12px;
+  border: 1.5px solid var(--color-line);
   background: var(--color-surface);
   padding: 0 14px;
   font-family: var(--font-hanzi);
   font-size: 22px;
+}
+
+@media (min-width: 768px) {
+  .tile {
+    min-height: 50px;
+    padding: 0 18px;
+    font-size: 26px;
+  }
 }
 
 @keyframes hanlu-fade {
