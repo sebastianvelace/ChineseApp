@@ -65,8 +65,11 @@ export function lessonScore(firstTries: readonly FirstTry[]) {
   };
 }
 
+/** Minimum first-try ratio required to pass a lesson while keeping beginner momentum high. */
+export const LESSON_PASS_RATIO = 0.7;
+
 /** First-try correct answers over planned graded items. Recycles are not included. */
 export function lessonPassed(correct: number, graded: number): boolean {
   if (graded <= 0) return true;
-  return correct / graded >= 0.8;
+  return correct / graded >= LESSON_PASS_RATIO;
 }

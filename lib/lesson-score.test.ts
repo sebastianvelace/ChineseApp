@@ -3,9 +3,11 @@ import test from "node:test";
 import { buildMatches, lessonPassed, lessonScore, sentenceWordIds, type FirstTry } from "./lesson-score";
 import type { ExerciseItem } from "./types";
 
-test("a lesson passes at 80 percent of first tries", () => {
-  assert.equal(lessonPassed(12, 15), true);
-  assert.equal(lessonPassed(11, 15), false);
+test("a lesson passes at 70 percent of first tries", () => {
+  assert.equal(lessonPassed(11, 15), true);
+  assert.equal(lessonPassed(10, 15), false);
+  assert.equal(lessonPassed(7, 10), true);
+  assert.equal(lessonPassed(6, 10), false);
   assert.equal(lessonPassed(0, 15), false);
   assert.equal(lessonPassed(4, 5), true);
   assert.equal(lessonPassed(0, 0), true);

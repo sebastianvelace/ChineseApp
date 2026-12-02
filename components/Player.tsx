@@ -10,7 +10,7 @@ import { SpeechButton, VoiceNotice } from "@/components/SpeechButton";
 import { useChineseVoice } from "@/lib/speech";
 import { StrokePad } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
-import { buildMatches, lessonPassed, lessonScore, sentenceWordIds, type FirstTry } from "@/lib/lesson-score";
+import { buildMatches, isScored, LESSON_PASS_RATIO, lessonPassed, lessonScore, sentenceWordIds, type FirstTry } from "@/lib/lesson-score";
 import { afterAnswer, initialPlays, itemKey, lessonProgress, type Play, type TurnResult } from "@/lib/lesson-queue";
 import { gradedItemIds, lessonRatings } from "@/lib/srs";
 import { allRadicals, characterCue, characterNote, contentTokens, getLearnable, getSentence, keepsCards } from "@/lib/content";
@@ -57,7 +57,7 @@ export function Player({
   accent?: string;
 }) {
   const t = useT();
-  const { locale, streakBurst, sentencePinyin } = useProgress();
+  const { locale, streakBurst, sentencePinyin, xpToday, dailyGoal } = useProgress();
   const voice = useChineseVoice();
   const silent = voice === "missing" || voice === "unsupported";
   const [queue, setQueue] = useState<Play[]>(() => initialPlays(items));
@@ -70,8 +70,10 @@ export function Player({
   const [placed, setPlaced] = useState<string[]>([]);
   const [revealPinyin, setRevealPinyin] = useState(false);
   const [checked, setChecked] = useState<{ ok: boolean; answer: string; gloss: string; how?: "assisted" | "skipped" } | null>(null);
-  // First attempt at each graded exercise. The pass score and the strokes-and-tones tally both read it.
+  // First attempt at each graded exercise in the current run, plus mastered keys carried across missed-only retries.
   const firstTries = useRef<FirstTry[]>([]);
+  const totalGraded = useRef<number | null>(null);
+  const passedKeys = useRef<Set<string>>(new Set());
   const [practice, setPractice] = useState({ done: 0, total: 0 });
   const [phase, setPhase] = useState<"intro" | "play" | "end">(learned && learned.length ? "intro" : "play");
   const [leaving, setLeaving] = useState(false);
@@ -80,8 +82,6 @@ export function Player({
   const reported = useRef(false);
   const answeredLock = useRef(false);
   const outcomes = useRef<{ itemId: string; ok: boolean }[]>([]);
-  // Error drill: replay only the missed questions after a failed attempt. It does not change the score.
-  const [drill, setDrill] = useState<"off" | "on" | "done">("off");
   const [missedItems, setMissedItems] = useState<ExerciseItem[]>([]);
   const [missedIds, setMissedIds] = useState<string[]>([]);
 
@@ -92,32 +92,38 @@ export function Player({
   useEffect(() => {
     liveKey.current = current?.key ?? "";
   }, [current?.key]);
-  function restart() {
+
+  function resetRun(nextItems: readonly ExerciseItem[], clearHistory: boolean) {
     reported.current = false;
     answeredLock.current = false;
     outcomes.current = [];
     firstTries.current = [];
-    setDrill("off");
-    setQueue(initialPlays(items));
+    if (clearHistory) {
+      totalGraded.current = null;
+      passedKeys.current = new Set();
+    }
+    setQueue(initialPlays(nextItems));
     setAnswers(new Map());
     setIndex(0);
     setSelected(null);
     setPlaced([]);
+    setRevealPinyin(false);
     setChecked(null);
     setRatio(0);
     setPhase("play");
   }
 
-  function startDrill() {
-    answeredLock.current = false;
-    setDrill("on");
-    setQueue(initialPlays(missedItems, true));
-    setAnswers(new Map());
-    setIndex(0);
-    setSelected(null);
-    setPlaced([]);
-    setChecked(null);
-    setPhase("play");
+  /** Retry only failed exercises without repeating teaching cards or already-passed questions. */
+  function retryMissed() {
+    if (missedItems.length > 0) {
+      resetRun(missedItems, false);
+      return;
+    }
+    resetRun(items, true);
+  }
+
+  function restartFull() {
+    resetRun(items, true);
   }
 
   if ((phase === "end" || !current) && !(passedNow(ratio))) {
@@ -125,11 +131,10 @@ export function Player({
       <FailScreen
         ratio={ratio}
         missedIds={missedIds}
-        canDrill={missedItems.length > 0}
-        drilled={drill === "done"}
+        missedCount={missedItems.length}
         locale={locale}
-        onDrill={startDrill}
-        onRetry={restart}
+        onRetry={retryMissed}
+        onFullRestart={restartFull}
         onExit={onExit}
       />
     );
@@ -153,13 +158,15 @@ export function Player({
 
   if (phase === "end" || !current) {
     const words = (learned ?? []).map((id) => getLearnable(id)).filter((row) => !!row);
+    const totalToday = xpToday + finalXp;
+    const goalLeft = Math.max(0, dailyGoal - totalToday);
     return (
-      <main className="animate-enter relative flex min-h-full flex-col overflow-hidden px-5 py-8" style={accent ? { background: `color-mix(in srgb, ${accent} 10%, transparent)` } : undefined}>
+      <main className="animate-enter relative flex min-h-full flex-col overflow-hidden px-5 py-8 md:px-8 md:py-10" style={accent ? { background: `color-mix(in srgb, ${accent} 10%, transparent)` } : undefined}>
         <Confetti />
         <span className="pop-in flex h-16 w-16 items-center justify-center rounded-full bg-success text-on-accent" aria-hidden>
           <Check size={34} strokeWidth={3} />
         </span>
-        <h1 className="mt-4 text-3xl font-bold">{t(variant === "test" ? "test.passTitle" : "lesson.passTitle")}</h1>
+        <h1 className="mt-4 text-3xl font-bold md:text-4xl">{t(variant === "test" ? "test.passTitle" : "lesson.passTitle")}</h1>
         <div className="mt-4 flex flex-wrap gap-2">
           <Chip tone="accent">{t("pass.score", { score: Math.round(ratio * 100) })}</Chip>
           <Chip tone="warm">{t("lesson.xp", { count: finalXp })}</Chip>
@@ -170,22 +177,33 @@ export function Player({
             </Chip>
           ) : null}
         </div>
+        {dailyGoal > 0 ? (
+          <div className="mt-4 rounded-2xl border border-line bg-surface p-4 shadow-card">
+            <div className="flex items-baseline justify-between gap-2 text-sm font-semibold md:text-base">
+              <span>{t(goalLeft === 0 ? "pass.goalDone" : "pass.goalClose", { count: goalLeft })}</span>
+              <span className="tabular-nums text-muted">{Math.min(totalToday, dailyGoal)}/{dailyGoal} XP</span>
+            </div>
+            <div className="mt-2 h-2 overflow-hidden rounded-full bg-line">
+              <div className="progress-fill h-full rounded-full bg-secondary" style={{ width: `${Math.min(100, (totalToday / dailyGoal) * 100)}%` }} />
+            </div>
+          </div>
+        ) : null}
         {words.length ? (
           <section className="mt-6" aria-labelledby="learned-title">
             <h2 id="learned-title" className="text-sm font-semibold uppercase tracking-wide text-muted">{t(variant === "test" ? "test.known" : "pass.learned")}</h2>
             <ul className="mt-2 grid gap-2 sm:grid-cols-2">
               {words.map((row) => (
-                <li key={row.id} className="flex items-center justify-between gap-3 rounded-2xl bg-surface px-4 py-3 shadow-card">
+                <li key={row.id} className="flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface px-4 py-3 shadow-card">
                   <span className="flex items-baseline gap-3">
-                    <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium">{row.hanzi}</span>
-                    <span className="text-muted">{row.pinyin}</span>
-                    <span>{row.gloss[locale]}</span>
+                    <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]">{row.hanzi}</span>
+                    <span className="text-muted md:text-lg">{row.pinyin}</span>
+                    <span className="md:text-lg">{row.gloss[locale]}</span>
                   </span>
                   <SpeechButton text={row.hanzi} />
                 </li>
               ))}
             </ul>
-            <p className="mt-3 text-sm text-muted">{t("pass.inPractice")}</p>
+            <p className="mt-3 text-sm text-muted md:text-base">{t("pass.inPractice")}</p>
           </section>
         ) : null}
         <div className="mt-8 flex flex-col gap-3">
@@ -202,14 +220,12 @@ export function Player({
     );
   }
 
-
   // The bar fills with exercises answered right at least once; a miss never moves it.
   // On a retried question the counter shows fixed misses out of all misses.
   const progress = lessonProgress(queue, answers);
   const reviewing = current.recycle;
-  // In the error drill every question is a review: right answers out of the questions missed.
-  const reviewTotal = drill === "on" ? progress.planned : progress.missed;
-  const reviewDone = drill === "on" ? progress.mastered : progress.fixed;
+  const reviewTotal = progress.missed;
+  const reviewDone = progress.fixed;
   const bar = reviewing ? (reviewTotal ? reviewDone / reviewTotal : 1) : progress.planned === 0 ? 1 : progress.mastered / progress.planned;
 
   function finish(ok: boolean, answer: string, glossText = "", itemIds?: string[], forKey = current.key, how?: "assisted" | "skipped") {
@@ -286,25 +302,33 @@ export function Player({
   function advance(nextQueue: Play[], nextIndex: number) {
     if (nextIndex >= nextQueue.length) {
       setQueue(nextQueue);
-      if (drill === "on") {
-        setDrill("done");
-        setPhase("end");
-        return;
-      }
-      // The score counts first tries only; retries just make sure every miss gets fixed.
-      // Strokes and tone listening are reported apart and never count toward passing.
+      // The pass ratio accumulates first-try wins across retries (failed exercises only).
       const score = lessonScore(firstTries.current);
-      const { correct: answeredCorrect, graded, ratio: nextRatio } = score;
+      if (totalGraded.current === null) totalGraded.current = score.graded;
+      for (const row of firstTries.current) {
+        if (isScored(row.item) && row.result === true) passedKeys.current.add(itemKey(row.item));
+      }
+      const seenFailed = new Set<string>();
+      const failedNow: ExerciseItem[] = [];
+      for (const row of firstTries.current) {
+        if (!isScored(row.item) || row.result === true) continue;
+        const key = itemKey(row.item);
+        if (seenFailed.has(key)) continue;
+        seenFailed.add(key);
+        failedNow.push(row.item);
+      }
+      const total = totalGraded.current || score.graded;
+      const cumulativeCorrect = total > 0 ? Math.min(total, passedKeys.current.size) : score.correct;
+      const nextRatio = total === 0 ? 1 : cumulativeCorrect / total;
       setPractice(score.practice);
-      setFinalXp(xpFor({ correct: answeredCorrect, ratio: nextRatio }));
+      setFinalXp(xpFor({ correct: cumulativeCorrect, ratio: nextRatio }));
       setRatio(nextRatio);
-      const firstMisses = new Set(nextQueue.filter((row) => row.recycle).map((row) => itemKey(row.item)));
-      setMissedItems(nextQueue.filter((row) => !row.recycle && firstMisses.has(itemKey(row.item))).map((row) => row.item));
+      setMissedItems(failedNow);
       setMissedIds([...new Set(outcomes.current.filter((row) => !row.ok).map((row) => row.itemId))]);
       setPhase("end");
-      if (lessonPassed(answeredCorrect, graded) && !reported.current) {
+      if (lessonPassed(cumulativeCorrect, total) && !reported.current) {
         reported.current = true;
-        onPass({ ratio: nextRatio, correct: answeredCorrect, graded, ratings: lessonRatings(outcomes.current) });
+        onPass({ ratio: nextRatio, correct: cumulativeCorrect, graded: total, ratings: lessonRatings(outcomes.current) });
       }
       return;
     }
@@ -335,17 +359,28 @@ export function Player({
         : selected !== null;
 
   return (
-    <main className="flex min-h-full flex-col px-5 py-4">
+    <main className="flex min-h-full flex-col px-5 py-4 md:px-8 md:py-6">
+      <PlayHotkeys
+        active={!leaving}
+        item={current.item}
+        checked={!!checked}
+        silent={silent}
+        canCheck={canCheck}
+        onSelect={setSelected}
+        onCheck={onCheck}
+        onContinue={onContinue}
+        onSkip={skipUnplayable}
+      />
       <div className="mb-2 flex items-center gap-3">
         <button
-          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-muted"
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-muted hover:text-ink"
           aria-label={t("lesson.leave")}
           onClick={() => setLeaving(true)}
         >
           <X size={22} aria-hidden />
         </button>
         <div
-          className="h-2 flex-1 overflow-hidden rounded-full bg-line"
+          className="h-2.5 flex-1 overflow-hidden rounded-full bg-line"
           role="progressbar"
           aria-valuemin={0}
           aria-valuemax={reviewing ? reviewTotal : progress.planned}
@@ -354,19 +389,20 @@ export function Player({
         >
           <div className={`progress-fill h-full rounded-full ${reviewing ? "bg-gold" : "bg-secondary"}`} style={{ width: `${Math.min(100, bar * 100)}%` }} />
         </div>
-        <p className="text-sm font-semibold tabular-nums text-muted">{reviewing ? `${reviewDone}/${reviewTotal}` : `${progress.mastered}/${progress.planned}`}</p>
+        <p className="text-sm font-semibold tabular-nums text-muted md:text-base">{reviewing ? `${reviewDone}/${reviewTotal}` : `${progress.mastered}/${progress.planned}`}</p>
       </div>
       <VoiceNotice />
-      <p className="mb-4 text-sm text-muted">{reviewing ? <span className="font-semibold text-ink"><span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-gold align-middle" aria-hidden />{t("lesson.reviewPhase")} · </span> : null}{title}</p>
+      <p className="mb-4 text-sm font-medium text-muted md:text-base">{reviewing ? <span className="font-semibold text-ink"><span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-gold align-middle" aria-hidden />{t("lesson.reviewPhase")} · </span> : null}{title}</p>
       <div className="flex-1">
         {silent && current.item.type === "tone" ? (
-          <p role="note" className="rounded-2xl bg-secondary-soft px-4 py-3 text-base text-secondary-strong">{t("audio.skipListening")}</p>
+          <p role="note" className="rounded-2xl bg-secondary-soft px-4 py-3 text-base text-secondary-strong md:text-lg">{t("audio.skipListening")}</p>
         ) : (
         <Card
           key={current.key}
           item={current.item}
           grammar={grammar}
           locale={locale}
+          silent={silent}
           showPinyin={revealPinyin || sentencePinyin(itemIdsOf(current.item))}
           selected={selected}
           placed={placed}
@@ -378,17 +414,17 @@ export function Player({
         />
         )}
       </div>
-      <div className="mt-auto bg-paper py-4">
+      <div className="mt-auto bg-paper py-4 md:py-6">
         {checked ? (
-          <div className="animate-feedback mb-3 rounded-2xl bg-surface px-4 py-3" role="status" aria-live="polite">
-            <p className={checked.ok ? "font-semibold text-success" : "font-semibold text-danger"}>
+          <div className="animate-feedback mb-3 rounded-2xl border border-line bg-surface px-4 py-3.5 md:px-5" role="status" aria-live="polite">
+            <p className={checked.ok ? "text-base font-bold text-success md:text-lg" : "text-base font-bold text-danger md:text-lg"}>
               {checked.ok ? t("lesson.correct") : t("lesson.wrong")}
             </p>
             {checked.ok ? null : (
               <>
-                <p className={`mt-1 text-lg ${/[\u3400-\u9fff]/.test(checked.answer) ? "font-[family-name:var(--font-hanzi)]" : ""}`}>{checked.answer}</p>
+                <p className={`mt-1 text-lg md:text-xl ${/[\u3400-\u9fff]/.test(checked.answer) ? "font-[family-name:var(--font-hanzi)]" : ""}`}>{checked.answer}</p>
                 {checked.gloss && checked.gloss !== checked.answer ? (
-                  <p className={`mt-1 text-muted ${/[\u3400-\u9fff]/.test(checked.gloss) ? "font-[family-name:var(--font-hanzi)] text-lg" : ""}`}>{checked.gloss}</p>
+                  <p className={`mt-1 text-muted md:text-base ${/[\u3400-\u9fff]/.test(checked.gloss) ? "font-[family-name:var(--font-hanzi)] text-lg" : ""}`}>{checked.gloss}</p>
                 ) : null}
               </>
             )}
@@ -424,10 +460,80 @@ export function Player({
   );
 }
 
+function PlayHotkeys({
+  active,
+  item,
+  checked,
+  silent,
+  canCheck,
+  onSelect,
+  onCheck,
+  onContinue,
+  onSkip,
+}: {
+  active: boolean;
+  item: ExerciseItem;
+  checked: boolean;
+  silent: boolean;
+  canCheck: boolean;
+  onSelect: (id: string) => void;
+  onCheck: () => void;
+  onContinue: () => void;
+  onSkip: () => void;
+}) {
+  useEffect(() => {
+    if (!active) return;
+    const options =
+      item.type === "meaning" ||
+      item.type === "pinyin" ||
+      item.type === "blank" ||
+      item.type === "choose-sentence" ||
+      item.type === "radical" ||
+      item.type === "component"
+        ? item.options
+        : item.type === "tone"
+          ? ["1", "2", "3", "4", "5"]
+          : null;
+    function onKey(event: KeyboardEvent) {
+      if (event.metaKey || event.ctrlKey || event.altKey) return;
+      const target = event.target as HTMLElement | null;
+      if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA")) return;
+      if (options && !checked && !(silent && item.type === "tone")) {
+        const digit = Number(event.key);
+        if (Number.isInteger(digit) && digit >= 1 && digit <= options.length) {
+          event.preventDefault();
+          onSelect(options[digit - 1]!);
+          return;
+        }
+      }
+      if (event.key !== "Enter" || target?.tagName === "BUTTON") return;
+      const simpleContinue =
+        item.type === "teach" ||
+        item.type === "teach-set" ||
+        item.type === "line" ||
+        (silent && item.type === "tone");
+      if (silent && item.type === "tone" && !checked) {
+        event.preventDefault();
+        onSkip();
+      } else if (checked || simpleContinue) {
+        event.preventDefault();
+        onContinue();
+      } else if (canCheck) {
+        event.preventDefault();
+        onCheck();
+      }
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [active, item, checked, silent, canCheck, onSelect, onCheck, onContinue, onSkip]);
+  return null;
+}
+
 function Card({
   item,
   grammar,
   locale,
+  silent,
   showPinyin,
   selected,
   placed,
@@ -440,6 +546,7 @@ function Card({
   item: ExerciseItem;
   grammar?: Lesson["grammar"];
   locale: Locale;
+  silent: boolean;
   showPinyin: boolean;
   selected: string | null;
   placed: string[];
@@ -454,28 +561,28 @@ function Card({
     return (
       <div>
         {item.showGrammar && grammar ? (
-          <div className="mb-4 rounded-2xl bg-surface p-4">
-            <p className="font-[family-name:var(--font-hanzi)] text-xl">{grammar.pattern}</p>
-            <p className="mt-2 text-base leading-6 text-muted">{grammar.body[locale]}</p>
+          <div className="mb-4 rounded-2xl border border-line bg-surface p-4 md:p-5">
+            <p className="font-[family-name:var(--font-hanzi)] text-xl md:text-2xl">{grammar.pattern}</p>
+            <p className="mt-2 text-base leading-6 text-muted md:text-lg">{grammar.body[locale]}</p>
           </div>
         ) : null}
-        <div className="grid grid-cols-3 gap-3">
+        <div className="grid grid-cols-3 gap-3 md:gap-4">
           {item.itemIds.map((id) => {
             const row = getLearnable(id);
             if (!row) return null;
             return (
-              <article key={id} className="rounded-2xl bg-surface px-2 py-4 text-center">
-                <p className="font-[family-name:var(--font-hanzi)] text-[64px] font-medium leading-none">{row.hanzi}</p>
+              <article key={id} className="rounded-2xl border border-line bg-surface px-2 py-4 text-center md:px-4 md:py-5">
+                <p className="font-[family-name:var(--font-hanzi)] text-[64px] leading-none font-medium md:text-[74px]">{row.hanzi}</p>
                 <SpeechButton text={row.hanzi} />
-                {showPinyin ? <p className="mt-2 text-lg text-muted">{row.pinyin}</p> : null}
-                {showPinyin && row.pinyinSpoken !== row.pinyin ? <p className="text-sm text-muted">{t("word.pronounced", { pinyin: row.pinyinSpoken })}</p> : null}
-                <p className="mt-1 text-base text-muted">{row.gloss[locale]}</p>
+                {showPinyin ? <p className="mt-2 text-lg text-muted md:text-xl">{row.pinyin}</p> : null}
+                {showPinyin && row.pinyinSpoken !== row.pinyin ? <p className="text-sm text-muted md:text-base">{t("word.pronounced", { pinyin: row.pinyinSpoken })}</p> : null}
+                <p className="mt-1 text-base text-muted md:text-lg">{row.gloss[locale]}</p>
               </article>
             );
           })}
         </div>
         {!showPinyin ? (
-          <button type="button" className="mt-3 inline-flex min-h-11 items-center text-base font-semibold text-secondary" onClick={onReveal}>{t("lesson.showPinyin")}</button>
+          <button type="button" className="mt-3 inline-flex min-h-11 items-center text-base font-semibold text-secondary md:text-lg" onClick={onReveal}>{t("lesson.showPinyin")}</button>
         ) : null}
       </div>
     );
@@ -486,7 +593,7 @@ function Card({
     return (
       <div>
         {item.showGrammar && grammar ? (
-          <p className="mb-4 inline-block rounded-full bg-surface px-4 py-2 font-[family-name:var(--font-hanzi)] text-base">{grammar.pattern}</p>
+          <p className="mb-4 inline-block rounded-full border border-line bg-surface px-4 py-2 font-[family-name:var(--font-hanzi)] text-base md:text-lg">{grammar.pattern}</p>
         ) : null}
         <div className="flex flex-col gap-3">
           {ids.map((id) => {
@@ -495,19 +602,19 @@ function Card({
             const example = exampleId ? getSentence(exampleId) : undefined;
             if (!row) return null;
             return (
-              <article key={id} className="rounded-2xl bg-surface p-5 text-center shadow-card">
-                <p className="font-[family-name:var(--font-hanzi)] text-[64px] font-medium leading-none">{row.hanzi}</p>
+              <article key={id} className="rounded-2xl border border-line bg-surface p-5 text-center shadow-card md:p-7">
+                <p className="font-[family-name:var(--font-hanzi)] text-[64px] leading-none font-medium md:text-[78px]">{row.hanzi}</p>
                 <SpeechButton text={row.hanzi} />
-                {showPinyin ? <p className="mt-2 text-lg text-muted">{row.pinyin}</p> : (
-                  <button type="button" className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-secondary" onClick={onReveal}>{t("lesson.showPinyin")}</button>
+                {showPinyin ? <p className="mt-2 text-lg text-muted md:text-2xl">{row.pinyin}</p> : (
+                  <button type="button" className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-secondary md:text-lg" onClick={onReveal}>{t("lesson.showPinyin")}</button>
                 )}
-                {showPinyin && row.pinyinSpoken !== row.pinyin ? <p className="text-sm text-muted">{t("word.pronounced", { pinyin: row.pinyinSpoken })}</p> : null}
-                <p className="mt-3 text-lg">{row.gloss[locale]}</p>
+                {showPinyin && row.pinyinSpoken !== row.pinyin ? <p className="text-sm text-muted md:text-base">{t("word.pronounced", { pinyin: row.pinyinSpoken })}</p> : null}
+                <p className="mt-3 text-lg font-medium md:text-xl">{row.gloss[locale]}</p>
                 <CharacterNotes hanzi={row.hanzi} locale={locale} className="mt-4" />
                 {example ? (
                   <div className="mt-4 text-left">
                     <TokenLine tokens={example.tokens} />
-                    <p className="mt-1 text-base text-muted">{example.translation[locale]}</p>
+                    <p className="mt-1 text-base text-muted md:text-lg">{example.translation[locale]}</p>
                   </div>
                 ) : null}
               </article>
@@ -522,35 +629,38 @@ function Card({
     const sentence = getSentence(item.sentenceId);
     if (!sentence) return null;
     return (
-      <article className="rounded-2xl bg-surface p-5">
-        {sentence.speaker ? <p className="text-base font-semibold text-muted">{sentence.speaker}</p> : null}
+      <article className="rounded-2xl border border-line bg-surface p-5 md:p-6">
+        {sentence.speaker ? <p className="text-base font-semibold text-muted md:text-lg">{sentence.speaker}</p> : null}
         <div className="mt-3 flex items-center justify-center gap-2">
           <TokenLine tokens={sentence.tokens} size="card" />
           <SpeechButton text={sentence.hanzi} />
         </div>
-        {showPinyin ? <p className="mt-2 text-lg text-muted">{sentence.pinyin}</p> : null}
-        <p className="mt-3">{sentence.translation[locale]}</p>
+        {showPinyin ? <p className="mt-2 text-lg text-muted md:text-xl">{sentence.pinyin}</p> : null}
+        <p className="mt-3 md:text-lg">{sentence.translation[locale]}</p>
       </article>
     );
   }
 
   if (item.type === "meaning" || item.type === "pinyin") {
     const row = getLearnable(item.itemId);
+    const hasToneSandhiNote = row && row.pinyin !== row.pinyinSpoken;
     return (
       <div>
-        <p className="text-center text-base font-semibold">{t(item.type === "meaning" ? "prompt.meaning" : "prompt.pinyin")}</p>
-        {item.type === "pinyin" ? <p className="mt-1 text-center text-sm text-muted">{t(row && row.pinyin !== row.pinyinSpoken ? "prompt.pinyinDictionary" : "prompt.pinyinListen")}</p> : null}
+        <p className="text-center text-base font-semibold md:text-xl">{t(item.type === "meaning" ? "prompt.meaning" : "prompt.pinyin")}</p>
+        {item.type === "pinyin" && (hasToneSandhiNote || !silent) ? (
+          <p className="mt-1 text-center text-sm text-muted md:text-base">{t(hasToneSandhiNote ? "prompt.pinyinDictionary" : "prompt.pinyinListen")}</p>
+        ) : null}
         <div className="mt-2 flex items-center justify-center gap-2">
-          <p className="text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium">{row?.hanzi}</p>
+          <p className="text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium md:text-[78px]">{row?.hanzi}</p>
           {row?.hanzi ? <SpeechButton text={row.hanzi} /> : null}
         </div>
-        {item.type === "meaning" && showPinyin ? <p className="mt-2 text-center text-lg text-muted">{row?.pinyin}</p> : null}
+        {item.type === "meaning" && showPinyin ? <p className="mt-2 text-center text-lg text-muted md:text-xl">{row?.pinyin}</p> : null}
         <div className="choice-grid">
-          {item.options.map((option) => {
+          {item.options.map((option, idx) => {
             const label = item.type === "meaning" ? gloss(option, locale) : option;
             const correctValue = item.type === "meaning" ? item.itemId : getLearnable(item.itemId)?.pinyin ?? "";
             return (
-              <Choice key={option} label={label} selected={selected === option} verdict={verdict(checked, selected, option, correctValue)} disabled={!!checked} onClick={() => onSelect(option)} />
+              <Choice key={option} shortcut={idx + 1} label={label} selected={selected === option} verdict={verdict(checked, selected, option, correctValue)} disabled={!!checked} onClick={() => onSelect(option)} />
             );
           })}
         </div>
@@ -563,14 +673,14 @@ function Card({
     const tokens = sentence ? contentTokens(sentence) : [];
     return (
       <div>
-        <p className="text-base font-semibold">{t("prompt.blank")}</p>
-        <p className="mt-1 text-lg">{sentence?.translation[locale]}</p>
+        <p className="text-base font-semibold md:text-xl">{t("prompt.blank")}</p>
+        <p className="mt-1 text-lg md:text-xl">{sentence?.translation[locale]}</p>
         <div className="mt-4">
           <TokenLine tokens={sentence?.tokens ?? []} size="sentence" blankAt={item.blankAt} blankRevealed={!!checked} />
         </div>
         <div className="choice-grid">
-          {item.options.map((option) => (
-            <Choice key={option} label={option} selected={selected === option} verdict={verdict(checked, selected, option, tokens[item.blankAt]?.text ?? "")} disabled={!!checked} onClick={() => onSelect(option)} />
+          {item.options.map((option, idx) => (
+            <Choice key={option} shortcut={idx + 1} label={option} selected={selected === option} verdict={verdict(checked, selected, option, tokens[item.blankAt]?.text ?? "")} disabled={!!checked} onClick={() => onSelect(option)} />
           ))}
         </div>
       </div>
@@ -581,10 +691,10 @@ function Card({
     const sentence = getSentence(item.sentenceId);
     return (
       <div>
-        <p className="text-base font-semibold">{t("prompt.chooseSentence")}</p>
-        <p className="mt-1 text-lg">{sentence?.translation[locale]}</p>
+        <p className="text-base font-semibold md:text-xl">{t("prompt.chooseSentence")}</p>
+        <p className="mt-1 text-lg md:text-xl">{sentence?.translation[locale]}</p>
         <div className="choice-grid">
-          {item.options.map((option) => <Choice key={option} label={option} selected={selected === option}
+          {item.options.map((option, idx) => <Choice key={option} shortcut={idx + 1} label={option} selected={selected === option}
             verdict={verdict(checked, selected, option, sentence?.hanzi ?? "")} disabled={!!checked} onClick={() => onSelect(option)} />)}
         </div>
       </div>
@@ -595,16 +705,16 @@ function Card({
     const row = getLearnable(item.itemId);
     return (
       <div>
-        <p className="text-center text-base font-semibold">{t("tone.listen")}</p>
+        <p className="text-center text-base font-semibold md:text-xl">{t("tone.listen")}</p>
         <div className="mt-3 flex flex-col items-center gap-3">
           {row?.hanzi ? <SpeechButton text={row.hanzi} large /> : null}
-          <p className="text-center font-[family-name:var(--font-hanzi)] text-[56px] font-medium leading-none">{row?.hanzi}</p>
+          <p className="text-center font-[family-name:var(--font-hanzi)] text-[56px] leading-none font-medium md:text-[68px]">{row?.hanzi}</p>
         </div>
         {/* Syllables without tone marks, so the answer is not on screen. */}
-        <p className="mt-2 text-center text-lg text-muted">{toneless(row?.pinyinNumbered ?? "")}</p>
+        <p className="mt-2 text-center text-lg text-muted md:text-xl">{toneless(row?.pinyinNumbered ?? "")}</p>
         <div className="choice-grid">
           {[1, 2, 3, 4, 5].map((tone) => (
-            <Choice key={tone} label={t(`tone.${tone}`)} selected={selected === String(tone)} verdict={verdict(checked, selected, String(tone), String(item.tone))} disabled={!!checked} onClick={() => onSelect(String(tone))} />
+            <Choice key={tone} shortcut={tone} label={t(`tone.${tone}`)} selected={selected === String(tone)} verdict={verdict(checked, selected, String(tone), String(item.tone))} disabled={!!checked} onClick={() => onSelect(String(tone))} />
           ))}
         </div>
       </div>
@@ -614,13 +724,13 @@ function Card({
   if (item.type === "radical") {
     return (
       <div>
-        <p className="text-center text-base text-muted">{t("radical.prompt")}</p>
-        <p className="mt-2 text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium">{item.char}</p>
+        <p className="text-center text-base font-semibold text-muted md:text-xl">{t("radical.prompt")}</p>
+        <p className="mt-2 text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium md:text-[78px]">{item.char}</p>
         <div className="choice-grid">
-          {item.options.map((id) => {
+          {item.options.map((id, idx) => {
             const radical = allRadicals().find((row) => row.id === id);
             const label = radical ? `${radical.variant} · ${radical.gloss[locale]}` : id;
-            return <Choice key={id} label={label} selected={selected === id} verdict={verdict(checked, selected, id, item.radicalId)} disabled={!!checked} onClick={() => onSelect(id)} />;
+            return <Choice key={id} shortcut={idx + 1} label={label} selected={selected === id} verdict={verdict(checked, selected, id, item.radicalId)} disabled={!!checked} onClick={() => onSelect(id)} />;
           })}
         </div>
       </div>
@@ -632,18 +742,18 @@ function Card({
     const shownPattern = selected ? item.pattern.replace("____", selected) : item.pattern;
     return (
       <div>
-        <p className="text-center text-base font-semibold">{t("component.prompt")}</p>
-        <p className="mt-3 text-center font-[family-name:var(--font-hanzi)] text-[44px] font-medium leading-none">{shownPattern}</p>
+        <p className="text-center text-base font-semibold md:text-xl">{t("component.prompt")}</p>
+        <p className="mt-3 text-center font-[family-name:var(--font-hanzi)] text-[44px] leading-none font-medium md:text-[56px]">{shownPattern}</p>
         {cue ? (
-          <div className="mt-3 flex flex-wrap items-center justify-center gap-2 text-base text-muted">
+          <div className="mt-3 flex flex-wrap items-center justify-center gap-2 text-base text-muted md:text-lg">
             <span className="font-semibold text-ink">{cue.pinyin}</span>
             <span>· {cue.gloss[locale]}</span>
             <SpeechButton text={cue.context ?? item.char} />
           </div>
         ) : null}
         <div className="choice-grid">
-          {item.options.map((option) => (
-            <Choice key={option} label={option} selected={selected === option} verdict={verdict(checked, selected, option, item.answer)} disabled={!!checked} onClick={() => onSelect(option)} />
+          {item.options.map((option, idx) => (
+            <Choice key={option} shortcut={idx + 1} label={option} selected={selected === option} verdict={verdict(checked, selected, option, item.answer)} disabled={!!checked} onClick={() => onSelect(option)} />
           ))}
         </div>
       </div>
@@ -722,10 +832,11 @@ function Card({
   const bank = item.order.map((i) => tiles[i]).filter((tile): tile is { key: string; text: string } => !!tile && !placed.includes(tile.key));
   return (
     <div>
-      <p className="text-base font-semibold">{t("prompt.build")}</p>
-      <p className="mt-1 text-lg">{sentence?.translation[locale]}</p>
-      {item.extras.length && !sentence?.acceptedAnswers?.length ? <p className="mt-1 text-sm text-muted">{t("prompt.buildExtras", { count: item.extras.length })}</p> : null}
-      <div className="mt-4 flex min-h-16 flex-wrap gap-2 rounded-2xl bg-surface p-3">
+      <p className="text-base font-semibold md:text-xl">{t("prompt.build")}</p>
+      <p className="mt-1 text-lg md:text-xl">{sentence?.translation[locale]}</p>
+      {item.extras.length && !sentence?.acceptedAnswers?.length ? <p className="mt-1 text-sm text-muted md:text-base">{t("prompt.buildExtras", { count: item.extras.length })}</p> : null}
+      <div className="mt-4 flex min-h-16 flex-wrap items-center gap-2 rounded-2xl border-2 border-dashed border-line-strong bg-surface p-3 md:min-h-20 md:p-4">
+        {placed.length === 0 ? <span className="text-sm text-muted md:text-base">{t("prompt.buildHint")}</span> : null}
         {placed.map((key) => (
           <button type="button" key={key} className="tile" disabled={!!checked} onClick={() => onPlace(placed.filter((k) => k !== key))}>
             {byKey.get(key)?.text}
@@ -939,55 +1050,60 @@ function verdict(checked: { ok: boolean } | null, selected: string | null, value
 
 function Choice({
   label,
+  shortcut,
   selected,
   verdict: mark,
   disabled,
   onClick,
 }: {
   label: string;
+  shortcut?: number;
   selected: boolean;
   verdict: "correct" | "wrong" | null;
   disabled: boolean;
   onClick: () => void;
 }) {
-  const border = mark === "correct" ? "border-success" : mark === "wrong" ? "border-danger" : selected ? "border-secondary" : "border-line";
+  const border = mark === "correct" ? "border-success bg-success/10" : mark === "wrong" ? "border-danger bg-danger/10" : selected ? "border-secondary bg-secondary-soft" : "border-line";
   return (
     <button
       type="button"
       aria-pressed={selected}
-      className={`select-ease min-h-12 rounded-xl border-2 bg-surface px-4 py-3 text-left text-base font-semibold ${border} ${mark === "wrong" ? "shake" : ""}`}
+      className={`select-ease flex min-h-12 items-center gap-3 rounded-xl border-2 bg-surface px-4 py-3 text-left text-base font-semibold md:min-h-14 md:px-5 md:py-3.5 md:text-lg ${border} ${mark === "wrong" ? "shake" : ""}`}
       disabled={disabled}
       onClick={onClick}
     >
-      {withHanzi(label)}
+      {shortcut ? (
+        <span aria-hidden="true" className="hidden h-6 w-6 shrink-0 items-center justify-center rounded-md border border-line-strong text-xs font-bold text-muted md:inline-flex">
+          {shortcut}
+        </span>
+      ) : null}
+      <span className="min-w-0 flex-1">{withHanzi(label)}</span>
     </button>
   );
 }
 
-const PASS_RATIO = 0.8;
+const PASS_RATIO = LESSON_PASS_RATIO;
 
 function passedNow(ratio: number): boolean {
   return ratio >= PASS_RATIO;
 }
 
-/** Failed attempt: what went wrong, what passing needs, and a short way back in. */
+/** Failed attempt: retries missed exercises only (no repeated teaching), at a 70% pass mark. */
 function FailScreen({
   ratio,
   missedIds,
-  canDrill,
-  drilled,
+  missedCount,
   locale,
-  onDrill,
   onRetry,
+  onFullRestart,
   onExit,
 }: {
   ratio: number;
   missedIds: string[];
-  canDrill: boolean;
-  drilled: boolean;
+  missedCount: number;
   locale: Locale;
-  onDrill: () => void;
   onRetry: () => void;
+  onFullRestart: () => void;
   onExit: () => void;
 }) {
   const t = useT();
@@ -995,24 +1111,24 @@ function FailScreen({
   const need = Math.round(PASS_RATIO * 100);
   const words = missedIds.map((id) => getLearnable(id)).filter((row) => !!row);
   return (
-    <main className="animate-enter flex min-h-full flex-col px-5 py-8">
-      <h1 className="text-3xl font-bold">{t(drilled ? "fail.drilledTitle" : "lesson.failTitle")}</h1>
-      <p className="mt-2 text-lg">{t("fail.score", { score, need })}</p>
+    <main className="animate-enter flex min-h-full flex-col px-5 py-8 md:px-8 md:py-10">
+      <h1 className="text-3xl font-bold md:text-4xl">{t("lesson.failTitle")}</h1>
+      <p className="mt-2 text-lg md:text-xl">{t("fail.score", { score, need })}</p>
       <div className="relative mt-4 h-3 rounded-full bg-line" role="img" aria-label={t("fail.score", { score, need })}>
         <div className="progress-fill h-full rounded-full bg-secondary" style={{ width: `${score}%` }} />
         <span className="absolute -top-1 h-5 w-0.5 rounded bg-ink" style={{ left: `${need}%` }} aria-hidden />
       </div>
-      <p className="mt-4 text-base text-muted">{t(drilled ? "fail.drilledBody" : "fail.encourage")}</p>
+      <p className="mt-4 text-base text-muted md:text-lg">{t("fail.encourage", { need })}</p>
       {words.length ? (
         <section className="mt-6" aria-labelledby="missed-title">
           <h2 id="missed-title" className="text-sm font-semibold uppercase tracking-wide text-muted">{t("fail.missed")}</h2>
           <ul className="mt-2 flex flex-col gap-2">
             {words.map((row) => (
-              <li key={row.id} className="flex items-center justify-between gap-3 rounded-2xl bg-surface px-4 py-3">
+              <li key={row.id} className="flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface px-4 py-3">
                 <span className="flex items-baseline gap-3">
-                  <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium">{row.hanzi}</span>
-                  <span className="text-muted">{row.pinyin}</span>
-                  <span>{row.gloss[locale]}</span>
+                  <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]">{row.hanzi}</span>
+                  <span className="text-muted md:text-lg">{row.pinyin}</span>
+                  <span className="md:text-lg">{row.gloss[locale]}</span>
                 </span>
                 <SpeechButton text={row.hanzi} />
               </li>
@@ -1021,14 +1137,14 @@ function FailScreen({
         </section>
       ) : null}
       <div className="mt-8 flex flex-col gap-3">
-        {canDrill && !drilled ? (
-          <button type="button" className="btn-primary" onClick={onDrill}>
-            {t("fail.drill")}
+        <button type="button" className="btn-primary" onClick={onRetry}>
+          {missedCount > 0 ? t("fail.retryMissed", { count: missedCount }) : t("lesson.retry")}
+        </button>
+        {missedCount > 0 ? (
+          <button type="button" className="btn-ghost" onClick={onFullRestart}>
+            {t("fail.restartFull")}
           </button>
         ) : null}
-        <button type="button" className={canDrill && !drilled ? "btn-ghost" : "btn-primary"} onClick={onRetry}>
-          {t("lesson.retry")}
-        </button>
         <button type="button" className="btn-ghost" onClick={onExit}>
           {t("lesson.back")}
         </button>
@@ -1062,37 +1178,37 @@ function LessonIntro({
   const t = useT();
   const words = itemIds.map((id) => getLearnable(id)).filter((row) => !!row);
   return (
-    <main className="animate-enter flex min-h-full flex-col px-5 py-6">
-      <button type="button" className="flex h-11 w-11 items-center justify-center rounded-full text-muted" aria-label={t("lesson.back")} onClick={onExit}>
+    <main className="animate-enter flex min-h-full flex-col px-5 py-6 md:px-8 md:py-8">
+      <button type="button" className="flex h-11 w-11 items-center justify-center rounded-full text-muted hover:text-ink" aria-label={t("lesson.back")} onClick={onExit}>
         <X size={22} aria-hidden />
       </button>
       <p className="mt-2 text-sm font-semibold uppercase tracking-wide text-muted">{title}</p>
-      <h1 className="mt-1 text-3xl font-bold">{t(variant === "test" ? "test.introTitle" : "intro.title")}</h1>
-      {variant === "test" ? <p className="mt-2 text-base text-muted">{t("test.introBody")}</p> : null}
+      <h1 className="mt-1 text-3xl font-bold md:text-4xl">{t(variant === "test" ? "test.introTitle" : "intro.title")}</h1>
+      {variant === "test" ? <p className="mt-2 text-base text-muted md:text-lg">{t("test.introBody")}</p> : null}
       {minutes ? (
-        <p className="mt-2 inline-flex items-center gap-1.5 text-muted">
-          <Clock size={16} aria-hidden /> {t("intro.minutes", { count: minutes })}
+        <p className="mt-2 inline-flex items-center gap-1.5 text-muted md:text-base">
+          <Clock size={16} aria-hidden /> {t("intro.minutes", { count: minutes })} · {t("intro.passNote")}
         </p>
       ) : null}
-      <ul className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3">
+      <ul className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:gap-3">
         {words.map((row) => (
-          <li key={row.id} className="rounded-2xl bg-surface px-3 py-4 text-center shadow-card">
-            <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-none font-medium">{row.hanzi}</p>
-            {showPinyin ? <p className="mt-2 text-muted">{row.pinyin}</p> : null}
-            <p className="mt-1 text-sm">{row.gloss[locale]}</p>
+          <li key={row.id} className="rounded-2xl border border-line bg-surface px-3 py-4 text-center shadow-card">
+            <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-none font-medium md:text-[48px]">{row.hanzi}</p>
+            {showPinyin ? <p className="mt-2 text-muted md:text-lg">{row.pinyin}</p> : null}
+            <p className="mt-1 text-sm md:text-base">{row.gloss[locale]}</p>
           </li>
         ))}
       </ul>
       {grammar ? (
-        <div className="mt-4 flex items-start gap-3 rounded-2xl bg-secondary-soft p-4">
+        <div className="mt-4 flex items-start gap-3 rounded-2xl bg-secondary-soft p-4 md:p-5">
           <BookOpen size={20} className="mt-0.5 shrink-0 text-secondary" aria-hidden />
           <div>
-            <p className="font-semibold text-secondary-strong">{grammar.title[locale]}</p>
-            <p className="mt-1 font-[family-name:var(--font-hanzi)] text-lg">{grammar.pattern}</p>
+            <p className="font-semibold text-secondary-strong md:text-lg">{grammar.title[locale]}</p>
+            <p className="mt-1 font-[family-name:var(--font-hanzi)] text-lg md:text-xl">{grammar.pattern}</p>
           </div>
         </div>
       ) : null}
-      <button type="button" className="btn-primary mt-auto" onClick={onStart}>
+      <button type="button" className="btn-primary mt-8 md:mt-auto" onClick={onStart}>
         {t("intro.start")}
       </button>
     </main>
