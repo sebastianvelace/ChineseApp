@@ -53,4 +53,4 @@ Exact simplified spelling overlap with the lexicon, per level.
 
 None.
 
-CI enforces full coverage through `COVERAGE_LEVEL` (default 2) with `COVERAGE_STRICT=1`.
+CI enforces full coverage through `COVERAGE_LEVEL` (default 3) with `COVERAGE_STRICT=1`.
