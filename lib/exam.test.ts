@@ -160,7 +160,7 @@ test("reading-only mode numbers both active questions and review rows from 1 of 
 test("the three HSK 2 mocks each have 60 tagged items across listening, reading and writing", () => {
   const exams = mockExams(2);
   assert.equal(exams.length, 3);
-  assert.equal(allMockExams().length, 5);
+  assert.equal(allMockExams().length, 8);
   const cues = new Set<string>();
   const writtenKeys = new Set<string>();
   for (const exam of exams) {
@@ -277,4 +277,63 @@ test("HSK 2 reading-only mode runs only the 25 reading items and feeds missed mo
   );
   assert.equal(prog.passed["hsk2-mock-01"]?.ratio, 0.7);
   assert.ok(prog.cards.some((card) => card.itemId === "w-疼-teng2"));
+});
+
+test("the three HSK 3 mocks each have 70 tagged items (30/30/10) and timed phases (23/3/30/20)", () => {
+  const exams = mockExams(3);
+  assert.equal(exams.length, 3);
+  const cues = new Set<string>();
+  const writtenKeys = new Set<string>();
+  const minute = 60_000;
+
+  for (const exam of exams) {
+    assert.equal(exam.hskLevel, 3);
+    assert.deepEqual(exam.sections.map(({ type }) => type), [...HSK2_SECTIONS]);
+    assert.deepEqual(examCounts(exam), { listening: 30, reading: 30, writing: 10, total: 70 });
+    for (const { type, item, choices } of examItems(exam)) {
+      assert.ok(item.wordIds && item.wordIds.length > 0, `${exam.id}:${type}`);
+      assert.ok(Array.isArray(item.grammarIds), `${exam.id}:${type}`);
+      assert.ok(item.difficulty === 1 || item.difficulty === 2 || item.difficulty === 3, `${exam.id}:${type}`);
+      if (isWriting(type)) {
+        assert.ok(item.targetChar && [...item.targetChar].length === 1 && hasStroke(item.targetChar), `${exam.id}:${item.targetChar}`);
+        assert.ok(item.charPinyin && item.charPinyin.length > 0);
+        const key = `${type}:${item.targetChar}:${item.prompt?.hanzi ?? item.wordIds[0]}`;
+        assert.equal(writtenKeys.has(key), false, key);
+        writtenKeys.add(key);
+      } else {
+        assert.equal(choices.length, 3, `${exam.id}:${type}`);
+        assert.ok(choices[item.answer], `${exam.id}:${type}`);
+        const cue = item.transcript?.hanzi ?? item.prompt?.hanzi;
+        assert.ok(cue && !cues.has(cue), `${exam.id}:${cue}`);
+        cues.add(cue);
+      }
+    }
+  }
+  assert.equal(cues.size, 180);
+  assert.equal(writtenKeys.size, 30);
+
+  const first = exams[0]!;
+  let state = startExam(first, "timed", 0);
+  assert.equal(state.phase, "listening");
+  assert.equal(state.deadline, 23 * minute);
+  const items = examItems(first);
+  for (let i = 0; i < 30; i += 1) {
+    state = advanceExam(first, state, 23 * minute - 1_000, items[i]!.item.answer);
+  }
+  assert.equal(state.phase, "transfer");
+  assert.equal(state.deadline, 26 * minute - 1_000);
+  state = advanceExam(first, state, 26 * minute - 1_000);
+  assert.equal(state.phase, "reading");
+  assert.equal(state.deadline, 56 * minute - 1_000);
+  for (let i = 30; i < 60; i += 1) {
+    state = advanceExam(first, state, 56 * minute - 2_000, items[i]!.item.answer);
+  }
+  assert.equal(state.phase, "writing");
+  assert.equal(state.deadline, 76 * minute - 2_000);
+  state = expireExam(first, state, 76 * minute);
+  assert.equal(state.phase, "finished");
+  assert.equal(scoreExam(first, state).total, 70);
+
+  const readOnly = startExam(first, "reading", 0);
+  assert.deepEqual(examPosition(first, readOnly), { current: 1, total: 30 });
 });
