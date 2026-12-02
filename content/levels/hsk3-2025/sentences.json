@@ -4732,6 +4732,47 @@
     },
     {
       "id": "h3-u04-l3-s2",
+      "hanzi": "我喜欢吃饺子。",
+      "pinyin": "wǒ xǐhuan chī jiǎozi.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "我",
+          "wordId": "w-我-wo3",
+          "pinyin": "wǒ"
+        },
+        {
+          "kind": "word",
+          "text": "喜欢",
+          "wordId": "w-喜欢-xi3huan5",
+          "pinyin": "xǐhuan"
+        },
+        {
+          "kind": "word",
+          "text": "吃",
+          "wordId": "w-吃-chi1",
+          "pinyin": "chī"
+        },
+        {
+          "kind": "word",
+          "text": "饺子",
+          "wordId": "w-饺子-jiao3zi5",
+          "pinyin": "jiǎozi"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "I like eating dumplings.",
+        "es": "Me gusta comer empanadillas."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u04-l3-s3",
       "hanzi": "我喜欢吃西瓜和香蕉。",
       "pinyin": "wǒ xǐhuan chī xīguā hé xiāngjiāo.",
       "tokens": [
@@ -4784,7 +4825,7 @@
       "review": "pending"
     },
     {
-      "id": "h3-u04-l3-s3",
+      "id": "h3-u04-l3-s4",
       "hanzi": "你吃糖吗？",
       "pinyin": "nǐ chī táng ma?",
       "tokens": [
@@ -4825,7 +4866,7 @@
       "review": "pending"
     },
     {
-      "id": "h3-u04-l3-s4",
+      "id": "h3-u04-l3-s5",
       "hanzi": "我今天晚上吃方便面。",
       "pinyin": "wǒ jīntiān wǎnshang chī fāngbiànmiàn.",
       "tokens": [
@@ -19470,6 +19511,47 @@
     },
     {
       "id": "h3-u14-l4-s4",
+      "hanzi": "那个五角钱。",
+      "pinyin": "nàge wǔ jiǎo qián.",
+      "tokens": [
+        {
+          "kind": "word",
+          "text": "那个",
+          "wordId": "w-那个-na4ge5",
+          "pinyin": "nàge"
+        },
+        {
+          "kind": "word",
+          "text": "五",
+          "wordId": "w-五-wu3",
+          "pinyin": "wǔ"
+        },
+        {
+          "kind": "support",
+          "text": "角",
+          "supportId": "w-角-jiao3",
+          "pinyin": "jiǎo"
+        },
+        {
+          "kind": "word",
+          "text": "钱",
+          "wordId": "w-钱-qian2",
+          "pinyin": "qián"
+        },
+        {
+          "kind": "punct",
+          "text": "。"
+        }
+      ],
+      "level": "hsk3-2025",
+      "translation": {
+        "en": "That one costs five jiao.",
+        "es": "Aquel cuesta cincuenta céntimos."
+      },
+      "review": "pending"
+    },
+    {
+      "id": "h3-u14-l4-s5",
       "hanzi": "我买了两斤香蕉。",
       "pinyin": "wǒ mǎi le liǎng jīn xiāngjiāo.",
       "tokens": [

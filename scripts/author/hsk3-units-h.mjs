@@ -346,11 +346,11 @@ export const units = [
     lessons: [
       { title: { es: "Cosas raras y claras", en: "Odd and clear things" }, words: "奇怪 难看 难听 清楚 认真", point: "g25-3-3.2.2-8",
         extra: [["这个人很奇怪。", "Esta persona es muy extraña.", "This person is very strange."], ["这件衣服很难看。", "Esta ropa es muy fea.", "This clothing is very ugly."], ["这个名字很难听。", "Este nombre suena mal.", "This name sounds bad."], ["我听得很清楚。", "Lo oigo muy claro.", "I can hear it very clearly."], ["他做事很认真。", "Trabaja con mucha seriedad.", "He is very conscientious in his work."]] },
-      { title: { es: "Importante y útil", en: "Important and useful" }, words: "重要 主要 有名 有用 不同", point: "g25-3-5.1-1", morePoints: ["g25-3-5.1-2"],
+      { title: { es: "Importante y útil", en: "Important and useful" }, words: "重要 主要 有名 有用 不同", writing: "重 主", point: "g25-3-5.1-1", morePoints: ["g25-3-5.1-2"],
         extra: [["这是一个重要的问题。", "Es una pregunta importante.", "This is an important question."], ["主要的菜是鱼和肉。", "Los platos principales son pescado y carne.", "The main dishes are fish and meat."], ["这个人很有名。", "Esta persona es muy famosa.", "This person is very famous."], ["这本书很有用。", "Este libro es muy útil.", "This book is very useful."], ["两个城市不同。", "Las dos ciudades son distintas.", "The two cities are different."]] },
       { title: { es: "Igual y común", en: "Same and common" }, words: "一样 常见 常用 大小 声音", point: "g25-3-6.2.4-2", morePoints: ["g25-3-6.2.4-3"],
         extra: [["这个字很常见。", "Este carácter es muy común.", "This character is very common."], ["这个词很常用。", "Esta palabra se usa mucho.", "This word is very commonly used."], ["房子的大小怎么样？", "¿Qué tamaño tiene la casa?", "How big is the house?"], ["我听到了一个声音。", "Oí un sonido.", "I heard a sound."]] },
-      { title: { es: "Vida, sorpresa y rumores", en: "Life, surprise and hearsay" }, words: "生活 突然 好多 听说 相信", point: "g25-3-4-8",
+      { title: { es: "Vida, sorpresa y rumores", en: "Life, surprise and hearsay" }, words: "生活 突然 好多 听说 相信", writing: "活", point: "g25-3-4-8",
         extra: [["我喜欢这里的生活。", "Me gusta la vida de aquí.", "I like life here."], ["他突然来了。", "Vino de repente.", "He suddenly came."], ["今天好多人。", "Hoy hay muchísima gente.", "There are so many people today."], ["我听说他去中国了。", "Me dijeron que se fue a China.", "I heard he went to China."], ["我相信你。", "Confío en ti.", "I believe you."]] },
     ],
     dialogue: [

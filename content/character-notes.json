@@ -865,6 +865,1347 @@
         "es": "亻 «persona» junto a 十: se usa en 什么 («qué»)."
       },
       "radicalMeaningful": false
+    },
+    "安": {
+      "parts": "宀 + 女",
+      "note": {
+        "en": "A woman (女) under a roof (宀): safe, peaceful, and calm.",
+        "es": "Una mujer (女) bajo un techo (宀): tranquilo, seguro y en paz."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "把": {
+      "parts": "扌 + 巴",
+      "note": {
+        "en": "扌 (hand) gives the action 'grasp'; 巴 hints at the sound bǎ.",
+        "es": "扌 «mano» da la acción de agarrar; 巴 sugiere el sonido bǎ."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "般": {
+      "parts": "舟 + 殳",
+      "note": {
+        "en": "A boat (舟) pushed forward (殳): originally to move, now 'kind' or 'sort' (一般).",
+        "es": "Un barco (舟) impulsado (殳): hoy significa «clase» o «tipo» (一般)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "板": {
+      "parts": "木 + 反",
+      "note": {
+        "en": "木 (wood) gives the meaning and 反 the sound bǎn: wooden board or plank.",
+        "es": "木 «madera» da el sentido y 反 el sonido bǎn: tabla o tablero."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "办": {
+      "parts": "",
+      "note": {
+        "en": "力 (effort) with two dots of sweat at the sides: to handle or get things done.",
+        "es": "力 «esfuerzo» con dos gotas a los lados: gestionar o hacer algo."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "饱": {
+      "parts": "饣 + 包",
+      "note": {
+        "en": "饣 (food) gives the meaning and 包 hints at bǎo: full after eating.",
+        "es": "饣 «comida» da el sentido y 包 sugiere el sonido bǎo: satisfecho o lleno."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "报": {
+      "parts": "",
+      "note": {
+        "en": "扌 (hand) on the left: to report, reply, or newspaper (报纸).",
+        "es": "扌 «mano» a la izquierda: informar, responder o periódico (报纸)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "北": {
+      "parts": "",
+      "note": {
+        "en": "Two people standing back to back: originally 'back', then 'north' (the direction behind the ruler).",
+        "es": "Dos personas espalda con espalda: primero «espalda» y luego «norte»."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "被": {
+      "parts": "衤 + 皮",
+      "note": {
+        "en": "衤 (clothing) + 皮 (pí): quilt, and the passive marker bèi.",
+        "es": "衤 «ropa» + 皮 (pí): colcha, y también el marcador pasivo bèi."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "必": {
+      "parts": "",
+      "note": {
+        "en": "A tall stroke cutting across 心: originally a divider, now 'must' or 'necessarily'.",
+        "es": "Un trazo largo cruza 心: hoy significa «necesariamente» o «tener que»."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "变": {
+      "parts": "",
+      "note": {
+        "en": "Simplified from a complex form with 又 (hand) at the bottom: to change.",
+        "es": "Forma simplificada con 又 «mano» abajo: cambiar o transformarse."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "冰": {
+      "parts": "冫 + 水",
+      "note": {
+        "en": "冫 (ice) next to 水 (water): frozen water, ice.",
+        "es": "冫 «hielo» junto a 水 «agua»: agua helada, hielo."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "才": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of a young plant sprouting from soil: talent, or 'only then'.",
+        "es": "Dibujo de un brote que sale de la tierra: talento o «recién entonces»."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "参": {
+      "parts": "",
+      "note": {
+        "en": "Three stars over flowing strokes: to join or take part in (参加).",
+        "es": "Tres formas arriba sobre trazos largos: participar (参加)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "草": {
+      "parts": "艹 + 早",
+      "note": {
+        "en": "艹 (grass) gives the meaning and 早 gives a similar sound: grass or straw.",
+        "es": "艹 «hierba» da el sentido y 早 da un sonido parecido: hierba o pasto."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "层": {
+      "parts": "尸 + 云",
+      "note": {
+        "en": "尸 (building/shelter) over 云 (yún): floor, story, or layer.",
+        "es": "尸 «techo/estructura» sobre 云: piso de un edificio o capa."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "查": {
+      "parts": "木 + 旦",
+      "note": {
+        "en": "木 (wood) over 旦 (dàn): to check, look up, or investigate.",
+        "es": "木 «madera» sobre 旦: revisar, consultar o investigar."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "差": {
+      "parts": "",
+      "note": {
+        "en": "Sheep (羊)-like top over 工: uneven, missing, or difference.",
+        "es": "Parte superior parecida a 羊 sobre 工: desigual, faltar o diferencia."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "成": {
+      "parts": "",
+      "note": {
+        "en": "Built with 戈 (weapon): to complete, succeed, or become.",
+        "es": "Construido con 戈 «arma»: lograr, completar o convertirse en."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "城": {
+      "parts": "土 + 成",
+      "note": {
+        "en": "土 (earth) gives the wall and 成 the sound chéng: city or city wall.",
+        "es": "土 «tierra» da la muralla y 成 el sonido chéng: ciudad."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "除": {
+      "parts": "阝 + 余",
+      "note": {
+        "en": "阝 (mound/steps) + 余 (yú): to remove, or 'besides' (除了).",
+        "es": "阝 «escalón» + 余 (yú): quitar, o «aparte de» (除了)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "处": {
+      "parts": "",
+      "note": {
+        "en": "夂 (foot) resting beside 卜: place, spot, or to handle.",
+        "es": "夂 «pie» junto a 卜: lugar, punto o tratar."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "春": {
+      "parts": "",
+      "note": {
+        "en": "Plants sprouting above the sun (日): spring, the growing season.",
+        "es": "Brotes que salen sobre el sol (日): la primavera."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "答": {
+      "parts": "⺮ + 合",
+      "note": {
+        "en": "⺮ (bamboo) over 合: to answer or reply (回答).",
+        "es": "⺮ «bambú» sobre 合: responder o contestar (回答)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "带": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of a sash or belt (巾 at the bottom): belt, or to carry along.",
+        "es": "Dibujo de un cinturón (con 巾 abajo): cinta, o llevar consigo."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "单": {
+      "parts": "",
+      "note": {
+        "en": "Single-component form with 甲 inside: single, alone, or list (菜单).",
+        "es": "Forma simple con 甲 en el centro: único, solo o lista (菜单)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "当": {
+      "parts": "",
+      "note": {
+        "en": "Three strokes over 彐: to serve as, or 'when / right at'.",
+        "es": "Tres trazos sobre 彐: actuar como, o «cuando / justo en»."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "灯": {
+      "parts": "火 + 丁",
+      "note": {
+        "en": "火 (fire) gives the meaning and 丁 the sound dēng: lamp or light.",
+        "es": "火 «fuego» da el sentido y 丁 el sonido dēng: lámpara o luz."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "典": {
+      "parts": "曲 + 八",
+      "note": {
+        "en": "Old books raised on a stand: classic text, ceremony, or dictionary (词典).",
+        "es": "Libros antiguos sobre una base: texto clásico o diccionario (词典)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "调": {
+      "parts": "讠 + 周",
+      "note": {
+        "en": "讠 (speech) + 周: to adjust, tune, or tone (声调).",
+        "es": "讠 «palabra» + 周: ajustar, tono (声调) o investigar."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "定": {
+      "parts": "宀 + 疋",
+      "note": {
+        "en": "A foot settled inside a roof (宀): fixed, settled, or certain (一定).",
+        "es": "Un pie quieto bajo un techo (宀): fijo, decidido o seguro (一定)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "丢": {
+      "parts": "丿 + 去",
+      "note": {
+        "en": "A single stroke slipping away from 去 (go): to lose or throw away.",
+        "es": "Un trazo sobre 去 «irse»: perder o tirar."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "冬": {
+      "parts": "夂 + 冫",
+      "note": {
+        "en": "夂 (end of the year) over 冫 (two ice drops): winter.",
+        "es": "夂 «fin del ciclo» sobre 冫 «hielo»: el invierno."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "段": {
+      "parts": "",
+      "note": {
+        "en": "Right side 殳 (strike/divide): section, paragraph, or stretch of time.",
+        "es": "Con 殳 «dividir» a la derecha: tramo, párrafo o lapso."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "而": {
+      "parts": "",
+      "note": {
+        "en": "Originally a drawing of a beard; now a linking word 'and yet / while'.",
+        "es": "Originalmente el dibujo de una barba; hoy conector «y / pero»."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "耳": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of a human ear: ear (耳朵).",
+        "es": "Dibujo de una oreja humana: oído u oreja (耳朵)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "发": {
+      "parts": "",
+      "note": {
+        "en": "Contains 又 (hand): to send out, sprout, or hair (头发).",
+        "es": "Incluye 又 «mano»: enviar, brotar o pelo (头发)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "法": {
+      "parts": "氵 + 去",
+      "note": {
+        "en": "氵 (water, level and fair) + 去: law, method, or way (办法).",
+        "es": "氵 «agua» (nivelada y justa) + 去: ley, método o manera (办法)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "方": {
+      "parts": "",
+      "note": {
+        "en": "Core component meaning square, side, or direction (地方, 方便).",
+        "es": "Componente básico que significa cuadrado, lado o dirección (地方, 方便)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "放": {
+      "parts": "方 + 攵",
+      "note": {
+        "en": "方 (fāng) gives the sound and 攵 (hand action) the meaning: to put, release.",
+        "es": "方 (fāng) da el sonido y 攵 «acción con la mano» el sentido: poner o soltar."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "风": {
+      "parts": "",
+      "note": {
+        "en": "Simplified wind character: wind, breeze, or style (风景).",
+        "es": "Forma simplificada del viento: viento o paisaje (风景)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "复": {
+      "parts": "",
+      "note": {
+        "en": "Sun (日) with a walking foot (夂) below: to go back, review (复习), or repeat.",
+        "es": "Sol (日) y paso (夂) abajo: volver, repasar (复习) o repetir."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "该": {
+      "parts": "讠 + 亥",
+      "note": {
+        "en": "讠 (speech) + 亥 (hài): 'should / ought to' (应该).",
+        "es": "讠 «palabra» + 亥 (hài): «deber» o «corresponder» (应该)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "干": {
+      "parts": "",
+      "note": {
+        "en": "Simple drawing of a forked pole or shield: dry (干净), or to do/work.",
+        "es": "Dibujo simple de una horquilla o escudo: seco (干净) o hacer."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "刚": {
+      "parts": "冈 + 刂",
+      "note": {
+        "en": "冈 (gāng) gives the sound and 刂 (knife) the sense 'firm': just now, or hard.",
+        "es": "冈 (gāng) da el sonido y 刂 «cuchillo» la firmeza: recién o duro."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "更": {
+      "parts": "",
+      "note": {
+        "en": "Hand holding a stick to adjust things: even more (更) or to change.",
+        "es": "Mano con una vara que corrige algo: «aún más» o cambiar."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "共": {
+      "parts": "",
+      "note": {
+        "en": "Two hands lifted together at the base: together, in total (一共).",
+        "es": "Dos manos alzadas juntas en la base: juntos o en total (一共)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "故": {
+      "parts": "古 + 攵",
+      "note": {
+        "en": "古 (old, gǔ) gives the sound and 攵 the action: old affair, story (故事).",
+        "es": "古 «antiguo» da el sonido y 攵 la acción: relato o asunto antiguo (故事)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "瓜": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of a melon hanging from a vine: melon or gourd (西瓜).",
+        "es": "Dibujo de un melón colgando de la guía: melón o calabaza (西瓜)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "海": {
+      "parts": "氵 + 每",
+      "note": {
+        "en": "氵 (water) gives the meaning and 每 (měi) a related sound: sea or ocean.",
+        "es": "氵 «agua» da el sentido y 每 (měi) un sonido afín: mar u océano."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "合": {
+      "parts": "人 + 一 + 口",
+      "note": {
+        "en": "Lid fitting snugly onto a mouth/vessel: to join, close, or fit (合适).",
+        "es": "Tapa (人 + 一) que encaja sobre una boca (口): unir o encajar (合适)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "河": {
+      "parts": "氵 + 可",
+      "note": {
+        "en": "氵 (water) gives the meaning and 可 (kě) a related sound: river.",
+        "es": "氵 «agua» da el sentido y 可 (kě) un sonido afín: río."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "护": {
+      "parts": "扌 + 户",
+      "note": {
+        "en": "扌 (hand) + 户 (hù): to protect, guard, or nurse (护士).",
+        "es": "扌 «mano» + 户 (hù): proteger o cuidar (护士)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "化": {
+      "parts": "亻 + 匕",
+      "note": {
+        "en": "Person (亻) turned around (匕): to transform, change (文化, 变化).",
+        "es": "Persona (亻) dada vuelta (匕): cambiar o transformar (文化, 变化)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "换": {
+      "parts": "扌 + 奂",
+      "note": {
+        "en": "扌 (hand) gives the action and 奂 (huàn) the sound: to exchange or change.",
+        "es": "扌 «mano» da la acción y 奂 (huàn) el sonido: cambiar o intercambiar."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "活": {
+      "parts": "氵 + 舌",
+      "note": {
+        "en": "Water (氵) flowing over tongue/mouth: alive, lively, or to live (生活).",
+        "es": "Agua (氵) y lengua (舌): vivo, animado o vivir (生活)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "或": {
+      "parts": "",
+      "note": {
+        "en": "Weapon 戈 guarding a border (口): 'or', perhaps (或者).",
+        "es": "Arma 戈 que defiende una zona (口): «o» o tal vez (或者)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "级": {
+      "parts": "纟 + 及",
+      "note": {
+        "en": "纟 (silk thread) + 及 (jí): step, grade, or school level (年级).",
+        "es": "纟 «hilo» + 及 (jí): grado, nivel o curso (年级)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "急": {
+      "parts": "",
+      "note": {
+        "en": "Heart (心) squeezed at the bottom: anxious, urgent, or in a hurry (着急).",
+        "es": "Corazón (心) presionado abajo: apurado, urgente o nervioso (着急)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "加": {
+      "parts": "力 + 口",
+      "note": {
+        "en": "Effort (力) plus mouth/words (口): to add or increase (参加).",
+        "es": "Fuerza (力) más boca (口): sumar, añadir o participar (参加)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "假": {
+      "parts": "亻 + 叚",
+      "note": {
+        "en": "亻 (person) + 叚 (jiǎ): fake (jiǎ), or holiday/leave (jià, 放假).",
+        "es": "亻 «persona» + 叚 (jiǎ): falso (jiǎ) o vacaciones (jià, 放假)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "讲": {
+      "parts": "讠 + 井",
+      "note": {
+        "en": "讠 (speech) + 井 (jǐng): to speak, explain, or tell a story.",
+        "es": "讠 «palabra» + 井: hablar, explicar o contar."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "角": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of an animal horn: horn, corner, or tenth of a yuan.",
+        "es": "Dibujo de un cuerno: cuerno, esquina o décima de yuan."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "饺": {
+      "parts": "饣 + 交",
+      "note": {
+        "en": "饣 (food) gives the meaning and 交 (jiāo) hints at jiǎo: dumpling (饺子).",
+        "es": "饣 «comida» da el sentido y 交 (jiāo) sugiere jiǎo: empanadilla (饺子)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "节": {
+      "parts": "艹 + 卩",
+      "note": {
+        "en": "艹 (plant/bamboo) + 卩 (jié): joint, section, or festival (节日).",
+        "es": "艹 «planta» + 卩 (jié): nudo de bambú, tramo o fiesta (节日)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "结": {
+      "parts": "纟 + 吉",
+      "note": {
+        "en": "纟 (thread) + 吉 (jí): to tie a knot, bear fruit, or finish (结束).",
+        "es": "纟 «hilo» + 吉 (jí): anudar, dar fruto o terminar (结束)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "借": {
+      "parts": "亻 + 昔",
+      "note": {
+        "en": "亻 (person) + 昔: to borrow or lend.",
+        "es": "亻 «persona» + 昔: pedir prestado o prestar."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "斤": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of an axe head: traditional unit of weight (500 grams).",
+        "es": "Dibujo de la hoja de un hacha: medida de peso tradicional (500 g)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "净": {
+      "parts": "冫 + 争",
+      "note": {
+        "en": "冫 (ice/coolness) + 争 (zhēng): clean, pure (干净).",
+        "es": "冫 «hielo» + 争: limpio o puro (干净)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "久": {
+      "parts": "",
+      "note": {
+        "en": "Stretched step trailing behind: a long time (好久).",
+        "es": "Trazo alargado hacia atrás: mucho tiempo (好久)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "句": {
+      "parts": "勹 + 口",
+      "note": {
+        "en": "Wrap (勹) around a mouth (口): a phrase or sentence (句子).",
+        "es": "Envoltura (勹) alrededor de una boca (口): frase u oración (句子)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "卡": {
+      "parts": "上 + 下",
+      "note": {
+        "en": "Upper part 上 meeting lower part 下: stuck between two things, or card (卡).",
+        "es": "上 arriba unido a 下 abajo: atascado en medio, o tarjeta (卡)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "渴": {
+      "parts": "氵 + 曷",
+      "note": {
+        "en": "氵 (water) gives the meaning and 曷 hints at the sound: thirsty.",
+        "es": "氵 «agua» da el sentido y 曷 sugiere el sonido: tener sed."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "刻": {
+      "parts": "亥 + 刂",
+      "note": {
+        "en": "亥 (hài) + 刂 (knife): to carve, or a notch on a clock = quarter hour (一刻).",
+        "es": "亥 + 刂 «cuchillo»: tallar, o marca del reloj = cuarto de hora (一刻)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "空": {
+      "parts": "穴 + 工",
+      "note": {
+        "en": "穴 (cave/hollow space) + 工 (gōng -> kōng): empty, or sky/air (空气).",
+        "es": "穴 «cueva/hueco» + 工: vacío, o aire/cielo (空气)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "哭": {
+      "parts": "口 + 口 + 犬",
+      "note": {
+        "en": "Two mouths (口) above 犬: to cry or weep.",
+        "es": "Dos bocas (口) sobre 犬: llorar."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "礼": {
+      "parts": "",
+      "note": {
+        "en": "礻 (altar/ritual) on the left: etiquette, politeness, or gift (礼物).",
+        "es": "礻 «ritual/altar» a la izquierda: cortesía o regalo (礼物)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "李": {
+      "parts": "木 + 子",
+      "note": {
+        "en": "木 (tree) + 子 (seed/fruit): plum tree, and the common surname Lǐ.",
+        "es": "木 «árbol» + 子 «fruto»: ciruelo, y el apellido común Lǐ."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "力": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of a muscle or wooden plow: strength, force, or effort (努力).",
+        "es": "Dibujo de un músculo o arado: fuerza o esfuerzo (努力)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "练": {
+      "parts": "纟 + 东",
+      "note": {
+        "en": "纟 (thread) + 东: originally to boil silk soft, now to practice (练习).",
+        "es": "纟 «hilo» + 东: originalmente trabajar la seda, hoy practicar (练习)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "凉": {
+      "parts": "冫 + 京",
+      "note": {
+        "en": "冫 (ice) gives coolness and 京 (jīng) hints at liáng: cool or chilly.",
+        "es": "冫 «hielo» da el frescor y 京 sugiere el sonido: fresco."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "毛": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of fine hair or fur: hair, feather, or 0.1 yuan (毛).",
+        "es": "Dibujo de pelo o pluma: pelo, pluma o décima de yuan (毛)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "目": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of an eye turned upright: eye, or item/list (节目, 目前).",
+        "es": "Dibujo de un ojo puesto en vertical: ojo, o programa/punto (节目, 目前)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "南": {
+      "parts": "",
+      "note": {
+        "en": "Single shape with 十 at the top: south.",
+        "es": "Forma unitaria con 十 arriba: el sur."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "难": {
+      "parts": "又 + 隹",
+      "note": {
+        "en": "Hand (又) trying to catch a bird (隹): difficult, hard (难).",
+        "es": "Mano (又) que intenta atrapar un pájaro (隹): difícil (难)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "努": {
+      "parts": "奴 + 力",
+      "note": {
+        "en": "奴 (nú) gives the sound and 力 (strength) the meaning: to strive (努力).",
+        "es": "奴 (nú) da el sonido y 力 «fuerza» el sentido: esforzarse (努力)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "怕": {
+      "parts": "忄 + 白",
+      "note": {
+        "en": "忄 (heart) gives fear and 白 hints at pà: to fear, be afraid.",
+        "es": "忄 «corazón» da el miedo y 白 sugiere pà: temer o tener miedo."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "胖": {
+      "parts": "月 + 半",
+      "note": {
+        "en": "月 (body/flesh) + 半 (bàn -> pàng): plump or overweight.",
+        "es": "月 «cuerpo» + 半: gordo o robusto."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "片": {
+      "parts": "",
+      "note": {
+        "en": "Half of a split wooden log (木): slice, sheet, or photo (照片).",
+        "es": "Mitad de un tronco partido: lámina, rebanada o foto (照片)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "平": {
+      "parts": "",
+      "note": {
+        "en": "Balanced crossbar and symmetrical dots: flat, level, calm, or equal (平时).",
+        "es": "Barra nivelada y puntos simétricos: plano, tranquilo o igual (平时)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "瓶": {
+      "parts": "并 + 瓦",
+      "note": {
+        "en": "并 (bìng -> píng) gives the sound and 瓦 (earthenware jar) the meaning: bottle.",
+        "es": "并 da el sonido y 瓦 «vasija de barro» el sentido: botella."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "其": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of a winnowing basket over a stand: used in 其他 ('other') and 其实.",
+        "es": "Dibujo de una cesta sobre una base: se usa en 其他 y 其实."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "汽": {
+      "parts": "氵 + 气",
+      "note": {
+        "en": "氵 (water) + 气 (air/steam): steam, vapor, or motor vehicle (汽车).",
+        "es": "氵 «agua» + 气 «vapor»: vapor o vehículo a motor (汽车)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "且": {
+      "parts": "",
+      "note": {
+        "en": "Layered tablet form: moreover, 'and' (而且).",
+        "es": "Forma de tablilla con divisiones: además (而且)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "轻": {
+      "parts": "",
+      "note": {
+        "en": "车 (vehicle) on the left: originally a light chariot, now 'light in weight' or young (年轻).",
+        "es": "车 «vehículo» a la izquierda: ligero de peso o joven (年轻)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "秋": {
+      "parts": "禾 + 火",
+      "note": {
+        "en": "Grain (禾) ripened like fire (火) in late summer: autumn.",
+        "es": "Espiga (禾) madurada por el calor/fuego (火): el otoño."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "求": {
+      "parts": "",
+      "note": {
+        "en": "Originally a fur coat; later borrowed for 'to seek, ask, or beg' (要求).",
+        "es": "Originalmente un abrigo de piel; hoy significa «pedir» o «buscar» (要求)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "区": {
+      "parts": "",
+      "note": {
+        "en": "Enclosure 匚 holding 乂: district, area, or zone.",
+        "es": "Cerco 匚 con 乂 dentro: zona, barrio o distrito."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "全": {
+      "parts": "人 + 王",
+      "note": {
+        "en": "All under a roof (人) with whole jade (王): whole, complete, all.",
+        "es": "Todo bajo un techo (人) sobre jade entero (王): completo o todo."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "如": {
+      "parts": "女 + 口",
+      "note": {
+        "en": "女 (woman) + 口 (mouth): as, like, or 'if' (如果, 比如).",
+        "es": "女 «mujer» + 口 «boca»: como o «si» (如果, 比如)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "伞": {
+      "parts": "",
+      "note": {
+        "en": "Picture of a spread canopy, ribs, and handle: umbrella.",
+        "es": "Imagen abierta de una tela, varillas y mango: paraguas."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "山": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of three mountain peaks: mountain or hill.",
+        "es": "Dibujo de tres picos de montaña: montaña o sierra."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "勺": {
+      "parts": "",
+      "note": {
+        "en": "Ladle (勹) holding a drop (丶) inside: spoon or scoop (勺子).",
+        "es": "Cucharón (勹) con una gota (丶) dentro: cuchara (勺子)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "声": {
+      "parts": "",
+      "note": {
+        "en": "Simplified from an ancient stone chime: sound, voice, or tone (声音).",
+        "es": "Forma simplificada de un carillón de piedra: sonido o voz (声音)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "实": {
+      "parts": "宀 + 头",
+      "note": {
+        "en": "Wealth/goods filled inside a house (宀): real, solid, true (其实, 实在).",
+        "es": "Algo lleno bajo un techo (宀): real, verdadero o sólido (其实)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "适": {
+      "parts": "舌 + 辶",
+      "note": {
+        "en": "辶 (walk/reach) + 舌 (shé -> shì): suitable, fitting, or comfortable (合适).",
+        "es": "辶 «caminar» + 舌: adecuado o cómodo (合适)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "收": {
+      "parts": "",
+      "note": {
+        "en": "Hand/action 攵 on the right: to receive, collect, or harvest.",
+        "es": "Acción manual 攵 a la derecha: recibir, recoger o guardar."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "受": {
+      "parts": "",
+      "note": {
+        "en": "Top and bottom hands passing an object: to receive or endure.",
+        "es": "Dos manos pasando algo en el medio: recibir o soportar."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "树": {
+      "parts": "木 + 对",
+      "note": {
+        "en": "木 (tree/wood) gives the meaning and 对 hints at the character: tree.",
+        "es": "木 «árbol» da el sentido y 对 acompaña a la derecha: árbol."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "特": {
+      "parts": "牜 + 寺",
+      "note": {
+        "en": "牜 (cow/ox) + 寺 (sì): special, particular (特别).",
+        "es": "牜 «vaca/buey» + 寺: especial o particular (特别)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "挺": {
+      "parts": "扌 + 廷",
+      "note": {
+        "en": "扌 (hand) + 廷 (tíng): straight, upright, or colloquial 'quite' (挺好).",
+        "es": "扌 «mano» + 廷 (tíng): erguido, o «bastante» (挺好)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "图": {
+      "parts": "囗 + 冬",
+      "note": {
+        "en": "A framed boundary (囗) around 冬: picture, map, or plan (地图, 图书馆).",
+        "es": "Marco (囗) alrededor de 冬: dibujo, mapa o libro (地图, 图书馆)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "闻": {
+      "parts": "门 + 耳",
+      "note": {
+        "en": "An ear (耳) listening at a door (门): to hear (新闻) or to smell.",
+        "es": "Una oreja (耳) escuchando en la puerta (门): oír (新闻) u oler."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "务": {
+      "parts": "夂 + 力",
+      "note": {
+        "en": "夂 (step/action) over 力 (effort): affair, duty, or service (服务).",
+        "es": "夂 «paso» sobre 力 «esfuerzo»: tarea, asunto o servicio (服务)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "物": {
+      "parts": "牜 + 勿",
+      "note": {
+        "en": "牜 (ox, the classic valuable thing) + 勿 (wù): thing or object (动物, 礼物).",
+        "es": "牜 «buey» + 勿 (wù): cosa, ser u objeto (动物, 礼物)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "夏": {
+      "parts": "",
+      "note": {
+        "en": "Person under the summer heat with 夂 below: summer (夏天).",
+        "es": "Persona bajo el calor con 夂 abajo: el verano (夏天)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "相": {
+      "parts": "木 + 目",
+      "note": {
+        "en": "An eye (目) looking closely at a tree (木): mutual, each other, or look (照相).",
+        "es": "Un ojo (目) que observa un árbol (木): mutuo, aspecto o foto (照相)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "香": {
+      "parts": "禾 + 日",
+      "note": {
+        "en": "Fragrant grain (禾) ripening over 日: sweet-smelling or fragrant (香蕉).",
+        "es": "Grano (禾) sobre 日: aromático o fragante (香蕉)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "响": {
+      "parts": "口 + 向",
+      "note": {
+        "en": "口 (mouth/sound) + 向 (xiǎng): to make a sound, loud, or influence (影响).",
+        "es": "口 «boca/sonido» + 向 (xiǎng): sonar, fuerte o influir (影响)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "向": {
+      "parts": "",
+      "note": {
+        "en": "Window opening in a house wall: facing toward, direction.",
+        "es": "Ventana abierta en un muro: hacia, dirección."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "心": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of a heart: heart, mind, or feelings (关心, 开心).",
+        "es": "Dibujo de un corazón: corazón, ánimo o centro (关心, 开心)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "信": {
+      "parts": "亻 + 言",
+      "note": {
+        "en": "A person (亻) standing by their words (言): trust, believe, or letter.",
+        "es": "Una persona (亻) fiel a su palabra (言): creer, confiar o carta."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "行": {
+      "parts": "彳 + 亍",
+      "note": {
+        "en": "Drawing of a crossroads: to walk, 'all right' (xíng), or bank (háng, 银行).",
+        "es": "Dibujo de un cruce de calles: caminar, «está bien» (xíng) o banco (银行)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "须": {
+      "parts": "彡 + 页",
+      "note": {
+        "en": "Hair (彡) on a face/head (页): originally beard, now 'must' (必须).",
+        "es": "Pelo (彡) en el rostro/cabeza (页): barba en origen, hoy «tener que» (必须)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "选": {
+      "parts": "先 + 辶",
+      "note": {
+        "en": "辶 (walk) + 先 (xiān -> xuǎn): to choose or select (选择).",
+        "es": "辶 «caminar» + 先: elegir o seleccionar (选择)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "牙": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of interlocking molars: tooth (刷牙).",
+        "es": "Dibujo de muelas encajadas: diente o muela (刷牙)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "言": {
+      "parts": "",
+      "note": {
+        "en": "Sound lines rising from a mouth (口): speech or words (语言).",
+        "es": "Ondas que salen de la boca (口): palabra o habla (语言)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "羊": {
+      "parts": "",
+      "note": {
+        "en": "Horns, ears, and body seen head-on: sheep or goat.",
+        "es": "Cuernos, orejas y cuerpo vistos de frente: oveja o cabra."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "阳": {
+      "parts": "阝 + 日",
+      "note": {
+        "en": "阝 (hill) + 日 (sun): the sunny side, sun (太阳).",
+        "es": "阝 «ladera» + 日 «sol»: lado soleado, el sol (太阳)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "养": {
+      "parts": "",
+      "note": {
+        "en": "Top comes from 羊 (sheep): to raise, keep pets, or care for.",
+        "es": "La parte superior viene de 羊 «oveja»: criar, cuidar o tener mascotas."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "业": {
+      "parts": "",
+      "note": {
+        "en": "Originally a notched board for bells: work, trade, or studies (作业).",
+        "es": "Originalmente una tabla tallada para colgar campanas: oficio, estudios (作业)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "页": {
+      "parts": "",
+      "note": {
+        "en": "Originally a head; now also page or sheet (一页).",
+        "es": "Originalmente cabeza; hoy también página u hoja (一页)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "音": {
+      "parts": "立 + 日",
+      "note": {
+        "en": "Related to 言 (speech) with a mark inside: sound or music (音乐).",
+        "es": "Pariente de 言 «habla» con un trazo extra: sonido o música (音乐)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "饮": {
+      "parts": "饣 + 欠",
+      "note": {
+        "en": "Person with open mouth (欠) taking food/liquid (饣): to drink (饮料).",
+        "es": "Persona con la boca abierta (欠) y comida/bebida (饣): beber (饮料)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "应": {
+      "parts": "",
+      "note": {
+        "en": "Simplified under 广: to respond, or 'ought to' (应该).",
+        "es": "Simplificado bajo 广: responder, o «deber» (应该)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "用": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of a wooden bucket or frame: to use (用).",
+        "es": "Dibujo de un cubo o armazón: usar o emplear."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "又": {
+      "parts": "",
+      "note": {
+        "en": "Drawing of a right hand: 'again' (for past/repeated actions).",
+        "es": "Dibujo de una mano derecha: «otra vez / además»."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "于": {
+      "parts": "",
+      "note": {
+        "en": "Simple stroke frame: at, in, than, or regarding (关于).",
+        "es": "Estructura simple: en, a, respecto a (关于)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "育": {
+      "parts": "",
+      "note": {
+        "en": "Bottom 月 (flesh/child) with 云-like top: to raise or educate (体育).",
+        "es": "Base 月 con parte superior de nube: criar o educar (体育)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "咱": {
+      "parts": "口 + 自",
+      "note": {
+        "en": "口 (mouth/speech) + 自 (self): colloquial 'we / us' including the listener (咱们).",
+        "es": "口 «boca» + 自 «uno mismo»: «nosotros» incluyendo a quien escucha (咱们)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "张": {
+      "parts": "弓 + 长",
+      "note": {
+        "en": "弓 (bow) + 长 (cháng -> zhāng): to stretch open, or measure word for flat sheets.",
+        "es": "弓 «arco» + 长: tensar, abrir, o clasificador de hojas y objetos planos."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "者": {
+      "parts": "",
+      "note": {
+        "en": "Top over 日: 'the one who / thing that' (或者, 记者).",
+        "es": "Parte superior sobre 日: «quien / aquello que» (或者, 记者)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "直": {
+      "parts": "",
+      "note": {
+        "en": "An eye (目-like frame) looking straight ahead: straight, direct (一直).",
+        "es": "Ojo mirando en línea recta: recto, directo o continuo (一直)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "纸": {
+      "parts": "纟 + 氏",
+      "note": {
+        "en": "纟 (fiber/silk) gives the material and 氏 (shì -> zhǐ) hints at the sound: paper.",
+        "es": "纟 «fibra» da el material y 氏 sugiere el sonido zhǐ: papel."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "种": {
+      "parts": "禾 + 中",
+      "note": {
+        "en": "禾 (grain) + 中 (zhōng): seed or kind/type (zhǒng), and to plant (zhòng).",
+        "es": "禾 «grano» + 中 (zhōng): semilla o clase (zhǒng), y plantar (zhòng)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "重": {
+      "parts": "",
+      "note": {
+        "en": "Vertical axle through stacked layers: heavy (zhòng, 重要), or to repeat (chóng).",
+        "es": "Eje vertical por varias capas: pesado o importante (zhòng, 重要), o repetir."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "主": {
+      "parts": "丶 + 王",
+      "note": {
+        "en": "Flame (丶) above an oil-lamp stand (王): host, owner, or main (主要).",
+        "es": "Llama (丶) sobre un candelero (王): dueño, anfitrión o principal (主要)."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
+    },
+    "助": {
+      "parts": "且 + 力",
+      "note": {
+        "en": "且 gives a sound hint and 力 (strength) the meaning: to help or assist (帮助).",
+        "es": "且 aporta un sonido afín y 力 «fuerza» el sentido: ayudar (帮助)."
+      },
+      "radicalMeaningful": true,
+      "review": "pending"
+    },
+    "总": {
+      "parts": "",
+      "note": {
+        "en": "All gathered above the heart (心): always (总是), or overall/gather.",
+        "es": "Todo reunido sobre el corazón (心): siempre (总是) o en conjunto."
+      },
+      "radicalMeaningful": false,
+      "review": "pending"
     }
   }
 }

@@ -1906,9 +1906,10 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `g25-3-3.2.1-1-example-2` 这杯茶不冷不热，很好喝。
 - `g25-3-3.2.1-1-example-3` 你吃得不多不少，很好。
 - `h3-u04-l3-s1` 我喜欢吃鸡。
-- `h3-u04-l3-s2` 我喜欢吃西瓜和香蕉。
-- `h3-u04-l3-s3` 你吃糖吗？
-- `h3-u04-l3-s4` 我今天晚上吃方便面。
+- `h3-u04-l3-s2` 我喜欢吃饺子。
+- `h3-u04-l3-s3` 我喜欢吃西瓜和香蕉。
+- `h3-u04-l3-s4` 你吃糖吗？
+- `h3-u04-l3-s5` 我今天晚上吃方便面。
 - `h3-u04-l4-s1` 桌子上有一个盘子。
 - `h3-u04-l4-s2` 筷子在桌子上。
 - `h3-u04-l4-s3` 请给我一个勺子。
@@ -2733,7 +2734,8 @@ Check meaning, idiomatic wording, pinyin and the Spanish and English translation
 - `h3-u14-l4-s1` 这个西瓜两公斤。
 - `h3-u14-l4-s2` 一斤苹果多少钱？
 - `h3-u14-l4-s3` 这个五毛钱。
-- `h3-u14-l4-s4` 我买了两斤香蕉。
+- `h3-u14-l4-s4` 那个五角钱。
+- `h3-u14-l4-s5` 我买了两斤香蕉。
 - `h3-u14-l5-s1` 他写了一封邮件。
 - `h3-u14-l5-s2` 这种水果很甜。
 - `h3-u14-l5-s3` 这一段课文很长。

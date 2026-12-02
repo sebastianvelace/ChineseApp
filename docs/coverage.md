@@ -8,7 +8,7 @@ Vocabulary and grammar rows are new material per level. Reading characters are c
 |---|---:|---:|---:|---:|---:|---:|
 | HSK 1 | 300/300 (100.0%) | 300/300 (100.0%) | 246/246 (100.0%) | 100/100 (100.0%) | 100/100 (100.0%) | 70/70 (100.0%) |
 | HSK 2 | 204/204 (100.0%) | 204/204 (100.0%) | 371/371 (100.0%) | 100/100 (100.0%) | 100/100 (100.0%) | 78/78 (100.0%) |
-| HSK 3 | 507/507 (100.0%) | 507/507 (100.0%) | 655/655 (100.0%) | 250/250 (100.0%) | 100/250 (40.0%) | 96/96 (100.0%) |
+| HSK 3 | 507/507 (100.0%) | 507/507 (100.0%) | 655/655 (100.0%) | 250/250 (100.0%) | 250/250 (100.0%) | 96/96 (100.0%) |
 | Everyday (HSK 1) | 300/300 (100.0%) | 300/300 (100.0%) | 246/246 (100.0%) | 100/100 (100.0%) | 100/100 (100.0%) | 70/70 (100.0%) |
 
 The first two levels share 100 writing characters. HSK 3 adds 150.
@@ -46,7 +46,7 @@ Exact simplified spelling overlap with the lexicon, per level.
 - Vocabulary without a canonical introduction (0). None.
 - Reading characters missing from taught vocabulary (0). None.
 - Writing characters without stroke assets (0). None.
-- Writing characters without a verified exercise and asset (150). 安、把、般、板、办、饱、报、北、被、必、变、冰、才、参、草、层、查、差、成、城、除、处、春、答、带、单、当、灯、典、调、定、丢、冬、段、而、耳、发、法、方、放、风、复、该、干、刚、更、共、故、瓜、海、合、河、护、化、换、活、或、级、急、加、假、讲、角、饺、节、结、借、斤、净、久、句、卡、渴、刻、空、哭、礼、李、力、练、凉、马、毛、目、南、难、努、怕、胖、片、平、瓶、其、汽、且、轻、秋、求、区、全、如、伞、山、勺、声、实、适、收、受、树、特、挺、图、闻、务、物、夏、相、香、响、向、心、信、行、须、选、牙、言、羊、阳、养、业、页、音、饮、应、用、又、于、育、咱、张、者、直、纸、种、重、主、助、总
+- Writing characters without a verified exercise and asset (0). None.
 - Grammar points without complete evidence (0). None.
 
 ### Duplicate introductions
