@@ -1,10 +1,11 @@
 import hsk1Mocks from "@/content/exams/hsk1-mocks.json";
 import hsk2Mocks from "@/content/exams/hsk2-mocks.json";
 import hsk3Mocks from "@/content/exams/hsk3-mocks.json";
-import { allUnits, contentTokens, findLesson, getDialogue, getLearnable, getSentence, learnableByHanzi, teachingLocations } from "./content";
+import { allUnits, contentTokens, courseUnits, findLesson, getDialogue, getLearnable, getSentence, isName, learnableByHanzi, teachingLocations } from "./content";
 import { getGrammarPoint } from "./grammar";
+import { sentenceWordIds } from "./lesson-score";
 import { shuffle } from "./shuffle";
-import type { Localized, MandarinText, Unit } from "./types";
+import type { Localized, MandarinText, Token, Unit } from "./types";
 
 export const HSK1_SECTIONS = [
   "listen-image", "listen-text", "listen-dialogue", "listen-question",
@@ -335,37 +336,224 @@ function lexicalChoice(text: string): MandarinText | undefined {
 }
 
 /** Unit checkpoints reuse dialogue lines and cloze items from the vocabulary of that unit. */
+function unitKnownIds(unitId: string): Set<string> {
+  const known = new Set<string>();
+  for (const row of courseUnits(unitId)) {
+    for (const lesson of row.lessons) {
+      for (const id of [...lesson.targetWordIds, ...lesson.supportTargetIds]) known.add(id);
+    }
+    if (row.id === unitId) break;
+  }
+  return known;
+}
+
+function sentenceWithinKnown(text: { tokens?: readonly Token[] }, known: ReadonlySet<string>): boolean {
+  if (!text.tokens?.length) return false;
+  for (const token of text.tokens) {
+    const id = token.wordId ?? token.supportId;
+    if (id && !isName(token.text) && !known.has(id)) return false;
+  }
+  return true;
+}
+
+type ExamSentence = MandarinText & { id: string; translation: Localized };
+
+function pickLabelAlternatives(target: ExamSentence, pool: readonly ExamSentence[], seed: string): LabelChoice[] | null {
+  const seenEs = new Set<string>([target.translation.es]);
+  const seenEn = new Set<string>([target.translation.en]);
+  const distractors: LabelChoice[] = [];
+  for (const candidate of shuffle([...pool], seed)) {
+    if (candidate.hanzi === target.hanzi) continue;
+    if (seenEs.has(candidate.translation.es) || seenEn.has(candidate.translation.en)) continue;
+    seenEs.add(candidate.translation.es);
+    seenEn.add(candidate.translation.en);
+    distractors.push({ label: candidate.translation, reveal: { hanzi: candidate.hanzi, pinyin: candidate.pinyin } });
+    if (distractors.length === 2) break;
+  }
+  if (distractors.length < 2) return null;
+  const right: LabelChoice = { label: target.translation, reveal: { hanzi: target.hanzi, pinyin: target.pinyin } };
+  const choices = shuffle([right, ...distractors], seed);
+  return choices;
+}
+
+function clozeToExamItem(
+  unit: Unit,
+  pointId: string,
+  known: ReadonlySet<string>,
+  exercise: { sentenceId: string; blankAt: number; options: string[] },
+): ExamItem | null {
+  const sentence = getSentence(exercise.sentenceId);
+  if (!sentence || !sentenceWithinKnown(sentence, known)) return null;
+  const tokens = contentTokens(sentence);
+  const target = tokens[exercise.blankAt];
+  if (!target) return null;
+  const choices = shuffle(exercise.options, `${unit.id}:${pointId}:${exercise.sentenceId}`).flatMap((option) => {
+    const matchedToken = tokens.find(({ text }) => text === option);
+    const id = matchedToken?.wordId ?? matchedToken?.supportId;
+    const candidate = lexicalChoice(id ?? option);
+    if (candidate && known.has(learnableByHanzi(candidate.hanzi)?.id ?? "")) return [candidate];
+    if (matchedToken && sentenceWithinKnown({ tokens: [matchedToken] }, known)) {
+      return [{ hanzi: matchedToken.text, pinyin: matchedToken.pinyin ?? "" }];
+    }
+    return [];
+  });
+  if (choices.length !== 3 || new Set(choices.map((c) => c.hanzi)).size !== 3) return null;
+  const answer = choices.findIndex((choice) => choice.hanzi === target.text);
+  if (answer < 0) return null;
+  const wordId = target.wordId ?? target.supportId;
+  return {
+    prompt: sentence,
+    blankAt: exercise.blankAt,
+    choices,
+    answer,
+    wordIds: wordId ? [wordId] : [],
+    grammarIds: [pointId],
+  };
+}
+
+function unitExamLevel(unit: Unit): 1 | 2 | 3 | undefined {
+  if (unit.trackId !== "hsk") return undefined;
+  if (unit.levelId === "hsk3-2025") return 3;
+  if (unit.levelId === "hsk2-2025") return 2;
+  return 1;
+}
+
+/**
+ * Comprehensive unit test across listening, grammar clozes (main + extra points),
+ * and sentence comprehension covering every lesson in the unit.
+ */
 export function buildUnitExam(unit: Unit): Exam {
   const title = unit.title;
-  const lines = getDialogue(unit.review.dialogueId)?.lines ?? [];
-  const available = unit.lessons.flatMap((lesson) => lesson.sentenceIds.flatMap((id) => getSentence(id) ?? []));
-  // The choices are what the line means, in the learner's language: hanzi and pinyin would let them read the answer.
-  const listening: ExamItem[] = lines.slice(0, 2).map((line, index) => {
-    const alternatives = [...new Map(available.filter(({ hanzi, translation }) => hanzi !== line.hanzi && translation.es !== line.translation.es && translation.en !== line.translation.en)
-      .map((sentence) => [sentence.translation.es, sentence])).values()];
-    const asChoice = (sentence: { hanzi: string; pinyin: string; translation: Localized }): LabelChoice => ({ label: sentence.translation, reveal: { hanzi: sentence.hanzi, pinyin: sentence.pinyin } });
-    const right = asChoice(line);
-    const choices = shuffle([right, ...shuffle(alternatives, line.id).slice(0, 2).map(asChoice)], `${unit.id}:${index}`);
-    return { transcript: line, choices, answer: choices.indexOf(right) };
+  const hskLevel = unitExamLevel(unit);
+  const known = unitKnownIds(unit.id);
+  const lines = (getDialogue(unit.review.dialogueId)?.lines ?? []).filter((line) => sentenceWithinKnown(line, known));
+  const lessonSentences = unit.lessons.map((lesson) => ({
+    lesson,
+    sentences: lesson.sentenceIds.flatMap((id) => {
+      const s = getSentence(id);
+      return s && sentenceWithinKnown(s, known) ? [s] : [];
+    }),
+  }));
+  const reviewSentences = unit.review.sentenceIds.flatMap((id) => {
+    const s = getSentence(id);
+    return s && sentenceWithinKnown(s, known) ? [s] : [];
   });
-  const reading: ExamItem[] = unit.lessons.flatMap((lesson) => {
-    const point = lesson.grammarPointId ? getGrammarPoint(lesson.grammarPointId) : undefined;
-    return (point?.exercises ?? []).filter((exercise) => exercise.type === "cloze").slice(0, 1).flatMap((exercise): ExamItem[] => {
-      const sentence = getSentence(exercise.sentenceId);
-      if (!sentence) return [];
-      const target = contentTokens(sentence)[exercise.blankAt];
-      const choices = shuffle(exercise.options, exercise.sentenceId).flatMap((option) => {
-        const id = contentTokens(sentence).find(({ text }) => text === option);
-        const candidate = lexicalChoice(id?.wordId ?? id?.supportId ?? option);
-        return [candidate ?? { hanzi: option, pinyin: id?.pinyin ?? "" }];
-      });
-      return [{ prompt: sentence, blankAt: exercise.blankAt, choices,
-        answer: choices.findIndex((choice) => choice.hanzi === target.text), wordIds: [target.wordId ?? target.supportId ?? ""].filter(Boolean) }];
-    });
-  }).slice(0, 3);
+  const poolByHanzi = new Map<string, ExamSentence>();
+  for (const row of [...lines, ...lessonSentences.flatMap((x) => x.sentences), ...reviewSentences]) {
+    if (!poolByHanzi.has(row.hanzi)) poolByHanzi.set(row.hanzi, row);
+  }
+  const pool = [...poolByHanzi.values()];
 
-  return { id: `checkpoint-${unit.id}`, title, sections: [
-    { type: "listen-text", items: listening },
-    { type: "read-gap", items: reading },
-  ] };
+  const listenPool: ExamSentence[] = [];
+  const seenListen = new Set<string>();
+  const pushListen = (row: ExamSentence) => {
+    if (seenListen.has(row.hanzi)) return;
+    seenListen.add(row.hanzi);
+    listenPool.push(row);
+  };
+  for (const line of lines.slice(0, 3)) pushListen(line);
+  for (const { sentences } of lessonSentences) {
+    if (listenPool.length >= 4) break;
+    if (sentences[0]) pushListen(sentences[0]);
+  }
+  const listening: ExamItem[] = [];
+  for (let i = 0; i < listenPool.length && listening.length < 4; i += 1) {
+    const line = listenPool[i]!;
+    const choices = pickLabelAlternatives(line, pool, `${unit.id}:listen:${i}`);
+    if (!choices) continue;
+    const answer = choices.findIndex((choice) => "reveal" in choice && choice.reveal.hanzi === line.hanzi);
+    if (answer < 0) continue;
+    listening.push({
+      transcript: line,
+      choices,
+      answer,
+      wordIds: line.tokens ? sentenceWordIds(line.tokens) : [],
+    });
+  }
+
+  // Grammar clozes across ALL lessons (primary + extra grammar points), round-robin so every lesson shows up.
+  const readGap: ExamItem[] = [];
+  const coveredLessons = new Set<string>();
+  const usedReadSentences = new Set<string>();
+  const maxGap = Math.max(6, unit.lessons.length);
+  const perLessonClozes = lessonSentences.map(({ lesson }) => {
+    const pointIds = [lesson.grammarPointId, ...(lesson.extraGrammarPointIds ?? [])].filter((id): id is string => Boolean(id));
+    const candidates: { pointId: string; item: ExamItem }[] = [];
+    for (const pointId of pointIds) {
+      const point = getGrammarPoint(pointId);
+      for (const ex of (point?.exercises ?? []).filter((row) => row.type === "cloze")) {
+        const item = clozeToExamItem(unit, pointId, known, ex);
+        if (item) candidates.push({ pointId, item });
+      }
+    }
+    return { lessonId: lesson.id, candidates };
+  });
+
+  // Pass 1: at most 1 cloze per grammar point in round-robin passes so no single lesson dominates.
+  const seenPoints = new Set<string>();
+  let passAdded = true;
+  while (readGap.length < maxGap && passAdded) {
+    passAdded = false;
+    for (const entry of perLessonClozes) {
+      if (readGap.length >= maxGap) break;
+      const next = entry.candidates.find(
+        (c) => !seenPoints.has(c.pointId) && !usedReadSentences.has(c.item.prompt!.hanzi),
+      );
+      if (!next) continue;
+      seenPoints.add(next.pointId);
+      usedReadSentences.add(next.item.prompt!.hanzi);
+      coveredLessons.add(entry.lessonId);
+      readGap.push(next.item);
+      passAdded = true;
+    }
+  }
+  // Pass 2: if total gap questions < 5 and there are still unused valid clozes, add second examples.
+  for (const entry of perLessonClozes) {
+    if (readGap.length >= 5) break;
+    for (const c of entry.candidates) {
+      if (readGap.length >= 5) break;
+      if (usedReadSentences.has(c.item.prompt!.hanzi)) continue;
+      usedReadSentences.add(c.item.prompt!.hanzi);
+      coveredLessons.add(entry.lessonId);
+      readGap.push(c.item);
+    }
+  }
+
+  // Sentence comprehension covering every lesson not already tested by read-gap (and padding short units to >= 6 reading items).
+  const readMeaning: ExamItem[] = [];
+  const readingTarget = Math.max(6, Math.min(8, unit.lessons.length + 2));
+  const addMeaningForSentence = (sentence: ExamSentence, lessonGrammarId?: string) => {
+    const choices = pickLabelAlternatives(sentence, pool, `${unit.id}:read:${sentence.id}`);
+    if (!choices) return false;
+    const answer = choices.findIndex((choice) => "reveal" in choice && choice.reveal.hanzi === sentence.hanzi);
+    if (answer < 0) return false;
+    usedReadSentences.add(sentence.hanzi);
+    readMeaning.push({
+      prompt: { hanzi: sentence.hanzi, pinyin: sentence.pinyin, tokens: sentence.tokens },
+      choices,
+      answer,
+      wordIds: sentence.tokens ? sentenceWordIds(sentence.tokens) : [],
+      ...(lessonGrammarId ? { grammarIds: [lessonGrammarId] } : {}),
+    });
+    return true;
+  };
+
+  for (const { lesson, sentences } of lessonSentences) {
+    if (coveredLessons.has(lesson.id)) continue;
+    const picked = sentences.find((s) => !usedReadSentences.has(s.hanzi) && !seenListen.has(s.hanzi))
+      ?? sentences.find((s) => !usedReadSentences.has(s.hanzi))
+      ?? sentences[0];
+    if (picked && addMeaningForSentence(picked, lesson.grammarPointId)) coveredLessons.add(lesson.id);
+  }
+  for (const { lesson, sentences } of lessonSentences) {
+    if (readGap.length + readMeaning.length >= readingTarget) break;
+    const picked = sentences.find((s) => !usedReadSentences.has(s.hanzi) && !seenListen.has(s.hanzi))
+      ?? sentences.find((s) => !usedReadSentences.has(s.hanzi));
+    if (picked) addMeaningForSentence(picked, lesson.grammarPointId);
+  }
+
+  const sections: Section[] = [{ type: "listen-text", items: listening }];
+  if (readGap.length > 0) sections.push({ type: "read-gap", items: readGap });
+  if (readMeaning.length > 0) sections.push({ type: "read-question", items: readMeaning });
+  return { id: `checkpoint-${unit.id}`, ...(hskLevel ? { hskLevel } : {}), title, sections };
 }

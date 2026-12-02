@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Volume2, X } from "lucide-react";
+import { Check, ChevronLeft, Volume2, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { SpeechButton } from "@/components/SpeechButton";
@@ -335,29 +335,80 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
   const headingKey = row
     ? row.type === "listen-dialogue" && row.choices.every((choice) => !("picture" in choice))
       ? "exam.listen-dialogueText"
-      : `exam.${row.type}`
+      : row.type === "read-question" && !row.item.question && row.choices.every((choice) => "label" in choice)
+        ? "exam.read-meaning"
+        : `exam.${row.type}`
     : "";
 
+  useEffect(() => {
+    if (!attempt || !row) return;
+    if (attempt.phase !== "listening" && attempt.phase !== "reading") return;
+    function onKey(event: KeyboardEvent) {
+      if (event.metaKey || event.ctrlKey || event.altKey) return;
+      const target = event.target as HTMLElement | null;
+      if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA")) return;
+      if (!row || !attempt) return;
+      const digit = Number(event.key);
+      if (Number.isInteger(digit) && digit >= 1 && digit <= row.choices.length) {
+        event.preventDefault();
+        setSelection({ cursor: attempt.cursor, choice: digit - 1 });
+        return;
+      }
+      if (event.key === "Enter" && canContinue && target?.tagName !== "BUTTON") {
+        event.preventDefault();
+        next();
+      }
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
+
   return (
-    <main className="mx-auto max-w-3xl px-5 py-6">
-      <button type="button" className="btn-ghost" onClick={onExit}>{t("lesson.back")}</button>
-      <h1 className="mt-3 text-3xl font-bold">{exam.title[locale]}</h1>
+    <main className="mx-auto max-w-3xl px-5 py-6 md:px-8 md:py-8">
+      <div className="flex items-center justify-between gap-3">
+        <button
+          type="button"
+          className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line bg-surface px-4 py-2 text-sm font-semibold text-muted hover:border-line-strong hover:text-ink"
+          onClick={onExit}
+        >
+          <ChevronLeft size={18} aria-hidden /> {t("lesson.back")}
+        </button>
+      </div>
+      <h1 className="mt-4 text-3xl font-bold md:text-4xl">{exam.title[locale]}</h1>
 
       {!attempt ? (
-        <div className="mt-5 rounded-2xl bg-surface p-5 shadow-card">
-          <p>{t(
+        <div className="mt-5 rounded-2xl border border-line bg-surface p-5 shadow-card md:p-6">
+          <p className="text-base leading-relaxed md:text-lg">{t(
             checkpoint
               ? "exam.checkpointIntro"
               : counts.writing > 0
                 ? "exam.introWithWriting"
                 : "exam.intro",
-            { listening: counts.listening, reading: counts.reading, writing: counts.writing, minutes: timedMinutes.total },
+            {
+              listening: counts.listening,
+              reading: counts.reading,
+              writing: counts.writing,
+              minutes: timedMinutes.total,
+              percent: Math.round(passMark * 100),
+            },
           )}</p>
-          {voice !== "available" ? <p className="mt-3 text-muted">{t("exam.voice")}</p> : null}
-          <div className="mt-4 flex flex-wrap gap-3">
+          {voice !== "available" ? (
+            <p className="mt-3 rounded-xl bg-paper-sunken px-3.5 py-2.5 text-sm font-medium text-muted md:text-base">
+              {checkpoint
+                ? t("exam.voiceCheckpoint", { reading: counts.reading, percent: Math.round(passMark * 100) })
+                : t("exam.voice")}
+            </p>
+          ) : null}
+          <div className="mt-5 flex flex-wrap gap-3">
             {!checkpoint ? <button type="button" className="btn-primary" disabled={voice !== "available"} onClick={() => begin("timed")}>{t("exam.timed")}</button> : null}
-            <button type="button" className={checkpoint ? "btn-primary" : "btn-ghost"} disabled={voice !== "available"} onClick={() => begin("practice")}>{t(checkpoint ? "exam.beginCheckpoint" : "exam.practice")}</button>
-            <button type="button" className="btn-ghost" onClick={() => begin("reading")}>{t("exam.readingOnly")}</button>
+            {checkpoint && voice !== "available" ? (
+              <button type="button" className="btn-primary" onClick={() => begin("reading")}>{t("exam.beginCheckpointReading")}</button>
+            ) : (
+              <>
+                <button type="button" className={checkpoint ? "btn-primary" : "btn-ghost"} disabled={voice !== "available"} onClick={() => begin("practice")}>{t(checkpoint ? "exam.beginCheckpoint" : "exam.practice")}</button>
+                <button type="button" className="btn-ghost" onClick={() => begin("reading")}>{t("exam.readingOnly")}</button>
+              </>
+            )}
           </div>
         </div>
       ) : null}
@@ -395,7 +446,7 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
             />
           ) : (
             <>
-              <div className="mt-3 rounded-2xl bg-surface p-4">
+              <div className="mt-3 rounded-2xl border border-line bg-surface p-4 md:p-5">
                 {row.item.transcript ? <AudioCue text={row.item.transcript.hanzi} timed={attempt.mode === "timed"} /> : null}
                 {row.item.prompt ? <Prompt text={row.item.prompt} blankAt={row.item.blankAt} hidePinyin={hidePinyin} /> : null}
                 {row.item.question ? <div className="mt-4"><Prompt text={row.item.question} hidePinyin={hidePinyin} /></div> : null}
@@ -403,9 +454,9 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
               <div className="mt-4 grid gap-3 sm:grid-cols-2" role="group" aria-label={t("exam.choices")}>
                 {row.choices.map((choice, index) => (
                   <button key={index} type="button" aria-pressed={selected === index}
-                    className="flex min-h-16 items-center gap-3 rounded-xl border border-line bg-surface p-3 text-left aria-pressed:border-secondary aria-pressed:bg-secondary-soft"
+                    className="select-ease flex min-h-16 items-center gap-3 rounded-xl border-2 border-line bg-surface px-4 py-3.5 text-left text-base font-medium md:text-lg aria-pressed:border-secondary aria-pressed:bg-secondary-soft"
                     onClick={() => setSelection({ cursor: attempt.cursor, choice: index })}>
-                    <span className="font-semibold text-muted">{String.fromCharCode(65 + index)}</span>
+                    <span className="font-bold text-muted">{String.fromCharCode(65 + index)}</span>
                     <ChoiceView choice={choice} locale={locale} hidePinyin={hidePinyin} />
                   </button>
                 ))}
@@ -417,19 +468,20 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
       ) : null}
 
       {attempt && score ? (
-        <ExamResults exam={exam} attempt={attempt} score={score} locale={locale} checkpoint={checkpoint} passMark={passMark} unlocks={unlocks}
+        <ExamResults exam={exam} attempt={attempt} score={score} locale={locale} checkpoint={checkpoint} voiceAvailable={voice === "available"} passMark={passMark} unlocks={unlocks}
           onlyMistakes={onlyMistakes} onToggleMistakes={() => setOnlyMistakes((value) => !value)} onRetry={() => begin(attempt.mode)} onExit={onExit} />
       ) : null}
     </main>
   );
 }
 
-function ExamResults({ exam, attempt, score, locale, checkpoint, passMark, unlocks, onlyMistakes, onToggleMistakes, onRetry, onExit }: {
+function ExamResults({ exam, attempt, score, locale, checkpoint, voiceAvailable, passMark, unlocks, onlyMistakes, onToggleMistakes, onRetry, onExit }: {
   exam: Exam;
   attempt: ReturnType<typeof startExam>;
   score: Score;
   locale: Locale;
   checkpoint: boolean;
+  voiceAvailable: boolean;
   passMark: number;
   unlocks?: { order: number; title: Localized } | null;
   onlyMistakes: boolean;
@@ -441,7 +493,7 @@ function ExamResults({ exam, attempt, score, locale, checkpoint, passMark, unloc
   const rows = reviewExam(exam, attempt);
   const wrong = rows.filter((row) => !row.correct);
   const shown = onlyMistakes ? wrong : rows;
-  const graded = checkpoint && attempt.mode !== "reading";
+  const graded = checkpoint && (attempt.mode !== "reading" || !voiceAvailable);
   const passed = score.ratio >= passMark;
   const missing = answersToPass(score.correct, score.total, passMark);
   const estimates = examEstimatedScores(score);

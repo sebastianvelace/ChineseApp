@@ -147,14 +147,31 @@ test("the review lists every question with the pick and whether it was right", (
 
 test("reading-only mode numbers both active questions and review rows from 1 of reading total", () => {
   const exam = buildUnitExam(getUnit("h2-u01")!);
+  const total = examCounts(exam).reading;
+  assert.ok(total >= 5);
   let state = startExam(exam, "reading", 0);
-  assert.deepEqual(examPosition(exam, state), { current: 1, total: 3 });
+  assert.deepEqual(examPosition(exam, state), { current: 1, total });
   const items = examItems(exam);
   for (let i = state.cursor; i < items.length; i += 1) {
     state = advanceExam(exam, state, 0, items[i]!.item.answer);
   }
   const rows = reviewExam(exam, state);
-  assert.deepEqual(rows.map((row) => row.position), [1, 2, 3]);
+  assert.deepEqual(rows.map((row) => row.position), Array.from({ length: total }, (_, i) => i + 1));
+});
+
+test("unit exams include grammar, extra grammar points, listening and every lesson up to HSK 3", () => {
+  for (const unitId of ["h25-u01", "h2-u05", "h3-u01", "h3-u16"]) {
+    const unit = getUnit(unitId)!;
+    const exam = buildUnitExam(unit);
+    const counts = examCounts(exam);
+    assert.ok(counts.listening >= 4, `${unitId} listening=${counts.listening}`);
+    assert.ok(counts.reading >= 6, `${unitId} reading=${counts.reading}`);
+    assert.ok(counts.total >= 10, `${unitId} total=${counts.total}`);
+  }
+  const h3 = buildUnitExam(getUnit("h3-u01")!);
+  assert.equal(h3.hskLevel, 3);
+  const h2u05Grammar = new Set(examItems(buildUnitExam(getUnit("h2-u05")!)).flatMap((r) => r.item.grammarIds ?? []));
+  assert.ok(h2u05Grammar.size >= 5, "h2-u05 unit exam should cover both primary and extra grammar points");
 });
 
 test("the three HSK 2 mocks each have 60 tagged items across listening, reading and writing", () => {

@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { withChineseVoice } from "./helpers";
-import { buildUnitExam, examItems } from "@/lib/exam";
+import { buildUnitExam, examCounts, examItems } from "@/lib/exam";
 import { getUnit } from "@/lib/content";
 
 const UNIT = "h25-u01";
@@ -90,28 +90,28 @@ test("a closed unit says why", async ({ page }) => {
   await expect(page.getByText("Finish lesson 1 first").first()).toBeVisible();
 });
 
-test("reading-only HSK 2 unit exam numbers from 1 of 3 without DOM nesting warnings", async ({ page }) => {
+test("reading-only HSK 2 unit exam numbers from 1 of reading total without DOM nesting warnings", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (err) => errors.push(err.message));
   page.on("console", (msg) => {
     if (msg.type() === "error") errors.push(msg.text());
   });
+  const total = examCounts(buildUnitExam(getUnit("h2-u01")!)).reading;
   await page.goto("/app/test/h2-u01");
   await expect(async () => {
     await page.getByRole("button", { name: "Practice reading only" }).click();
     await expect(page.getByRole("group", { name: "Answer options" })).toBeVisible({ timeout: 1_000 });
   }).toPass({ timeout: 20_000 });
 
-  await expect(page.getByText("Question 1 of 3")).toBeVisible();
-  for (let i = 0; i < 3; i += 1) {
+  await expect(page.getByText(`Question 1 of ${total}`)).toBeVisible();
+  for (let i = 0; i < total; i += 1) {
     await page.getByRole("group", { name: "Answer options" }).getByRole("button").first().click();
     await page.getByRole("button", { name: "Continue", exact: true }).click();
   }
   await expect(page.getByRole("heading", { name: "Results" })).toBeVisible();
   const rows = page.locator("[data-review-row]");
-  await expect(rows).toHaveCount(3);
-  await expect(rows.nth(0)).toContainText("Question 1 of 3");
-  await expect(rows.nth(1)).toContainText("Question 2 of 3");
-  await expect(rows.nth(2)).toContainText("Question 3 of 3");
+  await expect(rows).toHaveCount(total);
+  await expect(rows.nth(0)).toContainText(`Question 1 of ${total}`);
+  await expect(rows.nth(total - 1)).toContainText(`Question ${total} of ${total}`);
   expect(errors).toEqual([]);
 });
