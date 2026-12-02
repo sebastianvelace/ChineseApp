@@ -284,7 +284,7 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
   const imeValue = imeDraft && imeDraft.cursor === attempt?.cursor ? imeDraft.value : "";
   const currentStrokeDraft = strokeDraft && strokeDraft.cursor === attempt?.cursor ? strokeDraft.answer : undefined;
   const score = attempt?.phase === "finished" ? scoreExam(exam, attempt) : undefined;
-  const hidePinyin = (exam.hskLevel ?? 1) >= 2 && attempt?.phase !== "reading";
+  const hidePinyin = (exam.hskLevel ?? 1) >= 3 ? true : (exam.hskLevel ?? 1) >= 2 && attempt?.phase !== "reading";
 
   useEffect(() => {
     if (attempt?.deadline == null) return;

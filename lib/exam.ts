@@ -1,5 +1,6 @@
 import hsk1Mocks from "@/content/exams/hsk1-mocks.json";
 import hsk2Mocks from "@/content/exams/hsk2-mocks.json";
+import hsk3Mocks from "@/content/exams/hsk3-mocks.json";
 import { allUnits, contentTokens, findLesson, getDialogue, getLearnable, getSentence, learnableByHanzi, teachingLocations } from "./content";
 import { getGrammarPoint } from "./grammar";
 import { shuffle } from "./shuffle";
@@ -92,6 +93,7 @@ export type Attempt = {
 
 /** Mock exams for a single HSK level (defaults to HSK 1 for existing callers). */
 export function mockExams(hskLevel = 1): readonly Exam[] {
+  if (hskLevel === 3) return hsk3Mocks.exams as Exam[];
   if (hskLevel === 2) return hsk2Mocks.exams as Exam[];
   if (hskLevel === 1) return hsk1Mocks.exams as Exam[];
   return [];
@@ -99,7 +101,7 @@ export function mockExams(hskLevel = 1): readonly Exam[] {
 
 /** All published mock exams across HSK levels. */
 export function allMockExams(): readonly Exam[] {
-  return [...(hsk1Mocks.exams as Exam[]), ...(hsk2Mocks.exams as Exam[])];
+  return [...(hsk1Mocks.exams as Exam[]), ...(hsk2Mocks.exams as Exam[]), ...(hsk3Mocks.exams as Exam[])];
 }
 
 export function getMockExam(id: string): Exam | undefined {
@@ -126,9 +128,12 @@ export function examCounts(exam: Exam): { listening: number; reading: number; wr
 }
 
 export function examTimedMinutes(exam: Exam): { listening: number; transfer: number; reading: number; writing: number; total: number } {
-  const defaults = (exam.hskLevel ?? 1) >= 2
-    ? { listening: 17, transfer: 3, reading: 25, writing: 10 }
-    : { listening: 12, transfer: 3, reading: 20, writing: 0 };
+  const level = exam.hskLevel ?? 1;
+  const defaults = level >= 3
+    ? { listening: 23, transfer: 3, reading: 30, writing: 20 }
+    : level === 2
+      ? { listening: 17, transfer: 3, reading: 25, writing: 10 }
+      : { listening: 12, transfer: 3, reading: 20, writing: 0 };
   const listening = listeningCount(exam) ? (exam.timings?.listening ?? defaults.listening) : 0;
   const transfer = listeningCount(exam) && readingCount(exam) ? (exam.timings?.transfer ?? defaults.transfer) : 0;
   const reading = readingCount(exam) ? (exam.timings?.reading ?? defaults.reading) : 0;
