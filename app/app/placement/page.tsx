@@ -47,20 +47,22 @@ function Placement() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const requestedLevel = Number(searchParams.get("level") ?? "1") || 1;
+  const gateLevel = requestedLevel >= 3 ? 3 : 2;
   const { track, setTrack, locale, passUnits, pinyinFor } = useProgress();
   const effectiveTrack = requestedLevel >= 2 ? "hsk" : track;
   const hskLevels = useMemo(() => trackById(effectiveTrack)?.levels ?? [], [effectiveTrack]);
   const units = useMemo(() => placementUnits(effectiveTrack), [effectiveTrack]);
+  const [targetLevel, setTargetLevel] = useState<2 | 3>(gateLevel);
   const gateUnits = useMemo(
-    () => hskLevels.filter((level) => (level.hskLevel ?? 1) < 2).flatMap((level) => level.units),
-    [hskLevels],
+    () => hskLevels.filter((level) => (level.hskLevel ?? 1) < targetLevel).flatMap((level) => level.units),
+    [hskLevels, targetLevel],
   );
-  const targetHsk2Units = useMemo(
-    () => hskLevels.filter((level) => (level.hskLevel ?? 1) >= 2).flatMap((level) => level.units),
-    [hskLevels],
+  const targetUnits = useMemo(
+    () => hskLevels.filter((level) => (level.hskLevel ?? 1) >= targetLevel).flatMap((level) => level.units),
+    [hskLevels, targetLevel],
   );
 
-  const [gateMode, setGateMode] = useState(requestedLevel >= 2 && targetHsk2Units.length > 0);
+  const [gateMode, setGateMode] = useState(requestedLevel >= 2 && targetUnits.length > 0);
   const [gateIndex, setGateIndex] = useState(0);
   const [gateCorrect, setGateCorrect] = useState(0);
   const [gatePassed, setGatePassed] = useState(false);
@@ -89,7 +91,7 @@ function Placement() {
     const known = gateFailed
       ? []
       : gatePassed
-        ? [...gateUnits, ...knownPrefix(targetHsk2Units, scores)]
+        ? [...gateUnits, ...knownPrefix(targetUnits, scores)]
         : knownPrefix(units, scores);
     const start = units[known.length];
     return (
@@ -97,7 +99,7 @@ function Placement() {
         <h1 className="text-3xl font-bold">{t("placement.resultTitle")}</h1>
         <p className="mt-2 text-lg">
           {gateFailed
-            ? t("placement.gateFailed")
+            ? t(targetLevel === 3 ? "placement.gateFailed3" : "placement.gateFailed")
             : known.length
               ? t("placement.resultKnown", { count: known.length })
               : t("placement.resultNew")}
@@ -190,7 +192,8 @@ function Placement() {
   const progressText = gateMode
     ? t("placement.gateProgress", { current: gateIndex + 1, total: gateQuestions.length })
     : t("placement.progress", { unit: unitIndex + 1, total: units.length });
-  const canJumpHsk2 = !gateMode && effectiveTrack === "hsk" && targetHsk2Units.length > 0 && unitIndex === 0 && questionIndex === 0 && !answered;
+  const canJump = !gateMode && effectiveTrack === "hsk" && unitIndex === 0 && questionIndex === 0 && !answered;
+  const hasHsk3 = hskLevels.some((level) => level.hskLevel === 3 && level.units.length > 0);
 
   return (
     <main className="flex min-h-full flex-col px-5 py-4">
@@ -202,20 +205,37 @@ function Placement() {
         <p className="shrink-0 text-sm font-semibold tabular-nums text-muted">{progressText}</p>
       </div>
       <p className="text-sm text-muted">
-        {gateMode ? t("placement.gateTitle") : `${t("placement.title")} · ${unit!.title[locale]}`}
+        {gateMode ? t(targetLevel === 3 ? "placement.gateTitle3" : "placement.gateTitle") : `${t("placement.title")} · ${unit!.title[locale]}`}
       </p>
-      {canJumpHsk2 ? (
-        <button
-          type="button"
-          className="mt-2 self-start text-sm font-semibold text-secondary underline"
-          onClick={() => {
-            setGateMode(true);
-            setGateIndex(0);
-            setGateCorrect(0);
-          }}
-        >
-          {t("placement.jumpHsk2")}
-        </button>
+      {canJump && targetUnits.length > 0 ? (
+        <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+          <button
+            type="button"
+            className="text-sm font-semibold text-secondary underline"
+            onClick={() => {
+              setTargetLevel(2);
+              setGateMode(true);
+              setGateIndex(0);
+              setGateCorrect(0);
+            }}
+          >
+            {t("placement.jumpHsk2")}
+          </button>
+          {hasHsk3 ? (
+            <button
+              type="button"
+              className="text-sm font-semibold text-secondary underline"
+              onClick={() => {
+                setTargetLevel(3);
+                setGateMode(true);
+                setGateIndex(0);
+                setGateCorrect(0);
+              }}
+            >
+              {t("placement.jumpHsk3")}
+            </button>
+          ) : null}
+        </div>
       ) : null}
       <p className="mt-4 text-center text-base font-semibold">{t("prompt.meaning")}</p>
       <div className="mt-2 flex items-center justify-center gap-2">

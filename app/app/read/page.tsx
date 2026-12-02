@@ -18,7 +18,7 @@ export default function ReadLibrary() {
   const { ready, locale, readings } = useProgress();
   const t = useT();
   const [topic, setTopic] = useState<ReadingTopic | "all">("all");
-  const [level, setLevel] = useState<1 | 2 | "all">("all");
+  const [level, setLevel] = useState<1 | 2 | 3 | "all">("all");
   const [status, setStatus] = useState<Status>("all");
   const [query, setQuery] = useState("");
   const [limit, setLimit] = useState(PAGE);
@@ -62,7 +62,7 @@ export default function ReadLibrary() {
         ))}
       </div>
       <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label={t("library.status")}>
-        {([1, 2] as const).map((value) => (
+        {([1, 2, 3] as const).map((value) => (
           <Filter key={value} on={level === value} onClick={() => { setLevel(level === value ? "all" : value); setLimit(PAGE); }} label={`HSK ${value}`} />
         ))}
         {(["all", "unread", "read"] as const).map((value) => (

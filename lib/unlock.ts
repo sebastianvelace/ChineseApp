@@ -1,4 +1,4 @@
-import { getLearnable, getUnit, nextCourseUnit } from "./content";
+import { getLearnable, getUnit, nextCourseUnit, trackById } from "./content";
 import type { Lesson, Unit } from "./types";
 
 export type Resume = {
@@ -103,4 +103,15 @@ export function unitState(unit: Unit, passed: Record<string, unknown>): "locked"
   if (!unitUnlocked(unit, passed)) return "locked";
   if (unit.lessons.every((lesson) => passed[lesson.id])) return "done";
   return "current";
+}
+
+/** Default HSK level shown on Learn: highest level unlocked, unless the learner picked a tab. */
+export function activeHskLevelFor(passed: Record<string, unknown>, picked?: 1 | 2 | 3 | null): 1 | 2 | 3 {
+  if (picked) return picked;
+  const levels = trackById("hsk")?.levels ?? [];
+  const hsk3First = levels.find((level) => level.hskLevel === 3)?.units[0];
+  if (hsk3First && unitUnlocked(hsk3First, passed)) return 3;
+  const hsk2First = levels.find((level) => level.hskLevel === 2)?.units[0];
+  if (hsk2First && unitUnlocked(hsk2First, passed)) return 2;
+  return 1;
 }
