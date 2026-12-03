@@ -2,8 +2,9 @@
 
 import { ChevronRight, Zap } from "lucide-react";
 import Link from "next/link";
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { SpeechButton } from "@/components/SpeechButton";
+import { WordLookupButton, WordLookupSheet, type WordLookupTarget } from "@/components/WordLookupSheet";
 import { Card } from "@/components/ui";
 import { getLearnable } from "@/lib/content";
 import { useT } from "@/lib/i18n";
@@ -18,6 +19,7 @@ import { weeklyWeakWords } from "@/lib/weak-words";
 export function WeakWordsCard() {
   const t = useT();
   const { state, locale, pinyinFor } = useProgress();
+  const [lookup, setLookup] = useState<WordLookupTarget | null>(null);
   const items = useMemo(() => {
     const now = state.reviews.length ? new Date() : new Date(0);
     return weeklyWeakWords(state, now, 4).flatMap((row) => {
@@ -58,10 +60,14 @@ export function WeakWordsCard() {
               </span>
               <span className="block truncate text-sm text-muted">{word.gloss[locale]} · {t("weak.misses", { count: misses })}</span>
             </Link>
-            <SpeechButton text={word.hanzi} />
+            <span className="flex shrink-0 items-center gap-1">
+              <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup({ hanzi: word.hanzi, pinyin: word.pinyin, itemId })} />
+              <SpeechButton text={word.hanzi} />
+            </span>
           </li>
         ))}
       </ul>
+      {lookup ? <WordLookupSheet target={lookup} onClose={() => setLookup(null)} /> : null}
     </Card>
   );
 }

@@ -10,6 +10,7 @@ import { SpeechButton, VoiceNotice } from "@/components/SpeechButton";
 import { useChineseVoice } from "@/lib/speech";
 import { StrokePad } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
+import { WordLookupButton, WordLookupSheet, type WordLookupTarget } from "@/components/WordLookupSheet";
 import { buildMatches, isScored, LESSON_PASS_RATIO, lessonPassed, lessonScore, sentenceWordIds, type FirstTry } from "@/lib/lesson-score";
 import { afterAnswer, initialPlays, itemKey, lessonProgress, type Play, type TurnResult } from "@/lib/lesson-queue";
 import { gradedItemIds, lessonRatings } from "@/lib/srs";
@@ -77,6 +78,7 @@ export function Player({
   const [practice, setPractice] = useState({ done: 0, total: 0 });
   const [phase, setPhase] = useState<"intro" | "play" | "end">(learned && learned.length ? "intro" : "play");
   const [leaving, setLeaving] = useState(false);
+  const [lookup, setLookup] = useState<WordLookupTarget | null>(null);
   const [ratio, setRatio] = useState(0);
   const [finalXp, setFinalXp] = useState(0);
   const reported = useRef(false);
@@ -128,15 +130,19 @@ export function Player({
 
   if ((phase === "end" || !current) && !(passedNow(ratio))) {
     return (
-      <FailScreen
-        ratio={ratio}
-        missedIds={missedIds}
-        missedCount={missedItems.length}
-        locale={locale}
-        onRetry={retryMissed}
-        onFullRestart={restartFull}
-        onExit={onExit}
-      />
+      <>
+        <FailScreen
+          ratio={ratio}
+          missedIds={missedIds}
+          missedCount={missedItems.length}
+          locale={locale}
+          onLookup={setLookup}
+          onRetry={retryMissed}
+          onFullRestart={restartFull}
+          onExit={onExit}
+        />
+        {lookup ? <WordLookupSheet target={lookup} onClose={() => setLookup(null)} /> : null}
+      </>
     );
   }
 
@@ -193,13 +199,16 @@ export function Player({
             <h2 id="learned-title" className="text-sm font-semibold uppercase tracking-wide text-muted">{t(variant === "test" ? "test.known" : "pass.learned")}</h2>
             <ul className="mt-2 grid gap-2 sm:grid-cols-2">
               {words.map((row) => (
-                <li key={row.id} className="flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface px-4 py-3 shadow-card">
-                  <span className="flex items-baseline gap-3">
+                <li key={row.id} className="flex items-center justify-between gap-2 rounded-2xl border border-line bg-surface px-4 py-3 shadow-card">
+                  <span className="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">
                     <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]">{row.hanzi}</span>
                     <span className="text-muted md:text-lg">{row.pinyin}</span>
                     <span className="md:text-lg">{row.gloss[locale]}</span>
                   </span>
-                  <SpeechButton text={row.hanzi} />
+                  <span className="flex shrink-0 items-center gap-1.5">
+                    <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup({ hanzi: row.hanzi, pinyin: row.pinyin, itemId: row.id })} />
+                    <SpeechButton text={row.hanzi} />
+                  </span>
                 </li>
               ))}
             </ul>
@@ -216,6 +225,7 @@ export function Player({
             {t("lesson.unit")}
           </button>
         </div>
+        {lookup ? <WordLookupSheet target={lookup} onClose={() => setLookup(null)} /> : null}
       </main>
     );
   }
@@ -358,10 +368,12 @@ export function Player({
         ? false
         : selected !== null;
 
+  const feedbackLookup = checked ? lookupTargetForItem(current.item) : null;
+
   return (
     <main className="flex min-h-full flex-col px-5 py-4 md:px-8 md:py-6">
       <PlayHotkeys
-        active={!leaving}
+        active={!leaving && !lookup}
         item={current.item}
         checked={!!checked}
         silent={silent}
@@ -410,6 +422,7 @@ export function Player({
           onSelect={setSelected}
           onPlace={setPlaced}
           onReveal={() => setRevealPinyin(true)}
+          onLookup={setLookup}
           onResolved={(ok, answer, how) => finish(ok, answer, "", undefined, current.key, how)}
         />
         )}
@@ -417,9 +430,12 @@ export function Player({
       <div className="mt-auto bg-paper py-4 md:py-6">
         {checked ? (
           <div className="animate-feedback mb-3 rounded-2xl border border-line bg-surface px-4 py-3.5 md:px-5" role="status" aria-live="polite">
-            <p className={checked.ok ? "text-base font-bold text-success md:text-lg" : "text-base font-bold text-danger md:text-lg"}>
-              {checked.ok ? t("lesson.correct") : t("lesson.wrong")}
-            </p>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className={checked.ok ? "text-base font-bold text-success md:text-lg" : "text-base font-bold text-danger md:text-lg"}>
+                {checked.ok ? t("lesson.correct") : t("lesson.wrong")}
+              </p>
+              {feedbackLookup ? <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup(feedbackLookup)} /> : null}
+            </div>
             {checked.ok ? null : (
               <>
                 <p className={`mt-1 text-lg md:text-xl ${/[\u3400-\u9fff]/.test(checked.answer) ? "font-[family-name:var(--font-hanzi)]" : ""}`}>{checked.answer}</p>
@@ -456,6 +472,7 @@ export function Player({
           </button>
         </Sheet>
       ) : null}
+      {lookup ? <WordLookupSheet target={lookup} onClose={() => setLookup(null)} /> : null}
     </main>
   );
 }
@@ -541,6 +558,7 @@ function Card({
   onSelect,
   onPlace,
   onReveal,
+  onLookup,
   onResolved,
 }: {
   item: ExerciseItem;
@@ -554,6 +572,7 @@ function Card({
   onSelect: (id: string) => void;
   onPlace: (keys: string[]) => void;
   onReveal: () => void;
+  onLookup: (target: WordLookupTarget) => void;
   onResolved: (ok: boolean, answer: string, how?: "assisted" | "skipped") => void;
 }) {
   const t = useT();
@@ -571,12 +590,15 @@ function Card({
             const row = getLearnable(id);
             if (!row) return null;
             return (
-              <article key={id} className="rounded-2xl border border-line bg-surface px-2 py-4 text-center md:px-4 md:py-5">
+              <article key={id} className="flex flex-col items-center rounded-2xl border border-line bg-surface px-2 py-4 text-center md:px-4 md:py-5">
                 <p className="font-[family-name:var(--font-hanzi)] text-[64px] leading-none font-medium md:text-[74px]">{row.hanzi}</p>
                 <SpeechButton text={row.hanzi} />
                 {showPinyin ? <p className="mt-2 text-lg text-muted md:text-xl">{row.pinyin}</p> : null}
                 {showPinyin && row.pinyinSpoken !== row.pinyin ? <p className="text-sm text-muted md:text-base">{t("word.pronounced", { pinyin: row.pinyinSpoken })}</p> : null}
                 <p className="mt-1 text-base text-muted md:text-lg">{row.gloss[locale]}</p>
+                <div className="mt-2">
+                  <WordLookupButton label={t("lookup.cta")} onClick={() => onLookup({ hanzi: row.hanzi, pinyin: row.pinyin, itemId: row.id })} />
+                </div>
               </article>
             );
           })}
@@ -697,6 +719,11 @@ function Card({
           {item.options.map((option, idx) => <Choice key={option} shortcut={idx + 1} label={option} selected={selected === option}
             verdict={verdict(checked, selected, option, sentence?.hanzi ?? "")} disabled={!!checked} onClick={() => onSelect(option)} />)}
         </div>
+        {checked && sentence ? (
+          <div className="mt-4">
+            <TokenLine tokens={sentence.tokens} size="sentence" />
+          </div>
+        ) : null}
       </div>
     );
   }
@@ -1094,6 +1121,7 @@ function FailScreen({
   missedIds,
   missedCount,
   locale,
+  onLookup,
   onRetry,
   onFullRestart,
   onExit,
@@ -1102,6 +1130,7 @@ function FailScreen({
   missedIds: string[];
   missedCount: number;
   locale: Locale;
+  onLookup: (target: WordLookupTarget) => void;
   onRetry: () => void;
   onFullRestart: () => void;
   onExit: () => void;
@@ -1124,13 +1153,16 @@ function FailScreen({
           <h2 id="missed-title" className="text-sm font-semibold uppercase tracking-wide text-muted">{t("fail.missed")}</h2>
           <ul className="mt-2 flex flex-col gap-2">
             {words.map((row) => (
-              <li key={row.id} className="flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface px-4 py-3">
-                <span className="flex items-baseline gap-3">
+              <li key={row.id} className="flex items-center justify-between gap-2 rounded-2xl border border-line bg-surface px-4 py-3">
+                <span className="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">
                   <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]">{row.hanzi}</span>
                   <span className="text-muted md:text-lg">{row.pinyin}</span>
                   <span className="md:text-lg">{row.gloss[locale]}</span>
                 </span>
-                <SpeechButton text={row.hanzi} />
+                <span className="flex shrink-0 items-center gap-1.5">
+                  <WordLookupButton label={t("lookup.cta")} onClick={() => onLookup({ hanzi: row.hanzi, pinyin: row.pinyin, itemId: row.id })} />
+                  <SpeechButton text={row.hanzi} />
+                </span>
               </li>
             ))}
           </ul>
@@ -1233,6 +1265,24 @@ function Confetti() {
       ))}
     </div>
   );
+}
+
+function lookupTargetForItem(item: ExerciseItem): WordLookupTarget | null {
+  if ("itemId" in item && item.itemId) {
+    const word = getLearnable(item.itemId);
+    if (word) return { hanzi: word.hanzi, pinyin: word.pinyin, itemId: word.id };
+    if (item.type === "radical" || item.type === "component") return { hanzi: item.char, itemId: item.itemId };
+  }
+  if ((item.type === "blank" || item.type === "write-sentence") && item.sentenceId) {
+    const sentence = getSentence(item.sentenceId);
+    const token = sentence ? contentTokens(sentence)[item.blankAt] : undefined;
+    if (token) return { hanzi: token.text, pinyin: token.pinyin, itemId: token.wordId ?? token.supportId };
+  }
+  if (item.type === "choose-sentence" || item.type === "build") {
+    const sentence = getSentence(item.sentenceId);
+    if (sentence) return { hanzi: sentence.hanzi, pinyin: sentence.pinyin };
+  }
+  return null;
 }
 
 /** Words an exercise shows, to decide whether its pinyin is still needed. */

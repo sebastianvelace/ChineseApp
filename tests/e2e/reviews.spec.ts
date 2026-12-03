@@ -107,6 +107,12 @@ test("Learn surfaces tricky words from the last 7 days in FSRS and launches a 60
   await expect(page).toHaveURL(/\/app\/practice\/session\?weak=1$/);
   await page.getByRole("button", { name: getLearnable("w-好-hao3")!.gloss.en, exact: true }).click();
   await page.getByRole("button", { name: "Check" }).click();
+  await page.getByRole("button", { name: "Breakdown" }).click();
+  const dialog = page.getByRole("dialog", { name: "Word" });
+  await expect(dialog).toBeVisible();
+  await expect(dialog).toContainText("Character breakdown");
+  await expect(dialog).toContainText("女");
+  await page.getByRole("button", { name: "Close" }).click();
   await page.getByRole("button", { name: "Good", exact: true }).click();
   await page.getByRole("button", { name: "Done" }).click();
 

@@ -8,6 +8,7 @@ import { withHanzi } from "@/components/Hanzi";
 import { Sheet } from "@/components/Sheet";
 import { SpeechButton, VoiceNotice } from "@/components/SpeechButton";
 import { StrokePad } from "@/components/StrokePad";
+import { WordLookupButton, WordLookupSheet, type WordLookupTarget } from "@/components/WordLookupSheet";
 import { checkMeaning, checkPinyin } from "@/lib/answer-check";
 import { pinyinChoices } from "@/lib/assemble";
 import { getLearnable } from "@/lib/content";
@@ -81,6 +82,7 @@ function Deck() {
   const [missed, setMissed] = useState(0);
   const [leaving, setLeaving] = useState(false);
   const [feedback, setFeedback] = useState<Feedback | null>(null);
+  const [lookup, setLookup] = useState<WordLookupTarget | null>(null);
   const card = deck[index];
 
   if (only && !seen.has(only)) return <p className="p-6">{t("loading")}</p>;
@@ -240,19 +242,27 @@ function Deck() {
       ) : null}
 
       {classic && revealed ? (
-        <div className="mt-6 rounded-2xl bg-surface p-4 text-center">
+        <div className="mt-6 rounded-2xl border border-line bg-surface p-4 text-center">
           <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-tight">{item?.hanzi}</p>
           <p className="mt-1 text-lg text-muted">{item?.pinyin}</p>
           <p className="mt-1 text-lg">{item?.gloss[locale]}</p>
+          {item ? (
+            <div className="mt-3 flex justify-center">
+              <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup({ hanzi: item.hanzi, pinyin: item.pinyin, itemId: item.id })} />
+            </div>
+          ) : null}
         </div>
       ) : null}
 
       {feedback ? (
-        <div className="mt-4" role="status" aria-live="polite">
-          <p className={`text-lg font-semibold ${feedback.ok ? "text-success" : "text-danger"}`}>
-            {feedback.ok ? t("lesson.correct") : t("lesson.wrong")} · {withHanzi(answer)}
-          </p>
-          {feedback.note ? <p className="mt-1 text-base text-muted">{feedback.note}</p> : null}
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-2" role="status" aria-live="polite">
+          <div>
+            <p className={`text-lg font-semibold ${feedback.ok ? "text-success" : "text-danger"}`}>
+              {feedback.ok ? t("lesson.correct") : t("lesson.wrong")} · {withHanzi(answer)}
+            </p>
+            {feedback.note ? <p className="mt-1 text-base text-muted">{feedback.note}</p> : null}
+          </div>
+          {item ? <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup({ hanzi: item.hanzi, pinyin: item.pinyin, itemId: item.id })} /> : null}
         </div>
       ) : null}
 
@@ -278,6 +288,7 @@ function Deck() {
           <button type="button" className="btn-primary mt-6" onClick={leave}>{t("lesson.leave")}</button>
         </Sheet>
       ) : null}
+      {lookup ? <WordLookupSheet target={lookup} onClose={() => setLookup(null)} /> : null}
     </main>
   );
 }

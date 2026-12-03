@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { SpeechButton } from "@/components/SpeechButton";
 import { StrokePad } from "@/components/StrokePad";
+import { TokenLine } from "@/components/TokenLine";
+import { WordLookupButton, WordLookupSheet, type WordLookupTarget } from "@/components/WordLookupSheet";
 import { getLearnable } from "@/lib/content";
 import {
   advanceExam,
@@ -490,6 +492,7 @@ function ExamResults({ exam, attempt, score, locale, checkpoint, voiceAvailable,
   onExit: () => void;
 }) {
   const t = useT();
+  const [lookup, setLookup] = useState<WordLookupTarget | null>(null);
   const rows = reviewExam(exam, attempt);
   const wrong = rows.filter((row) => !row.correct);
   const shown = onlyMistakes ? wrong : rows;
@@ -568,9 +571,24 @@ function ExamResults({ exam, attempt, score, locale, checkpoint, voiceAvailable,
                   {t("exam.position", { current: row.position, total: rows.length })} · {t(`exam.${row.type}`)}
                 </p>
                 {heard ? (
-                  <div className="mt-2 flex items-center gap-3" lang="zh-CN">
+                  <div className="mt-2 flex items-start gap-3" lang="zh-CN">
                     <SpeechButton text={heard.hanzi} />
-                    <span><span className="block text-xl">{heard.hanzi}</span><span className="block text-sm text-muted">{heard.pinyin}</span></span>
+                    <div className="min-w-0 flex-1">
+                      {heard.tokens?.length ? (
+                        <>
+                          <TokenLine tokens={heard.tokens} size="sentence" />
+                          {heard.pinyin ? <p className="mt-0.5 text-sm text-muted">{heard.pinyin}</p> : null}
+                        </>
+                      ) : (
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <div>
+                            <span className="block text-xl">{heard.hanzi}</span>
+                            <span className="block text-sm text-muted">{heard.pinyin}</span>
+                          </div>
+                          <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup({ hanzi: heard.hanzi, pinyin: heard.pinyin, itemId: row.item.wordIds?.[0] })} />
+                        </div>
+                      )}
+                    </div>
                   </div>
                 ) : row.item.meaning ? (
                   <p className="mt-2 text-sm text-muted">{row.item.meaning[locale]} · {row.item.charPinyin}</p>
@@ -581,17 +599,28 @@ function ExamResults({ exam, attempt, score, locale, checkpoint, voiceAvailable,
                     ? <span lang="zh-CN">{row.written.value} <span className="text-muted">({t(row.written.method === "ime" ? "exam.writtenMethodIme" : "exam.writtenMethodStroke")})</span></span>
                     : t("exam.noAnswer")}
                 </div>
-                {row.correct || !targetChar ? null : (
-                  <div className="mt-1 text-sm">
-                    <span className="font-semibold">{t("exam.correctAnswer")}: </span>
-                    <span lang="zh-CN" className="font-medium">{targetChar}</span>
-                    {row.item.charPinyin ? <span className="ml-1 text-muted">({row.item.charPinyin})</span> : null}
+                {targetChar ? (
+                  <div className="mt-1.5 flex flex-wrap items-center gap-2 text-sm">
+                    {!row.correct ? (
+                      <span>
+                        <span className="font-semibold">{t("exam.correctAnswer")}: </span>
+                        <span lang="zh-CN" className="font-medium">{targetChar}</span>
+                        {row.item.charPinyin ? <span className="ml-1 text-muted">({row.item.charPinyin})</span> : null}
+                      </span>
+                    ) : null}
+                    <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup({ hanzi: targetChar, pinyin: row.item.charPinyin, itemId: row.item.wordIds?.[0] })} />
                   </div>
-                )}
+                ) : null}
               </li>
             );
           }
           const mine = row.picked === undefined ? undefined : row.choices[row.picked];
+          const rightChoice = row.choices[row.item.answer];
+          const rightLookup = rightChoice && "reveal" in rightChoice
+            ? { hanzi: rightChoice.reveal.hanzi, pinyin: rightChoice.reveal.pinyin, itemId: row.item.wordIds?.[0] }
+            : rightChoice && "hanzi" in rightChoice
+              ? { hanzi: rightChoice.hanzi, pinyin: rightChoice.pinyin }
+              : null;
           return (
             <li key={row.index} className="rounded-xl border border-line p-3" data-review-row>
               <p className="flex items-center gap-2 text-sm font-semibold text-muted">
@@ -599,17 +628,38 @@ function ExamResults({ exam, attempt, score, locale, checkpoint, voiceAvailable,
                 {t("exam.position", { current: row.position, total: rows.length })} · {t(`exam.${row.type}`)}
               </p>
               {heard ? (
-                <div className="mt-2 flex items-center gap-3" lang="zh-CN">
+                <div className="mt-2 flex items-start gap-3" lang="zh-CN">
                   <SpeechButton text={heard.hanzi} />
-                  <span><span className="block text-xl">{heard.hanzi}</span><span className="block text-sm text-muted">{heard.pinyin}</span></span>
+                  <div className="min-w-0 flex-1">
+                    {heard.tokens?.length ? (
+                      <>
+                        <TokenLine tokens={heard.tokens} size="sentence" />
+                        {heard.pinyin ? <p className="mt-0.5 text-sm text-muted">{heard.pinyin}</p> : null}
+                      </>
+                    ) : (
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                          <span className="block text-xl">{heard.hanzi}</span>
+                          <span className="block text-sm text-muted">{heard.pinyin}</span>
+                        </div>
+                        <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup({ hanzi: heard.hanzi, pinyin: heard.pinyin, itemId: row.item.wordIds?.[0] })} />
+                      </div>
+                    )}
+                  </div>
                 </div>
               ) : null}
               <div className="mt-2 text-sm"><span className="font-semibold">{t("exam.yourAnswer")}: </span>{mine ? <RevealedChoice choice={mine} locale={locale} /> : t("exam.noAnswer")}</div>
-              {row.correct ? null : <div className="mt-1 text-sm"><span className="font-semibold">{t("exam.correctAnswer")}: </span>{row.choices[row.item.answer] ? <RevealedChoice choice={row.choices[row.item.answer]!} locale={locale} /> : null}</div>}
+              {row.correct ? null : (
+                <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2 text-sm">
+                  <div><span className="font-semibold">{t("exam.correctAnswer")}: </span>{rightChoice ? <RevealedChoice choice={rightChoice} locale={locale} /> : null}</div>
+                  {rightLookup ? <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup(rightLookup)} /> : null}
+                </div>
+              )}
             </li>
           );
         })}
       </ol>
+      {lookup ? <WordLookupSheet target={lookup} onClose={() => setLookup(null)} /> : null}
     </section>
   );
 }
