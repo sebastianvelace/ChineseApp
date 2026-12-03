@@ -20,6 +20,7 @@ import { activeHskLevelFor, resumeTarget, unitLockReason, unitState, unitUnlocke
 import { wordCounts } from "@/lib/word-counts";
 import { GoalLine } from "@/components/GoalCard";
 import { HskRings } from "@/components/HskRing";
+import { WeakWordsCard } from "@/components/WeakWordsCard";
 
 export default function LearnPage() {
   const account = useAccount();
@@ -203,6 +204,7 @@ export default function LearnPage() {
         <HskRings className="grid gap-3" />
         <DailyQuests className="mt-0" />
       </div>
+      <WeakWordsCard />
       <section className="animate-enter mt-4 rounded-3xl border border-line bg-paper-sunken p-5" aria-labelledby="culture-title">
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-clay">{t("culture.kicker")}</p>
         <h2 id="culture-title" className="mt-2 font-[family-name:var(--font-hanzi)] text-3xl text-ink">{cultureFact.hanzi}</h2>

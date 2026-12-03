@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import { getLearnable } from "@/lib/content";
 import { withChineseVoice } from "./helpers";
 
 const WORDS = ["w-你-ni3", "w-好-hao3", "w-我-wo3"];
@@ -71,4 +72,44 @@ test("the review counter includes pending cards beyond the session limit", async
   await expect(card).toContainText("12 reviews due");
   await card.getByRole("link", { name: "Review", exact: true }).click();
   await expect(page.getByText("0/10")).toBeVisible();
+});
+
+test("Learn surfaces tricky words from the last 7 days in FSRS and launches a 60s rescue review", async ({ page }) => {
+  await page.addInitScript(() => {
+    if (sessionStorage.getItem("hanlu-weak-seeded") === "1") return;
+    sessionStorage.setItem("hanlu-weak-seeded", "1");
+    indexedDB.deleteDatabase("hanlu");
+    const at = new Date(Date.now() - 3_600_000).toISOString();
+    const due = new Date(Date.now() + 86_400_000).toISOString();
+    localStorage.setItem("hanlu-progress-v1", JSON.stringify({
+      schemaVersion: 3,
+      curriculumRev: 3,
+      onboarded: true,
+      locale: "en",
+      dailyGoal: 20,
+      track: "hsk",
+      passed: {},
+      seen: ["w-你-ni3", "w-好-hao3", "w-我-wo3", "w-是-shi4"].map((id) => ({ id, at, nodeId: "h25-u01-l1" })),
+      cards: [{ itemId: "w-好-hao3", cardType: "meaning", introducedOn: "2026-11-30", due, stability: 4, difficulty: 6, elapsed_days: 1, scheduled_days: 1, learning_steps: 0, reps: 1, lapses: 1, state: 2, last_review: at }],
+      reviews: [{ id: "lesson:h25-u01-l1:0:w-好-hao3:meaning", itemId: "w-好-hao3", cardType: "meaning", rating: 1, at, source: "lesson" }],
+      xpEvents: [],
+    }));
+  });
+
+  await page.goto("/app/learn");
+  const weakCard = page.locator("[data-weak-words]");
+  await expect(weakCard).toBeVisible();
+  await expect(weakCard).toContainText("Tricky words this week");
+  await expect(weakCard).toContainText("好");
+  await expect(weakCard).toContainText("1 miss");
+
+  await weakCard.getByRole("link", { name: "60s quick review" }).click();
+  await expect(page).toHaveURL(/\/app\/practice\/session\?weak=1$/);
+  await page.getByRole("button", { name: getLearnable("w-好-hao3")!.gloss.en, exact: true }).click();
+  await page.getByRole("button", { name: "Check" }).click();
+  await page.getByRole("button", { name: "Good", exact: true }).click();
+  await page.getByRole("button", { name: "Done" }).click();
+
+  await expect(page).toHaveURL(/\/app\/learn$/);
+  await expect(page.locator("[data-weak-words]")).toHaveCount(0);
 });
