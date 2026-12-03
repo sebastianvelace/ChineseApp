@@ -1,20 +1,16 @@
 "use client";
 
-import { BookmarkPlus, Check, ChevronLeft, Languages, Minus, Pause, Play, Plus } from "lucide-react";
+import { Check, ChevronLeft, Languages, Minus, Pause, Play, Plus } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { CharacterNotes } from "@/components/CharacterNotes";
-import { Sheet } from "@/components/Sheet";
-import { SpeechButton, VoiceNotice } from "@/components/SpeechButton";
-import { StrokeReplay } from "@/components/StrokePad";
+import { VoiceNotice } from "@/components/SpeechButton";
+import { WordLookupSheet } from "@/components/WordLookupSheet";
 import { Chip } from "@/components/ui";
-import { getLearnable, keepsCards } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { READER_SIZES, READER_SPEEDS } from "@/lib/progress-rules";
 import { useProgress } from "@/lib/progress";
 import { sentenceText, readingHskLevel, toTraditional, tokenId, type Reading, type ReadingSentence, type ReadingToken } from "@/lib/readings";
 import { speakChinese, useChineseVoice } from "@/lib/speech";
-import { hasStroke } from "@/lib/stroke-pack";
 import { openOffline } from "@/lib/warm-shell";
 
 /**
@@ -25,7 +21,7 @@ import { openOffline } from "@/lib/warm-shell";
  */
 export function Reader({ reading, next }: { reading: Reading; next?: Reading }) {
   const t = useT();
-  const { locale, reader, setReader, readings, markRead, seen, addToReview } = useProgress();
+  const { locale, reader, setReader, readings, markRead } = useProgress();
   const voice = useChineseVoice();
   const canSpeak = voice === "available";
   const [word, setWord] = useState<ReadingToken | null>(null);
@@ -183,15 +179,15 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
       </div>
 
       {word ? (
-        <WordSheet
-          token={word}
-          gloss={reading.glosses?.[word.text]?.[locale]}
-          traditional={reader.traditional}
-          inReview={seen.has(tokenId(word) ?? "")}
-          onAdd={() => {
-            const id = tokenId(word);
-            if (id) addToReview(id, reading.id);
+        <WordLookupSheet
+          target={{
+            hanzi: word.text,
+            pinyin: word.pinyin,
+            itemId: tokenId(word) ?? undefined,
+            customGloss: reading.glosses?.[word.text]?.[locale],
           }}
+          traditional={reader.traditional}
+          reviewSource={reading.id}
           onClose={() => setWord(null)}
         />
       ) : null}
@@ -277,47 +273,6 @@ function Sentence({
         {showTranslation ? <p className="mt-1 text-base text-muted">{translation}</p> : null}
       </div>
     </div>
-  );
-}
-
-function WordSheet({ token, gloss, traditional, inReview, onAdd, onClose }: { token: ReadingToken; gloss?: string; traditional: boolean; inReview: boolean; onAdd: () => void; onClose: () => void }) {
-  const t = useT();
-  const { locale } = useProgress();
-  const id = tokenId(token) ?? "";
-  const item = getLearnable(id);
-  const chars = [...token.text];
-  const strokeChars = chars.length <= 2 ? chars.filter(hasStroke) : [];
-  const meaning = gloss ?? item?.gloss[locale];
-  return (
-    <Sheet title={t("reader.word")} closeLabel={t("sheet.close")} onClose={onClose}>
-      <div className="max-h-[70vh] overflow-y-auto pb-2">
-        <div className="flex items-center gap-3">
-          <p className="font-[family-name:var(--font-hanzi)] text-5xl font-medium">{traditional ? toTraditional(token.text) : token.text}</p>
-          <SpeechButton text={token.text} />
-        </div>
-        <p className="mt-1 text-xl text-muted">{token.pinyin}</p>
-        {meaning ? <p className="mt-1 text-lg">{meaning}</p> : null}
-        {strokeChars.length > 0 ? (
-          <div className="mt-4 flex flex-wrap gap-3">
-            {strokeChars.map((char, index) => (
-              <StrokeReplay key={`${char}-${index}`} char={char} />
-            ))}
-          </div>
-        ) : null}
-        <CharacterNotes hanzi={token.text} locale={locale} className="mt-4" />
-        {keepsCards(id) ? (
-          inReview ? (
-            <p className="mt-5 flex items-center gap-2 font-semibold text-success">
-              <Check size={18} aria-hidden /> {t("reader.inReview")}
-            </p>
-          ) : (
-            <button type="button" className="btn-primary mt-5 inline-flex items-center justify-center gap-2" onClick={onAdd}>
-              <BookmarkPlus size={18} aria-hidden /> {t("reader.addReview")}
-            </button>
-          )
-        ) : null}
-      </div>
-    </Sheet>
   );
 }
 
