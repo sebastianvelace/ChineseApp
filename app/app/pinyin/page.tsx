@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronLeft } from "lucide-react";
+import { BookOpen, ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Drill, type DrillQuestion } from "@/components/Drill";
@@ -46,6 +46,9 @@ export default function PinyinTrainer() {
       </Link>
       <h1 className="mt-2 text-3xl font-bold">{t("pinyin.title")}</h1>
       <p className="mt-1 text-muted">{t("pinyin.body")}</p>
+      <Link href="/app/guides/tones-vowels" onClick={(event) => openOffline(event, "/app/guides/tones-vowels")} className="pressable mt-4 flex min-h-12 items-center gap-3 rounded-2xl bg-secondary-soft px-4 py-3 font-semibold text-secondary-strong">
+        <BookOpen size={20} aria-hidden /> {t("pinyin.guideLink")}
+      </Link>
       <ul className="mt-5 grid gap-3 sm:grid-cols-2">
         {SECTIONS.map((id) => (
           <li key={id}>

@@ -1,0 +1,190 @@
+{
+  "id": "initials-finals",
+  "folder": "pronunciation",
+  "number": "2.2",
+  "title": { "en": "Pinyin initials and finals", "es": "Iniciales y finales del pinyin" },
+  "summary": { "en": "The 21 consonants by where your mouth makes them, the vowel glides, -n vs -ng, and the spelling traps.", "es": "Las 21 consonantes según dónde las hace tu boca, los diptongos, -n contra -ng y las trampas de escritura." },
+  "pages": [
+    {
+      "id": "initials",
+      "title": { "en": "The 21 initials (声母)", "es": "Las 21 iniciales (声母)" },
+      "intro": { "en": "Grouped by where your mouth makes them. In each pair, the second one comes with a puff of air.", "es": "Agrupadas por dónde las hace tu boca. En cada pareja, la segunda sale con un soplo de aire." },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "labials", "label": "b p m f",
+          "title": { "en": "Lips", "es": "Labiales · labios" },
+          "body": { "en": "b is a p with no air, like the p in “spin”; p comes with a puff. Hold your hand in front of your mouth: you feel p, not b. m and f as in English.", "es": "b es una p suave, sin aire; p suelta un soplo. Pon la mano frente a la boca: con p lo sientes, con b no. m y f, como en español." },
+          "examples": [
+            { "hanzi": "爸", "pinyin": "bà", "label": "b", "gloss": { "en": "dad", "es": "papá" } },
+            { "hanzi": "怕", "pinyin": "pà", "label": "p", "gloss": { "en": "to fear", "es": "tener miedo" } },
+            { "hanzi": "妈", "pinyin": "mā", "label": "m", "gloss": { "en": "mom", "es": "mamá" } },
+            { "hanzi": "饭", "pinyin": "fàn", "label": "f", "gloss": { "en": "meal", "es": "comida" } }
+          ]
+        },
+        {
+          "id": "dentals", "label": "d t n l",
+          "title": { "en": "Tongue tip behind the upper teeth", "es": "Dentales · detrás de los dientes de arriba" },
+          "body": { "en": "d is a dry t, like in “stop”; t comes with a puff. n and l as in English.", "es": "d es una t seca, sin aire; t suelta aire. n y l, como en español." },
+          "examples": [
+            { "hanzi": "大", "pinyin": "dà", "label": "d", "gloss": { "en": "big", "es": "grande" } },
+            { "hanzi": "他", "pinyin": "tā", "label": "t", "gloss": { "en": "he", "es": "él" } },
+            { "hanzi": "你", "pinyin": "nǐ", "label": "n", "gloss": { "en": "you", "es": "tú" } },
+            { "hanzi": "来", "pinyin": "lái", "label": "l", "gloss": { "en": "to come", "es": "venir" } }
+          ]
+        },
+        {
+          "id": "velars", "label": "g k h",
+          "title": { "en": "Back of the tongue", "es": "Velares · garganta" },
+          "body": { "en": "The back of your tongue touches the soft palate. g is a k with no air, like in “skin”; k comes with a puff; h is a raspy breath, a softer “ch” of Scottish “loch”.", "es": "La parte de atrás de la lengua toca el paladar blando. g es una k suave; k suelta aire; h es una j suave, como un suspiro raspado." },
+          "examples": [
+            { "hanzi": "哥", "pinyin": "gē", "label": "g", "gloss": { "en": "older brother", "es": "hermano mayor" } },
+            { "hanzi": "看", "pinyin": "kàn", "label": "k", "gloss": { "en": "to look", "es": "mirar" } },
+            { "hanzi": "好", "pinyin": "hǎo", "label": "h", "gloss": { "en": "good", "es": "bueno" } }
+          ]
+        },
+        {
+          "id": "palatals", "label": "j q x", "tricky": true,
+          "title": { "en": "Tongue tip down", "es": "Palatales · lengua abajo" },
+          "body": { "en": "Tongue tip behind the lower teeth, middle of the tongue raised. j is a thin “j” as in “jeep”; q is a thin “ch” with a puff; x is a thin “sh”. They only go with i or ü.", "es": "Punta de la lengua pegada detrás de los dientes de abajo y el dorso arriba. j es una «ch» fina; q, la misma con aire; x, una «sh» fina. Solo van con i o ü." },
+          "examples": [
+            { "hanzi": "九", "pinyin": "jiǔ", "label": "j", "gloss": { "en": "nine", "es": "nueve" } },
+            { "hanzi": "七", "pinyin": "qī", "label": "q", "gloss": { "en": "seven", "es": "siete" } },
+            { "hanzi": "学", "pinyin": "xué", "label": "x", "gloss": { "en": "to study", "es": "estudiar" } }
+          ]
+        },
+        {
+          "id": "retroflex", "label": "zh ch sh r", "tricky": true,
+          "title": { "en": "Tongue curled back", "es": "Retroflejas · lengua curvada" },
+          "body": { "en": "Curl the tongue tip up and back without touching the roof of your mouth. zh is like the “j” in “jug” said further back; ch is the same with a puff; sh is a deep “sh”. r is never rolled.", "es": "Curva la punta de la lengua hacia arriba y atrás, sin tocar el paladar. zh es una «ch» hecha atrás; ch, la misma con aire; sh, una «sh» hecha atrás. La r no vibra." },
+          "examples": [
+            { "hanzi": "中", "pinyin": "zhōng", "label": "zh", "gloss": { "en": "middle", "es": "medio" } },
+            { "hanzi": "吃", "pinyin": "chī", "label": "ch", "gloss": { "en": "to eat", "es": "comer" } },
+            { "hanzi": "是", "pinyin": "shì", "label": "sh", "gloss": { "en": "to be", "es": "ser" } },
+            { "hanzi": "人", "pinyin": "rén", "label": "r", "gloss": { "en": "person", "es": "persona" } }
+          ]
+        },
+        {
+          "id": "sibilants", "label": "z c s",
+          "title": { "en": "Flat tongue", "es": "Silbantes · lengua plana" },
+          "body": { "en": "Tongue flat behind the teeth, a sharp buzzing sound like a bee. z sounds like the “ds” in “kids”; c like the “ts” in “cats” with a puff; s is a tense s.", "es": "Lengua plana detrás de los dientes, un sonido afilado de abeja. z suena «ds»; c suena «ts» con aire; s es una s tensa." },
+          "examples": [
+            { "hanzi": "在", "pinyin": "zài", "label": "z", "gloss": { "en": "to be at", "es": "estar en" } },
+            { "hanzi": "菜", "pinyin": "cài", "label": "c", "gloss": { "en": "dish, vegetable", "es": "plato, verdura" } },
+            { "hanzi": "四", "pinyin": "sì", "label": "s", "gloss": { "en": "four", "es": "cuatro" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glides",
+      "title": { "en": "Vowel glides (韵母)", "es": "Diptongos y triptongos (韵母)" },
+      "intro": { "en": "Your mouth slides from one vowel to the next without a break.", "es": "La boca se desliza de una vocal a la otra sin cortar." },
+      "layout": "grid",
+      "items": [
+        { "id": "ai", "label": "ai", "examples": [{ "hanzi": "爱", "pinyin": "ài", "gloss": { "en": "to love", "es": "amar" } }] },
+        { "id": "ei", "label": "ei", "examples": [{ "hanzi": "杯", "pinyin": "bēi", "gloss": { "en": "cup", "es": "taza" } }] },
+        { "id": "ao", "label": "ao", "examples": [{ "hanzi": "好", "pinyin": "hǎo", "gloss": { "en": "good", "es": "bueno" } }] },
+        { "id": "ou", "label": "ou", "examples": [{ "hanzi": "口", "pinyin": "kǒu", "gloss": { "en": "mouth", "es": "boca" } }] },
+        { "id": "ia", "label": "ia", "examples": [{ "hanzi": "家", "pinyin": "jiā", "gloss": { "en": "home", "es": "casa" } }] },
+        { "id": "ie", "label": "ie", "examples": [{ "hanzi": "写", "pinyin": "xiě", "gloss": { "en": "to write", "es": "escribir" } }] },
+        { "id": "iao", "label": "iao", "examples": [{ "hanzi": "叫", "pinyin": "jiào", "gloss": { "en": "to be called", "es": "llamarse" } }] },
+        { "id": "iu", "label": "iu", "body": { "en": "= iou", "es": "= iou" }, "examples": [{ "hanzi": "六", "pinyin": "liù", "gloss": { "en": "six", "es": "seis" } }] },
+        { "id": "ua", "label": "ua", "examples": [{ "hanzi": "花", "pinyin": "huā", "gloss": { "en": "flower", "es": "flor" } }] },
+        { "id": "uo", "label": "uo", "examples": [{ "hanzi": "说", "pinyin": "shuō", "gloss": { "en": "to speak", "es": "hablar" } }] },
+        { "id": "uai", "label": "uai", "examples": [{ "hanzi": "快", "pinyin": "kuài", "gloss": { "en": "fast", "es": "rápido" } }] },
+        { "id": "ui", "label": "ui", "body": { "en": "= uei", "es": "= uei" }, "examples": [{ "hanzi": "水", "pinyin": "shuǐ", "gloss": { "en": "water", "es": "agua" } }] },
+        { "id": "ve", "label": "üe", "examples": [{ "hanzi": "月", "pinyin": "yuè", "gloss": { "en": "moon, month", "es": "luna, mes" } }] },
+        { "id": "er", "label": "er", "body": { "en": "tongue curls up at the end", "es": "la lengua se enrolla al final" }, "examples": [{ "hanzi": "二", "pinyin": "èr", "gloss": { "en": "two", "es": "dos" } }] }
+      ]
+    },
+    {
+      "id": "nasals",
+      "title": { "en": "Front -n vs back -ng", "es": "Nasales: -n delantera contra -ng trasera" },
+      "intro": { "en": "The whole difference is where your tongue ends up.", "es": "Toda la diferencia está en dónde termina tu lengua." },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "front-n", "label": "-n",
+          "title": { "en": "Front nasals", "es": "Nasales delanteras" },
+          "body": { "en": "At the end, your tongue tip rises and touches behind the upper teeth.", "es": "Al terminar, la punta de la lengua sube y toca detrás de los dientes de arriba." },
+          "examples": [
+            { "hanzi": "看", "pinyin": "kàn", "label": "an", "gloss": { "en": "to look", "es": "mirar" } },
+            { "hanzi": "人", "pinyin": "rén", "label": "en", "gloss": { "en": "person", "es": "persona" } },
+            { "hanzi": "新", "pinyin": "xīn", "label": "in", "gloss": { "en": "new", "es": "nuevo" } },
+            { "hanzi": "云", "pinyin": "yún", "label": "ün", "gloss": { "en": "cloud", "es": "nube" } },
+            { "hanzi": "天", "pinyin": "tiān", "label": "ian ≈ ien", "gloss": { "en": "sky, day", "es": "cielo, día" } },
+            { "hanzi": "关", "pinyin": "guān", "label": "uan", "gloss": { "en": "to close", "es": "cerrar" } },
+            { "hanzi": "问", "pinyin": "wèn", "label": "un = uen", "gloss": { "en": "to ask", "es": "preguntar" } },
+            { "hanzi": "远", "pinyin": "yuǎn", "label": "üan", "gloss": { "en": "far", "es": "lejos" } }
+          ]
+        },
+        {
+          "id": "back-ng", "label": "-ng",
+          "title": { "en": "Back nasals", "es": "Nasales traseras" },
+          "body": { "en": "Your tongue stays low and back, mouth open, and the air rings in your nose like a bell.", "es": "La lengua se queda abajo y atrás, con la boca abierta, y el aire vibra en la nariz como una campana." },
+          "examples": [
+            { "hanzi": "忙", "pinyin": "máng", "label": "ang", "gloss": { "en": "busy", "es": "ocupado" } },
+            { "hanzi": "冷", "pinyin": "lěng", "label": "eng", "gloss": { "en": "cold", "es": "frío" } },
+            { "hanzi": "听", "pinyin": "tīng", "label": "ing", "gloss": { "en": "to listen", "es": "escuchar" } },
+            { "hanzi": "中", "pinyin": "zhōng", "label": "ong ≈ ung", "gloss": { "en": "middle", "es": "medio" } },
+            { "hanzi": "想", "pinyin": "xiǎng", "label": "iang", "gloss": { "en": "to think, to want", "es": "pensar, querer" } },
+            { "hanzi": "黄", "pinyin": "huáng", "label": "uang", "gloss": { "en": "yellow", "es": "amarillo" } },
+            { "hanzi": "用", "pinyin": "yòng", "label": "iong", "gloss": { "en": "to use", "es": "usar" } }
+          ]
+        },
+        {
+          "id": "nasal-pairs", "label": "n / ng",
+          "title": { "en": "Hear the difference", "es": "Escucha la diferencia" },
+          "body": { "en": "Same start, different ending. Play them one after the other.", "es": "Mismo comienzo, distinto final. Tócalas una detrás de otra." },
+          "examples": [
+            { "hanzi": "新", "pinyin": "xīn", "label": "-n", "gloss": { "en": "new", "es": "nuevo" } },
+            { "hanzi": "星", "pinyin": "xīng", "label": "-ng", "gloss": { "en": "star", "es": "estrella" } },
+            { "hanzi": "饭", "pinyin": "fàn", "label": "-n", "gloss": { "en": "meal", "es": "comida" } },
+            { "hanzi": "房", "pinyin": "fáng", "label": "-ng", "gloss": { "en": "house", "es": "casa" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spelling",
+      "title": { "en": "Spelling traps", "es": "Trampas de escritura" },
+      "intro": { "en": "Don't let the spelling fool you: these are written one way and said another.", "es": "No te dejes engañar por cómo se escribe: estas se escriben de una forma y se dicen de otra." },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "u-umlaut", "label": "ü → u", "tricky": true,
+          "title": { "en": "ü loses its dots", "es": "La ü pierde los puntos" },
+          "body": { "en": "j, q, x and y never take a plain u, so ü is written u there but always sounds ü. It only keeps its dots after n and l.", "es": "j, q, x e y nunca van con una u normal, así que ahí la ü se escribe u pero siempre suena ü. Solo conserva los puntos después de n y l." },
+          "examples": [
+            { "hanzi": "去", "pinyin": "qù", "label": "qu = qü", "gloss": { "en": "to go", "es": "ir" } },
+            { "hanzi": "鱼", "pinyin": "yú", "label": "yu = yü", "gloss": { "en": "fish", "es": "pez" } },
+            { "hanzi": "女", "pinyin": "nǚ", "label": "nü", "gloss": { "en": "woman", "es": "mujer" } },
+            { "hanzi": "绿", "pinyin": "lǜ", "label": "lü", "gloss": { "en": "green", "es": "verde" } }
+          ]
+        },
+        {
+          "id": "y-w", "label": "y · w",
+          "title": { "en": "y and w at the start", "es": "y y w al comienzo" },
+          "body": { "en": "When a syllable starts with i, u or ü and no consonant, it gets a y or a w in front: i → yi, ia → ya, u → wu, uo → wo, ü → yu.", "es": "Cuando una sílaba empieza con i, u o ü sin consonante, gana una y o una w delante: i → yi, ia → ya, u → wu, uo → wo, ü → yu." },
+          "examples": [
+            { "hanzi": "一", "pinyin": "yī", "label": "i → yi", "gloss": { "en": "one", "es": "uno" } },
+            { "hanzi": "五", "pinyin": "wǔ", "label": "u → wu", "gloss": { "en": "five", "es": "cinco" } },
+            { "hanzi": "我", "pinyin": "wǒ", "label": "uo → wo", "gloss": { "en": "I, me", "es": "yo" } },
+            { "hanzi": "鱼", "pinyin": "yú", "label": "ü → yu", "gloss": { "en": "fish", "es": "pez" } }
+          ]
+        },
+        {
+          "id": "short-finals", "label": "iu · ui · un",
+          "title": { "en": "Shortened finals", "es": "Finales abreviadas" },
+          "body": { "en": "After a consonant, iou is written iu, uei is written ui and uen is written un. The middle vowel is still there when you speak, just lighter.", "es": "Después de una consonante, iou se escribe iu, uei se escribe ui y uen se escribe un. Al hablar, la vocal del medio sigue ahí, solo que más suave." },
+          "examples": [
+            { "hanzi": "九", "pinyin": "jiǔ", "label": "jiu = jiou", "gloss": { "en": "nine", "es": "nueve" } },
+            { "hanzi": "水", "pinyin": "shuǐ", "label": "shui = shuei", "gloss": { "en": "water", "es": "agua" } },
+            { "hanzi": "春", "pinyin": "chūn", "label": "chun = chuen", "gloss": { "en": "spring", "es": "primavera" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

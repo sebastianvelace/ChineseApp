@@ -1,0 +1,99 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { learnableByHanzi } from "./content";
+import { allGuides, contourPoints, getGuide, guideFolders, pageIndex } from "./guides";
+
+const HAN = /^\p{Script=Han}+$/u;
+const TONE_MARK = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;
+const squash = (pinyin: string) => pinyin.toLowerCase().replace(/\s+/g, "");
+
+test("every guide has unique ids and complete bilingual text", () => {
+  const ids = new Set<string>();
+  for (const guide of allGuides()) {
+    assert.ok(!ids.has(guide.id), `duplicate guide ${guide.id}`);
+    ids.add(guide.id);
+    assert.ok(guide.title.en && guide.title.es && guide.summary.en && guide.summary.es, guide.id);
+    assert.ok(guide.pages.length > 0, guide.id);
+    const pageIds = new Set(guide.pages.map((page) => page.id));
+    assert.equal(pageIds.size, guide.pages.length, `${guide.id} page ids`);
+    for (const page of guide.pages) {
+      assert.ok(page.title.en && page.title.es, `${guide.id}/${page.id}`);
+      for (const text of [page.intro, page.tip]) if (text) assert.ok(text.en && text.es, `${guide.id}/${page.id}`);
+      const itemIds = new Set(page.items.map((item) => item.id));
+      assert.equal(itemIds.size, page.items.length, `${guide.id}/${page.id} item ids`);
+      for (const item of page.items) {
+        for (const text of [item.title, item.body]) if (text) assert.ok(text.en && text.es, `${page.id}/${item.id}`);
+        if (page.layout === "rows") assert.ok(item.title && item.body, `${page.id}/${item.id} needs a title and an explanation`);
+      }
+    }
+  }
+});
+
+test("every example is real hanzi the voice can read, with pinyin", () => {
+  for (const guide of allGuides()) {
+    for (const page of guide.pages) {
+      for (const item of page.items) {
+        if (item.say) assert.match(item.say, HAN, `${item.id} say`);
+        assert.ok(item.examples.length > 0, `${item.id} has no example`);
+        for (const example of item.examples) {
+          assert.match(example.hanzi, HAN, `${item.id} ${example.hanzi}`);
+          assert.ok(example.pinyin.trim(), `${item.id} ${example.hanzi} pinyin`);
+          if (example.gloss) assert.ok(example.gloss.en && example.gloss.es, `${example.hanzi} gloss`);
+          // Tone-change examples must show the change, or they teach nothing.
+          if (example.spoken) assert.notEqual(squash(example.spoken), squash(example.pinyin), example.hanzi);
+        }
+      }
+    }
+  }
+});
+
+test("examples that are course words agree with the course pinyin", () => {
+  for (const guide of allGuides()) {
+    for (const page of guide.pages) {
+      for (const example of page.items.flatMap((item) => item.examples)) {
+        const word = learnableByHanzi(example.hanzi);
+        if (!word) continue;
+        const course = [word.pinyin, word.pinyinSpoken].map(squash);
+        const ours = [example.pinyin, example.spoken ?? example.pinyin].map(squash);
+        assert.ok(ours.some((value) => course.includes(value)), `${example.hanzi}: guide ${ours.join("/")} vs course ${course.join("/")}`);
+      }
+    }
+  }
+});
+
+test("tone rows draw their contour on the 1–5 scale and use the matching tone mark", () => {
+  const tones = getGuide("tones-vowels")?.pages.find((page) => page.id === "tones");
+  assert.ok(tones);
+  const marks: Record<string, string> = { "tone-1": "ā", "tone-2": "á", "tone-3": "ǎ", "tone-4": "à" };
+  for (const item of tones.items) {
+    if (item.id === "tone-0") {
+      assert.equal(item.contour, undefined);
+      assert.doesNotMatch(item.label, TONE_MARK);
+      continue;
+    }
+    assert.ok(item.contour?.every((level) => level >= 1 && level <= 5), item.id);
+    assert.ok(item.label.includes(marks[item.id]), item.id);
+  }
+});
+
+test("contour points map level 5 to the top and 1 to the bottom", () => {
+  assert.equal(contourPoints([5, 5], 40, 40), "4,4 36,4");
+  assert.equal(contourPoints([2, 1, 4], 40, 40), "4,28 20,36 36,12");
+  assert.equal(contourPoints([], 40, 40), "");
+});
+
+test("the page number from the URL is clamped to the guide", () => {
+  const guide = getGuide("tones-vowels");
+  assert.ok(guide);
+  assert.equal(pageIndex(guide, null), 0);
+  assert.equal(pageIndex(guide, "2"), 1);
+  assert.equal(pageIndex(guide, "99"), guide.pages.length - 1);
+  assert.equal(pageIndex(guide, "-3"), 0);
+  assert.equal(pageIndex(guide, "abc"), 0);
+});
+
+test("folders list only sheets that exist, in plan order", () => {
+  const folders = guideFolders();
+  assert.equal(folders[0]?.folder.id, "pronunciation");
+  assert.deepEqual(folders[0]?.guides.map((guide) => guide.number), ["2.1", "2.2"]);
+});

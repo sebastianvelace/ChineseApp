@@ -1,0 +1,160 @@
+{
+  "id": "tones-vowels",
+  "folder": "pronunciation",
+  "number": "2.1",
+  "title": { "en": "Tones, tone changes and the 6 simple vowels", "es": "Tonos, cambios de tono y las 6 vocales simples" },
+  "summary": { "en": "What each tone feels like, how your mouth makes each vowel, and the 3 tone-change rules.", "es": "Cómo se siente cada tono, cómo pone la boca cada vocal y las 3 reglas de cambio de tono." },
+  "pages": [
+    {
+      "id": "tones",
+      "title": { "en": "The 4 tones + the neutral tone", "es": "Los 4 tonos + el tono neutro" },
+      "intro": { "en": "Each tone is a shape your voice draws, from 1 (lowest) to 5 (highest). Tap a syllable to hear it.", "es": "Cada tono es una forma que dibuja tu voz, de 1 (lo más grave) a 5 (lo más agudo). Toca una sílaba para escucharla." },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "tone-1", "label": "mā", "say": "妈", "contour": [5, 5],
+          "title": { "en": "1st tone · high and flat", "es": "1.er tono · alto y plano" },
+          "body": { "en": "Like holding a high note when you sing, or the “aaah” the doctor asks for, without letting it drop.", "es": "Como sostener una nota aguda al cantar, o el «aaa» que te pide el médico, sin dejarla caer." },
+          "examples": [
+            { "hanzi": "一", "pinyin": "yī", "gloss": { "en": "one", "es": "uno" } },
+            { "hanzi": "书", "pinyin": "shū", "gloss": { "en": "book", "es": "libro" } },
+            { "hanzi": "吃", "pinyin": "chī", "gloss": { "en": "to eat", "es": "comer" } }
+          ]
+        },
+        {
+          "id": "tone-2", "label": "má", "say": "麻", "contour": [3, 5],
+          "title": { "en": "2nd tone · rising", "es": "2.º tono · ascendente" },
+          "body": { "en": "Exactly like asking “What?” in surprise.", "es": "Exactamente como preguntar «¿Qué?» con sorpresa." },
+          "examples": [
+            { "hanzi": "十", "pinyin": "shí", "gloss": { "en": "ten", "es": "diez" } },
+            { "hanzi": "茶", "pinyin": "chá", "gloss": { "en": "tea", "es": "té" } },
+            { "hanzi": "来", "pinyin": "lái", "gloss": { "en": "to come", "es": "venir" } }
+          ]
+        },
+        {
+          "id": "tone-3", "label": "mǎ", "say": "马", "contour": [2, 1, 4],
+          "title": { "en": "3rd tone · low", "es": "3.er tono · grave" },
+          "body": { "en": "Drop to the lowest comfortable pitch of your voice. Inside a sentence it stays down there and doesn't rise.", "es": "Baja a lo más grave y cómodo de tu garganta. Dentro de una frase se queda abajo, sin subir." },
+          "examples": [
+            { "hanzi": "我", "pinyin": "wǒ", "gloss": { "en": "I, me", "es": "yo" } },
+            { "hanzi": "你", "pinyin": "nǐ", "gloss": { "en": "you", "es": "tú" } },
+            { "hanzi": "水", "pinyin": "shuǐ", "gloss": { "en": "water", "es": "agua" } }
+          ]
+        },
+        {
+          "id": "tone-4", "label": "mà", "say": "骂", "contour": [5, 1],
+          "title": { "en": "4th tone · sharp fall", "es": "4.º tono · descendente seco" },
+          "body": { "en": "A quick, sharp drop, like a firm command: “Stop!” or “No!”", "es": "Un golpe seco y rápido hacia abajo, como una orden firme: «¡Ya!» o «¡No!»." },
+          "examples": [
+            { "hanzi": "二", "pinyin": "èr", "gloss": { "en": "two", "es": "dos" } },
+            { "hanzi": "四", "pinyin": "sì", "gloss": { "en": "four", "es": "cuatro" } },
+            { "hanzi": "看", "pinyin": "kàn", "gloss": { "en": "to look", "es": "mirar" } }
+          ]
+        },
+        {
+          "id": "tone-0", "label": "ma", "say": "吗",
+          "title": { "en": "Neutral tone · short and light", "es": "Tono neutro · corto y ligero" },
+          "body": { "en": "No stress and no length: it falls softly after the strong syllable, like an unstressed syllable.", "es": "Sin fuerza ni duración: cae suave detrás de la sílaba fuerte, como una sílaba átona." },
+          "examples": [
+            { "hanzi": "吗", "pinyin": "ma", "gloss": { "en": "question particle", "es": "partícula de pregunta" } },
+            { "hanzi": "爸爸", "pinyin": "bàba", "gloss": { "en": "dad", "es": "papá" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vowels",
+      "title": { "en": "The 6 simple vowels: a, o, e, i, u, ü", "es": "Las 6 vocales simples: a, o, e, i, u, ü" },
+      "intro": { "en": "Where your mouth and tongue go for each one. The two marked ones have no English equivalent.", "es": "Dónde van la boca y la lengua en cada una. Las dos marcadas no existen en español." },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "vowel-a", "label": "a", "say": "八",
+          "title": { "en": "Wide-open “a”", "es": "«a» bien abierta" },
+          "body": { "en": "Mouth wide open, tongue low and relaxed, as in “father”.", "es": "Boca bien abierta, lengua baja y relajada." },
+          "examples": [{ "hanzi": "八", "pinyin": "bā", "gloss": { "en": "eight", "es": "ocho" } }]
+        },
+        {
+          "id": "vowel-o", "label": "o", "say": "我",
+          "title": { "en": "Short “o”, almost “wo”", "es": "«o» corta, casi «uo»" },
+          "body": { "en": "Rounded lips, tongue pulled back. After b, p, m and f it sounds like “wo”.", "es": "Labios redondeados y lengua atrás. Después de b, p, m y f suena como «uo»." },
+          "examples": [{ "hanzi": "我", "pinyin": "wǒ", "gloss": { "en": "I, me", "es": "yo" } }]
+        },
+        {
+          "id": "vowel-e", "label": "e", "say": "喝", "tricky": true,
+          "title": { "en": "Throaty “e”, pulled back", "es": "«e» gutural, hacia atrás" },
+          "body": { "en": "Lips slightly open and not rounded, tongue pulled back toward the throat, like a hesitant “uh…”.", "es": "Labios entreabiertos sin redondear y la lengua tirada hacia la garganta, como cuando dudas: «eh…»." },
+          "examples": [
+            { "hanzi": "喝", "pinyin": "hē", "gloss": { "en": "to drink", "es": "beber" } },
+            { "hanzi": "饿", "pinyin": "è", "gloss": { "en": "hungry", "es": "tener hambre" } }
+          ]
+        },
+        {
+          "id": "vowel-i", "label": "i", "say": "一",
+          "title": { "en": "Clear “ee”… or a buzz", "es": "«i» clara… o un zumbido" },
+          "body": { "en": "A normal “ee”, but after zh, ch, sh, r, z, c and s it only stretches the buzz of the consonant.", "es": "Suena como una «i» normal, pero después de zh, ch, sh, r, z, c y s solo alarga el zumbido de la consonante." },
+          "examples": [
+            { "hanzi": "一", "pinyin": "yī", "gloss": { "en": "one", "es": "uno" } },
+            { "hanzi": "四", "pinyin": "sì", "gloss": { "en": "four", "es": "cuatro" } },
+            { "hanzi": "是", "pinyin": "shì", "gloss": { "en": "to be", "es": "ser" } }
+          ]
+        },
+        {
+          "id": "vowel-u", "label": "u", "say": "五",
+          "title": { "en": "Deep “oo”", "es": "«u» profunda" },
+          "body": { "en": "Lips well rounded and pushed forward, tongue back.", "es": "Labios bien redondeados hacia adelante y lengua atrás." },
+          "examples": [{ "hanzi": "五", "pinyin": "wǔ", "gloss": { "en": "five", "es": "cinco" } }]
+        },
+        {
+          "id": "vowel-v", "label": "ü", "say": "女", "tricky": true,
+          "title": { "en": "“oo” lips + “ee” tongue", "es": "Labios de «u» + lengua de «i»" },
+          "body": { "en": "Hold an “ee” and, without moving your tongue, round your lips as if to whistle.", "es": "Di una «i» sostenida y, sin mover la lengua, redondea los labios como para silbar." },
+          "examples": [
+            { "hanzi": "女", "pinyin": "nǚ", "gloss": { "en": "woman", "es": "mujer" } },
+            { "hanzi": "去", "pinyin": "qù", "gloss": { "en": "to go", "es": "ir" } },
+            { "hanzi": "鱼", "pinyin": "yú", "gloss": { "en": "fish", "es": "pez" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tone-changes",
+      "title": { "en": "The 3 tone-change rules", "es": "Las 3 reglas de cambio de tono" },
+      "intro": { "en": "Some tones change when they meet others. Listen to each example: the voice already applies the change.", "es": "Algunos tonos cambian al juntarse con otros. Escucha cada ejemplo: la voz ya aplica el cambio." },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "third-third", "label": "3 + 3",
+          "title": { "en": "Two 3rd tones in a row", "es": "Dos terceros tonos seguidos" },
+          "body": { "en": "The first one rises to a 2nd tone: 3 + 3 is said 2 + 3.", "es": "El primero sube a 2.º tono: 3 + 3 se dice 2 + 3." },
+          "examples": [
+            { "hanzi": "你好", "pinyin": "nǐ hǎo", "spoken": "ní hǎo", "gloss": { "en": "hello", "es": "hola" } },
+            { "hanzi": "可以", "pinyin": "kěyǐ", "spoken": "kéyǐ", "gloss": { "en": "can, may", "es": "poder" } },
+            { "hanzi": "水果", "pinyin": "shuǐguǒ", "spoken": "shuíguǒ", "gloss": { "en": "fruit", "es": "fruta" } }
+          ]
+        },
+        {
+          "id": "bu", "label": "不",
+          "title": { "en": "The chameleon 不 bù", "es": "El camaleón 不 bù" },
+          "body": { "en": "It is 4th tone, but before another 4th tone it rises to 2nd (bú). Before a 1st, 2nd or 3rd tone it stays bù.", "es": "Es 4.º tono, pero delante de otro 4.º tono sube a 2.º (bú). Delante de 1.º, 2.º o 3.º se queda en bù." },
+          "examples": [
+            { "hanzi": "不是", "pinyin": "bù shì", "spoken": "bú shì", "gloss": { "en": "is not", "es": "no es" } },
+            { "hanzi": "不对", "pinyin": "bù duì", "spoken": "bú duì", "gloss": { "en": "wrong", "es": "incorrecto" } },
+            { "hanzi": "不好", "pinyin": "bù hǎo", "gloss": { "en": "not good", "es": "no está bien" } }
+          ]
+        },
+        {
+          "id": "yi", "label": "一",
+          "title": { "en": "The number 一 yī", "es": "El número 一 yī" },
+          "body": { "en": "On its own, when counting or inside a number it is 1st tone. Before a 4th tone it becomes 2nd (yí); before a 1st, 2nd or 3rd, 4th (yì).", "es": "Solo, al contar o dentro de un número es 1.er tono. Delante de un 4.º tono pasa a 2.º (yí); delante de 1.º, 2.º o 3.º, a 4.º (yì)." },
+          "examples": [
+            { "hanzi": "十一", "pinyin": "shíyī", "gloss": { "en": "eleven", "es": "once" } },
+            { "hanzi": "一个", "pinyin": "yī gè", "spoken": "yí gè", "gloss": { "en": "one (of something)", "es": "uno (de algo)" } },
+            { "hanzi": "一天", "pinyin": "yī tiān", "spoken": "yì tiān", "gloss": { "en": "one day", "es": "un día" } }
+          ]
+        }
+      ],
+      "tip": { "en": "Many books and apps print the original tone (nǐ hǎo, bù shì), but your mouth makes the change when you speak.", "es": "Muchos libros y apps escriben el tono original (nǐ hǎo, bù shì), pero tu boca hace el cambio al hablar." }
+    }
+  ]
+}

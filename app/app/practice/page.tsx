@@ -21,6 +21,7 @@ const TRAINERS = [
   { href: "/app/pinyin", icon: "🎧", title: "pinyin.title", body: "practice.pinyinBody" },
   { href: "/app/grammar", icon: "🧩", title: "grammar.title", body: "practice.grammarBody" },
   { href: "/app/situations", icon: "💬", title: "situation.title", body: "practice.situationsBody" },
+  { href: "/app/guides", icon: "📖", title: "guides.title", body: "practice.guidesBody" },
 ];
 
 export default function PracticePage() {
@@ -72,7 +73,7 @@ export default function PracticePage() {
       )}
       <section className="mt-8" aria-labelledby="trainers-title">
         <h2 id="trainers-title" className="font-semibold">{t("practice.trainers")}</h2>
-        <ul className="mt-3 grid gap-3 sm:grid-cols-3">
+        <ul className="mt-3 grid gap-3 sm:grid-cols-2">
           {TRAINERS.map((row) => (
             <li key={row.href}>
               <HubCard href={row.href} onClick={(event) => openOffline(event, row.href)} title={`${row.icon} ${t(row.title)}`} body={t(row.body)} />
