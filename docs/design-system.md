@@ -60,9 +60,16 @@ Theme: system by default, or Light/Dark in **Me → Appearance**. The choice is 
 | `Sheet` | Bottom sheet: drag 1:1, flick to dismiss, rubber-band, symmetric enter/exit. |
 | `SpeechButton`, `VoiceNotice` | Audio; dims and explains when the browser has no Chinese voice. |
 | `StreakCard`, `SideRail` | Streak, goal, reviews and level; first-run copy instead of zeros. |
+| `Speakable` | Makes any hanzi tappable to hear it. Not used on answer options. |
+| `WordLookupSheet` | Dictionary breakdown sheet: character by character, mastery, twin warnings. |
+| `GuideBook` | Study sheet as a book: scroll-snap pages, sticky page controls, dots, arrow keys, page-turn animation only with motion allowed. |
+| `StrokeReplay` | Animated stroke order (hanzi-writer), with a "Watch again" button; `size` prop. |
+| `HubCard` | Card link with an optional tag ("Sheet 2.1"), used on the Grammar home. |
 
 ## Layout
-- Mobile first: single column, max 480px, bottom tab bar (translucent material).
+- Mobile first: single column, max 480px, bottom tab bar (translucent material) with five tabs: Learn, Practice, Grammar, Read, Me.
+- Portrait and landscape: on short landscape screens the bottom bar compacts to icon and label side by side.
+- Study sheets use a wider column on desktop.
 - `lg` (≥1024px): left navigation with the brand mark and active pill; content column 640px centred.
 - `xl` (≥1280px): right rail with goal ring, streak, reviews due and level.
 - Practice tab shows a badge with the number of words due.

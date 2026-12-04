@@ -2,6 +2,26 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## Grammar tab, study sheets and mastery (2026-12-02 → 12-04)
+
+- **Five tabs; Practice is words only.** Learn, Practice, Grammar, Read, Me. The pinyin and grammar trainers moved from Practice to Grammar, and Situations moved to Read. Practice now holds only word cards and their reviews, so each tab answers one question: what to learn next, what to review, how the language works, and what to read. `/app/guides` redirects to `/app/grammar`.
+- **The whole HSK 1–3 grammar syllabus is visible.** All 244 points had full content but only HSK 1 was listed. `lib/grammar.ts` groups points by syllabus chapter per level (`grammarCategory`, `pointsByCategory`). The chapters differ by level: HSK 1 has no fixed-formats chapter and HSK 3 has no aspect chapter. The page adds a search box and keeps the level in `?level=`, read with `useSearchParams` because on client navigation the page renders before `window.location` updates.
+- **Study sheets as JSON, one file each (`content/guides/`).** They were adapted from a mnemonic study plan (sheets 1.1–6.1) into a scroll-snap "book" (`components/GuideBook.tsx`) with CSS scroll-driven page turns (only under `@supports (animation-timeline: view())` and when the user hasn't asked for reduced motion), arrow keys, `?page=N`, and `inert` on hidden pages. There are three layouts: `rows`, `grid` and `compare`. A sheet with a `level` lives under that HSK level and the rest under Fundamentals. The source sheets were fact-checked and corrected:
+  - 辶 is not a form of 走.
+  - Simplified 听 and 买 have no 耳 or 贝.
+  - 船 is 舟 + 几 + 口.
+  - Movement 6 of 永 is a short left sweep (短撇).
+  - The shortened finals iou→iu, uei→ui, uen→un apply only after a consonant.
+- **Animated stroke order on sheets.** `GuideItem.strokes` renders `StrokeReplay` at 140px. `scripts/fetch-strokes.mjs` now also fetches every character a sheet animates, so 问 and 永 work offline.
+- **Twin warnings.** `twinsOf(char)` indexes the `compare` pages, so the word page and lookup sheet warn about look-alikes and link to the exact page.
+- **Curated videos are links, not embeds.** `content/grammar/videos.json` maps 18 hard points to one YouTube video each, 15 in Spanish. A link costs no third-party script or cookies, and the card is hidden offline (`useOnline`). `scripts/check-videos.mjs` uses YouTube's oEmbed to confirm each video still exists and to store its original title. The original title also exposes language: YouTube search shows translated titles.
+- **Mastery from evidence (`lib/mastery.ts`).** The percent is the FSRS-predicted chance of recall today, so it decays without review. "Mastered" needs either FSRS stability ≥ 21 days or correct recall on 3 different days since the last miss. Same-day repeats count once, because spaced retrieval predicts retention far better than massed repetition (successive relearning, Rawson & Dunlosky). Lesson answers are first exposure and don't count. "Review my weakest" drills the lowest-percent words, interleaved.
+- **Service worker install no longer waits on 344 stroke files.** Install caches only the core; after activation `RegisterSW` posts `warm-strokes` and the worker caches the missing stroke files in the background. This removed a flaky offline test and slow first installs.
+- **Tap-to-hear everywhere, one playing state.** `Speakable` wraps hanzi across lessons, word sheets and progress lists. A new tap cuts the previous utterance. Answer options stay silent so they don't give the answer away. The `.speakable` CSS is unlayered and must not set `font` or `color`, or it overrides Tailwind sizes.
+- **Landscape allowed.** The PWA orientation is unlocked, the bottom bar compacts on short landscape screens, and the stroke pad is capped by viewport height.
+- **Lessons and exams.** A lesson passes at 70%, and a retry repeats only the missed exercises. Unit exams cover every lesson of the unit plus its extra grammar. Learn shows a weekly tricky-words card with a 60-second rescue review.
+- **Deferred: the 84-day plan.** A day-by-day plan would compete with the Learn path. A light version is the candidate if it is picked up: a weekday "today's focus" card linking to existing sections, plus an automatic fortnightly progress snapshot from the review log.
+
 ## Phase 4 (HSK 3), part 6: UI entry, level gate & CI coverage
 
 - **HSK 1 / HSK 2 / HSK 3 level selector, soft locks and oral links.** `lib/unlock.ts` exposes `activeHskLevelFor(passed, picked)` to default Learn (`app/app/learn/page.tsx`) to the highest unlocked HSK level while keeping all three tabs (`HSK 1 | HSK 2 | HSK 3`) selectable. Selecting `HSK 3` while `h3-u01` is locked displays `[data-hsk3-softlock]` pointing to `/app/placement?level=3` (and `app/app/unit/[unitId]/page.tsx` links there on `h3-u01` as well); the HSK 3 mocks section surfaces all three 70-item written mocks plus `/app/oral/hsk3-oral-01`. `components/Shell.tsx` hides the bottom navigation bar on `/app/oral/*` matching `/app/exam/*`.

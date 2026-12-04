@@ -159,7 +159,7 @@ Reviewed on GitHub (2026-11-28). Ideas only: the GPL/AGPL projects must not be c
 2. Daily quests + first achievements (one small rules module, reuses the review log).
 3. Blitz mode over known words.
 
-## 6. Status (2026-12-01, updated after Phase 4 / HSK 3)
+## 6. Status (2026-12-04, updated after the Grammar tab)
 
 > Note: Sections 1–5 above record the initial 2026-11-28 audit. See [decisions.md](decisions.md) and [coverage.md](coverage.md) for current architectural decisions and 2025 HSK syllabus coverage.
 
@@ -173,7 +173,9 @@ Reviewed on GitHub (2026-11-28). Ideas only: the GPL/AGPL projects must not be c
 | 2025 Curriculum: HSK 1 + Everyday + Sync | Optional Supabase sync, 2025 HSK 1 (300 words, 70 grammar points, 18 thematic units), 20+ readings, 2 HSK 1 mock exams, Everyday situations track | Done |
 | 2025 Curriculum: HSK 2 | 204 new words, 78 grammar points, 11 units (44 lessons), 25 graded readings, component + sentence-recall writing, 3 full 60-item HSK 2 mock exams, HSK 1/2 Learn selector, soft lock & extended placement | Done |
 | 2025 Curriculum: HSK 3 | 507 new words, 96 grammar points, 22 units (105 lessons), 42 graded readings, 150 writing characters + rubric `describe-image`, three 70-item mocks + 15-item oral mock (`MediaRecorder` + YIN pitch), HSK 1/2/3 selector & level gate, `COVERAGE_LEVEL=3` CI | Done |
-| Next | Recorded neural/native offline audio (`audio-manifest.json`) & remaining Phase 6–7 refinements | Pending |
+| Learning UX (2026-12-02 → 12-04) | Landscape on phones and tablets, tap any hanzi to hear it, dictionary breakdown sheet, 70% pass mark with missed-only retry, weekly tricky-words rescue, evidence-based mastery percent and "review my weakest" | Done |
+| Grammar tab | Five tabs (Practice = words only), all 244 HSK 1–3 grammar points by chapter with search, 11 page-turning study sheets (pronunciation, radicals, strokes, twins, structures, measure words), twin warnings, 18 curated YouTube explanations with a link check | Done |
+| Next | Recorded neural/native offline audio (`audio-manifest.json`), optional 84-day plan light version ("today's focus" + fortnightly snapshot), Spanish text still missing in some grammar patterns, remaining Phase 6–7 refinements | Pending |
 
 Open items: recorded native/TTS audio (currently browser speech synthesis with reading-only/no-mic fallback) and native-speaker review of `review: "pending"` items in [review-queue.md](review-queue.md).
 
