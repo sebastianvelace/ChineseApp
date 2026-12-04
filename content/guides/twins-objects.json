@@ -1,0 +1,459 @@
+{
+  "id": "twins-objects",
+  "folder": "twins",
+  "number": "4.3",
+  "title": {
+    "en": "Twin characters: objects, numbers and ideas",
+    "es": "Gemelos: objetos, números y conceptos"
+  },
+  "summary": {
+    "en": "Tiny differences in numbers, money, doors and titles.",
+    "es": "Diferencias milimétricas en números, dinero, puertas y títulos."
+  },
+  "note": {
+    "en": "Golden rule: before reading fast, check two things: which radical sits outside or on the left? And does any stroke poke above the roof?",
+    "es": "Regla de oro: antes de leer rápido, mira dos cosas: ¿qué radical tiene por fuera o a la izquierda? y ¿algún trazo sobresale por encima del techo?"
+  },
+  "pages": [
+    {
+      "id": "wang-yu-zhu",
+      "title": {
+        "en": "王 · 玉 · 主",
+        "es": "王 · 玉 · 主"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "王",
+          "label": "王",
+          "say": "王",
+          "body": {
+            "en": "Three bars and a vertical axis.",
+            "es": "Tres barras y un eje vertical."
+          },
+          "examples": [
+            {
+              "hanzi": "王",
+              "pinyin": "wáng",
+              "gloss": {
+                "en": "king",
+                "es": "rey"
+              }
+            }
+          ]
+        },
+        {
+          "id": "玉",
+          "label": "玉",
+          "say": "玉",
+          "body": {
+            "en": "A dot at the bottom right.",
+            "es": "Un punto abajo a la derecha."
+          },
+          "examples": [
+            {
+              "hanzi": "玉",
+              "pinyin": "yù",
+              "gloss": {
+                "en": "jade",
+                "es": "jade"
+              }
+            }
+          ]
+        },
+        {
+          "id": "主",
+          "label": "主",
+          "say": "主",
+          "body": {
+            "en": "A dot on top.",
+            "es": "Un punto arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "主",
+              "pinyin": "zhǔ",
+              "gloss": {
+                "en": "owner, main",
+                "es": "dueño, principal"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "The king (王) joins heaven, man and earth; a gem tucked in his belt makes jade (玉); a flame or crown on top makes the owner (主).",
+        "es": "El rey (王) une cielo, hombre y tierra; si guarda una piedra preciosa en el cinturón es jade (玉); si lleva una llama o corona encima es el dueño (主)."
+      }
+    },
+    {
+      "id": "ji-er-jiu",
+      "title": {
+        "en": "几 · 儿 · 九",
+        "es": "几 · 儿 · 九"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "几",
+          "label": "几",
+          "say": "几",
+          "body": {
+            "en": "A flat top.",
+            "es": "Techo plano arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "几",
+              "pinyin": "jǐ",
+              "gloss": {
+                "en": "how many",
+                "es": "cuántos"
+              }
+            }
+          ]
+        },
+        {
+          "id": "儿",
+          "label": "儿",
+          "say": "儿",
+          "body": {
+            "en": "Open on top: two legs.",
+            "es": "Abierto arriba: dos piernas."
+          },
+          "examples": [
+            {
+              "hanzi": "儿",
+              "pinyin": "ér",
+              "gloss": {
+                "en": "son, child",
+                "es": "hijo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "九",
+          "label": "九",
+          "say": "九",
+          "body": {
+            "en": "A bar that crosses.",
+            "es": "Una barra que cruza."
+          },
+          "examples": [
+            {
+              "hanzi": "九",
+              "pinyin": "jiǔ",
+              "gloss": {
+                "en": "nine",
+                "es": "nueve"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "几 is a low table with its top; 儿 is two legs running with no roof; 九 is a hand with a crossed finger counting to nine.",
+        "es": "几 es una mesita baja con su tablero; 儿 son dos piernas corriendo sin techo; 九 es una mano con el dedo cruzado contando hasta nueve."
+      }
+    },
+    {
+      "id": "qian-gan-yu",
+      "title": {
+        "en": "千 · 干 · 于",
+        "es": "千 · 干 · 于"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "千",
+          "label": "千",
+          "say": "千",
+          "body": {
+            "en": "A slanted stroke on top.",
+            "es": "Arriba, un trazo inclinado."
+          },
+          "examples": [
+            {
+              "hanzi": "千",
+              "pinyin": "qiān",
+              "gloss": {
+                "en": "thousand",
+                "es": "mil"
+              }
+            }
+          ]
+        },
+        {
+          "id": "干",
+          "label": "干",
+          "say": "干",
+          "body": {
+            "en": "A flat roof on top.",
+            "es": "Arriba, un techo plano."
+          },
+          "examples": [
+            {
+              "hanzi": "干",
+              "pinyin": "gān",
+              "gloss": {
+                "en": "dry",
+                "es": "seco"
+              }
+            }
+          ]
+        },
+        {
+          "id": "于",
+          "label": "于",
+          "say": "于",
+          "body": {
+            "en": "A hook at the bottom.",
+            "es": "Abajo, un gancho."
+          },
+          "examples": [
+            {
+              "hanzi": "于",
+              "pinyin": "yú",
+              "gloss": {
+                "en": "at, regarding",
+                "es": "en, respecto a"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "Put a tilted hat on ten (十) and you reach a thousand (千); flat and hatless it's dry (干); with a hook at the bottom it's the preposition 于.",
+        "es": "Sobre el diez (十) pones un sombrero inclinado y llegas a mil (千); sin sombrero y plano es seco (干); con un gancho abajo es la preposición 于."
+      }
+    },
+    {
+      "id": "dao-li",
+      "title": {
+        "en": "刀 · 力",
+        "es": "刀 · 力"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "刀",
+          "label": "刀",
+          "say": "刀",
+          "body": {
+            "en": "The inner stroke stays below the top.",
+            "es": "El trazo de adentro no asoma arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "刀",
+              "pinyin": "dāo",
+              "gloss": {
+                "en": "knife",
+                "es": "cuchillo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "力",
+          "label": "力",
+          "say": "力",
+          "body": {
+            "en": "The inner stroke pokes through the top.",
+            "es": "El trazo de adentro sí asoma arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "力",
+              "pinyin": "lì",
+              "gloss": {
+                "en": "strength",
+                "es": "fuerza"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "The knife (刀) keeps a smooth spine on top so you don't cut your hand; strength (力) pushes right through the top edge.",
+        "es": "El cuchillo (刀) tiene el lomo liso arriba para no cortarte la mano; la fuerza (力) empuja y atraviesa el borde de arriba."
+      }
+    },
+    {
+      "id": "men-wen-jian",
+      "title": {
+        "en": "门 · 问 · 间",
+        "es": "门 · 问 · 间"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "门",
+          "label": "门",
+          "say": "门",
+          "body": {
+            "en": "An empty frame.",
+            "es": "El marco vacío."
+          },
+          "examples": [
+            {
+              "hanzi": "门",
+              "pinyin": "mén",
+              "gloss": {
+                "en": "door",
+                "es": "puerta"
+              }
+            }
+          ]
+        },
+        {
+          "id": "问",
+          "label": "问",
+          "say": "问",
+          "body": {
+            "en": "A mouth 口 inside.",
+            "es": "Una boca 口 adentro."
+          },
+          "examples": [
+            {
+              "hanzi": "问",
+              "pinyin": "wèn",
+              "gloss": {
+                "en": "to ask",
+                "es": "preguntar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "间",
+          "label": "间",
+          "say": "间",
+          "body": {
+            "en": "A sun 日 inside.",
+            "es": "Un sol 日 adentro."
+          },
+          "examples": [
+            {
+              "hanzi": "间",
+              "pinyin": "jiān",
+              "gloss": {
+                "en": "room, space",
+                "es": "espacio, cuarto"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "门 is a double door; poke your mouth (口) through it and you're asking (问); let a ray of sun (日) through the gap and you see the room (间).",
+        "es": "门 es la puerta de dos hojas; si asomas la boca (口) por la puerta estás preguntando (问); si entra un rayo de sol (日) por la rendija ves el espacio (间)."
+      }
+    },
+    {
+      "id": "bai-bai",
+      "title": {
+        "en": "白 · 百",
+        "es": "白 · 百"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "白",
+          "label": "白",
+          "say": "白",
+          "body": {
+            "en": "Starts with a small tick.",
+            "es": "Empieza con una tilde."
+          },
+          "examples": [
+            {
+              "hanzi": "白",
+              "pinyin": "bái",
+              "gloss": {
+                "en": "white",
+                "es": "blanco"
+              }
+            }
+          ]
+        },
+        {
+          "id": "百",
+          "label": "百",
+          "say": "百",
+          "body": {
+            "en": "Has a roof 一 above 白.",
+            "es": "Lleva un techo 一 encima de 白."
+          },
+          "examples": [
+            {
+              "hanzi": "百",
+              "pinyin": "bǎi",
+              "gloss": {
+                "en": "hundred",
+                "es": "cien"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "白 is a ray of white light; put the number one (一) on top and it becomes a hundred (百).",
+        "es": "白 es un rayo de luz blanca; si le pones el número uno (一) encima, se convierte en cien (百)."
+      }
+    },
+    {
+      "id": "zao-cao",
+      "title": {
+        "en": "早 · 草",
+        "es": "早 · 草"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "早",
+          "label": "早",
+          "say": "早",
+          "body": {
+            "en": "Sun 日 + ten 十.",
+            "es": "Sol 日 + diez 十."
+          },
+          "examples": [
+            {
+              "hanzi": "早",
+              "pinyin": "zǎo",
+              "gloss": {
+                "en": "early",
+                "es": "temprano"
+              }
+            }
+          ]
+        },
+        {
+          "id": "草",
+          "label": "草",
+          "say": "草",
+          "body": {
+            "en": "Has grass 艹 on top.",
+            "es": "Lleva hierba 艹 arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "草",
+              "pinyin": "cǎo",
+              "gloss": {
+                "en": "grass",
+                "es": "hierba"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "When the sun (日) rises over ten (十) trees it's early (早); grow two blades of grass (艹) on top and it's grass (草).",
+        "es": "Cuando el sol (日) asoma sobre diez (十) árboles es temprano (早); si le crecen dos briznas de pasto (艹) arriba es hierba (草)."
+      }
+    }
+  ]
+}

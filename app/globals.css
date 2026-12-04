@@ -385,8 +385,6 @@ body {
   border-radius: 0.4em;
   padding: 0 0.08em;
   margin: 0 -0.08em;
-  color: inherit;
-  font: inherit;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
   transition: background-color 160ms ease, color 160ms ease;

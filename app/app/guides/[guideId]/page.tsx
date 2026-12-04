@@ -27,6 +27,7 @@ export default function GuidePage() {
         <>
           <Chip tone="accent">{t("guides.sheet", { number: guide.number })}</Chip>
           <h1 className="mt-2 text-2xl font-bold leading-tight">{guide.title[locale]}</h1>
+          {guide.note ? <p className="mt-2 text-muted">{guide.note[locale]}</p> : null}
           <p className="mt-1 text-sm text-muted">{t("guides.swipe")}</p>
           <GuideBook guide={guide} locale={locale} />
         </>

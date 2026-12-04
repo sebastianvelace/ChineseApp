@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Sheet } from "@/components/Sheet";
 import { Speakable, SpeechButton } from "@/components/SpeechButton";
 import { StrokeReplay } from "@/components/StrokePad";
+import { TwinWarnings } from "@/components/TwinWarnings";
 import { keepsCards } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
@@ -66,6 +67,8 @@ export function WordLookupSheet({
         </div>
 
         <CharacterBreakdownList chars={info.chars} traditional={traditional} />
+
+        <TwinWarnings hanzi={info.hanzi} onNavigate={onClose} />
 
         {info.strokeChars.length > 0 ? (
           <div className="flex flex-wrap gap-3">

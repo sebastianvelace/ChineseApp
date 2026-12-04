@@ -1,0 +1,530 @@
+{
+  "id": "twins-people",
+  "folder": "twins",
+  "number": "4.1",
+  "title": {
+    "en": "Twin characters: people, body and actions",
+    "es": "Gemelos: personas, cuerpo y acciones"
+  },
+  "summary": {
+    "en": "Near-identical pairs and trios told apart by a single stroke.",
+    "es": "Pares y tríos casi idénticos que se separan por un solo trazo."
+  },
+  "note": {
+    "en": "When you miss one while reading, write the twins side by side three times and mark in red the one stroke that sets them apart.",
+    "es": "Cuando falles uno en una lectura, escribe los gemelos lado a lado tres veces y marca en rojo el único trazo que los separa."
+  },
+  "pages": [
+    {
+      "id": "ren-ru-ba",
+      "title": {
+        "en": "人 · 入 · 八",
+        "es": "人 · 入 · 八"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "人",
+          "label": "人",
+          "say": "人",
+          "body": {
+            "en": "The left stroke is on top.",
+            "es": "El trazo de la izquierda va arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "人",
+              "pinyin": "rén",
+              "gloss": {
+                "en": "person",
+                "es": "persona"
+              }
+            }
+          ]
+        },
+        {
+          "id": "入",
+          "label": "入",
+          "say": "入",
+          "body": {
+            "en": "The right stroke is on top.",
+            "es": "El trazo de la derecha va arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "入",
+              "pinyin": "rù",
+              "gloss": {
+                "en": "to enter",
+                "es": "entrar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "八",
+          "label": "八",
+          "say": "八",
+          "body": {
+            "en": "The two strokes don't touch at the top.",
+            "es": "Los dos trazos están separados arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "八",
+              "pinyin": "bā",
+              "gloss": {
+                "en": "eight",
+                "es": "ocho"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "人 (person) walks upright; 入 (enter) ducks its head to get through a low door; 八 (eight) cuts a cake into two separate halves.",
+        "es": "人 camina erguida; 入 inclina la cabeza para cruzar una puerta baja; 八 parte un pastel en dos mitades separadas."
+      }
+    },
+    {
+      "id": "da-tai-quan",
+      "title": {
+        "en": "大 · 太 · 犬",
+        "es": "大 · 太 · 犬"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "大",
+          "label": "大",
+          "say": "大",
+          "body": {
+            "en": "A person with arms stretched out.",
+            "es": "Una persona con los brazos abiertos."
+          },
+          "examples": [
+            {
+              "hanzi": "大",
+              "pinyin": "dà",
+              "gloss": {
+                "en": "big",
+                "es": "grande"
+              }
+            }
+          ]
+        },
+        {
+          "id": "太",
+          "label": "太",
+          "say": "太",
+          "body": {
+            "en": "A dot underneath.",
+            "es": "Un punto abajo."
+          },
+          "examples": [
+            {
+              "hanzi": "太",
+              "pinyin": "tài",
+              "gloss": {
+                "en": "too, too much",
+                "es": "demasiado"
+              }
+            }
+          ]
+        },
+        {
+          "id": "犬",
+          "label": "犬",
+          "say": "犬",
+          "body": {
+            "en": "A dot at the top right.",
+            "es": "Un punto arriba a la derecha."
+          },
+          "examples": [
+            {
+              "hanzi": "犬",
+              "pinyin": "quǎn",
+              "gloss": {
+                "en": "dog",
+                "es": "perro"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "大 is a person stretching their arms: “this big!”. A drop of sweat below makes 太, “too much”. A perked-up ear on top makes 犬, a dog.",
+        "es": "大 es una persona estirando los brazos: «¡así de grande!». Si le cae una gota de sudor abajo, es 太: «demasiado». Si levanta una oreja arriba, es un perro, 犬."
+      }
+    },
+    {
+      "id": "ri-mu-zi",
+      "title": {
+        "en": "日 · 目 · 自",
+        "es": "日 · 目 · 自"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "日",
+          "label": "日",
+          "say": "日",
+          "body": {
+            "en": "One bar inside.",
+            "es": "Una barra adentro."
+          },
+          "examples": [
+            {
+              "hanzi": "日",
+              "pinyin": "rì",
+              "gloss": {
+                "en": "sun, day",
+                "es": "sol, día"
+              }
+            }
+          ]
+        },
+        {
+          "id": "目",
+          "label": "目",
+          "say": "目",
+          "body": {
+            "en": "Two bars inside, and taller.",
+            "es": "Dos barras adentro, y es más alto."
+          },
+          "examples": [
+            {
+              "hanzi": "目",
+              "pinyin": "mù",
+              "gloss": {
+                "en": "eye",
+                "es": "ojo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "自",
+          "label": "自",
+          "say": "自",
+          "body": {
+            "en": "Two bars inside and an antenna on top.",
+            "es": "Dos barras adentro y una antena arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "自",
+              "pinyin": "zì",
+              "gloss": {
+                "en": "self",
+                "es": "uno mismo"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "The sun 日 has a single ray; the eye 目 has two eyelids; 自 is the nose, bridge on top, that you point at when you say “myself”.",
+        "es": "El sol 日 tiene un solo rayo; el ojo 目 tiene dos párpados; 自 es la nariz, con su puente arriba, que te señalas al decir «yo mismo»."
+      }
+    },
+    {
+      "id": "shou-mao",
+      "title": {
+        "en": "手 · 毛",
+        "es": "手 · 毛"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "手",
+          "label": "手",
+          "say": "手",
+          "body": {
+            "en": "The vertical goes straight down and ends in a hook.",
+            "es": "La vertical baja recta y termina en gancho."
+          },
+          "examples": [
+            {
+              "hanzi": "手",
+              "pinyin": "shǒu",
+              "gloss": {
+                "en": "hand",
+                "es": "mano"
+              }
+            }
+          ]
+        },
+        {
+          "id": "毛",
+          "label": "毛",
+          "say": "毛",
+          "body": {
+            "en": "The last stroke sweeps long to the right.",
+            "es": "El último trazo se curva largo hacia la derecha."
+          },
+          "examples": [
+            {
+              "hanzi": "毛",
+              "pinyin": "máo",
+              "gloss": {
+                "en": "hair, fur",
+                "es": "pelo, pluma"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "In 手 (hand) the fingers point down; in 毛 (hair) the lock is combed long to the right.",
+        "es": "En 手 los dedos apuntan hacia abajo; en 毛 el mechón se peina largo hacia la derecha."
+      }
+    },
+    {
+      "id": "mai-mai",
+      "title": {
+        "en": "买 · 卖",
+        "es": "买 · 卖"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "买",
+          "label": "买",
+          "say": "买",
+          "body": {
+            "en": "Starts straight away, nothing on top.",
+            "es": "Empieza directo, sin nada encima."
+          },
+          "examples": [
+            {
+              "hanzi": "买",
+              "pinyin": "mǎi",
+              "gloss": {
+                "en": "to buy",
+                "es": "comprar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "卖",
+          "label": "卖",
+          "say": "卖",
+          "body": {
+            "en": "Has a cross 十 on top.",
+            "es": "Lleva una cruz 十 arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "卖",
+              "pinyin": "mài",
+              "gloss": {
+                "en": "to sell",
+                "es": "vender"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "When you sell (卖) you add a profit, the 十 (ten), on top of what you bought (买).",
+        "es": "Cuando vendes (卖) le sumas una ganancia, el 十 (diez), encima de lo que compraste (买)."
+      }
+    },
+    {
+      "id": "wo-zhao",
+      "title": {
+        "en": "我 · 找",
+        "es": "我 · 找"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "我",
+          "label": "我",
+          "say": "我",
+          "body": {
+            "en": "Has an extra slanted stroke at the top left.",
+            "es": "Lleva un trazo inclinado extra arriba a la izquierda."
+          },
+          "examples": [
+            {
+              "hanzi": "我",
+              "pinyin": "wǒ",
+              "gloss": {
+                "en": "I, me",
+                "es": "yo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "找",
+          "label": "找",
+          "say": "找",
+          "body": {
+            "en": "Has the hand radical 扌 on the left.",
+            "es": "A la izquierda lleva la mano 扌."
+          },
+          "examples": [
+            {
+              "hanzi": "找",
+              "pinyin": "zhǎo",
+              "gloss": {
+                "en": "to look for",
+                "es": "buscar"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "To look for something (找) you use your hand (扌); 我 (I) is more complex and carries its own shield on the left.",
+        "es": "Para buscar (找) usas la mano (扌); 我 (yo) es más complejo y lleva su propio escudo a la izquierda."
+      }
+    },
+    {
+      "id": "ta-ta-ta",
+      "title": {
+        "en": "他 · 她 · 它",
+        "es": "他 · 她 · 它"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "他",
+          "label": "他",
+          "say": "他",
+          "body": {
+            "en": "Person radical 亻.",
+            "es": "Radical persona 亻."
+          },
+          "examples": [
+            {
+              "hanzi": "他",
+              "pinyin": "tā",
+              "gloss": {
+                "en": "he",
+                "es": "él"
+              }
+            }
+          ]
+        },
+        {
+          "id": "她",
+          "label": "她",
+          "say": "她",
+          "body": {
+            "en": "Woman radical 女.",
+            "es": "Radical mujer 女."
+          },
+          "examples": [
+            {
+              "hanzi": "她",
+              "pinyin": "tā",
+              "gloss": {
+                "en": "she",
+                "es": "ella"
+              }
+            }
+          ]
+        },
+        {
+          "id": "它",
+          "label": "它",
+          "say": "它",
+          "body": {
+            "en": "Roof 宀 with a spoon 匕 below.",
+            "es": "Techo 宀 con una cuchara 匕 debajo."
+          },
+          "examples": [
+            {
+              "hanzi": "它",
+              "pinyin": "tā",
+              "gloss": {
+                "en": "it",
+                "es": "ello, cosa"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "All three sound exactly the same (tā). Only one part changes: 亻 for he, 女 for she, and the roof 宀 for things or animals.",
+        "es": "Los tres suenan exactamente igual (tā). Solo cambia una parte: 亻 para él, 女 para ella y el techo 宀 para cosas o animales."
+      }
+    },
+    {
+      "id": "you-zuo-you",
+      "title": {
+        "en": "友 · 左 · 右",
+        "es": "友 · 左 · 右"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "友",
+          "label": "友",
+          "say": "友",
+          "body": {
+            "en": "A hand 又 at the bottom.",
+            "es": "Abajo, una mano 又."
+          },
+          "examples": [
+            {
+              "hanzi": "友",
+              "pinyin": "yǒu",
+              "gloss": {
+                "en": "friend",
+                "es": "amigo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "左",
+          "label": "左",
+          "say": "左",
+          "body": {
+            "en": "Work 工 at the bottom.",
+            "es": "Abajo, trabajo 工."
+          },
+          "examples": [
+            {
+              "hanzi": "左",
+              "pinyin": "zuǒ",
+              "gloss": {
+                "en": "left",
+                "es": "izquierda"
+              }
+            }
+          ]
+        },
+        {
+          "id": "右",
+          "label": "右",
+          "say": "右",
+          "body": {
+            "en": "A mouth 口 at the bottom.",
+            "es": "Abajo, una boca 口."
+          },
+          "examples": [
+            {
+              "hanzi": "右",
+              "pinyin": "yòu",
+              "gloss": {
+                "en": "right",
+                "es": "derecha"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "Two joined hands make a friend (友); with your right hand you bring food to your mouth (右 has 口); with your left you hold the tool (左 has 工).",
+        "es": "Dos manos unidas hacen un amigo (友); con la derecha te llevas la comida a la boca (右 tiene 口); con la izquierda sostienes la herramienta (左 tiene 工)."
+      }
+    }
+  ]
+}

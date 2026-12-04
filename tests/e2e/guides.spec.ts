@@ -58,3 +58,24 @@ test("the pinyin trainer links to its visual guide", async ({ page }) => {
   await expect(page).toHaveURL(/\/app\/guides\/tones-vowels/);
   await expect(page.getByRole("heading", { name: "The 4 tones + the neutral tone" })).toBeVisible();
 });
+
+test("a word with a look-alike character warns and opens the comparison", async ({ page }) => {
+  await withChineseVoice(page);
+  await page.addInitScript(() => {
+    if (sessionStorage.getItem("hanlu-twins-seeded")) return;
+    sessionStorage.setItem("hanlu-twins-seeded", "1");
+    const at = new Date().toISOString();
+    localStorage.setItem("hanlu-progress-v1", JSON.stringify({ schemaVersion: 3, curriculumRev: 2, onboarded: true, locale: "en", seen: [{ id: "w-人-ren2", at, nodeId: "h25-u01-l1" }], cards: [], reviews: [] }));
+  });
+  await page.goto("/app/practice");
+  await page.getByRole("button", { name: "Breakdown" }).first().click();
+  await expect(page.getByRole("heading", { name: "Don't mix them up" })).toBeVisible();
+  await page.getByRole("link", { name: /人 looks like 入 · 八/ }).click();
+  await expect(page).toHaveURL(/\/app\/guides\/twins-people/);
+  await expect(page.getByRole("heading", { name: "人 · 入 · 八" })).toBeVisible();
+  await expect(page.getByText("The right stroke is on top.")).toBeVisible();
+  await page.getByRole("button", { name: "Hear 入" }).click();
+
+  await page.goto("/app/word/w-人-ren2");
+  await expect(page.getByRole("link", { name: /人 looks like 入 · 八/ })).toBeVisible();
+});

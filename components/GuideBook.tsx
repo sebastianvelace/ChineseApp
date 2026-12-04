@@ -141,7 +141,11 @@ function PageSheet({ sheet, locale, number, total }: { sheet: GuidePage; locale:
       <p className="text-xs font-bold uppercase tracking-wide text-muted">{t("guides.pageCount", { page: number, total })}</p>
       <h2 className="mt-1 text-xl font-bold leading-tight">{sheet.title[locale]}</h2>
       {sheet.intro ? <p className="mt-2 text-muted">{sheet.intro[locale]}</p> : null}
-      {sheet.layout === "grid" ? (
+      {sheet.layout === "compare" ? (
+        <ul className={`mt-4 grid gap-2 ${sheet.items.length === 2 ? "grid-cols-2" : sheet.items.length === 3 ? "grid-cols-3" : "grid-cols-2 sm:grid-cols-4"}`}>
+          {sheet.items.map((item) => <TwinTile key={item.id} item={item} locale={locale} />)}
+        </ul>
+      ) : sheet.layout === "grid" ? (
         <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
           {sheet.items.map((item) => (
             <li key={item.id} className="rounded-2xl bg-paper-sunken p-3">
@@ -158,7 +162,12 @@ function PageSheet({ sheet, locale, number, total }: { sheet: GuidePage; locale:
           {sheet.items.map((item) => <ItemRow key={item.id} item={item} locale={locale} />)}
         </ul>
       )}
-      {sheet.tip ? <p className="mt-4 rounded-2xl bg-secondary-soft p-3 text-sm text-secondary-strong">{sheet.tip[locale]}</p> : null}
+      {sheet.tip ? (
+        <p className="mt-4 rounded-2xl bg-secondary-soft p-3 text-sm leading-relaxed text-secondary-strong">
+          {sheet.layout === "compare" ? <strong className="block font-bold">{t("guides.trick")}</strong> : null}
+          {sheet.tip[locale]}
+        </p>
+      ) : null}
     </article>
   );
 }
@@ -181,6 +190,19 @@ function ItemRow({ item, locale }: { item: GuideItem; locale: Locale }) {
       <div className="mt-3 flex flex-wrap gap-2">
         {item.examples.map((example) => <ExampleChip key={`${example.hanzi}-${example.label ?? ""}`} example={example} locale={locale} />)}
       </div>
+    </li>
+  );
+}
+
+/** One look-alike: the character large enough to see the stroke that differs, and that difference spelled out. */
+function TwinTile({ item, locale }: { item: GuideItem; locale: Locale }) {
+  const example = item.examples[0];
+  return (
+    <li className="flex flex-col items-center rounded-2xl bg-paper-sunken px-2 py-3 text-center">
+      <Speakable text={item.say ?? item.label} className="font-[family-name:var(--font-hanzi)] text-6xl leading-tight" />
+      {example ? <p className="mt-1 font-semibold">{example.pinyin}</p> : null}
+      {example?.gloss ? <p className="text-sm text-muted">{example.gloss[locale]}</p> : null}
+      {item.body ? <p className="mt-2 text-sm leading-snug">{item.body[locale]}</p> : null}
     </li>
   );
 }

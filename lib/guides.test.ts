@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { learnableByHanzi } from "./content";
-import { allGuides, contourPoints, getGuide, guideFolders, pageIndex } from "./guides";
+import { allGuides, contourPoints, getGuide, guideFolders, pageIndex, twinsOf } from "./guides";
 
 const HAN = /^\p{Script=Han}+$/u;
 const TONE_MARK = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;
@@ -96,4 +96,32 @@ test("folders list only sheets that exist, in plan order", () => {
   const folders = guideFolders();
   assert.equal(folders[0]?.folder.id, "pronunciation");
   assert.deepEqual(folders[0]?.guides.map((guide) => guide.number), ["2.1", "2.2"]);
+});
+
+test("twin pages compare 2 to 4 single characters, each with its exact difference", () => {
+  const twinSheets = allGuides().filter((guide) => guide.folder === "twins");
+  assert.deepEqual(twinSheets.map((guide) => guide.number), ["4.1", "4.2", "4.3"]);
+  for (const guide of twinSheets) {
+    assert.ok(guide.note?.en && guide.note.es, guide.id);
+    for (const page of guide.pages) {
+      assert.equal(page.layout, "compare", page.id);
+      assert.ok(page.items.length >= 2 && page.items.length <= 4, page.id);
+      assert.ok(page.tip?.en && page.tip.es, `${page.id} needs its memory trick`);
+      for (const item of page.items) {
+        assert.equal([...item.label].length, 1, `${page.id}: ${item.label}`);
+        assert.equal(item.examples.length, 1, item.label);
+        assert.equal(item.examples[0].hanzi, item.label);
+        assert.ok(item.body?.en && item.body.es, `${item.label} needs its difference`);
+      }
+    }
+  }
+});
+
+test("a character finds its look-alikes and the page that compares them", () => {
+  const [group] = twinsOf("人");
+  assert.equal(group?.guide.id, "twins-people");
+  assert.equal(group?.page, 0);
+  assert.deepEqual(group?.others.map((other) => other.hanzi), ["入", "八"]);
+  assert.deepEqual(twinsOf("门")[0]?.others.map((other) => other.hanzi), ["问", "间"]);
+  assert.deepEqual(twinsOf("你"), []);
 });

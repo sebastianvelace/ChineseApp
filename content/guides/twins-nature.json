@@ -1,0 +1,478 @@
+{
+  "id": "twins-nature",
+  "folder": "twins",
+  "number": "4.2",
+  "title": {
+    "en": "Twin characters: nature, time and space",
+    "es": "Gemelos: naturaleza, tiempo y espacio"
+  },
+  "summary": {
+    "en": "Visual traps in landscape, direction and time of day.",
+    "es": "Trampas visuales en el paisaje, la orientación y la hora."
+  },
+  "note": {
+    "en": "Sound families: when two characters share the right half, the left half tells you the topic: weather (日), body (目) or speech (讠).",
+    "es": "Familias fonéticas: si dos caracteres comparten la mitad derecha, la izquierda te dice de qué hablan: clima (日), cuerpo (目) o habla (讠)."
+  },
+  "pages": [
+    {
+      "id": "tian-fu-wu",
+      "title": {
+        "en": "天 · 夫 · 无",
+        "es": "天 · 夫 · 无"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "天",
+          "label": "天",
+          "say": "天",
+          "body": {
+            "en": "Nothing sticks out on top.",
+            "es": "Nada sobresale arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "天",
+              "pinyin": "tiān",
+              "gloss": {
+                "en": "sky, day",
+                "es": "cielo, día"
+              }
+            }
+          ]
+        },
+        {
+          "id": "夫",
+          "label": "夫",
+          "say": "夫",
+          "body": {
+            "en": "The head pokes above the top line.",
+            "es": "La cabeza sobresale por arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "夫",
+              "pinyin": "fū",
+              "gloss": {
+                "en": "husband, man",
+                "es": "esposo, hombre"
+              }
+            }
+          ]
+        },
+        {
+          "id": "无",
+          "label": "无",
+          "say": "无",
+          "body": {
+            "en": "The right leg ends in a curve.",
+            "es": "La pierna derecha termina en curva."
+          },
+          "examples": [
+            {
+              "hanzi": "无",
+              "pinyin": "wú",
+              "gloss": {
+                "en": "without, none",
+                "es": "sin, nada"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "天 is the highest thing above a big person (大): the sky. If the man's head pokes above the line, he's a grown husband (夫).",
+        "es": "天 es lo más alto que hay encima de una persona grande (大): el cielo. Si la cabeza del hombre sobresale por encima de la línea, es un esposo adulto (夫)."
+      }
+    },
+    {
+      "id": "mu-ben-xiu-ti",
+      "title": {
+        "en": "木 · 本 · 休 · 体",
+        "es": "木 · 本 · 休 · 体"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "木",
+          "label": "木",
+          "say": "木",
+          "body": {
+            "en": "Just the tree.",
+            "es": "El árbol solo."
+          },
+          "examples": [
+            {
+              "hanzi": "木",
+              "pinyin": "mù",
+              "gloss": {
+                "en": "tree, wood",
+                "es": "árbol, madera"
+              }
+            }
+          ]
+        },
+        {
+          "id": "本",
+          "label": "本",
+          "say": "本",
+          "body": {
+            "en": "A mark at the root.",
+            "es": "Una marca en la raíz."
+          },
+          "examples": [
+            {
+              "hanzi": "本",
+              "pinyin": "běn",
+              "gloss": {
+                "en": "root, book",
+                "es": "raíz, libro"
+              }
+            }
+          ]
+        },
+        {
+          "id": "休",
+          "label": "休",
+          "say": "休",
+          "body": {
+            "en": "亻 + 木.",
+            "es": "亻 + 木."
+          },
+          "examples": [
+            {
+              "hanzi": "休",
+              "pinyin": "xiū",
+              "gloss": {
+                "en": "to rest",
+                "es": "descansar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "体",
+          "label": "体",
+          "say": "体",
+          "body": {
+            "en": "亻 + 本.",
+            "es": "亻 + 本."
+          },
+          "examples": [
+            {
+              "hanzi": "体",
+              "pinyin": "tǐ",
+              "gloss": {
+                "en": "body",
+                "es": "cuerpo"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "木 is the tree; a small line at the bottom marks its root (本, also the measure word for books). A person (亻) leaning on a tree is resting (休); a person with roots is a body (体).",
+        "es": "木 es el árbol; una rayita abajo marca su raíz u origen (本, que también cuenta libros). Una persona (亻) apoyada en un árbol descansa (休); una persona con raíz es su cuerpo (体)."
+      }
+    },
+    {
+      "id": "tu-shi",
+      "title": {
+        "en": "土 · 士",
+        "es": "土 · 士"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "土",
+          "label": "土",
+          "say": "土",
+          "body": {
+            "en": "The bottom bar is longer.",
+            "es": "La barra de abajo es la más larga."
+          },
+          "examples": [
+            {
+              "hanzi": "土",
+              "pinyin": "tǔ",
+              "gloss": {
+                "en": "earth, soil",
+                "es": "tierra"
+              }
+            }
+          ]
+        },
+        {
+          "id": "士",
+          "label": "士",
+          "say": "士",
+          "body": {
+            "en": "The top bar is longer.",
+            "es": "La barra de arriba es la más larga."
+          },
+          "examples": [
+            {
+              "hanzi": "士",
+              "pinyin": "shì",
+              "gloss": {
+                "en": "scholar, soldier",
+                "es": "erudito, soldado"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "The earth (土) has a wide, solid base; a soldier or scholar (士) has broad shoulders on top and a narrow waist.",
+        "es": "La tierra (土) tiene una base ancha y firme; un guerrero o erudito (士) tiene hombros anchos arriba y cintura estrecha."
+      }
+    },
+    {
+      "id": "shang-xia-ka",
+      "title": {
+        "en": "上 · 下 · 卡",
+        "es": "上 · 下 · 卡"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "上",
+          "label": "上",
+          "say": "上",
+          "body": {
+            "en": "Points up.",
+            "es": "Apunta hacia arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "上",
+              "pinyin": "shàng",
+              "gloss": {
+                "en": "up, on",
+                "es": "arriba"
+              }
+            }
+          ]
+        },
+        {
+          "id": "下",
+          "label": "下",
+          "say": "下",
+          "body": {
+            "en": "Points down.",
+            "es": "Apunta hacia abajo."
+          },
+          "examples": [
+            {
+              "hanzi": "下",
+              "pinyin": "xià",
+              "gloss": {
+                "en": "down, under",
+                "es": "abajo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "卡",
+          "label": "卡",
+          "say": "卡",
+          "body": {
+            "en": "上 on top + 下 below.",
+            "es": "上 arriba + 下 abajo."
+          },
+          "examples": [
+            {
+              "hanzi": "卡",
+              "pinyin": "kǎ",
+              "gloss": {
+                "en": "card, to get stuck",
+                "es": "tarjeta, atascarse"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "上 points above the ground line and 下 below it; 卡 is something stuck that goes neither up nor down, and by its sound it also means “card”.",
+        "es": "上 señala por encima de la línea del suelo y 下 por debajo; 卡 es algo atascado que no va ni arriba ni abajo, y por su sonido también es «tarjeta» (card)."
+      }
+    },
+    {
+      "id": "wu-niu",
+      "title": {
+        "en": "午 · 牛",
+        "es": "午 · 牛"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "午",
+          "label": "午",
+          "say": "午",
+          "body": {
+            "en": "The vertical doesn't poke out on top.",
+            "es": "La vertical no asoma arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "午",
+              "pinyin": "wǔ",
+              "gloss": {
+                "en": "noon",
+                "es": "mediodía"
+              }
+            }
+          ]
+        },
+        {
+          "id": "牛",
+          "label": "牛",
+          "say": "牛",
+          "body": {
+            "en": "The vertical pokes out on top.",
+            "es": "La vertical sí asoma arriba."
+          },
+          "examples": [
+            {
+              "hanzi": "牛",
+              "pinyin": "niú",
+              "gloss": {
+                "en": "cow",
+                "es": "vaca"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "The cow (牛) has a horn sticking out on top; at noon (午) the sun sits right on a flat roof, no horns.",
+        "es": "La vaca (牛) tiene un cuerno que sobresale arriba; al mediodía (午) el sol está justo sobre el techo plano, sin cuernos."
+      }
+    },
+    {
+      "id": "kai-jing",
+      "title": {
+        "en": "开 · 井",
+        "es": "开 · 井"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "开",
+          "label": "开",
+          "say": "开",
+          "body": {
+            "en": "The legs hang from the top bar and don't poke above it.",
+            "es": "Las patas cuelgan de la barra de arriba, sin asomar por encima."
+          },
+          "examples": [
+            {
+              "hanzi": "开",
+              "pinyin": "kāi",
+              "gloss": {
+                "en": "to open",
+                "es": "abrir"
+              }
+            }
+          ]
+        },
+        {
+          "id": "井",
+          "label": "井",
+          "say": "井",
+          "body": {
+            "en": "Both verticals cross both bars, like a #.",
+            "es": "Las dos verticales cruzan las dos barras, como un #."
+          },
+          "examples": [
+            {
+              "hanzi": "井",
+              "pinyin": "jǐng",
+              "gloss": {
+                "en": "well",
+                "es": "pozo"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "开 is two hands lifting the bar to open a door; 井 is the square rim of a well seen from above.",
+        "es": "开 son dos manos quitando la tranca para abrir una puerta; 井 es el brocal cuadrado de un pozo visto desde arriba."
+      }
+    },
+    {
+      "id": "qing-jing-qing",
+      "title": {
+        "en": "晴 · 睛 · 请",
+        "es": "晴 · 睛 · 请"
+      },
+      "layout": "compare",
+      "items": [
+        {
+          "id": "晴",
+          "label": "晴",
+          "say": "晴",
+          "body": {
+            "en": "Sun radical 日.",
+            "es": "Radical sol 日."
+          },
+          "examples": [
+            {
+              "hanzi": "晴",
+              "pinyin": "qíng",
+              "gloss": {
+                "en": "sunny",
+                "es": "soleado"
+              }
+            }
+          ]
+        },
+        {
+          "id": "睛",
+          "label": "睛",
+          "say": "睛",
+          "body": {
+            "en": "Eye radical 目.",
+            "es": "Radical ojo 目."
+          },
+          "examples": [
+            {
+              "hanzi": "睛",
+              "pinyin": "jīng",
+              "gloss": {
+                "en": "eyeball, eye",
+                "es": "pupila, ojo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "请",
+          "label": "请",
+          "say": "请",
+          "body": {
+            "en": "Speech radical 讠.",
+            "es": "Radical palabra 讠."
+          },
+          "examples": [
+            {
+              "hanzi": "请",
+              "pinyin": "qǐng",
+              "gloss": {
+                "en": "please",
+                "es": "por favor"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "All three share the sound part 青 (qīng): with the sun (日) it's sunny (晴); with an eye (目) it's the eyeball (睛); with words (讠) you say please (请).",
+        "es": "Los tres comparten la parte que suena, 青 (qīng): con sol (日) está soleado (晴); con ojo (目) es la pupila (睛); con palabras (讠) pides por favor (请)."
+      }
+    }
+  ]
+}

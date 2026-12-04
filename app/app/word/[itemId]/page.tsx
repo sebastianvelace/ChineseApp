@@ -9,6 +9,7 @@ import { MasteryPanel } from "@/components/MasteryBadge";
 import { Speakable, SpeechButton } from "@/components/SpeechButton";
 import { StrokeReplay } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
+import { TwinWarnings } from "@/components/TwinWarnings";
 import { CharacterBreakdownList } from "@/components/WordLookupSheet";
 import { exampleSentence, getLearnable } from "@/lib/content";
 import { useT } from "@/lib/i18n";
@@ -48,6 +49,7 @@ export default function WordPage() {
       <MasteryPanel mastery={wordMastery([item.id], cards, state.reviews)} />
       {/* Same character-by-character breakdown as the lookup sheet: pinyin and meaning of every character, plus notes and radicals. */}
       <CharacterBreakdownList chars={lookupWord({ hanzi: item.hanzi, pinyin: item.pinyin, itemId: item.id }).chars} className="mx-auto mt-5 max-w-md" />
+      <TwinWarnings hanzi={item.hanzi} className="mx-auto mt-4 max-w-md" />
       {item.senses.slice(1).map((sense) => (
         <p key={sense.id} className="mt-2 text-center text-muted">{t("word.also")}: {sense.gloss[locale]}</p>
       ))}
