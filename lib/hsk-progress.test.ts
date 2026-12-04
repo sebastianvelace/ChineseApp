@@ -67,16 +67,19 @@ test("restored lesson passes count their original words after the course reorder
   assert.deepEqual(new Set(learned), new Set(originalIds));
 });
 
-test("mastery uses the FSRS stability boundary or the latest three correct reviews", () => {
+test("mastery uses the FSRS stability boundary or correct recall on three different days", () => {
   const state = emptyProgress();
   const rating = (number: number, value: Rating = Rating.Good, source: ReviewRow["source"] = "practice"): ReviewRow => ({
-    id: `review-${number}`, itemId: learnedId, cardType: "meaning", source, rating: value, at: new Date(+now + number * 60000).toISOString(),
+    id: `review-${number}`, itemId: learnedId, cardType: "meaning", source, rating: value, at: new Date(+now + number * 86_400_000).toISOString(),
   });
   assert.equal(hskProgress({ ...state, cards: [card(learnedId, MASTERED_STABILITY_DAYS - 0.01)] }, 1).mastered, 0);
   assert.equal(hskProgress({ ...state, cards: [card(learnedId, MASTERED_STABILITY_DAYS)] }, 1).mastered, 1);
   assert.equal(hskProgress({ ...state, reviews: [rating(0), rating(1, Rating.Hard), rating(2, Rating.Easy)] }, 1).mastered, 1);
   assert.equal(hskProgress({ ...state, reviews: [rating(3, Rating.Again), rating(0), rating(1), rating(2)] }, 1).mastered, 0);
   assert.equal(hskProgress({ ...state, reviews: [rating(0), rating(1), rating(2, Rating.Good, "lesson")] }, 1).mastered, 0);
+  // Three correct answers in one sitting are not three days of recall.
+  const sameDay = [0, 1, 2].map((minute) => ({ ...rating(minute), at: new Date(+now + minute * 60000).toISOString() }));
+  assert.equal(hskProgress({ ...state, reviews: sameDay }, 1).mastered, 0);
   const courseReview = rating(0, Rating.Good, "review");
   const mirrored: ReviewRow[] = [courseReview, { ...courseReview, id: "pinyin", cardType: "pinyin" }, { ...courseReview, id: "hanzi", cardType: "hanzi" }];
   assert.equal(hskProgress({ ...state, reviews: mirrored }, 1).mastered, 0);

@@ -19,6 +19,7 @@ import { queueOptions } from "@/lib/practice-options";
 import { extraPractice, practiceQueue, wordSession } from "@/lib/practice-queue";
 import { shuffle } from "@/lib/shuffle";
 import { practiceRating, writingRating, type SavedCard } from "@/lib/srs";
+import { weakestQueue } from "@/lib/mastery";
 import { weakPracticeQueue } from "@/lib/weak-words";
 import { assignIfOffline } from "@/lib/warm-shell";
 
@@ -52,6 +53,7 @@ function Deck() {
   const only = params.get("item");
   const extra = params.get("extra") === "1";
   const weak = params.get("weak") === "1";
+  const weakest = params.get("weakest") === "1";
   const { state, cards, answerCard, locale, pinyinFor, seen, seenItems, xp, practice } = useProgress();
   const t = useT();
   const router = useRouter();
@@ -62,6 +64,7 @@ function Deck() {
     if (only && seen.has(only)) return wordSession(cards, only, options);
     if (only) return [];
     if (weak) return weakPracticeQueue(state, new Date(), options);
+    if (weakest) return weakestQueue(state, new Date(), options);
     if (extra && practiceQueue(cards, seenItems, new Date(), options).length === 0) {
       return extraPractice(cards, seenItems, new Date(), options);
     }

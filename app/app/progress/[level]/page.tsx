@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useMemo } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
+import { MasteryChip } from "@/components/MasteryBadge";
 import { Speakable } from "@/components/SpeechButton";
 import { getLearnable, trackById } from "@/lib/content";
 import { hskProgress, publishedHskLevels, type HskWordProgress } from "@/lib/hsk-progress";
@@ -70,7 +71,7 @@ function PendingWords({ words }: { words: readonly HskWordProgress[] }) {
   if (!pending.length) return <p className="pb-3 text-sm text-muted">{t("hsk.complete")}</p>;
   return (
     <ul className="divide-y divide-line border-t border-line">
-      {pending.map(({ official, wordId, practiceId, lessonId, learned }, index) => {
+      {pending.map(({ official, wordId, practiceId, lessonId, learned, mastery }, index) => {
         const word = wordId ? getLearnable(wordId) : undefined;
         const practice = learned ? practiceId : undefined;
         const href = practice ? `/app/practice/session?item=${encodeURIComponent(practice)}` : lessonId ? `/app/lesson/${lessonId}` : undefined;
@@ -83,6 +84,7 @@ function PendingWords({ words }: { words: readonly HskWordProgress[] }) {
               </p>
               {word ? <p className="text-sm text-muted">{word.gloss[locale]}</p> : null}
             </div>
+            {learned ? <MasteryChip mastery={mastery} /> : null}
             {href ? <Link href={href} prefetch={false} onClick={(event) => openOffline(event, href)} className="pressable inline-flex min-h-11 shrink-0 items-center rounded-xl px-3 text-sm font-semibold text-secondary-strong hover:bg-secondary-soft"
               aria-label={t(practice ? "hsk.practiceWord" : "hsk.openWordLesson", { word: word?.hanzi ?? official })}>
               {t(practice ? "practice.review" : "hsk.lesson")}

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
+import { MasteryPanel } from "@/components/MasteryBadge";
 import { Speakable, SpeechButton } from "@/components/SpeechButton";
 import { StrokeReplay } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
@@ -12,6 +13,7 @@ import { CharacterBreakdownList } from "@/components/WordLookupSheet";
 import { exampleSentence, getLearnable } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { lookupWord } from "@/lib/word-lookup";
+import { wordMastery } from "@/lib/mastery";
 import { sentenceWordIds } from "@/lib/lesson-score";
 import { useProgress } from "@/lib/progress";
 import { decodeRouteParam } from "@/lib/route-param";
@@ -22,7 +24,7 @@ export default function WordPage() {
   const router = useRouter();
   // Ids contain hanzi, and the route param arrives percent-encoded (w-%E8%80%81…): decode before the lookup.
   const item = getLearnable(decodeRouteParam(params.itemId));
-  const { ready, locale, pinyinFor, sentencePinyin, seen, cards } = useProgress();
+  const { ready, locale, pinyinFor, sentencePinyin, seen, cards, state } = useProgress();
   const t = useT();
   const missing = !item || !seen.has(item.id);
   useEffect(() => {
@@ -43,6 +45,7 @@ export default function WordPage() {
       {pinyinFor(item.id) ? <p className="mt-2 text-center text-lg text-muted">{item.pinyin}</p> : null}
       {pinyinFor(item.id) && item.pinyinSpoken !== item.pinyin ? <p className="text-center text-sm text-muted">{t("word.pronounced", { pinyin: item.pinyinSpoken })}</p> : null}
       <p className="mt-3 text-center text-lg">{item.gloss[locale]}</p>
+      <MasteryPanel mastery={wordMastery([item.id], cards, state.reviews)} />
       {/* Same character-by-character breakdown as the lookup sheet: pinyin and meaning of every character, plus notes and radicals. */}
       <CharacterBreakdownList chars={lookupWord({ hanzi: item.hanzi, pinyin: item.pinyin, itemId: item.id }).chars} className="mx-auto mt-5 max-w-md" />
       {item.senses.slice(1).map((sense) => (

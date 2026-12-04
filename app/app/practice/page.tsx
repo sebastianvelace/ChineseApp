@@ -1,15 +1,17 @@
 "use client";
 
-import { Layers, SlidersHorizontal } from "lucide-react";
+import { Layers, SlidersHorizontal, TrendingDown } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { HubCard } from "@/components/Drill";
 import { LoadingRows } from "@/components/LoadingRows";
+import { MasteryChip } from "@/components/MasteryBadge";
 import { PracticeSettingsSheet } from "@/components/PracticeSettingsSheet";
 import { SpeechButton } from "@/components/SpeechButton";
 import { WordLookupButton, WordLookupSheet, type WordLookupTarget } from "@/components/WordLookupSheet";
 import { getLearnable, trackById } from "@/lib/content";
 import { useT } from "@/lib/i18n";
+import { masteryLookup } from "@/lib/mastery";
 import { useProgress } from "@/lib/progress";
 import { ReviewCard } from "@/components/ReviewCard";
 import { resumeHref } from "@/lib/unlock";
@@ -22,7 +24,7 @@ const TRAINERS = [
 ];
 
 export default function PracticePage() {
-  const { ready, seen, locale, pinyinFor, track, passed, practice, setPractice, reviewSchedule: { due } } = useProgress();
+  const { ready, seen, locale, pinyinFor, track, passed, practice, setPractice, state, reviewSchedule: { due } } = useProgress();
   const [settingsOpen, setSettingsOpen] = useState(false);
   const t = useT();
   const [query, setQuery] = useState("");
@@ -30,6 +32,8 @@ export default function PracticePage() {
   if (!ready) return <LoadingRows />;
   const resume = resumeHref(trackById(track)?.levels.flatMap((level) => level.units) ?? [], passed);
   const words = [...seen].map((id) => getLearnable(id)).filter((item) => !!item);
+  const masteryOf = masteryLookup(state.cards, state.reviews);
+  const hasWeak = words.some((item) => masteryOf([item.id]).state === "progress");
   const filtered = words.filter((item) => {
     const q = query.trim().toLowerCase();
     if (!q) return true;
@@ -84,15 +88,23 @@ export default function PracticePage() {
           </Link>
         </div>
       ) : null}
+      {hasWeak ? (
+        <Link href="/app/practice/session?weakest=1" onClick={(event) => openOffline(event, "/app/practice/session?weakest=1")} className="btn-ghost pressable mt-3 inline-flex w-full items-center justify-center gap-2">
+          <TrendingDown size={18} aria-hidden /> {t("mastery.weakest")}
+        </Link>
+      ) : null}
       {words.length ? <input className="mt-3 w-full rounded-xl border border-line bg-surface px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => setQuery(e.target.value)} /> : null}
       {query.trim() && filtered.length === 0 ? <p className="mt-3 text-base text-muted">{t("practice.noMatch")}</p> : null}
       <ul className="mt-3 flex flex-col gap-2">
         {filtered.map((item) => (
           <li key={item.id} className="flex items-center gap-1 rounded-2xl border border-line bg-surface pr-2 hover:border-line-strong">
-            <Link href={`/app/word/${item.id}`} onClick={(event) => openOffline(event, `/app/word/${item.id}`)} className="flex min-w-0 flex-1 items-baseline justify-between gap-3 py-3 pl-4">
-              <span className="font-[family-name:var(--font-hanzi)] text-[22px] font-medium md:text-[26px]">{item.hanzi}</span>
-              <span className="text-right text-base md:text-lg">
-                {pinyinFor(item.id) ? <span className="mr-2 text-lg text-muted">{item.pinyin}</span> : null}
+            <Link href={`/app/word/${item.id}`} onClick={(event) => openOffline(event, `/app/word/${item.id}`)} className="flex min-w-0 flex-1 flex-col gap-0.5 py-2.5 pl-4">
+              <span className="flex items-center gap-2">
+                <span className="whitespace-nowrap font-[family-name:var(--font-hanzi)] text-[22px] font-medium md:text-[26px]">{item.hanzi}</span>
+                <MasteryChip mastery={masteryOf([item.id])} />
+              </span>
+              <span className="truncate text-sm text-muted md:text-base">
+                {pinyinFor(item.id) ? <span className="mr-2 text-ink">{item.pinyin}</span> : null}
                 {item.gloss[locale]}
               </span>
             </Link>

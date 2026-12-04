@@ -66,6 +66,16 @@ function fromCard(saved: SavedCard, card: Card): SavedCard {
   };
 }
 
+/**
+ * FSRS-predicted probability (0–1) of recalling this card now. Null for a card never reviewed:
+ * there is no memory to measure yet.
+ */
+export function retrievability(saved: SavedCard, now = new Date()): number | null {
+  if (!saved.last_review || saved.reps === 0 || saved.stability <= 0) return null;
+  const value = schedulerFor(DEFAULT_RETENTION).get_retrievability(toCard(saved), now, false);
+  return Number.isFinite(value) ? Math.min(1, Math.max(0, value)) : null;
+}
+
 export function freshCard(itemId: string, cardType: CardType, introducedOn: string, due: Date): SavedCard {
   const card = createEmptyCard(due);
   card.due = due;
