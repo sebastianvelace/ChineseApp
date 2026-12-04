@@ -1,0 +1,426 @@
+{
+  "id": "stroke-order",
+  "folder": "strokes",
+  "number": "5.1",
+  "title": {
+    "en": "The 7 stroke order rules and the character 永",
+    "es": "Las 7 reglas del orden de trazos y el carácter 永"
+  },
+  "summary": {
+    "en": "Which stroke comes first, rule by rule, and the 8 basic movements hidden in 永.",
+    "es": "Qué trazo va primero, regla por regla, y los 8 movimientos básicos escondidos en 永."
+  },
+  "note": {
+    "en": "Why it matters: the right order keeps characters well proportioned, builds muscle memory, and lets handwriting input read you even when you write fast.",
+    "es": "Por qué importa: el orden correcto mantiene las proporciones del carácter, crea memoria muscular y permite que el reconocimiento de escritura a mano te entienda aunque escribas rápido."
+  },
+  "pages": [
+    {
+      "id": "rules-1",
+      "title": {
+        "en": "Rules 1–4",
+        "es": "Reglas 1–4"
+      },
+      "intro": {
+        "en": "Each example writes itself in the right order. Tap Watch again to repeat it.",
+        "es": "Cada ejemplo se escribe solo en el orden correcto. Toca Ver otra vez para repetirlo."
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "rule-1",
+          "label": "1",
+          "title": {
+            "en": "Top to bottom",
+            "es": "De arriba hacia abajo"
+          },
+          "body": {
+            "en": "Upper strokes first, then work down floor by floor.",
+            "es": "Primero los trazos de arriba, luego se baja por pisos."
+          },
+          "strokes": "三",
+          "examples": [
+            {
+              "hanzi": "三",
+              "pinyin": "sān",
+              "gloss": {
+                "en": "three",
+                "es": "tres"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rule-2",
+          "label": "2",
+          "title": {
+            "en": "Left to right",
+            "es": "De izquierda a derecha"
+          },
+          "body": {
+            "en": "The left part first, then the right: in 好, 女 before 子.",
+            "es": "Primero la parte izquierda, luego la derecha: en 好, 女 antes que 子."
+          },
+          "strokes": "好",
+          "examples": [
+            {
+              "hanzi": "好",
+              "pinyin": "hǎo",
+              "gloss": {
+                "en": "good",
+                "es": "bueno"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rule-3",
+          "label": "3",
+          "title": {
+            "en": "Horizontal before vertical",
+            "es": "Horizontal antes que vertical"
+          },
+          "body": {
+            "en": "When two strokes cross, the horizontal goes first.",
+            "es": "Cuando dos trazos se cruzan, va primero el horizontal."
+          },
+          "strokes": "十",
+          "examples": [
+            {
+              "hanzi": "十",
+              "pinyin": "shí",
+              "gloss": {
+                "en": "ten",
+                "es": "diez"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rule-4",
+          "label": "4",
+          "title": {
+            "en": "Left sweep before right sweep",
+            "es": "Diagonal izquierda antes que derecha"
+          },
+          "body": {
+            "en": "丿 sweeps down to the left before ㇏ sweeps down to the right.",
+            "es": "丿 baja hacia la izquierda antes de que ㇏ baje hacia la derecha."
+          },
+          "strokes": "人",
+          "examples": [
+            {
+              "hanzi": "人",
+              "pinyin": "rén",
+              "gloss": {
+                "en": "person",
+                "es": "persona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules-2",
+      "title": {
+        "en": "Rules 5–7",
+        "es": "Reglas 5–7"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "rule-5",
+          "label": "5",
+          "title": {
+            "en": "Outside before inside",
+            "es": "Exterior antes que interior"
+          },
+          "body": {
+            "en": "Draw the frame or roof first, then fill it: 门 before 口.",
+            "es": "Primero el marco o el techo, después el relleno: 门 antes que 口."
+          },
+          "strokes": "问",
+          "examples": [
+            {
+              "hanzi": "问",
+              "pinyin": "wèn",
+              "gloss": {
+                "en": "to ask",
+                "es": "preguntar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rule-6",
+          "label": "6",
+          "title": {
+            "en": "Close the box last",
+            "es": "Cerrar la caja al final"
+          },
+          "body": {
+            "en": "In a closed box: left side, then top and right, then the inside, and the bottom line last.",
+            "es": "En una caja cerrada: lado izquierdo, luego techo y lado derecho, después el interior y al final la tapa de abajo."
+          },
+          "strokes": "国",
+          "examples": [
+            {
+              "hanzi": "国",
+              "pinyin": "guó",
+              "gloss": {
+                "en": "country",
+                "es": "país"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rule-7",
+          "label": "7",
+          "title": {
+            "en": "Middle before the sides",
+            "es": "Centro antes que los lados"
+          },
+          "body": {
+            "en": "In symmetric shapes, the middle stroke first, then the wings.",
+            "es": "En figuras simétricas, primero el trazo del centro y luego las alas."
+          },
+          "strokes": "小",
+          "examples": [
+            {
+              "hanzi": "小",
+              "pinyin": "xiǎo",
+              "gloss": {
+                "en": "small",
+                "es": "pequeño"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yong",
+      "title": {
+        "en": "The 8 movements of 永",
+        "es": "Los 8 movimientos de 永"
+      },
+      "intro": {
+        "en": "永 (yǒng, forever) has only 5 strokes, but calligraphers have practised on it for centuries because it holds the 8 basic movements.",
+        "es": "永 (yǒng, eternidad) tiene solo 5 trazos, pero los calígrafos practican con él desde hace siglos porque contiene los 8 movimientos básicos."
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "yong",
+          "label": "永",
+          "say": "永",
+          "title": {
+            "en": "yǒng · forever",
+            "es": "yǒng · eternidad"
+          },
+          "body": {
+            "en": "Watch where each of the 8 movements below appears.",
+            "es": "Fíjate dónde aparece cada uno de los 8 movimientos de abajo."
+          },
+          "strokes": "永",
+          "examples": [
+            {
+              "hanzi": "永远",
+              "pinyin": "yǒngyuǎn",
+              "gloss": {
+                "en": "forever",
+                "es": "para siempre"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dian",
+          "label": "点",
+          "say": "点",
+          "title": {
+            "en": "Diǎn · dot",
+            "es": "Diǎn · punto"
+          },
+          "body": {
+            "en": "A short drop at the top centre.",
+            "es": "Una gota corta arriba en el centro."
+          },
+          "examples": [
+            {
+              "hanzi": "六",
+              "pinyin": "liù",
+              "gloss": {
+                "en": "six",
+                "es": "seis"
+              }
+            }
+          ]
+        },
+        {
+          "id": "heng",
+          "label": "横",
+          "say": "横",
+          "title": {
+            "en": "Héng · horizontal",
+            "es": "Héng · horizontal"
+          },
+          "body": {
+            "en": "A firm line from left to right.",
+            "es": "Una línea firme de izquierda a derecha."
+          },
+          "examples": [
+            {
+              "hanzi": "一",
+              "pinyin": "yī",
+              "gloss": {
+                "en": "one",
+                "es": "uno"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shu",
+          "label": "竖",
+          "say": "竖",
+          "title": {
+            "en": "Shù · vertical",
+            "es": "Shù · vertical"
+          },
+          "body": {
+            "en": "Straight down: the central column.",
+            "es": "Bajada recta: la columna central."
+          },
+          "examples": [
+            {
+              "hanzi": "中",
+              "pinyin": "zhōng",
+              "gloss": {
+                "en": "middle",
+                "es": "medio"
+              }
+            }
+          ]
+        },
+        {
+          "id": "gou",
+          "label": "钩",
+          "say": "钩",
+          "title": {
+            "en": "Gōu · hook",
+            "es": "Gōu · gancho"
+          },
+          "body": {
+            "en": "A quick flick up and to the left at the end of the column.",
+            "es": "Un impulso seco hacia arriba a la izquierda al final de la columna."
+          },
+          "examples": [
+            {
+              "hanzi": "小",
+              "pinyin": "xiǎo",
+              "gloss": {
+                "en": "small",
+                "es": "pequeño"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ti",
+          "label": "提",
+          "say": "提",
+          "title": {
+            "en": "Tí · rising stroke",
+            "es": "Tí · trazo ascendente"
+          },
+          "body": {
+            "en": "A fast stroke from the bottom left up to the right.",
+            "es": "Un trazo rápido que sube de abajo a la izquierda hacia arriba a la derecha."
+          },
+          "examples": [
+            {
+              "hanzi": "我",
+              "pinyin": "wǒ",
+              "gloss": {
+                "en": "I, me",
+                "es": "yo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "duanpie",
+          "label": "短撇",
+          "say": "短撇",
+          "title": {
+            "en": "Duǎnpiě · short left sweep",
+            "es": "Duǎnpiě · barrido corto a la izquierda"
+          },
+          "body": {
+            "en": "A short, quick sweep at the top right, down to the left.",
+            "es": "Un barrido corto y rápido arriba a la derecha, hacia abajo a la izquierda."
+          },
+          "examples": [
+            {
+              "hanzi": "千",
+              "pinyin": "qiān",
+              "gloss": {
+                "en": "thousand",
+                "es": "mil"
+              }
+            }
+          ]
+        },
+        {
+          "id": "pie",
+          "label": "撇",
+          "say": "撇",
+          "title": {
+            "en": "Piě · long left sweep",
+            "es": "Piě · barrido largo a la izquierda"
+          },
+          "body": {
+            "en": "A long sweep that thins out toward the bottom left.",
+            "es": "Un barrido largo que se afina hacia abajo a la izquierda."
+          },
+          "examples": [
+            {
+              "hanzi": "人",
+              "pinyin": "rén",
+              "gloss": {
+                "en": "person",
+                "es": "persona"
+              }
+            }
+          ]
+        },
+        {
+          "id": "na",
+          "label": "捺",
+          "say": "捺",
+          "title": {
+            "en": "Nà · right sweep",
+            "es": "Nà · barrido a la derecha"
+          },
+          "body": {
+            "en": "A firm sweep that presses down and leaves toward the bottom right.",
+            "es": "Un barrido firme que apoya y sale hacia abajo a la derecha."
+          },
+          "examples": [
+            {
+              "hanzi": "大",
+              "pinyin": "dà",
+              "gloss": {
+                "en": "big",
+                "es": "grande"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

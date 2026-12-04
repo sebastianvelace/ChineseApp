@@ -58,6 +58,19 @@ test("the pinyin trainer links to its visual guide", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "The 4 tones + the neutral tone" })).toBeVisible();
 });
 
+test("the stroke order sheet animates each rule from the offline stroke files", async ({ page }) => {
+  await seed(page);
+  const strokeFiles: string[] = [];
+  page.on("request", (request) => {
+    if (/\/strokes\/|hanzi-writer-data/.test(request.url())) strokeFiles.push(decodeURIComponent(request.url()));
+  });
+  await page.goto("/app/guides/stroke-order?page=2");
+  await expect(page.getByRole("heading", { name: "Outside before inside" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Watch again" }).first()).toBeVisible();
+  await expect.poll(() => strokeFiles.some((url) => url.endsWith("/strokes/问.json"))).toBe(true);
+  expect(strokeFiles.some((url) => url.includes("cdn.jsdelivr"))).toBe(false);
+});
+
 test("a word with a look-alike character warns and opens the comparison", async ({ page }) => {
   await withChineseVoice(page);
   await page.addInitScript(() => {

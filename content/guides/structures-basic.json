@@ -1,0 +1,379 @@
+{
+  "id": "structures-basic",
+  "folder": "structures",
+  "number": "3.1",
+  "level": 1,
+  "title": {
+    "en": "Sentence structures and key particles",
+    "es": "Estructuras de oración y partículas clave"
+  },
+  "summary": {
+    "en": "The 11 patterns behind HSK 1–2 sentences: word order, 是, 有, questions, 不 and 没, 的, measure words, 在, 了 and 过.",
+    "es": "Los 11 patrones detrás de las oraciones de HSK 1–2: orden, 是, 有, preguntas, 不 y 没, 的, clasificadores, 在, 了 y 过."
+  },
+  "note": {
+    "en": "Verbs never change form in Chinese. You build meaning by putting blocks in the right order and adding small particles.",
+    "es": "En chino los verbos nunca se conjugan. El significado se arma poniendo bloques en el orden correcto y sumando partículas pequeñas."
+  },
+  "pages": [
+    {
+      "id": "order",
+      "title": {
+        "en": "Word order, 是 and 有",
+        "es": "Orden de palabras, 是 y 有"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "order",
+          "label": "S T L V O",
+          "title": {
+            "en": "Subject + time + place + verb + object",
+            "es": "Sujeto + tiempo + lugar + verbo + objeto"
+          },
+          "body": {
+            "en": "Time and place go before the verb, never at the end.",
+            "es": "El tiempo y el lugar van antes del verbo, nunca al final."
+          },
+          "examples": [
+            {
+              "hanzi": "我今天在家看书。",
+              "pinyin": "Wǒ jīntiān zài jiā kàn shū.",
+              "gloss": {
+                "en": "Today I'm reading at home.",
+                "es": "Hoy leo en casa."
+              }
+            }
+          ]
+        },
+        {
+          "id": "shi",
+          "label": "是",
+          "say": "是",
+          "title": {
+            "en": "Identity: A + 是 + B",
+            "es": "Identidad: A + 是 + B"
+          },
+          "body": {
+            "en": "是 links two nouns. Don't put it before an adjective: say 他很高, not 他是高.",
+            "es": "是 une dos sustantivos. No lo pongas antes de un adjetivo: se dice 他很高, no 他是高."
+          },
+          "examples": [
+            {
+              "hanzi": "我是学生。",
+              "pinyin": "Wǒ shì xuésheng.",
+              "gloss": {
+                "en": "I'm a student.",
+                "es": "Soy estudiante."
+              }
+            },
+            {
+              "hanzi": "他很高。",
+              "pinyin": "Tā hěn gāo.",
+              "gloss": {
+                "en": "He's tall.",
+                "es": "Él es alto."
+              }
+            }
+          ]
+        },
+        {
+          "id": "you",
+          "label": "有",
+          "say": "有",
+          "title": {
+            "en": "Having, and there is: 有",
+            "es": "Tener y haber: 有"
+          },
+          "body": {
+            "en": "Person or place + 有 + thing. The negative is always 没有, never 不有.",
+            "es": "Persona o lugar + 有 + cosa. La negación es siempre 没有, nunca 不有."
+          },
+          "examples": [
+            {
+              "hanzi": "我有两本书。",
+              "pinyin": "Wǒ yǒu liǎng běn shū.",
+              "gloss": {
+                "en": "I have two books.",
+                "es": "Tengo dos libros."
+              }
+            },
+            {
+              "hanzi": "家里没有水。",
+              "pinyin": "Jiā li méiyǒu shuǐ.",
+              "gloss": {
+                "en": "There's no water at home.",
+                "es": "No hay agua en casa."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": {
+        "en": "Questions and negation",
+        "es": "Preguntas y negación"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "ma",
+          "label": "吗",
+          "say": "吗",
+          "title": {
+            "en": "Yes/no question: sentence + 吗",
+            "es": "Pregunta de sí o no: frase + 吗"
+          },
+          "body": {
+            "en": "The word order doesn't change. Just add 吗 at the end.",
+            "es": "El orden de las palabras no cambia. Solo se agrega 吗 al final."
+          },
+          "examples": [
+            {
+              "hanzi": "你喝茶吗？",
+              "pinyin": "Nǐ hē chá ma?",
+              "gloss": {
+                "en": "Do you drink tea?",
+                "es": "¿Tomas té?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shenme",
+          "label": "什么",
+          "say": "什么",
+          "title": {
+            "en": "Open question: the question word goes where the answer would",
+            "es": "Pregunta abierta: la palabra interrogativa va donde iría la respuesta"
+          },
+          "body": {
+            "en": "什么 what · 谁 who · 哪儿 where · 几 how many (under ten). Nothing moves to the front.",
+            "es": "什么 qué · 谁 quién · 哪儿 dónde · 几 cuántos (menos de diez). Nada se mueve al principio."
+          },
+          "examples": [
+            {
+              "hanzi": "你吃什么？",
+              "pinyin": "Nǐ chī shénme?",
+              "gloss": {
+                "en": "What are you eating?",
+                "es": "¿Qué comes?"
+              }
+            },
+            {
+              "hanzi": "他是谁？",
+              "pinyin": "Tā shì shéi?",
+              "gloss": {
+                "en": "Who is he?",
+                "es": "¿Quién es él?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bumei",
+          "label": "不 没",
+          "title": {
+            "en": "不 or 没",
+            "es": "不 o 没"
+          },
+          "body": {
+            "en": "不 denies the present, the future or a habit. 没 says something didn't happen.",
+            "es": "不 niega el presente, el futuro o un hábito. 没 dice que algo no pasó."
+          },
+          "examples": [
+            {
+              "hanzi": "我不去。",
+              "pinyin": "Wǒ bú qù.",
+              "gloss": {
+                "en": "I'm not going.",
+                "es": "No voy."
+              }
+            },
+            {
+              "hanzi": "我没去。",
+              "pinyin": "Wǒ méi qù.",
+              "gloss": {
+                "en": "I didn't go.",
+                "es": "No fui."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "describe",
+      "title": {
+        "en": "Describing and counting",
+        "es": "Describir y contar"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "de",
+          "label": "的",
+          "say": "的",
+          "title": {
+            "en": "Owner or description + 的 + noun",
+            "es": "Dueño o descripción + 的 + sustantivo"
+          },
+          "body": {
+            "en": "The owner or the description comes first. With close family you can drop 的: 我妈妈.",
+            "es": "El dueño o la descripción va primero. Con la familia cercana se puede omitir 的: 我妈妈."
+          },
+          "examples": [
+            {
+              "hanzi": "我的老师",
+              "pinyin": "wǒ de lǎoshī",
+              "gloss": {
+                "en": "my teacher",
+                "es": "mi profesor"
+              }
+            },
+            {
+              "hanzi": "很好的书",
+              "pinyin": "hěn hǎo de shū",
+              "gloss": {
+                "en": "a very good book",
+                "es": "un libro muy bueno"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ge",
+          "label": "个",
+          "say": "个",
+          "title": {
+            "en": "Number + measure word + noun",
+            "es": "Número + clasificador + sustantivo"
+          },
+          "body": {
+            "en": "Between a number (or 这, 那) and a noun there is always a measure word. 个 works almost everywhere; sheet 6.1 has the rest.",
+            "es": "Entre un número (o 这, 那) y un sustantivo siempre va un clasificador. 个 sirve casi siempre; la hoja 6.1 tiene el resto."
+          },
+          "examples": [
+            {
+              "hanzi": "一个人",
+              "pinyin": "yí ge rén",
+              "gloss": {
+                "en": "one person",
+                "es": "una persona"
+              }
+            },
+            {
+              "hanzi": "三本书",
+              "pinyin": "sān běn shū",
+              "gloss": {
+                "en": "three books",
+                "es": "tres libros"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aspect",
+      "title": {
+        "en": "In progress, done or lived",
+        "es": "En curso, terminado o vivido"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "zai",
+          "label": "在",
+          "say": "在",
+          "title": {
+            "en": "In progress: 在 / 正在 + verb",
+            "es": "En curso: 在 / 正在 + verbo"
+          },
+          "body": {
+            "en": "Like “-ing”: the action is happening now.",
+            "es": "Como el gerundio (-ando, -iendo): la acción está pasando ahora."
+          },
+          "examples": [
+            {
+              "hanzi": "我在学习汉语。",
+              "pinyin": "Wǒ zài xuéxí Hànyǔ.",
+              "gloss": {
+                "en": "I'm studying Chinese.",
+                "es": "Estoy estudiando chino."
+              }
+            }
+          ]
+        },
+        {
+          "id": "le",
+          "label": "了",
+          "say": "了",
+          "title": {
+            "en": "Done or changed: 了",
+            "es": "Terminado o cambio: 了"
+          },
+          "body": {
+            "en": "After the verb, 了 marks a completed action. At the end of the sentence, it marks a new situation.",
+            "es": "Después del verbo, 了 marca una acción terminada. Al final de la frase, marca una situación nueva."
+          },
+          "examples": [
+            {
+              "hanzi": "我买了三本书。",
+              "pinyin": "Wǒ mǎi le sān běn shū.",
+              "gloss": {
+                "en": "I bought three books.",
+                "es": "Compré tres libros."
+              }
+            },
+            {
+              "hanzi": "下雨了。",
+              "pinyin": "Xià yǔ le.",
+              "gloss": {
+                "en": "It's started to rain.",
+                "es": "Empezó a llover."
+              }
+            }
+          ]
+        },
+        {
+          "id": "guo",
+          "label": "过",
+          "say": "过",
+          "title": {
+            "en": "Experience: verb + 过",
+            "es": "Experiencia: verbo + 过"
+          },
+          "body": {
+            "en": "Something you have done at some point in your life. Negative: 没 + verb + 过.",
+            "es": "Algo que has hecho alguna vez en la vida. Negación: 没 + verbo + 过."
+          },
+          "examples": [
+            {
+              "hanzi": "我去过中国。",
+              "pinyin": "Wǒ qù guo Zhōngguó.",
+              "gloss": {
+                "en": "I've been to China.",
+                "es": "He ido a China."
+              }
+            },
+            {
+              "hanzi": "我没去过。",
+              "pinyin": "Wǒ méi qù guo.",
+              "gloss": {
+                "en": "I've never been.",
+                "es": "Nunca he ido."
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "了 or 过? 了 says an action finished or something changed (“yesterday I ate rice”); 过 says you have lived it at some point (“I've eaten it before”).",
+        "es": "¿了 o 过? 了 dice que una acción terminó o que algo cambió (“ayer comí arroz”); 过 dice que lo has vivido alguna vez (“ya lo he comido antes”)."
+      }
+    }
+  ]
+}

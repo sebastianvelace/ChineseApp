@@ -11,6 +11,12 @@ for (const list of ["handwriting-L1-2.txt", "handwriting-L3.txt"]) {
     required.add(char);
   }
 }
+// Characters the visual guides animate are kept offline too.
+const guides = new URL("../content/guides/", import.meta.url);
+for (const file of await readdir(guides)) {
+  const guide = JSON.parse(await readFile(new URL(file, guides), "utf8"));
+  for (const item of guide.pages.flatMap((page) => page.items)) if (item.strokes) required.add(item.strokes);
+}
 
 const pending = [];
 for (const char of required) {

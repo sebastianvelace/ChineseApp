@@ -1,0 +1,558 @@
+{
+  "id": "radicals-more",
+  "folder": "radicals",
+  "number": "1.2",
+  "title": {
+    "en": "More radicals and picture characters",
+    "es": "Radicales complementarios y pictogramas"
+  },
+  "summary": {
+    "en": "15 more parts for HSK 3 reading: senses, weather, clothes, money and animals.",
+    "es": "15 piezas más para leer en HSK 3: sentidos, clima, ropa, dinero y animales."
+  },
+  "note": {
+    "en": "Learn these after sheet 1.1. Count the dots on side radicals: they change the meaning.",
+    "es": "Apréndelos después de la hoja 1.1. Cuenta los puntos de los radicales laterales: cambian el significado."
+  },
+  "pages": [
+    {
+      "id": "senses",
+      "title": {
+        "en": "Senses and speech",
+        "es": "Sentidos y habla"
+      },
+      "intro": {
+        "en": "Tap a radical to hear the character it comes from. The second form is how it looks squeezed to one side.",
+        "es": "Toca un radical para oír el carácter del que viene. La segunda forma es cómo se ve apretado a un lado."
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "mu",
+          "label": "目",
+          "say": "目",
+          "title": {
+            "en": "Eye, to look",
+            "es": "Ojo, mirar"
+          },
+          "body": {
+            "en": "An eye turned upright, with two lines for the pupil.",
+            "es": "Un ojo puesto de pie, con dos líneas para la pupila."
+          },
+          "examples": [
+            {
+              "hanzi": "看",
+              "pinyin": "kàn",
+              "label": "手+目",
+              "gloss": {
+                "en": "to look",
+                "es": "mirar"
+              }
+            },
+            {
+              "hanzi": "睡",
+              "pinyin": "shuì",
+              "label": "目+垂",
+              "gloss": {
+                "en": "to sleep",
+                "es": "dormir"
+              }
+            }
+          ]
+        },
+        {
+          "id": "er",
+          "label": "耳",
+          "say": "耳",
+          "title": {
+            "en": "Ear, to hear",
+            "es": "Oreja, oír"
+          },
+          "body": {
+            "en": "The outline of an ear with its inner folds. Careful: simplified 听 (listen) has no 耳; it is 口 + 斤.",
+            "es": "El contorno de una oreja con sus pliegues. Ojo: el 听 (escuchar) simplificado no lleva 耳; es 口 + 斤."
+          },
+          "examples": [
+            {
+              "hanzi": "闻",
+              "pinyin": "wén",
+              "label": "门+耳",
+              "gloss": {
+                "en": "to hear, to smell",
+                "es": "oír, oler"
+              }
+            },
+            {
+              "hanzi": "聪",
+              "pinyin": "cōng",
+              "label": "耳+总",
+              "gloss": {
+                "en": "clever (聪明)",
+                "es": "listo (聪明)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "yan",
+          "label": "言 讠",
+          "say": "言",
+          "title": {
+            "en": "Speech, words",
+            "es": "Palabra, habla"
+          },
+          "body": {
+            "en": "Sound waves coming out of a mouth. On the left it is simplified to 讠.",
+            "es": "Ondas de sonido que salen de una boca. A la izquierda se simplifica a 讠."
+          },
+          "examples": [
+            {
+              "hanzi": "说",
+              "pinyin": "shuō",
+              "label": "讠+兑",
+              "gloss": {
+                "en": "to speak",
+                "es": "hablar"
+              }
+            },
+            {
+              "hanzi": "语",
+              "pinyin": "yǔ",
+              "label": "讠+吾",
+              "gloss": {
+                "en": "language",
+                "es": "idioma"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shi",
+          "label": "食 饣",
+          "say": "食",
+          "title": {
+            "en": "Food, to eat",
+            "es": "Comida, comer"
+          },
+          "body": {
+            "en": "A covered bowl of rice. On the left it turns into a hook: 饣.",
+            "es": "Un cuenco de arroz tapado. A la izquierda se vuelve un gancho: 饣."
+          },
+          "examples": [
+            {
+              "hanzi": "饭",
+              "pinyin": "fàn",
+              "label": "饣+反",
+              "gloss": {
+                "en": "meal",
+                "es": "comida"
+              }
+            },
+            {
+              "hanzi": "饿",
+              "pinyin": "è",
+              "label": "饣+我",
+              "gloss": {
+                "en": "hungry",
+                "es": "hambriento"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": {
+        "en": "Weather and movement",
+        "es": "Clima y movimiento"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "yu",
+          "label": "雨",
+          "say": "雨",
+          "title": {
+            "en": "Rain, weather",
+            "es": "Lluvia, clima"
+          },
+          "body": {
+            "en": "Sky on top, a cloud, and four drops falling inside. On top of a character it marks weather.",
+            "es": "Cielo arriba, una nube y cuatro gotas cayendo. Encima de un carácter indica clima."
+          },
+          "examples": [
+            {
+              "hanzi": "雪",
+              "pinyin": "xuě",
+              "label": "雨+彐",
+              "gloss": {
+                "en": "snow",
+                "es": "nieve"
+              }
+            },
+            {
+              "hanzi": "零",
+              "pinyin": "líng",
+              "label": "雨+令",
+              "gloss": {
+                "en": "zero",
+                "es": "cero"
+              }
+            }
+          ]
+        },
+        {
+          "id": "qi",
+          "label": "气",
+          "say": "气",
+          "title": {
+            "en": "Air, gas, steam",
+            "es": "Aire, gas, vapor"
+          },
+          "body": {
+            "en": "Lines of steam rising.",
+            "es": "Líneas de vapor que suben."
+          },
+          "examples": [
+            {
+              "hanzi": "天气",
+              "pinyin": "tiānqì",
+              "gloss": {
+                "en": "weather",
+                "es": "clima"
+              }
+            },
+            {
+              "hanzi": "生气",
+              "pinyin": "shēngqì",
+              "gloss": {
+                "en": "angry",
+                "es": "enojado"
+              }
+            }
+          ]
+        },
+        {
+          "id": "chuo",
+          "label": "辶",
+          "title": {
+            "en": "Walking, movement",
+            "es": "Caminar, movimiento"
+          },
+          "body": {
+            "en": "A foot moving along a road that wraps the character from below. It is not a form of 走 (walk), which is a radical of its own: 起 qǐ, 超 chāo.",
+            "es": "Un pie que avanza por un camino que envuelve el carácter por abajo. No es una forma de 走 (caminar), que es un radical aparte: 起 qǐ, 超 chāo."
+          },
+          "examples": [
+            {
+              "hanzi": "这",
+              "pinyin": "zhè",
+              "label": "辶+文",
+              "gloss": {
+                "en": "this",
+                "es": "esto"
+              }
+            },
+            {
+              "hanzi": "远",
+              "pinyin": "yuǎn",
+              "label": "辶+元",
+              "gloss": {
+                "en": "far",
+                "es": "lejos"
+              }
+            }
+          ]
+        },
+        {
+          "id": "zhou",
+          "label": "舟",
+          "say": "舟",
+          "title": {
+            "en": "Boat",
+            "es": "Barco"
+          },
+          "body": {
+            "en": "A canoe seen from above, with benches across.",
+            "es": "Una canoa vista desde arriba, con bancos de lado a lado."
+          },
+          "examples": [
+            {
+              "hanzi": "船",
+              "pinyin": "chuán",
+              "label": "舟+几+口",
+              "gloss": {
+                "en": "ship",
+                "es": "barco"
+              }
+            },
+            {
+              "hanzi": "航",
+              "pinyin": "háng",
+              "label": "舟+亢",
+              "gloss": {
+                "en": "to sail, to fly",
+                "es": "navegar, volar"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "things",
+      "title": {
+        "en": "Clothes, writing, money and fields",
+        "es": "Ropa, escritura, dinero y campo"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "yi",
+          "label": "衣 衤",
+          "say": "衣",
+          "title": {
+            "en": "Clothes",
+            "es": "Ropa"
+          },
+          "body": {
+            "en": "A collar and loose sleeves. On the left it becomes 衤.",
+            "es": "Un cuello y mangas sueltas. A la izquierda se vuelve 衤."
+          },
+          "examples": [
+            {
+              "hanzi": "裤",
+              "pinyin": "kù",
+              "label": "衤+库",
+              "gloss": {
+                "en": "trousers (裤子)",
+                "es": "pantalón (裤子)"
+              }
+            },
+            {
+              "hanzi": "被",
+              "pinyin": "bèi",
+              "label": "衤+皮",
+              "gloss": {
+                "en": "quilt; passive marker",
+                "es": "cobija; marca de pasiva"
+              }
+            }
+          ]
+        },
+        {
+          "id": "zhu",
+          "label": "竹 ⺮",
+          "say": "竹",
+          "title": {
+            "en": "Bamboo",
+            "es": "Bambú"
+          },
+          "body": {
+            "en": "Two bamboo stalks with hanging leaves. Books were once written on bamboo, so it marks writing too.",
+            "es": "Dos tallos de bambú con hojas colgando. Antes se escribía sobre bambú, por eso también marca la escritura."
+          },
+          "examples": [
+            {
+              "hanzi": "笔",
+              "pinyin": "bǐ",
+              "label": "⺮+毛",
+              "gloss": {
+                "en": "pen",
+                "es": "bolígrafo"
+              }
+            },
+            {
+              "hanzi": "笑",
+              "pinyin": "xiào",
+              "label": "⺮+夭",
+              "gloss": {
+                "en": "to laugh",
+                "es": "reír"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bei",
+          "label": "贝",
+          "say": "贝",
+          "title": {
+            "en": "Shell, money",
+            "es": "Concha, dinero"
+          },
+          "body": {
+            "en": "A seashell, once used as money: characters about price and value carry it. In simplified 买 (buy) the shell is gone; the old form 買 still shows it.",
+            "es": "Una concha marina que antes se usaba como dinero: los caracteres de precio y valor la llevan. En el 买 (comprar) simplificado ya no está; la forma antigua 買 todavía la muestra."
+          },
+          "examples": [
+            {
+              "hanzi": "贵",
+              "pinyin": "guì",
+              "label": "中+一+贝",
+              "gloss": {
+                "en": "expensive",
+                "es": "caro"
+              }
+            },
+            {
+              "hanzi": "员",
+              "pinyin": "yuán",
+              "label": "口+贝",
+              "gloss": {
+                "en": "staff (服务员)",
+                "es": "empleado (服务员)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "tian",
+          "label": "田",
+          "say": "田",
+          "title": {
+            "en": "Field",
+            "es": "Campo de cultivo"
+          },
+          "body": {
+            "en": "A square plot split into four by irrigation ditches.",
+            "es": "Una parcela cuadrada dividida en cuatro por surcos de riego."
+          },
+          "examples": [
+            {
+              "hanzi": "男",
+              "pinyin": "nán",
+              "label": "田+力",
+              "gloss": {
+                "en": "man",
+                "es": "hombre"
+              }
+            },
+            {
+              "hanzi": "思",
+              "pinyin": "sī",
+              "label": "田+心",
+              "gloss": {
+                "en": "to think",
+                "es": "pensar"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "title": {
+        "en": "Animals",
+        "es": "Animales"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "ma",
+          "label": "马",
+          "say": "马",
+          "title": {
+            "en": "Horse",
+            "es": "Caballo"
+          },
+          "body": {
+            "en": "Mane, curved back and legs galloping over a line. As a part it often gives the sound ma.",
+            "es": "Crin, lomo curvo y patas galopando sobre una línea. Como pieza suele dar el sonido ma."
+          },
+          "examples": [
+            {
+              "hanzi": "妈",
+              "pinyin": "mā",
+              "label": "女+马",
+              "gloss": {
+                "en": "mom",
+                "es": "mamá"
+              }
+            },
+            {
+              "hanzi": "骑",
+              "pinyin": "qí",
+              "label": "马+奇",
+              "gloss": {
+                "en": "to ride",
+                "es": "montar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "niao",
+          "label": "鸟",
+          "say": "鸟",
+          "title": {
+            "en": "Bird",
+            "es": "Pájaro"
+          },
+          "body": {
+            "en": "Beak, eye, folded wing and long tail on a perch.",
+            "es": "Pico, ojo, ala recogida y cola larga sobre una percha."
+          },
+          "examples": [
+            {
+              "hanzi": "鸡",
+              "pinyin": "jī",
+              "label": "又+鸟",
+              "gloss": {
+                "en": "chicken",
+                "es": "pollo"
+              }
+            },
+            {
+              "hanzi": "鸭",
+              "pinyin": "yā",
+              "label": "甲+鸟",
+              "gloss": {
+                "en": "duck",
+                "es": "pato"
+              }
+            }
+          ]
+        },
+        {
+          "id": "chong",
+          "label": "虫",
+          "say": "虫",
+          "title": {
+            "en": "Insect, worm",
+            "es": "Insecto, gusano"
+          },
+          "body": {
+            "en": "A worm or a cobra standing up, with a triangular head.",
+            "es": "Un gusano o una cobra erguida, con cabeza triangular."
+          },
+          "examples": [
+            {
+              "hanzi": "蛋",
+              "pinyin": "dàn",
+              "label": "疋+虫",
+              "gloss": {
+                "en": "egg",
+                "es": "huevo"
+              }
+            },
+            {
+              "hanzi": "蜜蜂",
+              "pinyin": "mìfēng",
+              "gloss": {
+                "en": "bee",
+                "es": "abeja"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "Count the dots: 氵 (water) has 3, as in 河; 冫 (ice) has 2, as in 冷 lěng, cold. 礻 (spirit) has one dot at the bottom right, as in 礼 lǐ, gift; 衤 (clothes) has two, as in 被.",
+        "es": "Cuenta los puntos: 氵 (agua) tiene 3, como en 河; 冫 (hielo) tiene 2, como en 冷 lěng, frío. 礻 (espíritu) tiene un punto abajo a la derecha, como en 礼 lǐ, regalo; 衤 (ropa) tiene dos, como en 被."
+      }
+    }
+  ]
+}

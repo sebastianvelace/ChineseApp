@@ -1,0 +1,430 @@
+{
+  "id": "structures-hsk3",
+  "folder": "structures",
+  "number": "3.2",
+  "level": 3,
+  "title": {
+    "en": "Comparisons, connectors and HSK 3 structures",
+    "es": "Comparaciones, conectores y estructuras de HSK 3"
+  },
+  "summary": {
+    "en": "比 and 没有, 越来越, paired connectors, 把, 被, 是…的, and the verb endings that show result and direction.",
+    "es": "比 y 没有, 越来越, conectores en pareja, 把, 被, 是…的 y las terminaciones del verbo que indican resultado y dirección."
+  },
+  "note": {
+    "en": "In science and technical texts you'll meet 把 (what is done to an object), 如果…就… (hypotheses) and 因为…所以… (causes) all the time.",
+    "es": "En textos científicos y técnicos vas a ver todo el tiempo 把 (lo que se le hace a un objeto), 如果…就… (hipótesis) y 因为…所以… (causas)."
+  },
+  "pages": [
+    {
+      "id": "compare",
+      "title": {
+        "en": "Comparing and changing",
+        "es": "Comparar y evolucionar"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "bi",
+          "label": "比",
+          "say": "比",
+          "title": {
+            "en": "More than: A + 比 + B + adjective",
+            "es": "Más que: A + 比 + B + adjetivo"
+          },
+          "body": {
+            "en": "No 很 in a comparison. Add 得多 for “much more” or 一点儿 for “a bit more”.",
+            "es": "En la comparación no se usa 很. Agrega 得多 para “mucho más” o 一点儿 para “un poco más”."
+          },
+          "examples": [
+            {
+              "hanzi": "今天比昨天冷。",
+              "pinyin": "Jīntiān bǐ zuótiān lěng.",
+              "gloss": {
+                "en": "Today is colder than yesterday.",
+                "es": "Hoy hace más frío que ayer."
+              }
+            },
+            {
+              "hanzi": "他比我高得多。",
+              "pinyin": "Tā bǐ wǒ gāo de duō.",
+              "gloss": {
+                "en": "He's much taller than me.",
+                "es": "Él es mucho más alto que yo."
+              }
+            }
+          ]
+        },
+        {
+          "id": "meiyou",
+          "label": "没有",
+          "say": "没有",
+          "title": {
+            "en": "Not as … as: A + 没有 + B + (那么) + adjective",
+            "es": "No tan … como: A + 没有 + B + (那么) + adjetivo"
+          },
+          "body": {
+            "en": "The opposite of 比. 那么 or 这么 adds “that” or “so”.",
+            "es": "Lo contrario de 比. 那么 o 这么 agrega el “tan”."
+          },
+          "examples": [
+            {
+              "hanzi": "汉语没有那么难。",
+              "pinyin": "Hànyǔ méiyǒu nàme nán.",
+              "gloss": {
+                "en": "Chinese isn't that hard.",
+                "es": "El chino no es tan difícil."
+              }
+            }
+          ]
+        },
+        {
+          "id": "yuelaiyue",
+          "label": "越来越",
+          "say": "越来越",
+          "title": {
+            "en": "More and more: 越来越 + adjective",
+            "es": "Cada vez más: 越来越 + adjetivo"
+          },
+          "body": {
+            "en": "A change that keeps growing. It also works with verbs of feeling, like 喜欢.",
+            "es": "Un cambio que sigue creciendo. También sirve con verbos de sentimiento, como 喜欢."
+          },
+          "examples": [
+            {
+              "hanzi": "我的汉语越来越好。",
+              "pinyin": "Wǒ de Hànyǔ yuè lái yuè hǎo.",
+              "gloss": {
+                "en": "My Chinese is getting better and better.",
+                "es": "Mi chino es cada vez mejor."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connectors",
+      "title": {
+        "en": "Connectors that come in pairs",
+        "es": "Conectores en pareja"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "yinwei",
+          "label": "因为…所以…",
+          "say": "因为所以",
+          "title": {
+            "en": "Cause → effect",
+            "es": "Causa → efecto"
+          },
+          "body": {
+            "en": "yīnwèi … suǒyǐ …: because … so …",
+            "es": "yīnwèi … suǒyǐ …: porque … por eso …"
+          },
+          "examples": [
+            {
+              "hanzi": "因为温度高，所以水开了。",
+              "pinyin": "Yīnwèi wēndù gāo, suǒyǐ shuǐ kāi le.",
+              "gloss": {
+                "en": "The temperature was high, so the water boiled.",
+                "es": "Como la temperatura era alta, el agua hirvió."
+              }
+            }
+          ]
+        },
+        {
+          "id": "suiran",
+          "label": "虽然…但是…",
+          "say": "虽然但是",
+          "title": {
+            "en": "Concession",
+            "es": "Concesión"
+          },
+          "body": {
+            "en": "suīrán … dànshì …: although … (still) …",
+            "es": "suīrán … dànshì …: aunque … igual …"
+          },
+          "examples": [
+            {
+              "hanzi": "虽然汉字很难，但是很有意思。",
+              "pinyin": "Suīrán Hànzì hěn nán, dànshì hěn yǒu yìsi.",
+              "gloss": {
+                "en": "Characters are hard, but they're interesting.",
+                "es": "Aunque los caracteres son difíciles, son interesantes."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ruguo",
+          "label": "如果…就…",
+          "say": "如果就",
+          "title": {
+            "en": "Condition → result",
+            "es": "Condición → resultado"
+          },
+          "body": {
+            "en": "rúguǒ … jiù …: if … then …",
+            "es": "rúguǒ … jiù …: si … entonces …"
+          },
+          "examples": [
+            {
+              "hanzi": "如果你每天练习，就会进步。",
+              "pinyin": "Rúguǒ nǐ měitiān liànxí, jiù huì jìnbù.",
+              "gloss": {
+                "en": "If you practise every day, you'll improve.",
+                "es": "Si practicas cada día, vas a mejorar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "budan",
+          "label": "不但…而且…",
+          "say": "不但而且",
+          "title": {
+            "en": "Adding with emphasis",
+            "es": "Suma enfática"
+          },
+          "body": {
+            "en": "búdàn … érqiě …: not only … but also …",
+            "es": "búdàn … érqiě …: no solo … sino también …"
+          },
+          "examples": [
+            {
+              "hanzi": "他不但会说英语，而且会说汉语。",
+              "pinyin": "Tā búdàn huì shuō Yīngyǔ, érqiě huì shuō Hànyǔ.",
+              "gloss": {
+                "en": "He speaks not only English but also Chinese.",
+                "es": "No solo habla inglés, sino también chino."
+              }
+            }
+          ]
+        },
+        {
+          "id": "xian",
+          "label": "先…然后…",
+          "say": "先然后",
+          "title": {
+            "en": "Sequence",
+            "es": "Secuencia"
+          },
+          "body": {
+            "en": "xiān … ránhòu …: first … then …",
+            "es": "xiān … ránhòu …: primero … luego …"
+          },
+          "examples": [
+            {
+              "hanzi": "我们先看书，然后做练习。",
+              "pinyin": "Wǒmen xiān kàn shū, ránhòu zuò liànxí.",
+              "gloss": {
+                "en": "First we read, then we do the exercises.",
+                "es": "Primero leemos, luego hacemos los ejercicios."
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "Chinese keeps both halves: 虽然…但是… literally says “although…, but…”, which sounds wrong in English but is right in Chinese.",
+        "es": "El chino usa las dos mitades: 虽然…但是… dice literalmente “aunque…, pero…”. En español sobra una; en chino van las dos."
+      }
+    },
+    {
+      "id": "ba",
+      "title": {
+        "en": "把, 被 and 是…的",
+        "es": "把, 被 y 是…的"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "ba",
+          "label": "把",
+          "say": "把",
+          "title": {
+            "en": "What you do to it: S + 把 + object + verb + result",
+            "es": "Qué le haces: S + 把 + objeto + verbo + resultado"
+          },
+          "body": {
+            "en": "The object moves before the verb, and the verb needs something after it: a result, a direction or 了.",
+            "es": "El objeto pasa antes del verbo, y el verbo necesita algo después: un resultado, una dirección o 了."
+          },
+          "examples": [
+            {
+              "hanzi": "请把门关上。",
+              "pinyin": "Qǐng bǎ mén guān shang.",
+              "gloss": {
+                "en": "Please close the door.",
+                "es": "Por favor, cierra la puerta."
+              }
+            },
+            {
+              "hanzi": "我把作业做完了。",
+              "pinyin": "Wǒ bǎ zuòyè zuò wán le.",
+              "gloss": {
+                "en": "I finished my homework.",
+                "es": "Terminé la tarea."
+              }
+            }
+          ]
+        },
+        {
+          "id": "bei",
+          "label": "被",
+          "say": "被",
+          "title": {
+            "en": "Passive: object + 被 + doer + verb",
+            "es": "Pasiva: objeto + 被 + quien lo hace + verbo"
+          },
+          "body": {
+            "en": "Used mostly for things that went wrong or were done to someone.",
+            "es": "Se usa sobre todo para cosas que salieron mal o que le hicieron a alguien."
+          },
+          "examples": [
+            {
+              "hanzi": "我的自行车被朋友骑走了。",
+              "pinyin": "Wǒ de zìxíngchē bèi péngyou qí zǒu le.",
+              "gloss": {
+                "en": "My bike was ridden off by a friend.",
+                "es": "Un amigo se llevó mi bicicleta."
+              }
+            }
+          ]
+        },
+        {
+          "id": "shide",
+          "label": "是…的",
+          "title": {
+            "en": "Highlight when, where or how: 是 + detail + verb + 的",
+            "es": "Destacar cuándo, dónde o cómo: 是 + detalle + verbo + 的"
+          },
+          "body": {
+            "en": "Only for things that already happened, when the news is the detail, not the action.",
+            "es": "Solo para cosas que ya pasaron, cuando lo importante es el detalle, no la acción."
+          },
+          "examples": [
+            {
+              "hanzi": "我是昨天来的。",
+              "pinyin": "Wǒ shì zuótiān lái de.",
+              "gloss": {
+                "en": "It was yesterday that I came.",
+                "es": "Fue ayer cuando vine."
+              }
+            },
+            {
+              "hanzi": "我们是坐飞机去的。",
+              "pinyin": "Wǒmen shì zuò fēijī qù de.",
+              "gloss": {
+                "en": "We went by plane.",
+                "es": "Fuimos en avión."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complements",
+      "title": {
+        "en": "Result and direction after the verb",
+        "es": "Resultado y dirección después del verbo"
+      },
+      "intro": {
+        "en": "Chinese adds a second word to the verb to say whether it worked, or which way it went.",
+        "es": "El chino le pega una segunda palabra al verbo para decir si funcionó o hacia dónde fue."
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "result",
+          "label": "看见",
+          "say": "看见",
+          "title": {
+            "en": "Result: verb + result",
+            "es": "Resultado: verbo + resultado"
+          },
+          "body": {
+            "en": "看 is to look; 看见 is to actually see. 听 is to listen; 听懂 is to understand what you hear.",
+            "es": "看 es mirar; 看见 es llegar a ver. 听 es escuchar; 听懂 es entender lo que oyes."
+          },
+          "examples": [
+            {
+              "hanzi": "看见",
+              "pinyin": "kànjiàn",
+              "gloss": {
+                "en": "to see",
+                "es": "ver"
+              }
+            },
+            {
+              "hanzi": "听懂",
+              "pinyin": "tīngdǒng",
+              "gloss": {
+                "en": "to understand by ear",
+                "es": "entender al oír"
+              }
+            },
+            {
+              "hanzi": "找到",
+              "pinyin": "zhǎodào",
+              "gloss": {
+                "en": "to find",
+                "es": "encontrar"
+              }
+            },
+            {
+              "hanzi": "做完",
+              "pinyin": "zuòwán",
+              "gloss": {
+                "en": "to finish doing",
+                "es": "terminar de hacer"
+              }
+            }
+          ]
+        },
+        {
+          "id": "direction",
+          "label": "进来",
+          "say": "进来",
+          "title": {
+            "en": "Direction: verb + 来 or 去",
+            "es": "Dirección: verbo + 来 o 去"
+          },
+          "body": {
+            "en": "来 means toward the speaker; 去, away from the speaker.",
+            "es": "来 indica hacia quien habla; 去, alejándose de quien habla."
+          },
+          "examples": [
+            {
+              "hanzi": "进来",
+              "pinyin": "jìnlái",
+              "gloss": {
+                "en": "to come in",
+                "es": "entrar (hacia acá)"
+              }
+            },
+            {
+              "hanzi": "出去",
+              "pinyin": "chūqù",
+              "gloss": {
+                "en": "to go out",
+                "es": "salir (hacia allá)"
+              }
+            },
+            {
+              "hanzi": "回来",
+              "pinyin": "huílai",
+              "gloss": {
+                "en": "to come back",
+                "es": "volver (hacia acá)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

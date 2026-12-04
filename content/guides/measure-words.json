@@ -1,0 +1,521 @@
+{
+  "id": "measure-words",
+  "folder": "classifiers",
+  "number": "6.1",
+  "level": 1,
+  "title": {
+    "en": "Essential measure words and the time pyramid",
+    "es": "Clasificadores esenciales y pirámide del tiempo"
+  },
+  "summary": {
+    "en": "15 measure words grouped by shape, how to order dates big to small, and when 2 is 二 or 两.",
+    "es": "15 clasificadores agrupados por forma, cómo ordenar fechas de lo grande a lo pequeño y cuándo el 2 es 二 o 两."
+  },
+  "note": {
+    "en": "Formula: number (or 这, 那) + measure word + noun: 两本书, two books. If you forget the right one, 个 is understood almost everywhere.",
+    "es": "Fórmula: número (o 这, 那) + clasificador + sustantivo: 两本书, dos libros. Si olvidas el correcto, con 个 casi siempre te entienden."
+  },
+  "pages": [
+    {
+      "id": "shapes",
+      "title": {
+        "en": "Measure words by shape (1)",
+        "es": "Clasificadores por forma (1)"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "ge",
+          "label": "个",
+          "say": "个",
+          "title": {
+            "en": "All-purpose: people and general things",
+            "es": "Comodín: personas y cosas en general"
+          },
+          "body": {
+            "en": "The one to use when you're not sure.",
+            "es": "El que usas cuando no sabes cuál."
+          },
+          "examples": [
+            {
+              "hanzi": "一个人",
+              "pinyin": "yí ge rén",
+              "gloss": {
+                "en": "one person",
+                "es": "una persona"
+              }
+            },
+            {
+              "hanzi": "三个苹果",
+              "pinyin": "sān ge píngguǒ",
+              "gloss": {
+                "en": "three apples",
+                "es": "tres manzanas"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ben",
+          "label": "本",
+          "say": "本",
+          "title": {
+            "en": "Bound things with pages",
+            "es": "Cosas encuadernadas"
+          },
+          "body": {
+            "en": "Think of 木: pages bound to a spine.",
+            "es": "Piensa en 木: hojas unidas a un lomo."
+          },
+          "examples": [
+            {
+              "hanzi": "一本书",
+              "pinyin": "yì běn shū",
+              "gloss": {
+                "en": "a book",
+                "es": "un libro"
+              }
+            },
+            {
+              "hanzi": "两本词典",
+              "pinyin": "liǎng běn cídiǎn",
+              "gloss": {
+                "en": "two dictionaries",
+                "es": "dos diccionarios"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bei",
+          "label": "杯",
+          "say": "杯",
+          "title": {
+            "en": "Cups and glasses of a drink",
+            "es": "Vasos y tazas de bebida"
+          },
+          "body": {
+            "en": "It counts the drink by the cup.",
+            "es": "Cuenta la bebida por vaso o taza."
+          },
+          "examples": [
+            {
+              "hanzi": "一杯水",
+              "pinyin": "yì bēi shuǐ",
+              "gloss": {
+                "en": "a glass of water",
+                "es": "un vaso de agua"
+              }
+            },
+            {
+              "hanzi": "两杯咖啡",
+              "pinyin": "liǎng bēi kāfēi",
+              "gloss": {
+                "en": "two coffees",
+                "es": "dos cafés"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kuai",
+          "label": "块",
+          "say": "块",
+          "title": {
+            "en": "Chunks, and the yuan",
+            "es": "Trozos y el yuan"
+          },
+          "body": {
+            "en": "A piece of something, and the everyday word for yuan.",
+            "es": "Un pedazo de algo, y la forma cotidiana de decir yuan."
+          },
+          "examples": [
+            {
+              "hanzi": "十块钱",
+              "pinyin": "shí kuài qián",
+              "gloss": {
+                "en": "ten yuan",
+                "es": "diez yuanes"
+              }
+            },
+            {
+              "hanzi": "一块蛋糕",
+              "pinyin": "yí kuài dàngāo",
+              "gloss": {
+                "en": "a piece of cake",
+                "es": "un pedazo de pastel"
+              }
+            }
+          ]
+        },
+        {
+          "id": "zhang",
+          "label": "张",
+          "say": "张",
+          "title": {
+            "en": "Flat surfaces",
+            "es": "Superficies planas"
+          },
+          "body": {
+            "en": "Paper, tickets, tables, beds: things that spread out flat.",
+            "es": "Papel, boletos, mesas, camas: cosas que se extienden."
+          },
+          "examples": [
+            {
+              "hanzi": "一张纸",
+              "pinyin": "yì zhāng zhǐ",
+              "gloss": {
+                "en": "a sheet of paper",
+                "es": "una hoja de papel"
+              }
+            },
+            {
+              "hanzi": "两张票",
+              "pinyin": "liǎng zhāng piào",
+              "gloss": {
+                "en": "two tickets",
+                "es": "dos boletos"
+              }
+            }
+          ]
+        },
+        {
+          "id": "tiao",
+          "label": "条",
+          "say": "条",
+          "title": {
+            "en": "Long and narrow",
+            "es": "Largo y estrecho"
+          },
+          "body": {
+            "en": "Rivers, roads, fish, trousers.",
+            "es": "Ríos, caminos, peces, pantalones."
+          },
+          "examples": [
+            {
+              "hanzi": "一条鱼",
+              "pinyin": "yì tiáo yú",
+              "gloss": {
+                "en": "a fish",
+                "es": "un pez"
+              }
+            },
+            {
+              "hanzi": "一条路",
+              "pinyin": "yì tiáo lù",
+              "gloss": {
+                "en": "a road",
+                "es": "un camino"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-2",
+      "title": {
+        "en": "Measure words by shape (2)",
+        "es": "Clasificadores por forma (2)"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "zhi",
+          "label": "只",
+          "say": "只",
+          "title": {
+            "en": "Small animals, one of a pair",
+            "es": "Animales pequeños, uno de un par"
+          },
+          "body": {
+            "en": "Cats, birds, and one hand or one shoe.",
+            "es": "Gatos, pájaros, y una mano o un zapato."
+          },
+          "examples": [
+            {
+              "hanzi": "一只猫",
+              "pinyin": "yì zhī māo",
+              "gloss": {
+                "en": "a cat",
+                "es": "un gato"
+              }
+            },
+            {
+              "hanzi": "一只鸟",
+              "pinyin": "yì zhī niǎo",
+              "gloss": {
+                "en": "a bird",
+                "es": "un pájaro"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jian",
+          "label": "件",
+          "say": "件",
+          "title": {
+            "en": "Clothes for the upper body, and matters",
+            "es": "Ropa de arriba y asuntos"
+          },
+          "body": {
+            "en": "A shirt, a coat, or a thing to deal with.",
+            "es": "Una camisa, un abrigo, o un asunto por resolver."
+          },
+          "examples": [
+            {
+              "hanzi": "一件衣服",
+              "pinyin": "yí jiàn yīfu",
+              "gloss": {
+                "en": "a piece of clothing",
+                "es": "una prenda de ropa"
+              }
+            },
+            {
+              "hanzi": "一件事",
+              "pinyin": "yí jiàn shì",
+              "gloss": {
+                "en": "a matter",
+                "es": "un asunto"
+              }
+            }
+          ]
+        },
+        {
+          "id": "liang",
+          "label": "辆",
+          "say": "辆",
+          "title": {
+            "en": "Vehicles",
+            "es": "Vehículos"
+          },
+          "body": {
+            "en": "It carries 车 (vehicle) on the left.",
+            "es": "Lleva 车 (vehículo) a la izquierda."
+          },
+          "examples": [
+            {
+              "hanzi": "一辆车",
+              "pinyin": "yí liàng chē",
+              "gloss": {
+                "en": "a car",
+                "es": "un carro"
+              }
+            },
+            {
+              "hanzi": "一辆自行车",
+              "pinyin": "yí liàng zìxíngchē",
+              "gloss": {
+                "en": "a bike",
+                "es": "una bicicleta"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jia",
+          "label": "家",
+          "say": "家",
+          "title": {
+            "en": "Businesses and families",
+            "es": "Negocios y familias"
+          },
+          "body": {
+            "en": "Shops, hospitals, companies.",
+            "es": "Tiendas, hospitales, empresas."
+          },
+          "examples": [
+            {
+              "hanzi": "一家商店",
+              "pinyin": "yì jiā shāngdiàn",
+              "gloss": {
+                "en": "a shop",
+                "es": "una tienda"
+              }
+            },
+            {
+              "hanzi": "一家医院",
+              "pinyin": "yì jiā yīyuàn",
+              "gloss": {
+                "en": "a hospital",
+                "es": "un hospital"
+              }
+            }
+          ]
+        },
+        {
+          "id": "wei",
+          "label": "位",
+          "say": "位",
+          "title": {
+            "en": "People, politely",
+            "es": "Personas, con respeto"
+          },
+          "body": {
+            "en": "For teachers, guests and customers.",
+            "es": "Para profesores, invitados y clientes."
+          },
+          "examples": [
+            {
+              "hanzi": "一位老师",
+              "pinyin": "yí wèi lǎoshī",
+              "gloss": {
+                "en": "a teacher",
+                "es": "un profesor"
+              }
+            },
+            {
+              "hanzi": "两位客人",
+              "pinyin": "liǎng wèi kèrén",
+              "gloss": {
+                "en": "two guests",
+                "es": "dos invitados"
+              }
+            }
+          ]
+        },
+        {
+          "id": "time",
+          "label": "次 点 分 岁",
+          "title": {
+            "en": "Times, hours, minutes, age",
+            "es": "Veces, horas, minutos, edad"
+          },
+          "body": {
+            "en": "次 counts times, 点 and 分 tell the time, 岁 counts years of age.",
+            "es": "次 cuenta veces, 点 y 分 dan la hora, 岁 cuenta años de edad."
+          },
+          "examples": [
+            {
+              "hanzi": "一次",
+              "pinyin": "yí cì",
+              "gloss": {
+                "en": "once",
+                "es": "una vez"
+              }
+            },
+            {
+              "hanzi": "三点十分",
+              "pinyin": "sān diǎn shí fēn",
+              "gloss": {
+                "en": "3:10",
+                "es": "las 3:10"
+              }
+            },
+            {
+              "hanzi": "二十岁",
+              "pinyin": "èrshí suì",
+              "gloss": {
+                "en": "20 years old",
+                "es": "20 años"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": {
+        "en": "Dates big to small, and the number 2",
+        "es": "Fechas de lo grande a lo pequeño y el número 2"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "order",
+          "label": "年 月 日",
+          "title": {
+            "en": "Year → month → day → weekday → hour → minute",
+            "es": "Año → mes → día → día de la semana → hora → minuto"
+          },
+          "body": {
+            "en": "Chinese always goes from the biggest unit to the smallest. Morning or evening goes before the hour.",
+            "es": "El chino siempre va de la unidad más grande a la más pequeña. La mañana o la noche van antes de la hora."
+          },
+          "examples": [
+            {
+              "hanzi": "十二月一日",
+              "pinyin": "shí'èr yuè yī rì",
+              "gloss": {
+                "en": "December 1",
+                "es": "1 de diciembre"
+              }
+            },
+            {
+              "hanzi": "星期二晚上八点",
+              "pinyin": "xīngqī'èr wǎnshang bā diǎn",
+              "gloss": {
+                "en": "Tuesday at 8 p.m.",
+                "es": "el martes a las 8 de la noche"
+              }
+            }
+          ]
+        },
+        {
+          "id": "er",
+          "label": "二",
+          "say": "二",
+          "title": {
+            "en": "二 èr: counting, phone numbers, ordinals",
+            "es": "二 èr: contar, teléfonos, ordinales"
+          },
+          "body": {
+            "en": "When you count, read out a phone number, say 20 (二十) or “second” (第二).",
+            "es": "Al contar, al leer un número de teléfono, en 20 (二十) o en “segundo” (第二)."
+          },
+          "examples": [
+            {
+              "hanzi": "二十",
+              "pinyin": "èrshí",
+              "gloss": {
+                "en": "twenty",
+                "es": "veinte"
+              }
+            },
+            {
+              "hanzi": "第二",
+              "pinyin": "dì-èr",
+              "gloss": {
+                "en": "second",
+                "es": "segundo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "liang",
+          "label": "两",
+          "say": "两",
+          "title": {
+            "en": "两 liǎng: before a measure word",
+            "es": "两 liǎng: antes de un clasificador"
+          },
+          "body": {
+            "en": "Two of something: 两个人. Also for 2 o'clock (两点). For 200 you'll hear both 两百 and 二百.",
+            "es": "Dos de algo: 两个人. También para las 2 (两点). Para 200 se oyen 两百 y 二百."
+          },
+          "examples": [
+            {
+              "hanzi": "两个人",
+              "pinyin": "liǎng ge rén",
+              "gloss": {
+                "en": "two people",
+                "es": "dos personas"
+              }
+            },
+            {
+              "hanzi": "两点",
+              "pinyin": "liǎng diǎn",
+              "gloss": {
+                "en": "two o'clock",
+                "es": "las dos"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

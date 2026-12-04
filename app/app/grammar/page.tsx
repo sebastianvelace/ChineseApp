@@ -7,7 +7,7 @@ import { Suspense, useState } from "react";
 import { HubCard } from "@/components/Drill";
 import { LoadingRows } from "@/components/LoadingRows";
 import { GRAMMAR_LEVELS, hubsForLevel, parseGrammarLevel, pointsByCategory, type GrammarLevel, type GrammarPoint } from "@/lib/grammar";
-import { guideFolders } from "@/lib/guides";
+import { guideFolders, guidesForLevel } from "@/lib/guides";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import type { Locale } from "@/lib/types";
@@ -40,6 +40,7 @@ function GrammarHomeContent() {
     .filter((group) => group.points.length > 0);
   const total = pointsByCategory(level).reduce((sum, group) => sum + group.points.length, 0);
   const hubs = hubsForLevel(level);
+  const sheets = guidesForLevel(level);
 
   return (
     <main className="px-5 py-6">
@@ -91,6 +92,22 @@ function GrammarHomeContent() {
             </button>
           ))}
         </div>
+
+        {sheets.length ? (
+          <>
+            <h3 className="mt-5 font-semibold">{t("grammar.sheets")}</h3>
+            <ul className="mt-2 grid gap-3 sm:grid-cols-2">
+              {sheets.map((guide) => {
+                const href = `/app/guides/`;
+                return (
+                  <li key={guide.id}>
+                    <HubCard href={href} onClick={(event) => openOffline(event, href)} tag={t("guides.sheet", { number: guide.number })} title={guide.title[locale]} body={guide.summary[locale]} />
+                  </li>
+                );
+              })}
+            </ul>
+          </>
+        ) : null}
 
         {hubs.length ? (
           <>

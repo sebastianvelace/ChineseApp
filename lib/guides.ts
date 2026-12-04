@@ -1,4 +1,10 @@
 import initialsFinalsJson from "@/content/guides/initials-finals.json";
+import measureWordsJson from "@/content/guides/measure-words.json";
+import radicalsCoreJson from "@/content/guides/radicals-core.json";
+import radicalsMoreJson from "@/content/guides/radicals-more.json";
+import strokeOrderJson from "@/content/guides/stroke-order.json";
+import structuresBasicJson from "@/content/guides/structures-basic.json";
+import structuresHsk3Json from "@/content/guides/structures-hsk3.json";
 import tonesVowelsJson from "@/content/guides/tones-vowels.json";
 import twinsNatureJson from "@/content/guides/twins-nature.json";
 import twinsObjectsJson from "@/content/guides/twins-objects.json";
@@ -25,6 +31,8 @@ export type GuideItem = {
   say?: string;
   /** Pitch path on the 1–5 scale used by Chao tone letters, e.g. [2, 1, 4]. */
   contour?: number[];
+  /** A character whose stroke order is animated next to the rule. */
+  strokes?: string;
   /** No equivalent in the learner's own language: flag it. */
   tricky?: boolean;
   title?: Localized;
@@ -47,6 +55,8 @@ export type Guide = {
   folder: GuideFolderId;
   /** The sheet number from the source plan, e.g. "2.1". */
   number: string;
+  /** Sheets tied to one HSK level are listed under that level, not under Fundamentals. */
+  level?: 1 | 2 | 3;
   title: Localized;
   summary: Localized;
   /** A study tip for the whole sheet, shown under its title. */
@@ -54,17 +64,33 @@ export type Guide = {
   pages: GuidePage[];
 };
 
-export type GuideFolderId = "pronunciation" | "twins";
+export type GuideFolderId = "pronunciation" | "radicals" | "strokes" | "twins" | "structures" | "classifiers";
 
 export type GuideFolder = { id: GuideFolderId; title: Localized };
 
 const FOLDERS: GuideFolder[] = [
   { id: "pronunciation", title: { en: "Pronunciation, tones and pinyin", es: "Pronunciación, tonos y pinyin" } },
+  { id: "radicals", title: { en: "Radicals and picture characters", es: "Radicales y pictogramas" } },
+  { id: "strokes", title: { en: "Stroke order and handwriting", es: "Orden de trazos y caligrafía" } },
   { id: "twins", title: { en: "Twin characters", es: "Caracteres gemelos" } },
+  { id: "structures", title: { en: "Sentence structures", es: "Estructuras de oración" } },
+  { id: "classifiers", title: { en: "Measure words and time", es: "Clasificadores y tiempo" } },
 ];
 
 // One JSON file per sheet: adding a sheet is one file plus one line here.
-const GUIDES: Guide[] = [tonesVowelsJson, initialsFinalsJson, twinsPeopleJson, twinsNatureJson, twinsObjectsJson] as Guide[];
+const GUIDES: Guide[] = [
+  tonesVowelsJson,
+  initialsFinalsJson,
+  radicalsCoreJson,
+  radicalsMoreJson,
+  strokeOrderJson,
+  twinsPeopleJson,
+  twinsNatureJson,
+  twinsObjectsJson,
+  structuresBasicJson,
+  structuresHsk3Json,
+  measureWordsJson,
+] as Guide[];
 
 export function allGuides(): readonly Guide[] {
   return GUIDES;
@@ -74,9 +100,14 @@ export function getGuide(id: string): Guide | undefined {
   return GUIDES.find((guide) => guide.id === id);
 }
 
-/** Folders that have at least one sheet, each with its sheets in plan order. */
+/** Fundamentals: folders of sheets that belong to no HSK level, each with its sheets in plan order. */
 export function guideFolders(): { folder: GuideFolder; guides: Guide[] }[] {
-  return FOLDERS.map((folder) => ({ folder, guides: GUIDES.filter((guide) => guide.folder === folder.id) })).filter((group) => group.guides.length > 0);
+  return FOLDERS.map((folder) => ({ folder, guides: GUIDES.filter((guide) => guide.folder === folder.id && !guide.level) })).filter((group) => group.guides.length > 0);
+}
+
+/** Review sheets that summarise one HSK level, in plan order. */
+export function guidesForLevel(level: number): Guide[] {
+  return GUIDES.filter((guide) => guide.level === level);
 }
 
 export type TwinGroup = {

@@ -1,0 +1,582 @@
+{
+  "id": "radicals-core",
+  "folder": "radicals",
+  "number": "1.1",
+  "title": {
+    "en": "Core radicals and picture characters",
+    "es": "Radicales esenciales y pictogramas"
+  },
+  "summary": {
+    "en": "The 16 building blocks you meet most, each with the picture behind it and two characters taken apart.",
+    "es": "Los 16 bloques que más vas a ver, cada uno con la imagen que lo originó y dos caracteres desarmados."
+  },
+  "note": {
+    "en": "Most characters are a meaning part plus a sound hint. Learn the meaning parts here and new characters stop looking like random strokes.",
+    "es": "La mayoría de los caracteres son una parte de significado más una pista de sonido. Aprende aquí las partes de significado y los caracteres nuevos dejan de parecer trazos al azar."
+  },
+  "pages": [
+    {
+      "id": "people",
+      "title": {
+        "en": "People and the body",
+        "es": "Personas y cuerpo"
+      },
+      "intro": {
+        "en": "Tap a radical to hear the character it comes from. The second form is how it looks squeezed to one side.",
+        "es": "Toca un radical para oír el carácter del que viene. La segunda forma es cómo se ve apretado a un lado."
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "ren",
+          "label": "人 亻",
+          "say": "人",
+          "title": {
+            "en": "Person",
+            "es": "Persona"
+          },
+          "body": {
+            "en": "Two legs walking, seen from the side. On the left of a character it stands up straight like a post: 亻.",
+            "es": "Dos piernas caminando, vistas de perfil. A la izquierda de un carácter se para recto como un poste: 亻."
+          },
+          "examples": [
+            {
+              "hanzi": "休",
+              "pinyin": "xiū",
+              "label": "亻+木",
+              "gloss": {
+                "en": "to rest",
+                "es": "descansar"
+              }
+            },
+            {
+              "hanzi": "你",
+              "pinyin": "nǐ",
+              "label": "亻+尔",
+              "gloss": {
+                "en": "you",
+                "es": "tú"
+              }
+            }
+          ]
+        },
+        {
+          "id": "nv",
+          "label": "女",
+          "say": "女",
+          "title": {
+            "en": "Woman",
+            "es": "Mujer"
+          },
+          "body": {
+            "en": "A kneeling figure with crossed arms.",
+            "es": "Una figura arrodillada con los brazos cruzados."
+          },
+          "examples": [
+            {
+              "hanzi": "好",
+              "pinyin": "hǎo",
+              "label": "女+子",
+              "gloss": {
+                "en": "good",
+                "es": "bueno"
+              }
+            },
+            {
+              "hanzi": "妈",
+              "pinyin": "mā",
+              "label": "女+马",
+              "gloss": {
+                "en": "mom",
+                "es": "mamá"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kou",
+          "label": "口",
+          "say": "口",
+          "title": {
+            "en": "Mouth, opening",
+            "es": "Boca, abertura"
+          },
+          "body": {
+            "en": "A square open mouth: speaking, eating, or a way in.",
+            "es": "Una boca abierta y cuadrada: hablar, comer o una entrada."
+          },
+          "examples": [
+            {
+              "hanzi": "吃",
+              "pinyin": "chī",
+              "label": "口+乞",
+              "gloss": {
+                "en": "to eat",
+                "es": "comer"
+              }
+            },
+            {
+              "hanzi": "喝",
+              "pinyin": "hē",
+              "label": "口+曷",
+              "gloss": {
+                "en": "to drink",
+                "es": "beber"
+              }
+            }
+          ]
+        },
+        {
+          "id": "xin",
+          "label": "心 忄",
+          "say": "心",
+          "title": {
+            "en": "Heart, mind",
+            "es": "Corazón, mente"
+          },
+          "body": {
+            "en": "The heart with drops around it. On the left it stands up: 忄. It marks feelings and thinking.",
+            "es": "El corazón con gotas alrededor. A la izquierda se pone de pie: 忄. Marca emociones y pensamiento."
+          },
+          "examples": [
+            {
+              "hanzi": "想",
+              "pinyin": "xiǎng",
+              "label": "相+心",
+              "gloss": {
+                "en": "to think, to want",
+                "es": "pensar, querer"
+              }
+            },
+            {
+              "hanzi": "忙",
+              "pinyin": "máng",
+              "label": "忄+亡",
+              "gloss": {
+                "en": "busy",
+                "es": "ocupado"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shou",
+          "label": "手 扌",
+          "say": "手",
+          "title": {
+            "en": "Hand, action",
+            "es": "Mano, acción"
+          },
+          "body": {
+            "en": "A palm with fingers. On the left it becomes 扌. It marks things you do with your hands.",
+            "es": "Una palma con dedos. A la izquierda se vuelve 扌. Marca lo que haces con las manos."
+          },
+          "examples": [
+            {
+              "hanzi": "打",
+              "pinyin": "dǎ",
+              "label": "扌+丁",
+              "gloss": {
+                "en": "to hit, to play",
+                "es": "golpear, jugar"
+              }
+            },
+            {
+              "hanzi": "找",
+              "pinyin": "zhǎo",
+              "label": "扌+戈",
+              "gloss": {
+                "en": "to look for",
+                "es": "buscar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "li",
+          "label": "力",
+          "say": "力",
+          "title": {
+            "en": "Strength",
+            "es": "Fuerza"
+          },
+          "body": {
+            "en": "A bent arm showing its muscle, or a plough biting the soil.",
+            "es": "Un brazo doblado que muestra el músculo, o un arado que muerde la tierra."
+          },
+          "examples": [
+            {
+              "hanzi": "男",
+              "pinyin": "nán",
+              "label": "田+力",
+              "gloss": {
+                "en": "man",
+                "es": "hombre"
+              }
+            },
+            {
+              "hanzi": "动",
+              "pinyin": "dòng",
+              "label": "云+力",
+              "gloss": {
+                "en": "to move",
+                "es": "moverse"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "title": {
+        "en": "Nature",
+        "es": "Naturaleza"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "shui",
+          "label": "水 氵",
+          "say": "水",
+          "title": {
+            "en": "Water, liquid",
+            "es": "Agua, líquido"
+          },
+          "body": {
+            "en": "A stream with drops on both sides. On the left it shrinks to three drops: 氵.",
+            "es": "Una corriente con gotas a los lados. A la izquierda se reduce a tres gotas: 氵."
+          },
+          "examples": [
+            {
+              "hanzi": "河",
+              "pinyin": "hé",
+              "label": "氵+可",
+              "gloss": {
+                "en": "river",
+                "es": "río"
+              }
+            },
+            {
+              "hanzi": "海",
+              "pinyin": "hǎi",
+              "label": "氵+每",
+              "gloss": {
+                "en": "sea",
+                "es": "mar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "huo",
+          "label": "火 灬",
+          "say": "火",
+          "title": {
+            "en": "Fire, heat",
+            "es": "Fuego, calor"
+          },
+          "body": {
+            "en": "Flames with sparks flying off. At the bottom of a character it becomes four embers: 灬.",
+            "es": "Llamas con chispas a los lados. Abajo de un carácter se vuelve cuatro brasas: 灬."
+          },
+          "examples": [
+            {
+              "hanzi": "热",
+              "pinyin": "rè",
+              "label": "执+灬",
+              "gloss": {
+                "en": "hot",
+                "es": "caliente"
+              }
+            },
+            {
+              "hanzi": "灯",
+              "pinyin": "dēng",
+              "label": "火+丁",
+              "gloss": {
+                "en": "lamp",
+                "es": "lámpara"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mu",
+          "label": "木",
+          "say": "木",
+          "title": {
+            "en": "Tree, wood",
+            "es": "Árbol, madera"
+          },
+          "body": {
+            "en": "A trunk with branches on top and roots spreading below.",
+            "es": "Un tronco con ramas arriba y raíces abiertas abajo."
+          },
+          "examples": [
+            {
+              "hanzi": "林",
+              "pinyin": "lín",
+              "label": "木+木",
+              "gloss": {
+                "en": "woods",
+                "es": "bosque"
+              }
+            },
+            {
+              "hanzi": "本",
+              "pinyin": "běn",
+              "label": "木+一",
+              "gloss": {
+                "en": "root; measure word for books",
+                "es": "raíz; clasificador de libros"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ri",
+          "label": "日",
+          "say": "日",
+          "title": {
+            "en": "Sun, day",
+            "es": "Sol, día"
+          },
+          "body": {
+            "en": "A round sun with a dot in the middle, squared off over time.",
+            "es": "Un sol redondo con un punto en el centro, que con el tiempo se volvió cuadrado."
+          },
+          "examples": [
+            {
+              "hanzi": "明",
+              "pinyin": "míng",
+              "label": "日+月",
+              "gloss": {
+                "en": "bright",
+                "es": "brillante"
+              }
+            },
+            {
+              "hanzi": "时",
+              "pinyin": "shí",
+              "label": "日+寸",
+              "gloss": {
+                "en": "time",
+                "es": "tiempo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "yue",
+          "label": "月",
+          "say": "月",
+          "title": {
+            "en": "Moon, month, flesh",
+            "es": "Luna, mes, carne"
+          },
+          "body": {
+            "en": "A crescent moon. On the left it often means a body part, because it also stands for 肉, flesh.",
+            "es": "Una luna creciente. A la izquierda suele indicar una parte del cuerpo, porque también representa 肉, carne."
+          },
+          "examples": [
+            {
+              "hanzi": "期",
+              "pinyin": "qī",
+              "label": "其+月",
+              "gloss": {
+                "en": "period",
+                "es": "período"
+              }
+            },
+            {
+              "hanzi": "脸",
+              "pinyin": "liǎn",
+              "label": "月+佥",
+              "gloss": {
+                "en": "face",
+                "es": "cara"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shan",
+          "label": "山",
+          "say": "山",
+          "title": {
+            "en": "Mountain",
+            "es": "Montaña"
+          },
+          "body": {
+            "en": "Three peaks with the middle one tallest.",
+            "es": "Tres picos con el del centro más alto."
+          },
+          "examples": [
+            {
+              "hanzi": "岁",
+              "pinyin": "suì",
+              "label": "山+夕",
+              "gloss": {
+                "en": "years of age",
+                "es": "años de edad"
+              }
+            },
+            {
+              "hanzi": "岛",
+              "pinyin": "dǎo",
+              "label": "鸟+山",
+              "gloss": {
+                "en": "island",
+                "es": "isla"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": {
+        "en": "Home, stone, metal and power",
+        "es": "Hogar, piedra, metal y energía"
+      },
+      "layout": "rows",
+      "items": [
+        {
+          "id": "mian",
+          "label": "宀",
+          "title": {
+            "en": "Roof",
+            "es": "Techo"
+          },
+          "body": {
+            "en": "A roof with a chimney, sheltering what is under it.",
+            "es": "Un techo con chimenea que protege lo que está debajo."
+          },
+          "examples": [
+            {
+              "hanzi": "家",
+              "pinyin": "jiā",
+              "label": "宀+豕",
+              "gloss": {
+                "en": "home",
+                "es": "casa"
+              }
+            },
+            {
+              "hanzi": "安",
+              "pinyin": "ān",
+              "label": "宀+女",
+              "gloss": {
+                "en": "peace, safe",
+                "es": "paz, seguro"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shi",
+          "label": "石",
+          "say": "石",
+          "title": {
+            "en": "Stone",
+            "es": "Piedra"
+          },
+          "body": {
+            "en": "A rock (口) fallen at the foot of a cliff (厂).",
+            "es": "Una roca (口) caída al pie de un acantilado (厂)."
+          },
+          "examples": [
+            {
+              "hanzi": "破",
+              "pinyin": "pò",
+              "label": "石+皮",
+              "gloss": {
+                "en": "broken",
+                "es": "roto"
+              }
+            },
+            {
+              "hanzi": "碗",
+              "pinyin": "wǎn",
+              "label": "石+宛",
+              "gloss": {
+                "en": "bowl",
+                "es": "tazón"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jin",
+          "label": "金 钅",
+          "say": "金",
+          "title": {
+            "en": "Metal, gold",
+            "es": "Metal, oro"
+          },
+          "body": {
+            "en": "A mine roof with nuggets underground. On the left it is simplified to 钅.",
+            "es": "El techo de una mina con pepitas bajo tierra. A la izquierda se simplifica a 钅."
+          },
+          "examples": [
+            {
+              "hanzi": "钱",
+              "pinyin": "qián",
+              "label": "钅+戋",
+              "gloss": {
+                "en": "money",
+                "es": "dinero"
+              }
+            },
+            {
+              "hanzi": "铁",
+              "pinyin": "tiě",
+              "label": "钅+失",
+              "gloss": {
+                "en": "iron",
+                "es": "hierro"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dian",
+          "label": "电",
+          "say": "电",
+          "title": {
+            "en": "Electricity, lightning",
+            "es": "Electricidad, rayo"
+          },
+          "body": {
+            "en": "A cloud split by a bolt of lightning with a curved tail. Not a classic radical, but it starts many modern words.",
+            "es": "Una nube partida por un rayo con cola curva. No es un radical clásico, pero empieza muchas palabras modernas."
+          },
+          "examples": [
+            {
+              "hanzi": "电脑",
+              "pinyin": "diànnǎo",
+              "gloss": {
+                "en": "computer",
+                "es": "computadora"
+              }
+            },
+            {
+              "hanzi": "电话",
+              "pinyin": "diànhuà",
+              "gloss": {
+                "en": "phone",
+                "es": "teléfono"
+              }
+            }
+          ]
+        }
+      ],
+      "tip": {
+        "en": "Golden rule: in most characters the left or top part gives the topic (氵 water, 钅 metal, 忄 mind) and the right or bottom part hints at the sound: 妈 mā sounds like 马 mǎ.",
+        "es": "Regla de oro: en la mayoría de los caracteres, la parte de la izquierda o de arriba da el tema (氵 agua, 钅 metal, 忄 mente) y la de la derecha o de abajo da una pista del sonido: 妈 mā suena como 马 mǎ."
+      }
+    }
+  ]
+}

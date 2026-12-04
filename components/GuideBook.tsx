@@ -3,6 +3,7 @@
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Speakable } from "@/components/SpeechButton";
+import { StrokeReplay } from "@/components/StrokePad";
 import { Chip } from "@/components/ui";
 import { contourPoints, pageIndex, type Guide, type GuideExample, type GuideItem, type GuidePage } from "@/lib/guides";
 import { useT } from "@/lib/i18n";
@@ -187,6 +188,11 @@ function ItemRow({ item, locale }: { item: GuideItem; locale: Locale }) {
         </div>
       </div>
       {item.body ? <p className="mt-2 leading-relaxed">{item.body[locale]}</p> : null}
+      {item.strokes ? (
+        <div className="mt-3 flex">
+          <StrokeReplay char={item.strokes} size={140} />
+        </div>
+      ) : null}
       <div className="mt-3 flex flex-wrap gap-2">
         {item.examples.map((example) => <ExampleChip key={`${example.hanzi}-${example.label ?? ""}`} example={example} locale={locale} />)}
       </div>

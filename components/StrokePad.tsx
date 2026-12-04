@@ -281,7 +281,7 @@ function StrokePadInner({
   );
 }
 
-export function StrokeReplay({ char }: { char: string }) {
+export function StrokeReplay({ char, size = 220 }: { char: string; size?: number }) {
   const t = useT();
   const host = useRef<HTMLDivElement>(null);
   const writer = useRef<Writer | null>(null);
@@ -294,8 +294,8 @@ export function StrokeReplay({ char }: { char: string }) {
       if (dead || !host.current) return;
       host.current.innerHTML = "";
       const created = mod.default.create(host.current, char, {
-        width: 220,
-        height: 220,
+        width: size,
+        height: size,
         padding: 12,
         showOutline: true,
         showCharacter: true,
@@ -314,7 +314,7 @@ export function StrokeReplay({ char }: { char: string }) {
     return () => {
       dead = true;
     };
-  }, [char]);
+  }, [char, size]);
 
   if (state === "missing") return null;
   return (

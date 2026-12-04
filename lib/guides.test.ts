@@ -1,9 +1,12 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { learnableByHanzi } from "./content";
-import { allGuides, contourPoints, getGuide, guideFolders, pageIndex, twinsOf } from "./guides";
+import { existsSync } from "node:fs";
+import { allGuides, contourPoints, getGuide, guideFolders, guidesForLevel, pageIndex, twinsOf } from "./guides";
 
 const HAN = /^\p{Script=Han}+$/u;
+// Whole example sentences may carry Chinese punctuation.
+const HAN_TEXT = /^[\p{Script=Han}，。？！]+$/u;
 const TONE_MARK = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;
 const squash = (pinyin: string) => pinyin.toLowerCase().replace(/\s+/g, "");
 
@@ -36,7 +39,7 @@ test("every example is real hanzi the voice can read, with pinyin", () => {
         if (item.say) assert.match(item.say, HAN, `${item.id} say`);
         assert.ok(item.examples.length > 0, `${item.id} has no example`);
         for (const example of item.examples) {
-          assert.match(example.hanzi, HAN, `${item.id} ${example.hanzi}`);
+          assert.match(example.hanzi, HAN_TEXT, `${item.id} ${example.hanzi}`);
           assert.ok(example.pinyin.trim(), `${item.id} ${example.hanzi} pinyin`);
           if (example.gloss) assert.ok(example.gloss.en && example.gloss.es, `${example.hanzi} gloss`);
           // Tone-change examples must show the change, or they teach nothing.
@@ -92,10 +95,22 @@ test("the page number from the URL is clamped to the guide", () => {
   assert.equal(pageIndex(guide, "abc"), 0);
 });
 
-test("folders list only sheets that exist, in plan order", () => {
+test("fundamentals go sounds, radicals, strokes, twins, and leave out level sheets", () => {
   const folders = guideFolders();
-  assert.equal(folders[0]?.folder.id, "pronunciation");
-  assert.deepEqual(folders[0]?.guides.map((guide) => guide.number), ["2.1", "2.2"]);
+  assert.deepEqual(folders.map((group) => group.folder.id), ["pronunciation", "radicals", "strokes", "twins"]);
+  assert.deepEqual(folders.flatMap((group) => group.guides.map((guide) => guide.number)), ["2.1", "2.2", "1.1", "1.2", "5.1", "4.1", "4.2", "4.3"]);
+});
+
+test("level sheets sit under their HSK level", () => {
+  assert.deepEqual(guidesForLevel(1).map((guide) => guide.number), ["3.1", "6.1"]);
+  assert.deepEqual(guidesForLevel(2), []);
+  assert.deepEqual(guidesForLevel(3).map((guide) => guide.number), ["3.2"]);
+});
+
+test("animated stroke characters ship offline", () => {
+  const chars = allGuides().flatMap((guide) => guide.pages.flatMap((page) => page.items.flatMap((item) => (item.strokes ? [item.strokes] : []))));
+  assert.ok(chars.length >= 8);
+  for (const char of chars) assert.ok(existsSync(new URL(`../public/strokes/${char}.json`, import.meta.url)), char);
 });
 
 test("twin pages compare 2 to 4 single characters, each with its exact difference", () => {

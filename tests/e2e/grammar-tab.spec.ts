@@ -17,11 +17,18 @@ test("Grammar is its own tab with fundamentals and every HSK level", async ({ pa
   await expect(page.getByRole("heading", { name: "Fundamentals" })).toBeVisible();
   await expect(page.getByRole("link", { name: /Twin characters: people, body and actions/ })).toBeVisible();
   await expect(page.getByRole("link", { name: /Pinyin and tones trainer/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Core radicals and picture characters/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /The 7 stroke order rules/ })).toBeVisible();
+  // Sheets tied to a level live under that level, not under Fundamentals.
+  await expect(page.getByRole("link", { name: /Sheet 3\.1.*Sentence structures and key particles/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Sheet 6\.1/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Sheet 3\.2/ })).toHaveCount(0);
 
   // HSK 2 and 3 points used to be hidden; now each level lists its whole syllabus.
   await page.getByRole("button", { name: "HSK 2" }).click();
   await expect(page.getByRole("button", { name: "HSK 2" })).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByRole("heading", { name: "All HSK 2 points · 78" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Sheet 3\.1/ })).toHaveCount(0);
   await expect(page.getByRole("link", { name: /Comparing with 比/ }).first()).toBeVisible();
   await page.getByRole("searchbox", { name: "Search HSK 2 grammar" }).fill("别");
   await page.getByRole("link", { name: /Negative commands with 别/ }).click();
