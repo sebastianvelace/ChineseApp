@@ -51,6 +51,46 @@ export function useChineseVoice(): VoiceState {
   return useSyncExternalStore(subscribeVoices, voiceSnapshot, () => "checking");
 }
 
+/*
+ * One utterance plays at a time. The playing one is shared so every speaker and
+ * tappable character can show whether it is the one sounding, and a new tap
+ * anywhere cuts the previous audio.
+ */
+let playing: SpeechSynthesisUtterance | null = null;
+const listeners = new Set<() => void>();
+
+function setPlaying(next: SpeechSynthesisUtterance | null) {
+  if (playing === next) return;
+  playing = next;
+  listeners.forEach((listener) => listener());
+}
+
+function subscribePlaying(onChange: () => void): () => void {
+  listeners.add(onChange);
+  return () => listeners.delete(onChange);
+}
+
+/** The utterance that is sounding now, or null. */
+export function currentUtterance(): SpeechSynthesisUtterance | null {
+  return playing;
+}
+
+/** React view of currentUtterance(). Compare with the one speakChinese returned. */
+export function usePlayingUtterance(): SpeechSynthesisUtterance | null {
+  return useSyncExternalStore(subscribePlaying, currentUtterance, () => null);
+}
+
+/** Stop whatever is sounding. */
+export function stopSpeaking() {
+  if (supported()) window.speechSynthesis.cancel();
+  setPlaying(null);
+}
+
+/** Stop only if this utterance is the one sounding (a closing screen must not cut audio started elsewhere). */
+export function stopIfPlaying(utterance: SpeechSynthesisUtterance | null) {
+  if (utterance && playing === utterance) stopSpeaking();
+}
+
 /** Speak Mandarin text with a Chinese voice when one exists. Returns the utterance, or null if speech is unavailable. */
 export function speakChinese(text: string, rate = 0.82): SpeechSynthesisUtterance | null {
   if (!supported() || !text) return null;
@@ -60,6 +100,13 @@ export function speakChinese(text: string, rate = 0.82): SpeechSynthesisUtteranc
   const voice = pickChineseVoice(window.speechSynthesis.getVoices());
   if (voice) utterance.voice = voice;
   window.speechSynthesis.cancel();
+  // Listeners, not onend/onerror, so callers can still set those for their own use.
+  const done = () => {
+    if (playing === utterance) setPlaying(null);
+  };
+  utterance.addEventListener("end", done);
+  utterance.addEventListener("error", done);
+  setPlaying(utterance);
   window.speechSynthesis.speak(utterance);
   return utterance;
 }

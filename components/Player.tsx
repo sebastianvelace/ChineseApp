@@ -6,7 +6,7 @@ import { Chip } from "@/components/ui";
 import { useEffect, useRef, useState } from "react";
 import { withHanzi } from "@/components/Hanzi";
 import { Sheet } from "@/components/Sheet";
-import { SpeechButton, VoiceNotice } from "@/components/SpeechButton";
+import { Speakable, SpeechButton, VoiceNotice } from "@/components/SpeechButton";
 import { useChineseVoice } from "@/lib/speech";
 import { StrokePad } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
@@ -201,7 +201,7 @@ export function Player({
               {words.map((row) => (
                 <li key={row.id} className="flex items-center justify-between gap-2 rounded-2xl border border-line bg-surface px-4 py-3 shadow-card">
                   <span className="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">
-                    <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]">{row.hanzi}</span>
+                    <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]"><Speakable text={row.hanzi} /></span>
                     <span className="text-muted md:text-lg">{row.pinyin}</span>
                     <span className="md:text-lg">{row.gloss[locale]}</span>
                   </span>
@@ -591,7 +591,7 @@ function Card({
             if (!row) return null;
             return (
               <article key={id} className="flex flex-col items-center rounded-2xl border border-line bg-surface px-2 py-4 text-center md:px-4 md:py-5">
-                <p className="font-[family-name:var(--font-hanzi)] text-[64px] leading-none font-medium md:text-[74px]">{row.hanzi}</p>
+                <p className="font-[family-name:var(--font-hanzi)] text-[64px] leading-none font-medium md:text-[74px]"><Speakable text={row.hanzi} /></p>
                 <SpeechButton text={row.hanzi} />
                 {showPinyin ? <p className="mt-2 text-lg text-muted md:text-xl">{row.pinyin}</p> : null}
                 {showPinyin && row.pinyinSpoken !== row.pinyin ? <p className="text-sm text-muted md:text-base">{t("word.pronounced", { pinyin: row.pinyinSpoken })}</p> : null}
@@ -625,7 +625,7 @@ function Card({
             if (!row) return null;
             return (
               <article key={id} className="rounded-2xl border border-line bg-surface p-5 text-center shadow-card md:p-7">
-                <p className="font-[family-name:var(--font-hanzi)] text-[64px] leading-none font-medium md:text-[78px]">{row.hanzi}</p>
+                <p className="font-[family-name:var(--font-hanzi)] text-[64px] leading-none font-medium md:text-[78px]"><Speakable text={row.hanzi} /></p>
                 <SpeechButton text={row.hanzi} />
                 {showPinyin ? <p className="mt-2 text-lg text-muted md:text-2xl">{row.pinyin}</p> : (
                   <button type="button" className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-secondary md:text-lg" onClick={onReveal}>{t("lesson.showPinyin")}</button>
@@ -673,7 +673,7 @@ function Card({
           <p className="mt-1 text-center text-sm text-muted md:text-base">{t(hasToneSandhiNote ? "prompt.pinyinDictionary" : "prompt.pinyinListen")}</p>
         ) : null}
         <div className="mt-2 flex items-center justify-center gap-2">
-          <p className="text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium md:text-[78px]">{row?.hanzi}</p>
+          <p className="text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium md:text-[78px]">{row?.hanzi ? <Speakable text={row.hanzi} /> : null}</p>
           {row?.hanzi ? <SpeechButton text={row.hanzi} /> : null}
         </div>
         {item.type === "meaning" && showPinyin ? <p className="mt-2 text-center text-lg text-muted md:text-xl">{row?.pinyin}</p> : null}
@@ -735,7 +735,7 @@ function Card({
         <p className="text-center text-base font-semibold md:text-xl">{t("tone.listen")}</p>
         <div className="mt-3 flex flex-col items-center gap-3">
           {row?.hanzi ? <SpeechButton text={row.hanzi} large /> : null}
-          <p className="text-center font-[family-name:var(--font-hanzi)] text-[56px] leading-none font-medium md:text-[68px]">{row?.hanzi}</p>
+          <p className="text-center font-[family-name:var(--font-hanzi)] text-[56px] leading-none font-medium md:text-[68px]">{row?.hanzi ? <Speakable text={row.hanzi} /> : null}</p>
         </div>
         {/* Syllables without tone marks, so the answer is not on screen. */}
         <p className="mt-2 text-center text-lg text-muted md:text-xl">{toneless(row?.pinyinNumbered ?? "")}</p>
@@ -1155,7 +1155,7 @@ function FailScreen({
             {words.map((row) => (
               <li key={row.id} className="flex items-center justify-between gap-2 rounded-2xl border border-line bg-surface px-4 py-3">
                 <span className="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">
-                  <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]">{row.hanzi}</span>
+                  <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]"><Speakable text={row.hanzi} /></span>
                   <span className="text-muted md:text-lg">{row.pinyin}</span>
                   <span className="md:text-lg">{row.gloss[locale]}</span>
                 </span>
@@ -1225,7 +1225,7 @@ function LessonIntro({
       <ul className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:gap-3">
         {words.map((row) => (
           <li key={row.id} className="rounded-2xl border border-line bg-surface px-3 py-4 text-center shadow-card">
-            <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-none font-medium md:text-[48px]">{row.hanzi}</p>
+            <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-none font-medium md:text-[48px]"><Speakable text={row.hanzi} /></p>
             {showPinyin ? <p className="mt-2 text-muted md:text-lg">{row.pinyin}</p> : null}
             <p className="mt-1 text-sm md:text-base">{row.gloss[locale]}</p>
           </li>

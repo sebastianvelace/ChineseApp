@@ -3,7 +3,7 @@
 import { BookOpen, BookmarkPlus, Check, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import { Sheet } from "@/components/Sheet";
-import { SpeechButton } from "@/components/SpeechButton";
+import { Speakable, SpeechButton } from "@/components/SpeechButton";
 import { StrokeReplay } from "@/components/StrokePad";
 import { keepsCards } from "@/lib/content";
 import { useT } from "@/lib/i18n";
@@ -49,7 +49,7 @@ export function WordLookupSheet({
         <div>
           <div className="flex items-center gap-3">
             <p className="font-[family-name:var(--font-hanzi)] text-5xl font-medium" lang="zh-CN">
-              {displayHanzi}
+              <Speakable text={displayHanzi} speak={info.hanzi} />
             </p>
             <SpeechButton text={info.hanzi} />
           </div>
@@ -74,9 +74,11 @@ export function WordLookupSheet({
               {info.chars.map((row) => (
                 <li key={row.char} className="rounded-2xl border border-line bg-paper-sunken px-3.5 py-2.5 text-base leading-6 text-muted">
                   <div className="flex flex-wrap items-baseline gap-2">
-                    <span className="font-[family-name:var(--font-hanzi)] text-2xl font-medium text-ink" lang="zh-CN">
-                      {traditional ? toTraditional(row.char) : row.char}
-                    </span>
+                    <Speakable
+                      text={traditional ? toTraditional(row.char) : row.char}
+                      speak={row.char}
+                      className="font-[family-name:var(--font-hanzi)] text-2xl font-medium text-ink"
+                    />
                     {row.pinyin ? <span className="font-semibold text-ink">{row.pinyin}</span> : null}
                     {row.gloss ? <span>· {row.gloss[locale]}</span> : null}
                     {row.parts ? (
@@ -110,7 +112,7 @@ export function WordLookupSheet({
             <p className="text-xs font-bold uppercase tracking-wide text-muted">{t("lookup.example")}</p>
             <div className="mt-1 flex items-center justify-between gap-2">
               <div>
-                <p className="font-[family-name:var(--font-hanzi)] text-xl" lang="zh-CN">{info.example.hanzi}</p>
+                <p className="font-[family-name:var(--font-hanzi)] text-xl" lang="zh-CN"><Speakable text={info.example.hanzi} /></p>
                 <p className="text-sm text-muted">{info.example.pinyin}</p>
               </div>
               <SpeechButton text={info.example.hanzi} />

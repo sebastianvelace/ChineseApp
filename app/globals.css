@@ -379,6 +379,35 @@ body {
   background: var(--color-secondary-soft);
 }
 
+/* Hanzi you can tap to hear: looks like text, answers like a button. */
+.speakable {
+  display: inline;
+  border-radius: 0.4em;
+  padding: 0 0.08em;
+  margin: 0 -0.08em;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.speakable:hover {
+  background: var(--color-secondary-soft);
+}
+
+.speakable[data-speaking] {
+  color: var(--color-secondary);
+  background: var(--color-secondary-soft);
+  animation: hanlu-speaking 1.1s ease-in-out infinite;
+}
+
+@keyframes hanlu-speaking {
+  50% {
+    background: transparent;
+  }
+}
+
 .animate-enter {
   animation: hanlu-enter 420ms var(--ease-spring) both;
 }
@@ -524,6 +553,7 @@ body {
   .select-ease,
   .btn-primary,
   .audio-button,
+  .speakable,
   .animate-enter,
   .animate-feedback,
   .progress-fill,

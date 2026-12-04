@@ -35,6 +35,17 @@ export async function withChineseVoice(page: Page) {
     };
     Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
     // The real utterance rejects the plain-object voice above, so use a plain one too.
-    Object.defineProperty(window, "SpeechSynthesisUtterance", { value: function (this: { text: string }, text: string) { this.text = text; }, configurable: true });
+    // Like the real one it is an EventTarget: the app listens for "end" and "error" on it.
+    class FakeUtterance extends EventTarget {
+      voice: unknown = null;
+      lang = "";
+      rate = 1;
+      onend: (() => void) | null = null;
+      onerror: (() => void) | null = null;
+      constructor(public text: string) {
+        super();
+      }
+    }
+    Object.defineProperty(window, "SpeechSynthesisUtterance", { value: FakeUtterance, configurable: true });
   });
 }

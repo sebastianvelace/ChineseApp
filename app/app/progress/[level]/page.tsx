@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useMemo } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
+import { Speakable } from "@/components/SpeechButton";
 import { getLearnable, trackById } from "@/lib/content";
 import { hskProgress, publishedHskLevels, type HskWordProgress } from "@/lib/hsk-progress";
 import { useT } from "@/lib/i18n";
@@ -77,7 +78,7 @@ function PendingWords({ words }: { words: readonly HskWordProgress[] }) {
           <li key={wordId ?? `${official}-${index}`} className="flex items-center justify-between gap-2 py-2">
             <div className="min-w-0 flex-1">
               <p className="font-[family-name:var(--font-hanzi)] text-lg font-semibold">
-                <span lang="zh-CN">{word?.hanzi ?? official}</span>
+                <Speakable text={word?.hanzi ?? official} />
                 {word && pinyinFor(word.id) ? <span className="ml-2 text-sm font-normal text-muted">{word.pinyin}</span> : null}
               </p>
               {word ? <p className="text-sm text-muted">{word.gloss[locale]}</p> : null}
