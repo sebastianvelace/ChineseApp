@@ -6,7 +6,7 @@ import { useEffect } from "react";
 import { GoalCelebration } from "@/components/GoalCelebration";
 import { SideRail } from "@/components/SideRail";
 import { useAccount } from "@/lib/account";
-import { BookOpen, GraduationCap, Layers, LogIn, User, type LucideIcon } from "lucide-react";
+import { BookOpen, GraduationCap, Layers, LogIn, Puzzle, User, type LucideIcon } from "lucide-react";
 import { useT } from "@/lib/i18n";
 import { useOnline } from "@/lib/online";
 import { useProgress } from "@/lib/progress";
@@ -33,7 +33,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
   }, [path]);
   const hide = HIDE.some((re) => re.test(path));
   const progressPage = path.startsWith("/app/progress/");
-  const wide = progressPage || path === "/app/learn" || path === "/app/practice" || path === "/app/me" || ["/app/unit", "/app/word", "/app/read", "/app/pinyin", "/app/grammar", "/app/situations"].some((prefix) => path.startsWith(prefix));
+  const wide = progressPage || path === "/app/learn" || path === "/app/practice" || path === "/app/me" || ["/app/unit", "/app/word", "/app/read", "/app/pinyin", "/app/grammar", "/app/guides", "/app/situations"].some((prefix) => path.startsWith(prefix));
   const rail = wide && !hide && !progressPage && !path.startsWith("/app/me") && !/^\/app\/read\/.+/.test(path);
   // Public pages (landing, privacy, terms) have their own full-width layout.
   if (path === "/" || path === "/privacy" || path === "/terms") return <>{children}</>;
@@ -54,8 +54,9 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <div className="mx-auto flex max-w-[480px] short:max-w-[640px] lg:max-w-none lg:flex-col lg:gap-2 lg:p-4">
             <p className="hidden px-3 pt-2 pb-4 font-[family-name:var(--font-hanzi)] text-3xl font-bold text-primary lg:block" aria-hidden>汉路</p>
             <NavLink href="/app/learn" label={t("nav.learn")} icon={GraduationCap} active={progressPage || path.startsWith("/app/learn") || path.startsWith("/app/unit")} />
-            <NavLink href="/app/practice" label={t("nav.practice")} icon={Layers} active={["/app/practice", "/app/word", "/app/pinyin", "/app/grammar", "/app/situations"].some((prefix) => path.startsWith(prefix))} badge={due} badgeLabel={t("nav.dueBadge", { count: due })} />
-            <NavLink href="/app/read" label={t("nav.read")} icon={BookOpen} active={path.startsWith("/app/read")} />
+            <NavLink href="/app/practice" label={t("nav.practice")} icon={Layers} active={["/app/practice", "/app/word"].some((prefix) => path.startsWith(prefix))} badge={due} badgeLabel={t("nav.dueBadge", { count: due })} />
+            <NavLink href="/app/grammar" label={t("nav.grammar")} icon={Puzzle} active={["/app/grammar", "/app/guides", "/app/pinyin"].some((prefix) => path.startsWith(prefix))} />
+            <NavLink href="/app/read" label={t("nav.read")} icon={BookOpen} active={["/app/read", "/app/situations"].some((prefix) => path.startsWith(prefix))} />
             <NavLink href="/app/me" label={t("nav.me")} icon={User} active={path.startsWith("/app/me")} />
             {account.status === "guest" ? (
               <Link href="/app/login" className="pressable mt-4 hidden min-h-12 items-center justify-center gap-2 rounded-xl bg-secondary px-3 text-sm font-semibold text-on-accent lg:flex">

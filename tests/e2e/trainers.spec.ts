@@ -16,8 +16,7 @@ test("grammar practice explains why a wrong option is wrong", async ({ page }) =
   await page.waitForLoadState("networkidle");
   await finishOnboarding(page);
   await expect(page.getByRole("heading", { name: "Today's quests" })).toBeVisible();
-  await page.getByRole("link", { name: /^Practice/ }).click();
-  await page.getByRole("link", { name: /Grammar/ }).click();
+  await page.getByRole("link", { name: "Grammar", exact: true }).click();
   await page.getByRole("link", { name: /Saying no: 不 and 没/ }).click();
   await page.getByRole("button", { name: /Practice \(4 questions\)/ }).click();
 

@@ -17,7 +17,7 @@ export default function Situations() {
   if (!ready) return <LoadingRows />;
   return (
     <main className="px-5 py-6">
-      <Link href="/app/practice" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/practice")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
+      <Link href="/app/read" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/read")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
         <ChevronLeft size={22} aria-hidden />
       </Link>
       <h1 className="mt-2 text-3xl font-bold">{t("situation.title")}</h1>

@@ -41,7 +41,7 @@ export default function PinyinTrainer() {
 
   return (
     <main className="px-5 py-6">
-      <Link href="/app/practice" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/practice")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
+      <Link href="/app/grammar" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/grammar")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
         <ChevronLeft size={22} aria-hidden />
       </Link>
       <h1 className="mt-2 text-3xl font-bold">{t("pinyin.title")}</h1>

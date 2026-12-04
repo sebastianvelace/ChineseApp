@@ -2,7 +2,7 @@ import { allUnits } from "./content";
 import { allGuides } from "./guides";
 import { publishedHskLevels } from "./hsk-progress";
 
-const PAGES = ["/app/learn", "/app/practice", "/app/practice/session", "/app/practice/characters", "/app/me", "/app/read", "/app/pinyin", "/app/grammar", "/app/situations", "/app/guides"];
+const PAGES = ["/app/learn", "/app/practice", "/app/practice/session", "/app/practice/characters", "/app/me", "/app/read", "/app/pinyin", "/app/grammar", "/app/situations"];
 
 export function shellPages(): string[] {
   return [...PAGES, ...allGuides().map((guide) => `/app/guides/${guide.id}`), ...publishedHskLevels.map((level) => `/app/progress/${level}`), ...allUnits().map((unit) => `/app/unit/${unit.id}`)];

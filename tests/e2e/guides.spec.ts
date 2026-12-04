@@ -15,11 +15,10 @@ async function seed(page: Page) {
 
 const spoken = (page: Page) => page.evaluate(() => sessionStorage.getItem("hanlu-guide-spoken"));
 
-test("a guide opens from Practice, turns its pages and reads examples aloud", async ({ page }) => {
+test("a guide opens from Grammar, turns its pages and reads examples aloud", async ({ page }) => {
   await seed(page);
-  await page.goto("/app/practice");
-  await page.getByRole("link", { name: /Visual guides/ }).click();
-  await expect(page.getByRole("heading", { name: "Visual guides" })).toBeVisible();
+  await page.goto("/app/grammar");
+  await expect(page.getByRole("heading", { name: "Fundamentals" })).toBeVisible();
   await page.getByRole("link", { name: /Tones, tone changes and the 6 simple vowels/ }).click();
 
   await expect(page.getByRole("heading", { name: "The 4 tones + the neutral tone" })).toBeVisible();

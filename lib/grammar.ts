@@ -58,3 +58,42 @@ export function allGrammarPoints(): readonly GrammarPoint[] {
 export function getGrammarPoint(id: string): GrammarPoint | undefined {
   return allGrammarPoints().find((point) => point.id === id);
 }
+
+export type GrammarLevel = 1 | 2 | 3;
+export const GRAMMAR_LEVELS: readonly GrammarLevel[] = [1, 2, 3];
+
+/** Categories of the official HSK grammar syllabus, in syllabus order. */
+export type GrammarCategory = "morphemes" | "wordClasses" | "phrases" | "fixedFormats" | "components" | "sentenceTypes" | "aspect" | "special";
+
+// The syllabus numbers its chapters per level, and HSK 1 has no fixed-format chapter, so the same
+// number means different things across levels (4 is components in HSK 1 and fixed formats in HSK 2).
+const CHAPTERS: Record<GrammarLevel, GrammarCategory[]> = {
+  1: ["morphemes", "wordClasses", "phrases", "components", "sentenceTypes", "aspect", "special"],
+  2: ["morphemes", "wordClasses", "phrases", "fixedFormats", "components", "sentenceTypes", "aspect", "special"],
+  3: ["morphemes", "wordClasses", "phrases", "fixedFormats", "components", "sentenceTypes", "special"],
+};
+
+export function grammarCategory(point: Pick<GrammarPoint, "level" | "section">): GrammarCategory | undefined {
+  const chapters = CHAPTERS[point.level as GrammarLevel];
+  const chapter = Number.parseInt(point.section.split(".")[0] ?? "", 10);
+  return chapters?.[chapter - 1];
+}
+
+/** A level's syllabus points grouped by category, in syllabus order. */
+export function pointsByCategory(level: GrammarLevel): { category: GrammarCategory; points: GrammarPoint[] }[] {
+  const points = allGrammarPoints().filter((point) => point.level === level && point.title);
+  return CHAPTERS[level]
+    .map((category) => ({ category, points: points.filter((point) => grammarCategory(point) === category) }))
+    .filter((group) => group.points.length > 0);
+}
+
+/** Practice topics (short drills) for a level. */
+export function hubsForLevel(level: GrammarLevel): GrammarHub[] {
+  return hubs.filter((hub) => hub.level === `HSK ${level}`);
+}
+
+/** Read ?level= from the URL, falling back to HSK 1. */
+export function parseGrammarLevel(raw: string | null | undefined): GrammarLevel {
+  const value = Number(raw);
+  return GRAMMAR_LEVELS.includes(value as GrammarLevel) ? (value as GrammarLevel) : 1;
+}

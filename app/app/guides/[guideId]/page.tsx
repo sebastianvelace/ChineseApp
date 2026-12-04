@@ -20,7 +20,7 @@ export default function GuidePage() {
   if (!ready) return <LoadingRows />;
   return (
     <main className="overflow-x-clip px-5 py-6">
-      <Link href="/app/guides" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/guides")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
+      <Link href="/app/grammar" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/grammar")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
         <ChevronLeft size={22} aria-hidden />
       </Link>
       {guide ? (

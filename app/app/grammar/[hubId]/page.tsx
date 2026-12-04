@@ -43,9 +43,10 @@ export default function GrammarHubPage() {
     return <Drill key={practicing} title={hub.title[locale]} questions={questions} onExit={() => setPracticing(0)} onAgain={() => setPracticing(practicing + 1)} />;
   }
 
+  const hubBack = hub.level === "HSK 1" ? "/app/grammar" : `/app/grammar?level=${hub.level.replace("HSK ", "")}`;
   return (
     <main className="px-5 py-6">
-      <Link href="/app/grammar" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/grammar")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
+      <Link href={hubBack} aria-label={t("lesson.back")} onClick={(event) => openOffline(event, hubBack)} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
         <ChevronLeft size={22} aria-hidden />
       </Link>
       <Chip tone="accent">{hub.level}</Chip>

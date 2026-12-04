@@ -14,7 +14,7 @@ export function GrammarPoint({ point }: { point: Point }) {
   const lesson = point.taughtIn?.[track] ?? point.taughtIn?.hsk;
   return (
     <main className="px-5 py-6">
-      <Link href="/app/grammar" className="btn-ghost inline-flex">{t("lesson.back")}</Link>
+      <Link href={`/app/grammar?level=${point.level}`} className="btn-ghost inline-flex">{t("lesson.back")}</Link>
       <h1 className="mt-3 text-3xl font-bold">{point.title?.[locale]}</h1>
       <p className="mt-3 leading-7">{point.explanation?.[locale]}</p>
       <p className="mt-3 rounded-xl bg-secondary-soft p-3 text-secondary-strong">{point.patterns?.join(" · ")}</p>

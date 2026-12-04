@@ -3,7 +3,6 @@
 import { Layers, SlidersHorizontal, TrendingDown } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
-import { HubCard } from "@/components/Drill";
 import { LoadingRows } from "@/components/LoadingRows";
 import { MasteryChip } from "@/components/MasteryBadge";
 import { PracticeSettingsSheet } from "@/components/PracticeSettingsSheet";
@@ -17,12 +16,6 @@ import { ReviewCard } from "@/components/ReviewCard";
 import { resumeHref } from "@/lib/unlock";
 import { openOffline } from "@/lib/warm-shell";
 
-const TRAINERS = [
-  { href: "/app/pinyin", icon: "🎧", title: "pinyin.title", body: "practice.pinyinBody" },
-  { href: "/app/grammar", icon: "🧩", title: "grammar.title", body: "practice.grammarBody" },
-  { href: "/app/situations", icon: "💬", title: "situation.title", body: "practice.situationsBody" },
-  { href: "/app/guides", icon: "📖", title: "guides.title", body: "practice.guidesBody" },
-];
 
 export default function PracticePage() {
   const { ready, seen, locale, pinyinFor, track, passed, practice, setPractice, state, reviewSchedule: { due } } = useProgress();
@@ -71,16 +64,6 @@ export default function PracticePage() {
           ) : null}
         </div>
       )}
-      <section className="mt-8" aria-labelledby="trainers-title">
-        <h2 id="trainers-title" className="font-semibold">{t("practice.trainers")}</h2>
-        <ul className="mt-3 grid gap-3 sm:grid-cols-2">
-          {TRAINERS.map((row) => (
-            <li key={row.href}>
-              <HubCard href={row.href} onClick={(event) => openOffline(event, row.href)} title={`${row.icon} ${t(row.title)}`} body={t(row.body)} />
-            </li>
-          ))}
-        </ul>
-      </section>
       {words.length ? (
         <div className="mt-8 flex flex-wrap items-center justify-between gap-x-3">
           <h2 className="font-semibold">{t("practice.words")} · {words.length}</h2>

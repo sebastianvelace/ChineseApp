@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, Check, Search } from "lucide-react";
+import { BookOpen, Check, ChevronRight, Search } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -40,6 +40,14 @@ export default function ReadLibrary() {
     <main className="px-5 py-6">
       <h1 className="text-3xl font-bold">{t("library.title")}</h1>
       <p className="mt-1 text-muted">{t("library.body", { read: readCount, total: allReadings().length })}</p>
+      <Link href="/app/situations" onClick={(event) => openOffline(event, "/app/situations")} className="pressable lift mt-4 flex items-center gap-4 rounded-[var(--radius-card)] bg-surface p-4 shadow-card">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-secondary-soft text-2xl" aria-hidden>💬</span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-bold">{t("situation.title")}</span>
+          <span className="block text-sm text-muted">{t("read.situationsBody")}</span>
+        </span>
+        <ChevronRight size={20} className="shrink-0 text-muted" aria-hidden />
+      </Link>
 
       <label className="relative mt-5 block">
         <span className="sr-only">{t("library.search")}</span>
