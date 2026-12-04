@@ -14,6 +14,10 @@ export function RegisterSW() {
     };
     navigator.serviceWorker.addEventListener("controllerchange", onControl);
     navigator.serviceWorker.register("/sw.js").catch(() => undefined);
+    // Stroke files are not part of the install, so activation stays fast; fetch the missing ones now.
+    void navigator.serviceWorker.ready.then((registration) => {
+      if (navigator.onLine) registration.active?.postMessage({ type: "warm-strokes" });
+    });
     return () => navigator.serviceWorker.removeEventListener("controllerchange", onControl);
   }, []);
   return null;

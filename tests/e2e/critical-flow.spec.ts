@@ -65,6 +65,9 @@ test("production shell reopens the learning page offline", async ({ page, contex
     return Boolean(await (await caches.open("hanlu-v9")).match("/app/learn"));
   });
 
+  // Stroke files arrive after activation, in the background, and still end up cached for offline drawing.
+  await page.waitForFunction(async () => Boolean(await (await caches.open("hanlu-v9")).match(`/strokes/${encodeURIComponent("你")}.json`)));
+
   await context.setOffline(true);
   await page.goto("/app/learn");
   await expect(page).toHaveURL(/\/learn$/);
