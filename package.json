@@ -13,6 +13,7 @@
     "validate:themes": "node --import tsx scripts/lint-content.mjs --validate-themes",
     "validate:i1": "node --import tsx scripts/lint-content.mjs --validate-i1 && node --import tsx --test --test-isolation=none lib/assemble-known.test.ts lib/exam.test.ts",
     "coverage": "node --import tsx scripts/coverage.mjs",
+    "check:videos": "node scripts/check-videos.mjs",
     "content:index": "node --import tsx scripts/lint-content.mjs --write-index",
     "lint:content": "node --import tsx scripts/lint-content.mjs && node --import tsx scripts/lint-content.test.mjs",
     "test": "tsx --test lib/*.test.ts",

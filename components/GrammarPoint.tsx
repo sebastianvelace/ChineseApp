@@ -1,17 +1,22 @@
 "use client";
 
+import { CirclePlay, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import { SpeechButton } from "./SpeechButton";
 import { TokenLine } from "./TokenLine";
 import { getSentence } from "@/lib/content";
-import { getGrammarPoint, type GrammarPoint as Point } from "@/lib/grammar";
+import { getGrammarPoint, videoFor, videoUrl, type GrammarPoint as Point, type GrammarVideo } from "@/lib/grammar";
 import { useT } from "@/lib/i18n";
+import { useOnline } from "@/lib/online";
 import { useProgress } from "@/lib/progress";
 
 export function GrammarPoint({ point }: { point: Point }) {
   const { locale, pinyinMode, track } = useProgress();
   const t = useT();
   const lesson = point.taughtIn?.[track] ?? point.taughtIn?.hsk;
+  const video = videoFor(point.id);
+  // The video lives on YouTube: offline the link would only lead to an error page.
+  const online = useOnline();
   return (
     <main className="px-5 py-6">
       <Link href={`/app/grammar?level=${point.level}`} className="btn-ghost inline-flex">{t("lesson.back")}</Link>
@@ -54,6 +59,7 @@ export function GrammarPoint({ point }: { point: Point }) {
           </ol>
         </section>
       ) : null}
+      {video && online ? <VideoLink video={video} /> : null}
       <ul className="mt-4 flex flex-wrap gap-2">
         {point.contrastWith?.map((id) => <li key={id}>
           <Link className="btn-ghost inline-flex" href={`/app/grammar/${id}`}>{getGrammarPoint(id)?.title?.[locale]}</Link>
@@ -61,5 +67,25 @@ export function GrammarPoint({ point }: { point: Point }) {
       </ul>
       {lesson ? <Link href={`/app/lesson/${lesson}`} className="btn-primary mt-5 inline-flex">{t("grammar.practice", { count: point.exercises?.length ?? 0 })}</Link> : null}
     </main>
+  );
+}
+
+function VideoLink({ video }: { video: GrammarVideo }) {
+  const t = useT();
+  return (
+    <section aria-labelledby="grammar-video" className="mt-6">
+      <h2 id="grammar-video" className="text-lg font-semibold">{t("grammar.video")}</h2>
+      <a href={videoUrl(video)} target="_blank" rel="noopener noreferrer" className="pressable mt-2 flex items-center gap-3 rounded-xl bg-surface p-3 shadow-card">
+        <CirclePlay size={36} className="shrink-0 text-secondary" aria-hidden />
+        <span className="min-w-0 flex-1">
+          <span className="line-clamp-2 font-semibold leading-snug">{video.title}</span>
+          <span className="mt-0.5 block text-sm text-muted">
+            {video.channel} · {t(`grammar.videoLang.${video.lang}`)}
+          </span>
+        </span>
+        <ExternalLink size={18} className="shrink-0 text-muted" aria-hidden />
+        <span className="sr-only">({t("grammar.videoOpens")})</span>
+      </a>
+    </section>
   );
 }

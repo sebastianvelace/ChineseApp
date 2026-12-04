@@ -59,3 +59,19 @@ test("old links to the guides list land on Grammar", async ({ page }) => {
   await page.goto("/app/guides");
   await expect(page).toHaveURL(/\/app\/grammar$/);
 });
+
+test("a hard point links to a curated video on YouTube, hidden offline", async ({ page, context }) => {
+  await seed(page);
+  await page.goto("/app/grammar/g25-2-6.3.4-1");
+  const link = page.getByRole("link", { name: /Comparaciones con 比.*Simple Chinese · In Spanish.*opens YouTube/ });
+  await expect(link).toHaveAttribute("href", "https://www.youtube.com/watch?v=OohKV0d-_Io");
+  await expect(link).toHaveAttribute("target", "_blank");
+  await context.setOffline(true);
+  await expect(page.getByRole("heading", { name: "Video explanation" })).toHaveCount(0);
+  await context.setOffline(false);
+  await expect(link).toBeVisible();
+
+  await page.goto("/app/grammar/g25-2-6.2.2-1");
+  await expect(page.getByRole("heading", { name: "Negative commands with 别" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Video explanation" })).toHaveCount(0);
+});

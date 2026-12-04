@@ -1,5 +1,6 @@
 import pointsJson from "@/content/grammar/points.json";
 import grammarJson from "@/content/grammar/hubs.json";
+import videosJson from "@/content/grammar/videos.json";
 import { shuffle } from "./shuffle";
 import type { Localized } from "./types";
 
@@ -96,4 +97,21 @@ export function hubsForLevel(level: GrammarLevel): GrammarHub[] {
 export function parseGrammarLevel(raw: string | null | undefined): GrammarLevel {
   const value = Number(raw);
   return GRAMMAR_LEVELS.includes(value as GrammarLevel) ? (value as GrammarLevel) : 1;
+}
+
+/** A curated outside explanation for a hard point. It opens on YouTube, so it needs a connection. */
+export type GrammarVideo = { point: string; youtube: string; lang: "es" | "en"; title: string; channel: string };
+
+const VIDEOS = videosJson.videos as GrammarVideo[];
+
+export function allGrammarVideos(): readonly GrammarVideo[] {
+  return VIDEOS;
+}
+
+export function videoFor(pointId: string): GrammarVideo | undefined {
+  return VIDEOS.find((video) => video.point === pointId);
+}
+
+export function videoUrl(video: GrammarVideo): string {
+  return `https://www.youtube.com/watch?v=${video.youtube}`;
 }
