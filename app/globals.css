@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* A phone turned sideways: plenty of width, very little height. */
+@custom-variant short (@media (orientation: landscape) and (max-height: 500px));
+
 /*
  * Design tokens (see docs/design-system.md).
  * Secondary (royal blue) is the interactive colour: buttons, selection, focus, audio, progress.

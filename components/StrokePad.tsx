@@ -5,6 +5,7 @@ import { SpeechButton } from "@/components/SpeechButton";
 import { characterCue } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
+import { gridSize } from "@/lib/stroke-grid";
 import { hasStroke } from "@/lib/stroke-pack";
 
 type StrokeInfo = { strokeNum: number; strokesRemaining: number; totalMistakes: number };
@@ -71,10 +72,9 @@ export function StrokePad(props: StrokePadProps) {
   return <StrokePadInner key={`${props.char}:${props.mode ?? "trace"}:${props.allowHint ?? true}`} {...props} />;
 }
 
-/** Grid side in px, rounded so small layout jitters do not rebuild the pad. */
-function gridSize(host: HTMLElement | null): number {
-  const width = host?.parentElement?.clientWidth ?? 300;
-  return Math.max(160, Math.min(300, Math.floor(width / 20) * 20));
+function hostGridSize(host: HTMLElement | null): number {
+  if (typeof window === "undefined") return 300;
+  return gridSize(host?.parentElement?.clientWidth ?? 300, window.innerHeight);
 }
 
 function StrokePadInner({
@@ -119,19 +119,23 @@ function StrokePadInner({
   useEffect(() => {
     const parent = host.current?.parentElement;
     if (!parent || typeof ResizeObserver === "undefined") {
-      setSize(gridSize(host.current));
+      setSize(hostGridSize(host.current));
       return;
     }
-    setSize(gridSize(host.current));
+    setSize(hostGridSize(host.current));
     let frame = 0;
-    const observer = new ResizeObserver(() => {
+    const resize = () => {
       window.cancelAnimationFrame(frame);
-      frame = window.requestAnimationFrame(() => setSize((current) => (resolved.current ? current : gridSize(host.current))));
-    });
+      frame = window.requestAnimationFrame(() => setSize((current) => (resolved.current ? current : hostGridSize(host.current))));
+    };
+    const observer = new ResizeObserver(resize);
     observer.observe(parent);
+    // Height alone can change (browser bars, split screen on a tablet) without resizing the parent.
+    window.addEventListener("resize", resize);
     return () => {
       window.cancelAnimationFrame(frame);
       observer.disconnect();
+      window.removeEventListener("resize", resize);
     };
   }, []);
 
