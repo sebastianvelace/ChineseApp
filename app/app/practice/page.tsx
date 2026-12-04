@@ -6,6 +6,8 @@ import { useState } from "react";
 import { HubCard } from "@/components/Drill";
 import { LoadingRows } from "@/components/LoadingRows";
 import { PracticeSettingsSheet } from "@/components/PracticeSettingsSheet";
+import { SpeechButton } from "@/components/SpeechButton";
+import { WordLookupButton, WordLookupSheet, type WordLookupTarget } from "@/components/WordLookupSheet";
 import { getLearnable, trackById } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
@@ -24,6 +26,7 @@ export default function PracticePage() {
   const [settingsOpen, setSettingsOpen] = useState(false);
   const t = useT();
   const [query, setQuery] = useState("");
+  const [lookup, setLookup] = useState<WordLookupTarget | null>(null);
   if (!ready) return <LoadingRows />;
   const resume = resumeHref(trackById(track)?.levels.flatMap((level) => level.units) ?? [], passed);
   const words = [...seen].map((id) => getLearnable(id)).filter((item) => !!item);
@@ -85,17 +88,20 @@ export default function PracticePage() {
       {query.trim() && filtered.length === 0 ? <p className="mt-3 text-base text-muted">{t("practice.noMatch")}</p> : null}
       <ul className="mt-3 flex flex-col gap-2">
         {filtered.map((item) => (
-          <li key={item.id}>
-            <Link href={`/app/word/${item.id}`} onClick={(event) => openOffline(event, `/app/word/${item.id}`)} className="flex items-baseline justify-between gap-3 rounded-2xl border border-line bg-surface px-4 py-3 hover:border-line-strong">
+          <li key={item.id} className="flex items-center gap-1 rounded-2xl border border-line bg-surface pr-2 hover:border-line-strong">
+            <Link href={`/app/word/${item.id}`} onClick={(event) => openOffline(event, `/app/word/${item.id}`)} className="flex min-w-0 flex-1 items-baseline justify-between gap-3 py-3 pl-4">
               <span className="font-[family-name:var(--font-hanzi)] text-[22px] font-medium md:text-[26px]">{item.hanzi}</span>
-              <span className="text-base md:text-lg">
+              <span className="text-right text-base md:text-lg">
                 {pinyinFor(item.id) ? <span className="mr-2 text-lg text-muted">{item.pinyin}</span> : null}
                 {item.gloss[locale]}
               </span>
             </Link>
+            <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup({ hanzi: item.hanzi, pinyin: item.pinyin, itemId: item.id })} />
+            <SpeechButton text={item.hanzi} />
           </li>
         ))}
       </ul>
+      {lookup ? <WordLookupSheet target={lookup} onClose={() => setLookup(null)} /> : null}
       {settingsOpen ? <PracticeSettingsSheet value={practice} onChange={setPractice} onClose={() => setSettingsOpen(false)} /> : null}
     </main>
   );
