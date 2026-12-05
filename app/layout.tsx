@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Noto_Sans_SC, Nunito } from "next/font/google";
+import { Noto_Sans_SC, Noto_Serif_SC, Nunito } from "next/font/google";
 import { LocaleLang } from "@/components/LocaleLang";
 import { RegisterSW } from "@/components/RegisterSW";
 import { Shell } from "@/components/Shell";
@@ -11,6 +11,7 @@ import "./globals.css";
 const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito" });
 // Chinese glyphs ship as many small unicode-range files; only the ones on screen are fetched.
 const notoSC = Noto_Sans_SC({ weight: ["400", "500", "700"], variable: "--font-noto-sc", preload: false, display: "swap" });
+const notoSerifSC = Noto_Serif_SC({ weight: "500", variable: "--font-noto-serif-sc", preload: false, display: "swap" });
 
 export const metadata: Metadata = {
   title: "Hanlu",
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${nunito.variable} ${notoSC.variable} h-full antialiased`} suppressHydrationWarning>
+    <html lang="en" className={`${nunito.variable} ${notoSC.variable} ${notoSerifSC.variable} h-full antialiased`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
       </head>

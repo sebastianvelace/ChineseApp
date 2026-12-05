@@ -1,6 +1,7 @@
 "use client";
 
 import { Flame, Shield, Sparkles } from "lucide-react";
+import type { ReactNode } from "react";
 import { GoalCard } from "@/components/GoalCard";
 import { ReviewCard } from "@/components/ReviewCard";
 import { Card, ProgressBar } from "@/components/ui";
@@ -8,7 +9,7 @@ import { levelFor, levelSpan, useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 
 /** Desktop right column: today's goal, streak, reviews waiting and level. Hidden below xl. */
-export function SideRail() {
+export function SideRail({ afterLevel }: { afterLevel?: ReactNode } = {}) {
   const t = useT();
   const { xp, streak, freezes, weekDates, activeDays, locale } = useProgress();
   const level = levelFor(xp, locale);
@@ -31,6 +32,7 @@ export function SideRail() {
         </div>
         <p className="mt-2 text-sm text-muted">{t("rail.levelNext", { left: span.next - xp })}</p>
       </Card>
+      {afterLevel}
     </aside>
   );
 }
@@ -41,7 +43,7 @@ export function StreakCard({ streak, freezes, weekDates, activeDays, locale }: {
   return (
     <Card>
       <div className="flex items-center gap-3">
-        <span className={`flex h-10 w-10 items-center justify-center rounded-full ${streak ? "bg-primary text-on-accent" : "bg-paper-sunken text-muted"}`} aria-hidden>
+        <span className={`flex h-10 w-10 items-center justify-center rounded-lg ${streak ? "bg-progress/25 text-progress-ink" : "bg-paper-sunken text-muted"}`} aria-hidden>
           <Flame size={20} />
         </span>
         <div>
@@ -57,7 +59,7 @@ export function StreakCard({ streak, freezes, weekDates, activeDays, locale }: {
           return (
             <li key={date} className="flex flex-1 flex-col items-center gap-1 text-xs text-muted">
               <span>{label}</span>
-              <span className={`h-7 w-7 rounded-full ${on ? "bg-primary" : "bg-line"}`} aria-label={on ? t("streak.dayOn") : t("streak.dayOff")} />
+              <span className={`h-6 w-6 rounded-sm border-2 ${on ? "border-progress-ink bg-progress" : "border-line bg-paper-sunken"}`} aria-label={on ? t("streak.dayOn") : t("streak.dayOff")} />
             </li>
           );
         })}

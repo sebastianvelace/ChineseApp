@@ -87,7 +87,7 @@ test("completing an HSK 2 lesson shows what was learned and unlocks the next les
   test.setTimeout(90_000);
   await seedProgress(page);
   await page.goto("/app/learn");
-  await expect(page.locator('a[href="/app/lesson/h2-u01-l1"]')).toBeVisible();
+  await expect(page.getByRole("link", { name: "Continue · Lesson 1", exact: true })).toHaveAttribute("href", "/app/lesson/h2-u01-l1");
   await page.locator('a[href="/app/unit/h2-u01"]').click();
   await expect(page).toHaveURL(/\/unit\/h2-u01$/);
   await expect(page.getByRole("heading", { name: "The body and health" })).toBeVisible();

@@ -5,6 +5,7 @@ import { SpeechButton } from "@/components/SpeechButton";
 import { characterCue } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
+import { toneOf } from "@/lib/pinyin-trainer";
 import { gridSize } from "@/lib/stroke-grid";
 import { hasStroke } from "@/lib/stroke-pack";
 
@@ -28,18 +29,18 @@ type Writer = {
 export type StrokeHow = "clean" | "assisted" | "skipped";
 
 /**
- * Visible ink: the learner's stroke draws in blue and thick enough to see on a phone.
+ * The learner's stroke uses the interactive ink and stays thick enough to see on a phone.
  * hanzi-writer needs concrete colours, so read the theme tokens when the grid is created.
  */
-function ink() {
-  const css = getComputedStyle(document.documentElement);
+function ink(host: HTMLElement) {
+  const css = getComputedStyle(host);
   const token = (name: string, fallback: string) => css.getPropertyValue(name).trim() || fallback;
   return {
-    drawingColor: token("--color-secondary", "#2f54d1"),
+    drawingColor: token("--color-secondary", "#9d352b"),
     drawingWidth: 9,
-    strokeColor: token("--color-ink", "#1c1917"),
-    outlineColor: token("--color-line", "#e7e0d6"),
-    highlightColor: token("--color-gold", "#8a5f0a"),
+    strokeColor: token("--color-ink", "#2c1b12"),
+    outlineColor: token("--stroke-outline", token("--color-line", "#977754")),
+    highlightColor: token("--color-gold", "#82551e"),
     radicalColor: null,
   };
 }
@@ -153,7 +154,7 @@ function StrokePadInner({
         padding: 14,
         showOutline: mode === "trace",
         showCharacter: false,
-        ...ink(),
+        ...ink(host.current),
         charDataLoader: (glyph, onLoad, onErr) => {
           loadStrokeData(glyph, onLoad, onErr);
         },
@@ -241,8 +242,8 @@ function StrokePadInner({
       {mode === "trace" ? (
         <div className="mt-2 text-center" data-character-cue>
           <div className="flex items-center justify-center gap-2">
-            <span lang="zh-CN" className="font-[family-name:var(--font-hanzi)] text-3xl font-medium text-ink">{char}</span>
-            {cue ? <span className="text-lg font-semibold text-ink">{cue.pinyin}</span> : null}
+            <span lang="zh-CN" className="stroke-character font-[family-name:var(--font-hanzi)] text-3xl font-medium text-ink">{char}</span>
+            {cue ? <span className="text-lg font-semibold text-ink" data-tone={toneOf(cue.pinyin)}>{cue.pinyin}</span> : null}
             <SpeechButton text={cue?.context ?? char} />
           </div>
           {cue ? <p className="text-sm text-muted">{cue.context ? t("stroke.context", { word: cue.context, meaning: cue.gloss[locale] }) : cue.gloss[locale]}</p> : null}
@@ -299,7 +300,7 @@ export function StrokeReplay({ char, size = 220 }: { char: string; size?: number
         padding: 12,
         showOutline: true,
         showCharacter: true,
-        ...ink(),
+        ...ink(host.current),
         charDataLoader: (glyph, onLoad, onErr) => {
           loadStrokeData(glyph, onLoad, onErr);
         },

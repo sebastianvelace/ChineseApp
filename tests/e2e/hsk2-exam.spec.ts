@@ -29,11 +29,13 @@ test("HSK 2 mocks open from Learn, hide listening pinyin, accept grid and IME wr
   test.setTimeout(120_000);
   await page.goto("/app/learn");
   await page.getByRole("button", { name: "HSK 2" }).click();
-  await expect(page.getByRole("heading", { name: "HSK 2 mock exams" })).toBeVisible();
-  const mockLink = page.locator('a[href="/app/exam/hsk2-mock-01"]');
+  const exams = page.locator("[data-mock-exams]:visible");
+  await expect(exams).toContainText("HSK 2 mock exams");
+  await exams.locator("summary").click();
+  const mockLink = exams.locator('a[href="/app/exam/hsk2-mock-01"]');
   await expect(mockLink).toBeVisible();
-  await expect(page.locator('a[href="/app/exam/hsk2-mock-02"]')).toBeVisible();
-  await expect(page.locator('a[href="/app/exam/hsk2-mock-03"]')).toBeVisible();
+  await expect(exams.locator('a[href="/app/exam/hsk2-mock-02"]')).toBeVisible();
+  await expect(exams.locator('a[href="/app/exam/hsk2-mock-03"]')).toBeVisible();
 
   await mockLink.click();
   await expect(page).toHaveURL(/\/app\/exam\/hsk2-mock-01$/);

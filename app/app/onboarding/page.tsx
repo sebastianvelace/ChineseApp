@@ -1,5 +1,6 @@
 "use client";
 
+import { LessonSeal } from "@/components/Handscroll";
 import { DEFAULT_DAILY_GOAL, type DailyGoal } from "@/lib/goal";
 import { Briefcase, Check, ChevronLeft, Clapperboard, GraduationCap, Plane, Sparkles } from "lucide-react";
 import Link from "next/link";
@@ -110,7 +111,7 @@ export default function Onboarding() {
 
       {step === "language" ? (
         <div className="my-auto flex flex-col">
-          <p className="font-[family-name:var(--font-hanzi)] text-6xl font-bold text-primary md:text-7xl">汉路</p>
+          <div><LessonSeal className="handscroll-brand-seal" /></div>
           <h1 className="mt-4 text-3xl font-bold md:text-4xl">{t("app.tagline")}</h1>
           <p className="mt-3 text-base leading-relaxed text-muted md:text-lg">{t("onboarding.welcomeNote")}</p>
           <p className="mt-8 text-sm font-semibold uppercase tracking-wide text-muted">{t("onboarding.language")}</p>

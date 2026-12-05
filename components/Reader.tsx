@@ -82,7 +82,7 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
         ) : null}
       </div>
       <h1 className="mt-3 text-3xl font-bold">
-        <span className="font-[family-name:var(--font-hanzi)]">{text(reading.title.zh)}</span>
+        <span className="font-[family-name:var(--scroll-serif)]" lang="zh-CN">{text(reading.title.zh)}</span>
         <span className="mt-1 block text-lg font-semibold text-muted">{reading.title[locale]}</span>
       </h1>
 
@@ -130,7 +130,7 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
         </div>
       </div>
 
-      <article className="mt-6 flex flex-col gap-2" lang="zh-CN">
+      <article className="handscroll-reading mt-6 flex flex-col gap-2" lang="zh-CN">
         {reading.sentences.map((sentence, index) => (
           <Sentence
             key={sentence.id}
@@ -252,7 +252,7 @@ function Sentence({
         </button>
       </div>
       <div className="min-w-0 flex-1">
-        <p className={`font-[family-name:var(--font-hanzi)] ${pinyin ? "reader-ruby" : "leading-[1.9]"}`} style={{ fontSize: size }}>
+        <p className={`font-[family-name:var(--scroll-serif)] ${pinyin ? "reader-ruby" : "leading-[1.9]"}`} style={{ fontSize: size }}>
           {sentence.tokens.map((token, index) =>
             token.kind === "punct" ? (
               <span key={index}>{text(token.text)}</span>

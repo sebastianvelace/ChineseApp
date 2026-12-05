@@ -31,7 +31,9 @@ test("Show me and Skip on strokes do not fail or repeat the lesson, and the coun
   await page.goto("/app");
   await page.waitForLoadState("networkidle");
   await finishOnboarding(page);
-  await page.goto(`/app/lesson/${LESSON}`);
+  const trail = page.getByRole("list", { name: "Your path" }).filter({ hasText: "Saying hello" });
+  await expect(trail.getByText("Finish lesson 1 first")).toBeVisible();
+  await trail.getByRole("link", { name: /Saying hello/ }).click();
   await expect(async () => {
     await page.getByRole("button", { name: "Start" }).click();
     await expect(page.getByRole("heading", { name: "In this lesson you'll learn" })).toBeHidden({ timeout: 1_000 });
@@ -68,6 +70,7 @@ test("Show me and Skip on strokes do not fail or repeat the lesson, and the coun
         await expect(prompt).toContainText(cue.pinyin);
         await expect(prompt).toContainText(cue.gloss.en);
         await expect(prompt.getByRole("button", { name: "Play pronunciation" })).toBeVisible();
+        await expect(page.locator(".stroke-grid")).toHaveCSS("background-image", /^linear-gradient/);
         await page.getByRole("button", { name: "Show me" }).click();
         // The counter follows the drawing instead of staying at 0.
         await expect(status).toContainText(/Stroke [1-9]\d* of \d+/, { timeout: 15_000 });
@@ -81,5 +84,13 @@ test("Show me and Skip on strokes do not fail or repeat the lesson, and the coun
   // Nothing came back: the lesson ends right away and passes.
   await expect(page.getByRole("heading", { name: "Lesson complete" })).toBeVisible();
   await expect(page.getByText("Strokes and tones:")).toBeVisible();
+  await expect(page.locator(".handscroll-result-seal")).toBeVisible();
   expect(strokes).toBeGreaterThan(0);
+
+  await page.getByRole("button", { name: "Back to the unit" }).click();
+  const steps = page.getByRole("list", { name: "Your path" });
+  await expect(steps.getByRole("link", { name: /Saying hello/ }).locator(".handscroll-seal")).toBeVisible();
+  await expect(steps.locator('[aria-current="step"]')).toHaveAttribute("href", /h25-u01-l2$/);
+  await page.reload();
+  await expect(steps.getByRole("link", { name: /Saying hello/ }).locator(".handscroll-seal")).toBeVisible();
 });

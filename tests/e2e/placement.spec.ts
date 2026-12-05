@@ -139,9 +139,12 @@ test("Learn switches to HSK 3, shows mock + oral cards and soft-lock, and placem
   await expect(page.getByRole("button", { name: "HSK 3" })).toBeVisible();
   await page.getByRole("button", { name: "HSK 3" }).click();
   await expect(page.getByRole("button", { name: "HSK 3" })).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByRole("heading", { name: "HSK 3 mock exams" })).toBeVisible();
-  await expect(page.locator('a[href="/app/exam/hsk3-mock-01"]')).toBeVisible();
-  await expect(page.locator('a[href="/app/oral/hsk3-oral-01"]')).toBeVisible();
+  const exams = page.locator("[data-mock-exams]:visible");
+  await expect(exams).toContainText("HSK 3 mock exams");
+  await expect(exams.locator('a[href="/app/exam/hsk3-mock-01"]')).toBeHidden();
+  await exams.locator("summary").click();
+  await expect(exams.locator('a[href="/app/exam/hsk3-mock-01"]')).toBeVisible();
+  await expect(exams.locator('a[href="/app/oral/hsk3-oral-01"]')).toBeVisible();
   await expect(page.locator("[data-hsk3-softlock]")).toBeVisible();
   await expect(page.locator('a[href="/app/unit/h3-u01"]')).toBeVisible();
 

@@ -1,6 +1,6 @@
-const CACHE = "hanlu-v9";
+const CACHE = "hanlu-v12";
 
-const CORE = ["/offline.html", "/offline-lesson.html", "/icons/icon-192.png", "/icons/icon-512.png", "/strokes/index.json"];
+const CORE = ["/offline.html", "/offline-lesson.html", "/icons/icon-192.png", "/icons/icon-512.png", "/strokes/index.json", "/art/hsk1-village.webp"];
 
 // Install caches only the core shell. Waiting on hundreds of stroke files here kept a first
 // visit on a slow connection from ever activating, so the app was not ready offline.
@@ -56,7 +56,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  if (url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/strokes/") || url.pathname.startsWith("/icons/")) {
+  if (url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/strokes/") || url.pathname.startsWith("/icons/") || url.pathname.startsWith("/art/")) {
     event.respondWith(cacheFirst(request));
     return;
   }

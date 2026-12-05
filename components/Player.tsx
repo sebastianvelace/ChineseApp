@@ -1,7 +1,8 @@
 "use client";
 
-import { BookOpen, Check, Clock, Flame, X } from "lucide-react";
+import { BookOpen, Clock, Flame, X } from "lucide-react";
 import { CharacterNotes } from "@/components/CharacterNotes";
+import { LessonSeal } from "@/components/Handscroll";
 import { Chip } from "@/components/ui";
 import { useEffect, useRef, useState } from "react";
 import { withHanzi } from "@/components/Hanzi";
@@ -39,7 +40,6 @@ export function Player({
   minutes,
   variant = "lesson",
   xpFor,
-  accent,
 }: {
   title: string;
   items: ExerciseItem[];
@@ -55,7 +55,6 @@ export function Player({
   variant?: "lesson" | "test";
   /** XP this attempt earns, read once when it ends (before it is saved), so the screen shows what was awarded. */
   xpFor: (result: { correct: number; ratio: number }) => number;
-  accent?: string;
 }) {
   const t = useT();
   const { locale, streakBurst, sentencePinyin, xpToday, dailyGoal } = useProgress();
@@ -167,21 +166,20 @@ export function Player({
     const totalToday = xpToday + finalXp;
     const goalLeft = Math.max(0, dailyGoal - totalToday);
     return (
-      <main className="animate-enter relative flex min-h-full flex-col overflow-hidden px-5 py-8 md:px-8 md:py-10" style={accent ? { background: `color-mix(in srgb, ${accent} 10%, transparent)` } : undefined}>
-        <Confetti />
-        <span className="pop-in flex h-16 w-16 items-center justify-center rounded-full bg-success text-on-accent" aria-hidden>
-          <Check size={34} strokeWidth={3} />
-        </span>
-        <h1 className="mt-4 text-3xl font-bold md:text-4xl">{t(variant === "test" ? "test.passTitle" : "lesson.passTitle")}</h1>
-        <div className="mt-4 flex flex-wrap gap-2">
-          <Chip tone="accent">{t("pass.score", { score: Math.round(ratio * 100) })}</Chip>
-          <Chip tone="warm">{t("lesson.xp", { count: finalXp })}</Chip>
-          {practice.total > 0 ? <Chip tone="neutral">{t("pass.practice", { done: practice.done, total: practice.total })}</Chip> : null}
-          {streakBurst ? (
-            <Chip tone="warm">
-              <Flame size={14} className="mr-1 text-primary" aria-hidden /> {t("lesson.streak", { count: streakBurst })}
-            </Chip>
-          ) : null}
+      <main className="animate-enter flex min-h-full flex-col px-5 py-8 md:px-8 md:py-10">
+        <div className="handscroll-result">
+          <LessonSeal className="handscroll-result-seal" />
+          <h1 className="handscroll-title mt-4 text-3xl md:text-4xl">{t(variant === "test" ? "test.passTitle" : "lesson.passTitle")}</h1>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <Chip tone="accent">{t("pass.score", { score: Math.round(ratio * 100) })}</Chip>
+            <Chip tone="warm">{t("lesson.xp", { count: finalXp })}</Chip>
+            {practice.total > 0 ? <Chip tone="neutral">{t("pass.practice", { done: practice.done, total: practice.total })}</Chip> : null}
+            {streakBurst ? (
+              <Chip tone="warm">
+                <Flame size={14} className="mr-1 text-progress-ink" aria-hidden /> {t("lesson.streak", { count: streakBurst })}
+              </Chip>
+            ) : null}
+          </div>
         </div>
         {dailyGoal > 0 ? (
           <div className="mt-4 rounded-2xl border border-line bg-surface p-4 shadow-card">
@@ -190,7 +188,7 @@ export function Player({
               <span className="tabular-nums text-muted">{Math.min(totalToday, dailyGoal)}/{dailyGoal} XP</span>
             </div>
             <div className="mt-2 h-2 overflow-hidden rounded-full bg-line">
-              <div className="progress-fill h-full rounded-full bg-secondary" style={{ width: `${Math.min(100, (totalToday / dailyGoal) * 100)}%` }} />
+              <div className="progress-fill h-full rounded-full bg-progress" style={{ width: `${Math.min(100, (totalToday / dailyGoal) * 100)}%` }} />
             </div>
           </div>
         ) : null}
@@ -399,7 +397,7 @@ export function Player({
           aria-valuenow={reviewing ? reviewDone : progress.mastered}
           aria-label={reviewing ? t("lesson.reviewPhase") : t("lesson.progress")}
         >
-          <div className={`progress-fill h-full rounded-full ${reviewing ? "bg-gold" : "bg-secondary"}`} style={{ width: `${Math.min(100, bar * 100)}%` }} />
+          <div className={`progress-fill h-full rounded-full ${reviewing ? "bg-reward" : "bg-progress"}`} style={{ width: `${Math.min(100, bar * 100)}%` }} />
         </div>
         <p className="text-sm font-semibold tabular-nums text-muted md:text-base">{reviewing ? `${reviewDone}/${reviewTotal}` : `${progress.mastered}/${progress.planned}`}</p>
       </div>
@@ -429,10 +427,10 @@ export function Player({
       </div>
       <div className="mt-auto bg-paper py-4 md:py-6">
         {checked ? (
-          <div className="animate-feedback mb-3 rounded-2xl border border-line bg-surface px-4 py-3.5 md:px-5" role="status" aria-live="polite">
+          <div className="animate-feedback mb-3 rounded-2xl border border-line bg-surface px-4 py-3.5 md:px-5" data-verdict={checked.ok ? "correct" : "incorrect"} role="status" aria-live="polite">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <p className={checked.ok ? "text-base font-bold text-success md:text-lg" : "text-base font-bold text-danger md:text-lg"}>
-                {checked.ok ? t("lesson.correct") : t("lesson.wrong")}
+                {checked.ok ? t("lesson.correct") : t(checked.how === "skipped" ? "lesson.wrong" : "scroll.correction")}
               </p>
               {feedbackLookup ? <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup(feedbackLookup)} /> : null}
             </div>
@@ -1144,7 +1142,7 @@ function FailScreen({
       <h1 className="text-3xl font-bold md:text-4xl">{t("lesson.failTitle")}</h1>
       <p className="mt-2 text-lg md:text-xl">{t("fail.score", { score, need })}</p>
       <div className="relative mt-4 h-3 rounded-full bg-line" role="img" aria-label={t("fail.score", { score, need })}>
-        <div className="progress-fill h-full rounded-full bg-secondary" style={{ width: `${score}%` }} />
+        <div className="progress-fill h-full rounded-full bg-progress" style={{ width: `${score}%` }} />
         <span className="absolute -top-1 h-5 w-0.5 rounded bg-ink" style={{ left: `${need}%` }} aria-hidden />
       </div>
       <p className="mt-4 text-base text-muted md:text-lg">{t("fail.encourage", { need })}</p>
@@ -1215,7 +1213,7 @@ function LessonIntro({
         <X size={22} aria-hidden />
       </button>
       <p className="mt-2 text-sm font-semibold uppercase tracking-wide text-muted">{title}</p>
-      <h1 className="mt-1 text-3xl font-bold md:text-4xl">{t(variant === "test" ? "test.introTitle" : "intro.title")}</h1>
+      <h1 className="handscroll-title mt-1 text-3xl md:text-4xl">{t(variant === "test" ? "test.introTitle" : "intro.title")}</h1>
       {variant === "test" ? <p className="mt-2 text-base text-muted md:text-lg">{t("test.introBody")}</p> : null}
       {minutes ? (
         <p className="mt-2 inline-flex items-center gap-1.5 text-muted md:text-base">
@@ -1244,26 +1242,6 @@ function LessonIntro({
         {t("intro.start")}
       </button>
     </main>
-  );
-}
-
-/** A short, light burst on passing. Skipped entirely with reduced motion. */
-function Confetti() {
-  const colors = ["var(--color-secondary)", "var(--color-primary)", "var(--color-gold)", "var(--color-success)"];
-  return (
-    <div className="confetti pointer-events-none absolute inset-x-0 top-0 h-64" aria-hidden>
-      {Array.from({ length: 22 }, (_, i) => (
-        <span
-          key={i}
-          style={{
-            left: `${(i * 37) % 100}%`,
-            background: colors[i % colors.length],
-            animationDelay: `${(i % 7) * 60}ms`,
-            transform: `rotate(${(i * 47) % 360}deg)`,
-          }}
-        />
-      ))}
-    </div>
   );
 }
 

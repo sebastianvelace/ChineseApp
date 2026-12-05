@@ -19,6 +19,7 @@ test("onboarding reaches the first lesson", async ({ page }) => {
   await openStable(page);
   await finishOnboarding(page);
   await page.locator('a[href="/app/unit/h25-u01"]').click();
+  await expect(page).toHaveURL(/\/unit\/h25-u01$/);
   await page.locator('a[href="/app/lesson/h25-u01-l1"]').click();
   await expect(page).toHaveURL(/\/lesson\/h25-u01-l1$/);
   await expect(page.getByRole("heading", { name: "In this lesson you'll learn" })).toBeVisible();
@@ -59,17 +60,15 @@ test("production shell reopens the learning page offline", async ({ page, contex
   });
   await page.reload({ waitUntil: "networkidle" });
   await expect(page).toHaveURL(/\/learn$/);
-  await page.waitForFunction(async () => {
-    const names = await caches.keys();
-    if (!names.includes("hanlu-v9")) return false;
-    return Boolean(await (await caches.open("hanlu-v9")).match("/app/learn"));
-  });
+  await page.waitForFunction(async () => Boolean(await caches.match("/app/learn")));
 
   // Stroke files arrive after activation, in the background, and still end up cached for offline drawing.
-  await page.waitForFunction(async () => Boolean(await (await caches.open("hanlu-v9")).match(`/strokes/${encodeURIComponent("你")}.json`)));
+  await page.waitForFunction(async () => Boolean(await caches.match(`/strokes/${encodeURIComponent("你")}.json`)));
 
   await context.setOffline(true);
   await page.goto("/app/learn");
   await expect(page).toHaveURL(/\/learn$/);
-  await expect(page.getByText("汉路", { exact: true }).first()).toBeVisible();
+  await expect(page.getByRole("heading", { name: "The riverside village" })).toBeVisible();
+  await expect(page.locator(".handscroll-scene img")).toHaveJSProperty("complete", true);
+  await expect.poll(() => page.locator(".handscroll-scene img").evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
 });

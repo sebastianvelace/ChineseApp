@@ -9,8 +9,8 @@ export default function manifest(): MetadataRoute.Manifest {
     display: "standalone",
     // Tablets are often used in landscape; let the device decide.
     orientation: "any",
-    background_color: "#F7F3EC",
-    theme_color: "#E25B45",
+    background_color: "#F3E6CC",
+    theme_color: "#6e2821",
     icons: [
       { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
       { src: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },

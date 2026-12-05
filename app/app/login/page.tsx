@@ -1,5 +1,6 @@
 "use client";
 
+import { LessonSeal } from "@/components/Handscroll";
 import { ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -23,7 +24,7 @@ export default function LoginPage() {
       <Link href="/" aria-label={t("lesson.back")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
         <ChevronLeft size={22} aria-hidden />
       </Link>
-      <p className="mt-4 font-[family-name:var(--font-hanzi)] text-5xl font-bold text-primary">汉路</p>
+      <div className="mt-4"><LessonSeal className="handscroll-brand-seal" /></div>
       <h1 className="mt-4 text-3xl font-bold">{t("login.title")}</h1>
       <p className="mt-2 text-muted">{t("login.body")}</p>
       <div className="mt-6">

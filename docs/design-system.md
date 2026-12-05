@@ -3,41 +3,41 @@
 Source of truth: `app/globals.css` (`@theme` tokens), `components/ui.tsx` (primitives) and `lib/spring.ts` (motion). This page explains the choices so new screens stay consistent.
 
 ## Principles
-1. **Blue means "you can act".** Buttons, selection, focus rings, audio, progress. Nothing else is blue.
-2. **Red only for mistakes.** Vermilion is a warm brand accent (streak, brand mark), never a progress or error colour.
-3. **Chinese first.** Characters are the largest thing on any study screen.
+1. **Lacquer red means you can act.** Buttons, selection, focus and audio share the red family.
+2. **Colour follows meaning.** Antique gold marks progress and streaks. Green marks correct work, burgundy marks mistakes, bright gold marks rewards, and cinnabar marks seals.
+3. **Chinese first.** Characters are the largest thing on study screens.
 4. **Every screen answers: what is this, what do I do, how do I leave.**
-5. **Fast and calm.** Press feedback on pointer-down, springs without overshoot, no motion that blocks input.
+5. **Fast and calm.** Press feedback on pointer-down, springs without overshoot, reduced-motion support.
 
 ## Colour tokens
-Use the Tailwind names (`bg-surface`, `text-muted`…). Never hardcode hex in components; if a library needs a concrete colour, read the CSS variable at runtime (see `components/StrokePad.tsx`).
+
+The same tokens drive the public site and the study app. Use Tailwind token names such as `bg-surface`, `bg-button`, and `text-muted`. Read the CSS variable at runtime when a library requires a concrete colour, as in `StrokePad`.
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `paper` | `#f7f3ec` | `#161311` | Page background |
-| `paper-sunken` | `#f3efe8` | `#1c1916` | Inset areas, neutral chips |
-| `surface` | `#ffffff` | `#221e1b` | Cards, choices, inputs |
-| `hero` | `#1c1917` | `#2a2521` | The dark "Today" card; white text on top |
-| `ink` | `#1c1917` | `#f2ece3` | Body text |
-| `muted` | `#57534e` | `#b4aa9f` | Secondary text (AA on paper and surface) |
-| `line` / `line-strong` | `#e7e0d6` / `#d6d3d1` | `#38322d` / `#4a433c` | Borders, tracks, dividers |
-| `secondary` | `#2f54d1` | `#8da4f7` | Royal blue: interactive and progress |
-| `secondary-strong` | `#2443b3` | `#b5c4fa` | Hover, text on `secondary-soft` |
-| `secondary-soft` | `#e8edfc` | `#1f2a4d` | Selected backgrounds, info notes |
-| `on-accent` | `#ffffff` | `#0b1538` | Text on `secondary`, `primary`, `success` |
-| `primary` | `#e25b45` | `#f2826d` | Vermilion: streak, brand mark |
-| `success` | `#1f8a70` | `#4fc4a3` | Correct answers, goal reached |
-| `danger` | `#9f1239` | `#f2879a` | Wrong answers, destructive actions |
-| `gold` | `#8a5f0a` | `#e2b04f` | XP, review phase |
-| `clay` | `#9f5b27` | `#e1a374` | Culture notes, warm chips |
+| `paper` | `#f3e6cc` | `#21150f` | Page background |
+| `paper-sunken` | `#ead7b4` | `#2d1d14` | Inset surfaces |
+| `surface` | `#fff5e1` | `#38251a` | Cards and inputs |
+| `hero` | `#6e2821` | `#4f241c` | Navigation and prominent panels |
+| `ink` | `#2c1b12` | `#f7e6c6` | Main text |
+| `muted` | `#78533d` | `#d8b497` | Secondary text |
+| `button` | `#96352b` | `#ab4332` | Primary buttons with ivory text |
+| `secondary` | `#9d352b` | `#f0a992` | Interactive text and outlines |
+| `active` | `#a84b35` | `#ba6248` | Terracotta accents for active controls |
+| `success` | `#436323` | `#bed49f` | Readable success feedback |
+| `progress` | `#d9ad63` | `#d9ad63` | Antique gold fill for progress and streaks |
+| `danger` | `#96263e` | `#ffc0bf` | Errors and destructive actions |
+| `reward` | `#eebf69` | `#eebf69` | Brighter gold for XP and rewards |
+| `primary` | `#bf4936` | `#bf4936` | Cinnabar seal outlines |
 
-All text pairs are checked to WCAG AA (4.5:1) on `paper` and `surface` in both themes. `prefers-contrast: more` turns translucent materials solid with an ink border.
+Large surfaces use warm paper and ink. HSK chapter marks use bamboo green, antique gold and lacquer red.
 
 Theme: system by default, or Light/Dark in **Me → Appearance**. The choice is stored in `localStorage` (`hanlu-theme`) and applied by an inline script before first paint (`lib/theme.ts`).
 
 ## Typography
 - Latin: **Nunito** (`--font-nunito`), friendly and legible at small sizes.
-- Chinese: **Noto Sans SC** (`--font-noto-sc`, via `next/font`), used through `font-[family-name:var(--font-hanzi)]`. Unicode-range slices load only the glyphs on screen.
+- Display: **Georgia** for Latin headings. **Noto Serif SC** for large characters and the reading scroll.
+- Chinese interface text: **Noto Sans SC** (`--font-noto-sc`, via `next/font`), used through `font-[family-name:var(--font-hanzi)]`. Unicode-range slices load only the glyphs on screen.
 - Scale: hero character 64px · card character 40–56px · list character 22–28px · h1 30px bold (tracking −0.02em, leading 1.1) · body 16–18px · caption 14px · chip 12px bold.
 - Pinyin sits under the character in `muted`, one step smaller than the meaning.
 
@@ -50,11 +50,11 @@ Theme: system by default, or Light/Dark in **Me → Appearance**. The choice is 
 ## Components (`components/ui.tsx` and friends)
 | Component | Notes |
 |---|---|
-| `.btn-primary` | Blue, full width, 48px. One per screen. |
-| `.btn-ghost` | Surface background, blue text. Secondary actions. |
-| `Choice` (Player) | 2px border; blue when selected, green/red after checking. |
+| `.btn-primary` | Lacquer red, full width, 48px. One per screen. |
+| `.btn-ghost` | Surface background, red text. Secondary actions. |
+| `Choice` (Player) | 2px border; red when selected, green/red after checking. |
 | `.tile` | Sentence-building tile, Chinese font, 44px. |
-| `ProgressBar` | Blue; gold only for the review phase. Has `role="progressbar"`. |
+| `ProgressBar` | Antique gold for progress and brighter gold for review. Has `role="progressbar"`. |
 | `GoalRing` | Daily XP goal; turns green when reached. |
 | `Card`, `Chip`, `EmptyState` | Cards, small labels, first-run and empty screens. |
 | `Sheet` | Bottom sheet: drag 1:1, flick to dismiss, rubber-band, symmetric enter/exit. |

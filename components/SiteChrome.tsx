@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState, useSyncExternalStore } from "react";
+import { LessonSeal } from "@/components/Handscroll";
 import { useAccount } from "@/lib/account";
 import { translate } from "@/lib/i18n";
 import { useProgress, type Locale } from "@/lib/progress";
@@ -57,19 +58,19 @@ export function SiteHeader({ locale, choose, t, returning }: ReturnType<typeof u
   return (
     <header className="site-header sticky top-0 z-30">
       <div className="mx-auto flex w-full max-w-5xl items-center justify-between gap-2 px-5 py-3">
-        <Link href="/" className="pressable flex items-baseline gap-2" aria-label="Hanlu">
-          <span className="font-[family-name:var(--font-hanzi)] text-3xl font-bold text-primary">汉路</span>
-          <span className="hidden text-lg font-bold sm:inline">Hanlu</span>
+        <Link href="/" className="pressable flex shrink-0 items-center gap-2.5" aria-label="Hanlu">
+          <LessonSeal />
+          <span className="handscroll-title hidden text-xl min-[360px]:inline sm:text-2xl">Hanlu</span>
         </Link>
         <nav className="flex items-center gap-1.5 sm:gap-2" aria-label={t("landing.nav")}>
           <div className="inline-flex rounded-full bg-surface p-1" role="group" aria-label={t("onboarding.language")}>
             {(["es", "en"] as const).map((value) => (
-              <button key={value} type="button" aria-pressed={locale === value} className={`min-h-9 rounded-full px-2.5 text-sm font-semibold ${locale === value ? "bg-secondary-soft text-secondary-strong" : "text-muted"}`} onClick={() => choose(value)}>
+              <button key={value} type="button" aria-pressed={locale === value} className={`min-h-9 rounded-full px-2 text-sm font-semibold sm:px-2.5 ${locale === value ? "bg-secondary-soft text-secondary-strong" : "text-muted"}`} onClick={() => choose(value)}>
                 {value.toUpperCase()}
               </button>
             ))}
           </div>
-          <a href={REPO_URL} className="lift inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface text-ink" aria-label={t("landing.github")} title={t("landing.github")} rel="noopener">
+          <a href={REPO_URL} className="lift inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-surface text-ink sm:h-10 sm:w-10" aria-label={t("landing.github")} title={t("landing.github")} rel="noopener">
             <GitHubMark />
           </a>
           {email ? null : (
@@ -77,8 +78,13 @@ export function SiteHeader({ locale, choose, t, returning }: ReturnType<typeof u
               {t("login.cta")}
             </Link>
           )}
-          <Link href={startHref} className="lift inline-flex min-h-10 items-center rounded-full bg-secondary px-4 font-semibold text-on-accent">
-            {t(returning ? "landing.continue" : "landing.startShort")}
+          <Link href={startHref} className="lift inline-flex min-h-10 items-center rounded-lg bg-button px-3 font-semibold whitespace-nowrap text-on-button sm:px-4">
+            {returning ? (
+              <>
+                <span className="sm:hidden">{t("lesson.continue")}</span>
+                <span className="hidden sm:inline">{t("landing.continue")}</span>
+              </>
+            ) : t("landing.startShort")}
           </Link>
         </nav>
       </div>
@@ -91,7 +97,7 @@ export function SiteFooter({ t }: { t: (key: string) => string }) {
     <footer className="border-t border-line px-5 py-10 text-sm text-muted">
       <div className="mx-auto flex w-full max-w-5xl flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
         <div>
-          <p className="font-[family-name:var(--font-hanzi)] text-2xl font-bold text-primary">汉路</p>
+          <p className="handscroll-title flex items-center gap-2.5 text-2xl"><LessonSeal /> Hanlu</p>
           <p className="mt-1 max-w-xs">{t("landing.footer")}</p>
         </div>
         <nav className="grid grid-cols-2 gap-x-10 gap-y-2" aria-label={t("footer.label")}>

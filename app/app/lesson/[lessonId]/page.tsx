@@ -61,7 +61,6 @@ export default function LessonPage() {
         nextLabel={nextLessonStep(lessonHit.unit, lessonHit.lesson.id, passed)?.kind === "talk" ? t("unit.talk") : t("lesson.next")}
         learned={lessonTargets(lessonHit.lesson).filter((id) => !!getLearnable(id))}
         minutes={lessonHit.lesson.estimatedMinutes}
-        accent="var(--color-secondary)"
       />
     );
   }
@@ -80,7 +79,6 @@ export default function LessonPage() {
       onExit={() => go(`/app/unit/${reviewHit!.unit.id}`)}
       onNext={nextUnitHref(reviewHit!.unit.id) ? () => go(nextUnitHref(reviewHit!.unit.id)!) : undefined}
       nextLabel={t("lesson.nextUnit")}
-      accent="var(--color-secondary)"
     />
   );
 }

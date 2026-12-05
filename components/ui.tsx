@@ -2,7 +2,7 @@
 
 import type { LucideIcon } from "lucide-react";
 
-/** Horizontal progress. Blue for progress; gold only for a review phase. Never red. */
+/** Horizontal progress uses antique gold and a brighter gold for review. */
 export function ProgressBar({ value, max, tone = "progress", label, size = "md" }: { value: number; max: number; tone?: "progress" | "review"; label: string; size?: "sm" | "md" }) {
   const ratio = max > 0 ? Math.min(1, Math.max(0, value / max)) : 0;
   return (
@@ -14,7 +14,7 @@ export function ProgressBar({ value, max, tone = "progress", label, size = "md" 
       aria-valuemax={max}
       aria-valuenow={Math.min(value, max)}
     >
-      <div className={`progress-fill h-full rounded-full ${tone === "review" ? "bg-gold" : "bg-secondary"}`} style={{ width: `${ratio * 100}%` }} />
+      <div className={`progress-fill h-full rounded-full ${tone === "review" ? "bg-reward" : "bg-progress"}`} style={{ width: `${ratio * 100}%` }} />
     </div>
   );
 }
@@ -34,7 +34,7 @@ export function GoalRing({ value, max, size = 72, label }: { value: number; max:
         cy={size / 2}
         r={radius}
         fill="none"
-        stroke={ratio >= 1 ? "var(--color-success)" : "var(--color-secondary)"}
+        stroke={ratio >= 1 ? "var(--color-correct)" : "var(--color-progress)"}
         strokeWidth={stroke}
         strokeLinecap="round"
         strokeDasharray={circumference}
@@ -54,7 +54,7 @@ export function Card({ children, className = "", as: Tag = "section", ...rest }:
 
 /** Small pill: counts, tags and status. */
 export function Chip({ children, tone = "neutral" }: { children: React.ReactNode; tone?: "neutral" | "accent" | "warm" }) {
-  const look = tone === "accent" ? "bg-secondary-soft text-secondary-strong" : tone === "warm" ? "bg-paper-sunken text-clay" : "bg-paper-sunken text-muted";
+  const look = tone === "accent" ? "bg-secondary-soft text-secondary-strong" : tone === "warm" ? "bg-reward/12 text-gold" : "bg-paper-sunken text-muted";
   return <span className={`inline-flex min-h-6 items-center rounded-full px-2.5 text-xs font-bold ${look}`}>{children}</span>;
 }
 

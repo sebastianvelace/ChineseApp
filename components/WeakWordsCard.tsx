@@ -34,7 +34,7 @@ export function WeakWordsCard() {
     <Card className="mt-4 border-secondary/30" aria-labelledby="weak-words-title" data-weak-words>
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-primary">
+          <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-clay">
             <Zap size={14} aria-hidden /> {t("weak.kicker")}
           </p>
           <h2 id="weak-words-title" className="mt-1 text-lg font-bold md:text-xl">

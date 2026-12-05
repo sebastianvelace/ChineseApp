@@ -1,12 +1,19 @@
 "use client";
 
 import { Check, Flame, Pause, Play } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { LessonSeal } from "@/components/Handscroll";
 import { prefersReducedMotion } from "@/lib/spring";
 
 type T = (key: string, vars?: Record<string, string | number>) => string;
 const SCENES = ["lesson", "stroke", "reader", "done"] as const;
 const SCENE_MS = 4200;
+
+function subscribeToMotionPreference(notify: () => void) {
+  const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+  media.addEventListener("change", notify);
+  return () => media.removeEventListener("change", notify);
+}
 
 /**
  * A live, looping preview of the app inside a phone frame: a lesson question,
@@ -17,7 +24,7 @@ export function AppDemo({ t }: { t: T }) {
   const [scene, setScene] = useState(0);
   const [paused, setPaused] = useState(false);
   const [hovering, setHovering] = useState(false);
-  const [still] = useState(() => prefersReducedMotion());
+  const still = useSyncExternalStore(subscribeToMotionPreference, prefersReducedMotion, () => false);
 
   useEffect(() => {
     if (paused || hovering || still) return;
@@ -67,7 +74,7 @@ export function AppDemo({ t }: { t: T }) {
 function Bar({ value }: { value: number }) {
   return (
     <div className="h-1.5 overflow-hidden rounded-full bg-line">
-      <div className="demo-bar h-full rounded-full bg-secondary" style={{ width: `${value}%` }} />
+      <div className="demo-bar h-full rounded-full bg-progress" style={{ width: `${value}%` }} />
     </div>
   );
 }
@@ -107,8 +114,8 @@ function StrokeScene({ t }: { t: T }) {
         showCharacter: false,
         strokeAnimationSpeed: 1.4,
         delayBetweenStrokes: 120,
-        strokeColor: css.getPropertyValue("--color-secondary").trim() || "#2f54d1",
-        outlineColor: css.getPropertyValue("--color-line").trim() || "#e7e0d6",
+        strokeColor: css.getPropertyValue("--color-secondary").trim() || "#9d352b",
+        outlineColor: css.getPropertyValue("--color-line").trim() || "#977754",
         charDataLoader: (glyph, onLoad, onErr) => {
           fetch(`/strokes/${encodeURIComponent(glyph)}.json`)
             .then((res) => (res.ok ? res.json() : Promise.reject(new Error("missing"))))
@@ -166,20 +173,13 @@ function ReaderScene({ t }: { t: T }) {
 function DoneScene({ t }: { t: T }) {
   return (
     <div className="relative">
-      <div className="confetti pointer-events-none absolute inset-x-0 -top-4 h-40">
-        {Array.from({ length: 14 }, (_, i) => (
-          <span key={i} style={{ left: `${(i * 37) % 100}%`, background: ["var(--color-secondary)", "var(--color-primary)", "var(--color-gold)", "var(--color-success)"][i % 4], animationDelay: `${(i % 7) * 70}ms` }} />
-        ))}
-      </div>
-      <span className="pop-in mt-6 flex h-14 w-14 items-center justify-center rounded-full bg-success text-on-accent">
-        <Check size={30} strokeWidth={3} />
-      </span>
-      <p className="mt-4 text-2xl font-bold">{t("lesson.passTitle")}</p>
+      <div className="handscroll-result mt-3"><LessonSeal className="handscroll-result-seal" /></div>
+      <p className="handscroll-title mt-4 text-2xl">{t("lesson.passTitle")}</p>
       <div className="mt-3 flex flex-wrap gap-2">
         <span className="rounded-full bg-secondary-soft px-2.5 py-1 text-xs font-bold text-secondary-strong">{t("pass.score", { score: 93 })}</span>
         <span className="rounded-full bg-paper-sunken px-2.5 py-1 text-xs font-bold text-clay">48 XP</span>
         <span className="inline-flex items-center gap-1 rounded-full bg-paper-sunken px-2.5 py-1 text-xs font-bold text-clay">
-          <Flame size={12} className="text-primary" /> 7
+          <Flame size={12} className="text-progress-ink" /> 7
         </span>
       </div>
       <div className="mt-5 grid grid-cols-2 gap-2">

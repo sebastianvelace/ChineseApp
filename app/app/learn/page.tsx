@@ -1,7 +1,9 @@
 "use client";
 
-import { Check, ChevronRight, CloudUpload, Flame, GraduationCap, Lock, X } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, ChevronRight, ClipboardList, CloudUpload, Flame, GraduationCap, Lock, X } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
+import { HANDSCROLL_LANDSCAPES, HandscrollUnit, LessonSeal } from "@/components/Handscroll";
 import { AchievementBanner, DailyQuests } from "@/components/Goals";
 import { ProgressBar } from "@/components/ui";
 import { useAccount } from "@/lib/account";
@@ -20,6 +22,7 @@ import { activeHskLevelFor, resumeTarget, unitLockReason, unitState, unitUnlocke
 import { wordCounts } from "@/lib/word-counts";
 import { GoalLine } from "@/components/GoalCard";
 import { HskRings } from "@/components/HskRing";
+import { SideRail } from "@/components/SideRail";
 import { WeakWordsCard } from "@/components/WeakWordsCard";
 
 export default function LearnPage() {
@@ -46,20 +49,30 @@ export default function LearnPage() {
   const visibleUnits = track === "hsk"
     ? (activeHskLevel === 3 ? hsk3Units : activeHskLevel === 2 ? hsk2Units : hsk1Units)
     : units;
-  const mocks = track === "hsk" ? mockExams(activeHskLevel) : [];
-  const orals = track === "hsk" && activeHskLevel === 3 ? allOralExams() : [];
+  const landscape = HANDSCROLL_LANDSCAPES[track === "hsk" ? activeHskLevel : 1];
+  const scrollUnit = visibleUnits.find((unit) => unitState(unit, passed) === "current");
+  const exams = track === "hsk" ? <MockExams key={activeHskLevel} level={activeHskLevel} /> : null;
   const next = resumeTarget(units, passed);
   const firstTime = Object.keys(passed).length === 0;
   const cultureFact = dailyCultureFact();
   const counts = wordCounts({ seen: seenItems, passed }, units);
   const nextLabel = next ? next.kind === "lesson" ? t("unit.lesson", { order: next.order ?? 1 }) : next.kind === "talk" ? t("unit.talk") : t("unit.review") : "";
+  function resume(event: React.MouseEvent<HTMLAnchorElement>, href: string) {
+    const id = href.split("/").filter(Boolean).pop() ?? "";
+    if (!canOpenOffline(id)) {
+      event.preventDefault();
+      setBlocked(true);
+      return;
+    }
+    openOffline(event, href);
+  }
   return (
     <main className="px-5 py-6">
       <header className="flex items-center justify-between gap-3">
-        <h1 className="font-[family-name:var(--font-hanzi)] text-3xl">汉路</h1>
+        <h1 className="flex items-center gap-2 text-3xl"><LessonSeal />{t("nav.learn")}</h1>
         <div className="flex items-center gap-3">
           <p className="text-sm font-semibold text-muted">
-            {streak > 0 ? <span className="inline-flex items-center gap-1"><Flame size={16} className="text-primary" aria-hidden /> {streak}</span> : null} <GoalLine />
+            {streak > 0 ? <span className="inline-flex items-center gap-1"><Flame size={16} className="text-progress-ink" aria-hidden /> {streak}</span> : null} <GoalLine />
           </p>
           {account.status === "guest" ? (
             <Link href="/app/login" className="pressable inline-flex min-h-10 items-center gap-1.5 rounded-full bg-secondary-soft px-3 text-sm font-semibold text-secondary-strong">
@@ -69,7 +82,7 @@ export default function LearnPage() {
         </div>
       </header>
       <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-line">
-        <div className="progress-fill h-full rounded-full bg-secondary" style={{ width: `${Math.min(100, dailyGoal ? (xpToday / dailyGoal) * 100 : 0)}%` }} />
+        <div className="progress-fill h-full rounded-full bg-progress" style={{ width: `${Math.min(100, dailyGoal ? (xpToday / dailyGoal) * 100 : 0)}%` }} />
       </div>
       {freezeNotice ? (
         <button type="button" className="mt-3 w-full rounded-2xl bg-surface px-4 py-3 text-left text-sm font-semibold" onClick={dismissFreezeNotice}>
@@ -93,43 +106,35 @@ export default function LearnPage() {
         </div>
       ) : null}
       <AchievementBanner />
-      <section className="animate-enter mt-4 rounded-3xl bg-hero p-5 text-white shadow-raised" aria-labelledby="today-title">
-        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#A9BBF5]">{t(firstTime ? "today.startKicker" : "today.kicker")}</p>
-        <h2 id="today-title" className="mt-2 text-2xl font-bold">{t(firstTime ? "today.startTitle" : "today.title")}</h2>
-        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-white/85">
-          <span><GoalLine /></span>
-          <span>{t("today.words", { count: counts.seen })}</span>
+      <section className="handscroll-hero mt-4" aria-labelledby="today-title">
+        <div className="handscroll-scene">
+          <Image src={landscape.image} alt="" fill unoptimized sizes="(min-width: 1024px) 720px, (min-width: 768px) 640px, 100vw" fetchPriority="high" loading="eager" />
+          <div className="handscroll-heading">
+            {track === "hsk" ? <p className="text-xs font-extrabold tracking-widest text-muted uppercase">{t("hsk.levelTab", { level: activeHskLevel })}</p> : null}
+            <h2 id="today-title" className="handscroll-title mt-1 text-3xl md:text-5xl">{t(track === "hsk" ? landscape.title : "track.everyday")}</h2>
+          </div>
         </div>
-        {due ? (
-          <Link href="/app/practice/session" onClick={(event) => openOffline(event, "/app/practice/session")} className="mt-4 flex min-h-12 items-center justify-between pressable rounded-2xl bg-secondary px-4 py-3 font-bold text-on-accent">
-            <span>{t("today.review")}</span>
-            <span className="text-sm">{t("today.reviewCount", { count: due })}</span>
-          </Link>
-        ) : next ? (
-          <Link
-            href={next.href}
-            className="pressable mt-4 block rounded-2xl bg-secondary px-4 py-3"
-            onClick={(event) => {
-              const id = next.href.split("/").filter(Boolean).pop() ?? "";
-              if (!canOpenOffline(id)) {
-                event.preventDefault();
-                setBlocked(true);
-                return;
-              }
-              openOffline(event, next.href);
-            }}
-          >
-            <span className="text-sm font-semibold text-on-accent/90">{t(firstTime ? "today.start" : "today.keepGoing")}</span>
-            <span className="mt-1 block text-lg font-bold text-on-accent">{nextLabel}</span>
-            {next.hanzi ? <span className="mt-1 block font-[family-name:var(--font-hanzi)] text-[22px] font-medium text-on-accent">{next.hanzi}</span> : null}
-          </Link>
-        ) : null}
+        <div className="handscroll-hero-footer">
+          <div>
+            <p className="text-sm font-extrabold">{t(firstTime ? "today.startTitle" : "today.title")}</p>
+            <p className="mt-0.5 text-sm text-muted">{t("today.words", { count: counts.seen })}</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            {due ? <Link href="/app/practice/session" onClick={(event) => openOffline(event, "/app/practice/session")} className="btn-ghost inline-flex w-auto items-center gap-2">{t("today.review")} · {t("today.reviewCount", { count: due })}</Link> : null}
+            {next ? (
+              <Link href={next.href} className="handscroll-resume pressable" onClick={(event) => resume(event, next.href)}>
+                <span>{t(firstTime ? "intro.start" : "lesson.continue")} <span className="font-semibold">· {nextLabel}</span></span>
+                <ArrowRight size={18} className="shrink-0" aria-hidden />
+              </Link>
+            ) : null}
+          </div>
+        </div>
       </section>
       <div className="mt-4 grid grid-cols-2 gap-2" role="group" aria-label={t("track.choose")}>
-        <button type="button" aria-pressed={track === "hsk"} className={`min-h-11 rounded-full border font-semibold ${track === "hsk" ? "border-secondary bg-secondary text-on-accent" : "border-line bg-surface"}`} onClick={() => setTrack("hsk")}>
+        <button type="button" aria-pressed={track === "hsk"} className={`min-h-11 rounded-full border font-semibold ${track === "hsk" ? "border-button bg-button text-on-button" : "border-line bg-surface"}`} onClick={() => setTrack("hsk")}>
           {t("track.hsk")}
         </button>
-        <button type="button" aria-pressed={track === "everyday"} className={`min-h-11 rounded-full border font-semibold ${track === "everyday" ? "border-secondary bg-secondary text-on-accent" : "border-line bg-surface"}`} onClick={() => setTrack("everyday")}>
+        <button type="button" aria-pressed={track === "everyday"} className={`min-h-11 rounded-full border font-semibold ${track === "everyday" ? "border-button bg-button text-on-button" : "border-line bg-surface"}`} onClick={() => setTrack("everyday")}>
           {t("track.everyday")}
         </button>
       </div>
@@ -140,15 +145,18 @@ export default function LearnPage() {
             <button
               key={level}
               type="button"
+              data-landscape-level={level}
               aria-pressed={activeHskLevel === level}
               className={`min-h-10 rounded-full border text-sm font-semibold ${activeHskLevel === level ? "border-secondary bg-secondary-soft text-secondary-strong" : "border-line bg-surface text-muted"}`}
               onClick={() => setPickedLevel(level)}
             >
-              {t("hsk.levelTab", { level })}
+              <span className="landscape-mark mr-1.5" aria-hidden />{t("hsk.levelTab", { level })}
             </button>
           ))}
         </div>
       ) : null}
+      {exams ? <div className="mt-2 flex justify-end xl:hidden">{exams}</div> : null}
+      {scrollUnit ? <HandscrollUnit unit={scrollUnit} onMissing={() => setBlocked(true)} /> : null}
       {track === "hsk" && activeHskLevel === 2 && !hsk2Unlocked ? (
         <section className="mt-4 rounded-2xl border-2 border-dashed border-secondary/40 bg-surface p-4" data-hsk2-softlock>
           <p className="flex items-center gap-2 font-semibold"><Lock size={16} className="shrink-0 text-secondary" aria-hidden /> {t("hsk2.softLockTitle")}</p>
@@ -174,15 +182,6 @@ export default function LearnPage() {
             <button type="button" className="btn-ghost" onClick={() => setPickedLevel(2)}>
               {t("hsk3.backToHsk2")}
             </button>
-          </div>
-        </section>
-      ) : null}
-      {track === "hsk" && (mocks.length || orals.length) ? (
-        <section className="mt-4 rounded-2xl border border-line bg-surface p-4 shadow-card">
-          <h2 className="font-semibold">{activeHskLevel === 1 ? t("exam.mocks") : t("exam.mocksLevel", { level: activeHskLevel })}</h2>
-          <div className="mt-2 flex flex-wrap gap-2">
-            {mocks.map((exam) => <Link key={exam.id} href={`/app/exam/${exam.id}`} className="btn-ghost inline-flex">{exam.title[locale]}</Link>)}
-            {orals.map((oral) => <Link key={oral.id} href={`/app/oral/${oral.id}`} className="btn-ghost inline-flex">{oral.title[locale]}</Link>)}
           </div>
         </section>
       ) : null}
@@ -213,7 +212,7 @@ export default function LearnPage() {
       </section>
       {/* The path: one card per unit with what it teaches and how far you are. */}
       <ol className="mt-8 flex flex-col" aria-label={t("path.label")}>
-        {visibleUnits.map((unit, index) => {
+        {visibleUnits.filter((unit) => unit !== scrollUnit).map((unit, index) => {
           const state = unitState(unit, passed);
           const locked = state === "locked";
           const done = unit.lessons.filter((lesson) => passed[lesson.id]).length;
@@ -257,7 +256,37 @@ export default function LearnPage() {
           );
         })}
       </ol>
+      <SideRail afterLevel={exams} />
     </main>
+  );
+}
+
+function MockExams({ level }: { level: 1 | 2 | 3 }) {
+  const t = useT();
+  const { locale } = useProgress();
+  const links = [
+    ...mockExams(level).map((exam) => ({ href: `/app/exam/${exam.id}`, title: exam.title[locale] })),
+    ...(level === 3 ? allOralExams().map((exam) => ({ href: `/app/oral/${exam.id}`, title: exam.title[locale] })) : []),
+  ];
+  if (!links.length) return null;
+
+  return (
+    <details className="mock-exams w-fit max-w-full rounded-xl border border-line bg-surface text-sm xl:w-full" data-mock-exams>
+      <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 px-3 py-2.5 font-bold text-secondary-strong">
+        <ClipboardList size={16} className="shrink-0" aria-hidden />
+        {t("exam.mocksLevel", { level })}
+        <ChevronDown size={16} className="mock-exams-chevron ml-auto shrink-0" aria-hidden />
+      </summary>
+      <ul className="border-t border-line p-1.5">
+        {links.map(({ href, title }) => (
+          <li key={href}>
+            <Link href={href} onClick={(event) => openOffline(event, href)} className="flex min-h-11 items-center justify-between gap-2 rounded-lg px-2.5 py-1.5 font-semibold text-secondary-strong hover:bg-secondary-soft">
+              {title} <ChevronRight size={14} className="shrink-0" aria-hidden />
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </details>
   );
 }
 

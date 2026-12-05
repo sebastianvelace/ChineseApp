@@ -46,7 +46,7 @@ export default function UnitTestPage() {
       onPass={(result) => passNode(hit.lesson.id, "lesson", { ...result, itemIds: lessonTargets(hit.lesson) })}
       onExit={() => go(`/app/unit/${hit.unit.id}`)}
       onNext={next ? () => go(next.href) : undefined} nextLabel={t("lesson.next")}
-      accent="var(--color-secondary)" />;
+    />;
   }
   if (unit.levelId.endsWith("-2025")) {
     const following = nextCourseUnit(unit.id);
@@ -83,7 +83,6 @@ export default function UnitTestPage() {
       onExit={() => go(`/app/unit/${unit.id}`)}
       onNext={next ? () => go(`/app/unit/${next.id}`) : undefined}
       nextLabel={t("lesson.nextUnit")}
-      accent="var(--color-secondary)"
     />
   );
 }

@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { AppDemo } from "@/components/AppDemo";
+import { LandingDragon } from "@/components/LandingDragon";
 import { SiteFooter, SiteHeader, useSiteLocale } from "@/components/SiteChrome";
 import { useAccount } from "@/lib/account";
 
@@ -67,32 +68,39 @@ export function Landing({ stats }: { stats: LandingStats }) {
   const startHref = returning ? "/app/learn" : "/app/onboarding";
 
   return (
-    <div ref={root} className="min-h-dvh bg-paper text-ink" lang={locale}>
+    <div ref={root} className="isolate min-h-dvh bg-paper text-ink" lang={locale}>
       <SiteHeader {...site} />
+      <LandingDragon />
 
-      <main>
-        <section className="landing-hero relative overflow-hidden">
-          <div className="mx-auto grid w-full max-w-5xl items-center gap-12 px-5 pt-10 pb-16 md:grid-cols-[1.1fr_0.9fr] md:pt-16 md:pb-24">
-            <div className="hero-copy">
-              <p className="text-sm font-bold uppercase tracking-[0.16em] text-clay">{t("landing.kicker")}</p>
-              <h1 className="mt-3 text-4xl leading-[1.05] font-bold sm:text-6xl">{t("landing.title")}</h1>
-              <p className="mt-5 max-w-xl text-lg text-muted sm:text-xl">{t("landing.subtitle")}</p>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <Link href={startHref} className="btn-primary inline-flex items-center justify-center gap-2 px-7 sm:w-auto">
+      <main className="landing-main">
+        <section className="mx-auto w-full max-w-6xl px-5 pt-8 pb-10 sm:pt-12 md:pb-16" aria-labelledby="landing-title">
+          <div className="hero-copy mb-7 grid items-center gap-5 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:gap-14">
+            <div>
+              <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-secondary-strong">{t("landing.kicker")}</p>
+              <h1 id="landing-title" className="handscroll-title mt-2 max-w-[13ch] text-[clamp(2.5rem,5.2vw,4.65rem)] leading-[1.06]">{t("landing.title")}</h1>
+            </div>
+            <div className="md:max-w-[24rem]">
+              <p className="text-base leading-relaxed text-muted lg:text-lg">{t("landing.subtitle")}</p>
+              <div className="landing-actions mt-4 flex flex-wrap gap-2">
+                <Link href={startHref} className="btn-primary gap-1.5">
                   {t(returning ? "landing.continue" : "landing.start")} <ChevronRight size={18} className="nudge" aria-hidden />
                 </Link>
                 {email ? null : (
-                  <Link href="/app/login" className="btn-ghost inline-flex items-center justify-center border-2 border-line px-7 sm:w-auto">
+                  <Link href="/app/login" className="btn-ghost">
                     {t("landing.haveAccount")}
                   </Link>
                 )}
               </div>
-              <p className="mt-5 flex items-center gap-2 text-sm text-muted">
+              <p className="mt-3 flex items-center gap-2 text-sm text-muted">
                 <WifiOff size={16} aria-hidden /> {t("landing.free")}
               </p>
             </div>
-            <AppDemo t={t} />
           </div>
+          <figure className="landing-scroll">
+            <div className="landing-landscape relative overflow-hidden">
+              <Image src="/art/hanlu-panorama.webp" alt={t("landing.panoramaAlt")} fill unoptimized fetchPriority="high" loading="eager" />
+            </div>
+          </figure>
         </section>
 
         <section className="border-y border-line bg-surface" aria-label={t("landing.statsLabel")}>
@@ -108,19 +116,22 @@ export function Landing({ stats }: { stats: LandingStats }) {
         </section>
 
         <section className="py-16" aria-labelledby="shots-title">
-          <div className="mx-auto w-full max-w-5xl px-5">
-            <h2 id="shots-title" className="reveal text-3xl font-bold sm:text-4xl">
-              {t("landing.shotsTitle")}
-            </h2>
-            <p className="reveal mt-2 max-w-2xl text-lg text-muted">{t("landing.shotsBody")}</p>
+          <div className="mx-auto grid w-full max-w-5xl items-center gap-7 px-5 sm:grid-cols-2">
+            <div>
+              <h2 id="shots-title" className="handscroll-title reveal text-3xl sm:text-4xl">
+                {t("landing.shotsTitle")}
+              </h2>
+              <p className="reveal mt-2 max-w-2xl text-lg text-muted">{t("landing.shotsBody")}</p>
+            </div>
+            <AppDemo t={t} />
           </div>
-          <ul className="shots mx-auto mt-8 flex w-full max-w-5xl snap-x snap-mandatory gap-5 overflow-x-auto px-5 pb-4">
+          <ul className="mx-auto mt-8 grid w-full max-w-5xl grid-cols-2 gap-x-3 gap-y-6 px-5 sm:gap-x-5 lg:grid-cols-4">
             {SHOTS.map((shot, index) => (
-              <li key={shot} className="reveal w-60 shrink-0 snap-start" style={{ transitionDelay: `${index * 80}ms` }}>
-                <div className="lift overflow-hidden rounded-[1.8rem] border-[6px] border-hero bg-hero shadow-raised">
-                  <Image src={`/landing/${shot}-${locale}.webp`} alt={t(`landing.shot.${shot}`)} width={390} height={844} className="h-auto w-full" />
+              <li key={shot} className="reveal mx-auto w-full max-w-60 min-w-0" style={{ transitionDelay: `${index * 80}ms` }}>
+                <div className="lift overflow-hidden rounded-2xl border-4 border-hero bg-hero shadow-raised sm:rounded-[1.8rem] sm:border-[6px]">
+                  <Image src={`/landing/${shot}-${locale}.webp`} alt={t(`landing.shot.${shot}`)} width={390} height={844} unoptimized className="h-auto w-full" />
                 </div>
-                <p className="mt-3 text-center font-semibold">{t(`landing.shot.${shot}`)}</p>
+                <p className="mt-3 text-center text-sm font-semibold sm:text-base">{t(`landing.shot.${shot}`)}</p>
               </li>
             ))}
           </ul>
@@ -128,7 +139,7 @@ export function Landing({ stats }: { stats: LandingStats }) {
 
         <section className="bg-paper-sunken py-16" aria-labelledby="features-title">
           <div className="mx-auto w-full max-w-5xl px-5">
-            <h2 id="features-title" className="reveal text-3xl font-bold sm:text-4xl">
+            <h2 id="features-title" className="handscroll-title reveal text-3xl sm:text-4xl">
               {t("landing.featuresTitle")}
             </h2>
             <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -146,7 +157,7 @@ export function Landing({ stats }: { stats: LandingStats }) {
         </section>
 
         <section className="mx-auto w-full max-w-5xl px-5 py-16" aria-labelledby="steps-title">
-          <h2 id="steps-title" className="reveal text-3xl font-bold sm:text-4xl">
+          <h2 id="steps-title" className="handscroll-title reveal text-3xl sm:text-4xl">
             {t("landing.stepsTitle")}
           </h2>
           <ol className="mt-8 grid gap-6 md:grid-cols-3">
@@ -165,7 +176,7 @@ export function Landing({ stats }: { stats: LandingStats }) {
         </section>
 
         <section className="mx-auto w-full max-w-3xl px-5 pb-16" aria-labelledby="faq-title">
-          <h2 id="faq-title" className="reveal text-3xl font-bold sm:text-4xl">
+          <h2 id="faq-title" className="handscroll-title reveal text-3xl sm:text-4xl">
             {t("landing.faqTitle")}
           </h2>
           <div className="mt-6 flex flex-col gap-3">
@@ -194,10 +205,10 @@ export function Landing({ stats }: { stats: LandingStats }) {
         <section className="px-5 pb-16">
           <div className="reveal mx-auto flex w-full max-w-5xl flex-col items-start gap-5 rounded-[var(--radius-card)] bg-hero p-8 text-white shadow-raised sm:flex-row sm:items-center sm:justify-between sm:p-10">
             <div>
-              <p className="font-[family-name:var(--font-hanzi)] text-4xl">你好！</p>
+              <p lang="zh-CN" className="font-[family-name:var(--scroll-serif)] text-4xl">你好！</p>
               <p className="mt-2 text-xl">{t("landing.ctaTitle")}</p>
             </div>
-            <Link href={startHref} className="lift inline-flex min-h-12 items-center gap-2 rounded-[var(--radius-control)] bg-secondary px-7 font-semibold text-on-accent">
+            <Link href={startHref} className="lift inline-flex min-h-12 items-center gap-2 rounded-[var(--radius-control)] bg-button px-7 font-semibold text-on-button">
               {t(returning ? "landing.continue" : "landing.start")} <ChevronRight size={18} className="nudge" aria-hidden />
             </Link>
           </div>

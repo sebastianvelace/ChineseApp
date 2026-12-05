@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { GoalCelebration } from "@/components/GoalCelebration";
+import { LessonSeal } from "@/components/Handscroll";
 import { SideRail } from "@/components/SideRail";
 import { useAccount } from "@/lib/account";
 import { BookOpen, GraduationCap, Layers, LogIn, Puzzle, User, type LucideIcon } from "lucide-react";
@@ -48,18 +49,18 @@ export function Shell({ children }: { children: React.ReactNode }) {
           {children}
         </div>
       </div>
-      {rail ? <SideRail /> : null}
+      {rail && path !== "/app/learn" ? <SideRail /> : null}
       {hide ? null : (
         <nav className="material-bar fixed inset-x-0 bottom-0 z-20 pb-[env(safe-area-inset-bottom)] lg:inset-y-0 lg:right-auto lg:w-56 lg:pb-0">
           <div className="mx-auto flex max-w-[480px] short:max-w-[640px] lg:max-w-none lg:flex-col lg:gap-2 lg:p-4">
-            <p className="hidden px-3 pt-2 pb-4 font-[family-name:var(--font-hanzi)] text-3xl font-bold text-primary lg:block" aria-hidden>汉路</p>
+            <div className="hidden items-center gap-3 px-3 pt-2 pb-4 text-xl font-bold text-on-hero lg:flex" aria-hidden><LessonSeal /> Hanlu</div>
             <NavLink href="/app/learn" label={t("nav.learn")} icon={GraduationCap} active={progressPage || path.startsWith("/app/learn") || path.startsWith("/app/unit")} />
             <NavLink href="/app/practice" label={t("nav.practice")} icon={Layers} active={["/app/practice", "/app/word"].some((prefix) => path.startsWith(prefix))} badge={due} badgeLabel={t("nav.dueBadge", { count: due })} />
             <NavLink href="/app/grammar" label={t("nav.grammar")} icon={Puzzle} active={["/app/grammar", "/app/guides", "/app/pinyin"].some((prefix) => path.startsWith(prefix))} />
             <NavLink href="/app/read" label={t("nav.read")} icon={BookOpen} active={["/app/read", "/app/situations"].some((prefix) => path.startsWith(prefix))} />
             <NavLink href="/app/me" label={t("nav.me")} icon={User} active={path.startsWith("/app/me")} />
             {account.status === "guest" ? (
-              <Link href="/app/login" className="pressable mt-4 hidden min-h-12 items-center justify-center gap-2 rounded-xl bg-secondary px-3 text-sm font-semibold text-on-accent lg:flex">
+              <Link href="/app/login" className="pressable mt-4 hidden min-h-12 items-center justify-center gap-2 rounded-xl bg-button px-3 text-sm font-semibold text-on-button lg:flex">
                 <LogIn size={18} aria-hidden /> {t("login.cta")}
               </Link>
             ) : null}
@@ -76,7 +77,7 @@ function NavLink({ href, label, active, icon: Icon, badge = 0, badgeLabel }: { h
       href={href}
       onClick={(event) => openOffline(event, href)}
       aria-current={active ? "page" : undefined}
-      className={`flex min-h-16 flex-1 flex-col items-center justify-center gap-1 text-sm font-semibold short:min-h-12 short:flex-row short:gap-2 lg:flex-none lg:flex-row lg:justify-start lg:gap-3 lg:rounded-xl lg:px-3 pressable ${active ? "text-secondary lg:bg-secondary-soft" : "text-muted"}`}
+      className="app-nav-link pressable flex min-h-16 flex-1 flex-col items-center justify-center gap-1 text-sm font-semibold short:min-h-12 short:flex-row short:gap-2 lg:flex-none lg:flex-row lg:justify-start lg:gap-3 lg:rounded-xl lg:px-3"
     >
       <span className="relative">
         <Icon size={22} aria-hidden />
