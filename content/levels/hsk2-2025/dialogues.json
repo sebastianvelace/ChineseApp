@@ -386,7 +386,7 @@
         },
         {
           "hanzi": "你踢得好吗？",
-          "pinyin": "nǐ tī dé hǎo ma?",
+          "pinyin": "nǐ tī de hǎo ma?",
           "tokens": [
             {
               "kind": "word",
@@ -404,7 +404,7 @@
               "kind": "word",
               "text": "得",
               "wordId": "w-得-de2",
-              "pinyin": "dé"
+              "pinyin": "de"
             },
             {
               "kind": "word",
@@ -434,7 +434,7 @@
         },
         {
           "hanzi": "踢得不太好，很有意思。",
-          "pinyin": "tī dé bú tài hǎo, hěn yǒuyìsi.",
+          "pinyin": "tī de bú tài hǎo, hěn yǒuyìsi.",
           "tokens": [
             {
               "kind": "word",
@@ -446,7 +446,7 @@
               "kind": "word",
               "text": "得",
               "wordId": "w-得-de2",
-              "pinyin": "dé"
+              "pinyin": "de"
             },
             {
               "kind": "word",
@@ -1796,7 +1796,7 @@
         },
         {
           "hanzi": "她教得怎么样？",
-          "pinyin": "tā jiāo dé zěnmeyàng?",
+          "pinyin": "tā jiāo de zěnmeyàng?",
           "tokens": [
             {
               "kind": "word",
@@ -1814,7 +1814,7 @@
               "kind": "word",
               "text": "得",
               "wordId": "w-得-de2",
-              "pinyin": "dé"
+              "pinyin": "de"
             },
             {
               "kind": "word",
@@ -1838,7 +1838,7 @@
         },
         {
           "hanzi": "她教得很好，我们都听懂了。",
-          "pinyin": "tā jiāo dé hěn hǎo, wǒmen dōu tīng dǒng le.",
+          "pinyin": "tā jiāo de hěn hǎo, wǒmen dōu tīng dǒng le.",
           "tokens": [
             {
               "kind": "word",
@@ -1856,7 +1856,7 @@
               "kind": "word",
               "text": "得",
               "wordId": "w-得-de2",
-              "pinyin": "dé"
+              "pinyin": "de"
             },
             {
               "kind": "word",
@@ -1926,7 +1926,7 @@
       "lines": [
         {
           "hanzi": "明天是你的生日吧？",
-          "pinyin": "míngtiān shì nǐ de shēngì ba?",
+          "pinyin": "míngtiān shì nǐ de shēngrì ba?",
           "tokens": [
             {
               "kind": "word",
@@ -1956,7 +1956,7 @@
               "kind": "word",
               "text": "生日",
               "wordId": "w-生日-sheng1i4",
-              "pinyin": "shēngì"
+              "pinyin": "shēngrì"
             },
             {
               "kind": "word",
@@ -2584,7 +2584,7 @@
         },
         {
           "hanzi": "好多了，虽然还有点儿累，但是我想明天去。",
-          "pinyin": "hǎo duō le, suīán hái yǒudiǎnr lèi, dànshì wǒ xiǎng míngtiān qù.",
+          "pinyin": "hǎo duō le, suīrán hái yǒudiǎnr lèi, dànshì wǒ xiǎng míngtiān qù.",
           "tokens": [
             {
               "kind": "word",
@@ -2612,7 +2612,7 @@
               "kind": "word",
               "text": "虽然",
               "wordId": "w-虽然-sui1an2",
-              "pinyin": "suīán"
+              "pinyin": "suīrán"
             },
             {
               "kind": "word",
@@ -2844,7 +2844,7 @@
         },
         {
           "hanzi": "他没有我这么高，但是跑得比我快。",
-          "pinyin": "tā méiyǒu wǒ zhème gāo, dànshì pǎo dé bǐ wǒ kuài.",
+          "pinyin": "tā méiyǒu wǒ zhème gāo, dànshì pǎo de bǐ wǒ kuài.",
           "tokens": [
             {
               "kind": "word",
@@ -2896,7 +2896,7 @@
               "kind": "word",
               "text": "得",
               "wordId": "w-得-de2",
-              "pinyin": "dé"
+              "pinyin": "de"
             },
             {
               "kind": "support",

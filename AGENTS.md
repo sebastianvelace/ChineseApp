@@ -57,6 +57,13 @@ The tabs and which routes light up each one are in `components/Shell.tsx`. `/app
 ### Grammar points (`content/grammar/points.json`)
 Small text fixes can go straight into the JSON. HSK 2 and HSK 3 points are rewritten by `scripts/author/hsk2-course.mjs` and `scripts/author/hsk3-course.mjs`, so a change that must survive regeneration belongs in those scripts. After changing ids, run `npm run content:index`.
 
+### Pinyin
+- The lexicon (`content/lexicon/words.json`) is the source: each word's `syllables` hold the numbered reading. Course rows copy it into their tokens and sentence line.
+- After fixing a word, run `npm run content:pinyin` (`scripts/sync-pinyin.mjs`) to carry the change into every sentence, reading, dialogue and mock. `--check` (part of `lint:content`) fails while anything is out of date.
+- Written words take an apostrophe before an a, o or e syllable (kě'ài); `renderWord` in `lib/sandhi.ts` does it.
+- `lib/pinyin-source.test.ts` checks every syllabus word against the official HSK 3.0 table and its CEDICT reading. Word ids keep their original reading, even when it was wrong, so saved progress still finds them.
+- A homograph in a generated sentence picks its reading with `prefer` (`{ prefer: { 得: "dei3" } }`) in `scripts/author/hsk3-units-*.mjs`.
+
 ### Interface text (`lib/i18n.tsx`)
 - Every string goes in both `en` and `es`. Spanish is neutral Latin American with *tú*.
 - A string with `{count}` needs a `#one` form, or an entry in `SAME_FOR_ANY_COUNT` in `lib/i18n-plural.test.ts` if it reads right with any number.

@@ -1551,7 +1551,7 @@
     {
       "id": "g25-2-5.4.3-1-example-1",
       "hanzi": "他游得很快。",
-      "pinyin": "tā yóu dé hěn kuài.",
+      "pinyin": "tā yóu de hěn kuài.",
       "tokens": [
         {
           "kind": "word",
@@ -1569,7 +1569,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -1598,7 +1598,7 @@
     {
       "id": "g25-2-5.4.3-1-example-2",
       "hanzi": "她画得很好。",
-      "pinyin": "tā huà dé hěn hǎo.",
+      "pinyin": "tā huà de hěn hǎo.",
       "tokens": [
         {
           "kind": "word",
@@ -1616,7 +1616,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -1645,7 +1645,7 @@
     {
       "id": "g25-2-5.4.3-1-example-3",
       "hanzi": "我写字写得不好。",
-      "pinyin": "wǒ xiě zì xiě dé bù hǎo.",
+      "pinyin": "wǒ xiě zì xiě de bù hǎo.",
       "tokens": [
         {
           "kind": "word",
@@ -1675,7 +1675,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -1786,7 +1786,7 @@
     {
       "id": "h2-u02-l4-s3",
       "hanzi": "他走得很慢。",
-      "pinyin": "tā zǒu dé hěn màn.",
+      "pinyin": "tā zǒu de hěn màn.",
       "tokens": [
         {
           "kind": "word",
@@ -1804,7 +1804,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -3449,7 +3449,7 @@
     {
       "id": "h2-u04-l2-s1",
       "hanzi": "飞机飞得很快。",
-      "pinyin": "fēijī fēi dé hěn kuài.",
+      "pinyin": "fēijī fēi de hěn kuài.",
       "tokens": [
         {
           "kind": "word",
@@ -3467,7 +3467,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -5216,7 +5216,7 @@
     {
       "id": "g25-2-6.3.6-1-example-1",
       "hanzi": "老师让我们读书。",
-      "pinyin": "lǎoshī àng wǒmen dúshū.",
+      "pinyin": "lǎoshī ràng wǒmen dúshū.",
       "tokens": [
         {
           "kind": "word",
@@ -5228,7 +5228,7 @@
           "kind": "word",
           "text": "让",
           "wordId": "w-让-ang4",
-          "pinyin": "àng"
+          "pinyin": "ràng"
         },
         {
           "kind": "word",
@@ -5849,7 +5849,7 @@
     {
       "id": "g25-2-2.3.3-1-example-2",
       "hanzi": "他汉语说得那么好！",
-      "pinyin": "tā Hànyǔ shuō dé nàme hǎo!",
+      "pinyin": "tā Hànyǔ shuō de nàme hǎo!",
       "tokens": [
         {
           "kind": "word",
@@ -5873,7 +5873,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -6995,7 +6995,7 @@
     {
       "id": "h2-u06-l3-s3",
       "hanzi": "你吃肉吗？",
-      "pinyin": "nǐ chī òu ma?",
+      "pinyin": "nǐ chī ròu ma?",
       "tokens": [
         {
           "kind": "word",
@@ -7013,7 +7013,7 @@
           "kind": "word",
           "text": "肉",
           "wordId": "w-肉-ou4",
-          "pinyin": "òu"
+          "pinyin": "ròu"
         },
         {
           "kind": "word",
@@ -7089,7 +7089,7 @@
     {
       "id": "g25-2-2.6.1-2-example-2",
       "hanzi": "他买了一包肉。",
-      "pinyin": "tā mǎi le yì bāo òu.",
+      "pinyin": "tā mǎi le yì bāo ròu.",
       "tokens": [
         {
           "kind": "word",
@@ -7125,7 +7125,7 @@
           "kind": "word",
           "text": "肉",
           "wordId": "w-肉-ou4",
-          "pinyin": "òu"
+          "pinyin": "ròu"
         },
         {
           "kind": "punct",
@@ -8975,7 +8975,7 @@
     {
       "id": "g25-2-5.4.1-1-example-1",
       "hanzi": "老师说得慢，我听懂了。",
-      "pinyin": "lǎoshī shuō dé màn, wǒ tīng dǒng le.",
+      "pinyin": "lǎoshī shuō de màn, wǒ tīng dǒng le.",
       "tokens": [
         {
           "kind": "word",
@@ -8993,7 +8993,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -9705,7 +9705,7 @@
     {
       "id": "h2-u08-l1-s1",
       "hanzi": "今天是我的生日。",
-      "pinyin": "jīntiān shì wǒ de shēngì.",
+      "pinyin": "jīntiān shì wǒ de shēngrì.",
       "tokens": [
         {
           "kind": "word",
@@ -9735,7 +9735,7 @@
           "kind": "word",
           "text": "生日",
           "wordId": "w-生日-sheng1i4",
-          "pinyin": "shēngì"
+          "pinyin": "shēngrì"
         },
         {
           "kind": "punct",
@@ -14272,13 +14272,13 @@
     {
       "id": "h2-u10-l2-s2",
       "hanzi": "虽然他很高，但是跑得不快。",
-      "pinyin": "suīán tā hěn gāo, dànshì pǎo dé bú kuài.",
+      "pinyin": "suīrán tā hěn gāo, dànshì pǎo de bú kuài.",
       "tokens": [
         {
           "kind": "word",
           "text": "虽然",
           "wordId": "w-虽然-sui1an2",
-          "pinyin": "suīán"
+          "pinyin": "suīrán"
         },
         {
           "kind": "word",
@@ -14318,7 +14318,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -14536,13 +14536,13 @@
     {
       "id": "g25-2-2.9.2-1-example-3",
       "hanzi": "虽然很累，但是很高兴。",
-      "pinyin": "suīán hěn lèi, dànshì hěn gāoxìng.",
+      "pinyin": "suīrán hěn lèi, dànshì hěn gāoxìng.",
       "tokens": [
         {
           "kind": "word",
           "text": "虽然",
           "wordId": "w-虽然-sui1an2",
-          "pinyin": "suīán"
+          "pinyin": "suīrán"
         },
         {
           "kind": "word",
@@ -14593,13 +14593,13 @@
     {
       "id": "g25-2-6.4.2-1-example-1",
       "hanzi": "虽然天气很冷，但是我想出去。",
-      "pinyin": "suīán tiānqì hěn lěng, dànshì wǒ xiǎng chūqù.",
+      "pinyin": "suīrán tiānqì hěn lěng, dànshì wǒ xiǎng chūqù.",
       "tokens": [
         {
           "kind": "word",
           "text": "虽然",
           "wordId": "w-虽然-sui1an2",
-          "pinyin": "suīán"
+          "pinyin": "suīrán"
         },
         {
           "kind": "word",
@@ -14662,13 +14662,13 @@
     {
       "id": "g25-2-6.4.2-1-example-2",
       "hanzi": "虽然他很忙，但是还来了。",
-      "pinyin": "suīán tā hěn máng, dànshì hái lái le.",
+      "pinyin": "suīrán tā hěn máng, dànshì hái lái le.",
       "tokens": [
         {
           "kind": "word",
           "text": "虽然",
           "wordId": "w-虽然-sui1an2",
-          "pinyin": "suīán"
+          "pinyin": "suīrán"
         },
         {
           "kind": "word",
@@ -14731,13 +14731,13 @@
     {
       "id": "g25-2-6.4.2-1-example-3",
       "hanzi": "虽然这个题很多，但是我做完了。",
-      "pinyin": "suīán zhège tí hěn duō, dànshì wǒ zuò wán le.",
+      "pinyin": "suīrán zhège tí hěn duō, dànshì wǒ zuò wán le.",
       "tokens": [
         {
           "kind": "word",
           "text": "虽然",
           "wordId": "w-虽然-sui1an2",
-          "pinyin": "suīán"
+          "pinyin": "suīrán"
         },
         {
           "kind": "word",
@@ -15339,7 +15339,7 @@
     {
       "id": "g25-2-2.10.1-1-example-3",
       "hanzi": "他说得很慢。",
-      "pinyin": "tā shuō dé hěn màn.",
+      "pinyin": "tā shuō de hěn màn.",
       "tokens": [
         {
           "kind": "word",
@@ -15357,7 +15357,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -16825,7 +16825,7 @@
     {
       "id": "h2-u11-l2-s1",
       "hanzi": "我游得没有他快。",
-      "pinyin": "wǒ yóu dé méiyǒu tā kuài.",
+      "pinyin": "wǒ yóu de méiyǒu tā kuài.",
       "tokens": [
         {
           "kind": "word",
@@ -16843,7 +16843,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -16878,7 +16878,7 @@
     {
       "id": "h2-u11-l2-s2",
       "hanzi": "他说得很好。",
-      "pinyin": "tā shuō dé hěn hǎo.",
+      "pinyin": "tā shuō de hěn hǎo.",
       "tokens": [
         {
           "kind": "word",
@@ -16896,7 +16896,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -16925,7 +16925,7 @@
     {
       "id": "h2-u11-l2-s3",
       "hanzi": "她画得比我好。",
-      "pinyin": "tā huà dé bǐ wǒ hǎo.",
+      "pinyin": "tā huà de bǐ wǒ hǎo.",
       "tokens": [
         {
           "kind": "word",
@@ -16943,7 +16943,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "support",
@@ -17019,7 +17019,7 @@
     {
       "id": "g25-2-6.3.4-4-example-1",
       "hanzi": "他比我跑得快。",
-      "pinyin": "tā bǐ wǒ pǎo dé kuài.",
+      "pinyin": "tā bǐ wǒ pǎo de kuài.",
       "tokens": [
         {
           "kind": "word",
@@ -17049,7 +17049,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "word",
@@ -17072,7 +17072,7 @@
     {
       "id": "g25-2-6.3.4-4-example-2",
       "hanzi": "我哥哥游得比我好。",
-      "pinyin": "wǒ gēge yóu dé bǐ wǒ hǎo.",
+      "pinyin": "wǒ gēge yóu de bǐ wǒ hǎo.",
       "tokens": [
         {
           "kind": "word",
@@ -17096,7 +17096,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "support",
@@ -17131,7 +17131,7 @@
     {
       "id": "g25-2-6.3.4-4-example-3",
       "hanzi": "她说汉语说得比我好。",
-      "pinyin": "tā shuō Hànyǔ shuō dé bǐ wǒ hǎo.",
+      "pinyin": "tā shuō Hànyǔ shuō de bǐ wǒ hǎo.",
       "tokens": [
         {
           "kind": "word",
@@ -17161,7 +17161,7 @@
           "kind": "word",
           "text": "得",
           "wordId": "w-得-de2",
-          "pinyin": "dé"
+          "pinyin": "de"
         },
         {
           "kind": "support",
@@ -18696,7 +18696,7 @@
     {
       "id": "g25-2-3.1.2-3-example-2",
       "hanzi": "妈妈让我去买肉。",
-      "pinyin": "māma àng wǒ qù mǎi òu.",
+      "pinyin": "māma ràng wǒ qù mǎi ròu.",
       "tokens": [
         {
           "kind": "word",
@@ -18708,7 +18708,7 @@
           "kind": "word",
           "text": "让",
           "wordId": "w-让-ang4",
-          "pinyin": "àng"
+          "pinyin": "ràng"
         },
         {
           "kind": "word",
@@ -18732,7 +18732,7 @@
           "kind": "word",
           "text": "肉",
           "wordId": "w-肉-ou4",
-          "pinyin": "òu"
+          "pinyin": "ròu"
         },
         {
           "kind": "punct",

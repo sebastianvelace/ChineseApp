@@ -7,7 +7,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
-const { renderSyllable, spokenPinyin, numberedTone } = require("../../lib/sandhi.ts");
+const { renderSyllable, renderWord, spokenPinyin, numberedTone } = require("../../lib/sandhi.ts");
 
 const lexiconPath = new URL("../../content/lexicon/words.json", import.meta.url);
 const lexicon = JSON.parse(readFileSync(lexiconPath, "utf8"));
@@ -38,8 +38,9 @@ function syllablesFor(hanzi, cedictPinyin) {
     const erhua = numbered.endsWith("r") && !/^[a-z]*er\d$/.test(numbered);
     const text = erhua ? chars.slice(at, at + 2).join("") : chars[at];
     at += erhua ? 2 : 1;
-    const marked = numbered.replace("r", "");
-    out.push({ hanzi: text, pinyin: renderSyllable(erhua ? `${marked.replace(/\d$/, (d) => d)}r`.replace(/(\d)r$/, "$1r") : marked), numbered: erhua ? numbered : marked, tone: numberedTone(erhua ? numbered.replace("r", "") : marked), erhua });
+    // Only the erhua "r" at the end goes: 让 rang4 and 日 ri4 keep their initial.
+    const marked = erhua ? numbered.slice(0, -1) : numbered;
+    out.push({ hanzi: text, pinyin: renderSyllable(erhua ? `${marked.replace(/\d$/, (d) => d)}r`.replace(/(\d)r$/, "$1r") : marked), numbered: erhua ? numbered : marked, tone: numberedTone(marked), erhua });
   }
   return out;
 }
@@ -60,14 +61,15 @@ official.forEach((row, index) => {
   const level2 = matches.filter((item) => item.level === "2");
   const source = level2[position] ?? level2[0] ?? matches[position] ?? matches[0];
   const cedict = source?.cedict.split("|")[1]?.match(/\[([^\]]+)\]/)?.[1];
-  // Rows the table cannot tell apart: the verb 过 (row 51) against the particle (row 52), and entries it lacks.
-  const overrides = { 51: "guo4", 52: "guo5" };
+  // Rows the table cannot tell apart: the verb 过 (row 51) against the particle (row 52),
+  // the structural particle 得 (row 36, neutral de, not the verb dé), and entries it lacks.
+  const overrides = { 36: "de5", 51: "guo4", 52: "guo5" };
   const fallbacks = { 面: "mian4", 有时候: "you3 shi2 hou5" };
   const numberedSyllables = overrides[index + 1] ?? cedict ?? fallbacks[hanzi];
   if (!numberedSyllables) throw new Error(`no pinyin for ${hanzi}`);
   const syllables = syllablesFor(hanzi, numberedSyllables);
   const numbered = syllables.map((syllable) => syllable.numbered).join("");
-  const dictionary = syllables.map((syllable) => syllable.pinyin).join("");
+  const dictionary = renderWord(syllables.map((syllable) => syllable.numbered));
   // A support word already taught in HSK 1 with the same reading is the same entry: it only gains its HSK 2 tag.
   const twin = have.find((word) => word.pinyinNumbered === numbered && word.tags?.hsk2025Level === undefined && word.kind === "support");
   if (twin) {

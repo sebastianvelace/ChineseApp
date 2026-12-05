@@ -266,7 +266,7 @@
       "lines": [
         {
           "hanzi": "你的汉语说得很好，你是怎么练习的？",
-          "pinyin": "nǐ de Hànyǔ shuō dé hěn hǎo, nǐ shì zěnme liànxí de?",
+          "pinyin": "nǐ de Hànyǔ shuō de hěn hǎo, nǐ shì zěnme liànxí de?",
           "tokens": [
             {
               "kind": "word",
@@ -296,7 +296,7 @@
               "kind": "word",
               "text": "得",
               "wordId": "w-得-de2",
-              "pinyin": "dé"
+              "pinyin": "de"
             },
             {
               "kind": "word",
@@ -454,7 +454,7 @@
         },
         {
           "hanzi": "你听得懂吗？",
-          "pinyin": "nǐ tīng dé dǒng ma?",
+          "pinyin": "nǐ tīng de dǒng ma?",
           "tokens": [
             {
               "kind": "word",
@@ -472,7 +472,7 @@
               "kind": "word",
               "text": "得",
               "wordId": "w-得-de2",
-              "pinyin": "dé"
+              "pinyin": "de"
             },
             {
               "kind": "word",
@@ -502,7 +502,7 @@
         },
         {
           "hanzi": "慢的听得懂，快的还听不懂。",
-          "pinyin": "màn de tīng dé dǒng, kuài de hái tīng bù dǒng.",
+          "pinyin": "màn de tīng de dǒng, kuài de hái tīng bù dǒng.",
           "tokens": [
             {
               "kind": "word",
@@ -526,7 +526,7 @@
               "kind": "word",
               "text": "得",
               "wordId": "w-得-de2",
-              "pinyin": "dé"
+              "pinyin": "de"
             },
             {
               "kind": "word",
@@ -3732,13 +3732,13 @@
         },
         {
           "hanzi": "虽然下雨，可是我们还是去吧。",
-          "pinyin": "suīán xiàyǔ, kěshì wǒmen háishi qù ba.",
+          "pinyin": "suīrán xiàyǔ, kěshì wǒmen háishi qù ba.",
           "tokens": [
             {
               "kind": "word",
               "text": "虽然",
               "wordId": "w-虽然-sui1an2",
-              "pinyin": "suīán"
+              "pinyin": "suīrán"
             },
             {
               "kind": "word",

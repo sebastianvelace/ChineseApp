@@ -2,7 +2,7 @@ import { createRequire } from "node:module";
 import { walk } from "../content-model.mjs";
 
 const require = createRequire(import.meta.url);
-const { numberedTone, renderSyllable, sandhi, spokenPinyin } = require("../../lib/sandhi.ts");
+const { numberedTone, renderSyllable, renderWord, sandhi, spokenPinyin } = require("../../lib/sandhi.ts");
 
 const punctuation = /[\p{P}\p{Z}]/u;
 const digits = /^\d+$/;
@@ -88,7 +88,7 @@ export function tokenPinyin(tokens, lexicon) {
     if (token.kind === "digits") return token.text;
     const word = lexicon.byId.get(token.wordId ?? token.supportId);
     if (word && !token.variantOf && chunk.every((part, i) => part === group[i].numbered)) return word.pinyin;
-    return chunk.map(renderSyllable).join("");
+    return renderWord(chunk);
   });
 }
 

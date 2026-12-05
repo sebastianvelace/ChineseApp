@@ -764,7 +764,7 @@
             {
               "transcript": {
                 "hanzi": "我用新买的相机在花园里给可爱的小狗拍照。",
-                "pinyin": "wǒ yòng xīn mǎi de xiàngjī zài huāyuán lǐ gěi kěài de xiǎo gǒu pāizhào.",
+                "pinyin": "wǒ yòng xīn mǎi de xiàngjī zài huāyuán lǐ gěi kě'ài de xiǎo gǒu pāizhào.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -830,7 +830,7 @@
                     "kind": "word",
                     "text": "可爱",
                     "wordId": "w-可爱-ke3ai4",
-                    "pinyin": "kěài"
+                    "pinyin": "kě'ài"
                   },
                   {
                     "kind": "word",
@@ -907,13 +907,13 @@
             {
               "transcript": {
                 "hanzi": "虽然今天的数学作业很多，可是他还是认真地完成了。",
-                "pinyin": "suīán jīntiān de shùxué zuòyè hěn duō, kěshì tā háishi rènzhēn dì wánchéng le.",
+                "pinyin": "suīrán jīntiān de shùxué zuòyè hěn duō, kěshì tā háishi rènzhēn dì wánchéng le.",
                 "tokens": [
                   {
                     "kind": "word",
                     "text": "虽然",
                     "wordId": "w-虽然-sui1an2",
-                    "pinyin": "suīán"
+                    "pinyin": "suīrán"
                   },
                   {
                     "kind": "word",
@@ -1421,7 +1421,7 @@
             {
               "transcript": {
                 "hanzi": "这本词典一点儿也不贵，而且讲得特别清楚。",
-                "pinyin": "zhè běn cídiǎn yìdiǎnr yě bú guì, érqiě jiǎng dé tèbié qīngchu.",
+                "pinyin": "zhè běn cídiǎn yìdiǎnr yě bú guì, érqiě jiǎng de tèbié qīngchu.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -1485,7 +1485,7 @@
                     "kind": "word",
                     "text": "得",
                     "wordId": "w-得-de2",
-                    "pinyin": "dé"
+                    "pinyin": "de"
                   },
                   {
                     "kind": "word",
@@ -2490,7 +2490,7 @@
             {
               "transcript": {
                 "hanzi": "你的蓝衬衫真漂亮！谢谢，这是我姐姐送给我的生日礼物。",
-                "pinyin": "nǐ de lán chènshān zhēn piàoliang! xièxie, zhè shì wǒ jiějie sòng gěi wǒ de shēngì lǐwù.",
+                "pinyin": "nǐ de lán chènshān zhēn piàoliang! xièxie, zhè shì wǒ jiějie sòng gěi wǒ de shēngrì lǐwù.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -2594,7 +2594,7 @@
                     "kind": "word",
                     "text": "生日",
                     "wordId": "w-生日-sheng1i4",
-                    "pinyin": "shēngì"
+                    "pinyin": "shēngrì"
                   },
                   {
                     "kind": "word",
@@ -8243,7 +8243,7 @@
             {
               "prompt": {
                 "hanzi": "动物园里的大熊猫可爱极了，大家都给它拍照。",
-                "pinyin": "dòngwùyuán lǐ de dàxióngmāo kěài jí le, dàjiā dōu gěi tā pāizhào.",
+                "pinyin": "dòngwùyuán lǐ de dàxióngmāo kě'ài jí le, dàjiā dōu gěi tā pāizhào.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -8273,7 +8273,7 @@
                     "kind": "word",
                     "text": "可爱",
                     "wordId": "w-可爱-ke3ai4",
-                    "pinyin": "kěài"
+                    "pinyin": "kě'ài"
                   },
                   {
                     "kind": "word",
@@ -8685,7 +8685,7 @@
             {
               "prompt": {
                 "hanzi": "这双黑色的鞋你穿得合适吗？",
-                "pinyin": "zhè shuāng hēisè de xié nǐ chuān dé héshì ma?",
+                "pinyin": "zhè shuāng hēisè de xié nǐ chuān de héshì ma?",
                 "tokens": [
                   {
                     "kind": "word",
@@ -8733,7 +8733,7 @@
                     "kind": "word",
                     "text": "得",
                     "wordId": "w-得-de2",
-                    "pinyin": "dé"
+                    "pinyin": "de"
                   },
                   {
                     "kind": "word",
@@ -11502,13 +11502,13 @@
             {
               "prompt": {
                 "hanzi": "虽然下雨了，可是大家还是高兴地去公园。",
-                "pinyin": "suīán xiàyǔ le, kěshì dàjiā háishi gāoxìng dì qù gōngyuán.",
+                "pinyin": "suīrán xiàyǔ le, kěshì dàjiā háishi gāoxìng dì qù gōngyuán.",
                 "tokens": [
                   {
                     "kind": "word",
                     "text": "虽然",
                     "wordId": "w-虽然-sui1an2",
-                    "pinyin": "suīán"
+                    "pinyin": "suīrán"
                   },
                   {
                     "kind": "word",
@@ -11578,13 +11578,13 @@
               "choices": [
                 {
                   "hanzi": "虽然",
-                  "pinyin": "suīán",
+                  "pinyin": "suīrán",
                   "tokens": [
                     {
                       "kind": "word",
                       "text": "虽然",
                       "wordId": "w-虽然-sui1an2",
-                      "pinyin": "suīán"
+                      "pinyin": "suīrán"
                     }
                   ]
                 },
@@ -12123,7 +12123,7 @@
             {
               "prompt": {
                 "hanzi": "她画画学得真好，大概不久就能是有名的画家了。",
-                "pinyin": "tā huà huà xué dé zhēn hǎo, dàgài bùjiǔ jiù néng shì yǒumíng de huàjiā le.",
+                "pinyin": "tā huà huà xué de zhēn hǎo, dàgài bùjiǔ jiù néng shì yǒumíng de huàjiā le.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -12153,7 +12153,7 @@
                     "kind": "word",
                     "text": "得",
                     "wordId": "w-得-de2",
-                    "pinyin": "dé"
+                    "pinyin": "de"
                   },
                   {
                     "kind": "word",
@@ -12650,7 +12650,7 @@
             {
               "prompt": {
                 "hanzi": "上周王兰感冒了，医生让她多喝热水、每天吃药，还要注意休息。现在她不发烧了，身体舒服多了。",
-                "pinyin": "shàng zhōu Wáng Lán gǎnmào le, yīshēng àng tā duō hē rè shuǐ, měi tiān chī yào, hái yào zhùyì xiūxi. xiànzài tā bù fāshāo le, shēntǐ shūfu duō le.",
+                "pinyin": "shàng zhōu Wáng Lán gǎnmào le, yīshēng ràng tā duō hē rè shuǐ, měi tiān chī yào, hái yào zhùyì xiūxi. xiànzài tā bù fāshāo le, shēntǐ shūfu duō le.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -12696,7 +12696,7 @@
                     "kind": "word",
                     "text": "让",
                     "wordId": "w-让-ang4",
-                    "pinyin": "àng"
+                    "pinyin": "ràng"
                   },
                   {
                     "kind": "word",
@@ -13504,7 +13504,7 @@
             {
               "prompt": {
                 "hanzi": "奶奶家的花园虽然不太大，但是种了很多花和草。每年春天开花的时候，屋子外面非常好看，大家都喜欢来看。",
-                "pinyin": "nǎinai jiā de huāyuán suīán bú tài dà, dànshì zhǒng le hěn duō huā hé cǎo. měi nián chūntiān kāihuā de shíhou, wūzi wàimiàn fēicháng hǎokàn, dàjiā dōu xǐhuan lái kàn.",
+                "pinyin": "nǎinai jiā de huāyuán suīrán bú tài dà, dànshì zhǒng le hěn duō huā hé cǎo. měi nián chūntiān kāihuā de shíhou, wūzi wàimiàn fēicháng hǎokàn, dàjiā dōu xǐhuan lái kàn.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -13534,7 +13534,7 @@
                     "kind": "word",
                     "text": "虽然",
                     "wordId": "w-虽然-sui1an2",
-                    "pinyin": "suīán"
+                    "pinyin": "suīrán"
                   },
                   {
                     "kind": "word",
@@ -16005,13 +16005,13 @@
             {
               "prompt": {
                 "hanzi": "虽然天气很冷，可是太阳出来了，风也不大。",
-                "pinyin": "suīán tiānqì hěn lěng, kěshì tàiyang chūlái le, fēng yě bú dà.",
+                "pinyin": "suīrán tiānqì hěn lěng, kěshì tàiyang chūlái le, fēng yě bú dà.",
                 "tokens": [
                   {
                     "kind": "word",
                     "text": "虽然",
                     "wordId": "w-虽然-sui1an2",
-                    "pinyin": "suīán"
+                    "pinyin": "suīrán"
                   },
                   {
                     "kind": "word",
@@ -19036,7 +19036,7 @@
             {
               "transcript": {
                 "hanzi": "妈妈，明天是姐姐的生日，我们送什么礼物？买条漂亮裙子吧。",
-                "pinyin": "māma, míngtiān shì jiějie de shēngì, wǒmen sòng shénme lǐwù? mǎi tiáo piàoliang qúnzi ba.",
+                "pinyin": "māma, míngtiān shì jiějie de shēngrì, wǒmen sòng shénme lǐwù? mǎi tiáo piàoliang qúnzi ba.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -19076,7 +19076,7 @@
                     "kind": "word",
                     "text": "生日",
                     "wordId": "w-生日-sheng1i4",
-                    "pinyin": "shēngì"
+                    "pinyin": "shēngrì"
                   },
                   {
                     "kind": "punct",
@@ -20609,7 +20609,7 @@
             {
               "transcript": {
                 "hanzi": "你觉得这张老照片怎么样？照得很好看，就是颜色有一点儿旧了。",
-                "pinyin": "nǐ juéde zhè zhāng lǎo zhàopiàn zěnmeyàng? zhào dé hěn hǎokàn, jiù shì yánsè yǒu yìdiǎnr jiù le.",
+                "pinyin": "nǐ juéde zhè zhāng lǎo zhàopiàn zěnmeyàng? zhào de hěn hǎokàn, jiù shì yánsè yǒu yìdiǎnr jiù le.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -20667,7 +20667,7 @@
                     "kind": "word",
                     "text": "得",
                     "wordId": "w-得-de2",
-                    "pinyin": "dé"
+                    "pinyin": "de"
                   },
                   {
                     "kind": "word",
@@ -21546,13 +21546,13 @@
                 },
                 {
                   "hanzi": "让他去银行换钱",
-                  "pinyin": "àng tā qù yínháng huàn qián",
+                  "pinyin": "ràng tā qù yínháng huàn qián",
                   "tokens": [
                     {
                       "kind": "word",
                       "text": "让",
                       "wordId": "w-让-ang4",
-                      "pinyin": "àng"
+                      "pinyin": "ràng"
                     },
                     {
                       "kind": "word",
@@ -23204,7 +23204,7 @@
                 },
                 {
                   "hanzi": "因为他早上吃得太饱了",
-                  "pinyin": "yīnwèi tā zǎoshang chī dé tài bǎo le",
+                  "pinyin": "yīnwèi tā zǎoshang chī de tài bǎo le",
                   "tokens": [
                     {
                       "kind": "word",
@@ -23234,7 +23234,7 @@
                       "kind": "word",
                       "text": "得",
                       "wordId": "w-得-de2",
-                      "pinyin": "dé"
+                      "pinyin": "de"
                     },
                     {
                       "kind": "word",
@@ -23301,7 +23301,7 @@
             {
               "transcript": {
                 "hanzi": "邻居王阿姨昨天做了很多鸡肉饭，还热情地拿了一大碗送来给我们尝一尝。",
-                "pinyin": "línjū Wáng āyí zuótiān zuò le hěn duō jī òu fàn, hái rèqíng dì ná le yí dà wǎn sòng lái gěi wǒmen cháng yì cháng.",
+                "pinyin": "línjū Wáng āyí zuótiān zuò le hěn duō jī ròu fàn, hái rèqíng dì ná le yí dà wǎn sòng lái gěi wǒmen cháng yì cháng.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -23361,7 +23361,7 @@
                     "kind": "word",
                     "text": "肉",
                     "wordId": "w-肉-ou4",
-                    "pinyin": "òu"
+                    "pinyin": "ròu"
                   },
                   {
                     "kind": "word",
@@ -23566,7 +23566,7 @@
                 },
                 {
                   "hanzi": "送鸡肉饭给大家尝",
-                  "pinyin": "sòng jī òu fàn gěi dàjiā cháng",
+                  "pinyin": "sòng jī ròu fàn gěi dàjiā cháng",
                   "tokens": [
                     {
                       "kind": "word",
@@ -23584,7 +23584,7 @@
                       "kind": "word",
                       "text": "肉",
                       "wordId": "w-肉-ou4",
-                      "pinyin": "òu"
+                      "pinyin": "ròu"
                     },
                     {
                       "kind": "word",
@@ -23906,7 +23906,7 @@
               "choices": [
                 {
                   "hanzi": "因为会让生活方便很多",
-                  "pinyin": "yīnwèi huì àng shēnghuó fāngbiàn hěn duō",
+                  "pinyin": "yīnwèi huì ràng shēnghuó fāngbiàn hěn duō",
                   "tokens": [
                     {
                       "kind": "word",
@@ -23924,7 +23924,7 @@
                       "kind": "word",
                       "text": "让",
                       "wordId": "w-让-ang4",
-                      "pinyin": "àng"
+                      "pinyin": "ràng"
                     },
                     {
                       "kind": "word",
@@ -28146,7 +28146,7 @@
             {
               "prompt": {
                 "hanzi": "老师让我们把新词读三遍，记住它们的声音。",
-                "pinyin": "lǎoshī àng wǒmen bǎ xīn cí dú sān biàn, jì zhù tāmen de shēngyīn.",
+                "pinyin": "lǎoshī ràng wǒmen bǎ xīn cí dú sān biàn, jì zhù tāmen de shēngyīn.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -28158,7 +28158,7 @@
                     "kind": "word",
                     "text": "让",
                     "wordId": "w-让-ang4",
-                    "pinyin": "àng"
+                    "pinyin": "ràng"
                   },
                   {
                     "kind": "word",
@@ -28464,7 +28464,7 @@
             {
               "prompt": {
                 "hanzi": "这件绿色上衣虽然很好看，可是对我来说有点儿贵了。",
-                "pinyin": "zhè jiàn lǜsè shàngyī suīán hěn hǎokàn, kěshì duì wǒ lái shuō yǒudiǎnr guì le.",
+                "pinyin": "zhè jiàn lǜsè shàngyī suīrán hěn hǎokàn, kěshì duì wǒ lái shuō yǒudiǎnr guì le.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -28494,7 +28494,7 @@
                     "kind": "word",
                     "text": "虽然",
                     "wordId": "w-虽然-sui1an2",
-                    "pinyin": "suīán"
+                    "pinyin": "suīrán"
                   },
                   {
                     "kind": "word",
@@ -29046,13 +29046,13 @@
                 },
                 {
                   "hanzi": "虽然",
-                  "pinyin": "suīán",
+                  "pinyin": "suīrán",
                   "tokens": [
                     {
                       "kind": "word",
                       "text": "虽然",
                       "wordId": "w-虽然-sui1an2",
-                      "pinyin": "suīán"
+                      "pinyin": "suīrán"
                     }
                   ]
                 }
@@ -30244,7 +30244,7 @@
             {
               "prompt": {
                 "hanzi": "最近我的眼睛经常不舒服，医生检查以后说是因为我每天看手机和电脑的时间太长了，让我多看看树。",
-                "pinyin": "zuìjìn wǒ de yǎnjing jīngcháng bù shūfu, yīshēng jiǎnchá yǐhòu shuō shì yīnwèi wǒ měi tiān kàn shǒujī hé diànnǎo de shíjiān tài cháng le, àng wǒ duō kàn kàn shù.",
+                "pinyin": "zuìjìn wǒ de yǎnjing jīngcháng bù shūfu, yīshēng jiǎnchá yǐhòu shuō shì yīnwèi wǒ měi tiān kàn shǒujī hé diànnǎo de shíjiān tài cháng le, ràng wǒ duō kàn kàn shù.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -30408,7 +30408,7 @@
                     "kind": "word",
                     "text": "让",
                     "wordId": "w-让-ang4",
-                    "pinyin": "àng"
+                    "pinyin": "ràng"
                   },
                   {
                     "kind": "word",
@@ -30448,7 +30448,7 @@
               },
               "question": {
                 "hanzi": "医生让说话的人怎么做？",
-                "pinyin": "yīshēng àng shuōhuà de rén zěnme zuò?",
+                "pinyin": "yīshēng ràng shuōhuà de rén zěnme zuò?",
                 "tokens": [
                   {
                     "kind": "word",
@@ -30460,7 +30460,7 @@
                     "kind": "word",
                     "text": "让",
                     "wordId": "w-让-ang4",
-                    "pinyin": "àng"
+                    "pinyin": "ràng"
                   },
                   {
                     "kind": "word",
@@ -30673,7 +30673,7 @@
             {
               "prompt": {
                 "hanzi": "今年新年，王兰没有坐飞机，就买了高铁票回家过节。虽然需要五个小时，但是很安静，还可以一边看外面一边看书。",
-                "pinyin": "jīnnián xīnnián, Wáng Lán méiyǒu zuò fēijī, jiù mǎi le gāotiě piào huí jiā guòjié. suīán xūyào wǔ gè xiǎoshí, dànshì hěn ānjìng, hái kěyǐ yìbiān kàn wàimiàn yìbiān kàn shū.",
+                "pinyin": "jīnnián xīnnián, Wáng Lán méiyǒu zuò fēijī, jiù mǎi le gāotiě piào huí jiā guòjié. suīrán xūyào wǔ gè xiǎoshí, dànshì hěn ānjìng, hái kěyǐ yìbiān kàn wàimiàn yìbiān kàn shū.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -30775,7 +30775,7 @@
                     "kind": "word",
                     "text": "虽然",
                     "wordId": "w-虽然-sui1an2",
-                    "pinyin": "suīán"
+                    "pinyin": "suīrán"
                   },
                   {
                     "kind": "word",
@@ -31144,7 +31144,7 @@
             {
               "prompt": {
                 "hanzi": "爸爸最近开始学做中国菜，第一个星期做得不太好，可是他一直没有休息，现在做的面条和鸡肉比以前好吃多了。",
-                "pinyin": "bàba zuìjìn kāishǐ xué zuò Zhōngguó cài, dì yī gè xīngqī zuò dé bú tài hǎo, kěshì tā yìzhí méiyǒu xiūxi, xiànzài zuò de miàn tiáo hé jī òu bǐ yǐqián hǎochī duō le.",
+                "pinyin": "bàba zuìjìn kāishǐ xué zuò Zhōngguó cài, dì yī gè xīngqī zuò de bú tài hǎo, kěshì tā yìzhí méiyǒu xiūxi, xiànzài zuò de miàn tiáo hé jī ròu bǐ yǐqián hǎochī duō le.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -31226,7 +31226,7 @@
                     "kind": "word",
                     "text": "得",
                     "wordId": "w-得-de2",
-                    "pinyin": "dé"
+                    "pinyin": "de"
                   },
                   {
                     "kind": "word",
@@ -31330,7 +31330,7 @@
                     "kind": "word",
                     "text": "肉",
                     "wordId": "w-肉-ou4",
-                    "pinyin": "òu"
+                    "pinyin": "ròu"
                   },
                   {
                     "kind": "support",
@@ -32437,7 +32437,7 @@
             {
               "prompt": {
                 "hanzi": "很多时候，事情没有想得那么难。只要你先动手试一试，慢慢做下去，就会发现自己能做好。",
-                "pinyin": "hěn duō shíhou, shìqing méiyǒu xiǎng dé nàme nán. zhǐyào nǐ xiān dòng shǒu shì yí shì, màn màn zuò xiàqù, jiù huì fāxiàn zìjǐ néng zuò hǎo.",
+                "pinyin": "hěn duō shíhou, shìqing méiyǒu xiǎng de nàme nán. zhǐyào nǐ xiān dòng shǒu shì yí shì, màn màn zuò xiàqù, jiù huì fāxiàn zìjǐ néng zuò hǎo.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -32483,7 +32483,7 @@
                     "kind": "word",
                     "text": "得",
                     "wordId": "w-得-de2",
-                    "pinyin": "dé"
+                    "pinyin": "de"
                   },
                   {
                     "kind": "word",
@@ -33767,7 +33767,7 @@
             {
               "transcript": {
                 "hanzi": "秋天到了，天气凉快了，树上的黄色的花也开得很漂亮。",
-                "pinyin": "qiūtiān dào le, tiānqì liángkuai le, shù shàng de huángsè de huā yě kāi dé hěn piàoliang.",
+                "pinyin": "qiūtiān dào le, tiānqì liángkuai le, shù shàng de huángsè de huā yě kāi de hěn piàoliang.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -33865,7 +33865,7 @@
                     "kind": "word",
                     "text": "得",
                     "wordId": "w-得-de2",
-                    "pinyin": "dé"
+                    "pinyin": "de"
                   },
                   {
                     "kind": "word",
@@ -35923,7 +35923,7 @@
             {
               "transcript": {
                 "hanzi": "那家新开的书店虽然不大，但是里面的中文和外语词典都很多。",
-                "pinyin": "nà jiā xīn kāi de shūdiàn suīán bú dà, dànshì lǐmiàn de zhōngwén hé wàiyǔ cídiǎn dōu hěn duō.",
+                "pinyin": "nà jiā xīn kāi de shūdiàn suīrán bú dà, dànshì lǐmiàn de zhōngwén hé wàiyǔ cídiǎn dōu hěn duō.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -35965,7 +35965,7 @@
                     "kind": "word",
                     "text": "虽然",
                     "wordId": "w-虽然-sui1an2",
-                    "pinyin": "suīán"
+                    "pinyin": "suīrán"
                   },
                   {
                     "kind": "word",
@@ -38889,7 +38889,7 @@
               "choices": [
                 {
                   "hanzi": "作业写得好、字很清楚",
-                  "pinyin": "zuòyè xiě dé hǎo, zì hěn qīngchu",
+                  "pinyin": "zuòyè xiě de hǎo, zì hěn qīngchu",
                   "tokens": [
                     {
                       "kind": "word",
@@ -38907,7 +38907,7 @@
                       "kind": "word",
                       "text": "得",
                       "wordId": "w-得-de2",
-                      "pinyin": "dé"
+                      "pinyin": "de"
                     },
                     {
                       "kind": "word",
@@ -38983,7 +38983,7 @@
                 },
                 {
                   "hanzi": "教室被打扫得特别干净",
-                  "pinyin": "jiàoshì bèi dǎsǎo dé tèbié gānjìng",
+                  "pinyin": "jiàoshì bèi dǎsǎo de tèbié gānjìng",
                   "tokens": [
                     {
                       "kind": "word",
@@ -39007,7 +39007,7 @@
                       "kind": "word",
                       "text": "得",
                       "wordId": "w-得-de2",
-                      "pinyin": "dé"
+                      "pinyin": "de"
                     },
                     {
                       "kind": "word",
@@ -43663,7 +43663,7 @@
                 },
                 {
                   "hanzi": "这件衬衫洗完以后干得特别快。",
-                  "pinyin": "zhè jiàn chènshān xǐ wán yǐhòu gān dé tèbié kuài.",
+                  "pinyin": "zhè jiàn chènshān xǐ wán yǐhòu gān de tèbié kuài.",
                   "tokens": [
                     {
                       "kind": "word",
@@ -43711,7 +43711,7 @@
                       "kind": "word",
                       "text": "得",
                       "wordId": "w-得-de2",
-                      "pinyin": "dé"
+                      "pinyin": "de"
                     },
                     {
                       "kind": "word",
@@ -43733,7 +43733,7 @@
                 },
                 {
                   "hanzi": "今天商店里的客人比平时多得多。",
-                  "pinyin": "jīntiān shāngdiàn lǐ de kèrén bǐ píngshí duō dé duō.",
+                  "pinyin": "jīntiān shāngdiàn lǐ de kèrén bǐ píngshí duō de duō.",
                   "tokens": [
                     {
                       "kind": "word",
@@ -43787,7 +43787,7 @@
                       "kind": "word",
                       "text": "得",
                       "wordId": "w-得-de2",
-                      "pinyin": "dé"
+                      "pinyin": "de"
                     },
                     {
                       "kind": "word",
@@ -45275,7 +45275,7 @@
               "choices": [
                 {
                   "hanzi": "这只小狗很可爱，平时也很高兴。",
-                  "pinyin": "zhè zhī xiǎo gǒu hěn kěài, píngshí yě hěn gāoxìng.",
+                  "pinyin": "zhè zhī xiǎo gǒu hěn kě'ài, píngshí yě hěn gāoxìng.",
                   "tokens": [
                     {
                       "kind": "word",
@@ -45305,7 +45305,7 @@
                       "kind": "word",
                       "text": "可爱",
                       "wordId": "w-可爱-ke3ai4",
-                      "pinyin": "kěài"
+                      "pinyin": "kě'ài"
                     },
                     {
                       "kind": "punct",
@@ -45343,7 +45343,7 @@
                 },
                 {
                   "hanzi": "不客气，小狗很可爱，我照顾得也很开心。",
-                  "pinyin": "búkèqi, xiǎo gǒu hěn kěài, wǒ zhàogu dé yě hěn kāixīn.",
+                  "pinyin": "búkèqi, xiǎo gǒu hěn kě'ài, wǒ zhàogu de yě hěn kāixīn.",
                   "tokens": [
                     {
                       "kind": "word",
@@ -45371,7 +45371,7 @@
                       "kind": "word",
                       "text": "可爱",
                       "wordId": "w-可爱-ke3ai4",
-                      "pinyin": "kěài"
+                      "pinyin": "kě'ài"
                     },
                     {
                       "kind": "punct",
@@ -45393,7 +45393,7 @@
                       "kind": "word",
                       "text": "得",
                       "wordId": "w-得-de2",
-                      "pinyin": "dé"
+                      "pinyin": "de"
                     },
                     {
                       "kind": "word",
@@ -45705,7 +45705,7 @@
             {
               "prompt": {
                 "hanzi": "老师让我们把笔记本放进书包里。",
-                "pinyin": "lǎoshī àng wǒmen bǎ bǐjìběn fàng jìn shūbāo lǐ.",
+                "pinyin": "lǎoshī ràng wǒmen bǎ bǐjìběn fàng jìn shūbāo lǐ.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -45717,7 +45717,7 @@
                     "kind": "word",
                     "text": "让",
                     "wordId": "w-让-ang4",
-                    "pinyin": "àng"
+                    "pinyin": "ràng"
                   },
                   {
                     "kind": "word",
@@ -46003,7 +46003,7 @@
             {
               "prompt": {
                 "hanzi": "这个问题很难，我们得好好想一个解决的办法。",
-                "pinyin": "zhège wèntí hěn nán, wǒmen dé hǎo hǎo xiǎng yí gè jiějué de bànfǎ.",
+                "pinyin": "zhège wèntí hěn nán, wǒmen de hǎo hǎo xiǎng yí gè jiějué de bànfǎ.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -46043,7 +46043,7 @@
                     "kind": "word",
                     "text": "得",
                     "wordId": "w-得-de2",
-                    "pinyin": "dé"
+                    "pinyin": "de"
                   },
                   {
                     "kind": "word",
@@ -46490,13 +46490,13 @@
                 },
                 {
                   "hanzi": "虽然",
-                  "pinyin": "suīán",
+                  "pinyin": "suīrán",
                   "tokens": [
                     {
                       "kind": "word",
                       "text": "虽然",
                       "wordId": "w-虽然-sui1an2",
-                      "pinyin": "suīán"
+                      "pinyin": "suīrán"
                     }
                   ]
                 }
@@ -47437,7 +47437,7 @@
               },
               "question": {
                 "hanzi": "爸爸让晚上睡觉前怎么做？",
-                "pinyin": "bàba àng wǎnshang shuìjiào qián zěnme zuò?",
+                "pinyin": "bàba ràng wǎnshang shuìjiào qián zěnme zuò?",
                 "tokens": [
                   {
                     "kind": "word",
@@ -47449,7 +47449,7 @@
                     "kind": "word",
                     "text": "让",
                     "wordId": "w-让-ang4",
-                    "pinyin": "àng"
+                    "pinyin": "ràng"
                   },
                   {
                     "kind": "word",
@@ -48038,7 +48038,7 @@
             {
               "prompt": {
                 "hanzi": "以前哥哥不喜欢吃水果，每天只爱吃肉和面条；后来他听医生的话开始多吃新鲜水果和菜，现在身体比以前好多了。",
-                "pinyin": "yǐqián gēge bù xǐhuan chī shuǐguǒ, měi tiān zhī ài chī òu hé miàn tiáo; hòulái tā tīng yīshēng dehuà kāishǐ duō chī xīnxiān shuǐguǒ hé cài, xiànzài shēntǐ bǐ yǐqián hǎoduō le.",
+                "pinyin": "yǐqián gēge bù xǐhuan chī shuǐguǒ, měi tiān zhī ài chī ròu hé miàn tiáo; hòulái tā tīng yīshēng dehuà kāishǐ duō chī xīnxiān shuǐguǒ hé cài, xiànzài shēntǐ bǐ yǐqián hǎoduō le.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -48114,7 +48114,7 @@
                     "kind": "word",
                     "text": "肉",
                     "wordId": "w-肉-ou4",
-                    "pinyin": "òu"
+                    "pinyin": "ròu"
                   },
                   {
                     "kind": "word",
@@ -48329,7 +48329,7 @@
                 },
                 {
                   "hanzi": "变得更胖、更容易累",
-                  "pinyin": "biàn dé gèng pàng, gèng róngyì lèi",
+                  "pinyin": "biàn de gèng pàng, gèng róngyì lèi",
                   "tokens": [
                     {
                       "kind": "word",
@@ -48341,7 +48341,7 @@
                       "kind": "word",
                       "text": "得",
                       "wordId": "w-得-de2",
-                      "pinyin": "dé"
+                      "pinyin": "de"
                     },
                     {
                       "kind": "word",
@@ -48469,7 +48469,7 @@
             {
               "prompt": {
                 "hanzi": "昨天下午公司开会，经理说从下个月起，每周五下午都可以让新同事多问问题，帮助他们更快习惯这里的工作。",
-                "pinyin": "zuótiān xiàwǔ gōngsī kāihuì, jīnglǐ shuō cóng xià gè yuè qǐ, měi zhōu wǔ xiàwǔ dōu kěyǐ àng xīn tóngshì duō wèn wèntí, bāngzhù tāmen gèng kuài xíguàn zhèlǐ de gōngzuò.",
+                "pinyin": "zuótiān xiàwǔ gōngsī kāihuì, jīnglǐ shuō cóng xià gè yuè qǐ, měi zhōu wǔ xiàwǔ dōu kěyǐ ràng xīn tóngshì duō wèn wèntí, bāngzhù tāmen gèng kuài xíguàn zhèlǐ de gōngzuò.",
                 "tokens": [
                   {
                     "kind": "word",
@@ -48585,7 +48585,7 @@
                     "kind": "word",
                     "text": "让",
                     "wordId": "w-让-ang4",
-                    "pinyin": "àng"
+                    "pinyin": "ràng"
                   },
                   {
                     "kind": "word",
@@ -48766,13 +48766,13 @@
                 },
                 {
                   "hanzi": "让同事们喝咖啡",
-                  "pinyin": "àng tóngshì men hē kāfēi",
+                  "pinyin": "ràng tóngshì men hē kāfēi",
                   "tokens": [
                     {
                       "kind": "word",
                       "text": "让",
                       "wordId": "w-让-ang4",
-                      "pinyin": "àng"
+                      "pinyin": "ràng"
                     },
                     {
                       "kind": "word",
@@ -50505,7 +50505,7 @@
             {
               "prompt": {
                 "hanzi": "小狗的耳朵长长的，非常可爱。",
-                "pinyin": "xiǎo gǒu de ěrduo cháng cháng de, fēicháng kěài.",
+                "pinyin": "xiǎo gǒu de ěrduo cháng cháng de, fēicháng kě'ài.",
                 "tokens": [
                   {
                     "kind": "support",
@@ -50557,7 +50557,7 @@
                     "kind": "word",
                     "text": "可爱",
                     "wordId": "w-可爱-ke3ai4",
-                    "pinyin": "kěài"
+                    "pinyin": "kě'ài"
                   },
                   {
                     "kind": "punct",

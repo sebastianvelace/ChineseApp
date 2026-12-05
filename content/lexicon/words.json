@@ -27118,15 +27118,15 @@
       "kind": "hsk",
       "hanzi": "得",
       "trad": "得",
-      "pinyin": "dé",
-      "pinyinNumbered": "de2",
-      "pinyinSpoken": "dé",
+      "pinyin": "de",
+      "pinyinNumbered": "de5",
+      "pinyinSpoken": "de",
       "syllables": [
         {
           "hanzi": "得",
-          "pinyin": "dé",
-          "numbered": "de2",
-          "tone": 2,
+          "pinyin": "de",
+          "numbered": "de5",
+          "tone": 5,
           "erhua": false
         }
       ],
@@ -31099,14 +31099,14 @@
       "kind": "hsk",
       "hanzi": "让",
       "trad": "讓",
-      "pinyin": "àng",
-      "pinyinNumbered": "ang4",
-      "pinyinSpoken": "àng",
+      "pinyin": "ràng",
+      "pinyinNumbered": "rang4",
+      "pinyinSpoken": "ràng",
       "syllables": [
         {
           "hanzi": "让",
-          "pinyin": "àng",
-          "numbered": "ang4",
+          "pinyin": "ràng",
+          "numbered": "rang4",
           "tone": 4,
           "erhua": false
         }
@@ -31142,14 +31142,14 @@
       "kind": "hsk",
       "hanzi": "肉",
       "trad": "肉",
-      "pinyin": "òu",
-      "pinyinNumbered": "ou4",
-      "pinyinSpoken": "òu",
+      "pinyin": "ròu",
+      "pinyinNumbered": "rou4",
+      "pinyinSpoken": "ròu",
       "syllables": [
         {
           "hanzi": "肉",
-          "pinyin": "òu",
-          "numbered": "ou4",
+          "pinyin": "ròu",
+          "numbered": "rou4",
           "tone": 4,
           "erhua": false
         }
@@ -31435,9 +31435,9 @@
       "kind": "hsk",
       "hanzi": "生日",
       "trad": "生日",
-      "pinyin": "shēngì",
-      "pinyinNumbered": "sheng1i4",
-      "pinyinSpoken": "shēngì",
+      "pinyin": "shēngrì",
+      "pinyinNumbered": "sheng1ri4",
+      "pinyinSpoken": "shēngrì",
       "syllables": [
         {
           "hanzi": "生",
@@ -31448,8 +31448,8 @@
         },
         {
           "hanzi": "日",
-          "pinyin": "ì",
-          "numbered": "i4",
+          "pinyin": "rì",
+          "numbered": "ri4",
           "tone": 4,
           "erhua": false
         }
@@ -31864,9 +31864,9 @@
       "kind": "hsk",
       "hanzi": "虽然",
       "trad": "雖然",
-      "pinyin": "suīán",
-      "pinyinNumbered": "sui1an2",
-      "pinyinSpoken": "suīán",
+      "pinyin": "suīrán",
+      "pinyinNumbered": "sui1ran2",
+      "pinyinSpoken": "suīrán",
       "syllables": [
         {
           "hanzi": "虽",
@@ -31877,8 +31877,8 @@
         },
         {
           "hanzi": "然",
-          "pinyin": "án",
-          "numbered": "an2",
+          "pinyin": "rán",
+          "numbered": "ran2",
           "tone": 2,
           "erhua": false
         }
@@ -46329,9 +46329,9 @@
       "kind": "hsk",
       "hanzi": "可爱",
       "trad": "可愛",
-      "pinyin": "kěài",
+      "pinyin": "kě'ài",
       "pinyinNumbered": "ke3ai4",
-      "pinyinSpoken": "kěài",
+      "pinyinSpoken": "kě'ài",
       "syllables": [
         {
           "hanzi": "可",
@@ -53395,9 +53395,9 @@
       "kind": "hsk",
       "hanzi": "喜爱",
       "trad": "喜愛",
-      "pinyin": "xǐài",
+      "pinyin": "xǐ'ài",
       "pinyinNumbered": "xi3ai4",
-      "pinyinSpoken": "xǐài",
+      "pinyinSpoken": "xǐ'ài",
       "syllables": [
         {
           "hanzi": "喜",

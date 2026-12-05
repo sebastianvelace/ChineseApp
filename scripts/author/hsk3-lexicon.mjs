@@ -7,7 +7,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
-const { renderSyllable, spokenPinyin, numberedTone } = require("../../lib/sandhi.ts");
+const { renderSyllable, renderWord, spokenPinyin, numberedTone } = require("../../lib/sandhi.ts");
 
 const lexiconPath = new URL("../../content/lexicon/words.json", import.meta.url);
 const lexicon = JSON.parse(readFileSync(lexiconPath, "utf8"));
@@ -67,7 +67,7 @@ official.forEach((row, index) => {
   if (!numberedSyllables) throw new Error(`no pinyin for ${hanzi}`);
   const syllables = syllablesFor(hanzi, numberedSyllables);
   const numbered = syllables.map((syllable) => syllable.numbered).join("");
-  const dictionary = syllables.map((syllable) => syllable.pinyin).join("");
+  const dictionary = renderWord(syllables.map((syllable) => syllable.numbered));
   // A support word already taught in HSK 1 with the same reading is the same entry: it only gains its HSK 2 tag.
   const twin = have.find((word) => word.pinyinNumbered === numbered && word.tags?.hsk2025Level === undefined && word.kind === "support");
   if (twin) {
