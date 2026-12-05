@@ -107,15 +107,15 @@ export function SiteFooter({ t }: { t: (key: string) => string }) {
           <p className="handscroll-title flex items-center gap-2.5 text-2xl"><LessonSeal /> Hanlu</p>
           <p className="mt-1 max-w-xs">{t("landing.footer")}</p>
         </div>
-        <nav className="grid grid-cols-2 gap-x-10 gap-y-2" aria-label={t("footer.label")}>
-          <Link href="/app" className="hover:text-ink">{t("footer.app")}</Link>
-          <Link href="/privacy" className="hover:text-ink">{t("footer.privacy")}</Link>
-          <Link href="/app/login" className="hover:text-ink">{t("login.cta")}</Link>
-          <Link href="/terms" className="hover:text-ink">{t("footer.terms")}</Link>
-          <a href={REPO_URL} className="inline-flex items-center gap-1.5 hover:text-ink" rel="noopener">
+        <nav className="grid grid-cols-2 gap-x-10" aria-label={t("footer.label")}>
+          <Link href="/app" className="py-2 hover:text-ink">{t("footer.app")}</Link>
+          <Link href="/privacy" className="py-2 hover:text-ink">{t("footer.privacy")}</Link>
+          <Link href="/app/login" className="py-2 hover:text-ink">{t("login.cta")}</Link>
+          <Link href="/terms" className="py-2 hover:text-ink">{t("footer.terms")}</Link>
+          <a href={REPO_URL} className="inline-flex items-center gap-1.5 py-2 hover:text-ink" rel="noopener">
             <GitHubMark size={14} /> GitHub
           </a>
-          <a href={`${REPO_URL}/issues`} className="hover:text-ink" rel="noopener">{t("footer.contact")}</a>
+          <a href={`${REPO_URL}/issues`} className="py-2 hover:text-ink" rel="noopener">{t("footer.contact")}</a>
         </nav>
       </div>
       <p className="mx-auto mt-8 w-full max-w-5xl text-xs">© 2026 Hanlu · MIT</p>

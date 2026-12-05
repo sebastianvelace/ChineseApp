@@ -416,7 +416,7 @@ export function Player({
         <p className="text-sm font-semibold tabular-nums text-muted md:text-base">{reviewing ? `${reviewDone}/${reviewTotal}` : `${progress.mastered}/${progress.planned}`}</p>
       </div>
       <VoiceNotice />
-      <p className="mb-4 text-sm font-medium text-muted md:text-base">{reviewing ? <span className="font-semibold text-ink"><span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-gold align-middle" aria-hidden />{t("lesson.reviewPhase")} · </span> : null}{title}</p>
+      <h1 className="mb-4 text-sm font-medium text-muted md:text-base">{reviewing ? <span className="font-semibold text-ink"><span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-gold align-middle" aria-hidden />{t("lesson.reviewPhase")} · </span> : null}{title}</h1>
       <div className="flex-1">
         {silent && current.item.type === "tone" ? (
           <p role="note" className="rounded-2xl bg-secondary-soft px-4 py-3 text-base text-secondary-strong md:text-lg">{t("audio.skipListening")}</p>

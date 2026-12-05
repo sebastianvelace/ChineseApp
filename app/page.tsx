@@ -1,8 +1,11 @@
+import type { Metadata } from "next";
 import { Landing } from "@/components/Landing";
 import { allUnits, trackById } from "@/lib/content";
 import { allGrammarPoints } from "@/lib/grammar";
 import { loadCourseText } from "@/lib/course-text";
 import { allReadings, getReading } from "@/lib/readings";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default async function Home() {
   await loadCourseText();

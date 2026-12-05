@@ -77,7 +77,7 @@ export function StreakCard({ streak, freezes, weekDates, activeDays, locale }: {
           return (
             <li key={date} className="flex flex-1 flex-col items-center gap-1 text-xs text-muted">
               <span>{label}</span>
-              <span className={`h-6 w-6 rounded-sm border-2 ${on ? "border-progress-ink bg-progress" : "border-line bg-paper-sunken"}`} aria-label={on ? t("streak.dayOn") : t("streak.dayOff")} />
+              <span role="img" className={`h-6 w-6 rounded-sm border-2 ${on ? "border-progress-ink bg-progress" : "border-line bg-paper-sunken"}`} aria-label={on ? t("streak.dayOn") : t("streak.dayOff")} />
             </li>
           );
         })}

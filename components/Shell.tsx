@@ -40,9 +40,10 @@ export function Shell({ children }: { children: React.ReactNode }) {
   if (path === "/" || path === "/privacy" || path === "/terms") return <>{children}</>;
   return (
     <div className="min-h-full bg-paper text-ink">
+      <a href="#content" className="sr-only z-50 rounded-xl bg-button px-4 py-3 font-semibold text-on-button focus:not-sr-only focus:fixed focus:top-3 focus:left-3">{t("a11y.skip")}</a>
       {/* Desktop: nav on the left, a readable centre column, progress on the right (xl). */}
       <div className={wide && !hide ? `min-h-full w-full pb-[calc(6rem+env(safe-area-inset-bottom))] short:pb-[calc(4.5rem+env(safe-area-inset-bottom))] lg:pb-10 lg:pl-56 xl:pr-80` : "mx-auto min-h-full w-full max-w-[480px] md:max-w-[700px] lg:max-w-[780px]"}>
-        <div className={wide && !hide ? "mx-auto w-full max-w-[480px] md:max-w-[680px] lg:max-w-[760px]" : ""}>
+        <div id="content" tabIndex={-1} className={wide && !hide ? "mx-auto w-full max-w-[480px] md:max-w-[680px] lg:max-w-[760px] outline-none" : "outline-none"}>
           {hide ? null : <GoalCelebration />}
           {saveError ? <p className="px-5 pt-4 text-base font-semibold text-danger">{t("error.save")}</p> : null}
           {online === false && !hide ? <p className="px-5 pt-4 text-base font-semibold text-muted">{t("offline.banner")}</p> : null}
