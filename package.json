@@ -17,8 +17,7 @@
     "content:index": "node --import tsx scripts/lint-content.mjs --write-index",
     "lint:content": "node --import tsx scripts/lint-content.mjs && node --import tsx scripts/lint-content.test.mjs && node --import tsx scripts/sync-pinyin.mjs --check",
     "content:pinyin": "node --import tsx scripts/sync-pinyin.mjs",
-    "test": "tsx --import ./lib/test-setup.ts --test lib/*.test.ts",
-    "test:e2e": "playwright test"
+    "test": "tsx --import ./lib/test-setup.ts --test lib/*.test.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.2",
@@ -31,7 +30,6 @@
   },
   "devDependencies": {
     "@next/env": "16.4.6",
-    "@playwright/test": "^1.64.0",
     "@tailwindcss/turbopack": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

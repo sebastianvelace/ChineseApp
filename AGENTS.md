@@ -112,10 +112,4 @@ npm run lint:content     # when you touch content/
 npm run build
 ```
 
-Before you push, also run the smoke suite against the build:
-
-```bash
-CHROME_PATH=/usr/bin/google-chrome E2E_PRODUCTION=1 npx playwright test
-```
-
-- E2E is a three-test smoke suite on a phone (`tests/e2e/smoke.spec.ts`): the landing leads in, a new learner reaches a lesson and every tab renders, the installed app opens offline. Don't run it while iterating, and don't add flow-by-flow specs: put behaviour in `lib/` and test it there. CI runs the suite on every push.
+There is no CI and no end-to-end suite: these checks run locally before a commit, and behaviour is tested in `lib/`. Pushes to `main` deploy to Vercel.

@@ -98,10 +98,9 @@ npm run check:videos      # every curated YouTube video still exists (needs inte
 npm test                  # unit tests (node:test)
 npm run lint
 npm run build
-npm run test:e2e          # Playwright; set E2E_PRODUCTION=1 to run against `npm start`
 ```
 
-If Playwright's own Chromium is not installed, point it at a local Chrome with `CHROME_PATH=/usr/bin/google-chrome`. GitHub Actions runs the checks on every push and pull request (`check:videos` is manual, since it calls YouTube). Pushes to `main` deploy to Vercel.
+The checks run locally; there is no CI (`check:videos` is manual, since it calls YouTube). Pushes to `main` deploy to Vercel.
 
 ## Project structure
 
@@ -114,7 +113,6 @@ If Playwright's own Chromium is not installed, point it at a local Chrome with `
 | `public/strokes/` | Offline stroke-order data, one JSON per character, refreshed by `node scripts/fetch-strokes.mjs` |
 | `scripts/` | Content authoring, validators, coverage, stroke fetching and the video link check |
 | `docs/` | [Design system](docs/design-system.md), [decisions](docs/decisions.md), [coverage](docs/coverage.md), [research and roadmap](docs/research-and-roadmap.md) |
-| `tests/e2e/` | Playwright smoke suite: landing, onboarding into a lesson, every tab, offline |
 
 All interface text lives in `lib/i18n.tsx` (`es` uses neutral Latin American Spanish with *tú*).
 

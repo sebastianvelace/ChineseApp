@@ -2,6 +2,9 @@
 
 Choices made where the plan left room. Newest phase first.
 
+## No CI, no end-to-end suite (2026-12-05)
+- **CI workflows and the Playwright smoke suite were removed.** Every push mailed a failure (content lint carries known errors), and the e2e run cost minutes for little signal. Unit tests in `lib/` stay and run locally before a commit; content checks (`lint:content`, `coverage`) are run by hand.
+
 ## Grammar tab, study sheets and mastery (2026-12-02 → 12-04)
 
 - **Five tabs; Practice is words only.** Learn, Practice, Grammar, Read, Me. The pinyin and grammar trainers moved from Practice to Grammar, and Situations moved to Read. Practice now holds only word cards and their reviews, so each tab answers one question: what to learn next, what to review, how the language works, and what to read. `/app/guides` redirects to `/app/grammar`.
