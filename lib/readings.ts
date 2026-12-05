@@ -74,16 +74,22 @@ export function knownRatio(reading: Reading, known: ReadonlySet<string>): number
 }
 
 const OPENING = /^[“‘「『（《【(]+$/;
+/** Titles that read as one with the name before them: 王老师, 李先生. */
+const TITLES = new Set(["老师", "先生", "小姐", "女士", "同学", "医生", "大夫", "老板", "经理", "校长", "太太", "阿姨", "叔叔"]);
 
 /**
  * Groups tokens into unbreakable runs so a line never starts with closing punctuation
  * or ends with an opening quote: each word carries the opening marks before it and the closing marks after it.
+ * A name followed by a title (王 + 老师) stays on one line too.
  */
 export function lineGroups<T extends { kind: string; text: string }>(tokens: readonly T[]): T[][] {
   const groups: T[][] = [];
   let pending: T[] = [];
   for (const token of tokens) {
-    if (token.kind !== "punct") {
+    const last = groups.at(-1);
+    if (token.kind !== "punct" && !pending.length && last && TITLES.has(token.text) && isName(last[last.length - 1].text)) {
+      last.push(token);
+    } else if (token.kind !== "punct") {
       groups.push([...pending, token]);
       pending = [];
     } else if (OPENING.test(token.text)) {

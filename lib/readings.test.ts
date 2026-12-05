@@ -82,6 +82,8 @@ test("line groups keep punctuation on the word it belongs to", () => {
   const texts = (groups: { text: string }[][]) => groups.map((group) => group.map((token) => token.text).join(""));
   assert.deepEqual(texts(lineGroups([word("再见"), punct("！")])), ["再见！"]);
   assert.deepEqual(texts(lineGroups([word("他"), word("说"), punct("："), punct("“"), word("好"), punct("。"), punct("”")])), ["他", "说：", "“好。”"]);
+  assert.deepEqual(texts(lineGroups([word("我"), word("是"), word("王"), word("老师"), punct("。")])), ["我", "是", "王老师。"]);
+  assert.deepEqual(texts(lineGroups([word("李明"), punct("："), word("老师"), punct("，")])), ["李明：", "老师，"]);
   assert.deepEqual(texts(lineGroups([punct("“"), word("你"), punct("”")])), ["“你”"]);
   for (const reading of allReadings()) {
     for (const sentence of reading.sentences) assert.equal(texts(lineGroups(sentence.tokens)).join(""), sentence.hanzi, sentence.id);
