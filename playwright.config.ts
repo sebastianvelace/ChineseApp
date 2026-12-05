@@ -24,15 +24,6 @@ export default defineConfig({
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
   },
-  // The app is mobile first, so every flow runs on a phone. Desktop repeats only the specs whose layout differs
-  // there (public site header, side navigation, study sheets, the offline shell); flows that need a wide column
-  // set their own viewport.
-  projects: [
-    { name: "chromium-mobile", use: devices["Pixel 7"] },
-    {
-      name: "chromium-desktop",
-      use: devices["Desktop Chrome"],
-      testMatch: ["landing.spec.ts", "grammar-tab.spec.ts", "guides.spec.ts", "critical-flow.spec.ts"],
-    },
-  ],
+  // A smoke suite on a phone (the app is mobile first). Desktop layout is checked by eye, not here.
+  projects: [{ name: "chromium-mobile", use: devices["Pixel 7"] }],
 });

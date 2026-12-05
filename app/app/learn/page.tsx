@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { HANDSCROLL_LANDSCAPES, HandscrollUnit, LessonSeal } from "@/components/Handscroll";
 import { AchievementBanner, DailyQuests } from "@/components/Goals";
-import { ProgressBar } from "@/components/ui";
+import { Card, ProgressBar } from "@/components/ui";
 import { useAccount } from "@/lib/account";
 import { useState, useSyncExternalStore } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -22,7 +22,8 @@ import { activeHskLevelFor, resumeTarget, unitLockReason, unitState, unitUnlocke
 import { wordCounts } from "@/lib/word-counts";
 import { GoalLine } from "@/components/GoalCard";
 import { HskRings } from "@/components/HskRing";
-import { SideRail } from "@/components/SideRail";
+import { RailCards, SideRail } from "@/components/SideRail";
+import { RailDrawer } from "@/components/RailDrawer";
 import { WeakWordsCard } from "@/components/WeakWordsCard";
 
 export default function LearnPage() {
@@ -66,19 +67,46 @@ export default function LearnPage() {
     }
     openOffline(event, href);
   }
+  const saveLink = (className: string) => account.status === "guest" ? (
+    <Link href="/app/login" className={`pressable min-h-10 items-center gap-1.5 rounded-full bg-secondary-soft px-3 text-sm font-semibold text-secondary-strong ${className}`}>
+      <CloudUpload size={16} aria-hidden /> {t("login.save")}
+    </Link>
+  ) : null;
+  const levelLocked = (level: 1 | 2 | 3) => (level === 2 && !hsk2Unlocked) || (level === 3 && !hsk3Unlocked);
+  const pathPicker = (
+    <Card>
+      <p className="font-bold">{t("track.choose")}</p>
+      <div className="mt-3 grid grid-cols-2 gap-2" role="group" aria-label={t("track.choose")}>
+        {(["hsk", "everyday"] as const).map((value) => (
+          <button key={value} type="button" data-drawer-close aria-pressed={track === value} className={`min-h-10 rounded-full border text-sm font-semibold ${track === value ? "border-button bg-button text-on-button" : "border-line bg-surface"}`} onClick={() => setTrack(value)}>
+            {t(value === "hsk" ? "track.hsk" : "track.everyday")}
+          </button>
+        ))}
+      </div>
+      {track === "hsk" && availableHskLevels.length > 1 ? (
+        <div className="mt-2 grid grid-cols-3 gap-2" role="group" aria-label={t("hsk.chooseLevel")}>
+          {availableHskLevels.map((level) => (
+            <button key={level} type="button" data-drawer-close aria-pressed={activeHskLevel === level} className={`inline-flex min-h-10 items-center justify-center gap-1 rounded-full border text-sm font-semibold ${activeHskLevel === level ? "border-secondary bg-secondary-soft text-secondary-strong" : "border-line bg-surface text-muted"}`} onClick={() => setPickedLevel(level)}>
+              {levelLocked(level) ? <Lock size={13} aria-hidden /> : null}{t("hsk.levelTab", { level })}
+            </button>
+          ))}
+        </div>
+      ) : null}
+      {trackById(track)?.description ? <p className="mt-3 text-sm text-muted">{trackById(track)?.description?.[locale]}</p> : null}
+    </Card>
+  );
   return (
     <main className="px-5 py-6">
       <header className="flex items-center justify-between gap-3">
         <h1 className="flex items-center gap-2 text-3xl"><LessonSeal />{t("nav.learn")}</h1>
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2">
           <p className="text-sm font-semibold text-muted">
             {streak > 0 ? <span className="inline-flex items-center gap-1"><Flame size={16} className="text-progress-ink" aria-hidden /> {streak}</span> : null} <GoalLine />
           </p>
-          {account.status === "guest" ? (
-            <Link href="/app/login" className="pressable inline-flex min-h-10 items-center gap-1.5 rounded-full bg-secondary-soft px-3 text-sm font-semibold text-secondary-strong">
-              <CloudUpload size={16} aria-hidden /> {t("login.save")}
-            </Link>
-          ) : null}
+          {saveLink("hidden xl:inline-flex")}
+          <RailDrawer>
+            <RailCards top={<>{saveLink("flex")}{pathPicker}</>} afterLevel={exams} review={false} />
+          </RailDrawer>
         </div>
       </header>
       <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-line">
@@ -115,52 +143,23 @@ export default function LearnPage() {
           </div>
         </div>
         <div className="handscroll-hero-footer">
-          <div>
-            <p className="text-sm font-extrabold">{t(firstTime ? "today.startTitle" : "today.title")}</p>
-            <p className="mt-0.5 text-sm text-muted">{t("today.words", { count: counts.seen })}</p>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            {next ? (
-              <Link href={next.href} className="handscroll-resume pressable" onClick={(event) => resume(event, next.href)}>
-                <span>{t(firstTime ? "intro.start" : "lesson.continue")} <span className="font-semibold">· {nextLabel}</span></span>
-                <ArrowRight size={18} className="shrink-0" aria-hidden />
+          <p className="text-sm font-extrabold">{t(firstTime ? "today.startTitle" : "today.title")} <span className="font-semibold text-muted">· {t("today.words", { count: counts.seen })}</span></p>
+          <div className="next-actions">
+            {due ? (
+              <Link href="/app/practice/session" data-lead onClick={(event) => openOffline(event, "/app/practice/session")} aria-label={`${t("today.review")}: ${t("today.reviewCount", { count: due })}`} className="next-action pressable">
+                {t("today.review")}
+                <span className="next-action-count" aria-hidden>{due}</span>
               </Link>
             ) : null}
-            {due ? (
-              <Link href="/app/practice/session" onClick={(event) => openOffline(event, "/app/practice/session")} aria-label={`${t("today.review")}: ${t("today.reviewCount", { count: due })}`} className="pressable inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm font-bold text-secondary hover:bg-secondary-soft xl:hidden">
-                {t("today.review")}
-                <span className="min-w-6 rounded-full bg-secondary px-1.5 text-center text-xs leading-5 text-on-accent tabular-nums" aria-hidden>{due}</span>
+            {next ? (
+              <Link href={next.href} data-lead={due ? undefined : ""} className="next-action pressable" onClick={(event) => resume(event, next.href)}>
+                <span className="whitespace-nowrap">{t(firstTime ? "intro.start" : "lesson.continue")}<span className="hidden font-semibold min-[440px]:inline"> · {nextLabel}</span></span>
+                <ArrowRight size={18} className="shrink-0" aria-hidden />
               </Link>
             ) : null}
           </div>
         </div>
       </section>
-      <div className="mt-4 grid grid-cols-2 gap-2" role="group" aria-label={t("track.choose")}>
-        <button type="button" aria-pressed={track === "hsk"} className={`min-h-11 rounded-full border font-semibold ${track === "hsk" ? "border-button bg-button text-on-button" : "border-line bg-surface"}`} onClick={() => setTrack("hsk")}>
-          {t("track.hsk")}
-        </button>
-        <button type="button" aria-pressed={track === "everyday"} className={`min-h-11 rounded-full border font-semibold ${track === "everyday" ? "border-button bg-button text-on-button" : "border-line bg-surface"}`} onClick={() => setTrack("everyday")}>
-          {t("track.everyday")}
-        </button>
-      </div>
-      {trackById(track)?.description ? <p className="mt-2 px-1 text-sm text-muted">{trackById(track)?.description?.[locale]}</p> : null}
-      {track === "hsk" && availableHskLevels.length > 1 ? (
-        <div className={`mt-3 grid gap-2 ${availableHskLevels.length === 3 ? "grid-cols-3" : "grid-cols-2"}`} role="group" aria-label={t("hsk.chooseLevel")}>
-          {availableHskLevels.map((level) => (
-            <button
-              key={level}
-              type="button"
-              data-landscape-level={level}
-              aria-pressed={activeHskLevel === level}
-              className={`min-h-10 rounded-full border text-sm font-semibold ${activeHskLevel === level ? "border-secondary bg-secondary-soft text-secondary-strong" : "border-line bg-surface text-muted"}`}
-              onClick={() => setPickedLevel(level)}
-            >
-              <span className="landscape-mark mr-1.5" aria-hidden />{t("hsk.levelTab", { level })}
-            </button>
-          ))}
-        </div>
-      ) : null}
-      {exams ? <div className="mt-2 flex justify-end xl:hidden">{exams}</div> : null}
       {scrollUnit ? <HandscrollUnit unit={scrollUnit} onMissing={() => setBlocked(true)} /> : null}
       {track === "hsk" && activeHskLevel === 2 && !hsk2Unlocked ? (
         <section className="mt-4 rounded-2xl border-2 border-dashed border-secondary/40 bg-surface p-4" data-hsk2-softlock>
@@ -261,7 +260,7 @@ export default function LearnPage() {
           );
         })}
       </ol>
-      <SideRail afterLevel={exams} />
+      <SideRail top={pathPicker} afterLevel={exams} review={false} />
     </main>
   );
 }

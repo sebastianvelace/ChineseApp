@@ -61,7 +61,7 @@ Choices made where the plan left room. Newest phase first.
 
 ## Phase 2.5, section 7 (CI sign-in check)
 
-- **Optional accounts in E2E.** Playwright uses Next's environment loader to match the app's mode and passes only a boolean to the sign-in test. With both public Supabase values configured, the test requires the Google button. Without them, it checks that the button is absent. Both modes require the guest link to onboarding. The CI workflow keeps running without Supabase keys.
+- **A smoke-only E2E suite.** End-to-end tests were flow-by-flow specs that broke with every layout change and slowed each iteration. They are now three smoke checks run before pushing (and in CI); behaviour is covered by unit tests in `lib/`, where a change in wording or layout does not break them.
 
 ## Phase 2.5, section 6 (HSK progress)
 

@@ -114,7 +114,7 @@ If Playwright's own Chromium is not installed, point it at a local Chrome with `
 | `public/strokes/` | Offline stroke-order data, one JSON per character, refreshed by `node scripts/fetch-strokes.mjs` |
 | `scripts/` | Content authoring, validators, coverage, stroke fetching and the video link check |
 | `docs/` | [Design system](docs/design-system.md), [decisions](docs/decisions.md), [coverage](docs/coverage.md), [research and roadmap](docs/research-and-roadmap.md) |
-| `tests/e2e/` | Playwright flows: onboarding, lesson pass, placement, reader, grammar tab, guides, mastery, export/import, offline |
+| `tests/e2e/` | Playwright smoke suite: landing, onboarding into a lesson, every tab, offline |
 
 All interface text lives in `lib/i18n.tsx` (`es` uses neutral Latin American Spanish with *tú*).
 

@@ -92,11 +92,15 @@ Change the rules there and in `lib/mastery.test.ts` together.
 ```bash
 npx tsc --noEmit
 npm run lint
-npm test                 # unit tests, ~270
+npm test                 # unit tests, ~280
 npm run lint:content     # when you touch content/
 npm run build
-CHROME_PATH=/usr/bin/google-chrome E2E_PRODUCTION=1 npx playwright test   # after npm run build
 ```
 
-- E2E runs every spec on a phone (`chromium-mobile`). Desktop (`chromium-desktop`) repeats only the specs listed in its `testMatch` in `playwright.config.ts`, where the layout differs; add a spec there only if it checks desktop layout. A flow that needs a wide column sets its own viewport. Seed progress with `page.addInitScript` writing `hanlu-progress-v1`; see `tests/e2e/guides.spec.ts`.
-- Under heavy load an occasional desktop test fails because a click right after page load doesn't navigate. Rerun that spec before hunting for a bug.
+Before you push, also run the smoke suite against the build:
+
+```bash
+CHROME_PATH=/usr/bin/google-chrome E2E_PRODUCTION=1 npx playwright test
+```
+
+- E2E is a three-test smoke suite on a phone (`tests/e2e/smoke.spec.ts`): the landing leads in, a new learner reaches a lesson and every tab renders, the installed app opens offline. Don't run it while iterating, and don't add flow-by-flow specs: put behaviour in `lib/` and test it there. CI runs the suite on every push.

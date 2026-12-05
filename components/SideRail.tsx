@@ -8,19 +8,37 @@ import { Card, ProgressBar } from "@/components/ui";
 import { levelFor, levelSpan, useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 
-/** Desktop right column: today's goal, streak, reviews waiting and level. Hidden below xl. */
-export function SideRail({ afterLevel }: { afterLevel?: ReactNode } = {}) {
+/** Desktop right column: today's goal, streak, reviews waiting and level. Hidden below xl, where RailDrawer shows the same cards. */
+export function SideRail(props: RailProps = {}) {
+  const t = useT();
+  return (
+    <aside className="fixed inset-y-0 right-0 hidden w-80 flex-col gap-4 overflow-y-auto border-l border-line p-5 xl:flex" aria-label={t("rail.label")}>
+      <RailCards {...props} />
+    </aside>
+  );
+}
+
+type RailProps = {
+  /** Shown above the goal (Learn puts the path and level picker here). */
+  top?: ReactNode;
+  afterLevel?: ReactNode;
+  /** Pages that already show their reviews leave the review card out. */
+  review?: boolean;
+};
+
+export function RailCards({ top, afterLevel, review = true }: RailProps) {
   const t = useT();
   const { xp, streak, freezes, weekDates, activeDays, locale } = useProgress();
   const level = levelFor(xp, locale);
   const span = levelSpan(xp);
   return (
-    <aside className="fixed inset-y-0 right-0 hidden w-80 flex-col gap-4 overflow-y-auto border-l border-line p-5 xl:flex" aria-label={t("rail.label")}>
+    <>
+      {top}
       <GoalCard />
 
       <StreakCard streak={streak} freezes={freezes} weekDates={weekDates} activeDays={activeDays} locale={locale} />
 
-      <ReviewCard />
+      {review ? <ReviewCard /> : null}
 
       <Card>
         <div className="flex items-center gap-2">
@@ -33,7 +51,7 @@ export function SideRail({ afterLevel }: { afterLevel?: ReactNode } = {}) {
         <p className="mt-2 text-sm text-muted">{t("rail.levelNext", { left: span.next - xp })}</p>
       </Card>
       {afterLevel}
-    </aside>
+    </>
   );
 }
 

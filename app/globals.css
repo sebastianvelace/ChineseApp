@@ -118,18 +118,23 @@ body {
   text-wrap: balance;
 }
 
+/* The painting is not a card: it bleeds past the column and fades into the paper on every side. */
 .handscroll-hero {
-  overflow: clip;
-  border: 1px solid var(--color-line);
-  border-radius: 0.5rem;
-  box-shadow: var(--shadow-raised);
+  margin-inline: -1.25rem;
+}
+
+@media (min-width: 64rem) {
+  .handscroll-hero { margin-inline: -3.5rem; }
 }
 
 .handscroll-scene {
   position: relative;
   isolation: isolate;
-  min-height: clamp(17rem, 64vw, 28rem);
-  background: var(--color-paper-sunken);
+  min-height: clamp(19rem, 78vw, 32rem);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 9%, #000 91%, transparent 100%), linear-gradient(180deg, #000 0, #000 68%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, transparent 0, #000 9%, #000 91%, transparent 100%), linear-gradient(180deg, #000 0, #000 68%, transparent 100%);
+  mask-composite: intersect;
 }
 
 .handscroll-scene img {
@@ -138,7 +143,7 @@ body {
   object-position: center 62%;
 }
 
-.handscroll-scene-unit { min-height: clamp(13rem, 46vw, 19rem); }
+.handscroll-scene-unit { min-height: clamp(14rem, 52vw, 22rem); }
 
 /* Just enough paper behind the title to read it; the rest of the painting stays clear. */
 .handscroll-scene::after {
@@ -151,37 +156,74 @@ body {
 
 .handscroll-heading {
   max-width: 100%;
-  padding: clamp(1.1rem, 4vw, 2rem);
+  padding: clamp(1.1rem, 4vw, 2rem) calc(1.25rem + clamp(1.1rem, 4vw, 2rem));
 }
 
+@media (min-width: 64rem) {
+  .handscroll-heading { padding-inline: calc(3.5rem + 2rem); }
+}
+
+/* What to do next, sitting on the faded foot of the painting. */
 .handscroll-hero-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem 1rem;
-  flex-wrap: wrap;
-  border-top: 1px solid var(--color-line);
-  background: var(--color-surface);
-  padding: 0.85rem clamp(1rem, 4vw, 2rem);
+  position: relative;
+  margin-top: -3.25rem;
+  padding: 0 1.25rem;
 }
 
-.handscroll-resume {
+@media (min-width: 64rem) {
+  .handscroll-hero-footer { padding-inline: 3.5rem; }
+}
+
+.next-actions {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
+
+.next-action {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
-  min-height: 2.75rem;
-  border-radius: 0.35rem;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  border: 1.5px solid var(--color-button);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9375rem;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.2;
+  background: var(--color-surface);
+  color: var(--color-secondary-strong);
+}
+
+.next-action[data-lead] {
   background: var(--color-button);
   color: var(--color-on-button);
-  padding: 0.45rem 0.85rem;
-  font-size: 0.875rem;
-  font-weight: 800;
+}
+
+.next-action-count {
+  min-width: 1.5rem;
+  border-radius: 999px;
+  padding: 0 0.4rem;
+  background: var(--color-on-button);
+  color: var(--color-button);
+  font-size: 0.75rem;
+  line-height: 1.25rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.next-action:not([data-lead]) .next-action-count {
+  background: var(--color-button);
+  color: var(--color-on-button);
 }
 
 .handscroll-unit {
   padding: clamp(0.85rem, 3vw, 1.5rem);
   border-block: 1px solid var(--color-line);
-  background: linear-gradient(160deg, color-mix(in srgb, var(--color-bamboo) 16%, var(--color-paper)) 0%, var(--color-paper) 65%);
+  background: color-mix(in srgb, var(--color-paper-sunken) 55%, var(--color-paper));
 }
 
 .handscroll-unit-link {
@@ -219,13 +261,13 @@ body {
   inset-block: 50% -1.5rem;
   inset-inline-start: calc(1.875rem + var(--bend));
   width: var(--bend);
-  border-inline-end: 2px dotted var(--color-bamboo);
+  border-inline-end: 2px dotted var(--color-line-strong, var(--color-line));
   border-radius: 50%;
 }
 
 .handscroll-stop:nth-child(4n + 1)::before { inset-inline-start: 1.875rem; }
 .handscroll-stop:nth-child(4n + 3)::before,
-.handscroll-stop:nth-child(4n + 4)::before { border-inline-end: 0; border-inline-start: 2px dotted var(--color-bamboo); }
+.handscroll-stop:nth-child(4n + 4)::before { border-inline-end: 0; border-inline-start: 2px dotted var(--color-line-strong, var(--color-line)); }
 .handscroll-stop:nth-child(4n + 4)::before { inset-inline-start: 1.875rem; }
 
 .handscroll-step {
@@ -306,23 +348,6 @@ body {
   font-family: var(--scroll-serif);
   font-size: clamp(2rem, 7vw, 3rem);
   line-height: 1.15;
-}
-
-.landscape-mark {
-  display: inline-block;
-  width: 0.55rem;
-  height: 0.55rem;
-  border-radius: 50%;
-  background: var(--landscape-accent);
-}
-
-[data-landscape-level="1"] { --landscape-accent: var(--color-bamboo); }
-[data-landscape-level="2"] { --landscape-accent: var(--color-progress); }
-[data-landscape-level="3"] { --landscape-accent: var(--color-button); }
-
-button[data-landscape-level][aria-pressed="true"] {
-  border-color: var(--color-active);
-  background: color-mix(in srgb, var(--landscape-accent) 18%, var(--color-surface));
 }
 
 [data-tone="1"] { color: var(--color-secondary); }
@@ -1125,4 +1150,40 @@ button[data-landscape-level][aria-pressed="true"] {
     box-shadow: none;
     border: 1px solid var(--color-ink);
   }
+}
+
+/* The right column below xl: a panel that slides in from the right edge (components/RailDrawer.tsx). */
+.rail-drawer {
+  margin: 0 0 0 auto;
+  width: min(22rem, 90vw);
+  height: 100dvh;
+  max-height: none;
+  max-width: none;
+  border: 0;
+  border-left: 1px solid var(--color-line);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  overflow-y: auto;
+  padding: 0 0 env(safe-area-inset-bottom);
+  translate: 0 0;
+  transition: translate 280ms cubic-bezier(0.32, 0.72, 0, 1), overlay 280ms allow-discrete, display 280ms allow-discrete;
+}
+
+.rail-drawer:not([open]) { translate: 100% 0; }
+
+@starting-style {
+  .rail-drawer[open] { translate: 100% 0; }
+}
+
+.rail-drawer::backdrop {
+  background: rgb(20 12 8 / 0.38);
+  transition: opacity 280ms ease, overlay 280ms allow-discrete, display 280ms allow-discrete;
+}
+
+@starting-style {
+  .rail-drawer[open]::backdrop { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rail-drawer, .rail-drawer::backdrop { transition: none; }
 }
