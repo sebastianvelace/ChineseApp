@@ -3,11 +3,12 @@
 import { ArrowRight, Check, ChevronDown, ChevronRight, ClipboardList, CloudUpload, Flame, GraduationCap, Lock, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { HANDSCROLL_LANDSCAPES, HandscrollUnit, LessonSeal } from "@/components/Handscroll";
 import { AchievementBanner, DailyQuests } from "@/components/Goals";
 import { Card, ProgressBar, Segmented } from "@/components/ui";
 import { useAccount } from "@/lib/account";
-import { useState, useSyncExternalStore } from "react";
+import { Suspense, useEffect, useState, useSyncExternalStore } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
 import { OfflineLesson } from "@/components/OfflineLesson";
 import { mockExams } from "@/lib/exam";
@@ -27,9 +28,22 @@ import { RailDrawer } from "@/components/RailDrawer";
 import { WeakWordsCard } from "@/components/WeakWordsCard";
 
 export default function LearnPage() {
+  return <Suspense fallback={<LoadingRows />}><Learn /></Suspense>;
+}
+
+function Learn() {
   const account = useAccount();
-  const { ready, track, setTrack, streak, xpToday, dailyGoal, locale, passed, freezeNotice, dismissFreezeNotice, seenItems, reviewSchedule: { due } } = useProgress();
+  const { ready, onboarded, track, setTrack, streak, xpToday, dailyGoal, locale, passed, freezeNotice, dismissFreezeNotice, seenItems, reviewSchedule: { due } } = useProgress();
   const t = useT();
+  const searchParams = useSearchParams();
+  const requestedTrack = searchParams.get("track");
+  useEffect(() => {
+    if (!ready || !onboarded || (requestedTrack !== "hsk" && requestedTrack !== "everyday")) return;
+    if (track !== requestedTrack) setTrack(requestedTrack);
+    const url = new URL(window.location.href);
+    url.searchParams.delete("track");
+    window.history.replaceState(null, "", url);
+  }, [ready, onboarded, requestedTrack, track, setTrack]);
   const [blocked, setBlocked] = useState(false);
   const [pickedLevel, setPickedLevel] = useState<1 | 2 | 3 | null>(null);
   const banner = useSyncExternalStore(subscribeBanner, getBannerSnapshot, getBannerServerSnapshot);
@@ -138,7 +152,7 @@ export default function LearnPage() {
       <AchievementBanner />
       <section className="handscroll-hero mt-4" aria-labelledby="today-title">
         <div className="handscroll-scene">
-          <Image src={landscape.image} alt="" fill unoptimized sizes="(min-width: 1024px) 720px, (min-width: 768px) 640px, 100vw" fetchPriority="high" loading="eager" />
+          <Image key={landscape.image} className="preview-landscape" src={landscape.image} alt="" fill unoptimized sizes="(min-width: 1024px) 720px, (min-width: 768px) 640px, 100vw" fetchPriority="high" loading="eager" />
           <div className="handscroll-heading">
             {track === "hsk" ? <p className="text-xs font-extrabold tracking-widest text-muted uppercase">{t("hsk.levelTab", { level: activeHskLevel })}</p> : null}
             <h2 id="today-title" className="handscroll-title mt-1 text-3xl md:text-5xl">{t(track === "hsk" ? landscape.title : "track.everyday")}</h2>

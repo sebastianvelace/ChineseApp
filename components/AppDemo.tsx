@@ -1,200 +1,162 @@
 "use client";
 
-import { Check, Flame, Pause, Play } from "lucide-react";
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { BookOpen, Check, PenLine } from "lucide-react";
+import dynamic from "next/dynamic";
+import Image from "next/image";
+import { useEffect, useRef, useState } from "react";
 import { LessonSeal } from "@/components/Handscroll";
-import { prefersReducedMotion } from "@/lib/spring";
+import { SpeechButton } from "@/components/SpeechButton";
+import type { useSiteLocale } from "@/components/SiteChrome";
+import type { Reading } from "@/lib/readings";
 
-type T = (key: string, vars?: Record<string, string | number>) => string;
-const SCENES = ["lesson", "stroke", "reader", "done"] as const;
-const SCENE_MS = 4200;
+const StrokePad = dynamic(() => import("@/components/StrokePad").then((mod) => mod.StrokePad));
+const ANSWERS = ["thanks", "hello", "bye"] as const;
 
-function subscribeToMotionPreference(notify: () => void) {
-  const media = window.matchMedia("(prefers-reduced-motion: reduce)");
-  media.addEventListener("change", notify);
-  return () => media.removeEventListener("change", notify);
-}
+type PreviewProps = Pick<ReturnType<typeof useSiteLocale>, "t" | "locale">;
+type Stage = "meaning" | "writing" | "complete";
 
-/**
- * A live, looping preview of the app inside a phone frame: a lesson question,
- * stroke order drawing itself, the reader with pinyin, and the pass screen.
- * Pauses on hover or focus, can be paused by the visitor, and stays still with reduced motion.
- */
-export function AppDemo({ t }: { t: T }) {
-  const [scene, setScene] = useState(0);
-  const [paused, setPaused] = useState(false);
-  const [hovering, setHovering] = useState(false);
-  const still = useSyncExternalStore(subscribeToMotionPreference, prefersReducedMotion, () => false);
+export function AppDemo({ t, locale }: PreviewProps) {
+  const [stage, setStage] = useState<Stage>("meaning");
+  const [answer, setAnswer] = useState<(typeof ANSWERS)[number] | null>(null);
+  const stageHeading = useRef<HTMLElement>(null);
+  const previousStage = useRef(stage);
+  const correct = answer === "hello";
 
   useEffect(() => {
-    if (paused || hovering || still) return;
-    const id = window.setTimeout(() => setScene((n) => (n + 1) % SCENES.length), SCENE_MS);
-    return () => window.clearTimeout(id);
-  }, [scene, paused, hovering, still]);
+    if (previousStage.current !== stage) stageHeading.current?.focus({ preventScroll: true });
+    previousStage.current = stage;
+  }, [stage]);
 
-  const name = SCENES[scene]!;
+  function restart() {
+    setAnswer(null);
+    setStage("meaning");
+  }
+
   return (
-    <figure className="mx-auto w-full max-w-[19rem]" onMouseEnter={() => setHovering(true)} onMouseLeave={() => setHovering(false)} onFocus={() => setHovering(true)} onBlur={() => setHovering(false)}>
-      <div className="demo-phone relative overflow-hidden rounded-[2.4rem] border-[10px] border-hero bg-paper shadow-raised" aria-hidden>
-        <div className="mx-auto mt-2 h-5 w-24 rounded-full bg-hero" />
-        <div key={name} className="demo-scene h-[27rem] px-5 pt-4 pb-5">
-          {name === "lesson" ? <LessonScene t={t} /> : null}
-          {name === "stroke" ? <StrokeScene t={t} /> : null}
-          {name === "reader" ? <ReaderScene t={t} /> : null}
-          {name === "done" ? <DoneScene t={t} /> : null}
+    <section id="try-hanlu" className="scroll-mt-20 border-y border-line bg-paper-sunken py-12 sm:py-16" aria-labelledby="demo-title">
+      <div className="mx-auto grid w-full max-w-5xl items-start gap-6 px-5 md:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] md:gap-10">
+        <div className="reveal">
+          <h2 id="demo-title" className="handscroll-title text-3xl sm:text-4xl">{t("demo.title")}</h2>
+          <p className="mt-3 max-w-sm text-muted">{t("demo.intro")}</p>
+          <Image
+            src="/art/practice-inkstone.webp"
+            alt=""
+            width={640}
+            height={320}
+            unoptimized
+            className="mt-6 hidden aspect-[2/1] w-full rounded-xl border border-line object-cover md:block"
+          />
+        </div>
+
+        <div className="reveal rounded-2xl border border-line bg-surface p-4 shadow-card sm:p-6">
+          {stage === "meaning" ? (
+            <div className="demo-scene">
+              <div className="flex flex-wrap items-center gap-3">
+                <span lang="zh-CN" className="font-[family-name:var(--font-hanzi)] text-5xl leading-none">你好</span>
+                <span className="text-lg font-semibold text-muted">nǐ hǎo</span>
+                <SpeechButton text="你好" locale={locale} />
+              </div>
+              <fieldset className="mt-5">
+                <legend ref={(element) => { stageHeading.current = element; }} tabIndex={-1} className="font-bold">{t("demo.question")}</legend>
+                <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3">
+                  {ANSWERS.map((choice) => (
+                    <button
+                      key={choice}
+                      type="button"
+                      className="btn-ghost demo-choice select-ease gap-1.5"
+                      aria-pressed={answer === choice}
+                      onClick={() => setAnswer(choice)}
+                    >
+                      {answer === choice && correct ? <Check size={16} aria-hidden /> : null}
+                      {t(`onboarding.quiz.${choice}`)}
+                    </button>
+                  ))}
+                </div>
+              </fieldset>
+              <p className="mt-3 min-h-6 text-sm font-semibold text-muted" role="status">
+                {answer ? t(correct ? "demo.correct" : "demo.retry") : null}
+              </p>
+              <button className="btn-primary mt-2 gap-2" type="button" disabled={!correct} onClick={() => setStage("writing")}>
+                <PenLine size={18} aria-hidden /> {t("demo.write")}
+              </button>
+            </div>
+          ) : stage === "writing" ? (
+            <div className="demo-scene">
+              <h3 ref={(element) => { stageHeading.current = element; }} tabIndex={-1} className="mb-3 flex items-center gap-2 font-bold">
+                <PenLine size={18} className="text-secondary" aria-hidden /> {t("demo.write")}
+              </h3>
+              <StrokePad
+                char="好"
+                itemId="w-好-hao3"
+                locale={locale}
+                disabled={false}
+                onResult={(ok) => setStage(ok ? "complete" : "meaning")}
+              />
+            </div>
+          ) : (
+            <div className="py-5 text-center">
+              <LessonSeal className="demo-scene mx-auto mb-4" />
+              <h3 ref={(element) => { stageHeading.current = element; }} tabIndex={-1} className="handscroll-title text-2xl">{t("demo.complete")}</h3>
+              <p className="mt-2 text-muted">{t("demo.completeBody")}</p>
+              <button className="btn-ghost mt-5" type="button" onClick={restart}>{t("demo.restart")}</button>
+            </div>
+          )}
         </div>
       </div>
-      <figcaption className="mt-4 flex items-center justify-center gap-3">
-        <div className="flex gap-2" role="tablist" aria-label={t("demo.label")}>
-          {SCENES.map((id, index) => (
-            <button
-              key={id}
-              type="button"
-              role="tab"
-              aria-selected={index === scene}
-              aria-label={t(`demo.${id}`)}
-              className={`h-2.5 rounded-full transition-all duration-300 ${index === scene ? "w-7 bg-secondary" : "w-2.5 bg-line-strong"}`}
-              onClick={() => setScene(index)}
-            />
-          ))}
+    </section>
+  );
+}
+
+export type SampleReading = Pick<Reading, "title" | "sentences">;
+
+export function ReadingSample({ reading, locale, t }: PreviewProps & { reading: SampleReading }) {
+  const [pinyin, setPinyin] = useState(true);
+  const [translation, setTranslation] = useState(false);
+
+  return (
+    <section className="mx-auto w-full max-w-5xl px-5 py-12 sm:py-16" aria-labelledby="sample-title">
+      <h2 id="sample-title" className="handscroll-title reveal text-3xl sm:text-4xl">{t("demo.readTitle")}</h2>
+      <div className="reveal mt-6 overflow-hidden rounded-2xl border border-line bg-surface shadow-card">
+        <Image
+          src="/art/reading-pavilion.webp"
+          alt=""
+          width={1080}
+          height={360}
+          className="aspect-[3/1] max-h-56 w-full border-b border-line object-cover"
+          unoptimized
+        />
+        <div className="p-4 sm:p-6">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h3 className="flex items-center gap-2 text-lg font-bold">
+              <BookOpen size={18} className="shrink-0 text-secondary" aria-hidden />
+              {reading.title[locale]}
+            </h3>
+            <div className="flex flex-wrap gap-2">
+              <button type="button" className="btn-ghost demo-toggle select-ease" aria-pressed={pinyin} onClick={() => setPinyin(!pinyin)}>
+                {t("reader.pinyin")}
+              </button>
+              <button type="button" className="btn-ghost demo-toggle select-ease" aria-pressed={translation} onClick={() => setTranslation(!translation)}>
+                {t("demo.translation")}
+              </button>
+            </div>
+          </div>
+          <ul className="mt-3 divide-y divide-line">
+            {reading.sentences.map((sentence) => (
+              <li key={sentence.id} className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-2 py-3">
+                <div>
+                  <p lang="zh-CN" className="font-[family-name:var(--font-hanzi)] text-[1.4rem] leading-relaxed sm:text-2xl">
+                    {sentence.tokens.map((token, index) => token.pinyin && pinyin ? (
+                      <ruby key={index}>{token.text}<rt className="font-sans text-muted" lang="zh-Latn">{token.pinyin}</rt></ruby>
+                    ) : token.text)}
+                  </p>
+                  {translation ? <p className="mt-1 text-sm text-muted">{sentence.translation[locale]}</p> : null}
+                </div>
+                <SpeechButton text={sentence.hanzi} locale={locale} />
+              </li>
+            ))}
+          </ul>
         </div>
-        {still ? null : (
-          <button type="button" className="flex h-9 w-9 items-center justify-center rounded-full bg-surface text-muted" aria-label={t(paused ? "demo.play" : "demo.pause")} onClick={() => setPaused(!paused)}>
-            {paused ? <Play size={14} aria-hidden /> : <Pause size={14} aria-hidden />}
-          </button>
-        )}
-        <span className="text-sm font-semibold text-muted" aria-live="polite">
-          {t(`demo.${name}`)}
-        </span>
-      </figcaption>
-    </figure>
-  );
-}
-
-function Bar({ value }: { value: number }) {
-  return (
-    <div className="h-1.5 overflow-hidden rounded-full bg-line">
-      <div className="demo-bar h-full rounded-full bg-progress" style={{ width: `${value}%` }} />
-    </div>
-  );
-}
-
-function LessonScene({ t }: { t: T }) {
-  return (
-    <div>
-      <Bar value={40} />
-      <p className="mt-5 text-center text-sm font-semibold">{t("prompt.meaning")}</p>
-      <p className="mt-3 text-center font-[family-name:var(--font-hanzi)] text-6xl font-medium">你好</p>
-      <p className="mt-1 text-center text-muted">nǐ hǎo</p>
-      <div className="mt-5 grid gap-2">
-        <span className="demo-pick flex items-center justify-between rounded-xl border-2 bg-surface px-4 py-3 font-semibold">
-          {t("onboarding.quiz.hello")} <Check size={18} className="demo-check text-success" />
-        </span>
-        <span className="rounded-xl border-2 border-line bg-surface px-4 py-3 font-semibold">{t("onboarding.quiz.thanks")}</span>
-        <span className="rounded-xl border-2 border-line bg-surface px-4 py-3 font-semibold">{t("onboarding.quiz.bye")}</span>
       </div>
-    </div>
-  );
-}
-
-/** Real stroke-order data, drawn by hanzi-writer, so the preview shows the actual feature. */
-function StrokeScene({ t }: { t: T }) {
-  const host = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    let dead = false;
-    void import("hanzi-writer").then((mod) => {
-      if (dead || !host.current) return;
-      host.current.innerHTML = "";
-      const css = getComputedStyle(document.documentElement);
-      const writer = mod.default.create(host.current, "好", {
-        width: 200,
-        height: 200,
-        padding: 10,
-        showOutline: true,
-        showCharacter: false,
-        strokeAnimationSpeed: 1.4,
-        delayBetweenStrokes: 120,
-        strokeColor: css.getPropertyValue("--color-secondary").trim() || "#9d352b",
-        outlineColor: css.getPropertyValue("--color-line").trim() || "#977754",
-        charDataLoader: (glyph, onLoad, onErr) => {
-          fetch(`/strokes/${encodeURIComponent(glyph)}.json`)
-            .then((res) => (res.ok ? res.json() : Promise.reject(new Error("missing"))))
-            .then((data) => onLoad(data))
-            .catch((err) => onErr(err));
-        },
-      });
-      writer.animateCharacter();
-    });
-    return () => {
-      dead = true;
-    };
-  }, []);
-  return (
-    <div className="flex flex-col items-center">
-      <Bar value={70} />
-      <p className="mt-5 text-center text-sm font-semibold">{t("stroke.prompt")}</p>
-      <div ref={host} className="mt-4 rounded-2xl border-2 border-line bg-surface" />
-      <p className="mt-3 text-sm font-semibold text-success">{t("stroke.count", { done: 6, total: 6 })}</p>
-    </div>
-  );
-}
-
-function ReaderScene({ t }: { t: T }) {
-  const words = [
-    ["中国", "Zhōngguó"],
-    ["人", "rén"],
-    ["很", "hěn"],
-    ["喜欢", "xǐhuan"],
-    ["喝", "hē"],
-    ["茶", "chá"],
-  ];
-  return (
-    <div>
-      <p className="text-xs font-semibold uppercase tracking-wide text-muted">HSK 1 · {t("topic.culture")}</p>
-      <p className="mt-1 font-[family-name:var(--font-hanzi)] text-2xl font-bold">喝茶</p>
-      <div className="mt-4 flex gap-2">
-        <span className="rounded-full border-2 border-secondary bg-secondary-soft px-3 py-1 text-xs font-semibold text-secondary-strong">{t("reader.pinyin")}</span>
-        <span className="rounded-full border-2 border-line bg-surface px-3 py-1 text-xs font-semibold text-muted">简体</span>
-      </div>
-      <p className="demo-sentence reader-ruby mt-4 rounded-2xl px-2 font-[family-name:var(--font-hanzi)] text-[26px]" lang="zh-CN">
-        {words.map(([zh, py]) => (
-          <ruby key={zh}>
-            {zh}
-            <rt>{py}</rt>
-          </ruby>
-        ))}
-        。
-      </p>
-      <p className="demo-translation mt-2 text-sm text-muted">{t("demo.readerLine")}</p>
-    </div>
-  );
-}
-
-function DoneScene({ t }: { t: T }) {
-  return (
-    <div className="relative">
-      <div className="handscroll-result mt-3"><LessonSeal className="handscroll-result-seal" /></div>
-      <p className="handscroll-title mt-4 text-2xl">{t("lesson.passTitle")}</p>
-      <div className="mt-3 flex flex-wrap gap-2">
-        <span className="rounded-full bg-secondary-soft px-2.5 py-1 text-xs font-bold text-secondary-strong">{t("pass.score", { score: 93 })}</span>
-        <span className="rounded-full bg-paper-sunken px-2.5 py-1 text-xs font-bold text-clay">48 XP</span>
-        <span className="inline-flex items-center gap-1 rounded-full bg-paper-sunken px-2.5 py-1 text-xs font-bold text-clay">
-          <Flame size={12} className="text-progress-ink" /> 7
-        </span>
-      </div>
-      <div className="mt-5 grid grid-cols-2 gap-2">
-        {[
-          ["你", "nǐ"],
-          ["好", "hǎo"],
-          ["我", "wǒ"],
-          ["是", "shì"],
-        ].map(([zh, py], index) => (
-          <span key={zh} className="demo-word rounded-2xl bg-surface px-3 py-3 text-center shadow-card" style={{ animationDelay: `${300 + index * 90}ms` }}>
-            <span className="block font-[family-name:var(--font-hanzi)] text-3xl">{zh}</span>
-            <span className="text-xs text-muted">{py}</span>
-          </span>
-        ))}
-      </div>
-    </div>
+    </section>
   );
 }

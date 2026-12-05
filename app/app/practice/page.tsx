@@ -1,6 +1,7 @@
 "use client";
 
-import { Layers, SlidersHorizontal } from "lucide-react";
+import { SlidersHorizontal } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -43,9 +44,9 @@ export default function PracticePage() {
       </div>
       {words.length === 0 && !due ? (
         <section className="mt-6 rounded-3xl bg-surface p-6 text-center" aria-labelledby="practice-empty">
-          <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-secondary-soft text-secondary" aria-hidden>
-            <Layers size={30} />
-          </span>
+          <div className="app-illustration relative mx-auto h-24 max-w-72 overflow-hidden rounded-xl bg-paper-sunken sm:h-28">
+            <Image src="/art/practice-inkstone.webp" alt="" fill unoptimized sizes="(min-width: 640px) 288px, 70vw" className="object-cover" />
+          </div>
           <h2 id="practice-empty" className="mt-4 text-xl font-bold">{t("practice.emptyTitle")}</h2>
           <p className="mt-2 text-base text-muted">{t("practice.emptyHow")}</p>
           <Link href={resume ?? "/app/learn"} onClick={(event) => openOffline(event, resume ?? "/app/learn")} className="btn-primary pressable mt-5 inline-flex items-center justify-center">

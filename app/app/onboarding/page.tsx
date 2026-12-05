@@ -4,9 +4,10 @@ import { LessonSeal } from "@/components/Handscroll";
 import { DEFAULT_DAILY_GOAL, type DailyGoal } from "@/lib/goal";
 import { Briefcase, Check, ChevronLeft, Clapperboard, GraduationCap, Plane, Sparkles } from "lucide-react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { SpeechButton } from "@/components/SpeechButton";
+import { LoadingRows } from "@/components/LoadingRows";
 import { ProgressBar } from "@/components/ui";
 import { translate } from "@/lib/i18n";
 import { useProgress, type Locale } from "@/lib/progress";
@@ -51,11 +52,17 @@ function useDefaultOnboardingLocale(saved: Locale): Locale {
  * Onboarding: pick a language, learn 你好 in under a minute, then three quick
  * questions (why, level across HSK 1-3, daily goal). Nothing personal is asked.
  */
-export default function Onboarding() {
+export default function OnboardingPage() {
+  return <Suspense fallback={<LoadingRows />}><Onboarding /></Suspense>;
+}
+
+function Onboarding() {
   const { completeOnboarding, locale, onboarded, ready } = useProgress();
   const voice = useChineseVoice();
   const silent = voice === "missing" || voice === "unsupported";
   const router = useRouter();
+  const requestedTrack = useSearchParams().get("track");
+  const preferredTrack = requestedTrack === "hsk" || requestedTrack === "everyday" ? requestedTrack : null;
   const defaultLang = useDefaultOnboardingLocale(locale);
   const [pickedLang, setPickedLang] = useState<Locale | null>(null);
   const language: Locale = pickedLang ?? defaultLang;
@@ -69,8 +76,10 @@ export default function Onboarding() {
   // Set when this screen finishes onboarding, so its own redirect (to /placement) wins.
   const finishing = useRef(false);
   useEffect(() => {
-    if (ready && onboarded && !finishing.current) router.replace("/app/learn");
-  }, [ready, onboarded, router]);
+    if (ready && onboarded && !finishing.current) {
+      router.replace(preferredTrack ? `/app/learn?track=${preferredTrack}` : "/app/learn");
+    }
+  }, [ready, onboarded, preferredTrack, router]);
 
   const index = ORDER.indexOf(step);
   const next = () => setStep(ORDER[index + 1] ?? "goal");
@@ -82,13 +91,13 @@ export default function Onboarding() {
 
   function finish() {
     finishing.current = true;
-    const track = motive === "travel" || motive === "culture" ? "everyday" : "hsk";
+    const track = preferredTrack ?? (motive === "travel" || motive === "culture" ? "everyday" : "hsk");
     completeOnboarding({ locale: language, track, dailyGoal: goal, profile: { motive, level } });
-    if (level === "hsk2") {
+    if (preferredTrack !== "everyday" && level === "hsk2") {
       router.replace("/app/placement?level=3");
-    } else if (level === "hsk1") {
+    } else if (preferredTrack !== "everyday" && level === "hsk1") {
       router.replace("/app/placement?level=2");
-    } else if (level === "some") {
+    } else if (level === "some" || (preferredTrack === "everyday" && (level === "hsk1" || level === "hsk2"))) {
       router.replace("/app/placement");
     } else {
       router.replace("/app/learn");

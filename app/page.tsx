@@ -1,10 +1,12 @@
 import { Landing } from "@/components/Landing";
 import { allUnits, trackById } from "@/lib/content";
 import { allGrammarPoints } from "@/lib/grammar";
-import { allReadings } from "@/lib/readings";
+import { allReadings, getReading } from "@/lib/readings";
 
 export default function Home() {
-  return <Landing stats={{
+  const reading = getReading("read25-01");
+  const sample = reading ? { title: reading.title, sentences: reading.sentences.slice(0, 2) } : undefined;
+  return <Landing sample={sample} stats={{
     words: trackById("hsk")?.levels.reduce((count, level) => count + (level.wordCount ?? 0), 0) ?? 0,
     lessons: allUnits().reduce((count, unit) => count + unit.lessons.length, 0),
     readings: allReadings().length,

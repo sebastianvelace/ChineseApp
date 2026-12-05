@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { SpeechButton } from "@/components/SpeechButton";
 import { characterCue } from "@/lib/content";
 import { useT } from "@/lib/i18n";
-import { useProgress } from "@/lib/progress";
+import { useProgress, type Locale } from "@/lib/progress";
 import { toneOf } from "@/lib/pinyin-trainer";
 import { gridSize } from "@/lib/stroke-grid";
 import { hasStroke } from "@/lib/stroke-pack";
@@ -60,6 +60,7 @@ function loadStrokeData(glyph: string, onLoad: (data: never) => void, onErr: (er
 type StrokePadProps = {
   char: string;
   itemId?: string;
+  locale?: Locale;
   disabled: boolean;
   /** Mistakes counts wrong strokes. A skip reports ok=false; "assisted" means it was drawn after "Show me". */
   onResult: (ok: boolean, mistakes: number, how: StrokeHow) => void;
@@ -81,13 +82,15 @@ function hostGridSize(host: HTMLElement | null): number {
 function StrokePadInner({
   char,
   itemId,
+  locale: previewLocale,
   disabled,
   onResult,
   mode = "trace",
   allowHint = true,
 }: StrokePadProps) {
-  const t = useT();
-  const { locale } = useProgress();
+  const { locale: appLocale } = useProgress();
+  const locale = previewLocale ?? appLocale;
+  const t = useT(locale);
   const cue = mode === "trace" ? characterCue(char, itemId) : undefined;
   const host = useRef<HTMLDivElement>(null);
   const writer = useRef<Writer | null>(null);
@@ -244,7 +247,7 @@ function StrokePadInner({
           <div className="flex items-center justify-center gap-2">
             <span lang="zh-CN" className="stroke-character font-[family-name:var(--font-hanzi)] text-3xl font-medium text-ink">{char}</span>
             {cue ? <span className="text-lg font-semibold text-ink" data-tone={toneOf(cue.pinyin)}>{cue.pinyin}</span> : null}
-            <SpeechButton text={cue?.context ?? char} />
+            <SpeechButton text={cue?.context ?? char} locale={locale} />
           </div>
           {cue ? <p className="text-sm text-muted">{cue.context ? t("stroke.context", { word: cue.context, meaning: cue.gloss[locale] }) : cue.gloss[locale]}</p> : null}
         </div>

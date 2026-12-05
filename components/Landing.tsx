@@ -1,10 +1,10 @@
 "use client";
 
-import { BookOpen, Brain, ChevronDown, ChevronRight, Cloud, Headphones, PenLine, Sparkles, WifiOff } from "lucide-react";
+import { BookOpen, Brain, ChevronDown, ChevronRight, Cloud, GraduationCap, Headphones, MessageCircle, PenLine, Sparkles, WifiOff } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { AppDemo } from "@/components/AppDemo";
+import { AppDemo, ReadingSample, type SampleReading } from "@/components/AppDemo";
 import { SiteFooter, SiteHeader, useSiteLocale } from "@/components/SiteChrome";
 import { useAccount } from "@/lib/account";
 
@@ -59,7 +59,7 @@ function useReveal() {
 }
 
 /** Public landing: what Hanlu is, a live preview, real screens, and clear ways to start or sign in. */
-export function Landing({ stats }: { stats: LandingStats }) {
+export function Landing({ stats, sample }: { stats: LandingStats; sample?: SampleReading }) {
   const site = useSiteLocale();
   const { t, locale, returning } = site;
   const { email } = useAccount();
@@ -90,7 +90,10 @@ export function Landing({ stats }: { stats: LandingStats }) {
                   </Link>
                 )}
               </div>
-              <p className="mt-3 flex items-center gap-2 text-sm text-muted">
+              <a href="#try-hanlu" className="mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-secondary underline-offset-4 hover:underline">
+                <PenLine size={16} aria-hidden /> {t("demo.jump")}
+              </a>
+              <p className="mt-1 flex items-center gap-2 text-sm text-muted">
                 <WifiOff size={16} aria-hidden /> {t("landing.free")}
               </p>
             </div>
@@ -113,28 +116,6 @@ export function Landing({ stats }: { stats: LandingStats }) {
           </dl>
         </section>
 
-        <section className="py-16" aria-labelledby="shots-title">
-          <div className="mx-auto grid w-full max-w-5xl items-center gap-7 px-5 sm:grid-cols-2">
-            <div>
-              <h2 id="shots-title" className="handscroll-title reveal text-3xl sm:text-4xl">
-                {t("landing.shotsTitle")}
-              </h2>
-              <p className="reveal mt-2 max-w-2xl text-lg text-muted">{t("landing.shotsBody")}</p>
-            </div>
-            <AppDemo t={t} />
-          </div>
-          <ul className="mx-auto mt-8 grid w-full max-w-5xl grid-cols-2 gap-x-3 gap-y-6 px-5 sm:gap-x-5 lg:grid-cols-4">
-            {SHOTS.map((shot, index) => (
-              <li key={shot} className="reveal mx-auto w-full max-w-60 min-w-0" style={{ transitionDelay: `${index * 80}ms` }}>
-                <div className="lift overflow-hidden rounded-2xl border-4 border-hero bg-hero shadow-raised sm:rounded-[1.8rem] sm:border-[6px]">
-                  <Image src={`/landing/${shot}-${locale}.webp`} alt={t(`landing.shot.${shot}`)} width={390} height={844} unoptimized className="h-auto w-full" />
-                </div>
-                <p className="mt-3 text-center text-sm font-semibold sm:text-base">{t(`landing.shot.${shot}`)}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
-
         <section className="bg-paper-sunken py-16" aria-labelledby="features-title">
           <div className="mx-auto w-full max-w-5xl px-5">
             <h2 id="features-title" className="handscroll-title reveal text-3xl sm:text-4xl">
@@ -148,6 +129,54 @@ export function Landing({ stats }: { stats: LandingStats }) {
                   </span>
                   <h3 className="mt-3 text-lg font-bold">{t(`landing.feature.${key}`)}</h3>
                   <p className="mt-1 text-muted">{t(`landing.feature.${key}Body`)}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="py-16" aria-labelledby="shots-title">
+          <div className="mx-auto w-full max-w-5xl px-5">
+            <h2 id="shots-title" className="handscroll-title reveal text-3xl sm:text-4xl">
+              {t("landing.shotsTitle")}
+            </h2>
+            <p className="reveal mt-2 max-w-2xl text-lg text-muted">{t("landing.shotsBody")}</p>
+          </div>
+          <ul className="mx-auto mt-8 grid w-full max-w-5xl grid-cols-2 gap-x-3 gap-y-6 px-5 sm:gap-x-5 lg:grid-cols-4">
+            {SHOTS.map((shot, index) => (
+              <li key={shot} className="reveal mx-auto w-full max-w-60 min-w-0" style={{ transitionDelay: `${index * 80}ms` }}>
+                <div className="lift overflow-hidden rounded-2xl border-4 border-hero bg-hero shadow-raised sm:rounded-[1.8rem] sm:border-[6px]">
+                  <Image src={`/landing/${shot}-${locale}.webp`} alt={t(`landing.shot.${shot}`)} width={390} height={844} unoptimized className="h-auto w-full" />
+                </div>
+                <p className="mt-3 text-center text-sm font-semibold sm:text-base">{t(`landing.shot.${shot}`)}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <AppDemo t={t} locale={locale} />
+        {sample ? <ReadingSample reading={sample} t={t} locale={locale} /> : null}
+
+        <section className="border-y border-line bg-paper-sunken py-12 sm:py-16" aria-labelledby="paths-title">
+          <div className="mx-auto w-full max-w-5xl px-5">
+            <h2 id="paths-title" className="handscroll-title reveal text-3xl sm:text-4xl">{t("landing.pathsTitle")}</h2>
+            <ul className="mt-6 grid gap-4 sm:grid-cols-2">
+              {([
+                { id: "hsk", icon: GraduationCap, image: "/art/hsk2-wall.webp" },
+                { id: "everyday", icon: MessageCircle, image: "/art/hsk1-village.webp" },
+              ] as const).map(({ id, icon: Icon, image }) => (
+                <li key={id} className="reveal">
+                  <Link href={`${startHref}?track=${id}`} className="group lift block h-full overflow-hidden rounded-2xl border border-line bg-surface shadow-card">
+                    <Image src={image} alt="" width={600} height={200} unoptimized className="aspect-[3/1] w-full border-b border-line object-cover" />
+                    <div className="p-4 sm:p-5">
+                      <h3 className="flex items-center gap-2 text-lg font-bold">
+                        <Icon size={20} className="text-secondary" aria-hidden />
+                        {t(`track.${id}`)}
+                        <ChevronRight size={18} className="nudge ml-auto text-secondary" aria-hidden />
+                      </h3>
+                      <p className="mt-2 text-muted">{t(`landing.path.${id}`)}</p>
+                    </div>
+                  </Link>
                 </li>
               ))}
             </ul>

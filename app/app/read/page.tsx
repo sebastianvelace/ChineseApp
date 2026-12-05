@@ -1,6 +1,7 @@
 "use client";
 
 import { BookOpen, Check, ChevronDown, ChevronRight, Search } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -42,6 +43,9 @@ export default function ReadLibrary() {
     <main className="px-5 py-6">
       <h1 className="text-3xl font-bold">{t("library.title")}</h1>
       <p className="mt-1 text-muted">{t("library.body", { read: readCount, total: allReadings().length })}</p>
+      <div className="app-illustration relative mt-4 h-20 overflow-hidden rounded-xl border border-line bg-paper-sunken sm:h-24">
+        <Image src="/art/reading-pavilion.webp" alt="" fill unoptimized sizes="(min-width: 1024px) 720px, 100vw" className="object-cover object-[center_55%]" />
+      </div>
       <Link href="/app/situations" onClick={(event) => openOffline(event, "/app/situations")} className="pressable lift mt-4 flex items-center gap-4 rounded-[var(--radius-card)] bg-surface p-4 shadow-card">
         <Seal char="话" />
         <span className="min-w-0 flex-1">

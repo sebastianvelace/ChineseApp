@@ -1,4 +1,4 @@
-const CACHE = "hanlu-v14";
+const CACHE = "hanlu-v15";
 
 const CORE = ["/offline.html", "/offline-lesson.html", "/icons/icon-192.png", "/icons/icon-512.png", "/strokes/index.json", "/art/hsk1-village.webp"];
 

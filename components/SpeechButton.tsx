@@ -3,6 +3,7 @@
 import { Volume2, VolumeX } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { useT } from "@/lib/i18n";
+import type { Locale } from "@/lib/progress";
 import { speakChinese, stopIfPlaying, stopSpeaking, useChineseVoice, usePlayingUtterance } from "@/lib/speech";
 
 /**
@@ -35,8 +36,13 @@ function useSpeak(text: string) {
   return { voice, silent, speaking, toggle };
 }
 
-export function SpeechButton({ text, autoPlay = false, large = false }: { text: string; autoPlay?: boolean; large?: boolean }) {
-  const t = useT();
+export function SpeechButton({
+  text,
+  autoPlay = false,
+  large = false,
+  locale,
+}: { text: string; autoPlay?: boolean; large?: boolean; locale?: Locale }) {
+  const t = useT(locale);
   const { voice, silent, speaking, toggle } = useSpeak(text);
 
   useEffect(() => {
