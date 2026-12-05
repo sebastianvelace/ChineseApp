@@ -13,6 +13,7 @@
   --color-muted: #78533d;
   --color-line: #cdb58c;
   --color-line-strong: #977754;
+  --color-track: #ebdab9;
   --color-primary: #bf4936;
   --color-button: #96352b;
   --color-button-hover: #802820;
@@ -52,6 +53,7 @@
     --color-muted: #bcae99;
     --color-line: #3b352e;
     --color-line-strong: #807364;
+    --color-track: #3e3730;
     --color-button: #b03a2c;
     --color-button-hover: #c04533;
     --color-active: #c0583f;
@@ -308,7 +310,11 @@ body {
   color: var(--color-gold);
 }
 
-[data-step="passed"] .handscroll-stone { border-color: transparent; background: transparent; }
+[data-step="passed"] .handscroll-stone {
+  border-color: transparent;
+  background: color-mix(in srgb, var(--color-success) 14%, var(--color-surface));
+  color: var(--color-success);
+}
 
 .handscroll-seal {
   display: inline-grid;
@@ -430,6 +436,67 @@ body {
 }
 
 @layer components {
+  /* The one picker for HSK level and track: a sunken pill, the chosen segment raised onto paper. */
+  .segmented {
+    display: grid;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    gap: 0.25rem;
+    padding: 0.25rem;
+    border-radius: 999px;
+    background: var(--color-paper-sunken);
+  }
+  .segmented > button {
+    display: inline-flex;
+    min-height: 2.5rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    padding: 0 0.75rem;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 700;
+    white-space: nowrap;
+    color: var(--color-muted);
+    transition: background-color 160ms ease, color 160ms ease, box-shadow 160ms ease;
+  }
+  .segmented > button:hover { color: var(--color-ink); }
+  .segmented > button[aria-pressed="true"] {
+    background: var(--color-surface);
+    color: var(--color-secondary-strong);
+    box-shadow: 0 1px 2px rgb(44 27 18 / 14%), inset 0 0 0 1px var(--color-line);
+  }
+
+  /* One hanzi in a square chop: the app's mark where emoji used to be. */
+  .seal {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    border: 1.5px solid currentColor;
+    border-radius: 0.55rem;
+    font-family: var(--font-hanzi);
+    font-size: 1.55rem;
+    line-height: 1;
+    color: var(--color-secondary);
+    background: var(--color-paper);
+  }
+  .seal[data-size="sm"] { width: 2.25rem; height: 2.25rem; border-radius: 0.45rem; font-size: 1.15rem; }
+  .seal[data-size="lg"] { width: 4rem; height: 4rem; border-radius: 0.7rem; font-size: 2.1rem; }
+  .seal[data-tone="stamp"] {
+    border-color: transparent;
+    color: var(--color-on-button);
+    background: var(--color-button);
+    box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--color-on-button) 22%, transparent);
+  }
+  .seal[data-tone="muted"] {
+    border-style: dashed;
+    color: var(--color-line-strong);
+    background: transparent;
+  }
+
   /* Crisp elevated navigation surface without underlying text bleed. */
   .material-bar {
     background: var(--color-hero);

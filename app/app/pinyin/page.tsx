@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, ChevronLeft } from "lucide-react";
+import { BookOpen } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Drill, type DrillQuestion } from "@/components/Drill";
@@ -11,6 +11,7 @@ import { useT } from "@/lib/i18n";
 import { buildRound, sectionIntro, SECTIONS, type TrainerQuestion, type TrainerSection } from "@/lib/pinyin-trainer";
 import { useProgress } from "@/lib/progress";
 import { openOffline } from "@/lib/warm-shell";
+import { BackLink } from "@/components/BackLink";
 
 /** Pinyin and tones trainer: pick a section, read the one-paragraph rule, then a 10-question round. */
 export default function PinyinTrainer() {
@@ -41,9 +42,7 @@ export default function PinyinTrainer() {
 
   return (
     <main className="px-5 py-6">
-      <Link href="/app/grammar" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/grammar")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
-        <ChevronLeft size={22} aria-hidden />
-      </Link>
+      <BackLink href="/app/grammar" />
       <h1 className="mt-2 text-3xl font-bold">{t("pinyin.title")}</h1>
       <p className="mt-1 text-muted">{t("pinyin.body")}</p>
       <Link href="/app/guides/tones-vowels" onClick={(event) => openOffline(event, "/app/guides/tones-vowels")} className="pressable mt-4 flex min-h-12 items-center gap-3 rounded-2xl bg-secondary-soft px-4 py-3 font-semibold text-secondary-strong">

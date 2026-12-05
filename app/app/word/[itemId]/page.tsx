@@ -1,6 +1,5 @@
 "use client";
 
-import { ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useEffect } from "react";
@@ -19,6 +18,7 @@ import { sentenceWordIds } from "@/lib/lesson-score";
 import { useProgress } from "@/lib/progress";
 import { decodeRouteParam } from "@/lib/route-param";
 import { openOffline } from "@/lib/warm-shell";
+import { BackLink } from "@/components/BackLink";
 
 export default function WordPage() {
   const params = useParams<{ itemId: string }>();
@@ -36,9 +36,7 @@ export default function WordPage() {
   const dictionary = item.senses[0]?.dictionaryExample;
   return (
     <main className="px-5 py-6">
-      <Link href="/app/practice" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/practice")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
-        <ChevronLeft size={22} aria-hidden />
-      </Link>
+      <BackLink href="/app/practice" />
       <div className="mt-4 flex items-center justify-center gap-3">
         <p className="text-center font-[family-name:var(--font-hanzi)] text-7xl"><Speakable text={item.hanzi} /></p>
         <SpeechButton text={item.hanzi} />

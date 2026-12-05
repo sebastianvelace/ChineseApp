@@ -28,7 +28,8 @@ The same tokens drive the public site and the study app. Use Tailwind token name
 | `progress` | `#d9ad63` | `#d9ad63` | Antique gold fill for progress and streaks |
 | `danger` | `#96263e` | `#f4a3a8` | Errors and destructive actions |
 | `reward` | `#eebf69` | `#eebf69` | Brighter gold for XP and rewards |
-| `primary` | `#bf4936` | `#bf4936` | Cinnabar seal outlines |
+| `primary` | `#bf4936` | `#bf4936` | Cinnabar seal outlines and the progress ring stroke |
+| `track` | `#ebdab9` | `#3e3730` | Empty part of progress bars and rings |
 
 Large surfaces use warm paper and ink. HSK chapter marks use bamboo green, antique gold and lacquer red.
 
@@ -62,7 +63,7 @@ Theme: **light by default**, even when the device is in dark mode. Dark and Syst
 | `Choice` (Player) | 2px border; red when selected, green/red after checking. |
 | `.tile` | Sentence-building tile, Chinese font, 44px. |
 | `ProgressBar` | Antique gold for progress and brighter gold for review. Has `role="progressbar"`. |
-| `GoalRing` | Daily XP goal; turns green when reached. |
+| `GoalRing` | Daily goal and HSK rings: quiet `track`, vermilion stroke, green when full. |
 | `Card`, `Chip`, `EmptyState` | Cards, small labels, first-run and empty screens. |
 | `Sheet` | Bottom sheet: drag 1:1, flick to dismiss, rubber-band, symmetric enter/exit. |
 | `SpeechButton`, `VoiceNotice` | Audio; dims and explains when the browser has no Chinese voice. |
@@ -71,14 +72,18 @@ Theme: **light by default**, even when the device is in dark mode. Dark and Syst
 | `WordLookupSheet` | Dictionary breakdown sheet: character by character, mastery, twin warnings. |
 | `GuideBook` | Study sheet as a book: scroll-snap pages, sticky page controls, dots, arrow keys, page-turn animation only with motion allowed. |
 | `StrokeReplay` | Animated stroke order (hanzi-writer), with a "Watch again" button; `size` prop. |
-| `HubCard` | Card link with an optional tag ("Sheet 2.1"), used on the Grammar home. |
+| `HubCard` | Card link with an optional tag ("Sheet 2.1") and seal, a chevron on the right and a lock when `locked`. |
+| `BackLink` | The only way back at the top of a page: a bare chevron in a 44px circle, link or button. |
+| `Segmented` | The only picker for a small set of choices (HSK level, track): sunken pill, chosen segment raised, lock on locked options. |
+| `Seal` | One hanzi in a square chop, used instead of emoji. `stamp` (vermilion, earned), `line` (outline), `muted` (dashed, locked). Readings take theirs from the title (`sealCharacter` in `lib/seal.ts`). |
 
 ## Layout
 - Mobile first: single column, max 480px, bottom tab bar (translucent paper, red only on the current tab) with five tabs: Learn, Practice, Grammar, Read, Me.
 - Portrait and landscape: on short landscape screens the bottom bar compacts to icon and label side by side.
 - Study sheets use a wider column on desktop.
 - `lg` (≥1024px): lacquer-red left navigation with the brand mark and active pill; content column 640px centred.
-- `xl` (≥1280px): right rail with goal ring, streak, reviews due and level.
+- `xl` (≥1280px): right rail with goal ring, streak, reviews due and level. Its column is reserved on every tab, so the content column never shifts between tabs.
+- Below `xl` the rail's cards live in a drawer that slides in from the right (`RailDrawer`, the ☰ button on Learn).
 - Practice tab shows a badge with the number of words due.
 
 ## Motion
@@ -87,6 +92,10 @@ Theme: **light by default**, even when the device is in dark mode. Dark and Syst
 - Sheets and drags use real springs (`lib/spring.ts`): damping 1 by default, 0.8 only after a flick.
 - Celebration: one short confetti burst and a pop-in check on passing.
 - `prefers-reduced-motion`: no confetti, no scaling; presses dim instead; sheets fade.
+
+## Marks
+- No emoji in the interface. Use a `Seal` with a meaningful hanzi, or a line icon from `lucide-react`.
+- A finished lesson shows a green check; the 汉路 seal next to a unit title means the whole unit is done.
 
 ## Writing
 - Spanish is neutral Latin American with **tú**; English is plain and friendly.

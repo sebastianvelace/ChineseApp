@@ -6,7 +6,7 @@ import type { Localized, Token } from "./types";
 export type SituationLine = { zh: string; pinyin: string; es: string; en: string; tokens: Token[] };
 export type SituationOption = SituationLine & { why: Localized };
 export type SituationTurn = { line: SituationLine; answer: string; options: SituationOption[] };
-export type Situation = { id: string; emoji: string; level: string; unitIds: string[]; title: Localized; setting: Localized; turns: SituationTurn[] };
+export type Situation = { id: string; seal: string; level: string; unitIds: string[]; title: Localized; setting: Localized; turns: SituationTurn[] };
 
 const situations = (situationsJson as { situations: Situation[] }).situations;
 

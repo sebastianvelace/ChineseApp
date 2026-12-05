@@ -13,7 +13,6 @@ export type Reading = {
   question?: { prompt: MandarinText; choices: MandarinText[]; answer: number };
   topic: ReadingTopic;
   unitIds: string[];
-  emoji: string;
   title: Localized & { zh: string };
   summary: Localized;
   sentences: ReadingSentence[];

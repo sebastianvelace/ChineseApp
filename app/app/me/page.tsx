@@ -35,8 +35,9 @@ export default function MePage() {
   return (
     <main className="px-5 py-6">
       <h1 className="text-3xl font-bold">{t("nav.me")}</h1>
+      {/* From xl the right rail already shows level, goal and streak. */}
       <div className="mt-5 grid gap-4 lg:grid-cols-2">
-        <Card>
+        <Card className="xl:hidden">
           <div className="flex items-center gap-4">
             <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-secondary-soft text-xl font-bold text-secondary-strong" aria-hidden>
               {level.level}
@@ -51,9 +52,9 @@ export default function MePage() {
           </div>
           <p className="mt-2 text-sm text-muted">{t("rail.levelNext", { left: span.next - xp })}</p>
         </Card>
-        <GoalCard />
+        <div className="xl:hidden"><GoalCard /></div>
         <HskRings className="grid gap-3 lg:col-span-2 lg:grid-cols-2" />
-        <div className="lg:col-span-2">
+        <div className="lg:col-span-2 xl:hidden">
           <StreakCard streak={streak} freezes={freezes} weekDates={weekDates} activeDays={activeDays} locale={locale} />
         </div>
       </div>

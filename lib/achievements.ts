@@ -1,9 +1,10 @@
 import { allUnits, keepsCards, trackById } from "./content";
 import { dailyGoalProgress, localDay, localDayFromIso, type ProgressState } from "./progress-rules";
 
-export type Achievement = { id: string; icon: string; value: number; max: number; unlocked: boolean };
+/** `seal` is the hanzi stamped on the badge. */
+export type Achievement = { id: string; seal: string; value: number; max: number; unlocked: boolean };
 
-type Rule = { id: string; icon: string; max: number; value: (state: ProgressState) => number };
+type Rule = { id: string; seal: string; max: number; value: (state: ProgressState) => number };
 
 function wordsKnown(state: ProgressState): number {
   return state.seen.filter((row) => keepsCards(row.id)).length;
@@ -25,28 +26,28 @@ function practiceCount(state: ProgressState, cardType?: string): number {
 
 /** Milestones, ordered roughly by when a learner reaches them. */
 const RULES: Rule[] = [
-  { id: "first-lesson", icon: "🌱", max: 1, value: (state) => Object.keys(state.passed).filter((id) => id.includes("-l")).length },
-  { id: "words-10", icon: "📗", max: 10, value: wordsKnown },
-  { id: "streak-3", icon: "🔥", max: 3, value: (state) => state.streak.longest },
-  { id: "first-unit", icon: "🏅", max: 1, value: (state) => unitsDone(state) },
-  { id: "first-reading", icon: "📖", max: 1, value: (state) => Object.keys(state.readings).length },
-  { id: "reviews-100", icon: "🧠", max: 100, value: (state) => practiceCount(state) },
-  { id: "writer-10", icon: "✍️", max: 10, value: (state) => practiceCount(state, "write") },
-  { id: "listener-20", icon: "👂", max: 20, value: (state) => practiceCount(state, "listen") },
-  { id: "words-50", icon: "📘", max: 50, value: wordsKnown },
-  { id: "streak-7", icon: "🔥", max: 7, value: (state) => state.streak.longest },
-  { id: "units-5", icon: "🗺️", max: 5, value: (state) => unitsDone(state) },
-  { id: "readings-5", icon: "📚", max: 5, value: (state) => Object.keys(state.readings).length },
-  { id: "reviews-500", icon: "🧠", max: 500, value: (state) => practiceCount(state) },
-  { id: "streak-30", icon: "🏮", max: 30, value: (state) => state.streak.longest },
-  { id: "words-150", icon: "📕", max: 150, value: wordsKnown },
-  { id: "hsk1", icon: "🎓", max: HSK1_UNITS.length, value: hsk1UnitsDone },
+  { id: "first-lesson", seal: "始", max: 1, value: (state) => Object.keys(state.passed).filter((id) => id.includes("-l")).length },
+  { id: "words-10", seal: "字", max: 10, value: wordsKnown },
+  { id: "streak-3", seal: "三", max: 3, value: (state) => state.streak.longest },
+  { id: "first-unit", seal: "元", max: 1, value: (state) => unitsDone(state) },
+  { id: "first-reading", seal: "读", max: 1, value: (state) => Object.keys(state.readings).length },
+  { id: "reviews-100", seal: "百", max: 100, value: (state) => practiceCount(state) },
+  { id: "writer-10", seal: "写", max: 10, value: (state) => practiceCount(state, "write") },
+  { id: "listener-20", seal: "听", max: 20, value: (state) => practiceCount(state, "listen") },
+  { id: "words-50", seal: "词", max: 50, value: wordsKnown },
+  { id: "streak-7", seal: "周", max: 7, value: (state) => state.streak.longest },
+  { id: "units-5", seal: "路", max: 5, value: (state) => unitsDone(state) },
+  { id: "readings-5", seal: "书", max: 5, value: (state) => Object.keys(state.readings).length },
+  { id: "reviews-500", seal: "记", max: 500, value: (state) => practiceCount(state) },
+  { id: "streak-30", seal: "月", max: 30, value: (state) => state.streak.longest },
+  { id: "words-150", seal: "学", max: 150, value: wordsKnown },
+  { id: "hsk1", seal: "成", max: HSK1_UNITS.length, value: hsk1UnitsDone },
 ];
 
 export function achievements(state: ProgressState): Achievement[] {
   return RULES.map((rule) => {
     const value = Math.min(rule.max, rule.value(state));
-    return { id: rule.id, icon: rule.icon, value, max: rule.max, unlocked: value >= rule.max };
+    return { id: rule.id, seal: rule.seal, value, max: rule.max, unlocked: value >= rule.max };
   });
 }
 

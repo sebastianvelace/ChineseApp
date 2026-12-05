@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { HANDSCROLL_LANDSCAPES, HandscrollUnit, LessonSeal } from "@/components/Handscroll";
 import { AchievementBanner, DailyQuests } from "@/components/Goals";
-import { Card, ProgressBar } from "@/components/ui";
+import { Card, ProgressBar, Segmented } from "@/components/ui";
 import { useAccount } from "@/lib/account";
 import { useState, useSyncExternalStore } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -76,21 +76,23 @@ export default function LearnPage() {
   const pathPicker = (
     <Card>
       <p className="font-bold">{t("track.choose")}</p>
-      <div className="mt-3 grid grid-cols-2 gap-2" role="group" aria-label={t("track.choose")}>
-        {(["hsk", "everyday"] as const).map((value) => (
-          <button key={value} type="button" data-drawer-close aria-pressed={track === value} className={`min-h-10 rounded-full border text-sm font-semibold ${track === value ? "border-button bg-button text-on-button" : "border-line bg-surface"}`} onClick={() => setTrack(value)}>
-            {t(value === "hsk" ? "track.hsk" : "track.everyday")}
-          </button>
-        ))}
-      </div>
+      <Segmented
+        className="mt-3"
+        closesDrawer
+        label={t("track.choose")}
+        options={(["hsk", "everyday"] as const).map((value) => ({ value, label: t(value === "hsk" ? "track.hsk" : "track.everyday") }))}
+        value={track}
+        onChange={setTrack}
+      />
       {track === "hsk" && availableHskLevels.length > 1 ? (
-        <div className="mt-2 grid grid-cols-3 gap-2" role="group" aria-label={t("hsk.chooseLevel")}>
-          {availableHskLevels.map((level) => (
-            <button key={level} type="button" data-drawer-close aria-pressed={activeHskLevel === level} className={`inline-flex min-h-10 items-center justify-center gap-1 rounded-full border text-sm font-semibold ${activeHskLevel === level ? "border-secondary bg-secondary-soft text-secondary-strong" : "border-line bg-surface text-muted"}`} onClick={() => setPickedLevel(level)}>
-              {levelLocked(level) ? <Lock size={13} aria-hidden /> : null}{t("hsk.levelTab", { level })}
-            </button>
-          ))}
-        </div>
+        <Segmented
+          className="mt-2"
+          closesDrawer
+          label={t("hsk.chooseLevel")}
+          options={availableHskLevels.map((level) => ({ value: level, label: t("hsk.levelTab", { level }), locked: levelLocked(level) }))}
+          value={activeHskLevel}
+          onChange={setPickedLevel}
+        />
       ) : null}
       {trackById(track)?.description ? <p className="mt-3 text-sm text-muted">{trackById(track)?.description?.[locale]}</p> : null}
     </Card>
@@ -109,7 +111,7 @@ export default function LearnPage() {
           </RailDrawer>
         </div>
       </header>
-      <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-line">
+      <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-track">
         <div className="progress-fill h-full rounded-full bg-progress" style={{ width: `${Math.min(100, dailyGoal ? (xpToday / dailyGoal) * 100 : 0)}%` }} />
       </div>
       {freezeNotice ? (
@@ -235,10 +237,10 @@ export default function LearnPage() {
                 className={`pressable lift flex items-center gap-4 rounded-[var(--radius-card)] border-2 bg-surface p-4 shadow-card ${state === "current" ? "border-secondary" : "border-transparent"} ${locked ? "opacity-80" : ""}`}
               >
                 <span
-                  className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-2xl ${state === "done" ? "bg-success text-on-accent" : state === "current" ? "bg-secondary text-on-accent" : "bg-paper-sunken text-muted"}`}
+                  className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full font-[family-name:var(--display-serif)] text-xl ${state === "done" ? "bg-success text-on-accent" : state === "current" ? "bg-secondary text-on-accent" : "bg-paper-sunken text-muted"}`}
                   aria-hidden
                 >
-                  {state === "done" ? <Check size={26} strokeWidth={3} /> : unit.icon}
+                  {state === "done" ? <Check size={24} strokeWidth={2.5} /> : unit.order}
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block text-xs font-semibold uppercase tracking-wide text-muted">{t("path.unit", { order: unit.order })}</span>

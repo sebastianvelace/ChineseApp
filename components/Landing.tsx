@@ -201,12 +201,12 @@ export function Landing({ stats }: { stats: LandingStats }) {
         </section>
 
         <section className="px-5 pb-16">
-          <div className="reveal mx-auto flex w-full max-w-5xl flex-col items-start gap-5 rounded-[var(--radius-card)] bg-hero p-8 text-white shadow-raised sm:flex-row sm:items-center sm:justify-between sm:p-10">
+          <div className="reveal mx-auto flex w-full max-w-5xl flex-col items-start gap-5 rounded-[var(--radius-card)] bg-hero p-8 text-on-hero shadow-raised sm:flex-row sm:items-center sm:justify-between sm:p-10">
             <div>
               <p lang="zh-CN" className="font-[family-name:var(--scroll-serif)] text-4xl">你好！</p>
               <p className="mt-2 text-xl">{t("landing.ctaTitle")}</p>
             </div>
-            <Link href={startHref} className="lift inline-flex min-h-12 items-center gap-2 rounded-[var(--radius-control)] bg-button px-7 font-semibold text-on-button">
+            <Link href={startHref} className="site-header-start lift inline-flex min-h-12 items-center gap-2 rounded-[var(--radius-control)] px-7 font-semibold">
               {t(returning ? "landing.continue" : "landing.start")} <ChevronRight size={18} className="nudge" aria-hidden />
             </Link>
           </div>

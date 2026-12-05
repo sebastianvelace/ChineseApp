@@ -1,7 +1,5 @@
 "use client";
 
-import { ChevronLeft } from "lucide-react";
-import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useState } from "react";
 import { GrammarPoint } from "@/components/GrammarPoint";
@@ -12,7 +10,7 @@ import { Card, Chip } from "@/components/ui";
 import { getGrammarHub, getGrammarPoint, grammarRound } from "@/lib/grammar";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
-import { openOffline } from "@/lib/warm-shell";
+import { BackLink } from "@/components/BackLink";
 
 export default function GrammarHubPage() {
   const params = useParams<{ hubId: string }>();
@@ -46,9 +44,7 @@ export default function GrammarHubPage() {
   const hubBack = hub.level === "HSK 1" ? "/app/grammar" : `/app/grammar?level=${hub.level.replace("HSK ", "")}`;
   return (
     <main className="px-5 py-6">
-      <Link href={hubBack} aria-label={t("lesson.back")} onClick={(event) => openOffline(event, hubBack)} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
-        <ChevronLeft size={22} aria-hidden />
-      </Link>
+      <BackLink href={hubBack} />
       <Chip tone="accent">{hub.level}</Chip>
       <h1 className="mt-2 text-3xl font-bold">{hub.title[locale]}</h1>
       <p className="mt-3 text-lg leading-7">{hub.body[locale]}</p>

@@ -1,13 +1,13 @@
 "use client";
 
-import type { LucideIcon } from "lucide-react";
+import { Lock, type LucideIcon } from "lucide-react";
 
 /** Horizontal progress uses antique gold and a brighter gold for review. */
 export function ProgressBar({ value, max, tone = "progress", label, size = "md" }: { value: number; max: number; tone?: "progress" | "review"; label: string; size?: "sm" | "md" }) {
   const ratio = max > 0 ? Math.min(1, Math.max(0, value / max)) : 0;
   return (
     <div
-      className={`${size === "sm" ? "h-1.5" : "h-2.5"} w-full overflow-hidden rounded-full bg-line`}
+      className={`${size === "sm" ? "h-1.5" : "h-2.5"} w-full overflow-hidden rounded-full bg-track`}
       role="progressbar"
       aria-label={label}
       aria-valuemin={0}
@@ -19,7 +19,7 @@ export function ProgressBar({ value, max, tone = "progress", label, size = "md" 
   );
 }
 
-/** Circular goal meter for the daily XP goal. */
+/** Circular meter (daily goal, HSK level): a quiet track and a vermilion stroke that turns green when full. */
 export function GoalRing({ value, max, size = 72, label }: { value: number; max: number; size?: number; label: string }) {
   const stroke = 8;
   const radius = (size - stroke) / 2;
@@ -27,14 +27,14 @@ export function GoalRing({ value, max, size = 72, label }: { value: number; max:
   const ratio = max > 0 ? Math.min(1, value / max) : 0;
   return (
     <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} role="img" aria-label={label} className="shrink-0 -rotate-90">
-      <circle cx={size / 2} cy={size / 2} r={radius} fill="none" stroke="var(--color-line)" strokeWidth={stroke} />
+      <circle cx={size / 2} cy={size / 2} r={radius} fill="none" stroke="var(--color-track)" strokeWidth={stroke} />
       <circle
         className="progress-ring"
         cx={size / 2}
         cy={size / 2}
         r={radius}
         fill="none"
-        stroke={ratio >= 1 ? "var(--color-correct)" : "var(--color-progress)"}
+        stroke={ratio >= 1 ? "var(--color-correct)" : "var(--color-primary)"}
         strokeWidth={stroke}
         strokeLinecap="round"
         strokeDasharray={circumference}
@@ -68,6 +68,25 @@ export function EmptyState({ icon: Icon, title, body, action }: { icon: LucideIc
       <p className="mt-3 text-lg font-bold">{title}</p>
       <p className="mt-1 text-base text-muted">{body}</p>
       {action ? <div className="mt-4 w-full">{action}</div> : null}
+    </div>
+  );
+}
+
+export type SegmentOption<T> = { value: T; label: React.ReactNode; locked?: boolean };
+
+/**
+ * The one picker for a small set of choices (HSK level, track): a sunken pill with the chosen segment raised.
+ * Locked options stay pickable and show a lock. `closesDrawer` lets a pick inside the right drawer close it.
+ */
+export function Segmented<T extends string | number>({ label, options, value, onChange, closesDrawer = false, className = "" }: { label: string; options: readonly SegmentOption<T>[]; value: T; onChange: (value: T) => void; closesDrawer?: boolean; className?: string }) {
+  return (
+    <div className={`segmented ${className}`} role="group" aria-label={label}>
+      {options.map((option) => (
+        <button key={String(option.value)} type="button" aria-pressed={value === option.value} data-drawer-close={closesDrawer ? "" : undefined} onClick={() => onChange(option.value)}>
+          {option.locked ? <Lock size={13} aria-hidden /> : null}
+          {option.label}
+        </button>
+      ))}
     </div>
   );
 }

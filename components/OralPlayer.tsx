@@ -9,6 +9,7 @@ import { useT } from "@/lib/i18n";
 import { oralCounts, oralRubricKeys, scoreOralExam, type OralAnswer, type OralExam } from "@/lib/oral";
 import { summarizePitchContour, type PitchContourSummary } from "@/lib/pitch";
 import { useProgress } from "@/lib/progress";
+import { BackLink } from "@/components/BackLink";
 
 function clock(seconds: number): string {
   const s = Math.max(0, Math.ceil(seconds));
@@ -206,9 +207,7 @@ export function OralPlayer({
 
   return (
     <main className="mx-auto max-w-3xl px-5 py-6">
-      <button type="button" className="btn-ghost" onClick={onExit}>
-        {t("lesson.back")}
-      </button>
+      <BackLink onClick={onExit} />
       <h1 className="mt-3 text-3xl font-bold">{exam.title[locale]}</h1>
 
       {phase === "intro" ? (

@@ -13,6 +13,7 @@ import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { hasStroke } from "@/lib/stroke-pack";
 import { assignIfOffline } from "@/lib/warm-shell";
+import { BackLink } from "@/components/BackLink";
 
 export default function CharacterReviewPage() {
   const t = useT();
@@ -56,7 +57,7 @@ export default function CharacterReviewPage() {
 
   return (
     <main className="px-5 py-6">
-      <button type="button" className="btn-ghost" onClick={back}>{t("lesson.back")}</button>
+      <BackLink onClick={back} />
       <h1 className="mt-4 text-3xl font-bold">{title}</h1>
       <p className="mt-2 text-muted">{t(cues.length ? "characters.intro" : "characters.empty")}</p>
       <div className="mt-5 grid gap-3">
@@ -75,7 +76,7 @@ function TraceRound({ cues, onExit, onAgain }: { cues: readonly (CharacterCue & 
   const cue = cues[index];
   return (
     <main className="px-5 py-6">
-      <button type="button" className="btn-ghost" onClick={onExit}>{t("lesson.back")}</button>
+      <BackLink onClick={onExit} />
       <h1 className="mt-3 text-xl font-bold">{t("characters.trace")}</h1>
       <div className="my-4">
         <ProgressBar value={index} max={cues.length} label={t("drill.progress", { done: index, total: cues.length })} />

@@ -1,9 +1,10 @@
 "use client";
 
-import { Check, RotateCcw, X } from "lucide-react";
+import { Check, ChevronRight, Lock, RotateCcw, X } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { withHanzi } from "@/components/Hanzi";
+import { Seal } from "@/components/Seal";
 import { SpeechButton, VoiceNotice } from "@/components/SpeechButton";
 import { Chip, ProgressBar } from "@/components/ui";
 import { useT } from "@/lib/i18n";
@@ -191,15 +192,24 @@ export function Drill({ title, questions, onExit, onFinish, onAgain }: { title: 
 }
 
 /** Section card used on hub pages. */
-export function HubCard({ title, body, tag, href, onClick, done }: { title: string; body: string; tag?: string; href: string; onClick?: (event: React.MouseEvent) => void; done?: boolean }) {
+/** A tappable card for a hub: optional seal on the left, a chevron (or a lock) on the right. */
+export function HubCard({ title, body, tag, href, onClick, done, seal, locked }: { title: string; body: string; tag?: string; href: string; onClick?: (event: React.MouseEvent) => void; done?: boolean; seal?: string; locked?: boolean }) {
   return (
-    <Link href={href} onClick={onClick} className="pressable lift flex h-full flex-col rounded-[var(--radius-card)] bg-surface p-4 shadow-card">
-      <span className="flex items-center gap-2">
-        {tag ? <Chip tone="accent">{tag}</Chip> : null}
-        {done ? <Check size={16} className="text-success" aria-hidden /> : null}
+    <Link href={href} onClick={onClick} className={`pressable lift flex h-full items-center gap-4 rounded-[var(--radius-card)] bg-surface p-4 shadow-card ${locked ? "opacity-75" : ""}`}>
+      {seal ? <Seal char={seal} tone={locked ? "muted" : done ? "stamp" : "line"} /> : null}
+      <span className="flex min-w-0 flex-1 flex-col">
+        {tag || done ? (
+          <span className="mb-2 flex items-center gap-2">
+            {tag ? <Chip tone="accent">{tag}</Chip> : null}
+            {done ? <Check size={16} className="text-success" aria-hidden /> : null}
+          </span>
+        ) : null}
+        <span className="text-lg leading-snug font-bold">{title}</span>
+        <span className="mt-1 text-sm text-muted">{body}</span>
       </span>
-      <span className="mt-2 text-lg font-bold">{title}</span>
-      <span className="mt-1 text-sm text-muted">{body}</span>
+      <span className="shrink-0 text-muted" aria-hidden>
+        {locked ? <Lock size={18} /> : <ChevronRight size={20} className="nudge" />}
+      </span>
     </Link>
   );
 }

@@ -57,7 +57,7 @@ export default function SituationPage() {
   return (
     <Drill
       key={round}
-      title={`${situation.emoji} ${situation.title[locale]}`}
+      title={situation.title[locale]}
       questions={questions}
       onExit={() => {
         if (!assignIfOffline("/app/situations")) router.push("/app/situations");

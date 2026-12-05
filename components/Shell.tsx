@@ -35,13 +35,13 @@ export function Shell({ children }: { children: React.ReactNode }) {
   const hide = HIDE.some((re) => re.test(path));
   const progressPage = path.startsWith("/app/progress/");
   const wide = progressPage || path === "/app/learn" || path === "/app/practice" || path === "/app/me" || ["/app/unit", "/app/word", "/app/read", "/app/pinyin", "/app/grammar", "/app/guides", "/app/situations"].some((prefix) => path.startsWith(prefix));
-  const rail = wide && !hide && !progressPage && !path.startsWith("/app/me") && !/^\/app\/read\/.+/.test(path);
+  const rail = wide && !hide && !progressPage && !/^\/app\/read\/.+/.test(path);
   // Public pages (landing, privacy, terms) have their own full-width layout.
   if (path === "/" || path === "/privacy" || path === "/terms") return <>{children}</>;
   return (
     <div className="min-h-full bg-paper text-ink">
       {/* Desktop: nav on the left, a readable centre column, progress on the right (xl). */}
-      <div className={wide && !hide ? `min-h-full w-full pb-[calc(6rem+env(safe-area-inset-bottom))] short:pb-[calc(4.5rem+env(safe-area-inset-bottom))] lg:pb-10 lg:pl-56 ${rail ? "xl:pr-80" : ""}` : "mx-auto min-h-full w-full max-w-[480px] md:max-w-[700px] lg:max-w-[780px]"}>
+      <div className={wide && !hide ? `min-h-full w-full pb-[calc(6rem+env(safe-area-inset-bottom))] short:pb-[calc(4.5rem+env(safe-area-inset-bottom))] lg:pb-10 lg:pl-56 xl:pr-80` : "mx-auto min-h-full w-full max-w-[480px] md:max-w-[700px] lg:max-w-[780px]"}>
         <div className={wide && !hide ? "mx-auto w-full max-w-[480px] md:max-w-[680px] lg:max-w-[760px]" : ""}>
           {hide ? null : <GoalCelebration />}
           {saveError ? <p className="px-5 pt-4 text-base font-semibold text-danger">{t("error.save")}</p> : null}

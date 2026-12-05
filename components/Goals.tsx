@@ -6,6 +6,7 @@ import { Card, ProgressBar } from "@/components/ui";
 import { achievements, dailyQuests, newAchievements } from "@/lib/achievements";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
+import { Seal } from "@/components/Seal";
 
 /** Today's three quests, tied to things that teach (not just XP). */
 export function DailyQuests({ className = "mt-4" }: { className?: string } = {}) {
@@ -51,9 +52,7 @@ export function AchievementBanner() {
   if (!first) return null;
   return (
     <div className="pop-in mt-4 flex items-center gap-3 rounded-[var(--radius-card)] border-2 border-gold/40 bg-surface p-4 shadow-card" role="status">
-      <span className="text-3xl" aria-hidden>
-        {first.icon}
-      </span>
+      <Seal char={first.seal} tone="stamp" />
       <div className="min-w-0 flex-1">
         <p className="text-sm font-semibold text-gold">{t("achievements.new")}</p>
         <p className="font-bold">{t(`achievement.${first.id}`)}</p>
@@ -85,11 +84,9 @@ export function AchievementGrid() {
       </div>
       <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
         {rows.map((row) => (
-          <li key={row.id} className={`flex flex-col rounded-2xl bg-surface p-3 shadow-card ${row.unlocked ? "" : "opacity-70"}`}>
-            <span className={`text-2xl ${row.unlocked ? "" : "grayscale"}`} aria-hidden>
-              {row.icon}
-            </span>
-            <span className="mt-1 text-sm font-bold">{t(`achievement.${row.id}`)}</span>
+          <li key={row.id} className={`flex flex-col rounded-2xl bg-surface p-3 shadow-card ${row.unlocked ? "" : "opacity-80"}`}>
+            <Seal char={row.seal} tone={row.unlocked ? "stamp" : "muted"} size="sm" />
+            <span className="mt-2 text-sm font-bold">{t(`achievement.${row.id}`)}</span>
             <span className="text-xs text-muted">{t(`achievement.${row.id}Body`, { count: row.max })}</span>
             {row.unlocked ? null : (
               <span className="mt-2">

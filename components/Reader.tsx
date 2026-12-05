@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ChevronLeft, Languages, Minus, Pause, Play, Plus } from "lucide-react";
+import { Check, Languages, Minus, Pause, Play, Plus } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { VoiceNotice } from "@/components/SpeechButton";
@@ -12,6 +12,7 @@ import { useProgress } from "@/lib/progress";
 import { lineGroups, sentenceText, readingHskLevel, toTraditional, tokenId, type Reading, type ReadingSentence, type ReadingToken } from "@/lib/readings";
 import { speakChinese, useChineseVoice } from "@/lib/speech";
 import { openOffline } from "@/lib/warm-shell";
+import { BackLink } from "@/components/BackLink";
 
 /**
  * Graded reader: pinyin above each word (not each character, never on
@@ -70,9 +71,7 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
   return (
     <main className="px-5 py-6">
       <div className="flex items-center gap-2">
-        <Link href="/app/read" aria-label={t("reader.library")} onClick={(event) => openOffline(event, "/app/read")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
-          <ChevronLeft size={22} aria-hidden />
-        </Link>
+        <BackLink href="/app/read" label={t("reader.library")} />
         <Chip tone="accent">{`HSK ${readingHskLevel(reading.level)}`}</Chip>
         <Chip>{t(`topic.${reading.topic}`)}</Chip>
         {done ? (

@@ -1,7 +1,5 @@
 "use client";
 
-import { ChevronLeft } from "lucide-react";
-import Link from "next/link";
 import { useParams } from "next/navigation";
 import { GuideBook } from "@/components/GuideBook";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -10,7 +8,7 @@ import { getGuide } from "@/lib/guides";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { decodeRouteParam } from "@/lib/route-param";
-import { openOffline } from "@/lib/warm-shell";
+import { BackLink } from "@/components/BackLink";
 
 export default function GuidePage() {
   const params = useParams<{ guideId: string }>();
@@ -20,9 +18,7 @@ export default function GuidePage() {
   if (!ready) return <LoadingRows />;
   return (
     <main className="overflow-x-clip px-5 py-6">
-      <Link href="/app/grammar" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/grammar")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
-        <ChevronLeft size={22} aria-hidden />
-      </Link>
+      <BackLink href="/app/grammar" />
       {guide ? (
         <>
           <Chip tone="accent">{t("guides.sheet", { number: guide.number })}</Chip>

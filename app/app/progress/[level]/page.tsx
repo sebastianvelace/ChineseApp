@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronDown, ChevronLeft } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useMemo } from "react";
@@ -12,6 +12,7 @@ import { hskProgress, publishedHskLevels, type HskWordProgress } from "@/lib/hsk
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { openOffline } from "@/lib/warm-shell";
+import { BackLink } from "@/components/BackLink";
 
 export default function HskProgressPage() {
   const { level: param } = useParams<{ level: string }>();
@@ -26,9 +27,7 @@ export default function HskProgressPage() {
 
   return (
     <main className="px-5 py-6">
-      <Link href="/app/learn" onClick={(event) => openOffline(event, "/app/learn")} className="pressable inline-flex min-h-11 items-center gap-1 rounded-xl px-2 text-sm font-semibold text-secondary-strong">
-        <ChevronLeft size={19} aria-hidden /> {t("lesson.back")}
-      </Link>
+      <BackLink href="/app/learn" />
       {available ? <>
         <h1 className="mt-3 text-3xl font-bold">{t("hsk.title", { level })}</h1>
         <p className="mt-2 font-semibold text-muted">{t("hsk.ring", { level, mastered, total })}</p>

@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ChevronLeft, Volume2, X } from "lucide-react";
+import { Check, Volume2, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { SpeechButton } from "@/components/SpeechButton";
@@ -33,6 +33,7 @@ import type { Locale, Localized, MandarinText } from "@/lib/types";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { speakChinese, useChineseVoice } from "@/lib/speech";
+import { BackLink } from "@/components/BackLink";
 
 function AudioCue({ text, timed }: { text: string; timed: boolean }) {
   const t = useT();
@@ -368,13 +369,7 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
   return (
     <main className="mx-auto max-w-3xl px-5 py-6 md:px-8 md:py-8">
       <div className="flex items-center justify-between gap-3">
-        <button
-          type="button"
-          className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line bg-surface px-4 py-2 text-sm font-semibold text-muted hover:border-line-strong hover:text-ink"
-          onClick={onExit}
-        >
-          <ChevronLeft size={18} aria-hidden /> {t("lesson.back")}
-        </button>
+        <BackLink onClick={onExit} />
       </div>
       <h1 className="mt-4 text-3xl font-bold md:text-4xl">{exam.title[locale]}</h1>
 

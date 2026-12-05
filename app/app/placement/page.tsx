@@ -108,7 +108,7 @@ function Placement() {
           <Card className="mt-6">
             <p className="text-sm font-semibold uppercase tracking-wide text-muted">{t("placement.startAt")}</p>
             <p className="mt-1 text-xl font-bold">
-              {start.icon} {start.title[locale]}
+              {start.title[locale]}
             </p>
           </Card>
         ) : null}

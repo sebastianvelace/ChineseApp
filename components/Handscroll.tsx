@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUpRight, ChevronRight, Lock } from "lucide-react";
+import { Check, ChevronRight, Lock } from "lucide-react";
 import Link from "next/link";
 import { getLearnable } from "@/lib/content";
 import { useT } from "@/lib/i18n";
@@ -27,10 +27,13 @@ export function HandscrollUnit({ unit, onMissing }: { unit: Unit; onMissing: () 
       <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="text-xs font-extrabold tracking-widest text-muted uppercase">{t("path.unit", { order: unit.order })} · {done}/{unit.lessons.length}</p>
-          <h2 id="scroll-unit-title" className="handscroll-title mt-1 text-2xl md:text-3xl">{unit.title[locale]}</h2>
+          <h2 id="scroll-unit-title" className="handscroll-title mt-1 flex items-center gap-3 text-2xl md:text-3xl">
+            {unit.title[locale]}
+            {done === unit.lessons.length ? <LessonSeal /> : null}
+          </h2>
         </div>
         <Link className="handscroll-unit-link" href={href} onClick={(event) => openOffline(event, href)}>
-          {t("scroll.openUnit")} <ArrowUpRight size={15} aria-hidden />
+          {t("scroll.openUnit")} <ChevronRight size={16} aria-hidden />
         </Link>
       </div>
       <LessonTrail unit={unit} onMissing={onMissing} />
@@ -58,7 +61,7 @@ export function LessonTrail({ unit, onMissing }: { unit: Unit; onMissing: () => 
         const body = (
           <>
             <span className="handscroll-stone" aria-hidden="true">
-              {state === "passed" ? <LessonSeal /> : state === "locked" ? <Lock size={17} /> : lesson.order}
+              {state === "passed" ? <Check size={18} strokeWidth={2.75} /> : state === "locked" ? <Lock size={17} /> : lesson.order}
             </span>
             <span className="min-w-0 grow">
               <span className="block text-xs font-bold text-muted">{t("unit.lesson", { order: lesson.order })}{state === "passed" ? ` · ${t("unit.done")}` : null}</span>

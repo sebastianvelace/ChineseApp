@@ -6,6 +6,7 @@ import { useSearchParams } from "next/navigation";
 import { Suspense, useState } from "react";
 import { HubCard } from "@/components/Drill";
 import { LoadingRows } from "@/components/LoadingRows";
+import { Segmented } from "@/components/ui";
 import { GRAMMAR_LEVELS, hubsForLevel, parseGrammarLevel, pointsByCategory, type GrammarLevel, type GrammarPoint } from "@/lib/grammar";
 import { guideFolders, guidesForLevel } from "@/lib/guides";
 import { useT } from "@/lib/i18n";
@@ -64,7 +65,7 @@ function GrammarHomeContent() {
               })}
               {folder.id === "pronunciation" ? (
                 <li>
-                  <HubCard href="/app/pinyin" onClick={(event) => openOffline(event, "/app/pinyin")} title={t("grammar.pinyinTrainer")} body={t("pinyin.body")} />
+                  <HubCard href="/app/pinyin" onClick={(event) => openOffline(event, "/app/pinyin")} title={t("grammar.pinyinTrainer")} body={t("pinyin.body")} seal="音" />
                 </li>
               ) : null}
             </ul>
@@ -75,23 +76,17 @@ function GrammarHomeContent() {
       <section aria-labelledby="levels-title" className="mt-9">
         <h2 id="levels-title" className="text-xl font-bold">{t("grammar.byLevel")}</h2>
         <p className="mt-1 text-sm text-muted">{t("grammar.byLevelBody")}</p>
-        <div className="mt-3 flex gap-2" role="group" aria-label={t("grammar.levels")}>
-          {GRAMMAR_LEVELS.map((value) => (
-            <button
-              key={value}
-              type="button"
-              aria-pressed={level === value}
-              onClick={() => {
-                setLevel(value);
-                setQuery("");
-                keepLevelInUrl(value);
-              }}
-              className={`min-h-11 flex-1 rounded-full border-2 px-4 text-sm font-bold sm:flex-none ${level === value ? "border-secondary bg-secondary-soft text-secondary-strong" : "border-line bg-surface text-muted"}`}
-            >
-              HSK {value}
-            </button>
-          ))}
-        </div>
+        <Segmented
+          className="mt-3 sm:max-w-sm"
+          label={t("grammar.levels")}
+          options={GRAMMAR_LEVELS.map((value) => ({ value, label: `HSK ${value}` }))}
+          value={level}
+          onChange={(value) => {
+            setLevel(value);
+            setQuery("");
+            keepLevelInUrl(value);
+          }}
+        />
 
         {sheets.length ? (
           <>

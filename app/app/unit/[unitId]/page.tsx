@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ChevronLeft, ChevronRight, GraduationCap, Lock } from "lucide-react";
+import { Check, ChevronRight, GraduationCap, Lock } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useParams } from "next/navigation";
@@ -16,6 +16,7 @@ import { canOpenOffline } from "@/lib/saved-here";
 import { openOffline } from "@/lib/warm-shell";
 import { readingsForUnit } from "@/lib/readings";
 import { extraStatus, unitLockReason, unitState } from "@/lib/unlock";
+import { BackLink } from "@/components/BackLink";
 
 export default function UnitPage() {
   const params = useParams<{ unitId: string }>();
@@ -37,9 +38,7 @@ export default function UnitPage() {
   const lastOrder = unit.lessons.at(-1)?.order ?? 1;
   return (
     <main className="px-5 py-6">
-      <Link href="/app/learn" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/learn")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
-        <ChevronLeft size={22} aria-hidden />
-      </Link>
+      <BackLink href="/app/learn" />
       <header className="handscroll-hero mt-2">
         <div className="handscroll-scene handscroll-scene-unit">
           <Image src={LANDSCAPES[landscapeLevel(unit.levelId)].image} alt="" fill unoptimized sizes="(min-width: 1024px) 760px, 100vw" fetchPriority="high" loading="eager" />

@@ -4,11 +4,13 @@ import { BookOpen, Check, ChevronRight, Search } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
-import { Chip, EmptyState } from "@/components/ui";
+import { Chip, EmptyState, Segmented } from "@/components/ui";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { allReadings, readingHskLevel, TOPICS, type ReadingTopic } from "@/lib/readings";
 import { openOffline } from "@/lib/warm-shell";
+import { Seal } from "@/components/Seal";
+import { sealCharacter } from "@/lib/seal";
 
 const PAGE = 6;
 type Status = "all" | "unread" | "read";
@@ -41,7 +43,7 @@ export default function ReadLibrary() {
       <h1 className="text-3xl font-bold">{t("library.title")}</h1>
       <p className="mt-1 text-muted">{t("library.body", { read: readCount, total: allReadings().length })}</p>
       <Link href="/app/situations" onClick={(event) => openOffline(event, "/app/situations")} className="pressable lift mt-4 flex items-center gap-4 rounded-[var(--radius-card)] bg-surface p-4 shadow-card">
-        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-secondary-soft text-2xl" aria-hidden>💬</span>
+        <Seal char="话" />
         <span className="min-w-0 flex-1">
           <span className="block font-bold">{t("situation.title")}</span>
           <span className="block text-sm text-muted">{t("read.situationsBody")}</span>
@@ -64,15 +66,19 @@ export default function ReadLibrary() {
         />
       </label>
 
+      <Segmented
+        className="mt-3 sm:max-w-md"
+        label={t("library.level")}
+        options={(["all", 1, 2, 3] as const).map((value) => ({ value, label: value === "all" ? t("library.allLevels") : `HSK ${value}` }))}
+        value={level}
+        onChange={(value) => { setLevel(value); setLimit(PAGE); }}
+      />
       <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label={t("library.topic")}>
         {(["all", ...TOPICS] as const).map((value) => (
           <Filter key={value} on={topic === value} onClick={() => { setTopic(value); setLimit(PAGE); }} label={value === "all" ? t("library.allTopics") : t(`topic.${value}`)} />
         ))}
       </div>
       <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label={t("library.status")}>
-        {([1, 2, 3] as const).map((value) => (
-          <Filter key={value} on={level === value} onClick={() => { setLevel(level === value ? "all" : value); setLimit(PAGE); }} label={`HSK ${value}`} />
-        ))}
         {(["all", "unread", "read"] as const).map((value) => (
           <Filter key={value} on={status === value} onClick={() => { setStatus(value); setLimit(PAGE); }} label={t(`library.${value}`)} />
         ))}
@@ -87,9 +93,7 @@ export default function ReadLibrary() {
           {list.slice(0, limit).map((reading) => (
             <li key={reading.id}>
               <Link href={`/app/read/${reading.id}`} onClick={(event) => openOffline(event, `/app/read/${reading.id}`)} className="pressable lift flex h-full gap-4 rounded-[var(--radius-card)] bg-surface p-4 shadow-card">
-                <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-secondary-soft text-3xl" aria-hidden>
-                  {reading.emoji}
-                </span>
+                <Seal char={sealCharacter(reading.title.zh)} tone={readings[reading.id] ? "stamp" : "line"} size="lg" />
                 <span className="min-w-0 flex-1">
                   <span className="flex flex-wrap gap-1.5">
                     <Chip tone="accent">{`HSK ${readingHskLevel(reading.level)}`}</Chip>

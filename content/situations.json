@@ -4,7 +4,7 @@
   "situations": [
     {
       "id": "meet",
-      "emoji": "🤝",
+      "seal": "识",
       "level": "HSK 1",
       "title": {
         "es": "Conocer a alguien",
@@ -502,7 +502,7 @@
     },
     {
       "id": "cafe",
-      "emoji": "🍵",
+      "seal": "茶",
       "level": "HSK 1",
       "title": {
         "es": "En una casa de té",
@@ -964,7 +964,7 @@
     },
     {
       "id": "shop",
-      "emoji": "🛍️",
+      "seal": "买",
       "level": "HSK 1",
       "title": {
         "es": "Comprar en una tienda",
@@ -1470,7 +1470,7 @@
     },
     {
       "id": "taxi",
-      "emoji": "🚕",
+      "seal": "车",
       "level": "HSK 1",
       "title": {
         "es": "En taxi",

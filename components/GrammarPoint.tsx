@@ -9,6 +9,7 @@ import { getGrammarPoint, videoFor, videoUrl, type GrammarPoint as Point, type G
 import { useT } from "@/lib/i18n";
 import { useOnline } from "@/lib/online";
 import { useProgress } from "@/lib/progress";
+import { BackLink } from "@/components/BackLink";
 
 export function GrammarPoint({ point }: { point: Point }) {
   const { locale, pinyinMode, track } = useProgress();
@@ -19,7 +20,7 @@ export function GrammarPoint({ point }: { point: Point }) {
   const online = useOnline();
   return (
     <main className="px-5 py-6">
-      <Link href={`/app/grammar?level=${point.level}`} className="btn-ghost inline-flex">{t("lesson.back")}</Link>
+      <BackLink href={`/app/grammar?level=${point.level}`} />
       <h1 className="mt-3 text-3xl font-bold">{point.title?.[locale]}</h1>
       <p className="mt-3 leading-7">{point.explanation?.[locale]}</p>
       <p className="mt-3 rounded-xl bg-secondary-soft p-3 text-secondary-strong">{point.patterns?.join(" · ")}</p>
