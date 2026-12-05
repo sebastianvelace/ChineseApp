@@ -15,7 +15,7 @@ import { openOffline } from "@/lib/warm-shell";
 import { Seal } from "@/components/Seal";
 import { sealCharacter } from "@/lib/seal";
 
-const PAGE = 6;
+const PAGE = 20;
 type Status = "all" | "unread" | "read";
 
 /** Library: cards with topic and level, filters, search, and "load more" instead of page numbers. */

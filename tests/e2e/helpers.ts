@@ -12,7 +12,7 @@ export async function finishOnboarding(page: Page) {
   await page.getByRole("button", { name: "Continue", exact: true }).click();
   await page.getByRole("button", { name: /To pass the HSK/ }).click();
   await page.getByRole("button", { name: "Continue", exact: true }).click();
-  await page.getByRole("button", { name: /I'm new/ }).click();
+  await page.getByRole("button", { name: /I'm a beginner/ }).click();
   await page.getByRole("button", { name: "Continue", exact: true }).click();
   await page.getByRole("button", { name: "Start learning" }).click();
   await expect(page).toHaveURL(/\/learn$/);

@@ -7,6 +7,7 @@ import { ReviewCard } from "@/components/ReviewCard";
 import { Card, ProgressBar } from "@/components/ui";
 import { levelFor, levelSpan, useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
+import { localDay } from "@/lib/progress-rules";
 
 /** Desktop right column: today's goal, streak, reviews waiting and level. Hidden below xl, where RailDrawer shows the same cards. */
 export function SideRail(props: RailProps = {}) {
@@ -66,7 +67,7 @@ export function StreakCard({ streak, freezes, weekDates, activeDays, locale }: {
         </span>
         <div>
           <p className="font-bold">{streak ? t("streak.days", { count: streak }) : t("streak.startTitle")}</p>
-          <p className="text-sm text-muted">{t(streak ? "streak.keep" : "streak.startBody")}</p>
+          <p className="text-sm text-muted">{t(!streak ? "streak.startBody" : activeDays.includes(localDay(new Date())) ? "streak.safe" : "streak.keep")}</p>
         </div>
       </div>
       <ol className="mt-4 flex justify-between gap-1">

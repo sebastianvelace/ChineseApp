@@ -1,8 +1,9 @@
 "use client";
 
-import { Volume2, VolumeX } from "lucide-react";
+import { Volume2, VolumeX, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { useT } from "@/lib/i18n";
+import { hideNotice, readNoticeHidden } from "@/lib/notice-snooze";
 import type { Locale } from "@/lib/progress";
 import { speakChinese, stopIfPlaying, stopSpeaking, useChineseVoice, usePlayingUtterance } from "@/lib/speech";
 
@@ -101,10 +102,16 @@ export function Speakable({ text, speak, className = "", children }: { text: str
 export function VoiceNotice() {
   const t = useT();
   const voice = useChineseVoice();
-  if (voice !== "missing" && voice !== "unsupported") return null;
+  // Hidden for a week once dismissed. The server never renders it: the voice is unknown there.
+  const [hidden, setHidden] = useState(() => typeof window !== "undefined" && readNoticeHidden("voice"));
+  if (hidden || (voice !== "missing" && voice !== "unsupported")) return null;
   return (
-    <p role="note" className="mb-3 rounded-xl bg-secondary-soft px-4 py-2 text-sm text-secondary-strong">
-      {t("audio.noVoiceNotice")}
-    </p>
+    <div role="note" className="mb-3 flex items-start gap-2 rounded-xl bg-secondary-soft py-2 pr-1 pl-4 text-sm text-secondary-strong">
+      <p className="flex-1 py-1">{t("audio.noVoiceNotice")}</p>
+      <button type="button" className="pressable flex h-9 w-9 shrink-0 items-center justify-center rounded-lg hover:bg-secondary/10" aria-label={t("audio.hideNotice")}
+        onClick={() => { hideNotice("voice"); setHidden(true); }}>
+        <X size={16} aria-hidden />
+      </button>
+    </div>
   );
 }

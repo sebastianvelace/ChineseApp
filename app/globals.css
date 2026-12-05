@@ -1205,7 +1205,8 @@ body {
 
 .reader-ruby rt {
   font-family: var(--font-nunito), Nunito, sans-serif;
-  font-size: 0.42em;
+  /* Never below 12px, even at the smallest reading size. */
+  font-size: max(0.42em, 12px);
   line-height: 1.2;
   color: var(--color-muted);
   letter-spacing: 0.01em;
