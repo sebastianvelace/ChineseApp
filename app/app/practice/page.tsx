@@ -18,11 +18,15 @@ import { resumeHref } from "@/lib/unlock";
 import { openOffline } from "@/lib/warm-shell";
 
 
+/** The word list renders in pages: a long course would otherwise paint hundreds of rows at once. */
+const PAGE_SIZE = 50;
+
 export default function PracticePage() {
   const { ready, seen, locale, pinyinFor, track, passed, practice, setPractice, state, reviewSchedule: { due } } = useProgress();
   const [settingsOpen, setSettingsOpen] = useState(false);
   const t = useT();
   const [query, setQuery] = useState("");
+  const [shown, setShown] = useState(PAGE_SIZE);
   if (!ready) return <LoadingRows />;
   const resume = resumeHref(trackById(track)?.levels.flatMap((level) => level.units) ?? [], passed);
   const words = [...seen].map((id) => getLearnable(id)).filter((item) => !!item);
@@ -77,10 +81,10 @@ export default function PracticePage() {
         </ul>
       ) : null}
       {words.length ? <h2 className="mt-8 font-semibold">{t("practice.words")} · {words.length}</h2> : null}
-      {words.length ? <input className="mt-3 w-full rounded-xl border border-line bg-surface px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => setQuery(e.target.value)} /> : null}
+      {words.length ? <input className="mt-3 w-full rounded-xl border border-line bg-surface px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => { setQuery(e.target.value); setShown(PAGE_SIZE); }} /> : null}
       {query.trim() && filtered.length === 0 ? <p className="mt-3 text-base text-muted">{t("practice.noMatch")}</p> : null}
       <ul className="mt-3 flex flex-col gap-2">
-        {filtered.map((item) => (
+        {filtered.slice(0, shown).map((item) => (
           <li key={item.id} className="flex items-center gap-1 rounded-2xl border border-line bg-surface pr-2 hover:border-line-strong">
             <Link href={`/app/word/${item.id}`} onClick={(event) => openOffline(event, `/app/word/${item.id}`)} className="flex min-w-0 flex-1 flex-col gap-0.5 py-2.5 pl-4">
               <span className="flex items-center gap-2">
@@ -96,6 +100,11 @@ export default function PracticePage() {
           </li>
         ))}
       </ul>
+      {filtered.length > shown ? (
+        <button type="button" className="btn-ghost mt-3 w-full" onClick={() => setShown((count) => count + PAGE_SIZE)}>
+          {t("practice.showMore", { count: Math.min(PAGE_SIZE, filtered.length - shown) })}
+        </button>
+      ) : null}
       {settingsOpen ? <PracticeSettingsSheet value={practice} onChange={setPractice} onClose={() => setSettingsOpen(false)} /> : null}
     </main>
   );

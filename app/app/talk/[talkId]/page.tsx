@@ -1,5 +1,8 @@
 "use client";
 
+import { CourseText } from "@/components/CourseText";
+import { textLevelsFor } from "@/lib/content";
+
 import { X } from "lucide-react";
 import { useParams, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -15,7 +18,7 @@ import { talkAnswerMatches, talkChoices } from "@/lib/talk-choices";
 import { extraStatus } from "@/lib/unlock";
 import { assignIfOffline } from "@/lib/warm-shell";
 
-export default function TalkPage() {
+function TalkPageContent() {
   const params = useParams<{ talkId: string }>();
   const router = useRouter();
   const t = useT();
@@ -131,4 +134,9 @@ export default function TalkPage() {
       {leave}
     </main>
   );
+}
+
+export default function TalkPage() {
+  const params = useParams<{ talkId: string }>();
+  return <CourseText levels={textLevelsFor(params.talkId)}><TalkPageContent /></CourseText>;
 }

@@ -10,6 +10,7 @@ import { keepsCards } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { toTraditional } from "@/lib/readings";
+import { useCourseText } from "@/lib/use-course-text";
 import { openOffline } from "@/lib/warm-shell";
 import { lookupWord, type CharacterBreakdown } from "@/lib/word-lookup";
 
@@ -25,7 +26,7 @@ export type WordLookupTarget = {
  * character-by-character components/radicals, stroke replay, example sentence,
  * and one-tap "Add to review".
  */
-export function WordLookupSheet({
+function WordLookupSheetContent({
   target,
   traditional = false,
   reviewSource = "lookup",
@@ -181,4 +182,9 @@ export function CharacterBreakdownList({ chars, traditional = false, className =
       </ul>
     </section>
   );
+}
+
+/** The breakdown shows example sentences, so it opens once the course text has loaded. */
+export function WordLookupSheet(props: Parameters<typeof WordLookupSheetContent>[0]) {
+  return useCourseText() ? <WordLookupSheetContent {...props} /> : null;
 }

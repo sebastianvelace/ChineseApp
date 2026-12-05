@@ -1,9 +1,11 @@
 import { Landing } from "@/components/Landing";
 import { allUnits, trackById } from "@/lib/content";
 import { allGrammarPoints } from "@/lib/grammar";
+import { loadCourseText } from "@/lib/course-text";
 import { allReadings, getReading } from "@/lib/readings";
 
-export default function Home() {
+export default async function Home() {
+  await loadCourseText();
   const reading = getReading("read25-01");
   const sample = reading ? { title: reading.title, sentences: reading.sentences.slice(0, 2) } : undefined;
   return <Landing sample={sample} stats={{

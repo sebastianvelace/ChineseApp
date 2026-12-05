@@ -1,5 +1,7 @@
 "use client";
 
+import { CourseText } from "@/components/CourseText";
+
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useEffect } from "react";
@@ -20,7 +22,7 @@ import { decodeRouteParam } from "@/lib/route-param";
 import { openOffline } from "@/lib/warm-shell";
 import { BackLink } from "@/components/BackLink";
 
-export default function WordPage() {
+function WordPageContent() {
   const params = useParams<{ itemId: string }>();
   const router = useRouter();
   // Ids contain hanzi, and the route param arrives percent-encoded (w-%E8%80%81…): decode before the lookup.
@@ -82,4 +84,8 @@ export default function WordPage() {
       ) : null}
     </main>
   );
+}
+
+export default function WordPage() {
+  return <CourseText><WordPageContent /></CourseText>;
 }

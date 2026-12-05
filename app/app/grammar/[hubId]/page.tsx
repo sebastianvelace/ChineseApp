@@ -1,5 +1,7 @@
 "use client";
 
+import { CourseText } from "@/components/CourseText";
+
 import { useParams } from "next/navigation";
 import { useState } from "react";
 import { GrammarPoint } from "@/components/GrammarPoint";
@@ -12,7 +14,7 @@ import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { BackLink } from "@/components/BackLink";
 
-export default function GrammarHubPage() {
+function GrammarHubPageContent() {
   const params = useParams<{ hubId: string }>();
   const { ready, locale, pinyinMode } = useProgress();
   const t = useT();
@@ -77,4 +79,8 @@ export default function GrammarHubPage() {
       </button>
     </main>
   );
+}
+
+export default function GrammarHubPage() {
+  return <CourseText><GrammarHubPageContent /></CourseText>;
 }

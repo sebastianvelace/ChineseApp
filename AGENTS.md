@@ -81,8 +81,15 @@ Change the rules there and in `lib/mastery.test.ts` together.
 - Any hanzi can be tappable with `Speakable` (`components/SpeechButton.tsx`). Answer options must stay silent so they don't give away the answer.
 - Audio is the browser's Chinese voice; there are no recorded files yet.
 
+### Course text and bundle weight
+- Curricula and the lexicon ship with every page. Sentences, dialogues and readings (most of the course's weight) are one chunk per level, loaded on demand by `lib/course-text.ts`.
+- A screen that reads them (`getSentence`, `getDialogue`, `exampleSentence`, `lib/readings.ts`) must render inside `<CourseText>` (`components/CourseText.tsx`), or call `useCourseText`. Lessons load only their level and the earlier ones of the track (`textLevelsFor`).
+- Server code and scripts call `await loadCourseText()` first; unit tests get every level from `lib/test-setup.ts`.
+- Lists of mock exams read `content/exams/catalog.json` (`lib/exam-catalog.ts`), not the exams. Add a new mock to the catalog too; `lib/exam-catalog.test.ts` checks it.
+
 ### Offline
 - `public/sw.js` caches the app shell. `lib/warm-shell.ts` lists the pages warmed for offline use, guide pages included.
+- Course text levels are fetched once after the worker takes control (`components/RegisterSW.tsx`), so lessons and readings open offline.
 - Stroke files are cached after activation, through the `warm-strokes` message from `components/RegisterSW.tsx`, so install never waits on hundreds of files.
 - Bump the cache name in `sw.js` when you change what it caches.
 - Links that only work online (like YouTube) should hide offline; see `useOnline` in `lib/online.ts`.

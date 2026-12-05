@@ -1,5 +1,8 @@
 "use client";
 
+import { CourseText } from "@/components/CourseText";
+import { textLevelsForUnit } from "@/lib/content";
+
 import { Check, ChevronRight, GraduationCap, Lock } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -18,7 +21,7 @@ import { readingsForUnit } from "@/lib/readings";
 import { extraStatus, unitLockReason, unitState } from "@/lib/unlock";
 import { BackLink } from "@/components/BackLink";
 
-export default function UnitPage() {
+function UnitPageContent() {
   const params = useParams<{ unitId: string }>();
   const unit = getUnit(params.unitId);
   const { ready, locale, passed, readings } = useProgress();
@@ -113,4 +116,9 @@ function Row({ href, title, subtitle, status, onNavigate }: { href?: string; tit
   );
   if (!href) return <li>{body}</li>;
   return <li><Link href={href} onClick={onNavigate}>{body}</Link></li>;
+}
+
+export default function UnitPage() {
+  const params = useParams<{ unitId: string }>();
+  return <CourseText levels={textLevelsForUnit(params.unitId)}><UnitPageContent /></CourseText>;
 }

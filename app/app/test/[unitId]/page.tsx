@@ -1,5 +1,8 @@
 "use client";
 
+import { CourseText } from "@/components/CourseText";
+import { textLevelsForUnit } from "@/lib/content";
+
 import { useParams, useRouter } from "next/navigation";
 import { useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -17,7 +20,7 @@ import { isGraded } from "@/lib/types";
 import { assignIfOffline } from "@/lib/warm-shell";
 
 /** Test out of a unit: pass 80% and the whole unit counts as done. */
-export default function UnitTestPage() {
+function UnitTestPageContent() {
   const params = useParams<{ unitId: string }>();
   const router = useRouter();
   const t = useT();
@@ -85,4 +88,9 @@ export default function UnitTestPage() {
       nextLabel={t("lesson.nextUnit")}
     />
   );
+}
+
+export default function UnitTestPage() {
+  const params = useParams<{ unitId: string }>();
+  return <CourseText levels={textLevelsForUnit(params.unitId)}><UnitTestPageContent /></CourseText>;
 }

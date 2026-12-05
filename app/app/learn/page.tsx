@@ -11,7 +11,7 @@ import { useAccount } from "@/lib/account";
 import { Suspense, useEffect, useState, useSyncExternalStore } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
 import { OfflineLesson } from "@/components/OfflineLesson";
-import { mockExams } from "@/lib/exam";
+import { mockExamCatalog } from "@/lib/exam-catalog";
 import { allOralExams } from "@/lib/oral";
 import { trackById } from "@/lib/content";
 import { dailyCultureFact } from "@/lib/culture";
@@ -133,23 +133,6 @@ function Learn() {
           {t("streak.freezeUsed")}
         </button>
       ) : null}
-      {banner ? (
-        <div className="mt-3 flex items-start gap-3 rounded-2xl bg-surface px-4 py-3 text-sm text-muted">
-          <p className="flex-1">{t("local.banner")}</p>
-          <button
-            type="button"
-            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full"
-            aria-label={t("sheet.close")}
-            onClick={() => {
-              localStorage.setItem("hanlu-local-banner", "off");
-              window.dispatchEvent(new Event("hanlu-local-banner"));
-            }}
-          >
-            <X size={16} aria-hidden />
-          </button>
-        </div>
-      ) : null}
-      <AchievementBanner />
       <section className="handscroll-hero mt-4" aria-labelledby="today-title">
         <div className="handscroll-scene">
           <Image key={landscape.image} className="preview-landscape" src={landscape.image} alt="" fill unoptimized sizes="(min-width: 1024px) 720px, (min-width: 768px) 640px, 100vw" fetchPriority="high" loading="eager" />
@@ -176,6 +159,24 @@ function Learn() {
           </div>
         </div>
       </section>
+      {/* Notices sit under the hero: they appear after hydration and must not push the main action down. */}
+      {banner ? (
+        <div className="mt-3 flex items-start gap-3 rounded-2xl bg-surface px-4 py-3 text-sm text-muted">
+          <p className="flex-1">{t("local.banner")}</p>
+          <button
+            type="button"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full"
+            aria-label={t("sheet.close")}
+            onClick={() => {
+              localStorage.setItem("hanlu-local-banner", "off");
+              window.dispatchEvent(new Event("hanlu-local-banner"));
+            }}
+          >
+            <X size={16} aria-hidden />
+          </button>
+        </div>
+      ) : null}
+      <AchievementBanner />
       {scrollUnit ? <HandscrollUnit unit={scrollUnit} onMissing={() => setBlocked(true)} /> : null}
       {track === "hsk" && activeHskLevel === 2 && !hsk2Unlocked ? (
         <section className="mt-4 rounded-2xl border-2 border-dashed border-secondary/40 bg-surface p-4" data-hsk2-softlock>
@@ -285,7 +286,7 @@ function MockExams({ level }: { level: 1 | 2 | 3 }) {
   const t = useT();
   const { locale } = useProgress();
   const links = [
-    ...mockExams(level).map((exam) => ({ href: `/app/exam/${exam.id}`, title: exam.title[locale] })),
+    ...mockExamCatalog(level).map((exam) => ({ href: `/app/exam/${exam.id}`, title: exam.title[locale] })),
     ...(level === 3 ? allOralExams().map((exam) => ({ href: `/app/oral/${exam.id}`, title: exam.title[locale] })) : []),
   ];
   if (!links.length) return null;

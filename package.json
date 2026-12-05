@@ -17,7 +17,7 @@
     "content:index": "node --import tsx scripts/lint-content.mjs --write-index",
     "lint:content": "node --import tsx scripts/lint-content.mjs && node --import tsx scripts/lint-content.test.mjs && node --import tsx scripts/sync-pinyin.mjs --check",
     "content:pinyin": "node --import tsx scripts/sync-pinyin.mjs",
-    "test": "tsx --test lib/*.test.ts",
+    "test": "tsx --import ./lib/test-setup.ts --test lib/*.test.ts",
     "test:e2e": "playwright test"
   },
   "dependencies": {

@@ -1,5 +1,7 @@
 "use client";
 
+import { CourseText } from "@/components/CourseText";
+
 import { BookOpen, Check, ChevronDown, ChevronRight, Search } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -17,7 +19,7 @@ const PAGE = 6;
 type Status = "all" | "unread" | "read";
 
 /** Library: cards with topic and level, filters, search, and "load more" instead of page numbers. */
-export default function ReadLibrary() {
+function ReadLibraryContent() {
   const { ready, locale, readings } = useProgress();
   const t = useT();
   const [topic, setTopic] = useState<ReadingTopic | "all">("all");
@@ -136,4 +138,8 @@ export default function ReadLibrary() {
       ) : null}
     </main>
   );
+}
+
+export default function ReadLibrary() {
+  return <CourseText><ReadLibraryContent /></CourseText>;
 }

@@ -1,5 +1,7 @@
 "use client";
 
+import { CourseText } from "@/components/CourseText";
+
 import { useParams, useRouter } from "next/navigation";
 import { ExamPlayer } from "@/components/ExamPlayer";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -8,7 +10,7 @@ import { getMockExam } from "@/lib/exam";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 
-export default function MockExamPage() {
+function MockExamPageContent() {
   const { examId } = useParams<{ examId: string }>();
   const router = useRouter();
   const t = useT();
@@ -23,4 +25,8 @@ export default function MockExamPage() {
       passNode(exam.id, "mock", { ...score, itemIds: missed, ratings: missed.map((itemId) => ({ itemId, rating: 1 })) });
     }}
     onExit={() => router.push("/app/learn")} />;
+}
+
+export default function MockExamPage() {
+  return <CourseText><MockExamPageContent /></CourseText>;
 }

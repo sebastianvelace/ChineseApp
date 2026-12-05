@@ -1,5 +1,8 @@
 "use client";
 
+import { CourseText } from "@/components/CourseText";
+import { textLevelsFor } from "@/lib/content";
+
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useState } from "react";
@@ -14,7 +17,7 @@ import { canOpenOffline, useSavedHere } from "@/lib/saved-here";
 import { assignIfOffline } from "@/lib/warm-shell";
 import { extraStatus, lessonStatus, nextLessonStep } from "@/lib/unlock";
 
-export default function LessonPage() {
+function LessonPageContent() {
   const params = useParams<{ lessonId: string }>();
   const router = useRouter();
   const t = useT();
@@ -98,4 +101,9 @@ function Locked({ back }: { back: string }) {
       <Link href={back} className="btn-primary mt-8 inline-flex items-center justify-center">{t("lesson.back")}</Link>
     </main>
   );
+}
+
+export default function LessonPage() {
+  const params = useParams<{ lessonId: string }>();
+  return <CourseText levels={textLevelsFor(params.lessonId)}><LessonPageContent /></CourseText>;
 }

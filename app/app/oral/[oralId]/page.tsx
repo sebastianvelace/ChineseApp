@@ -1,5 +1,7 @@
 "use client";
 
+import { CourseText } from "@/components/CourseText";
+
 import { useParams, useRouter } from "next/navigation";
 import { LoadingRows } from "@/components/LoadingRows";
 import { OralPlayer } from "@/components/OralPlayer";
@@ -8,7 +10,7 @@ import { getOralExam } from "@/lib/oral";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 
-export default function OralExamPage() {
+function OralExamPageContent() {
   const { oralId } = useParams<{ oralId: string }>();
   const router = useRouter();
   const t = useT();
@@ -32,4 +34,8 @@ export default function OralExamPage() {
       onExit={() => router.push("/app/learn")}
     />
   );
+}
+
+export default function OralExamPage() {
+  return <CourseText><OralExamPageContent /></CourseText>;
 }

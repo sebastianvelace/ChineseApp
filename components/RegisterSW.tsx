@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { loadCourseText } from "@/lib/course-text";
 import { rewarmAfterControl } from "@/lib/warm-shell";
 
 export function RegisterSW() {
@@ -10,7 +11,10 @@ export function RegisterSW() {
     // The worker claims open pages on activation. Re-warm the cache instead of
     // reloading: a reload would throw a new learner back to the start of onboarding.
     const onControl = () => {
-      if (navigator.onLine) void rewarmAfterControl(`${window.location.pathname}${window.location.search}`);
+      if (!navigator.onLine) return;
+      void rewarmAfterControl(`${window.location.pathname}${window.location.search}`);
+      // Course text loads per level on demand; fetch every level once so lessons and readings open offline.
+      void loadCourseText().catch(() => undefined);
     };
     navigator.serviceWorker.addEventListener("controllerchange", onControl);
     navigator.serviceWorker.register("/sw.js").catch(() => undefined);

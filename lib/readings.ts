@@ -1,6 +1,6 @@
-import { levels } from "@/content/levels";
 import characters from "@/content/lexicon/characters.json";
 import { courseUnits, isName } from "./content";
+import { courseTextVersion, loadedLevelText } from "./course-text";
 import type { Localized, MandarinText } from "./types";
 
 export type ReadingToken = { kind: "word" | "support" | "punct"; text: string; pinyin?: string; wordId?: string; supportId?: string };
@@ -18,9 +18,18 @@ export type Reading = {
   sentences: ReadingSentence[];
 };
 
-const readings = levels.flatMap((level) => level.readings as Reading[]);
 const traditional = new Map(characters.characters.map((row) => [row.hanzi, "trad" in row ? row.trad : row.hanzi]));
-const byId = new Map(readings.map((reading) => [reading.id, reading]));
+let index: { version: number; readings: Reading[]; byId: Map<string, Reading> } = { version: -1, readings: [], byId: new Map() };
+
+/** Readings of the levels loaded so far (lib/course-text.ts). The reader screens wait for them. */
+function loaded() {
+  const version = courseTextVersion();
+  if (index.version !== version) {
+    const readings = loadedLevelText().flatMap((level) => level.readings as Reading[]);
+    index = { version, readings, byId: new Map(readings.map((reading) => [reading.id, reading])) };
+  }
+  return index;
+}
 
 export const TOPICS: ReadingTopic[] = ["daily", "food", "travel", "culture"];
 
@@ -31,16 +40,16 @@ export function readingHskLevel(level: string): 1 | 2 | 3 {
 }
 
 export function allReadings(): Reading[] {
-  return readings;
+  return loaded().readings;
 }
 
 export function getReading(id: string): Reading | undefined {
-  return byId.get(id);
+  return loaded().byId.get(id);
 }
 
 /** Readings placed at the end of a unit. */
 export function readingsForUnit(unitId: string): Reading[] {
-  return readings.filter((reading) => reading.unitIds.includes(unitId));
+  return loaded().readings.filter((reading) => reading.unitIds.includes(unitId));
 }
 
 export function toTraditional(text: string): string {

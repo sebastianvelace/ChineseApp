@@ -1,5 +1,7 @@
 "use client";
 
+import { CourseText } from "@/components/CourseText";
+
 import { X } from "lucide-react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
@@ -23,7 +25,7 @@ import { weakestQueue } from "@/lib/mastery";
 import { weakPracticeQueue } from "@/lib/weak-words";
 import { assignIfOffline } from "@/lib/warm-shell";
 
-export default function SessionPage() {
+function SessionPageContent() {
   return (
     <Suspense fallback={<p className="p-6">…</p>}>
       <Session />
@@ -408,4 +410,8 @@ function ListenPrompt({ hanzi, pinyin }: { hanzi: string; pinyin: string }) {
       <SpeechButton text={hanzi} autoPlay large />
     </div>
   );
+}
+
+export default function SessionPage() {
+  return <CourseText><SessionPageContent /></CourseText>;
 }

@@ -4,7 +4,8 @@ import namesJson from "@/content/lexicon/names.json";
 import radicalsJson from "@/content/radicals.json";
 import tracksJson from "@/content/tracks.json";
 import wordsJson from "@/content/lexicon/words.json";
-import { levels } from "@/content/levels";
+import { curricula } from "@/content/levels";
+import { COURSE_LEVEL_IDS, courseTextVersion, loadedLevelText } from "./course-text";
 import { numberedTone, sandhi } from "./sandhi";
 import { canonicalContentId } from "./content-ids";
 import type { Learnable, Lesson, LexiconItem, Localized, Review, Sentence, Talk, Track, Unit } from "./types";
@@ -18,7 +19,7 @@ export type Radical = {
   hint: Localized;
 };
 
-const levelsById = new Map(levels.map(({ curriculum }) => [curriculum.id, curriculum as Track["levels"][number]]));
+const levelsById = new Map(curricula.map((curriculum) => [curriculum.id, curriculum as Track["levels"][number]]));
 const trackMetadata = tracksJson.tracks as (Omit<Track, "levels"> & { levelIds: string[]; archivedLevelIds?: string[] })[];
 function levelById(id: string): Track["levels"][number] {
   const level = levelsById.get(id);
@@ -32,19 +33,31 @@ const tracks: Track[] = trackMetadata.map(({ levelIds, archivedLevelIds, ...trac
 const archivedCourses = trackMetadata.map(({ archivedLevelIds }) => archivedLevelIds?.flatMap((id) => levelById(id).units) ?? []);
 const archived = archivedCourses.flat();
 const words = wordsJson.words as LexiconItem[];
-const sentences: Sentence[] = levels.flatMap((level) => level.sentences as Sentence[]);
-const readingSentences = levels.flatMap((level) => level.readings.flatMap((reading) => reading.sentences as Sentence[]));
-const dialogues = levels.flatMap((level) => level.dialogues as { id: string; unitId: string; lines: Sentence[] }[]);
+type Dialogue = { id: string; unitId: string; lines: Sentence[] };
+type TextIndex = { version: number; sentences: Sentence[]; dialogues: Dialogue[]; sentenceById: Map<string, Sentence> };
+let textIndex: TextIndex = { version: -1, sentences: [], dialogues: [], sentenceById: new Map() };
+
+/** Sentences and dialogues of the levels loaded so far (lib/course-text.ts), indexed once per arrival. */
+function courseText(): TextIndex {
+  const version = courseTextVersion();
+  if (textIndex.version === version) return textIndex;
+  const levels = loadedLevelText();
+  const sentences = levels.flatMap((level) => level.sentences as Sentence[]);
+  const readingSentences = levels.flatMap((level) => (level.readings as { sentences: Sentence[] }[]).flatMap((reading) => reading.sentences));
+  const dialogues = levels.flatMap((level) => level.dialogues as Dialogue[]);
+  const sentenceById = new Map([...sentences, ...readingSentences].map((sentence) => [sentence.id, sentence]));
+  for (const dialogue of dialogues) {
+    for (const line of dialogue.lines) sentenceById.set(line.id, line);
+  }
+  textIndex = { version, sentences, dialogues, sentenceById };
+  return textIndex;
+}
 
 const radicals = (radicalsJson as { radicals: Radical[] }).radicals;
 const radicalById = new Map(radicals.map((r) => [r.id, r]));
 const radicalIdByChar = new Map(charactersJson.characters.map((row) => [row.hanzi, row.radicalId]));
 
 const wordById = new Map(words.map((word) => [word.id, word]));
-const sentenceById = new Map([...sentences, ...readingSentences].map((sentence) => [sentence.id, sentence]));
-for (const dialogue of dialogues) {
-  for (const line of dialogue.lines) sentenceById.set(line.id, line);
-}
 const units = tracks.flatMap((track) => track.levels.flatMap((level) => level.units));
 const allPublishedUnits = [...units, ...archived];
 const unitById = new Map(allPublishedUnits.map((unit) => [unit.id, unit]));
@@ -97,11 +110,20 @@ export function getUnit(id: string): Unit | undefined {
 }
 
 export function getSentence(id: string): Sentence | undefined {
-  return sentenceById.get(id);
+  return courseText().sentenceById.get(id);
 }
 
 export function getDialogue(id: string) {
-  return dialogues.find((d) => d.id === id);
+  return courseText().dialogues.find((d) => d.id === id);
+}
+
+/** Levels whose text a unit's screens need: its own and the earlier ones of its track. */
+export function textLevelsForUnit(unitId: string): string[] {
+  const unit = unitById.get(unitId);
+  if (!unit) return [...COURSE_LEVEL_IDS];
+  const course = courseUnits(unitId);
+  const levelIds = [...new Set(course.slice(0, course.indexOf(unit) + 1).map(({ levelId }) => levelId))];
+  return levelIds.length ? levelIds : [unit.levelId];
 }
 
 export function keepsCards(id: string): boolean {
@@ -217,10 +239,10 @@ export function firstTone(id: string): number | null {
 
 export function exampleSentence(item: Learnable): Sentence | undefined {
   if (item.teachSentenceId) {
-    const taught = sentenceById.get(item.teachSentenceId);
+    const taught = courseText().sentenceById.get(item.teachSentenceId);
     if (taught) return taught;
   }
-  const matches = sentences.filter((sentence) => sentence.tokens.some((token) => token.wordId === item.id || token.supportId === item.id));
+  const matches = courseText().sentences.filter((sentence) => sentence.tokens.some((token) => token.wordId === item.id || token.supportId === item.id));
   const originatedAsSupport = wordById.get(item.id)?.legacyIds.some((id) => id.startsWith("sup-"));
   const oldLesson = originatedAsSupport
     ? archived.find((unit) => unit.trackId === "everyday" && unit.lessons.some((lesson) => lesson.supportTargetIds.includes(item.id)))?.lessons
@@ -232,4 +254,10 @@ export function exampleSentence(item: Learnable): Sentence | undefined {
     if (own) return own;
   }
   return matches[0];
+}
+
+/** Text levels for a lesson, review or teacher talk id (all levels when the id is unknown). */
+export function textLevelsFor(id: string): string[] {
+  const unit = findLesson(id)?.unit ?? findReview(id)?.unit ?? findTalk(id)?.unit;
+  return unit ? textLevelsForUnit(unit.id) : [...COURSE_LEVEL_IDS];
 }

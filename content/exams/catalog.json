@@ -1,0 +1,68 @@
+{
+  "exams": [
+    {
+      "level": 1,
+      "examId": "hsk1-mock-01",
+      "title": {
+        "en": "Mock exam 1",
+        "es": "Simulacro 1"
+      }
+    },
+    {
+      "level": 1,
+      "examId": "hsk1-mock-02",
+      "title": {
+        "en": "Mock exam 2",
+        "es": "Simulacro 2"
+      }
+    },
+    {
+      "level": 2,
+      "examId": "hsk2-mock-01",
+      "title": {
+        "en": "HSK 2 Mock exam 1",
+        "es": "Simulacro 1 de HSK 2"
+      }
+    },
+    {
+      "level": 2,
+      "examId": "hsk2-mock-02",
+      "title": {
+        "en": "HSK 2 Mock exam 2",
+        "es": "Simulacro 2 de HSK 2"
+      }
+    },
+    {
+      "level": 2,
+      "examId": "hsk2-mock-03",
+      "title": {
+        "en": "HSK 2 Mock exam 3",
+        "es": "Simulacro 3 de HSK 2"
+      }
+    },
+    {
+      "level": 3,
+      "examId": "hsk3-mock-01",
+      "title": {
+        "en": "HSK 3 Mock exam 1",
+        "es": "Simulacro 1 de HSK 3"
+      }
+    },
+    {
+      "level": 3,
+      "examId": "hsk3-mock-02",
+      "title": {
+        "en": "HSK 3 Mock exam 2",
+        "es": "Simulacro 2 de HSK 3"
+      }
+    },
+    {
+      "level": 3,
+      "examId": "hsk3-mock-03",
+      "title": {
+        "en": "HSK 3 Mock exam 3",
+        "es": "Simulacro 3 de HSK 3"
+      }
+    }
+  ]
+}
