@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import legacy from "@/content/legacy/h25-v1-lessons.json";
-import { getUnit, trackById } from "./content";
+import { getUnit, trackById, wordsSeen } from "./content";
 import { normalizeProgress } from "./progress-schema";
 import { practiceQueue } from "./practice-queue";
 import { wordCounts } from "./word-counts";
@@ -43,4 +43,9 @@ test("a fresh learner has nothing seen and nothing to skip", () => {
   assert.deepEqual(wordCounts({ seen: [], passed: {} }, units), { seen: 0, inPath: 0, elsewhere: 0, skippableLessons: 0 });
   assert.ok(getUnit("h25-u01"));
   assert.equal(practiceQueue([], [], new Date()).length, 0);
+});
+
+test("every screen counts seen words the same way: today's ids, once each, only words with cards", () => {
+  // hsk1-w001 is the old id of 爱; w-李-li3 is a name support item with no review card.
+  assert.deepEqual(wordsSeen(["hsk1-w001", "w-爱-ai4", "w-李-li3", "w-八-ba1"]), ["w-爱-ai4", "w-八-ba1"]);
 });

@@ -26,6 +26,15 @@ test("fresh HSK 1 progress has 300 rows and all words are unseen", () => {
   assert.equal(hskProgress(state, 3).total, 507);
 });
 
+test("syllabus rows taught as earlier support words are credited, and homograph numbers stay out of labels", () => {
+  const level2 = hskProgress(emptyProgress(), 2);
+  assert.equal(level2.unassigned.length, 0);
+  const earlier = level2.earlier.map(({ hanzi }) => hanzi);
+  for (const hanzi of ["比", "等", "走", "下面", "后面"]) assert.ok(earlier.includes(hanzi), hanzi);
+  assert.ok(level2.earlier.every(({ wordId }) => wordId));
+  assert.equal(hskProgress(emptyProgress(), 3).unassigned.length, 0);
+});
+
 test("a passed lesson counts in either track, while a reader word only counts in review", () => {
   const unit = getUnit("h25-u01")!;
   const lesson = unit.lessons[0];

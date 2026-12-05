@@ -1,5 +1,5 @@
 import { Rating } from "ts-fsrs";
-import { allUnits, archivedUnits, keepsCards, trackById } from "./content";
+import { allUnits, archivedUnits, trackById, wordsSeen } from "./content";
 import { canonicalContentId } from "./content-ids";
 import { dailyGoalProgress, localDay, localDayFromIso, type ProgressState } from "./progress-rules";
 
@@ -23,10 +23,26 @@ const talkIds = [...new Set(allCourseUnits.map((unit) => unit.teacherTalk.id))];
 const hskUnits = [1, 2, 3].map((level) => trackById("hsk")?.levels.find((row) => row.hskLevel === level)?.units ?? []);
 const everydayUnits = units.filter((unit) => unit.trackId === "everyday");
 
+/**
+ * Lessons marked done by the placement test. They open the course, but count words and units the
+ * learner has not studied here, so milestones skip them (a placement must not unlock 13 badges at once).
+ */
+function placedLessons(state: ProgressState): Set<string> {
+  const placedAt = new Set(state.xpEvents.filter(({ id }) => /^test(-replay)?:placement/.test(id)).map(({ at }) => at));
+  // A unit test proves the unit, so its lessons count again.
+  const tested = new Set(state.xpEvents.flatMap(({ id }) => /^test(?:-replay)?:unit-test:([^:]+)/.exec(id)?.[1] ?? []));
+  const testedLessons = new Set(allCourseUnits.filter((unit) => tested.has(unit.id)).flatMap((unit) => unit.lessons.map((lesson) => lesson.id)));
+  return new Set(Object.entries(state.passed)
+    .filter(([id, row]) => row.ratio == null && placedAt.has(row.at) && !testedLessons.has(id))
+    .map(([id]) => id));
+}
+
 function achievementProgress(state: ProgressState) {
-  const completedUnits = new Set(units.filter((unit) => unit.lessons.every((lesson) => state.passed[lesson.id])).map((unit) => unit.id));
+  const placed = placedLessons(state);
+  const completedUnits = new Set(units.filter((unit) => unit.lessons.every((lesson) => state.passed[lesson.id]) && !unit.lessons.every((lesson) => placed.has(lesson.id))).map((unit) => unit.id));
   const byCourse = (course: typeof units) => course.filter((unit) => completedUnits.has(unit.id)).length;
   const practice = state.reviews.filter((row) => row.source === "practice");
+  const practised = new Set(practice.map(({ itemId }) => canonicalContentId(itemId)));
   const recalled = practice.filter(({ rating }) => rating === Rating.Hard || rating === Rating.Good || rating === Rating.Easy);
   const correctWords = (type: "write" | "listen") => new Set(
     recalled.filter(({ cardType }) => cardType === type).map(({ itemId }) => canonicalContentId(itemId)),
@@ -43,7 +59,8 @@ function achievementProgress(state: ProgressState) {
     everyday: byCourse(everydayUnits),
     talks: talkIds.filter((id) => state.passed[id]?.ratio != null).length,
     checkpoints: new Set(state.xpEvents.filter(({ id }) => id.startsWith("test:unit-test:")).map(({ id }) => id)).size,
-    words: new Set(state.seen.map(({ id }) => canonicalContentId(id)).filter(keepsCards)).size,
+    // Words from placed lessons count once they have been practised.
+    words: wordsSeen(state.seen.filter(({ id, nodeId }) => !nodeId || !placed.has(nodeId) || practised.has(canonicalContentId(id))).map(({ id }) => id)).length,
     streak: state.streak.longest,
     "study-days": new Set(state.streak.activeDays).size,
     readings: Object.keys(state.readings).length,

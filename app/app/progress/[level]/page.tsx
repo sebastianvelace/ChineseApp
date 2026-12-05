@@ -60,6 +60,11 @@ export default function HskProgressPage() {
             })}
           </ul>
         </section> : null}
+        {progress.earlier.length > 0 ? <section className="mt-6 rounded-2xl bg-surface px-4 pt-3">
+          <h2 className="font-semibold">{t("hsk.earlier")}</h2>
+          <p className="text-sm text-muted">{t("hsk.earlierHint")}</p>
+          <PendingWords words={progress.earlier} />
+        </section> : null}
         {progress.unassigned.length > 0 ? <section className="mt-6 rounded-2xl bg-surface px-4 pt-3">
           <h2 className="font-semibold">{t("hsk.unassigned")}</h2>
           <PendingWords words={progress.unassigned} />
@@ -76,7 +81,7 @@ function PendingWords({ words }: { words: readonly HskWordProgress[] }) {
   if (!pending.length) return <p className="pb-3 text-sm text-muted">{t("hsk.complete")}</p>;
   return (
     <ul className="divide-y divide-line border-t border-line">
-      {pending.map(({ official, wordId, practiceId, lessonId, learned, mastery }, index) => {
+      {pending.map(({ official, hanzi, wordId, practiceId, lessonId, learned, mastery }, index) => {
         const word = wordId ? getLearnable(wordId) : undefined;
         const practice = learned ? practiceId : undefined;
         const href = practice ? `/app/practice/session?item=${encodeURIComponent(practice)}` : lessonId ? `/app/lesson/${lessonId}` : undefined;
@@ -84,14 +89,14 @@ function PendingWords({ words }: { words: readonly HskWordProgress[] }) {
           <li key={wordId ?? `${official}-${index}`} className="flex items-center justify-between gap-2 py-2">
             <div className="min-w-0 flex-1">
               <p className="font-[family-name:var(--font-hanzi)] text-lg font-semibold">
-                <Speakable text={word?.hanzi ?? official} />
+                <Speakable text={word?.hanzi ?? hanzi} />
                 {word && pinyinFor(word.id) ? <span className="ml-2 text-sm font-normal text-muted">{word.pinyin}</span> : null}
               </p>
               {word ? <p className="text-sm text-muted">{word.gloss[locale]}</p> : null}
             </div>
             {learned ? <MasteryChip mastery={mastery} /> : null}
             {href ? <Link href={href} prefetch={false} onClick={(event) => openOffline(event, href)} className="pressable inline-flex min-h-11 shrink-0 items-center rounded-xl px-3 text-sm font-semibold text-secondary-strong hover:bg-secondary-soft"
-              aria-label={t(practice ? "hsk.practiceWord" : "hsk.openWordLesson", { word: word?.hanzi ?? official })}>
+              aria-label={t(practice ? "hsk.practiceWord" : "hsk.openWordLesson", { word: word?.hanzi ?? hanzi })}>
               {t(practice ? "practice.review" : "hsk.lesson")}
             </Link> : null}
           </li>

@@ -3,7 +3,7 @@ import lexiconJson from "@/content/lexicon/words.json";
 import firstRevision from "@/content/legacy/h25-v1-lessons.json";
 import { canonicalContentId } from "./content-ids";
 import { allTracks, allUnits, archivedUnits, trackById } from "./content";
-import { resolveSyllabusRows } from "./hsk-syllabus";
+import { resolveSyllabusRows, syllabusForms } from "./hsk-syllabus";
 import { masteryLookup, type WordMastery } from "./mastery";
 import type { ProgressState } from "./progress-rules";
 import type { Unit } from "./types";
@@ -14,6 +14,9 @@ const rowsByLevel = new Map(Object.entries(syllabus).map(([key, rows]) => {
   const level = Number(key);
   return [level, resolveSyllabusRows(rows, words, level)] as const;
 }));
+const wordIdsByHanzi = new Map<string, string[]>();
+for (const { id, hanzi } of lexiconJson.words) wordIdsByHanzi.set(hanzi, [...(wordIdsByHanzi.get(hanzi) ?? []), id]);
+const EARLIER = "earlier";
 const activeUnits = allUnits();
 const archived = archivedUnits();
 const lessonWords = ({ targetWordIds, supportTargetIds }: Unit["lessons"][number]) =>
@@ -53,6 +56,8 @@ function learnedWords(state: ProgressState, seen: ReadonlySet<string>): Set<stri
 
 export type HskWordProgress = {
   official: string;
+  /** The spelling to show: the syllabus row without its homograph number (等1 → 等). */
+  hanzi: string;
   wordId?: string;
   practiceId?: string;
   lessonId?: string;
@@ -63,9 +68,15 @@ export type HskWordProgress = {
 
 export function hskProgress(state: ProgressState, level: number, now = new Date()) {
   const rows = rowsByLevel.get(level) ?? [];
-  const units = trackById(state.track)?.levels.find(({ hskLevel }) => hskLevel === level)?.units ?? [];
-  const byWord = new Map(units.flatMap((unit) => unit.lessons.flatMap((lesson) =>
-    lessonWords(lesson).map((word) => [word, { unitId: unit.id, lessonId: lesson.id }] as const))));
+  const levels = trackById(state.track)?.levels ?? [];
+  const units = levels.find(({ hskLevel }) => hskLevel === level)?.units ?? [];
+  const placements = (list: readonly Unit[], group?: string) => list.flatMap((unit) => unit.lessons.flatMap((lesson) =>
+    lessonWords(lesson).map((word) => [word, { unitId: group ?? unit.id, lessonId: lesson.id }] as const)));
+  // Earlier levels go first so this level's own lessons win.
+  const byWord = new Map([
+    ...placements(levels.filter(({ hskLevel }) => hskLevel < level).flatMap(({ units }) => units), EARLIER),
+    ...placements(units),
+  ]);
   const seen = new Set(state.seen.map(({ id }) => canonicalContentId(id)));
   const learned = learnedWords(state, seen);
   const masteryOf = masteryLookup(state.cards, state.reviews, now);
@@ -75,11 +86,14 @@ export function hskProgress(state: ProgressState, level: number, now = new Date(
   const totals = { learned: 0, mastered: 0, inReview: 0, unseen: 0, total: rows.length };
   const byUnit = new Map<string | undefined, HskWordProgress[]>();
   for (const { official, canonicalIds, variantIds } of rows) {
-    const ids = [...canonicalIds, ...variantIds];
+    // Some syllabus rows (比, 等, 走…) are taught as support words, not as their own HSK entry: credit that word.
+    const support = canonicalIds.length ? [] : syllabusForms(official).flatMap((form) => wordIdsByHanzi.get(form) ?? []).slice(0, 1);
+    const ids = [...canonicalIds, ...variantIds, ...support];
     const placement = ids.map((id) => byWord.get(id)).find((lesson) => lesson !== undefined);
     const entry: HskWordProgress = {
       official,
-      wordId: canonicalIds[0],
+      hanzi: syllabusForms(official)[0] ?? official,
+      wordId: canonicalIds[0] ?? support[0],
       practiceId: ids.find((id) => practiceable.has(id)),
       lessonId: placement?.lessonId,
       learned: ids.some((id) => learned.has(id)),
@@ -91,9 +105,11 @@ export function hskProgress(state: ProgressState, level: number, now = new Date(
     if (entry.mastered) totals.mastered++;
     else if (entry.learned || ids.some((id) => seen.has(id))) totals.inReview++;
     else totals.unseen++;
-    const entries = byUnit.get(placement?.unitId) ?? [];
+    // A support word met outside this level's units was taught earlier on the path.
+    const group = placement?.unitId ?? (support.length ? EARLIER : undefined);
+    const entries = byUnit.get(group) ?? [];
     entries.push(entry);
-    byUnit.set(placement?.unitId, entries);
+    byUnit.set(group, entries);
   }
 
   return {
@@ -109,6 +125,9 @@ export function hskProgress(state: ProgressState, level: number, now = new Date(
         words,
       };
     }),
+    /** Words the course does not teach yet. */
+    /** Words of this level the course already teaches in an earlier level. */
+    earlier: byUnit.get(EARLIER) ?? [],
     unassigned: byUnit.get(undefined) ?? [],
   };
 }

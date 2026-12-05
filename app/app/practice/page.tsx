@@ -9,7 +9,7 @@ import { MasteryChip } from "@/components/MasteryBadge";
 import { PracticeSettingsSheet } from "@/components/PracticeSettingsSheet";
 import { SpeechButton } from "@/components/SpeechButton";
 import { HubCard } from "@/components/Drill";
-import { getLearnable, trackById } from "@/lib/content";
+import { getLearnable, trackById, wordsSeen } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { isWeak, masteryLookup, WEAK_PERCENT } from "@/lib/mastery";
 import { useProgress } from "@/lib/progress";
@@ -29,7 +29,7 @@ export default function PracticePage() {
   const [shown, setShown] = useState(PAGE_SIZE);
   if (!ready) return <LoadingRows />;
   const resume = resumeHref(trackById(track)?.levels.flatMap((level) => level.units) ?? [], passed);
-  const words = [...seen].map((id) => getLearnable(id)).filter((item) => !!item);
+  const words = wordsSeen(seen).map((id) => getLearnable(id)).filter((item) => !!item);
   const masteryOf = masteryLookup(state.cards, state.reviews);
   const weak = words.filter((item) => isWeak(masteryOf([item.id]))).length;
   const filtered = words.filter((item) => {

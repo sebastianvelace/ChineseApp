@@ -131,3 +131,14 @@ test("every milestone is reachable from the published curriculum and tracked pra
   };
   assert.deepEqual(achievements(state).filter((row) => !row.unlocked).map(({ id }) => id), []);
 });
+
+test("the placement test does not unlock word or unit milestones", () => {
+  const unit = allUnits()[0];
+  const placed = passUnits(emptyProgress(), [unit], "placement:hsk", [], now, 1);
+  const rows = new Map(achievements(placed).map((row) => [row.id, row]));
+  assert.equal(rows.get("units-1")?.value ?? 0, 0);
+  assert.equal(rows.get("words-10")?.value ?? 0, 0);
+  const tested = passUnits(emptyProgress(), [unit], `unit-test:${unit.id}`, [], now, 1);
+  const testedRows = new Map(achievements(tested).map((row) => [row.id, row]));
+  assert.ok((testedRows.get("words-10")?.value ?? 0) > 0);
+});

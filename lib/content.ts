@@ -180,6 +180,19 @@ export function isName(hanzi: string): boolean {
   return names.has(hanzi);
 }
 
+/**
+ * The words a learner has seen: the one count every screen shows ("palabras vistas").
+ * Old ids map to today's entry, each word counts once, and only words that get review cards count.
+ */
+export function wordsSeen(ids: Iterable<string>): string[] {
+  const words = new Set<string>();
+  for (const id of ids) {
+    const canonical = canonicalContentId(id);
+    if (keepsCards(canonical)) words.add(canonical);
+  }
+  return [...words];
+}
+
 export function allLearnableIds(): string[] {
   return words.filter(({ id }) => keepsCards(id)).map(({ id }) => id);
 }
