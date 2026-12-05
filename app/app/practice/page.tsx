@@ -1,16 +1,16 @@
 "use client";
 
-import { Layers, SlidersHorizontal, TrendingDown } from "lucide-react";
+import { Layers, SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
 import { MasteryChip } from "@/components/MasteryBadge";
 import { PracticeSettingsSheet } from "@/components/PracticeSettingsSheet";
 import { SpeechButton } from "@/components/SpeechButton";
-import { WordLookupButton, WordLookupSheet, type WordLookupTarget } from "@/components/WordLookupSheet";
+import { HubCard } from "@/components/Drill";
 import { getLearnable, trackById } from "@/lib/content";
 import { useT } from "@/lib/i18n";
-import { masteryLookup } from "@/lib/mastery";
+import { isWeak, masteryLookup, WEAK_PERCENT } from "@/lib/mastery";
 import { useProgress } from "@/lib/progress";
 import { ReviewCard } from "@/components/ReviewCard";
 import { resumeHref } from "@/lib/unlock";
@@ -22,12 +22,11 @@ export default function PracticePage() {
   const [settingsOpen, setSettingsOpen] = useState(false);
   const t = useT();
   const [query, setQuery] = useState("");
-  const [lookup, setLookup] = useState<WordLookupTarget | null>(null);
   if (!ready) return <LoadingRows />;
   const resume = resumeHref(trackById(track)?.levels.flatMap((level) => level.units) ?? [], passed);
   const words = [...seen].map((id) => getLearnable(id)).filter((item) => !!item);
   const masteryOf = masteryLookup(state.cards, state.reviews);
-  const hasWeak = words.some((item) => masteryOf([item.id]).state === "progress");
+  const weak = words.filter((item) => isWeak(masteryOf([item.id]))).length;
   const filtered = words.filter((item) => {
     const q = query.trim().toLowerCase();
     if (!q) return true;
@@ -65,18 +64,18 @@ export default function PracticePage() {
         </div>
       )}
       {words.length ? (
-        <div className="mt-8 flex flex-wrap items-center justify-between gap-x-3">
-          <h2 className="font-semibold">{t("practice.words")} · {words.length}</h2>
-          <Link href="/app/practice/characters" onClick={(event) => openOffline(event, "/app/practice/characters")} className="pressable inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-secondary-strong hover:bg-secondary-soft">
-            {t("characters.title")}
-          </Link>
-        </div>
+        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+          <li>
+            <HubCard href="/app/practice/characters" onClick={(event) => openOffline(event, "/app/practice/characters")} seal="字" title={t("characters.title")} body={t("practice.charactersBody")} />
+          </li>
+          {weak ? (
+            <li>
+              <HubCard href="/app/practice/session?weakest=1" onClick={(event) => openOffline(event, "/app/practice/session?weakest=1")} seal="弱" title={t("mastery.weakest")} body={t("practice.weakBody", { count: weak, percent: WEAK_PERCENT })} />
+            </li>
+          ) : null}
+        </ul>
       ) : null}
-      {hasWeak ? (
-        <Link href="/app/practice/session?weakest=1" onClick={(event) => openOffline(event, "/app/practice/session?weakest=1")} className="btn-ghost pressable mt-3 inline-flex w-full items-center justify-center gap-2">
-          <TrendingDown size={18} aria-hidden /> {t("mastery.weakest")}
-        </Link>
-      ) : null}
+      {words.length ? <h2 className="mt-8 font-semibold">{t("practice.words")} · {words.length}</h2> : null}
       {words.length ? <input className="mt-3 w-full rounded-xl border border-line bg-surface px-4 py-3 text-base" type="search" aria-label={t("practice.search")} placeholder={t("practice.search")} value={query} onChange={(e) => setQuery(e.target.value)} /> : null}
       {query.trim() && filtered.length === 0 ? <p className="mt-3 text-base text-muted">{t("practice.noMatch")}</p> : null}
       <ul className="mt-3 flex flex-col gap-2">
@@ -92,12 +91,10 @@ export default function PracticePage() {
                 {item.gloss[locale]}
               </span>
             </Link>
-            <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup({ hanzi: item.hanzi, pinyin: item.pinyin, itemId: item.id })} />
             <SpeechButton text={item.hanzi} />
           </li>
         ))}
       </ul>
-      {lookup ? <WordLookupSheet target={lookup} onClose={() => setLookup(null)} /> : null}
       {settingsOpen ? <PracticeSettingsSheet value={practice} onChange={setPractice} onClose={() => setSettingsOpen(false)} /> : null}
     </main>
   );

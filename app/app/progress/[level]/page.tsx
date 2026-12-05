@@ -4,6 +4,7 @@ import { ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useMemo } from "react";
+import { StackedBar } from "@/components/HskRing";
 import { LoadingRows } from "@/components/LoadingRows";
 import { MasteryChip } from "@/components/MasteryBadge";
 import { Speakable } from "@/components/SpeechButton";
@@ -31,19 +32,24 @@ export default function HskProgressPage() {
       {available ? <>
         <h1 className="mt-3 text-3xl font-bold">{t("hsk.title", { level })}</h1>
         <p className="mt-2 font-semibold text-muted">{t("hsk.ring", { level, mastered, total })}</p>
-        <p className="mt-1 text-sm text-muted">{t("hsk.breakdown", { learned, inReview, unseen })}</p>
+        <div className="mt-3"><StackedBar mastered={mastered} learned={learned} total={total} /></div>
+        <p className="mt-2 text-sm text-muted">{t("hsk.breakdown", { learned, inReview, unseen })}</p>
         {progress.units.length > 0 ? <section className="mt-6" aria-labelledby="hsk-units">
           <h2 id="hsk-units" className="text-xl font-bold">{t("hsk.units", { track: trackTitle ?? "" })}</h2>
-          <ul className="mt-3 flex flex-col gap-3">
+          <ul className="mt-3 divide-y divide-line overflow-hidden rounded-2xl bg-surface shadow-card">
             {progress.units.map((unit) => {
               const label = t("hsk.unitStats", { mastered: unit.mastered, learned: unit.learned, total: unit.total });
               return (
                 <li key={unit.id}>
-                  <details className="group rounded-2xl bg-surface px-4 shadow-card">
+                  <details className="group px-4">
                     <summary className="flex cursor-pointer list-none items-center gap-3 py-3 [&::-webkit-details-marker]:hidden">
                       <span className="min-w-0 flex-1">
-                        <span className="block font-semibold">{unit.title[locale]}</span>
-                        <span className="mt-0.5 block text-sm text-muted">{label}</span>
+                        <span className="flex items-baseline justify-between gap-3">
+                          <span className="truncate font-semibold">{unit.title[locale]}</span>
+                          <span className="shrink-0 text-xs font-semibold text-muted tabular-nums">{unit.learned}/{unit.total}</span>
+                        </span>
+                        <span className="mt-1.5 block"><StackedBar mastered={unit.mastered} learned={unit.learned} total={unit.total} /></span>
+                        <span className="sr-only">{label}</span>
                       </span>
                       <ChevronDown size={18} className="shrink-0 text-secondary group-open:rotate-180" aria-hidden />
                     </summary>

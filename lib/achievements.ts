@@ -92,3 +92,15 @@ export function dailyQuests(state: ProgressState, now: Date | string = new Date(
   const rows = [goal, ...picked.map((rule) => ({ id: rule.id, max: rule.max, value: Math.min(rule.max, rule.value(state, day)) }))];
   return rows.map((row) => ({ ...row, done: row.value >= row.max }));
 }
+
+/**
+ * The short list Me shows before "See all": every earned badge, then the locked ones closest to done.
+ * Keeps the order of the full list so badges do not jump when it opens.
+ */
+export function achievementsPreview(rows: readonly Achievement[], next = 2): Achievement[] {
+  const closest = rows
+    .filter((row) => !row.unlocked)
+    .sort((a, b) => b.value / b.max - a.value / a.max)
+    .slice(0, next);
+  return rows.filter((row) => row.unlocked || closest.includes(row));
+}

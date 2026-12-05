@@ -1,7 +1,7 @@
 "use client";
 
 import { GoalCard } from "@/components/GoalCard";
-import { HskRings } from "@/components/HskRing";
+import { HskSummary } from "@/components/HskRing";
 import { DAILY_GOALS } from "@/lib/goal";
 import { ChevronRight } from "lucide-react";
 import { useRef, useState } from "react";
@@ -53,12 +53,11 @@ export default function MePage() {
           <p className="mt-2 text-sm text-muted">{t("rail.levelNext", { left: span.next - xp })}</p>
         </Card>
         <div className="xl:hidden"><GoalCard /></div>
-        <HskRings className="grid gap-3 lg:col-span-2 lg:grid-cols-2" />
+        <HskSummary className="lg:col-span-2" />
         <div className="lg:col-span-2 xl:hidden">
           <StreakCard streak={streak} freezes={freezes} weekDates={weekDates} activeDays={activeDays} locale={locale} />
         </div>
       </div>
-      <AchievementGrid />
       <div className="mt-6">
         <Row label={t("me.goal")} value={t("lesson.xp", { count: dailyGoal })} onClick={() => setOpen("goal")} />
         <Row label={t("me.language")} value={languageName} onClick={() => setOpen("language")} />
@@ -66,6 +65,7 @@ export default function MePage() {
         <Row label={t("me.theme")} value={t(`theme.${theme}`)} onClick={() => setOpen("theme")} />
         <Row label={t("me.account")} value={account.email ?? t("me.guest")} onClick={() => setOpen("account")} />
       </div>
+      <AchievementGrid />
       {open === "goal" ? (
         <Sheet title={t("me.goal")} closeLabel={t("sheet.close")} onClose={() => setOpen(null)}>
           <div className="grid grid-cols-3 gap-2">

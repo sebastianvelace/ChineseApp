@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { Rating } from "ts-fsrs";
-import { recallDays, weakestFirst, weakestQueue, wordMastery } from "./mastery";
+import { isWeak, recallDays, WEAK_PERCENT, weakestFirst, weakestQueue, wordMastery } from "./mastery";
 import type { ReviewRow } from "./progress-rules";
 import { freshCard, rateCard } from "./srs";
 
@@ -70,4 +70,11 @@ test("review-my-weakest picks words in progress, lowest first, and leaves master
   const queue = weakestQueue({ cards: [weak, fresh, held], reviews: [], seen }, new Date("2026-11-03T10:00:00"), { types: ["meaning"] });
   const order = [...new Set(queue.map(({ itemId }) => itemId))];
   assert.deepEqual(order, ["w-你-ni3", "w-好-hao3"]);
+});
+
+test("a word is weak only when practiced, unmastered and under the threshold", () => {
+  assert.equal(isWeak({ state: "progress", percent: WEAK_PERCENT - 1, days: 1 }), true);
+  assert.equal(isWeak({ state: "progress", percent: WEAK_PERCENT, days: 1 }), false);
+  assert.equal(isWeak({ state: "progress", percent: null, days: 0 }), false);
+  assert.equal(isWeak({ state: "mastered", percent: 40, days: 3 }), false);
 });

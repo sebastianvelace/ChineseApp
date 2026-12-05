@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen } from "lucide-react";
+import { BookOpen, ChevronRight } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Drill, type DrillQuestion } from "@/components/Drill";
@@ -51,9 +51,12 @@ export default function PinyinTrainer() {
       <ul className="mt-5 grid gap-3 sm:grid-cols-2">
         {SECTIONS.map((id) => (
           <li key={id}>
-            <button type="button" className="pressable flex h-full w-full flex-col rounded-[var(--radius-card)] bg-surface p-4 text-left shadow-card" onClick={() => setSection(id)}>
-              <span className="text-lg font-bold">{t(`pinyin.${id}`)}</span>
-              <span className="mt-1 text-sm text-muted">{sectionIntro(id)[locale]}</span>
+            <button type="button" className="pressable lift flex h-full w-full items-center gap-3 rounded-[var(--radius-card)] bg-surface p-4 text-left shadow-card" onClick={() => setSection(id)}>
+              <span className="min-w-0 flex-1">
+                <span className="block text-lg font-bold">{t(`pinyin.${id}`)}</span>
+                <span className="mt-1 block text-sm text-muted">{sectionIntro(id)[locale]}</span>
+              </span>
+              <ChevronRight size={20} className="nudge shrink-0 text-muted" aria-hidden />
             </button>
           </li>
         ))}

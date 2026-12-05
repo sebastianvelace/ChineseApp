@@ -64,6 +64,14 @@ export function wordMastery(
   return { state, percent, days };
 }
 
+/** Below this chance of recall a word counts as weak, and "Review my weakest" is offered. */
+export const WEAK_PERCENT = 85;
+
+/** A practiced, unmastered word whose chance of recall has dropped under WEAK_PERCENT. */
+export function isWeak(mastery: WordMastery): boolean {
+  return mastery.state === "progress" && mastery.percent !== null && mastery.percent < WEAK_PERCENT;
+}
+
 /** Lowest first: the words to rescue. Unrated words go last, they have nothing to rescue yet. */
 export function weakestFirst<T extends { mastery: WordMastery }>(rows: readonly T[]): T[] {
   const rank = ({ mastery }: T) => (mastery.state === "unrated" ? 101 : mastery.percent ?? 100);

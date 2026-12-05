@@ -1,9 +1,10 @@
 "use client";
 
-import { CheckCircle2, Circle, Trophy, X } from "lucide-react";
+import { CheckCircle2, ChevronDown, Circle, Trophy, X } from "lucide-react";
+import { useState } from "react";
 import Link from "next/link";
 import { Card, ProgressBar } from "@/components/ui";
-import { achievements, dailyQuests, newAchievements } from "@/lib/achievements";
+import { achievements, achievementsPreview, dailyQuests, newAchievements } from "@/lib/achievements";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { Seal } from "@/components/Seal";
@@ -72,8 +73,10 @@ export function AchievementBanner() {
 export function AchievementGrid() {
   const t = useT();
   const { state } = useProgress();
+  const [all, setAll] = useState(false);
   const rows = achievements(state);
   const unlocked = rows.filter((row) => row.unlocked).length;
+  const shown = all ? rows : achievementsPreview(rows);
   return (
     <section id="achievements" className="mt-6" aria-labelledby="achievements-title">
       <div className="flex items-baseline justify-between">
@@ -83,7 +86,7 @@ export function AchievementGrid() {
         <span className="text-sm font-semibold text-muted">{t("quests.count", { done: unlocked, total: rows.length })}</span>
       </div>
       <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
-        {rows.map((row) => (
+        {shown.map((row) => (
           <li key={row.id} className={`flex flex-col rounded-2xl bg-surface p-3 shadow-card ${row.unlocked ? "" : "opacity-80"}`}>
             <Seal char={row.seal} tone={row.unlocked ? "stamp" : "muted"} size="sm" />
             <span className="mt-2 text-sm font-bold">{t(`achievement.${row.id}`)}</span>
@@ -96,6 +99,12 @@ export function AchievementGrid() {
           </li>
         ))}
       </ul>
+      {shown.length < rows.length || all ? (
+        <button type="button" className="pressable mt-3 inline-flex min-h-11 items-center gap-1 rounded-xl px-2 text-sm font-semibold text-secondary-strong hover:bg-secondary-soft" aria-expanded={all} onClick={() => setAll(!all)}>
+          {all ? t("achievements.fewer") : t("achievements.all", { count: rows.length })}
+          <ChevronDown size={16} className={all ? "rotate-180" : ""} aria-hidden />
+        </button>
+      ) : null}
     </section>
   );
 }

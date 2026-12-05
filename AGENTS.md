@@ -29,8 +29,9 @@ This file is the guide for anyone changing the app, person or coding agent. The 
 The tabs and which routes light up each one are in `components/Shell.tsx`. `/app/guides` (the old list) redirects to `/app/grammar`.
 
 ### Grammar tab layout
-- **Fundamentals**: study sheets with no HSK level, grouped by folder (pronunciation, radicals, strokes, twins), plus the pinyin trainer.
-- **By HSK level**: review sheets that have a `level`, then topic hubs (`content/grammar/hubs.json`), then every syllabus point (`content/grammar/points.json`) grouped by chapter (`grammarCategory` in `lib/grammar.ts`).
+- One picker on top: **Basics** or **HSK 1–3**. Without `?level=` it opens on the learner's own HSK level (`activeHskLevelFor`); `?level=basics` opens the basics.
+- **Basics**: study sheets with no HSK level, one line each, grouped by folder (pronunciation, radicals, strokes, twins), plus the pinyin trainer.
+- **A level**: review sheets that have a `level` and topic hubs (`content/grammar/hubs.json`) as cards, then every syllabus point (`content/grammar/points.json`) grouped by chapter (`grammarCategory` in `lib/grammar.ts`).
 - The level is read with `useSearchParams` inside a `Suspense`: on a client navigation Next renders the page before `window.location` changes, so reading `window.location` there gives the old URL.
 
 ## Common changes

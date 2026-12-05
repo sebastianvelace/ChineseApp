@@ -7,8 +7,8 @@ const LOCALES: Locale[] = ["es", "en"];
 
 /** Strings that read right with any count, so they need no singular form. */
 const SAME_FOR_ANY_COUNT: Record<Locale, string[]> = {
-  en: ["achievements.more", "grammar.allPoints", "intro.minutes", "lesson.streak", "lesson.xp", "library.more", "nav.dueBadge", "pass.goalClose", "practice.due", "practice.missed", "practice.remembered", "quest.goal", "streak.days", "today.reviewCount"],
-  es: ["achievements.more", "grammar.allPoints", "lesson.streak", "lesson.xp", "library.more", "nav.dueBadge", "pass.goalClose", "practice.missed", "quest.goal"],
+  en: ["achievements.all", "achievements.more", "grammar.allPoints", "intro.minutes", "lesson.streak", "lesson.xp", "library.more", "nav.dueBadge", "pass.goalClose", "practice.due", "practice.missed", "practice.remembered", "quest.goal", "streak.days", "today.reviewCount"],
+  es: ["achievements.all", "achievements.more", "grammar.allPoints", "lesson.streak", "lesson.xp", "library.more", "nav.dueBadge", "pass.goalClose", "practice.missed", "quest.goal"],
 };
 
 function countKeys(locale: Locale): string[] {

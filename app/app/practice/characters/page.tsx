@@ -14,6 +14,8 @@ import { useProgress } from "@/lib/progress";
 import { hasStroke } from "@/lib/stroke-pack";
 import { assignIfOffline } from "@/lib/warm-shell";
 import { BackLink } from "@/components/BackLink";
+import { Seal } from "@/components/Seal";
+import { ChevronRight } from "lucide-react";
 
 export default function CharacterReviewPage() {
   const t = useT();
@@ -60,9 +62,9 @@ export default function CharacterReviewPage() {
       <BackLink onClick={back} />
       <h1 className="mt-4 text-3xl font-bold">{title}</h1>
       <p className="mt-2 text-muted">{t(cues.length ? "characters.intro" : "characters.empty")}</p>
-      <div className="mt-5 grid gap-3">
-        {recognition.length ? <button type="button" className="btn-primary" onClick={() => setMode("recognize")}>{t("characters.recognize")}</button> : null}
-        {traces.length ? <button type="button" className="btn-ghost" onClick={() => setMode("trace")}>{t("characters.trace")}</button> : null}
+      <div className="mt-5 grid gap-3 sm:grid-cols-2">
+        {recognition.length ? <ModeCard seal="认" title={t("characters.recognize")} body={t("characters.recognizeBody")} onClick={() => setMode("recognize")} /> : null}
+        {traces.length ? <ModeCard seal="写" title={t("characters.trace")} body={t("characters.traceBody")} onClick={() => setMode("trace")} /> : null}
       </div>
       {cues.length > 0 && recognition.length === 0 ? <p className="mt-4 text-sm text-muted">{t("characters.needsChoices")}</p> : null}
     </main>
@@ -93,5 +95,19 @@ function TraceRound({ cues, onExit, onAgain }: { cues: readonly (CharacterCue & 
         <button type="button" className="btn-primary mt-4" onClick={onAgain}>{t("drill.again")}</button>
       </>}
     </main>
+  );
+}
+
+/** One way to practise, with a line on what it asks of you. */
+function ModeCard({ seal, title, body, onClick }: { seal: string; title: string; body: string; onClick: () => void }) {
+  return (
+    <button type="button" className="pressable lift flex items-center gap-4 rounded-[var(--radius-card)] bg-surface p-4 text-left shadow-card" onClick={onClick}>
+      <Seal char={seal} />
+      <span className="min-w-0 flex-1">
+        <span className="block text-lg leading-snug font-bold">{title}</span>
+        <span className="mt-1 block text-sm text-muted">{body}</span>
+      </span>
+      <ChevronRight size={20} className="nudge shrink-0 text-muted" aria-hidden />
+    </button>
   );
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, Check, ChevronRight, Search } from "lucide-react";
+import { BookOpen, Check, ChevronDown, ChevronRight, Search } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { LoadingRows } from "@/components/LoadingRows";
@@ -73,15 +73,27 @@ export default function ReadLibrary() {
         value={level}
         onChange={(value) => { setLevel(value); setLimit(PAGE); }}
       />
-      <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label={t("library.topic")}>
-        {(["all", ...TOPICS] as const).map((value) => (
-          <Filter key={value} on={topic === value} onClick={() => { setTopic(value); setLimit(PAGE); }} label={value === "all" ? t("library.allTopics") : t(`topic.${value}`)} />
-        ))}
-      </div>
-      <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label={t("library.status")}>
-        {(["all", "unread", "read"] as const).map((value) => (
-          <Filter key={value} on={status === value} onClick={() => { setStatus(value); setLimit(PAGE); }} label={t(`library.${value}`)} />
-        ))}
+      <div className="mt-2 flex flex-wrap items-center gap-2">
+        <label className="relative">
+          <span className="sr-only">{t("library.topic")}</span>
+          <select
+            className="min-h-11 appearance-none rounded-full border border-line bg-surface py-2 pr-9 pl-4 text-sm font-bold text-ink"
+            value={topic}
+            onChange={(event) => { setTopic(event.target.value as ReadingTopic | "all"); setLimit(PAGE); }}
+          >
+            {(["all", ...TOPICS] as const).map((value) => (
+              <option key={value} value={value}>{value === "all" ? t("library.allTopics") : t(`topic.${value}`)}</option>
+            ))}
+          </select>
+          <ChevronDown size={16} className="pointer-events-none absolute top-1/2 right-3 -translate-y-1/2 text-muted" aria-hidden />
+        </label>
+        <Segmented
+          className="min-w-0 flex-1"
+          label={t("library.status")}
+          options={(["all", "unread", "read"] as const).map((value) => ({ value, label: t(`library.${value}`) }))}
+          value={status}
+          onChange={(value) => { setStatus(value); setLimit(PAGE); }}
+        />
       </div>
 
       {list.length === 0 ? (
@@ -119,13 +131,5 @@ export default function ReadLibrary() {
         </button>
       ) : null}
     </main>
-  );
-}
-
-function Filter({ on, onClick, label }: { on: boolean; onClick: () => void; label: string }) {
-  return (
-    <button type="button" aria-pressed={on} className={`min-h-10 rounded-full border-2 px-3.5 text-sm font-semibold ${on ? "border-secondary bg-secondary-soft text-secondary-strong" : "border-line bg-surface text-muted"}`} onClick={onClick}>
-      {label}
-    </button>
   );
 }

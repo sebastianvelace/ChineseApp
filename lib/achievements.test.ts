@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { trackById } from "./content";
-import { achievements, dailyQuests, newAchievements } from "./achievements";
+import { achievements, achievementsPreview, dailyQuests, newAchievements } from "./achievements";
 import { emptyProgress, markReadingDone, passNode } from "./progress-rules";
 
 const now = new Date(2026, 10, 29, 12);
@@ -38,4 +38,10 @@ test("hsk1 achievement unlocks after finishing the 18 HSK 1 units regardless of 
   assert.equal(hsk1Achievement.max, hsk1.units.length);
   assert.equal(hsk1Achievement.value, hsk1.units.length);
   assert.equal(hsk1Achievement.unlocked, true);
+});
+
+test("the preview keeps every earned badge and the two locked ones closest to done, in list order", () => {
+  const row = (id: string, value: number, max: number) => ({ id, seal: "字", value, max, unlocked: value >= max });
+  const rows = [row("a", 1, 1), row("b", 0, 10), row("c", 8, 10), row("d", 3, 3), row("e", 5, 10)];
+  assert.deepEqual(achievementsPreview(rows).map(({ id }) => id), ["a", "c", "d", "e"]);
 });

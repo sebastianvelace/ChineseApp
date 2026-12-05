@@ -54,7 +54,7 @@ export default function WordPage() {
       <h2 className="mt-6 text-sm font-semibold text-muted">{t("word.strokes")}</h2>
       <div className="mt-2 flex flex-wrap justify-center gap-3">
         {[...item.hanzi].map((char, index) => (
-          <StrokeReplay key={`${char}-${index}`} char={char} />
+          <StrokeReplay key={`${char}-${index}`} char={char} size={item.hanzi.length > 1 ? 150 : 220} />
         ))}
       </div>
       {example ? (
