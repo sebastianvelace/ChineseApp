@@ -254,9 +254,11 @@ function Placement() {
           );
         })}
       </div>
-      <button type="button" className="btn-ghost mt-auto" disabled={answered} onClick={() => answer(null)}>
-        {t("type.dontKnow")}
-      </button>
+      <div className="mt-auto pt-3">
+        <button type="button" className="btn-ghost w-full" disabled={answered} onClick={() => answer(null)}>
+          {t("type.dontKnow")}
+        </button>
+      </div>
       <p className="sr-only" aria-live="polite">
         {answered ? (picked === question.itemId ? t("lesson.correct") : `${t("lesson.wrong")}: ${item?.gloss[locale] ?? ""}`) : ""}
       </p>

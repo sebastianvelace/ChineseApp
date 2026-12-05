@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { allUnits, getLearnable, getUnit, isName } from "./content";
-import { allReadings, knownRatio, knownThrough, readingHskLevel, readingsForUnit, toTraditional } from "./readings";
+import { allReadings, knownRatio, lineGroups, knownThrough, readingHskLevel, readingsForUnit, toTraditional } from "./readings";
 
 test("every reading token is a known word with pinyin, punctuation has none", () => {
   for (const reading of allReadings()) {
@@ -74,4 +74,16 @@ test("readingHskLevel maps HSK 1, Everyday, HSK 2 and HSK 3 reading levels", () 
   assert.equal(readingHskLevel("everyday-situations-2025"), 1);
   assert.equal(readingHskLevel("hsk2-2025"), 2);
   assert.equal(readingHskLevel("hsk3-2025"), 3);
+});
+
+test("line groups keep punctuation on the word it belongs to", () => {
+  const word = (text: string) => ({ kind: "word", text });
+  const punct = (text: string) => ({ kind: "punct", text });
+  const texts = (groups: { text: string }[][]) => groups.map((group) => group.map((token) => token.text).join(""));
+  assert.deepEqual(texts(lineGroups([word("再见"), punct("！")])), ["再见！"]);
+  assert.deepEqual(texts(lineGroups([word("他"), word("说"), punct("："), punct("“"), word("好"), punct("。"), punct("”")])), ["他", "说：", "“好。”"]);
+  assert.deepEqual(texts(lineGroups([punct("“"), word("你"), punct("”")])), ["“你”"]);
+  for (const reading of allReadings()) {
+    for (const sentence of reading.sentences) assert.equal(texts(lineGroups(sentence.tokens)).join(""), sentence.hanzi, sentence.id);
+  }
 });

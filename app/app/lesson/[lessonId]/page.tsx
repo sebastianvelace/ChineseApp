@@ -18,7 +18,7 @@ export default function LessonPage() {
   const params = useParams<{ lessonId: string }>();
   const router = useRouter();
   const t = useT();
-  const { ready, seen, passed, passNode, state, today } = useProgress();
+  const { ready, seen, passed, passNode, state, today, locale } = useProgress();
   const saved = useSavedHere(params.lessonId);
   const [blocked, setBlocked] = useState(false);
   function go(href: string) {
@@ -47,6 +47,7 @@ export default function LessonPage() {
       <Player
         key={lessonHit.lesson.id}
         title={t("unit.lesson", { order: lessonHit.lesson.order })}
+        heading={lessonHit.lesson.title[locale]}
         items={items}
         grammar={lessonHit.lesson.grammar}
         xpFor={(result) => completionXp(state.xpEvents, "lesson", lessonHit.lesson.id, today, result)}

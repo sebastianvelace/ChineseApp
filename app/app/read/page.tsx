@@ -102,7 +102,7 @@ export default function ReadLibrary() {
                   </span>
                   <span className="mt-2 block font-bold">{reading.title[locale]}</span>
                   <span className="block font-[family-name:var(--font-hanzi)] text-lg">{reading.title.zh}</span>
-                  <span className="mt-1 block text-sm text-muted">{reading.summary[locale]}</span>
+                  {reading.summary[locale] !== reading.title[locale] ? <span className="mt-1 block text-sm text-muted">{reading.summary[locale]}</span> : null}
                 </span>
               </Link>
             </li>

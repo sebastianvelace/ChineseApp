@@ -1199,7 +1199,7 @@ const STR: Record<Locale, Record<string, string>> = {
     "unit.lockFinish": "Termina la Unidad {order}",
     "unit.lockOr": "o",
     "unit.lockExam": "aprueba el examen de la Unidad {order}",
-    "lesson.lockFinish": "Termina antes la lección {order}",
+    "lesson.lockFinish": "Termina primero la lección {order}",
     "unit.locked": "Bloqueada",
     "unit.done": "Lista",
     "unit.progress": "{done} de {total} lecciones",

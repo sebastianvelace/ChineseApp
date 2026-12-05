@@ -17,6 +17,7 @@ import { afterAnswer, initialPlays, itemKey, lessonProgress, type Play, type Tur
 import { gradedItemIds, lessonRatings } from "@/lib/srs";
 import { allRadicals, characterCue, characterNote, contentTokens, getLearnable, getSentence, keepsCards } from "@/lib/content";
 import { useT } from "@/lib/i18n";
+import { localizePattern } from "@/lib/pattern";
 import { useProgress } from "@/lib/progress";
 import { toneless } from "@/lib/pinyin";
 import { shuffle } from "@/lib/shuffle";
@@ -30,6 +31,7 @@ function gloss(id: string, locale: Locale): string {
 
 export function Player({
   title,
+  heading,
   items,
   grammar,
   onPass,
@@ -42,6 +44,8 @@ export function Player({
   xpFor,
 }: {
   title: string;
+  /** The lesson name, shown as the intro heading under the "Lesson N" kicker. */
+  heading?: string;
   items: ExerciseItem[];
   grammar?: Lesson["grammar"];
   onPass: (result: { ratio: number; correct: number; graded: number; ratings: { itemId: string; rating: 1 | 2 | 3 }[] }) => void;
@@ -149,6 +153,7 @@ export function Player({
     return (
       <LessonIntro
         title={title}
+        heading={heading}
         itemIds={learned ?? []}
         grammar={grammar}
         minutes={minutes}
@@ -425,7 +430,7 @@ export function Player({
         />
         )}
       </div>
-      <div className="mt-auto bg-paper py-4 md:py-6">
+      <div className="sticky bottom-0 z-10 mt-auto bg-paper pt-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:py-6">
         {checked ? (
           <div className="animate-feedback mb-3 rounded-2xl border border-line bg-surface px-4 py-3.5 md:px-5" data-verdict={checked.ok ? "correct" : "incorrect"} role="status" aria-live="polite">
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -579,7 +584,7 @@ function Card({
       <div>
         {item.showGrammar && grammar ? (
           <div className="mb-4 rounded-2xl border border-line bg-surface p-4 md:p-5">
-            <p className="font-[family-name:var(--font-hanzi)] text-xl md:text-2xl">{grammar.pattern}</p>
+            <p className="font-[family-name:var(--font-hanzi)] text-xl md:text-2xl">{localizePattern(grammar.pattern, locale)}</p>
             <p className="mt-2 text-base leading-6 text-muted md:text-lg">{grammar.body[locale]}</p>
           </div>
         ) : null}
@@ -613,7 +618,7 @@ function Card({
     return (
       <div>
         {item.showGrammar && grammar ? (
-          <p className="mb-4 inline-block rounded-full border border-line bg-surface px-4 py-2 font-[family-name:var(--font-hanzi)] text-base md:text-lg">{grammar.pattern}</p>
+          <p className="mb-4 inline-block rounded-full border border-line bg-surface px-4 py-2 font-[family-name:var(--font-hanzi)] text-base md:text-lg">{localizePattern(grammar.pattern, locale)}</p>
         ) : null}
         <div className="flex flex-col gap-3">
           {ids.map((id) => {
@@ -1186,6 +1191,7 @@ function FailScreen({
 /** "What you'll learn" before the first question. */
 function LessonIntro({
   title,
+  heading,
   itemIds,
   grammar,
   minutes,
@@ -1196,6 +1202,7 @@ function LessonIntro({
   onExit,
 }: {
   title: string;
+  heading?: string;
   itemIds: string[];
   grammar?: Lesson["grammar"];
   minutes?: number;
@@ -1213,14 +1220,15 @@ function LessonIntro({
         <X size={22} aria-hidden />
       </button>
       <p className="mt-2 text-sm font-semibold uppercase tracking-wide text-muted">{title}</p>
-      <h1 className="handscroll-title mt-1 text-3xl md:text-4xl">{t(variant === "test" ? "test.introTitle" : "intro.title")}</h1>
+      <h1 className="handscroll-title mt-1 text-3xl md:text-4xl">{heading ?? t(variant === "test" ? "test.introTitle" : "intro.title")}</h1>
       {variant === "test" ? <p className="mt-2 text-base text-muted md:text-lg">{t("test.introBody")}</p> : null}
       {minutes ? (
         <p className="mt-2 inline-flex items-center gap-1.5 text-muted md:text-base">
           <Clock size={16} aria-hidden /> {t("intro.minutes", { count: minutes })} · {t("intro.passNote")}
         </p>
       ) : null}
-      <ul className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:gap-3">
+      {heading ? <h2 className="mt-5 text-base font-semibold md:text-lg">{t("intro.title")}</h2> : null}
+      <ul className={`${heading ? "mt-2" : "mt-5"} grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:gap-3`}>
         {words.map((row) => (
           <li key={row.id} className="rounded-2xl border border-line bg-surface px-3 py-4 text-center shadow-card">
             <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-none font-medium md:text-[48px]"><Speakable text={row.hanzi} /></p>
@@ -1234,7 +1242,7 @@ function LessonIntro({
           <BookOpen size={20} className="mt-0.5 shrink-0 text-secondary" aria-hidden />
           <div>
             <p className="font-semibold text-secondary-strong md:text-lg">{grammar.title[locale]}</p>
-            <p className="mt-1 font-[family-name:var(--font-hanzi)] text-lg md:text-xl">{grammar.pattern}</p>
+            <p className="mt-1 font-[family-name:var(--font-hanzi)] text-lg md:text-xl">{localizePattern(grammar.pattern, locale)}</p>
           </div>
         </div>
       ) : null}

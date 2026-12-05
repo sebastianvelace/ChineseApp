@@ -73,3 +73,28 @@ export function knownRatio(reading: Reading, known: ReadonlySet<string>): number
   if (words.length === 0) return 1;
   return words.filter((token) => known.has(tokenId(token) ?? "")).length / words.length;
 }
+
+const OPENING = /^[“‘「『（《【(]+$/;
+
+/**
+ * Groups tokens into unbreakable runs so a line never starts with closing punctuation
+ * or ends with an opening quote: each word carries the opening marks before it and the closing marks after it.
+ */
+export function lineGroups<T extends { kind: string; text: string }>(tokens: readonly T[]): T[][] {
+  const groups: T[][] = [];
+  let pending: T[] = [];
+  for (const token of tokens) {
+    if (token.kind !== "punct") {
+      groups.push([...pending, token]);
+      pending = [];
+    } else if (OPENING.test(token.text)) {
+      pending.push(token);
+    } else if (pending.length || groups.length === 0) {
+      pending.push(token);
+    } else {
+      groups[groups.length - 1].push(token);
+    }
+  }
+  if (pending.length) groups.push(pending);
+  return groups;
+}

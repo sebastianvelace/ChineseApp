@@ -9,7 +9,7 @@ import { Chip } from "@/components/ui";
 import { useT } from "@/lib/i18n";
 import { READER_SIZES, READER_SPEEDS } from "@/lib/progress-rules";
 import { useProgress } from "@/lib/progress";
-import { sentenceText, readingHskLevel, toTraditional, tokenId, type Reading, type ReadingSentence, type ReadingToken } from "@/lib/readings";
+import { lineGroups, sentenceText, readingHskLevel, toTraditional, tokenId, type Reading, type ReadingSentence, type ReadingToken } from "@/lib/readings";
 import { speakChinese, useChineseVoice } from "@/lib/speech";
 import { openOffline } from "@/lib/warm-shell";
 
@@ -253,22 +253,26 @@ function Sentence({
       </div>
       <div className="min-w-0 flex-1">
         <p className={`font-[family-name:var(--scroll-serif)] ${pinyin ? "reader-ruby" : "leading-[1.9]"}`} style={{ fontSize: size }}>
-          {sentence.tokens.map((token, index) =>
-            token.kind === "punct" ? (
-              <span key={index}>{text(token.text)}</span>
-            ) : (
-              <button key={index} type="button" title={glosses?.[token.text]?.[locale]} className={`reader-word rounded-md hover:bg-secondary-soft ${spaces ? "mr-[0.35em]" : ""}`} onClick={() => onWord(token)}>
-                {pinyin ? (
-                  <ruby>
-                    {text(token.text)}
-                    <rt>{token.pinyin}</rt>
-                  </ruby>
+          {lineGroups(sentence.tokens).map((group, groupIndex) => (
+            <span key={groupIndex} className={`whitespace-nowrap ${spaces ? "mr-[0.35em]" : ""}`}>
+              {group.map((token, index) =>
+                token.kind === "punct" ? (
+                  <span key={index}>{text(token.text)}</span>
                 ) : (
-                  text(token.text)
-                )}
-              </button>
-            ),
-          )}
+                  <button key={index} type="button" title={glosses?.[token.text]?.[locale]} className="reader-word rounded-md hover:bg-secondary-soft" onClick={() => onWord(token)}>
+                    {pinyin ? (
+                      <ruby>
+                        {text(token.text)}
+                        <rt>{token.pinyin}</rt>
+                      </ruby>
+                    ) : (
+                      text(token.text)
+                    )}
+                  </button>
+                ),
+              )}
+            </span>
+          ))}
         </p>
         {showTranslation ? <p className="mt-1 text-base text-muted">{translation}</p> : null}
       </div>

@@ -25,25 +25,25 @@
       "examples": [
         {
           "zh": "你是老师吗？",
-          "pinyin": "Nǐ shì lǎoshī ma?",
+          "pinyin": "nǐ shì lǎoshī ma?",
           "es": "¿Eres profesor?",
           "en": "Are you a teacher?"
         },
         {
           "zh": "他是谁？",
-          "pinyin": "Tā shì shéi?",
+          "pinyin": "tā shì shéi?",
           "es": "¿Quién es él?",
           "en": "Who is he?"
         },
         {
           "zh": "你去哪儿？",
-          "pinyin": "Nǐ qù nǎr?",
+          "pinyin": "nǐ qù nǎr?",
           "es": "¿Adónde vas?",
           "en": "Where are you going?"
         },
         {
           "zh": "我很好，你呢？",
-          "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+          "pinyin": "wǒ hěn hǎo, nǐ ne?",
           "es": "Estoy bien, ¿y tú?",
           "en": "I'm fine, and you?"
         }
@@ -198,25 +198,25 @@
       "examples": [
         {
           "zh": "我有三个朋友。",
-          "pinyin": "Wǒ yǒu sān ge péngyou.",
+          "pinyin": "wǒ yǒu sān ge péngyou.",
           "es": "Tengo tres amigos.",
           "en": "I have three friends."
         },
         {
           "zh": "这本书很好。",
-          "pinyin": "Zhè běn shū hěn hǎo.",
+          "pinyin": "zhè běn shū hěn hǎo.",
           "es": "Este libro es muy bueno.",
           "en": "This book is very good."
         },
         {
           "zh": "我要两杯茶。",
-          "pinyin": "Wǒ yào liǎng bēi chá.",
+          "pinyin": "wǒ yào liǎng bēi chá.",
           "es": "Quiero dos tazas de té.",
           "en": "I'd like two cups of tea."
         },
         {
           "zh": "这个杯子二十块。",
-          "pinyin": "Zhège bēizi èrshí kuài.",
+          "pinyin": "zhège bēizi èrshí kuài.",
           "es": "Esta taza cuesta veinte yuanes.",
           "en": "This cup is twenty yuan."
         }
@@ -371,25 +371,25 @@
       "examples": [
         {
           "zh": "我不喝茶。",
-          "pinyin": "Wǒ bù hē chá.",
+          "pinyin": "wǒ bù hē chá.",
           "es": "No tomo té.",
           "en": "I don't drink tea."
         },
         {
           "zh": "我昨天没去。",
-          "pinyin": "Wǒ zuótiān méi qù.",
+          "pinyin": "wǒ zuótiān méi qù.",
           "es": "Ayer no fui.",
           "en": "I didn't go yesterday."
         },
         {
           "zh": "我没有钱。",
-          "pinyin": "Wǒ méiyǒu qián.",
+          "pinyin": "wǒ méiyǒu qián.",
           "es": "No tengo dinero.",
           "en": "I don't have money."
         },
         {
           "zh": "他不是老师。",
-          "pinyin": "Tā bú shì lǎoshī.",
+          "pinyin": "tā bú shì lǎoshī.",
           "es": "Él no es profesor.",
           "en": "He isn't a teacher."
         }
@@ -516,25 +516,25 @@
       "examples": [
         {
           "zh": "这是我的书。",
-          "pinyin": "Zhè shì wǒ de shū.",
+          "pinyin": "zhè shì wǒ de shū.",
           "es": "Este es mi libro.",
           "en": "This is my book."
         },
         {
           "zh": "老师的名字叫什么？",
-          "pinyin": "Lǎoshī de míngzi jiào shénme?",
+          "pinyin": "lǎoshī de míngzi jiào shénme?",
           "es": "¿Cómo se llama la profesora?",
           "en": "What's the teacher's name?"
         },
         {
           "zh": "那是我妈妈。",
-          "pinyin": "Nà shì wǒ māma.",
+          "pinyin": "nà shì wǒ māma.",
           "es": "Esa es mi mamá.",
           "en": "That's my mom."
         },
         {
           "zh": "这个杯子是我的。",
-          "pinyin": "Zhège bēizi shì wǒ de.",
+          "pinyin": "zhège bēizi shì wǒ de.",
           "es": "Esta taza es mía.",
           "en": "This cup is mine."
         }
@@ -626,19 +626,19 @@
       "examples": [
         {
           "zh": "我明天去北京。",
-          "pinyin": "Wǒ míngtiān qù Běijīng.",
+          "pinyin": "wǒ míngtiān qù Běijīng.",
           "es": "Mañana voy a Pekín.",
           "en": "I'm going to Beijing tomorrow."
         },
         {
           "zh": "他在学校学习汉语。",
-          "pinyin": "Tā zài xuéxiào xuéxí Hànyǔ.",
+          "pinyin": "tā zài xuéxiào xuéxí Hànyǔ.",
           "es": "Él estudia chino en la escuela.",
           "en": "He studies Chinese at school."
         },
         {
           "zh": "下午我们在家看电视。",
-          "pinyin": "Xiàwǔ wǒmen zài jiā kàn diànshì.",
+          "pinyin": "xiàwǔ wǒmen zài jiā kàn diànshì.",
           "es": "Por la tarde vemos la tele en casa.",
           "en": "In the afternoon we watch TV at home."
         }
@@ -741,19 +741,19 @@
       "examples": [
         {
           "zh": "我们去吃饭吧。",
-          "pinyin": "Wǒmen qù chīfàn ba.",
+          "pinyin": "wǒmen qù chīfàn ba.",
           "es": "Vamos a comer.",
           "en": "Let's go eat."
         },
         {
           "zh": "下雨了。",
-          "pinyin": "Xià yǔ le.",
+          "pinyin": "xià yǔ le.",
           "es": "Ya está lloviendo.",
           "en": "It's started raining."
         },
         {
           "zh": "你妈妈呢？",
-          "pinyin": "Nǐ māma ne?",
+          "pinyin": "nǐ māma ne?",
           "es": "¿Y tu mamá?",
           "en": "And your mom?"
         }
@@ -876,19 +876,19 @@
       "examples": [
         {
           "zh": "今天比昨天冷。",
-          "pinyin": "Jīntiān bǐ zuótiān lěng.",
+          "pinyin": "jīntiān bǐ zuótiān lěng.",
           "es": "Hoy hace más frío que ayer.",
           "en": "Today is colder than yesterday."
         },
         {
           "zh": "他比我高。",
-          "pinyin": "Tā bǐ wǒ gāo.",
+          "pinyin": "tā bǐ wǒ gāo.",
           "es": "Él es más alto que yo.",
           "en": "He's taller than me."
         },
         {
           "zh": "这个商店比那个大多了。",
-          "pinyin": "Zhège shāngdiàn bǐ nàge dà duō le.",
+          "pinyin": "zhège shāngdiàn bǐ nàge dà duō le.",
           "es": "Esta tienda es mucho más grande que aquella.",
           "en": "This shop is much bigger than that one."
         }
@@ -979,13 +979,13 @@
       "examples": [
         {
           "zh": "我把书看完了。",
-          "pinyin": "Wǒ bǎ shū kàn wán le.",
+          "pinyin": "wǒ bǎ shū kàn wán le.",
           "es": "Terminé de leer el libro.",
           "en": "I finished reading the book."
         },
         {
           "zh": "请把杯子放在桌子上。",
-          "pinyin": "Qǐng bǎ bēizi fàng zài zhuōzi shang.",
+          "pinyin": "qǐng bǎ bēizi fàng zài zhuōzi shang.",
           "es": "Pon la taza sobre la mesa, por favor.",
           "en": "Please put the cup on the table."
         }
@@ -1045,13 +1045,13 @@
       "examples": [
         {
           "zh": "我的书被朋友拿走了。",
-          "pinyin": "Wǒ de shū bèi péngyou ná zǒu le.",
+          "pinyin": "wǒ de shū bèi péngyou ná zǒu le.",
           "es": "Un amigo se llevó mi libro.",
           "en": "My book was taken by a friend."
         },
         {
           "zh": "杯子被打碎了。",
-          "pinyin": "Bēizi bèi dǎsuì le.",
+          "pinyin": "bēizi bèi dǎsuì le.",
           "es": "La taza se rompió.",
           "en": "The cup got broken."
         }
