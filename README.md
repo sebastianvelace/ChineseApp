@@ -49,7 +49,7 @@ The app has five tabs: **Learn**, **Practice**, **Grammar**, **Read** and **Me**
 - Tapping a word in lessons, reviews or exam results opens a dictionary breakdown sheet.
 - Works in portrait and landscape on phones and tablets.
 - Daily goal, streak with freezes, XP and levels, with first-run explanations instead of empty zeros.
-- Three daily quests tied to learning actions and 16 achievements.
+- Three daily quests tied to learning actions and 66 achievements across seven categories.
 - Pinyin that hides on words you have mastered (Always / Auto / Never).
 - Light and dark mode, reduced motion and transparency, AA contrast, keyboard and screen reader support.
 - Works offline after the first visit (production build). The service worker activates right away; stroke files are cached afterwards in the background.

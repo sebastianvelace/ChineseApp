@@ -38,7 +38,7 @@ Dark mode is "ink at night": near-neutral charcoal steps (paper, sunken, surface
 Theme: **light by default**, even when the device is in dark mode. Dark and System are opt-in in **Me → Appearance**. The choice is stored in `localStorage` (`hanlu-theme`; no value means light) and applied by an inline script before first paint (`lib/theme.ts`).
 
 ## Art
-- The painted scenes live in `public/art/`: `hanlu-panorama.webp` (landing, full width), and one landscape per HSK level for the Learn hero (`hsk1-village`, `hsk2-wall`, `hsk3-city`, listed in `HANDSCROLL_LANDSCAPES` in `components/Handscroll.tsx`).
+- The painted scenes live in `public/art/`: `hanlu-panorama.webp` (landing, full width), and the Learn and unit landscapes by path (`hsk1-village`, `hsk2-wall`, `hsk3-city`, and `everyday-market`, listed in `lib/landscape.ts`).
 - Let the paintings be big: the landing panorama runs edge to edge and crops on phones instead of shrinking; the Learn hero only fades the top behind the title.
 - The public site header is lacquer red with a gold rule and a horizontal dragon (`hanlu-dragon-flight.webp`, shown from 1024px up) that glides from the brand toward the links as the page scrolls and turns to face the way it moves (`components/SiteDragon.tsx`, math in `lib/glide.ts`). With reduced motion it stays still in the middle.
 

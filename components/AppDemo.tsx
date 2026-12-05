@@ -44,7 +44,7 @@ export function AppDemo({ t, locale }: PreviewProps) {
             width={640}
             height={320}
             unoptimized
-            className="mt-6 hidden aspect-[2/1] w-full rounded-xl border border-line object-cover md:block"
+            className="demo-inkstone mt-5 hidden h-auto w-full md:block"
           />
         </div>
 

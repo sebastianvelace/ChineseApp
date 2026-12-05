@@ -5,8 +5,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { AppDemo, ReadingSample, type SampleReading } from "@/components/AppDemo";
+import { PhonePreview } from "@/components/PhonePreview";
 import { SiteFooter, SiteHeader, useSiteLocale } from "@/components/SiteChrome";
 import { useAccount } from "@/lib/account";
+import { LANDSCAPES } from "@/lib/landscape";
 
 const FEATURES = [
   { icon: Sparkles, key: "lessons" },
@@ -116,6 +118,16 @@ export function Landing({ stats, sample }: { stats: LandingStats; sample?: Sampl
           </dl>
         </section>
 
+        <section className="py-12 sm:py-16" aria-labelledby="preview-title">
+          <div className="mx-auto grid w-full max-w-5xl items-center gap-6 px-5 md:grid-cols-2">
+            <div className="reveal">
+              <h2 id="preview-title" className="handscroll-title text-3xl sm:text-4xl">{t("landing.shotsTitle")}</h2>
+              <p className="mt-2 max-w-md text-lg text-muted">{t("landing.previewBody")}</p>
+            </div>
+            <div className="reveal"><PhonePreview t={t} /></div>
+          </div>
+        </section>
+
         <section className="bg-paper-sunken py-16" aria-labelledby="features-title">
           <div className="mx-auto w-full max-w-5xl px-5">
             <h2 id="features-title" className="handscroll-title reveal text-3xl sm:text-4xl">
@@ -138,7 +150,7 @@ export function Landing({ stats, sample }: { stats: LandingStats; sample?: Sampl
         <section className="py-16" aria-labelledby="shots-title">
           <div className="mx-auto w-full max-w-5xl px-5">
             <h2 id="shots-title" className="handscroll-title reveal text-3xl sm:text-4xl">
-              {t("landing.shotsTitle")}
+              {t("landing.galleryTitle")}
             </h2>
             <p className="reveal mt-2 max-w-2xl text-lg text-muted">{t("landing.shotsBody")}</p>
           </div>
@@ -163,7 +175,7 @@ export function Landing({ stats, sample }: { stats: LandingStats; sample?: Sampl
             <ul className="mt-6 grid gap-4 sm:grid-cols-2">
               {([
                 { id: "hsk", icon: GraduationCap, image: "/art/hsk2-wall.webp" },
-                { id: "everyday", icon: MessageCircle, image: "/art/hsk1-village.webp" },
+                { id: "everyday", icon: MessageCircle, image: LANDSCAPES.everyday.image },
               ] as const).map(({ id, icon: Icon, image }) => (
                 <li key={id} className="reveal">
                   <Link href={`${startHref}?track=${id}`} className="group lift block h-full overflow-hidden rounded-2xl border border-line bg-surface shadow-card">

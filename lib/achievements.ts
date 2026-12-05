@@ -1,59 +1,132 @@
-import { allUnits, keepsCards, trackById } from "./content";
+import { Rating } from "ts-fsrs";
+import { allUnits, archivedUnits, keepsCards, trackById } from "./content";
+import { canonicalContentId } from "./content-ids";
 import { dailyGoalProgress, localDay, localDayFromIso, type ProgressState } from "./progress-rules";
 
-/** `seal` is the hanzi stamped on the badge. */
-export type Achievement = { id: string; seal: string; value: number; max: number; unlocked: boolean };
+export const ACHIEVEMENT_CATEGORIES = ["course", "vocab", "habit", "reading", "practice", "writing", "listening"] as const;
+type Category = (typeof ACHIEVEMENT_CATEGORIES)[number];
 
-type Rule = { id: string; seal: string; max: number; value: (state: ProgressState) => number };
+export type Achievement = {
+  id: string;
+  seal: string;
+  category: Category;
+  requirement: string;
+  value: number;
+  max: number;
+  unlocked: boolean;
+};
 
-function wordsKnown(state: ProgressState): number {
-  return state.seen.filter((row) => keepsCards(row.id)).length;
+const units = allUnits();
+const allCourseUnits = [...units, ...archivedUnits()];
+const lessonIds = [...new Set(allCourseUnits.flatMap((unit) => unit.lessons.map((lesson) => lesson.id)))];
+const talkIds = [...new Set(allCourseUnits.map((unit) => unit.teacherTalk.id))];
+const hskUnits = [1, 2, 3].map((level) => trackById("hsk")?.levels.find((row) => row.hskLevel === level)?.units ?? []);
+const everydayUnits = units.filter((unit) => unit.trackId === "everyday");
+
+function achievementProgress(state: ProgressState) {
+  const completedUnits = new Set(units.filter((unit) => unit.lessons.every((lesson) => state.passed[lesson.id])).map((unit) => unit.id));
+  const byCourse = (course: typeof units) => course.filter((unit) => completedUnits.has(unit.id)).length;
+  const practice = state.reviews.filter((row) => row.source === "practice");
+  const recalled = practice.filter(({ rating }) => rating === Rating.Hard || rating === Rating.Good || rating === Rating.Easy);
+  const correctWords = (type: "write" | "listen") => new Set(
+    recalled.filter(({ cardType }) => cardType === type).map(({ itemId }) => canonicalContentId(itemId)),
+  ).size;
+
+  return {
+    // Keep the first-step milestone compatible with older saves and placement.
+    "first-lesson": Object.keys(state.passed).filter((id) => id.includes("-l")).length,
+    lessons: lessonIds.filter((id) => state.passed[id]?.ratio != null).length,
+    units: completedUnits.size,
+    hsk1: byCourse(hskUnits[0]),
+    hsk2: byCourse(hskUnits[1]),
+    hsk3: byCourse(hskUnits[2]),
+    everyday: byCourse(everydayUnits),
+    talks: talkIds.filter((id) => state.passed[id]?.ratio != null).length,
+    checkpoints: new Set(state.xpEvents.filter(({ id }) => id.startsWith("test:unit-test:")).map(({ id }) => id)).size,
+    words: new Set(state.seen.map(({ id }) => canonicalContentId(id)).filter(keepsCards)).size,
+    streak: state.streak.longest,
+    "study-days": new Set(state.streak.activeDays).size,
+    readings: Object.keys(state.readings).length,
+    reviews: practice.length,
+    "practice-days": new Set(practice.map(({ at }) => localDayFromIso(at))).size,
+    "write-cards": practice.filter(({ cardType }) => cardType === "write").length,
+    "listen-cards": practice.filter(({ cardType }) => cardType === "listen").length,
+    "write-words": correctWords("write"),
+    "listen-words": correctWords("listen"),
+  };
 }
 
-function unitsDone(state: ProgressState, trackId?: string): number {
-  return allUnits().filter((unit) => (!trackId || unit.trackId === trackId) && unit.lessons.every((lesson) => state.passed[lesson.id])).length;
+type Metric = keyof ReturnType<typeof achievementProgress>;
+type Rule = { id: string; seal: string; metric: Metric; category: Category; max: number; requirement: string };
+
+function milestones(category: Category, metric: Metric, seal: string, targets: ReadonlyArray<readonly [string, number, string?]>): Rule[] {
+  return targets.map(([id, max, ownSeal]) => ({
+    id,
+    seal: ownSeal ?? seal,
+    max,
+    metric,
+    category,
+    requirement: `achievement.requirement.${metric}`,
+  }));
 }
 
-const HSK1_UNITS = trackById("hsk")?.levels.find((level) => level.hskLevel === 1)?.units ?? [];
-
-function hsk1UnitsDone(state: ProgressState): number {
-  return HSK1_UNITS.filter((unit) => unit.lessons.every((lesson) => state.passed[lesson.id])).length;
+function badge(category: Category, metric: Metric, id: string, seal: string, max = 1): Rule {
+  return { id, seal, metric, category, max, requirement: `achievement.${id}Body` };
 }
 
-function practiceCount(state: ProgressState, cardType?: string): number {
-  return state.reviews.filter((row) => row.source === "practice" && (!cardType || row.cardType === cardType)).length;
-}
-
-/** Milestones, ordered roughly by when a learner reaches them. */
+// Keep the original IDs so existing badges and dismissals travel with the learner.
 const RULES: Rule[] = [
-  { id: "first-lesson", seal: "始", max: 1, value: (state) => Object.keys(state.passed).filter((id) => id.includes("-l")).length },
-  { id: "words-10", seal: "字", max: 10, value: wordsKnown },
-  { id: "streak-3", seal: "三", max: 3, value: (state) => state.streak.longest },
-  { id: "first-unit", seal: "元", max: 1, value: (state) => unitsDone(state) },
-  { id: "first-reading", seal: "读", max: 1, value: (state) => Object.keys(state.readings).length },
-  { id: "reviews-100", seal: "百", max: 100, value: (state) => practiceCount(state) },
-  { id: "writer-10", seal: "写", max: 10, value: (state) => practiceCount(state, "write") },
-  { id: "listener-20", seal: "听", max: 20, value: (state) => practiceCount(state, "listen") },
-  { id: "words-50", seal: "词", max: 50, value: wordsKnown },
-  { id: "streak-7", seal: "周", max: 7, value: (state) => state.streak.longest },
-  { id: "units-5", seal: "路", max: 5, value: (state) => unitsDone(state) },
-  { id: "readings-5", seal: "书", max: 5, value: (state) => Object.keys(state.readings).length },
-  { id: "reviews-500", seal: "记", max: 500, value: (state) => practiceCount(state) },
-  { id: "streak-30", seal: "月", max: 30, value: (state) => state.streak.longest },
-  { id: "words-150", seal: "学", max: 150, value: wordsKnown },
-  { id: "hsk1", seal: "成", max: HSK1_UNITS.length, value: hsk1UnitsDone },
+  badge("course", "first-lesson", "first-lesson", "始"),
+  ...milestones("course", "lessons", "课", [["lessons-5", 5], ["lessons-15", 15], ["lessons-30", 30], ["lessons-60", 60], ["lessons-100", 100]]),
+  badge("course", "units", "first-unit", "元"),
+  ...milestones("course", "units", "路", [["units-3", 3], ["units-5", 5], ["units-10", 10], ["units-20", 20]]),
+  ...milestones("course", "talks", "闻", [["talks-1", 1], ["talks-5", 5], ["talks-15", 15]]),
+  ...milestones("course", "checkpoints", "关", [["checkpoints-1", 1], ["checkpoints-5", 5]]),
+  badge("course", "hsk1", "hsk1", "成", hskUnits[0].length),
+  badge("course", "hsk2", "hsk2", "进", hskUnits[1].length),
+  badge("course", "hsk3", "hsk3", "达", hskUnits[2].length),
+  badge("course", "everyday", "everyday-path", "行", everydayUnits.length),
+
+  ...milestones("vocab", "words", "词", [
+    ["words-10", 10, "字"], ["words-25", 25], ["words-50", 50], ["words-100", 100], ["words-150", 150, "学"],
+    ["words-225", 225], ["words-300", 300], ["words-500", 500], ["words-750", 750],
+  ]),
+
+  ...milestones("habit", "streak", "日", [
+    ["streak-2", 2], ["streak-3", 3, "三"], ["streak-7", 7, "周"], ["streak-14", 14],
+    ["streak-21", 21], ["streak-30", 30, "月"], ["streak-60", 60],
+  ]),
+  ...milestones("habit", "study-days", "勤", [["study-days-10", 10], ["study-days-25", 25], ["study-days-50", 50], ["study-days-100", 100]]),
+
+  badge("reading", "readings", "first-reading", "读"),
+  ...milestones("reading", "readings", "书", [
+    ["readings-3", 3], ["readings-5", 5], ["readings-10", 10], ["readings-20", 20], ["readings-40", 40], ["readings-75", 75],
+  ]),
+
+  ...milestones("practice", "reviews", "习", [
+    ["reviews-10", 10], ["reviews-25", 25], ["reviews-50", 50], ["reviews-100", 100, "百"], ["reviews-250", 250], ["reviews-500", 500, "记"],
+  ]),
+  ...milestones("practice", "practice-days", "练", [["practice-days-3", 3], ["practice-days-10", 10], ["practice-days-25", 25]]),
+
+  badge("writing", "write-cards", "writer-10", "写", 10),
+  ...milestones("writing", "write-words", "笔", [["write-words-1", 1], ["write-words-5", 5], ["write-words-15", 15], ["write-words-30", 30]]),
+
+  badge("listening", "listen-cards", "listener-20", "听", 20),
+  ...milestones("listening", "listen-words", "耳", [["listen-words-1", 1], ["listen-words-5", 5], ["listen-words-15", 15], ["listen-words-30", 30]]),
 ];
 
 export function achievements(state: ProgressState): Achievement[] {
-  return RULES.map((rule) => {
-    const value = Math.min(rule.max, rule.value(state));
-    return { id: rule.id, seal: rule.seal, value, max: rule.max, unlocked: value >= rule.max };
+  const progress = achievementProgress(state);
+  return RULES.filter(({ max }) => max > 0).map(({ id, seal, category, requirement, metric, max }) => {
+    const value = Math.min(max, progress[metric]);
+    return { id, seal, category, requirement, value, max, unlocked: value >= max };
   });
 }
 
 /** Unlocked achievements the learner hasn't been shown yet. */
 export function newAchievements(state: ProgressState, seenIds: readonly string[]): Achievement[] {
-  return achievements(state).filter((row) => row.unlocked && !seenIds.includes(row.id));
+  const seen = new Set(seenIds);
+  return achievements(state).filter((row) => row.unlocked && !seen.has(row.id));
 }
 
 export type Quest = { id: string; value: number; max: number; done: boolean };
@@ -93,14 +166,11 @@ export function dailyQuests(state: ProgressState, now: Date | string = new Date(
   return rows.map((row) => ({ ...row, done: row.value >= row.max }));
 }
 
-/**
- * The short list Me shows before "See all": every earned badge, then the locked ones closest to done.
- * Keeps the order of the full list so badges do not jump when it opens.
- */
+/** Keep the default view compact even after many milestones have been earned. */
 export function achievementsPreview(rows: readonly Achievement[], next = 2): Achievement[] {
-  const closest = rows
-    .filter((row) => !row.unlocked)
-    .sort((a, b) => b.value / b.max - a.value / a.max)
+  const closest = rows.filter((row) => !row.unlocked)
+    .sort((a, b) => b.value / b.max - a.value / a.max || a.max - b.max)
     .slice(0, next);
-  return rows.filter((row) => row.unlocked || closest.includes(row));
+  const unlocked = rows.filter((row) => row.unlocked).slice(-4);
+  return rows.filter((row) => unlocked.includes(row) || closest.includes(row));
 }

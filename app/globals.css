@@ -673,6 +673,59 @@ body {
   to { opacity: 1; transform: none; }
 }
 
+.demo-inkstone {
+  mask-image: radial-gradient(ellipse 67% 65% at center, #000 45%, transparent 76%);
+}
+
+:root[data-theme="dark"] .demo-inkstone {
+  filter: brightness(0.68) saturate(0.85);
+}
+
+.demo-pick {
+  border-color: var(--color-line);
+  animation: hanlu-demo-pick 2600ms var(--ease-spring) forwards;
+}
+
+@keyframes hanlu-demo-pick {
+  0%, 35% { border-color: var(--color-line); transform: none; }
+  45% { border-color: var(--color-secondary); transform: scale(0.97); }
+  55% { border-color: var(--color-secondary); transform: none; }
+  75%, 100% { border-color: var(--color-success); transform: none; }
+}
+
+.demo-check {
+  opacity: 0;
+  animation: hanlu-fade 300ms ease 1900ms forwards;
+}
+
+.demo-bar {
+  animation: hanlu-demo-bar 900ms var(--ease-spring) both;
+}
+
+@keyframes hanlu-demo-bar {
+  from { transform: scaleX(0.6); transform-origin: left; }
+  to { transform: none; transform-origin: left; }
+}
+
+.demo-sentence {
+  animation: hanlu-demo-highlight 4000ms ease both;
+}
+
+@keyframes hanlu-demo-highlight {
+  0%, 20% { background: transparent; }
+  30%, 100% { background: var(--color-secondary-soft); }
+}
+
+.demo-translation {
+  opacity: 0;
+  animation: hanlu-fade 400ms ease 1800ms forwards;
+}
+
+.demo-word {
+  opacity: 0;
+  animation: hanlu-pop 420ms var(--ease-spring) both;
+}
+
 .preview-landscape {
   animation: hanlu-landscape 420ms ease-out both;
 }
@@ -1107,8 +1160,15 @@ body {
   }
 
   .demo-scene,
+  .demo-pick,
+  .demo-bar,
+  .demo-sentence,
+  .demo-word,
+  .demo-check,
+  .demo-translation,
   .preview-landscape {
     animation: none;
+    opacity: 1;
   }
 
   .hero-copy > * {

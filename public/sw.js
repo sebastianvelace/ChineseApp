@@ -1,6 +1,6 @@
-const CACHE = "hanlu-v15";
+const CACHE = "hanlu-v16";
 
-const CORE = ["/offline.html", "/offline-lesson.html", "/icons/icon-192.png", "/icons/icon-512.png", "/strokes/index.json", "/art/hsk1-village.webp"];
+const CORE = ["/offline.html", "/offline-lesson.html", "/icons/icon-192.png", "/icons/icon-512.png", "/strokes/index.json", "/art/hsk1-village.webp", "/art/everyday-market.webp"];
 
 // Install caches only the core shell. Waiting on hundreds of stroke files here kept a first
 // visit on a slow connection from ever activating, so the app was not ready offline.

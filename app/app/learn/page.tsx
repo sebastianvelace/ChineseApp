@@ -64,7 +64,7 @@ function Learn() {
   const visibleUnits = track === "hsk"
     ? (activeHskLevel === 3 ? hsk3Units : activeHskLevel === 2 ? hsk2Units : hsk1Units)
     : units;
-  const landscape = HANDSCROLL_LANDSCAPES[track === "hsk" ? activeHskLevel : 1];
+  const landscape = HANDSCROLL_LANDSCAPES[track === "hsk" ? activeHskLevel : "everyday"];
   const scrollUnit = visibleUnits.find((unit) => unitState(unit, passed) === "current");
   const exams = track === "hsk" ? <MockExams key={activeHskLevel} level={activeHskLevel} /> : null;
   const next = resumeTarget(units, passed);
@@ -155,7 +155,7 @@ function Learn() {
           <Image key={landscape.image} className="preview-landscape" src={landscape.image} alt="" fill unoptimized sizes="(min-width: 1024px) 720px, (min-width: 768px) 640px, 100vw" fetchPriority="high" loading="eager" />
           <div className="handscroll-heading">
             {track === "hsk" ? <p className="text-xs font-extrabold tracking-widest text-muted uppercase">{t("hsk.levelTab", { level: activeHskLevel })}</p> : null}
-            <h2 id="today-title" className="handscroll-title mt-1 text-3xl md:text-5xl">{t(track === "hsk" ? landscape.title : "track.everyday")}</h2>
+            <h2 id="today-title" className="handscroll-title mt-1 text-3xl md:text-5xl">{t(landscape.title)}</h2>
           </div>
         </div>
         <div className="handscroll-hero-footer">
