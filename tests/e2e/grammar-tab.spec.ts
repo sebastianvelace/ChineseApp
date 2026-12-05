@@ -54,12 +54,6 @@ test("Practice keeps only words and reviews, and Situations moved to Read", asyn
   await expect(page.getByRole("link", { name: "Read", exact: true })).toHaveAttribute("aria-current", "page");
 });
 
-test("old links to the guides list land on Grammar", async ({ page }) => {
-  await seed(page);
-  await page.goto("/app/guides");
-  await expect(page).toHaveURL(/\/app\/grammar$/);
-});
-
 test("a hard point links to a curated video on YouTube, hidden offline", async ({ page, context }) => {
   await seed(page);
   await page.goto("/app/grammar/g25-2-6.3.4-1");

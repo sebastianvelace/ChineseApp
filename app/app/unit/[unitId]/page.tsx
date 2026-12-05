@@ -1,10 +1,12 @@
 "use client";
 
 import { Check, ChevronLeft, ChevronRight, GraduationCap, Lock } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useState } from "react";
 import { LessonTrail } from "@/components/Handscroll";
+import { LANDSCAPES, landscapeLevel } from "@/lib/landscape";
 import { LoadingRows } from "@/components/LoadingRows";
 import { OfflineLesson } from "@/components/OfflineLesson";
 import { getUnit } from "@/lib/content";
@@ -38,7 +40,15 @@ export default function UnitPage() {
       <Link href="/app/learn" aria-label={t("lesson.back")} onClick={(event) => openOffline(event, "/app/learn")} className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted">
         <ChevronLeft size={22} aria-hidden />
       </Link>
-      <h1 className="handscroll-title mt-2 text-4xl">{unit.title[locale]}</h1>
+      <header className="handscroll-hero mt-2">
+        <div className="handscroll-scene handscroll-scene-unit">
+          <Image src={LANDSCAPES[landscapeLevel(unit.levelId)].image} alt="" fill unoptimized sizes="(min-width: 1024px) 760px, 100vw" fetchPriority="high" loading="eager" />
+          <div className="handscroll-heading">
+            <p className="text-xs font-extrabold tracking-widest text-muted uppercase">{t("path.unit", { order: unit.order })}</p>
+            <h1 className="handscroll-title mt-1 text-4xl md:text-5xl">{unit.title[locale]}</h1>
+          </div>
+        </div>
+      </header>
       {unitLockReason(unit, passed) ? (() => {
         const lock = unitLockReason(unit, passed)!;
         return (

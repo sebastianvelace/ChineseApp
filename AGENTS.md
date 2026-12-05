@@ -98,5 +98,5 @@ npm run build
 CHROME_PATH=/usr/bin/google-chrome E2E_PRODUCTION=1 npx playwright test   # after npm run build
 ```
 
-- E2E runs a desktop and a mobile project. Seed progress with `page.addInitScript` writing `hanlu-progress-v1`; see `tests/e2e/guides.spec.ts`.
+- E2E runs every spec on a phone (`chromium-mobile`). Desktop (`chromium-desktop`) repeats only the specs listed in its `testMatch` in `playwright.config.ts`, where the layout differs; add a spec there only if it checks desktop layout. A flow that needs a wide column sets its own viewport. Seed progress with `page.addInitScript` writing `hanlu-progress-v1`; see `tests/e2e/guides.spec.ts`.
 - Under heavy load an occasional desktop test fails because a click right after page load doesn't navigate. Rerun that spec before hunting for a bug.

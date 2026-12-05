@@ -10,11 +10,7 @@ import type { Unit } from "@/lib/types";
 import { canTestLesson, lessonLockOrder, lessonStatus } from "@/lib/unlock";
 import { openOffline } from "@/lib/warm-shell";
 
-export const HANDSCROLL_LANDSCAPES = {
-  1: { title: "scroll.village", image: "/art/hsk1-village.webp" },
-  2: { title: "scroll.wall", image: "/art/hsk2-wall.webp" },
-  3: { title: "scroll.city", image: "/art/hsk3-city.webp" },
-} as const;
+export { LANDSCAPES as HANDSCROLL_LANDSCAPES } from "@/lib/landscape";
 
 export function LessonSeal({ className = "" }: { className?: string }) {
   return <span className={`handscroll-seal ${className}`} lang="zh-CN" aria-hidden="true"><span>汉</span><span>路</span></span>;

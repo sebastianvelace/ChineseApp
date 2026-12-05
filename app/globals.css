@@ -89,6 +89,28 @@ body {
   font-optical-sizing: auto;
 }
 
+/* Browser surfaces in the house palette: selection, caret, form accents, underlines and scrollbars. */
+:root {
+  accent-color: var(--color-button);
+  caret-color: var(--color-secondary);
+  scrollbar-color: color-mix(in srgb, var(--color-line-strong) 70%, transparent) transparent;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: from-font;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-reward) 55%, transparent);
+  color: var(--color-ink);
+}
+
+:root[data-theme="dark"] ::selection { background: color-mix(in srgb, var(--color-reward) 30%, transparent); }
+
+.material-bar ::selection,
+.site-header ::selection {
+  background: var(--color-reward);
+  color: #3a1a12;
+}
+
 .handscroll-title {
   font-family: var(--display-serif);
   font-weight: 500;
@@ -115,6 +137,8 @@ body {
   object-fit: cover;
   object-position: center 62%;
 }
+
+.handscroll-scene-unit { min-height: clamp(13rem, 46vw, 19rem); }
 
 /* Just enough paper behind the title to read it; the rest of the painting stays clear. */
 .handscroll-scene::after {
@@ -431,6 +455,25 @@ button[data-landscape-level][aria-pressed="true"] {
   .app-nav-link[aria-current="page"] { box-shadow: inset 2px 0 var(--color-progress); }
 }
 
+/* Phones and tablets: a light paper tab bar, so the screen above keeps the weight; red marks only the current tab. */
+@media (max-width: 63.98rem) {
+  .material-bar {
+    background: color-mix(in srgb, var(--color-surface) 92%, transparent);
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    box-shadow: 0 -1px 0 var(--color-line), 0 -8px 24px rgb(44 27 18 / 6%);
+  }
+
+  .app-nav-link { color: var(--color-muted); }
+  .app-nav-link[aria-current="page"] {
+    color: var(--color-secondary);
+    background: transparent;
+    box-shadow: inset 0 2px var(--color-secondary);
+  }
+
+  .material-bar :focus-visible { outline-color: var(--color-secondary); }
+}
+
 .btn-primary:disabled {
   background: var(--color-line);
   color: var(--color-ink);
@@ -579,6 +622,25 @@ button[data-landscape-level][aria-pressed="true"] {
 .landing-landscape img {
   object-fit: cover;
   object-position: 52% 45%;
+}
+
+/* The course in numbers, set as one line under the panorama like a scroll's colophon. */
+.landing-colophon {
+  border-bottom: 1px solid var(--color-line);
+  background: var(--color-paper-sunken);
+}
+
+.landing-colophon-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1.1rem 1rem;
+}
+
+@media (min-width: 40rem) {
+  .landing-colophon-item { padding-inline: clamp(1.25rem, 3vw, 2.75rem); }
+  .landing-colophon-item + .landing-colophon-item { border-inline-start: 1px solid color-mix(in srgb, var(--color-progress) 70%, transparent); }
 }
 
 .landing-actions > a {
@@ -1003,6 +1065,14 @@ button[data-landscape-level][aria-pressed="true"] {
     background: var(--color-hero);
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
+  }
+
+  @media (max-width: 63.98rem) {
+    .material-bar {
+      background: var(--color-surface);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+    }
   }
 
   .material-thick {

@@ -74,10 +74,10 @@ Theme: **light by default**, even when the device is in dark mode. Dark and Syst
 | `HubCard` | Card link with an optional tag ("Sheet 2.1"), used on the Grammar home. |
 
 ## Layout
-- Mobile first: single column, max 480px, bottom tab bar (translucent material) with five tabs: Learn, Practice, Grammar, Read, Me.
+- Mobile first: single column, max 480px, bottom tab bar (translucent paper, red only on the current tab) with five tabs: Learn, Practice, Grammar, Read, Me.
 - Portrait and landscape: on short landscape screens the bottom bar compacts to icon and label side by side.
 - Study sheets use a wider column on desktop.
-- `lg` (≥1024px): left navigation with the brand mark and active pill; content column 640px centred.
+- `lg` (≥1024px): lacquer-red left navigation with the brand mark and active pill; content column 640px centred.
 - `xl` (≥1280px): right rail with goal ring, streak, reviews due and level.
 - Practice tab shows a badge with the number of words due.
 

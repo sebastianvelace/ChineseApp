@@ -71,11 +71,10 @@ export function Landing({ stats }: { stats: LandingStats }) {
       <SiteHeader {...site} />
 
       <main>
-        <section className="pt-8 pb-10 sm:pt-12 md:pb-16" aria-labelledby="landing-title">
+        <section className="pt-8 sm:pt-12" aria-labelledby="landing-title">
           <div className="hero-copy mx-auto mb-8 grid w-full max-w-6xl px-5 items-center gap-5 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:gap-14">
             <div>
-              <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-secondary-strong">{t("landing.kicker")}</p>
-              <h1 id="landing-title" className="handscroll-title mt-2 max-w-[13ch] text-[clamp(2.5rem,5.2vw,4.65rem)] leading-[1.06]">{t("landing.title")}</h1>
+              <h1 id="landing-title" className="handscroll-title max-w-[13ch] text-[clamp(2.5rem,5.2vw,4.65rem)] leading-[1.06]">{t("landing.title")}</h1>
             </div>
             <div className="md:max-w-[24rem]">
               <p className="text-base leading-relaxed text-muted lg:text-lg">{t("landing.subtitle")}</p>
@@ -101,13 +100,12 @@ export function Landing({ stats }: { stats: LandingStats }) {
           </figure>
         </section>
 
-        <section className="border-y border-line bg-surface" aria-label={t("landing.statsLabel")}>
-          <dl className="mx-auto grid w-full max-w-5xl grid-cols-2 gap-6 px-5 py-8 sm:grid-cols-4">
+        <section className="landing-colophon" aria-label={t("landing.statsLabel")}>
+          <dl className="mx-auto grid w-full max-w-6xl grid-cols-2 px-5 sm:flex sm:flex-wrap sm:justify-center">
             {STAT_KEYS.map((key) => (
-              <div key={key} className="reveal text-center">
-                <dt className="sr-only">{t(`landing.stat.${key}`)}</dt>
-                <dd className="text-4xl font-bold text-secondary tabular-nums">{stats[key]}</dd>
-                <dd className="mt-1 text-sm font-semibold text-muted">{t(`landing.stat.${key}`)}</dd>
+              <div key={key} className="landing-colophon-item">
+                <dt className="order-2 text-sm font-semibold text-muted">{t(`landing.stat.${key}`)}</dt>
+                <dd className="handscroll-title order-1 text-3xl text-ink tabular-nums sm:text-4xl">{stats[key]}</dd>
               </div>
             ))}
           </dl>

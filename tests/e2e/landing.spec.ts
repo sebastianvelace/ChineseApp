@@ -35,9 +35,11 @@ test("the landing explains Hanlu and leads to the app and to sign-in", async ({ 
   await expect(page).toHaveURL(/\/app\/onboarding$/, { timeout: 10_000 });
 });
 
-test("old app links redirect to /app", async ({ page }) => {
+test("old links keep working", async ({ page }) => {
   const response = await page.goto("/practice");
   expect(response?.url()).toMatch(/\/app\/practice$/);
+  const guides = await page.goto("/app/guides");
+  expect(guides?.url()).toMatch(/\/app\/grammar$/);
 });
 
 test("a dark system stays light until dark is picked, which then sticks with reduced motion", async ({ page }) => {

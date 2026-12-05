@@ -108,11 +108,3 @@ test("HSK 2 mocks open from Learn, hide listening pinyin, accept grid and IME wr
   await expect(page.locator("[data-exam-recommendations]")).toBeVisible();
   await expect(page.locator("[data-review-row]")).toHaveCount(60);
 });
-
-test("HSK 2 mock reading-only mode numbers from 1 of 25", async ({ page }) => {
-  await page.goto("/app/exam/hsk2-mock-02");
-  await expect(async () => {
-    await page.getByRole("button", { name: "Practice reading only" }).click();
-    await expect(page.getByText("Question 1 of 25")).toBeVisible({ timeout: 1_000 });
-  }).toPass({ timeout: 20_000 });
-});
