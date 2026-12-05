@@ -698,22 +698,41 @@ button[data-landscape-level][aria-pressed="true"] {
 
 .site-header-start:hover { background: #f3cd85; }
 
-/* A still dragon flying across the header; decoration only, so it hides where the header is crowded. */
-.site-dragon {
+/* The dragon flies along the free space between the brand and the links as the page scrolls (components/SiteDragon.tsx).
+   Decoration only, so it hides where the header is crowded. */
+.site-dragon-lane {
   display: none;
-  position: absolute;
-  inset-block: 0.3rem;
-  left: 50%;
-  width: auto;
-  height: calc(100% - 0.6rem);
-  translate: -62% 0;
-  opacity: 0.92;
+  position: relative;
+  flex: 1 1 auto;
+  align-self: stretch;
+  min-width: 0;
+  margin: -0.45rem 1.25rem;
   pointer-events: none;
   user-select: none;
 }
 
+.site-dragon {
+  position: absolute;
+  inset-block: 0.15rem;
+  left: 0;
+  translate: var(--dragon-x, 0px) 0;
+}
+
+.site-dragon img {
+  width: auto;
+  height: 100%;
+  opacity: 0.92;
+  transition: scale 360ms var(--ease-spring);
+}
+
+.site-dragon[data-facing="left"] img { scale: -1 1; }
+
 @media (min-width: 64rem) {
-  .site-dragon { display: block; }
+  .site-dragon-lane { display: block; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-dragon img { transition: none; }
 }
 
 .btn-ghost {

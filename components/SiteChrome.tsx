@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useState, useSyncExternalStore } from "react";
 import { LessonSeal } from "@/components/Handscroll";
+import { SiteDragon } from "@/components/SiteDragon";
 import { useAccount } from "@/lib/account";
 import { translate } from "@/lib/i18n";
 import { useProgress, type Locale } from "@/lib/progress";
@@ -63,7 +63,7 @@ export function SiteHeader({ locale, choose, t, returning }: ReturnType<typeof u
           <LessonSeal />
           <span className="handscroll-title hidden text-xl min-[360px]:inline sm:text-2xl">Hanlu</span>
         </Link>
-        <Image className="site-dragon" src="/art/hanlu-dragon-flight.webp" alt="" width={780} height={253} unoptimized aria-hidden />
+        <SiteDragon />
         <nav className="relative flex items-center gap-1.5 sm:gap-2" aria-label={t("landing.nav")}>
           <div className="site-header-chip inline-flex rounded-full p-1" role="group" aria-label={t("onboarding.language")}>
             {(["es", "en"] as const).map((value) => (

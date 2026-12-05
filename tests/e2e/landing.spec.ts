@@ -57,7 +57,8 @@ test("a dark system stays light until dark is picked, which then sticks with red
   await expect(page.locator(".landing-scroll")).toHaveCSS("background-color", "rgb(37, 33, 29)");
 });
 
-test("the gallery fits the viewport and the dragon stays still in the header", async ({ page }) => {
+test("the gallery fits the viewport and the header dragon flies sideways with the scroll", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto("/");
   const gallery = page.locator('[aria-labelledby="shots-title"] > ul');
@@ -66,11 +67,23 @@ test("the gallery fits the viewport and the dragon stays still in the header", a
   expect(await page.evaluate(() => document.documentElement.scrollWidth === innerWidth)).toBe(true);
 
   const dragon = page.getByRole("banner").locator(".site-dragon");
+  const x = async () => (await dragon.boundingBox())?.x ?? 0;
   await expect(dragon).toBeVisible();
-  const box = (await dragon.boundingBox())!;
-  expect(box.width).toBeGreaterThan(box.height * 2);
-  await page.evaluate(() => window.scrollTo(0, 640));
-  await expect.poll(async () => (await dragon.boundingBox())?.y).toBe(box.y);
+  const start = (await dragon.boundingBox())!;
+  expect(start.width).toBeGreaterThan(start.height * 2);
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  await expect.poll(x).toBeGreaterThan(start.x + 200);
+  await expect(dragon).toHaveAttribute("data-facing", "right");
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await expect(dragon).toHaveAttribute("data-facing", "left");
+  await expect.poll(x).toBeLessThan(start.x + 2);
+
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  const still = await x();
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  await page.waitForTimeout(400);
+  expect(await x()).toBe(still);
+  await page.emulateMedia({ reducedMotion: "no-preference" });
 
   await page.setViewportSize({ width: 320, height: 760 });
   await page.evaluate(async () => {

@@ -39,7 +39,7 @@ Theme: **light by default**, even when the device is in dark mode. Dark and Syst
 ## Art
 - The painted scenes live in `public/art/`: `hanlu-panorama.webp` (landing, full width), and one landscape per HSK level for the Learn hero (`hsk1-village`, `hsk2-wall`, `hsk3-city`, listed in `HANDSCROLL_LANDSCAPES` in `components/Handscroll.tsx`).
 - Let the paintings be big: the landing panorama runs edge to edge and crops on phones instead of shrinking; the Learn hero only fades the top behind the title.
-- The public site header is lacquer red with a gold rule and a still horizontal dragon (`hanlu-dragon-flight.webp`, shown from 1024px up). Decoration stays still; nothing follows the scroll.
+- The public site header is lacquer red with a gold rule and a horizontal dragon (`hanlu-dragon-flight.webp`, shown from 1024px up) that glides from the brand toward the links as the page scrolls and turns to face the way it moves (`components/SiteDragon.tsx`, math in `lib/glide.ts`). With reduced motion it stays still in the middle.
 
 ## Typography
 - Latin: **Nunito** (`--font-nunito`), friendly and legible at small sizes.
