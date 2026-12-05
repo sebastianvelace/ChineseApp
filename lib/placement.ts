@@ -20,20 +20,23 @@ export function placementUnits(trackId: string, minHskLevel = 1): Unit[] {
     .flatMap((level) => level.units);
 }
 
-/** Four "what does it mean?" questions from one unit, with wrong options from the same and earlier units. */
-export function placementQuestions(unit: Unit, earlier: readonly Unit[]): PlacementQuestion[] {
+/**
+ * Four "what does it mean?" questions from one unit, with wrong options from the same and earlier units.
+ * `attempt` seeds the draw: a new attempt asks other words in another order, so the test can't be memorised.
+ */
+export function placementQuestions(unit: Unit, earlier: readonly Unit[], attempt = ""): PlacementQuestion[] {
   const targets = unitTargets(unit).filter((id) => getLearnable(id));
   const pool = [...targets, ...earlier.flatMap((row) => unitTargets(row))].filter((id) => getLearnable(id));
-  return shuffle(targets, `${unit.id}:place`)
+  return shuffle(targets, `${unit.id}:place${attempt}`)
     .slice(0, PER_UNIT)
     .map((itemId) => {
-      const wrong = shuffle(pool.filter((id) => id !== itemId && getLearnable(id)?.gloss.en !== getLearnable(itemId)?.gloss.en), `${itemId}:place`).slice(0, 3);
-      return { unitId: unit.id, itemId, options: shuffle([itemId, ...wrong], `${itemId}:place:order`) };
+      const wrong = shuffle(pool.filter((id) => id !== itemId && getLearnable(id)?.gloss.en !== getLearnable(itemId)?.gloss.en), `${itemId}:place${attempt}`).slice(0, 3);
+      return { unitId: unit.id, itemId, options: shuffle([itemId, ...wrong], `${itemId}:place:order${attempt}`) };
     });
 }
 
 /** Sample questions spread evenly across prior-level units to verify readiness for the next HSK level. */
-export function levelGateQuestions(gateUnits: readonly Unit[], count = LEVEL_GATE_COUNT): PlacementQuestion[] {
+export function levelGateQuestions(gateUnits: readonly Unit[], count = LEVEL_GATE_COUNT, attempt = ""): PlacementQuestion[] {
   if (gateUnits.length === 0) return [];
   const step = Math.max(1, Math.floor(gateUnits.length / count));
   const pickedIndices: number[] = [];
@@ -48,7 +51,7 @@ export function levelGateQuestions(gateUnits: readonly Unit[], count = LEVEL_GAT
   }
   return pickedIndices.slice(0, count).flatMap((index) => {
     const unit = gateUnits[index]!;
-    const q = placementQuestions(unit, gateUnits.slice(0, index))[0];
+    const q = placementQuestions(unit, gateUnits.slice(0, index), attempt)[0];
     return q ? [q] : [];
   });
 }
@@ -69,4 +72,12 @@ export function knownPrefix(units: readonly Unit[], correctByUnit: Readonly<Reco
     known.push(unit);
   }
   return known;
+}
+
+/**
+ * A meaning as an answer option: notes in brackets ("们 (plural suffix for people)") give away
+ * which option is the grammar word, so options show the meaning alone.
+ */
+export function optionGloss(gloss: string): string {
+  return gloss.replace(/\s*[(（][^)）]*[)）]/g, "").trim() || gloss.replace(/[()（）]/g, "").trim();
 }

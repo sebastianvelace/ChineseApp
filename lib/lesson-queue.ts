@@ -8,8 +8,11 @@ export type TurnResult = boolean | "assisted" | "skipped";
 
 /** A missed item comes back this many turns later (spaced, not immediately). */
 export const RETRY_GAP = 3;
-/** After this many retries a still-missed item stops coming back, so a lesson always ends. */
-export const MAX_RETRIES = 3;
+/**
+ * A missed item comes back once. More retries made the end of a failing lesson a loop of the
+ * same exercise, with no new explanation; the word goes on to Practice instead.
+ */
+export const MAX_RETRIES = 1;
 
 /** Stable identity of an exercise, shared by its first try and its retries. */
 export function itemKey(item: ExerciseItem): string {

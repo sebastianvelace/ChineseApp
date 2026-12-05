@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { trackById } from "./content";
-import { knownPrefix, LEVEL_GATE_COUNT, LEVEL_GATE_PASS, levelGatePassed, levelGateQuestions, placementQuestions, placementUnits, unitKnown } from "./placement";
+import { knownPrefix, optionGloss, LEVEL_GATE_COUNT, LEVEL_GATE_PASS, levelGatePassed, levelGateQuestions, placementQuestions, placementUnits, unitKnown } from "./placement";
 
 const hsk1Units = trackById("hsk")!.levels[0]!.units;
 const hsk2Units = trackById("hsk")!.levels[1]!.units;
@@ -49,4 +49,20 @@ test("HSK placement spans every unit of every HSK level and provides an 8-questi
   }
   assert.equal(levelGatePassed(LEVEL_GATE_PASS), true);
   assert.equal(levelGatePassed(LEVEL_GATE_PASS - 1), false);
+});
+
+test("a new placement attempt draws other questions", () => {
+  const unit = placementUnits("hsk")[2]!;
+  const first = placementQuestions(unit, [], "a").map(({ itemId, options }) => `${itemId}:${options.join(",")}`);
+  const again = placementQuestions(unit, [], "a").map(({ itemId, options }) => `${itemId}:${options.join(",")}`);
+  const other = placementQuestions(unit, [], "b").map(({ itemId, options }) => `${itemId}:${options.join(",")}`);
+  assert.deepEqual(first, again);
+  assert.notDeepEqual(first, other);
+});
+
+test("answer options drop bracketed notes that give the answer away", () => {
+  assert.equal(optionGloss("(sufijo plural para personas)"), "sufijo plural para personas");
+  assert.equal(optionGloss("¿cuántos? (cantidad pequeña)"), "¿cuántos?");
+  assert.equal(optionGloss("usted (trato respetuoso)"), "usted");
+  assert.equal(optionGloss("hola"), "hola");
 });

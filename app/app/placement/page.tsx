@@ -6,6 +6,7 @@ import { Suspense, useMemo, useState } from "react";
 import { withHanzi } from "@/components/Hanzi";
 import { LoadingRows } from "@/components/LoadingRows";
 import { SpeechButton } from "@/components/SpeechButton";
+import { Seal } from "@/components/Seal";
 import { Card, ProgressBar } from "@/components/ui";
 import { getLearnable, trackById } from "@/lib/content";
 import { useT } from "@/lib/i18n";
@@ -15,6 +16,7 @@ import {
   LEVEL_GATE_PASS,
   levelGatePassed,
   levelGateQuestions,
+  optionGloss,
   PER_UNIT,
   placementQuestions,
   placementUnits,
@@ -74,12 +76,15 @@ function Placement() {
   const [ratings, setRatings] = useState<LessonRating[]>([]);
   const [picked, setPicked] = useState<string | null>(null);
   const [finished, setFinished] = useState(false);
+  const [tally, setTally] = useState({ asked: 0, right: 0 });
+  // Each visit is a new attempt: other words, other order.
+  const [attempt] = useState(() => Math.random().toString(36).slice(2, 8));
 
-  const gateQuestions = useMemo(() => levelGateQuestions(gateUnits), [gateUnits]);
+  const gateQuestions = useMemo(() => levelGateQuestions(gateUnits, undefined, attempt), [gateUnits, attempt]);
   const unit = units[unitIndex];
   const unitQuestions = useMemo(
-    () => (unit ? placementQuestions(unit, units.slice(0, unitIndex)) : []),
-    [unit, units, unitIndex],
+    () => (unit ? placementQuestions(unit, units.slice(0, unitIndex), attempt) : []),
+    [unit, units, unitIndex, attempt],
   );
   const question = gateMode ? gateQuestions[gateIndex] : unitQuestions[questionIndex];
 
@@ -94,10 +99,37 @@ function Placement() {
         ? [...gateUnits, ...knownPrefix(targetUnits, scores)]
         : knownPrefix(units, scores);
     const start = units[known.length];
+    const startLevel = start ? hskLevels.find((level) => level.id === start.levelId) : undefined;
+    const gateTried = gatePassed || gateFailed;
+    const previousLevel = targetLevel - 1;
     return (
       <main className="animate-enter flex min-h-full flex-col px-5 py-8">
-        <h1 className="text-3xl font-bold">{t("placement.resultTitle")}</h1>
-        <p className="mt-2 text-lg">
+        <div className="flex items-center gap-3">
+          <Seal char="印" size="lg" tone={known.length ? "stamp" : "line"} />
+          <h1 className="text-3xl font-bold">{t("placement.resultTitle")}</h1>
+        </div>
+        <ul className="mt-5 divide-y divide-line overflow-hidden rounded-2xl border border-line bg-surface" aria-label={t("placement.scoreLabel")}>
+          {gateTried ? (
+            <li className="flex items-center justify-between gap-3 px-4 py-3">
+              <span className="font-semibold">{t("placement.gateScore", { level: previousLevel })}</span>
+              <span className={`flex items-center gap-1.5 font-bold tabular-nums ${gatePassed ? "text-success" : "text-danger"}`}>
+                {gatePassed ? <Check size={18} aria-hidden /> : <X size={18} aria-hidden />}
+                {gateCorrect}/{gateQuestions.length}
+              </span>
+            </li>
+          ) : null}
+          <li className="flex items-center justify-between gap-3 px-4 py-3">
+            <span className="font-semibold">{t("placement.answersRight")}</span>
+            <span className="font-bold tabular-nums">{tally.right}/{tally.asked}</span>
+          </li>
+          {!gateFailed ? (
+            <li className="flex items-center justify-between gap-3 px-4 py-3">
+              <span className="font-semibold">{t("placement.unitsKnown")}</span>
+              <span className="font-bold tabular-nums">{known.length}/{units.length}</span>
+            </li>
+          ) : null}
+        </ul>
+        <p className="mt-4 text-lg">
           {gateFailed
             ? t(targetLevel === 3 ? "placement.gateFailed3" : "placement.gateFailed")
             : known.length
@@ -105,10 +137,10 @@ function Placement() {
               : t("placement.resultNew")}
         </p>
         {start && !gateFailed ? (
-          <Card className="mt-6">
+          <Card className="mt-5">
             <p className="text-sm font-semibold uppercase tracking-wide text-muted">{t("placement.startAt")}</p>
             <p className="mt-1 text-xl font-bold">
-              {start.title[locale]}
+              {startLevel?.hskLevel ? `HSK ${startLevel.hskLevel} · ` : ""}{t("path.unit", { order: start.order })}: {start.title[locale]}
             </p>
           </Card>
         ) : null}
@@ -140,6 +172,7 @@ function Placement() {
     if (answered || !question) return;
     const ok = id === question.itemId;
     setPicked(id ?? "");
+    setTally((now) => ({ asked: now.asked + 1, right: now.right + (ok ? 1 : 0) }));
     setRatings((rows) => [...rows, { itemId: question.itemId, rating: ok ? 3 : 1 }]);
 
     if (gateMode) {
@@ -207,6 +240,7 @@ function Placement() {
       <p className="text-sm text-muted">
         {gateMode ? t(targetLevel === 3 ? "placement.gateTitle3" : "placement.gateTitle") : `${t("placement.title")} · ${unit!.title[locale]}`}
       </p>
+      <p className="mt-1 text-xs text-muted">{t("placement.howItEnds")}</p>
       {canJump && targetUnits.length > 0 ? (
         <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
           <button
@@ -245,11 +279,13 @@ function Placement() {
       {item && pinyinFor(item.id) ? <p className="mt-2 text-center text-lg text-muted">{item.pinyin}</p> : null}
       <div className="choice-grid">
         {question.options.map((id) => {
-          const mark = !answered ? "" : id === question.itemId ? "border-success" : picked === id ? "border-danger" : "border-line";
+          const right = answered && id === question.itemId;
+          const wrong = answered && picked === id && !right;
+          const mark = right ? "border-success bg-success/15" : wrong ? "border-danger bg-danger/15 shake" : "border-line bg-surface";
           return (
-            <button key={id} type="button" disabled={answered} className={`select-ease flex min-h-12 items-center justify-between rounded-xl border-2 bg-surface px-4 py-3 text-left text-base font-semibold ${mark || "border-line"}`} onClick={() => answer(id)}>
-              {withHanzi(getLearnable(id)?.gloss[locale] ?? id)}
-              {answered && id === question.itemId ? <Check size={18} className="text-success" aria-hidden /> : null}
+            <button key={id} type="button" disabled={answered} className={`select-ease flex min-h-12 items-center justify-between gap-3 rounded-xl border-2 px-4 py-3 text-left text-base font-semibold ${mark}`} onClick={() => answer(id)}>
+              {withHanzi(optionGloss(getLearnable(id)?.gloss[locale] ?? id))}
+              {right ? <Check size={20} strokeWidth={3} className="shrink-0 text-success" aria-hidden /> : wrong ? <X size={20} strokeWidth={3} className="shrink-0 text-danger" aria-hidden /> : null}
             </button>
           );
         })}

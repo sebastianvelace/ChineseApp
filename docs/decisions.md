@@ -170,7 +170,7 @@ Choices made where the plan left room. Newest phase first.
 
 ## Phase 0 (bugs)
 
-- **Retries (B2).** A missed graded question comes back 3 turns later (`RETRY_GAP`), until it is right once. After 3 retries it stops coming back (`MAX_RETRIES`), so a stroke the learner keeps giving up on cannot loop forever. The retry repeats the same exercise; switching format (meaning → pinyin) needs new options and waits for Phase 6.
+- **Retries (B2).** A missed graded question comes back 3 turns later (`RETRY_GAP`), until it is right once. It comes back once (`MAX_RETRIES`): with three retries a failing lesson ended in the same exercise over and over with no new explanation, so the word goes on to Practice instead. The retry repeats the same exercise; switching format (meaning → pinyin) needs new options and waits for Phase 6.
 - **Progress bar (B2).** The bar counts distinct graded exercises answered right at least once. On a retried question the counter shows fixed misses out of all misses so far. The score is still first-try only, and the 80% pass mark is unchanged.
 - **Stale results (B1).** The root cause was a second tap on "Show me": each tap started its own 5-second fallback, and the late one answered the next question. Now each stroke pad reports one result, its timer is cleared on unmount, and the player ignores results for any turn but the current one.
 - **Plurals (B3).** A message key may have a `key#one` form, picked by `Intl.PluralRules` when `count` is 1. Strings that read right for any count are listed in `lib/i18n-plural.test.ts`.

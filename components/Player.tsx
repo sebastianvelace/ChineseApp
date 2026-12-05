@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, Clock, Flame, X } from "lucide-react";
+import { BookOpen, Check, Clock, Flame, X } from "lucide-react";
 import { CharacterNotes } from "@/components/CharacterNotes";
 import { LessonSeal } from "@/components/Handscroll";
 import { Chip } from "@/components/ui";
@@ -15,7 +15,7 @@ import { WordLookupButton, WordLookupSheet, type WordLookupTarget } from "@/comp
 import { buildMatches, isScored, LESSON_PASS_RATIO, lessonPassed, lessonScore, sentenceWordIds, type FirstTry } from "@/lib/lesson-score";
 import { afterAnswer, initialPlays, itemKey, lessonProgress, type Play, type TurnResult } from "@/lib/lesson-queue";
 import { gradedItemIds, lessonRatings } from "@/lib/srs";
-import { allRadicals, characterCue, characterNote, contentTokens, getLearnable, getSentence, keepsCards } from "@/lib/content";
+import { allRadicals, characterCue, characterNote, contentTokens, getLearnable, getSentence, keepsCards, learnableByHanzi } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { localizePattern } from "@/lib/pattern";
 import { useProgress } from "@/lib/progress";
@@ -24,6 +24,13 @@ import { shuffle } from "@/lib/shuffle";
 import { evaluateDescribeSentence, rubricPassed } from "@/lib/writing-rubric";
 import type { ExerciseItem, Lesson, Locale } from "@/lib/types";
 import { isGraded } from "@/lib/types";
+
+/** "你 nǐ · you (informal)" for a wrong meaning or gap choice, so the learner sees what they picked. */
+function pickedMeaning(item: ExerciseItem, selected: string | null, locale: Locale): string | undefined {
+  if (!selected) return undefined;
+  const word = item.type === "meaning" ? getLearnable(selected) : item.type === "blank" ? learnableByHanzi(selected) : undefined;
+  return word ? `${word.hanzi} ${word.pinyin} · ${word.gloss[locale]}` : undefined;
+}
 
 function gloss(id: string, locale: Locale): string {
   return getLearnable(id)?.gloss[locale] ?? id;
@@ -371,6 +378,8 @@ export function Player({
         ? false
         : selected !== null;
 
+  // Why it was wrong: what the chosen option actually means.
+  const picked = checked && !checked.ok && !checked.how ? pickedMeaning(current.item, selected, locale) : undefined;
   const feedbackLookup = checked ? lookupTargetForItem(current.item) : null;
 
   return (
@@ -434,7 +443,8 @@ export function Player({
         {checked ? (
           <div className="animate-feedback mb-3 rounded-2xl border border-line bg-surface px-4 py-3.5 md:px-5" data-verdict={checked.ok ? "correct" : "incorrect"} role="status" aria-live="polite">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <p className={checked.ok ? "text-base font-bold text-success md:text-lg" : "text-base font-bold text-danger md:text-lg"}>
+              <p className={`flex items-center gap-2 text-base font-bold md:text-lg ${checked.ok ? "text-success" : "text-danger"}`}>
+                {checked.ok ? <Check size={20} strokeWidth={3} aria-hidden /> : <X size={20} strokeWidth={3} aria-hidden />}
                 {checked.ok ? t("lesson.correct") : t(checked.how === "skipped" ? "lesson.wrong" : "scroll.correction")}
               </p>
               {feedbackLookup ? <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup(feedbackLookup)} /> : null}
@@ -445,6 +455,7 @@ export function Player({
                 {checked.gloss && checked.gloss !== checked.answer ? (
                   <p className={`mt-1 text-muted md:text-base ${/[\u3400-\u9fff]/.test(checked.gloss) ? "font-[family-name:var(--font-hanzi)] text-lg" : ""}`}>{checked.gloss}</p>
                 ) : null}
+                {picked ? <p className="mt-2 text-sm text-muted md:text-base">{t("lesson.picked", { picked })}</p> : null}
               </>
             )}
           </div>
@@ -1093,12 +1104,12 @@ function Choice({
   disabled: boolean;
   onClick: () => void;
 }) {
-  const border = mark === "correct" ? "border-success bg-success/10" : mark === "wrong" ? "border-danger bg-danger/10" : selected ? "border-secondary bg-secondary-soft" : "border-line";
+  const border = mark === "correct" ? "border-success bg-success/15" : mark === "wrong" ? "border-danger bg-danger/15" : selected ? "border-secondary bg-secondary-soft" : "border-line bg-surface";
   return (
     <button
       type="button"
       aria-pressed={selected}
-      className={`select-ease flex min-h-12 items-center gap-3 rounded-xl border-2 bg-surface px-4 py-3 text-left text-base font-semibold md:min-h-14 md:px-5 md:py-3.5 md:text-lg ${border} ${mark === "wrong" ? "shake" : ""}`}
+      className={`select-ease flex min-h-12 items-center gap-3 rounded-xl border-2 px-4 py-3 text-left text-base font-semibold md:min-h-14 md:px-5 md:py-3.5 md:text-lg ${border} ${mark === "wrong" ? "shake" : ""}`}
       disabled={disabled}
       onClick={onClick}
     >
@@ -1108,6 +1119,7 @@ function Choice({
         </span>
       ) : null}
       <span className="min-w-0 flex-1">{withHanzi(label)}</span>
+      {mark === "correct" ? <Check size={20} strokeWidth={3} className="shrink-0 text-success" aria-hidden /> : mark === "wrong" ? <X size={20} strokeWidth={3} className="shrink-0 text-danger" aria-hidden /> : null}
     </button>
   );
 }
