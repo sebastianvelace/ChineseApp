@@ -9,10 +9,10 @@ import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
 import { openOffline } from "@/lib/warm-shell";
 
-export function HskRings({ className }: { className?: string }) {
+export function HskRings({ className, only }: { className?: string; /** Limit the rings to these levels (Learn shows only the level being studied). */ only?: readonly number[] }) {
   const { state } = useProgress();
   const t = useT();
-  const levels = useMemo(() => publishedHskLevels.map((level) => ({ level, progress: hskProgress(state, level) })), [state]);
+  const levels = useMemo(() => publishedHskLevels.filter((level) => !only || only.includes(level)).map((level) => ({ level, progress: hskProgress(state, level) })), [state, only]);
   return (
     <div className={className}>
       {levels.map(({ level, progress }) => {

@@ -17,8 +17,9 @@ test("the landing explains Hanlu and leads to the app and to sign-in", async ({ 
   await expect(page.locator("main .btn-primary").first()).toHaveCSS("background-color", "rgb(150, 53, 43)");
   await expect(page.getByText("La Gran Muralla", { exact: true })).toHaveCount(0);
   await expect.poll(() => page.locator(".landing-landscape img").evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
-  await expect(page.getByRole("region", { name: "Hanlu en cifras" }).getByText("300", { exact: true })).toBeVisible();
-  await page.getByRole("link", { name: "Ya tengo cuenta" }).click();
+  await expect(page.getByRole("region", { name: "Hanlu en cifras" }).getByText("1011", { exact: true })).toBeVisible();
+  await expect(page.getByRole("banner").locator("[inert]")).toContainText("Iniciar sesión");
+  await page.getByRole("main").getByRole("link", { name: "Iniciar sesión" }).click();
   await expect(page).toHaveURL(/\/app\/login$/);
   await expect(page.getByRole("heading", { name: "Inicia sesión" })).toBeVisible();
   const google = page.getByRole("button", { name: "Continuar con Google" });
@@ -96,6 +97,7 @@ test("the gallery fits the viewport and the header dragon flies sideways with th
     localStorage.setItem("hanlu-landing-lang", "es");
   });
   await page.reload();
+  await page.evaluate(() => window.scrollTo(0, innerHeight));
   await expect(page.getByRole("banner").getByRole("link", { name: "Seguir", exact: true })).toHaveAttribute("href", "/app/learn");
   expect(await gallery.evaluate((element) => element.scrollWidth === element.clientWidth)).toBe(true);
   expect(await page.evaluate(() => document.documentElement.scrollWidth === innerWidth)).toBe(true);

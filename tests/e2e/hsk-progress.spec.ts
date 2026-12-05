@@ -20,7 +20,7 @@ test("Learn and Me render the HSK 1 mastery ring for a new learner", async ({ pa
     await expect(card.getByRole("img", { name: "HSK 1: 0 of 300 words mastered" })).toBeVisible();
     await expect(card).toContainText("0/300 mastered · 0%");
     await expect(card).toContainText("Learned 0 · In review 0 · Unseen 300");
-    await expect(page.locator("[data-hsk-progress]")).toHaveCount(publishedHskLevels.length);
+    await expect(page.locator("[data-hsk-progress]")).toHaveCount(href === "/app/me" ? publishedHskLevels.length : 1);
   }
 });
 

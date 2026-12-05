@@ -3,7 +3,7 @@
 import { BookOpen, Brain, ChevronDown, ChevronRight, Cloud, Headphones, PenLine, Sparkles, WifiOff } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { AppDemo } from "@/components/AppDemo";
 import { SiteFooter, SiteHeader, useSiteLocale } from "@/components/SiteChrome";
 import { useAccount } from "@/lib/account";
@@ -64,11 +64,13 @@ export function Landing({ stats }: { stats: LandingStats }) {
   const { t, locale, returning } = site;
   const { email } = useAccount();
   const root = useReveal();
+  const actions = useRef<HTMLDivElement>(null);
+  const heroActionsVisible = useInView(actions);
   const startHref = returning ? "/app/learn" : "/app/onboarding";
 
   return (
     <div ref={root} className="isolate min-h-dvh bg-paper text-ink" lang={locale}>
-      <SiteHeader {...site} />
+      <SiteHeader {...site} quiet={heroActionsVisible} />
 
       <main>
         <section className="pt-8 sm:pt-12" aria-labelledby="landing-title">
@@ -78,13 +80,13 @@ export function Landing({ stats }: { stats: LandingStats }) {
             </div>
             <div className="md:max-w-[24rem]">
               <p className="text-base leading-relaxed text-muted lg:text-lg">{t("landing.subtitle")}</p>
-              <div className="landing-actions mt-4 flex flex-wrap gap-2">
+              <div ref={actions} className="landing-actions mt-4 flex flex-wrap gap-2">
                 <Link href={startHref} className="btn-primary gap-1.5">
                   {t(returning ? "landing.continue" : "landing.start")} <ChevronRight size={18} className="nudge" aria-hidden />
                 </Link>
                 {email ? null : (
                   <Link href="/app/login" className="btn-ghost">
-                    {t("landing.haveAccount")}
+                    {t("login.cta")}
                   </Link>
                 )}
               </div>
@@ -214,4 +216,17 @@ export function Landing({ stats }: { stats: LandingStats }) {
       <SiteFooter t={t} />
     </div>
   );
+}
+
+/** Whether the element is on screen; true until measured so the first paint matches the server. */
+function useInView(ref: React.RefObject<HTMLElement | null>) {
+  const [inView, setInView] = useState(true);
+  useEffect(() => {
+    const element = ref.current;
+    if (!element || typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), { rootMargin: "-72px 0px 0px 0px" });
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [ref]);
+  return inView;
 }

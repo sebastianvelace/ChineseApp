@@ -97,7 +97,7 @@ export default function LearnPage() {
             className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full"
             aria-label={t("sheet.close")}
             onClick={() => {
-              sessionStorage.setItem("hanlu-local-banner", "off");
+              localStorage.setItem("hanlu-local-banner", "off");
               window.dispatchEvent(new Event("hanlu-local-banner"));
             }}
           >
@@ -120,11 +120,16 @@ export default function LearnPage() {
             <p className="mt-0.5 text-sm text-muted">{t("today.words", { count: counts.seen })}</p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            {due ? <Link href="/app/practice/session" onClick={(event) => openOffline(event, "/app/practice/session")} className="btn-ghost inline-flex w-auto items-center gap-2">{t("today.review")} · {t("today.reviewCount", { count: due })}</Link> : null}
             {next ? (
               <Link href={next.href} className="handscroll-resume pressable" onClick={(event) => resume(event, next.href)}>
                 <span>{t(firstTime ? "intro.start" : "lesson.continue")} <span className="font-semibold">· {nextLabel}</span></span>
                 <ArrowRight size={18} className="shrink-0" aria-hidden />
+              </Link>
+            ) : null}
+            {due ? (
+              <Link href="/app/practice/session" onClick={(event) => openOffline(event, "/app/practice/session")} aria-label={`${t("today.review")}: ${t("today.reviewCount", { count: due })}`} className="pressable inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm font-bold text-secondary hover:bg-secondary-soft xl:hidden">
+                {t("today.review")}
+                <span className="min-w-6 rounded-full bg-secondary px-1.5 text-center text-xs leading-5 text-on-accent tabular-nums" aria-hidden>{due}</span>
               </Link>
             ) : null}
           </div>
@@ -200,7 +205,7 @@ export default function LearnPage() {
         </Link>
       ) : null}
       <div className="mt-4 grid items-start gap-4 md:grid-cols-2">
-        <HskRings className="grid gap-3" />
+        <HskRings className="grid gap-3" only={[activeHskLevel]} />
         <DailyQuests className="mt-0" />
       </div>
       <WeakWordsCard />
@@ -296,7 +301,7 @@ function subscribeBanner(onChange: () => void) {
 }
 
 function getBannerSnapshot() {
-  return sessionStorage.getItem("hanlu-local-banner") !== "off";
+  return localStorage.getItem("hanlu-local-banner") !== "off";
 }
 
 function getBannerServerSnapshot() {

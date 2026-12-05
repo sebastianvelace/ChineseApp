@@ -52,8 +52,11 @@ export function GitHubMark({ size = 20 }: { size?: number }) {
   );
 }
 
-/** Header for public pages: brand, language, GitHub, sign in and start. */
-export function SiteHeader({ locale, choose, t, returning }: ReturnType<typeof useSiteLocale>) {
+/**
+ * Header for public pages: brand, language, GitHub, sign in and start.
+ * `quiet` hides sign in and start while the page shows the same buttons itself (the landing hero).
+ */
+export function SiteHeader({ locale, choose, t, returning, quiet = false }: ReturnType<typeof useSiteLocale> & { quiet?: boolean }) {
   const { email } = useAccount();
   const startHref = returning ? "/app/learn" : "/app/onboarding";
   return (
@@ -75,6 +78,7 @@ export function SiteHeader({ locale, choose, t, returning }: ReturnType<typeof u
           <a href={REPO_URL} className="site-header-chip lift inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full sm:h-10 sm:w-10" aria-label={t("landing.github")} title={t("landing.github")} rel="noopener">
             <GitHubMark />
           </a>
+          <div className="site-header-actions flex items-center gap-1.5 sm:gap-2" data-quiet={quiet ? "" : undefined} inert={quiet}>
           {email ? null : (
             <Link href="/app/login" className="lift hidden min-h-10 items-center rounded-full px-3 font-semibold underline-offset-4 hover:underline sm:inline-flex">
               {t("login.cta")}
@@ -88,6 +92,7 @@ export function SiteHeader({ locale, choose, t, returning }: ReturnType<typeof u
               </>
             ) : t("landing.startShort")}
           </Link>
+          </div>
         </nav>
       </div>
     </header>

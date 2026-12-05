@@ -49,7 +49,7 @@ export default function MePage() {
           <div className="mt-4">
             <ProgressBar value={xp - span.floor} max={span.next - span.floor} label={t("rail.levelNext", { left: span.next - xp })} size="sm" />
           </div>
-          <p className="mt-2 text-sm text-muted">{xp === 0 ? t("me.firstXp") : t("rail.levelNext", { left: span.next - xp })}</p>
+          <p className="mt-2 text-sm text-muted">{t("rail.levelNext", { left: span.next - xp })}</p>
         </Card>
         <GoalCard />
         <HskRings className="grid gap-3 lg:col-span-2 lg:grid-cols-2" />
