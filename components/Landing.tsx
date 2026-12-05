@@ -5,7 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { AppDemo } from "@/components/AppDemo";
-import { LandingDragon } from "@/components/LandingDragon";
 import { SiteFooter, SiteHeader, useSiteLocale } from "@/components/SiteChrome";
 import { useAccount } from "@/lib/account";
 
@@ -70,11 +69,10 @@ export function Landing({ stats }: { stats: LandingStats }) {
   return (
     <div ref={root} className="isolate min-h-dvh bg-paper text-ink" lang={locale}>
       <SiteHeader {...site} />
-      <LandingDragon />
 
-      <main className="landing-main">
-        <section className="mx-auto w-full max-w-6xl px-5 pt-8 pb-10 sm:pt-12 md:pb-16" aria-labelledby="landing-title">
-          <div className="hero-copy mb-7 grid items-center gap-5 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:gap-14">
+      <main>
+        <section className="pt-8 pb-10 sm:pt-12 md:pb-16" aria-labelledby="landing-title">
+          <div className="hero-copy mx-auto mb-8 grid w-full max-w-6xl px-5 items-center gap-5 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:gap-14">
             <div>
               <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-secondary-strong">{t("landing.kicker")}</p>
               <h1 id="landing-title" className="handscroll-title mt-2 max-w-[13ch] text-[clamp(2.5rem,5.2vw,4.65rem)] leading-[1.06]">{t("landing.title")}</h1>

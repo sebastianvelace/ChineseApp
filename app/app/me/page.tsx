@@ -103,7 +103,7 @@ export default function MePage() {
       {open === "theme" ? (
         <Sheet title={t("me.theme")} closeLabel={t("sheet.close")} onClose={() => setOpen(null)}>
           <div className="grid grid-cols-3 gap-2">
-            {(["system", "light", "dark"] as const).map((choice) => (
+            {(["light", "dark", "system"] as const).map((choice) => (
               <Choice key={choice} pressed={theme === choice} onClick={() => setTheme(choice)}>
                 {t(`theme.${choice}`)}
               </Choice>

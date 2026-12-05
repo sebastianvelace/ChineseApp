@@ -6,12 +6,16 @@ export type ThemeChoice = "system" | "light" | "dark";
 const KEY = "hanlu-theme";
 const listeners = new Set<() => void>();
 
+/** Light unless the learner picked dark or "follow the system" in Me → Appearance. */
+export function parseTheme(value: string | null): ThemeChoice {
+  return value === "dark" || value === "system" ? value : "light";
+}
+
 export function readTheme(): ThemeChoice {
   try {
-    const value = localStorage.getItem(KEY);
-    return value === "light" || value === "dark" ? value : "system";
+    return parseTheme(localStorage.getItem(KEY));
   } catch {
-    return "system";
+    return "light";
   }
 }
 
@@ -30,7 +34,7 @@ export function applyTheme(choice: ThemeChoice = readTheme()): void {
 
 export function setTheme(choice: ThemeChoice): void {
   try {
-    if (choice === "system") localStorage.removeItem(KEY);
+    if (choice === "light") localStorage.removeItem(KEY);
     else localStorage.setItem(KEY, choice);
   } catch {
     // Private mode: the choice lasts for this page only.
@@ -54,8 +58,8 @@ function subscribe(listener: () => void): () => void {
 }
 
 export function useTheme(): ThemeChoice {
-  return useSyncExternalStore(subscribe, readTheme, () => "system");
+  return useSyncExternalStore(subscribe, readTheme, () => "light");
 }
 
 /** Runs before first paint so a dark-mode visit never flashes the light theme. */
-export const THEME_BOOT = `(function(){try{var c=localStorage.getItem("${KEY}");var d=c==="dark"||(c!=="light"&&window.matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=d?"dark":"light";}catch(e){}})();`;
+export const THEME_BOOT = `(function(){try{var c=localStorage.getItem("${KEY}");var d=c==="dark"||(c==="system"&&window.matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=d?"dark":"light";}catch(e){}})();`;

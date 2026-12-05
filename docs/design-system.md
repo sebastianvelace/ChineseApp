@@ -15,24 +15,31 @@ The same tokens drive the public site and the study app. Use Tailwind token name
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `paper` | `#f3e6cc` | `#21150f` | Page background |
-| `paper-sunken` | `#ead7b4` | `#2d1d14` | Inset surfaces |
-| `surface` | `#fff5e1` | `#38251a` | Cards and inputs |
-| `hero` | `#6e2821` | `#4f241c` | Navigation and prominent panels |
-| `ink` | `#2c1b12` | `#f7e6c6` | Main text |
-| `muted` | `#78533d` | `#d8b497` | Secondary text |
-| `button` | `#96352b` | `#ab4332` | Primary buttons with ivory text |
-| `secondary` | `#9d352b` | `#f0a992` | Interactive text and outlines |
-| `active` | `#a84b35` | `#ba6248` | Terracotta accents for active controls |
-| `success` | `#436323` | `#bed49f` | Readable success feedback |
+| `paper` | `#f3e6cc` | `#161412` | Page background |
+| `paper-sunken` | `#ead7b4` | `#1d1a17` | Inset surfaces |
+| `surface` | `#fff5e1` | `#25211d` | Cards and inputs |
+| `hero` | `#6e2821` | `#3a1813` | Navigation, the public site header and prominent panels |
+| `ink` | `#2c1b12` | `#f3ead9` | Main text |
+| `muted` | `#78533d` | `#bcae99` | Secondary text |
+| `button` | `#96352b` | `#b03a2c` | Primary buttons with ivory text |
+| `secondary` | `#9d352b` | `#ec9d84` | Interactive text and outlines |
+| `active` | `#a84b35` | `#c0583f` | Terracotta accents for active controls |
+| `success` | `#436323` | `#a9c98a` | Readable success feedback |
 | `progress` | `#d9ad63` | `#d9ad63` | Antique gold fill for progress and streaks |
-| `danger` | `#96263e` | `#ffc0bf` | Errors and destructive actions |
+| `danger` | `#96263e` | `#f4a3a8` | Errors and destructive actions |
 | `reward` | `#eebf69` | `#eebf69` | Brighter gold for XP and rewards |
 | `primary` | `#bf4936` | `#bf4936` | Cinnabar seal outlines |
 
 Large surfaces use warm paper and ink. HSK chapter marks use bamboo green, antique gold and lacquer red.
 
-Theme: system by default, or Light/Dark in **Me → Appearance**. The choice is stored in `localStorage` (`hanlu-theme`) and applied by an inline script before first paint (`lib/theme.ts`).
+Dark mode is "ink at night": near-neutral charcoal steps (paper, sunken, surface) so cards separate from the page, ivory text, and the same lacquer for actions. Paintings are not dimmed.
+
+Theme: **light by default**, even when the device is in dark mode. Dark and System are opt-in in **Me → Appearance**. The choice is stored in `localStorage` (`hanlu-theme`; no value means light) and applied by an inline script before first paint (`lib/theme.ts`).
+
+## Art
+- The painted scenes live in `public/art/`: `hanlu-panorama.webp` (landing, full width), and one landscape per HSK level for the Learn hero (`hsk1-village`, `hsk2-wall`, `hsk3-city`, listed in `HANDSCROLL_LANDSCAPES` in `components/Handscroll.tsx`).
+- Let the paintings be big: the landing panorama runs edge to edge and crops on phones instead of shrinking; the Learn hero only fades the top behind the title.
+- The public site header is lacquer red with a gold rule and a still horizontal dragon (`hanlu-dragon-flight.webp`, shown from 1024px up). Decoration stays still; nothing follows the scroll.
 
 ## Typography
 - Latin: **Nunito** (`--font-nunito`), friendly and legible at small sizes.

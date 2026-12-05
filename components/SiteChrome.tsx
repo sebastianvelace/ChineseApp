@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState, useSyncExternalStore } from "react";
 import { LessonSeal } from "@/components/Handscroll";
@@ -57,28 +58,29 @@ export function SiteHeader({ locale, choose, t, returning }: ReturnType<typeof u
   const startHref = returning ? "/app/learn" : "/app/onboarding";
   return (
     <header className="site-header sticky top-0 z-30">
-      <div className="mx-auto flex w-full max-w-5xl items-center justify-between gap-2 px-5 py-3">
+      <div className="relative mx-auto flex w-full max-w-6xl items-center justify-between gap-2 px-5 py-3">
         <Link href="/" className="pressable flex shrink-0 items-center gap-2.5" aria-label="Hanlu">
           <LessonSeal />
           <span className="handscroll-title hidden text-xl min-[360px]:inline sm:text-2xl">Hanlu</span>
         </Link>
-        <nav className="flex items-center gap-1.5 sm:gap-2" aria-label={t("landing.nav")}>
-          <div className="inline-flex rounded-full bg-surface p-1" role="group" aria-label={t("onboarding.language")}>
+        <Image className="site-dragon" src="/art/hanlu-dragon-flight.webp" alt="" width={780} height={253} unoptimized aria-hidden />
+        <nav className="relative flex items-center gap-1.5 sm:gap-2" aria-label={t("landing.nav")}>
+          <div className="site-header-chip inline-flex rounded-full p-1" role="group" aria-label={t("onboarding.language")}>
             {(["es", "en"] as const).map((value) => (
-              <button key={value} type="button" aria-pressed={locale === value} className={`min-h-9 rounded-full px-2 text-sm font-semibold sm:px-2.5 ${locale === value ? "bg-secondary-soft text-secondary-strong" : "text-muted"}`} onClick={() => choose(value)}>
+              <button key={value} type="button" aria-pressed={locale === value} className="site-header-lang min-h-9 rounded-full px-2 text-sm font-semibold sm:px-2.5" onClick={() => choose(value)}>
                 {value.toUpperCase()}
               </button>
             ))}
           </div>
-          <a href={REPO_URL} className="lift inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-surface text-ink sm:h-10 sm:w-10" aria-label={t("landing.github")} title={t("landing.github")} rel="noopener">
+          <a href={REPO_URL} className="site-header-chip lift inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full sm:h-10 sm:w-10" aria-label={t("landing.github")} title={t("landing.github")} rel="noopener">
             <GitHubMark />
           </a>
           {email ? null : (
-            <Link href="/app/login" className="lift hidden min-h-10 items-center rounded-full px-3 font-semibold text-secondary sm:inline-flex">
+            <Link href="/app/login" className="lift hidden min-h-10 items-center rounded-full px-3 font-semibold underline-offset-4 hover:underline sm:inline-flex">
               {t("login.cta")}
             </Link>
           )}
-          <Link href={startHref} className="lift inline-flex min-h-10 items-center rounded-lg bg-button px-3 font-semibold whitespace-nowrap text-on-button sm:px-4">
+          <Link href={startHref} className="site-header-start lift inline-flex min-h-10 items-center rounded-lg px-3 font-semibold whitespace-nowrap sm:px-4">
             {returning ? (
               <>
                 <span className="sm:hidden">{t("lesson.continue")}</span>
