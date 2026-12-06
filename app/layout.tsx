@@ -16,17 +16,8 @@ const notoSerifSC = Noto_Serif_SC({ weight: "500", variable: "--font-noto-serif-
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Hanlu · Aprende chino paso a paso", template: "%s · Hanlu" },
-  description: "Aprende chino mandarín del HSK 1 al HSK 3 con lecciones cortas, repaso espaciado y lecturas con pinyin. En español o inglés, gratis y sin conexión.",
+  title: { default: "Hanlu", template: "%s · Hanlu" },
   applicationName: "Hanlu",
-  openGraph: {
-    type: "website",
-    siteName: "Hanlu",
-    locale: "es_419",
-    alternateLocale: ["en_US"],
-    title: "Hanlu · Aprende chino paso a paso",
-    description: "Lecciones cortas, repaso espaciado y lecturas con pinyin, del HSK 1 al HSK 3.",
-  },
   twitter: { card: "summary_large_image" },
 };
 
