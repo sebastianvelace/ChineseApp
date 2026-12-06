@@ -62,7 +62,7 @@ export function WeakWordsCard() {
             </Link>
             <span className="flex shrink-0 items-center gap-1">
               <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup({ hanzi: word.hanzi, pinyin: word.pinyin, itemId })} />
-              <SpeechButton text={word.hanzi} />
+              <SpeechButton text={word.hanzi} pronunciation={word.pinyin} />
             </span>
           </li>
         ))}

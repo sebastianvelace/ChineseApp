@@ -9,8 +9,10 @@ test("write cards need stroke data for every character and at most two character
   assert.equal(canWrite("not-a-word", () => true), false);
 });
 
-test("listen cards drop out when the browser has no speech", () => {
+test("listen cards can use bundled audio without browser speech", () => {
   const settings = { ...defaultPracticeSettings(), cardTypes: { meaning: true, pinyin: false, hanzi: false, listen: true, write: false } };
-  assert.deepEqual(queueOptions(settings, false).types, ["meaning"]);
-  assert.deepEqual(queueOptions(settings, true).types, ["meaning", "listen"]);
+  const options = queueOptions(settings, false);
+  assert.deepEqual(options.types, ["meaning", "listen"]);
+  assert.equal(options.eligible?.("hsk1-w072", "listen"), true);
+  assert.equal(options.eligible?.("not-a-word", "listen"), false);
 });

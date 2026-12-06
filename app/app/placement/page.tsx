@@ -274,7 +274,7 @@ function Placement() {
       <p className="mt-4 text-center text-base font-semibold">{t("prompt.meaning")}</p>
       <div className="mt-2 flex items-center justify-center gap-2">
         <p className="font-[family-name:var(--font-hanzi)] text-[64px] font-medium leading-none">{item?.hanzi}</p>
-        {item ? <SpeechButton text={item.hanzi} /> : null}
+        {item ? <SpeechButton text={item.hanzi} pronunciation={item.pinyin} /> : null}
       </div>
       {item && pinyinFor(item.id) ? <p className="mt-2 text-center text-lg text-muted">{item.pinyin}</p> : null}
       <div className="choice-grid">

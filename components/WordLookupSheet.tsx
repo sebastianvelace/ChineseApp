@@ -51,9 +51,9 @@ function WordLookupSheetContent({
         <div>
           <div className="flex items-center gap-3">
             <p className="font-[family-name:var(--font-hanzi)] text-5xl font-medium" lang="zh-CN">
-              <Speakable text={displayHanzi} speak={info.hanzi} />
+              <Speakable text={displayHanzi} speak={info.hanzi} pronunciation={info.pinyin} />
             </p>
-            <SpeechButton text={info.hanzi} />
+            <SpeechButton text={info.hanzi} pronunciation={info.pinyin} />
           </div>
           {info.pinyin ? <p className="mt-1 text-xl text-muted">{info.pinyin}</p> : null}
           {info.pinyinSpoken ? (
@@ -161,6 +161,7 @@ export function CharacterBreakdownList({ chars, traditional = false, className =
               <Speakable
                 text={traditional ? toTraditional(row.char) : row.char}
                 speak={row.char}
+                pronunciation={row.pinyin}
                 className="font-[family-name:var(--font-hanzi)] text-2xl font-medium text-ink"
               />
               {row.pinyin ? <span className="font-semibold text-ink">{row.pinyin}</span> : null}

@@ -324,7 +324,9 @@ function toneItems(targets: string[], setLesson: boolean): ExerciseItem[] {
   for (const id of targets) {
     const item = getLearnable(id);
     const tone = firstTone(id);
-    if (!item || !tone) continue;
+    // An isolated syllable has one audible tone. In a word such as 你好,
+    // the first tone heard can differ from its dictionary tone.
+    if (!item || [...item.hanzi].length !== 1 || !tone) continue;
     const special = setLesson ? ["一", "四", "十"].includes(item.hanzi) : ["一", "不", "四"].includes(item.hanzi) || tone === 2 || tone === 3;
     if (special) picked.push({ id, tone });
   }

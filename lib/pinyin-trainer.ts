@@ -9,9 +9,9 @@ export const ROUND = 10;
 
 /** "listen": hear `speak`, pick an option. "choose": read the prompt, pick an option. "type": hear `speak`, type the pinyin. */
 export type TrainerQuestion =
-  | { kind: "listen"; speak: string; options: string[]; answer: string; reveal: string }
+  | { kind: "listen"; speak: string; pronunciation?: string; options: string[]; answer: string; reveal: string }
   | { kind: "choose"; prompt: string; target: string; options: string[]; answer: string; why: Localized }
-  | { kind: "type"; speak: string; itemId: string; answer: string; reveal: string };
+  | { kind: "type"; speak: string; pronunciation: string; itemId: string; answer: string; reveal: string };
 
 type Set = { chars: string[]; pinyin: string[]; label?: string };
 type Sandhi = { phrase: string; target: string; options: string[]; answer: string; es: string; en: string };
@@ -39,7 +39,7 @@ function fromSets(sets: Set[], seed: string, byTone: boolean): TrainerQuestion[]
     const pick = shuffle(set.chars.map((_, index) => index), `${seed}:${i}`)[0]!;
     const answer = byTone ? TONE_LABEL[toneOf(set.pinyin[pick]!)]! : set.pinyin[pick]!;
     const options = byTone ? ["1", "2", "3", "4"] : shuffle([...set.pinyin], `${seed}:${i}:opts`);
-    out.push({ kind: "listen", speak: set.chars[pick]!, options, answer, reveal: `${set.chars[pick]} · ${set.pinyin[pick]}` });
+    out.push({ kind: "listen", speak: set.chars[pick]!, pronunciation: set.pinyin[pick], options, answer, reveal: `${set.chars[pick]} · ${set.pinyin[pick]}` });
   }
   return shuffle(out, `${seed}:order`);
 }
@@ -72,7 +72,7 @@ function dictationQuestions(wordIds: string[], seed: string): TrainerQuestion[] 
     .map((id) => {
       const row = getLearnable(id)!;
       // After answering, show the word itself and its marked pinyin, not just the characters.
-      return { kind: "type" as const, speak: row.hanzi, itemId: id, answer: row.pinyinNumbered || row.pinyin, reveal: `${row.hanzi} · ${row.pinyin}` };
+      return { kind: "type" as const, speak: row.hanzi, pronunciation: row.pinyin, itemId: id, answer: row.pinyinNumbered || row.pinyin, reveal: `${row.hanzi} · ${row.pinyin}` };
     });
 }
 

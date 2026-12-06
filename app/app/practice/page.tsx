@@ -96,7 +96,7 @@ export default function PracticePage() {
                 {item.gloss[locale]}
               </span>
             </Link>
-            <SpeechButton text={item.hanzi} />
+            <SpeechButton text={item.hanzi} pronunciation={item.pinyin} />
           </li>
         ))}
       </ul>

@@ -12,7 +12,6 @@ import { ProgressBar } from "@/components/ui";
 import { translate } from "@/lib/i18n";
 import { useProgress, type Locale } from "@/lib/progress";
 import type { Motive, StartLevel } from "@/lib/progress-rules";
-import { useChineseVoice } from "@/lib/speech";
 
 type Step = "language" | "teach" | "quiz" | "motive" | "level" | "goal";
 const ORDER: Step[] = ["language", "teach", "quiz", "motive", "level", "goal"];
@@ -58,8 +57,6 @@ export default function OnboardingPage() {
 
 function Onboarding() {
   const { completeOnboarding, locale, onboarded, ready } = useProgress();
-  const voice = useChineseVoice();
-  const silent = voice === "missing" || voice === "unsupported";
   const router = useRouter();
   const requestedTrack = useSearchParams().get("track");
   const preferredTrack = requestedTrack === "hsk" || requestedTrack === "everyday" ? requestedTrack : null;
@@ -144,7 +141,7 @@ function Onboarding() {
           <div className="mt-6 flex flex-col items-center rounded-3xl border border-line bg-surface p-6 shadow-card md:p-8">
             <p className="font-[family-name:var(--font-hanzi)] text-[80px] leading-none font-medium md:text-[92px]">你好</p>
             <p className="mt-3 text-2xl font-semibold text-muted md:text-3xl">nǐ hǎo</p>
-            {silent ? null : <SpeechButton text="你好" large />}
+            <SpeechButton text="你好" locale={language} large />
             <p className="mt-3 text-xl font-bold md:text-2xl">{t("onboarding.teachMeaning")}</p>
           </div>
           <p className="mt-5 text-base leading-relaxed text-muted md:text-lg">{t("onboarding.teachBody")}</p>

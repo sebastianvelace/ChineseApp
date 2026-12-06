@@ -205,7 +205,7 @@ function TwinTile({ item, locale }: { item: GuideItem; locale: Locale }) {
   const example = item.examples[0];
   return (
     <li className="flex flex-col items-center rounded-2xl bg-paper-sunken px-2 py-3 text-center">
-      <Speakable text={item.say ?? item.label} className="font-[family-name:var(--font-hanzi)] text-6xl leading-tight" />
+      <Speakable text={item.say ?? item.label} pronunciation={example?.pinyin} className="font-[family-name:var(--font-hanzi)] text-6xl leading-tight" />
       {example ? <p className="mt-1 font-semibold">{example.pinyin}</p> : null}
       {example?.gloss ? <p className="text-sm text-muted">{example.gloss[locale]}</p> : null}
       {item.body ? <p className="mt-2 text-sm leading-snug">{item.body[locale]}</p> : null}
@@ -216,7 +216,7 @@ function TwinTile({ item, locale }: { item: GuideItem; locale: Locale }) {
 /** A tappable example: the hanzi is read aloud, so tone changes come out as spoken. */
 function ExampleChip({ example, locale }: { example: GuideExample; locale: Locale }) {
   return (
-    <Speakable text={example.hanzi} className="guide-chip">
+    <Speakable text={example.hanzi} pronunciation={example.pinyin} className="guide-chip">
       {example.label ? <span className="guide-chip-label">{example.label}</span> : null}
       <span className="font-[family-name:var(--font-hanzi)] text-xl leading-none">{example.hanzi}</span>
       <span className="text-sm">

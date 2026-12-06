@@ -247,7 +247,7 @@ function StrokePadInner({
           <div className="flex items-center justify-center gap-2">
             <span lang="zh-CN" className="stroke-character font-[family-name:var(--font-hanzi)] text-3xl font-medium text-ink">{char}</span>
             {cue ? <span className="text-lg font-semibold text-ink" data-tone={toneOf(cue.pinyin)}>{cue.pinyin}</span> : null}
-            <SpeechButton text={cue?.context ?? char} locale={locale} />
+            <SpeechButton text={cue?.context ?? char} pronunciation={cue?.pinyin} locale={locale} />
           </div>
           {cue ? <p className="text-sm text-muted">{cue.context ? t("stroke.context", { word: cue.context, meaning: cue.gloss[locale] }) : cue.gloss[locale]}</p> : null}
         </div>

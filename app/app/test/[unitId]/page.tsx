@@ -14,7 +14,6 @@ import { completionXp } from "@/lib/xp";
 import { findLesson, getLearnable, getUnit, nextCourseUnit } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
-import { useChineseVoice } from "@/lib/speech";
 import { canTestLesson, nextLessonStep, unitState } from "@/lib/unlock";
 import { isGraded } from "@/lib/types";
 import { assignIfOffline } from "@/lib/warm-shell";
@@ -25,7 +24,6 @@ function UnitTestPageContent() {
   const router = useRouter();
   const t = useT();
   const { ready, passed, passNode, passUnits, seen, locale, state, today } = useProgress();
-  const voice = useChineseVoice();
   const unit = getUnit(params.unitId);
   // Decide once, so passing the test does not flip this screen to "already done".
   const [doneAtStart] = useState(() => (unit ? unitState(unit, passed) === "done" : false));
@@ -55,8 +53,8 @@ function UnitTestPageContent() {
     const following = nextCourseUnit(unit.id);
     return <ExamPlayer key={unit.id} exam={buildUnitExam(unit)} checkpoint passMark={UNIT_EXAM_PASS}
       unlocks={following ? { order: following.order, title: following.title } : null}
-      onComplete={(score, mode) => {
-        if ((mode !== "reading" || voice !== "available") && score.ratio >= UNIT_EXAM_PASS) {
+      onComplete={(score, mode, canListen) => {
+        if ((mode !== "reading" || !canListen) && score.ratio >= UNIT_EXAM_PASS) {
           passUnits([unit], `unit-test:${unit.id}`, [], score.ratio);
         }
       }}

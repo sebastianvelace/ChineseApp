@@ -8,6 +8,11 @@ function hanzi(id: string): string {
   return getLearnable(id)?.hanzi ?? id;
 }
 
+test("starter tone listening uses isolated syllables, not compounds with tone sandhi", () => {
+  const tones = assembleLesson("h25-u01-l1").filter((item) => item.type === "tone");
+  assert.deepEqual(tones.map(({ itemId, tone }) => [hanzi(itemId), tone]), [["您", 2], ["你", 3]]);
+});
+
 test("lesson 1 is stable, teaches four words, and stays inside that set", () => {
   const first = assembleLesson("hsk1-u01-l1", [], "1.0.0");
   const second = assembleLesson("hsk1-u01-l1", [], "1.0.0");

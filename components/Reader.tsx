@@ -10,7 +10,8 @@ import { useT } from "@/lib/i18n";
 import { READER_SIZES, READER_SPEEDS } from "@/lib/progress-rules";
 import { useProgress } from "@/lib/progress";
 import { lineGroups, sentenceText, readingHskLevel, toTraditional, tokenId, type Reading, type ReadingSentence, type ReadingToken } from "@/lib/readings";
-import { speakChinese, useChineseVoice } from "@/lib/speech";
+import { mandarinClip } from "@/lib/mandarin-clips";
+import { playMandarin, stopIfPlaying, useChineseVoice, type SpeechPlayback } from "@/lib/speech";
 import { openOffline } from "@/lib/warm-shell";
 import { BackLink } from "@/components/BackLink";
 
@@ -24,25 +25,31 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
   const t = useT();
   const { locale, reader, setReader, readings, markRead } = useProgress();
   const voice = useChineseVoice();
-  const canSpeak = voice === "available";
+  const canSpeakAll = voice === "available" || reading.sentences.every((sentence) => mandarinClip(sentenceText(sentence)));
   const [word, setWord] = useState<ReadingToken | null>(null);
   const [shown, setShown] = useState<Set<string>>(() => new Set());
   const [playing, setPlaying] = useState<number | null>(null);
+  const [audioFailed, setAudioFailed] = useState(false);
   const run = useRef(0);
+  const playback = useRef<SpeechPlayback | null>(null);
   const done = !!readings[reading.id];
   const size = READER_SIZES[reader.size] ?? READER_SIZES[1];
 
-  useEffect(() => () => window.speechSynthesis?.cancel(), []);
+  useEffect(() => () => {
+    run.current += 1;
+    stopIfPlaying(playback.current);
+  }, []);
 
   function stop() {
     run.current += 1;
-    window.speechSynthesis?.cancel();
+    stopIfPlaying(playback.current);
     setPlaying(null);
   }
 
   /** Speak from one sentence on; `all` keeps going to the end. */
   function play(from: number, all: boolean) {
     stop();
+    setAudioFailed(false);
     const id = run.current;
     const step = (index: number) => {
       const sentence = reading.sentences[index];
@@ -51,16 +58,25 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
         return;
       }
       setPlaying(index);
-      const utterance = speakChinese(sentenceText(sentence), reader.speed);
-      if (!utterance) return setPlaying(null);
-      utterance.onend = () => {
-        if (id !== run.current) return;
-        if (all) step(index + 1);
-        else setPlaying(null);
-      };
-      utterance.onerror = () => {
+      const clear = () => {
         if (id === run.current) setPlaying(null);
       };
+      const fail = () => {
+        if (id !== run.current) return;
+        setAudioFailed(true);
+        clear();
+      };
+      playback.current = playMandarin(sentenceText(sentence), {
+        rate: reader.speed,
+        onEnd: () => {
+          if (id !== run.current) return;
+          if (all) step(index + 1);
+          else clear();
+        },
+        onError: fail,
+        onCancel: clear,
+      });
+      if (!playback.current) fail();
     };
     step(from);
   }
@@ -103,12 +119,12 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
         </span>
       </div>
 
-      <VoiceNotice />
+      {canSpeakAll ? null : <VoiceNotice />}
       <div className="mt-2 flex flex-wrap items-center gap-2">
         <button
           type="button"
           className="inline-flex min-h-11 items-center gap-2 rounded-full bg-secondary px-4 font-semibold text-on-accent disabled:opacity-40"
-          disabled={!canSpeak}
+          disabled={!canSpeakAll}
           onClick={() => (playing === null ? play(0, true) : stop())}
         >
           {playing === null ? <Play size={18} aria-hidden /> : <Pause size={18} aria-hidden />}
@@ -129,6 +145,7 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
         </div>
       </div>
 
+      {audioFailed ? <p className="mt-2 text-sm text-muted" role="status">{t("audio.playbackFailed")}</p> : null}
       <article className="handscroll-reading mt-6 flex flex-col gap-2" lang="zh-CN">
         {reading.sentences.map((sentence, index) => (
           <Sentence
@@ -143,7 +160,7 @@ export function Reader({ reading, next }: { reading: Reading; next?: Reading }) 
             locale={locale}
             showTranslation={shown.has(sentence.id)}
             translation={sentence.translation[locale]}
-            canSpeak={canSpeak}
+            canSpeak={voice === "available" || !!mandarinClip(sentenceText(sentence))}
             onPlay={() => (playing === index ? stop() : play(index, false))}
             onTranslate={() =>
               setShown((rows) => {

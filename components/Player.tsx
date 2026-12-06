@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import { withHanzi } from "@/components/Hanzi";
 import { Sheet } from "@/components/Sheet";
 import { Speakable, SpeechButton, VoiceNotice } from "@/components/SpeechButton";
-import { useChineseVoice } from "@/lib/speech";
+import { useMandarinAudio } from "@/lib/speech";
 import { StrokePad } from "@/components/StrokePad";
 import { TokenLine } from "@/components/TokenLine";
 import { WordLookupButton, WordLookupSheet, type WordLookupTarget } from "@/components/WordLookupSheet";
@@ -69,8 +69,6 @@ export function Player({
 }) {
   const t = useT();
   const { locale, streakBurst, sentencePinyin, xpToday, dailyGoal } = useProgress();
-  const voice = useChineseVoice();
-  const silent = voice === "missing" || voice === "unsupported";
   const [queue, setQueue] = useState<Play[]>(() => initialPlays(items));
   // Right or wrong per turn (play key): drives the "mastered" bar and the review counter.
   const [answers, setAnswers] = useState<ReadonlyMap<string, TurnResult>>(() => new Map());
@@ -81,6 +79,7 @@ export function Player({
   const [placed, setPlaced] = useState<string[]>([]);
   const [revealPinyin, setRevealPinyin] = useState(false);
   const [checked, setChecked] = useState<{ ok: boolean; answer: string; gloss: string; how?: "assisted" | "skipped" } | null>(null);
+  const [failedToneAudio, setFailedToneAudio] = useState<string | null>(null);
   // First attempt at each graded exercise in the current run, plus mastered keys carried across missed-only retries.
   const firstTries = useRef<FirstTry[]>([]);
   const totalGraded = useRef<number | null>(null);
@@ -101,6 +100,10 @@ export function Player({
     window.scrollTo(0, 0);
   }, [index, phase]);
   const current = queue[index];
+  const audioItemId = current && "itemId" in current.item ? current.item.itemId : undefined;
+  const audioText = audioItemId ? getLearnable(audioItemId)?.hanzi ?? "" : "";
+  const voice = useMandarinAudio(audioText);
+  const silent = voice === "missing" || voice === "unsupported";
   useEffect(() => {
     liveKey.current = current?.key ?? "";
   }, [current?.key]);
@@ -117,6 +120,7 @@ export function Player({
     setQueue(initialPlays(nextItems));
     setAnswers(new Map());
     setIndex(0);
+    setFailedToneAudio(null);
     setSelected(null);
     setPlaced([]);
     setRevealPinyin(false);
@@ -211,13 +215,13 @@ export function Player({
               {words.map((row) => (
                 <li key={row.id} className="flex items-center justify-between gap-2 rounded-2xl border border-line bg-surface px-4 py-3 shadow-card">
                   <span className="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">
-                    <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]"><Speakable text={row.hanzi} /></span>
+                    <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]"><Speakable text={row.hanzi} pronunciation={row.pinyin} /></span>
                     <span className="text-muted md:text-lg">{row.pinyin}</span>
                     <span className="md:text-lg">{row.gloss[locale]}</span>
                   </span>
                   <span className="flex shrink-0 items-center gap-1.5">
                     <WordLookupButton label={t("lookup.cta")} onClick={() => setLookup({ hanzi: row.hanzi, pinyin: row.pinyin, itemId: row.id })} />
-                    <SpeechButton text={row.hanzi} />
+                    <SpeechButton text={row.hanzi} pronunciation={row.pinyin} />
                   </span>
                 </li>
               ))}
@@ -415,7 +419,7 @@ export function Player({
         </div>
         <p className="text-sm font-semibold tabular-nums text-muted md:text-base">{reviewing ? `${reviewDone}/${reviewTotal}` : `${progress.mastered}/${progress.planned}`}</p>
       </div>
-      <VoiceNotice />
+      {audioText ? <VoiceNotice text={audioText} /> : null}
       <h1 className="mb-4 text-sm font-medium text-muted md:text-base">{reviewing ? <span className="font-semibold text-ink"><span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-gold align-middle" aria-hidden />{t("lesson.reviewPhase")} · </span> : null}{title}</h1>
       <div className="flex-1">
         {silent && current.item.type === "tone" ? (
@@ -435,6 +439,7 @@ export function Player({
           onPlace={setPlaced}
           onReveal={() => setRevealPinyin(true)}
           onLookup={setLookup}
+          onToneAudioError={() => setFailedToneAudio(current.key)}
           onResolved={(ok, answer, how) => finish(ok, answer, "", undefined, current.key, how)}
         />
         )}
@@ -477,6 +482,9 @@ export function Player({
             {t("lesson.check")}
           </button>
         )}
+        {!silent && !checked && current.item.type === "tone" && failedToneAudio === current.key ? (
+          <button type="button" className="btn-ghost mt-2" onClick={skipUnplayable}>{t("audio.skipUnavailable")}</button>
+        ) : null}
       </div>
       {leaving ? (
         <Sheet title={t("lesson.leaveTitle")} closeLabel={t("sheet.close")} onClose={() => setLeaving(false)}>
@@ -573,6 +581,7 @@ function Card({
   onPlace,
   onReveal,
   onLookup,
+  onToneAudioError,
   onResolved,
 }: {
   item: ExerciseItem;
@@ -587,6 +596,7 @@ function Card({
   onPlace: (keys: string[]) => void;
   onReveal: () => void;
   onLookup: (target: WordLookupTarget) => void;
+  onToneAudioError: () => void;
   onResolved: (ok: boolean, answer: string, how?: "assisted" | "skipped") => void;
 }) {
   const t = useT();
@@ -605,8 +615,8 @@ function Card({
             if (!row) return null;
             return (
               <article key={id} className="flex flex-col items-center rounded-2xl border border-line bg-surface px-2 py-4 text-center md:px-4 md:py-5">
-                <p className="font-[family-name:var(--font-hanzi)] text-[64px] leading-none font-medium md:text-[74px]"><Speakable text={row.hanzi} /></p>
-                <SpeechButton text={row.hanzi} />
+                <p className="font-[family-name:var(--font-hanzi)] text-[64px] leading-none font-medium md:text-[74px]"><Speakable text={row.hanzi} pronunciation={row.pinyin} /></p>
+                <SpeechButton text={row.hanzi} pronunciation={row.pinyin} />
                 {showPinyin ? <p className="mt-2 text-lg text-muted md:text-xl">{row.pinyin}</p> : null}
                 {showPinyin && row.pinyinSpoken !== row.pinyin ? <p className="text-sm text-muted md:text-base">{t("word.pronounced", { pinyin: row.pinyinSpoken })}</p> : null}
                 <p className="mt-1 text-base text-muted md:text-lg">{row.gloss[locale]}</p>
@@ -639,8 +649,8 @@ function Card({
             if (!row) return null;
             return (
               <article key={id} className="rounded-2xl border border-line bg-surface p-5 text-center shadow-card md:p-7">
-                <p className="font-[family-name:var(--font-hanzi)] text-[64px] leading-none font-medium md:text-[78px]"><Speakable text={row.hanzi} /></p>
-                <SpeechButton text={row.hanzi} />
+                <p className="font-[family-name:var(--font-hanzi)] text-[64px] leading-none font-medium md:text-[78px]"><Speakable text={row.hanzi} pronunciation={row.pinyin} /></p>
+                <SpeechButton text={row.hanzi} pronunciation={row.pinyin} />
                 {showPinyin ? <p className="mt-2 text-lg text-muted md:text-2xl">{row.pinyin}</p> : (
                   <button type="button" className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-secondary md:text-lg" onClick={onReveal}>{t("lesson.showPinyin")}</button>
                 )}
@@ -687,8 +697,8 @@ function Card({
           <p className="mt-1 text-center text-sm text-muted md:text-base">{t(hasToneSandhiNote ? "prompt.pinyinDictionary" : "prompt.pinyinListen")}</p>
         ) : null}
         <div className="mt-2 flex items-center justify-center gap-2">
-          <p className="text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium md:text-[78px]">{row?.hanzi ? <Speakable text={row.hanzi} /> : null}</p>
-          {row?.hanzi ? <SpeechButton text={row.hanzi} /> : null}
+          <p className="text-center font-[family-name:var(--font-hanzi)] text-[64px] font-medium md:text-[78px]">{row?.hanzi ? <Speakable text={row.hanzi} pronunciation={row.pinyin} /> : null}</p>
+          {row?.hanzi ? <SpeechButton text={row.hanzi} pronunciation={row.pinyin} /> : null}
         </div>
         {item.type === "meaning" && showPinyin ? <p className="mt-2 text-center text-lg text-muted md:text-xl">{row?.pinyin}</p> : null}
         <div className="choice-grid">
@@ -748,8 +758,8 @@ function Card({
       <div>
         <p className="text-center text-base font-semibold md:text-xl">{t("tone.listen")}</p>
         <div className="mt-3 flex flex-col items-center gap-3">
-          {row?.hanzi ? <SpeechButton text={row.hanzi} large /> : null}
-          <p className="text-center font-[family-name:var(--font-hanzi)] text-[56px] leading-none font-medium md:text-[68px]">{row?.hanzi ? <Speakable text={row.hanzi} /> : null}</p>
+          {row?.hanzi ? <SpeechButton text={row.hanzi} pronunciation={row.pinyin} onPlaybackError={onToneAudioError} large /> : null}
+          <p lang="zh-CN" className="text-center font-[family-name:var(--font-hanzi)] text-[56px] leading-none font-medium md:text-[68px]">{row?.hanzi}</p>
         </div>
         {/* Syllables without tone marks, so the answer is not on screen. */}
         <p className="mt-2 text-center text-lg text-muted md:text-xl">{toneless(row?.pinyinNumbered ?? "")}</p>
@@ -789,7 +799,7 @@ function Card({
           <div className="mt-3 flex flex-wrap items-center justify-center gap-2 text-base text-muted md:text-lg">
             <span className="font-semibold text-ink">{cue.pinyin}</span>
             <span>· {cue.gloss[locale]}</span>
-            <SpeechButton text={cue.context ?? item.char} />
+            <SpeechButton text={cue.context ?? item.char} pronunciation={cue.pinyin} />
           </div>
         ) : null}
         <div className="choice-grid">
@@ -941,7 +951,7 @@ function DescribeImageCard({
           </span>
           {showPinyin ? <span className="text-base text-muted">{word.pinyin}</span> : null}
           <span className="text-base text-muted">· {word.gloss[locale]}</span>
-          <SpeechButton text={word.hanzi} />
+          <SpeechButton text={word.hanzi} pronunciation={word.pinyin} />
         </div>
       </div>
 
@@ -1170,13 +1180,13 @@ function FailScreen({
             {words.map((row) => (
               <li key={row.id} className="flex items-center justify-between gap-2 rounded-2xl border border-line bg-surface px-4 py-3">
                 <span className="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">
-                  <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]"><Speakable text={row.hanzi} /></span>
+                  <span className="font-[family-name:var(--font-hanzi)] text-[28px] font-medium md:text-[32px]"><Speakable text={row.hanzi} pronunciation={row.pinyin} /></span>
                   <span className="text-muted md:text-lg">{row.pinyin}</span>
                   <span className="md:text-lg">{row.gloss[locale]}</span>
                 </span>
                 <span className="flex shrink-0 items-center gap-1.5">
                   <WordLookupButton label={t("lookup.cta")} onClick={() => onLookup({ hanzi: row.hanzi, pinyin: row.pinyin, itemId: row.id })} />
-                  <SpeechButton text={row.hanzi} />
+                  <SpeechButton text={row.hanzi} pronunciation={row.pinyin} />
                 </span>
               </li>
             ))}
@@ -1243,7 +1253,7 @@ function LessonIntro({
       <ul className={`${heading ? "mt-2" : "mt-5"} grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:gap-3`}>
         {words.map((row) => (
           <li key={row.id} className="rounded-2xl border border-line bg-surface px-3 py-4 text-center shadow-card">
-            <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-none font-medium md:text-[48px]"><Speakable text={row.hanzi} /></p>
+            <p className="font-[family-name:var(--font-hanzi)] text-[40px] leading-none font-medium md:text-[48px]"><Speakable text={row.hanzi} pronunciation={row.pinyin} /></p>
             {showPinyin ? <p className="mt-2 text-muted md:text-lg">{row.pinyin}</p> : null}
             <p className="mt-1 text-sm md:text-base">{row.gloss[locale]}</p>
           </li>

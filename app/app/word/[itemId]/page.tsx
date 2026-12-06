@@ -40,8 +40,8 @@ function WordPageContent() {
     <main className="px-5 py-6">
       <BackLink href="/app/practice" />
       <div className="mt-4 flex items-center justify-center gap-3">
-        <p className="text-center font-[family-name:var(--font-hanzi)] text-7xl"><Speakable text={item.hanzi} /></p>
-        <SpeechButton text={item.hanzi} />
+        <p className="text-center font-[family-name:var(--font-hanzi)] text-7xl"><Speakable text={item.hanzi} pronunciation={item.pinyin} /></p>
+        <SpeechButton text={item.hanzi} pronunciation={item.pinyin} />
       </div>
       {pinyinFor(item.id) ? <p className="mt-2 text-center text-lg text-muted">{item.pinyin}</p> : null}
       {pinyinFor(item.id) && item.pinyinSpoken !== item.pinyin ? <p className="text-center text-sm text-muted">{t("word.pronounced", { pinyin: item.pinyinSpoken })}</p> : null}

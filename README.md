@@ -55,7 +55,7 @@ The app has five tabs: **Learn**, **Practice**, **Grammar**, **Read** and **Me**
 - Works offline after the first visit (production build). The service worker activates right away; stroke files are cached afterwards in the background.
 - Optional account (Google or an email link) that syncs progress across devices; local and cloud progress are merged so nothing is lost.
 
-Audio uses the browser's Chinese voice. If the browser has none, the app says so instead of failing silently.
+Hanlu uses the browser's Mandarin voice when available and plays pre-generated clips when the device has no usable Mandarin voice. The first unit's clips download in the background. Other clips are fetched as needed and stored for offline replay. See the [audio catalog and generation workflow](docs/mandarin-audio.md).
 
 ## Run
 

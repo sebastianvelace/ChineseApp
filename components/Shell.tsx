@@ -29,7 +29,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
     if (!onboarded && path.startsWith("/app") && path !== "/app/onboarding" && path !== "/app/login") router.replace("/app/onboarding");
   }, [ready, onboarded, path, router]);
   useEffect(() => {
-    if (process.env.NODE_ENV !== "production" || !navigator.onLine) return;
+    if (process.env.NODE_ENV !== "production" || !navigator.onLine || !(path === "/app" || path.startsWith("/app/"))) return;
     void warmAppShell(`${window.location.pathname}${window.location.search}`);
   }, [path]);
   const hide = HIDE.some((re) => re.test(path));
@@ -37,7 +37,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
   const wide = progressPage || path === "/app/learn" || path === "/app/practice" || path === "/app/me" || ["/app/unit", "/app/word", "/app/read", "/app/pinyin", "/app/grammar", "/app/guides", "/app/situations"].some((prefix) => path.startsWith(prefix));
   const rail = wide && !hide && !progressPage && !/^\/app\/read\/.+/.test(path);
   // Public pages (landing, privacy, terms) have their own full-width layout.
-  if (path === "/" || path === "/privacy" || path === "/terms") return <>{children}</>;
+  if (path === "/" || path === "/privacy" || path === "/terms" || path === "/prueba") return <>{children}</>;
   return (
     <div className="min-h-full bg-paper text-ink">
       <a href="#content" className="sr-only z-50 rounded-xl bg-button px-4 py-3 font-semibold text-on-button focus:not-sr-only focus:fixed focus:top-3 focus:left-3">{t("a11y.skip")}</a>

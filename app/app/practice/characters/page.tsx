@@ -4,7 +4,6 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Drill, type DrillQuestion } from "@/components/Drill";
 import { LoadingRows } from "@/components/LoadingRows";
-import { VoiceNotice } from "@/components/SpeechButton";
 import { StrokePad } from "@/components/StrokePad";
 import { ProgressBar } from "@/components/ui";
 import { characterQuestions, characterTraceRound, seenCharacters } from "@/lib/character-review";
@@ -84,7 +83,6 @@ function TraceRound({ cues, onExit, onAgain }: { cues: readonly (CharacterCue & 
         <ProgressBar value={index} max={cues.length} label={t("drill.progress", { done: index, total: cues.length })} />
       </div>
       {cue ? <>
-        <VoiceNotice />
         <StrokePad key={cue.char} char={cue.char} itemId={cue.itemId} disabled={!!result} onResult={(ok) => setResult(ok ? "drawn" : "skipped")} />
         {result ? <>
           <p role="status" className="mt-2 text-center text-sm text-muted">{t(result === "drawn" ? "characters.traced" : "characters.skipped")}</p>

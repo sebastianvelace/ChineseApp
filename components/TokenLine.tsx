@@ -58,7 +58,7 @@ export function TokenLine({
             {item ? <span>· {item.gloss[locale]}</span> : null}
           </div>
           <div className="flex items-center gap-1.5">
-            <SpeechButton text={token.text} />
+            <SpeechButton text={token.text} pronunciation={token.pinyin} />
             <WordLookupButton
               label={t("lookup.cta")}
               onClick={() =>

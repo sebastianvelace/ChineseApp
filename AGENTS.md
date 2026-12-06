@@ -79,7 +79,7 @@ Change the rules there and in `lib/mastery.test.ts` together.
 
 ### Audio
 - Any hanzi can be tappable with `Speakable` (`components/SpeechButton.tsx`). Answer options must stay silent so they don't give away the answer.
-- Audio is the browser's Chinese voice; there are no recorded files yet.
+- `lib/speech.ts` uses the browser's Mandarin voice when available. Without a usable Mandarin voice, `lib/mandarin-clips.ts` resolves the corresponding MP3, including pronunciation-specific variants. The first unit downloads in the background and the service worker caches other clips on demand. Regenerate the catalog after adding spoken content using [the audio workflow](docs/mandarin-audio.md).
 
 ### Course text and bundle weight
 - Curricula and the lexicon ship with every page. Sentences, dialogues and readings (most of the course's weight) are one chunk per level, loaded on demand by `lib/course-text.ts`.

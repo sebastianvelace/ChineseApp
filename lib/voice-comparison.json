@@ -1,0 +1,158 @@
+[
+  {
+    "id": "01",
+    "hanzi": "班级",
+    "pinyin": "bānjí",
+    "group": "lesson"
+  },
+  {
+    "id": "02",
+    "hanzi": "初中",
+    "pinyin": "chūzhōng",
+    "group": "lesson"
+  },
+  {
+    "id": "03",
+    "hanzi": "年级",
+    "pinyin": "niánjí",
+    "group": "lesson"
+  },
+  {
+    "id": "04",
+    "hanzi": "校长",
+    "pinyin": "xiàozhǎng",
+    "group": "lesson"
+  },
+  {
+    "id": "05",
+    "hanzi": "学期",
+    "pinyin": "xuéqī",
+    "group": "lesson"
+  },
+  {
+    "id": "06",
+    "hanzi": "妈",
+    "pinyin": "mā",
+    "group": "tones"
+  },
+  {
+    "id": "07",
+    "hanzi": "麻",
+    "pinyin": "má",
+    "group": "tones"
+  },
+  {
+    "id": "08",
+    "hanzi": "马",
+    "pinyin": "mǎ",
+    "group": "tones"
+  },
+  {
+    "id": "09",
+    "hanzi": "骂",
+    "pinyin": "mà",
+    "group": "tones"
+  },
+  {
+    "id": "10",
+    "hanzi": "你好",
+    "pinyin": "ní hǎo",
+    "group": "context"
+  },
+  {
+    "id": "11",
+    "hanzi": "不是",
+    "pinyin": "bú shì",
+    "group": "context"
+  },
+  {
+    "id": "12",
+    "hanzi": "我在图书馆借了一本关于历史的书。",
+    "pinyin": "wǒ zài túshūguǎn jiè le yì běn guānyú lìshǐ de shū",
+    "group": "context"
+  },
+  {
+    "id": "13",
+    "hanzi": "老师",
+    "pinyin": "lǎoshī",
+    "group": "vocabulary"
+  },
+  {
+    "id": "14",
+    "hanzi": "学生",
+    "pinyin": "xuésheng",
+    "group": "vocabulary"
+  },
+  {
+    "id": "15",
+    "hanzi": "中国",
+    "pinyin": "Zhōngguó",
+    "group": "vocabulary"
+  },
+  {
+    "id": "16",
+    "hanzi": "朋友",
+    "pinyin": "péngyou",
+    "group": "vocabulary"
+  },
+  {
+    "id": "17",
+    "hanzi": "谢谢",
+    "pinyin": "xièxie",
+    "group": "vocabulary"
+  },
+  {
+    "id": "18",
+    "hanzi": "可以",
+    "pinyin": "kéyǐ",
+    "group": "vocabulary"
+  },
+  {
+    "id": "19",
+    "hanzi": "水果",
+    "pinyin": "shuíguǒ",
+    "group": "vocabulary"
+  },
+  {
+    "id": "20",
+    "hanzi": "银行",
+    "pinyin": "yínháng",
+    "group": "vocabulary"
+  },
+  {
+    "id": "21",
+    "hanzi": "觉得",
+    "pinyin": "juéde",
+    "group": "vocabulary"
+  },
+  {
+    "id": "22",
+    "hanzi": "认识",
+    "pinyin": "rènshi",
+    "group": "vocabulary"
+  },
+  {
+    "id": "23",
+    "hanzi": "早上",
+    "pinyin": "zǎoshang",
+    "group": "vocabulary"
+  },
+  {
+    "id": "24",
+    "hanzi": "手机",
+    "pinyin": "shǒujī",
+    "group": "vocabulary"
+  },
+  {
+    "id": "25",
+    "hanzi": "漂亮",
+    "pinyin": "piàoliang",
+    "group": "vocabulary"
+  },
+  {
+    "id": "26",
+    "hanzi": "学校",
+    "pinyin": "xuéxiào",
+    "group": "vocabulary"
+  }
+]

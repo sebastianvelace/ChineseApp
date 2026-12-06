@@ -16,7 +16,7 @@ import { pinyinChoices } from "@/lib/assemble";
 import { getLearnable } from "@/lib/content";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
-import { useChineseVoice } from "@/lib/speech";
+import { useMandarinAudio } from "@/lib/speech";
 import { queueOptions } from "@/lib/practice-options";
 import { extraPractice, practiceQueue, wordSession } from "@/lib/practice-queue";
 import { shuffle } from "@/lib/shuffle";
@@ -194,7 +194,7 @@ function Deck() {
         </div>
         <p className="text-sm font-semibold tabular-nums text-muted">{done}/{total}</p>
       </div>
-      <VoiceNotice />
+      {card.cardType === "listen" && item ? <VoiceNotice text={item.hanzi} /> : null}
       <p className="text-center text-sm font-semibold uppercase tracking-wide text-muted">{t(`card.${card.cardType}`)}</p>
       <Prompt card={card} pinyin={pinyinFor(card.itemId)} locale={locale} />
 
@@ -396,7 +396,7 @@ function optionsFor(card: SavedCard, locale: "en" | "es", seen: Set<string>): { 
 /** Listen card. Without a Chinese voice, the marked pinyin stands in for the sound. */
 function ListenPrompt({ hanzi, pinyin }: { hanzi: string; pinyin: string }) {
   const t = useT();
-  const voice = useChineseVoice();
+  const voice = useMandarinAudio(hanzi);
   if (voice === "missing" || voice === "unsupported") {
     return (
       <div className="mt-4 text-center">
@@ -407,7 +407,7 @@ function ListenPrompt({ hanzi, pinyin }: { hanzi: string; pinyin: string }) {
   }
   return (
     <div className="mt-4 flex justify-center">
-      <SpeechButton text={hanzi} autoPlay large />
+      <SpeechButton text={hanzi} pronunciation={pinyin} autoPlay large />
     </div>
   );
 }

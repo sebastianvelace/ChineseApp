@@ -18,6 +18,7 @@ import {
   examRecommendations,
   examTimedMinutes,
   expireExam,
+  isListening,
   isWriting,
   reviewExam,
   scoreExam,
@@ -32,7 +33,8 @@ import {
 import type { Locale, Localized, MandarinText } from "@/lib/types";
 import { useT } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress";
-import { speakChinese, useChineseVoice } from "@/lib/speech";
+import { mandarinClip } from "@/lib/mandarin-clips";
+import { playMandarin, stopIfPlaying, useChineseVoice, type SpeechPlayback } from "@/lib/speech";
 import { BackLink } from "@/components/BackLink";
 
 function AudioCue({ text, timed }: { text: string; timed: boolean }) {
@@ -41,42 +43,41 @@ function AudioCue({ text, timed }: { text: string; timed: boolean }) {
   const [played, setPlayed] = useState(false);
   const [failed, setFailed] = useState(false);
   const timer = useRef<number | undefined>(undefined);
+  const playback = useRef<SpeechPlayback | null>(null);
   const mounted = useRef(true);
   useEffect(() => {
     mounted.current = true;
     return () => {
       mounted.current = false;
       window.clearTimeout(timer.current);
-      window.speechSynthesis?.cancel();
+      stopIfPlaying(playback.current);
     };
   }, []);
   function play(repeats: number) {
-    let cue: SpeechSynthesisUtterance | null;
-    try {
-      cue = speakChinese(text, 0.9);
-    } catch {
-      cue = null;
-    }
-    if (!cue) {
+    const fail = () => {
+      if (!mounted.current) return;
       setPlaying(false);
       setFailed(true);
-      return;
+    };
+    try {
+      playback.current = playMandarin(text, {
+        rate: 0.9,
+        onEnd: () => {
+          if (!mounted.current) return;
+          if (repeats > 1) {
+            timer.current = window.setTimeout(() => play(repeats - 1), 400);
+          } else {
+            setPlaying(false);
+            setPlayed(true);
+          }
+        },
+        onError: fail,
+        onCancel: () => { if (mounted.current) setPlaying(false); },
+      });
+      if (!playback.current) fail();
+    } catch {
+      fail();
     }
-    cue.onend = () => {
-      if (!mounted.current) return;
-      if (repeats > 1) {
-        timer.current = window.setTimeout(() => play(repeats - 1), 400);
-      } else {
-        setPlaying(false);
-        setPlayed(true);
-      }
-    };
-    cue.onerror = () => {
-      if (mounted.current) {
-        setPlaying(false);
-        setFailed(true);
-      }
-    };
   }
   return (
     <div>
@@ -265,7 +266,7 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
   passMark?: number;
   /** The unit this exam opens, if any (null when it is the last one). */
   unlocks?: { order: number; title: Localized } | null;
-  onComplete: (score: Score, mode: ExamMode) => void;
+  onComplete: (score: Score, mode: ExamMode, canListen: boolean) => void;
   onExit: () => void;
 }) {
   const t = useT();
@@ -280,6 +281,10 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
   const [now, setNow] = useState(0);
   const finished = useRef(false);
   const items = examItems(exam);
+  const listening = items.filter(({ type }) => isListening(type));
+  const canListen = voice === "available" || (
+    listening.length > 0 && listening.every(({ item }) => item.transcript && mandarinClip(item.transcript.hanzi))
+  );
   const counts = examCounts(exam);
   const timedMinutes = examTimedMinutes(exam);
   const row = attempt ? items[attempt.cursor] : undefined;
@@ -301,8 +306,8 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
   useEffect(() => {
     if (!attempt || !score || finished.current) return;
     finished.current = true;
-    onComplete(score, attempt.mode);
-  }, [attempt, score, onComplete]);
+    onComplete(score, attempt.mode, canListen);
+  }, [attempt, score, onComplete, canListen]);
 
   function begin(mode: ExamMode) {
     const started = Date.now();
@@ -389,7 +394,7 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
               percent: Math.round(passMark * 100),
             },
           )}</p>
-          {voice !== "available" ? (
+          {!canListen ? (
             <p className="mt-3 rounded-xl bg-paper-sunken px-3.5 py-2.5 text-sm font-medium text-muted md:text-base">
               {checkpoint
                 ? t("exam.voiceCheckpoint", { reading: counts.reading, percent: Math.round(passMark * 100) })
@@ -397,12 +402,12 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
             </p>
           ) : null}
           <div className="mt-5 flex flex-wrap gap-3">
-            {!checkpoint ? <button type="button" className="btn-primary" disabled={voice !== "available"} onClick={() => begin("timed")}>{t("exam.timed")}</button> : null}
-            {checkpoint && voice !== "available" ? (
+            {!checkpoint ? <button type="button" className="btn-primary" disabled={!canListen} onClick={() => begin("timed")}>{t("exam.timed")}</button> : null}
+            {checkpoint && !canListen ? (
               <button type="button" className="btn-primary" onClick={() => begin("reading")}>{t("exam.beginCheckpointReading")}</button>
             ) : (
               <>
-                <button type="button" className={checkpoint ? "btn-primary" : "btn-ghost"} disabled={voice !== "available"} onClick={() => begin("practice")}>{t(checkpoint ? "exam.beginCheckpoint" : "exam.practice")}</button>
+                <button type="button" className={checkpoint ? "btn-primary" : "btn-ghost"} disabled={!canListen} onClick={() => begin("practice")}>{t(checkpoint ? "exam.beginCheckpoint" : "exam.practice")}</button>
                 <button type="button" className="btn-ghost" onClick={() => begin("reading")}>{t("exam.readingOnly")}</button>
               </>
             )}
@@ -428,7 +433,7 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
               item={row.item}
               locale={locale}
               timed={attempt.mode === "timed"}
-              voiceAvailable={voice === "available"}
+              voiceAvailable={canListen}
               inputMode={writeMode}
               imeValue={imeValue}
               strokeDraft={currentStrokeDraft}
@@ -465,7 +470,7 @@ export function ExamPlayer({ exam, checkpoint = false, passMark = UNIT_EXAM_PASS
       ) : null}
 
       {attempt && score ? (
-        <ExamResults exam={exam} attempt={attempt} score={score} locale={locale} checkpoint={checkpoint} voiceAvailable={voice === "available"} passMark={passMark} unlocks={unlocks}
+        <ExamResults exam={exam} attempt={attempt} score={score} locale={locale} checkpoint={checkpoint} voiceAvailable={canListen} passMark={passMark} unlocks={unlocks}
           onlyMistakes={onlyMistakes} onToggleMistakes={() => setOnlyMistakes((value) => !value)} onRetry={() => begin(attempt.mode)} onExit={onExit} />
       ) : null}
     </main>
